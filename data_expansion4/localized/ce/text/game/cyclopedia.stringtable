@@ -772,7 +772,7 @@
     </Entry>
     <Entry>
       <ID>118</ID>
-      <DefaultText>受困地角色无法移动，可以活动但是无法离开他们原来的位置。​敏捷​降低2。所有来源的​精准​均降低5。​反射​和​格挡​降低20。</DefaultText>
+      <DefaultText>受困的角色无法移动，可以活动但是无法离开他们原来的位置。​敏捷​降低2。所有来源的​精准​均降低5。​反射​和​格挡​降低20。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -2104,13 +2104,13 @@
     </Entry>
     <Entry>
       <ID>324</ID>
-      <DefaultText>昏迷的角色无法采取行动。敏捷​减为0。反射​和​格挡​-40。</DefaultText>
+      <DefaultText>昏迷的角色无法采取行动。敏捷​减为0。反射​和​格挡​降低40。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
     <Entry>
       <ID>325</ID>
-      <DefaultText>冻伤能降级角色的​冰寒​伤害减免​和​强韧​防御属性。</DefaultText>
+      <DefaultText>冻伤能降低角色的​冰寒​伤害减免​和​强韧​防御属性。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -2122,7 +2122,7 @@
     </Entry>
     <Entry>
       <ID>327</ID>
-      <DefaultText>重伤会降低角色的受到的治疗。</DefaultText>
+      <DefaultText>重伤会降低角色受到的治疗。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>

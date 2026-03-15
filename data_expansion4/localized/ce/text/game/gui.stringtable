@@ -863,7 +863,7 @@
     </Entry>
     <Entry>
       <ID>143</ID>
-      <DefaultText>伙伴在死亡之前先致残</DefaultText>
+      <DefaultText>同伴重伤免死</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -1037,7 +1037,7 @@
     </Entry>
     <Entry>
       <ID>172</ID>
-      <DefaultText>视角置中于队伍成员</DefaultText>
+      <DefaultText>视角归位</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -1289,7 +1289,7 @@
     </Entry>
     <Entry>
       <ID>214</ID>
-      <DefaultText>物品不属于该槽位。</DefaultText>
+      <DefaultText>物品不属于该栏位。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -1703,13 +1703,13 @@
     </Entry>
     <Entry>
       <ID>284</ID>
-      <DefaultText>使用了器械技能解锁。</DefaultText>
+      <DefaultText>已用器械技能解锁。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
     <Entry>
       <ID>285</ID>
-      <DefaultText>使用了开锁器解锁。</DefaultText>
+      <DefaultText>已用开锁器解锁。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -3102,7 +3102,7 @@
     </Entry>
     <Entry>
       <ID>507</ID>
-      <DefaultText>聚鹿帝国是这个地区最为辽阔，强盛的势力。它以赤道为中心，是典型的热带气候。虽然帝国在世界各地都有着殖民地，不过巨鹿乃是其中心，在那居住着绝大数的人类和精灵。</DefaultText>
+      <DefaultText>聚鹿帝国是这个地区最为辽阔，强盛的势力。它以赤道为中心，是典型的热带气候。虽然帝国在世界各地都有着殖民地，不过聚鹿乃是其中心，在那居住着绝大数的人类和精灵。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -3780,7 +3780,7 @@
     </Entry>
     <Entry>
       <ID>621</ID>
-      <DefaultText>升级军营将允许您雇佣雇佣兵来在攻击期间捍卫您的据点。</DefaultText>
+      <DefaultText>升级军营将允许你雇佣雇佣兵，在据点受到攻击时进行防御。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>

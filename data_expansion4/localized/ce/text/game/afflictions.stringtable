@@ -1,817 +1,817 @@
-<?xml version="1.0" encoding="utf-8"?>
-<StringTableFile xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+<?xml version='1.0' encoding='utf-8'?>
+<StringTableFile>
   <Name>game\afflictions</Name>
   <EntryCount>135</EntryCount>
   <Entries>
     <Entry>
       <ID>0</ID>
       <DefaultText>目盲</DefaultText>
-      <FemaleText/>
-      <GenderNeutralText/>
+      <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
       <ID>1</ID>
       <DefaultText>魅惑</DefaultText>
-      <FemaleText/>
-      <GenderNeutralText/>
+      <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
       <ID>2</ID>
       <DefaultText>困惑</DefaultText>
-      <FemaleText/>
-      <GenderNeutralText/>
+      <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
       <ID>3</ID>
       <DefaultText>晕眩</DefaultText>
-      <FemaleText/>
-      <GenderNeutralText/>
+      <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
       <ID>4</ID>
       <DefaultText>受控</DefaultText>
-      <FemaleText/>
-      <GenderNeutralText/>
+      <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
       <ID>5</ID>
       <DefaultText>夹击</DefaultText>
-      <FemaleText/>
-      <GenderNeutralText/>
+      <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
       <ID>6</ID>
       <DefaultText>惊慌</DefaultText>
-      <FemaleText/>
-      <GenderNeutralText/>
+      <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
       <ID>7</ID>
       <DefaultText>蹒跚</DefaultText>
-      <FemaleText/>
-      <GenderNeutralText/>
+      <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
       <ID>8</ID>
       <DefaultText>胸肋受创</DefaultText>
-      <FemaleText/>
-      <GenderNeutralText/>
+      <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
       <ID>9</ID>
       <DefaultText>脑部震荡</DefaultText>
-      <FemaleText/>
-      <GenderNeutralText/>
+      <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
       <ID>10</ID>
       <DefaultText>腕节扭伤</DefaultText>
-      <FemaleText/>
-      <GenderNeutralText/>
+      <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
       <ID>11</ID>
       <DefaultText>眼部浮肿</DefaultText>
-      <FemaleText/>
-      <GenderNeutralText/>
+      <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
       <ID>12</ID>
       <DefaultText>踝节扭伤</DefaultText>
-      <FemaleText/>
-      <GenderNeutralText/>
+      <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
       <ID>13</ID>
       <DefaultText>膝盖扭伤</DefaultText>
-      <FemaleText/>
-      <GenderNeutralText/>
+      <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
       <ID>14</ID>
       <DefaultText>肩部扭伤</DefaultText>
-      <FemaleText/>
-      <GenderNeutralText/>
+      <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
       <ID>15</ID>
       <DefaultText>伤残</DefaultText>
-      <FemaleText/>
-      <GenderNeutralText/>
+      <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
       <ID>16</ID>
       <DefaultText>麻痹</DefaultText>
-      <FemaleText/>
-      <GenderNeutralText/>
+      <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
       <ID>17</ID>
       <DefaultText>石化</DefaultText>
-      <FemaleText/>
-      <GenderNeutralText/>
+      <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
       <ID>18</ID>
       <DefaultText>倒地</DefaultText>
-      <FemaleText/>
-      <GenderNeutralText/>
+      <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
       <ID>19</ID>
       <DefaultText>恶心</DefaultText>
-      <FemaleText/>
-      <GenderNeutralText/>
+      <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
       <ID>20</ID>
       <DefaultText>受困</DefaultText>
-      <FemaleText/>
-      <GenderNeutralText/>
+      <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
       <ID>21</ID>
       <DefaultText>震慑</DefaultText>
-      <FemaleText/>
-      <GenderNeutralText/>
+      <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
       <ID>22</ID>
       <DefaultText>恐惧</DefaultText>
-      <FemaleText/>
-      <GenderNeutralText/>
+      <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
       <ID>23</ID>
       <DefaultText>虚弱</DefaultText>
-      <FemaleText/>
-      <GenderNeutralText/>
+      <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
       <ID>24</ID>
       <DefaultText>飞龙之窟休息奖励</DefaultText>
-      <FemaleText/>
-      <GenderNeutralText/>
+      <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
       <ID>25</ID>
       <DefaultText>这个奖励来自于在旅馆的休息。</DefaultText>
-      <FemaleText/>
-      <GenderNeutralText/>
+      <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
       <ID>26</ID>
       <DefaultText>亚龙之窝休息奖励</DefaultText>
-      <FemaleText/>
-      <GenderNeutralText/>
+      <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
       <ID>27</ID>
       <DefaultText>幼龙之巢休息奖励</DefaultText>
-      <FemaleText/>
-      <GenderNeutralText/>
+      <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
       <ID>28</ID>
       <DefaultText>箭客驿站休息奖励</DefaultText>
-      <FemaleText/>
-      <GenderNeutralText/>
+      <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
       <ID>29</ID>
       <DefaultText>商旅雅居休息奖励</DefaultText>
-      <FemaleText/>
-      <GenderNeutralText/>
+      <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
       <ID>30</ID>
       <DefaultText>绝世风光休息奖励</DefaultText>
-      <FemaleText/>
-      <GenderNeutralText/>
+      <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
       <ID>31</ID>
       <DefaultText>狐踪仙迹休息奖励</DefaultText>
-      <FemaleText/>
-      <GenderNeutralText/>
+      <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
       <ID>32</ID>
       <DefaultText>名流雅居休息奖励</DefaultText>
-      <FemaleText/>
-      <GenderNeutralText/>
+      <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
       <ID>33</ID>
       <DefaultText>亡命天涯休息奖励</DefaultText>
-      <FemaleText/>
-      <GenderNeutralText/>
+      <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
       <ID>34</ID>
       <DefaultText>鹿林之巅休息奖励</DefaultText>
-      <FemaleText/>
-      <GenderNeutralText/>
+      <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
       <ID>35</ID>
       <DefaultText>工人休息所休息奖励</DefaultText>
-      <FemaleText/>
-      <GenderNeutralText/>
+      <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
       <ID>36</ID>
       <DefaultText>天界套房休息奖励</DefaultText>
-      <FemaleText/>
-      <GenderNeutralText/>
+      <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
       <ID>37</ID>
       <DefaultText>流浪者歇脚处休息奖励</DefaultText>
-      <FemaleText/>
-      <GenderNeutralText/>
+      <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
       <ID>38</ID>
       <DefaultText>瀚海扬帆休息奖励</DefaultText>
-      <FemaleText/>
-      <GenderNeutralText/>
+      <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
       <ID>39</ID>
       <DefaultText>璀璨明珠休息奖励</DefaultText>
-      <FemaleText/>
-      <GenderNeutralText/>
+      <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
       <ID>40</ID>
       <DefaultText>轻微疲劳</DefaultText>
-      <FemaleText/>
-      <GenderNeutralText/>
+      <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
       <ID>41</ID>
       <DefaultText>极端疲劳</DefaultText>
-      <FemaleText/>
-      <GenderNeutralText/>
+      <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
       <ID>42</ID>
       <DefaultText>重度疲劳</DefaultText>
-      <FemaleText/>
-      <GenderNeutralText/>
+      <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
       <ID>43</ID>
       <DefaultText>森林甲虫毒素</DefaultText>
-      <FemaleText/>
-      <GenderNeutralText/>
+      <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
       <ID>44</ID>
       <DefaultText>受到森林甲虫毒素影响的人会有轻微但快速的耐力损失。</DefaultText>
-      <FemaleText/>
-      <GenderNeutralText/>
+      <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
       <ID>45</ID>
       <DefaultText>寡妇蛛幼蛛毒素</DefaultText>
-      <FemaleText/>
-      <GenderNeutralText/>
+      <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
       <ID>46</ID>
       <DefaultText>受到寡妇蛛幼蛛毒素影响的人会有剧烈的耐力损失。</DefaultText>
-      <FemaleText/>
-      <GenderNeutralText/>
+      <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
       <ID>47</ID>
       <DefaultText>寡妇蛛毒素</DefaultText>
-      <FemaleText/>
-      <GenderNeutralText/>
+      <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
       <ID>48</ID>
       <DefaultText>受到寡妇蛛蜘蛛毒素影响的人会有剧烈的耐力损失。</DefaultText>
-      <FemaleText/>
-      <GenderNeutralText/>
+      <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
       <ID>49</ID>
       <DefaultText>旧马厩休息奖励</DefaultText>
-      <FemaleText/>
-      <GenderNeutralText/>
+      <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
       <ID>50</ID>
       <DefaultText>幽灵​精准​吸取</DefaultText>
-      <FemaleText/>
-      <GenderNeutralText/>
+      <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
       <ID>51</ID>
       <DefaultText>幽灵的接触甚至能吸干一个经验丰富的战士的战斗能力。</DefaultText>
-      <FemaleText/>
-      <GenderNeutralText/>
+      <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
       <ID>52</ID>
       <DefaultText>力量和​体质​吸取</DefaultText>
-      <FemaleText/>
-      <GenderNeutralText/>
+      <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
       <ID>53</ID>
       <DefaultText>公共休息室休息奖励</DefaultText>
-      <FemaleText/>
-      <GenderNeutralText/>
+      <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
       <ID>54</ID>
       <DefaultText>毒击毒素</DefaultText>
-      <FemaleText/>
-      <GenderNeutralText/>
+      <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
       <ID>55</ID>
       <DefaultText>这种毒药通常能在卑鄙的冒险者涂毒的刀片上找到，它和寡妇蛛蜘蛛身上的毒药一样强力（通常是从它身上提取的）。</DefaultText>
-      <FemaleText/>
-      <GenderNeutralText/>
+      <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
       <ID>56</ID>
       <DefaultText>欢愉庄园休息奖励</DefaultText>
-      <FemaleText/>
-      <GenderNeutralText/>
+      <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
       <ID>57</ID>
       <DefaultText>艺匠坊休息奖励</DefaultText>
-      <FemaleText/>
-      <GenderNeutralText/>
+      <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
       <ID>58</ID>
       <DefaultText>礼拜堂休息奖励</DefaultText>
-      <FemaleText/>
-      <GenderNeutralText/>
+      <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
       <ID>59</ID>
       <DefaultText>锻冶店休息奖励</DefaultText>
-      <FemaleText/>
-      <GenderNeutralText/>
+      <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
       <ID>60</ID>
       <DefaultText>议事场休息奖励</DefaultText>
-      <FemaleText/>
-      <GenderNeutralText/>
+      <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
       <ID>61</ID>
       <DefaultText>树篱迷宫休息奖励</DefaultText>
-      <FemaleText/>
-      <GenderNeutralText/>
+      <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
       <ID>62</ID>
       <DefaultText>图书馆休息奖励</DefaultText>
-      <FemaleText/>
-      <GenderNeutralText/>
+      <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
       <ID>63</ID>
       <DefaultText>塔楼休息奖励</DefaultText>
-      <FemaleText/>
-      <GenderNeutralText/>
+      <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
       <ID>64</ID>
       <DefaultText>训练场休息奖励</DefaultText>
-      <FemaleText/>
-      <GenderNeutralText/>
+      <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
       <ID>65</ID>
       <DefaultText>看守小屋休息奖励</DefaultText>
-      <FemaleText/>
-      <GenderNeutralText/>
+      <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
       <ID>66</ID>
       <DefaultText>林中小径休息奖励</DefaultText>
-      <FemaleText/>
-      <GenderNeutralText/>
+      <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
       <ID>67</ID>
       <DefaultText>阿德汶的恩惠</DefaultText>
-      <FemaleText/>
-      <GenderNeutralText/>
+      <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
       <ID>68</ID>
       <DefaultText>大邓姆西的恩惠</DefaultText>
-      <FemaleText/>
-      <GenderNeutralText/>
+      <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
       <ID>69</ID>
       <DefaultText>耶法的恩惠</DefaultText>
-      <FemaleText/>
-      <GenderNeutralText/>
+      <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
       <ID>70</ID>
       <DefaultText>伊佳丽的恩惠</DefaultText>
-      <FemaleText/>
-      <GenderNeutralText/>
+      <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
       <ID>71</ID>
       <DefaultText>莱尼丽雅的恩惠</DefaultText>
-      <FemaleText/>
-      <GenderNeutralText/>
+      <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
       <ID>72</ID>
       <DefaultText>奥睿柯的恩惠</DefaultText>
-      <FemaleText/>
-      <GenderNeutralText/>
+      <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
       <ID>73</ID>
       <DefaultText>瑟蕊儿的恩惠</DefaultText>
-      <FemaleText/>
-      <GenderNeutralText/>
+      <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
       <ID>74</ID>
       <DefaultText>在咸桅杆行绅士之举所得的奖励。</DefaultText>
-      <FemaleText/>
-      <GenderNeutralText/>
+      <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
       <ID>75</ID>
       <DefaultText>蝠魔毒素</DefaultText>
-      <FemaleText/>
-      <GenderNeutralText/>
+      <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
       <ID>76</ID>
       <DefaultText>蝠魔爪子上的毒素会造成轻微但频繁的耐力流失。</DefaultText>
-      <FemaleText/>
-      <GenderNeutralText/>
+      <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
       <ID>77</ID>
       <DefaultText>联结之殇</DefaultText>
-      <FemaleText/>
-      <GenderNeutralText/>
+      <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
       <ID>78</ID>
       <DefaultText>沉眠者的主宰</DefaultText>
-      <FemaleText/>
-      <GenderNeutralText/>
+      <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
       <ID>79</ID>
       <DefaultText>铜鲦鱼休息奖励</DefaultText>
-      <FemaleText/>
-      <GenderNeutralText/>
+      <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
       <ID>80</ID>
       <DefaultText>金鲸鱼休息奖励</DefaultText>
-      <FemaleText/>
-      <GenderNeutralText/>
+      <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
       <ID>81</ID>
       <DefaultText>银鲇鱼休息奖励</DefaultText>
-      <FemaleText/>
-      <GenderNeutralText/>
+      <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
       <ID>82</ID>
       <DefaultText>扰乱</DefaultText>
-      <FemaleText/>
-      <GenderNeutralText/>
+      <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
       <ID>83</ID>
       <DefaultText>电击​伤害减免</DefaultText>
-      <FemaleText/>
-      <GenderNeutralText/>
+      <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
       <ID>84</ID>
       <DefaultText>伤害减免</DefaultText>
-      <FemaleText/>
-      <GenderNeutralText/>
+      <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
       <ID>85</ID>
       <DefaultText>治疗乘数</DefaultText>
-      <FemaleText/>
-      <GenderNeutralText/>
+      <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
       <ID>86</ID>
       <DefaultText>移动</DefaultText>
-      <FemaleText/>
-      <GenderNeutralText/>
+      <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
       <ID>87</ID>
       <DefaultText>种族​精准​加成</DefaultText>
-      <FemaleText/>
-      <GenderNeutralText/>
+      <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
       <ID>88</ID>
       <DefaultText>消耗品持续时间</DefaultText>
-      <FemaleText/>
-      <GenderNeutralText/>
+      <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
       <ID>89</ID>
-      <DefaultText>对被夹击目标的伤害</DefaultText>
-      <FemaleText/>
-      <GenderNeutralText/>
+      <DefaultText>夹击伤害加成</DefaultText>
+      <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
       <ID>90</ID>
       <DefaultText>扎营所得奖励</DefaultText>
-      <FemaleText/>
-      <GenderNeutralText/>
+      <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
       <ID>91</ID>
       <DefaultText>伤害减免​II</DefaultText>
-      <FemaleText/>
-      <GenderNeutralText/>
+      <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
       <ID>92</ID>
       <DefaultText>治疗乘数II</DefaultText>
-      <FemaleText/>
-      <GenderNeutralText/>
+      <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
       <ID>93</ID>
       <DefaultText>移动II</DefaultText>
-      <FemaleText/>
-      <GenderNeutralText/>
+      <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
       <ID>94</ID>
       <DefaultText>种族​精准​加成II</DefaultText>
-      <FemaleText/>
-      <GenderNeutralText/>
+      <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
       <ID>95</ID>
       <DefaultText>消耗品持续时间II</DefaultText>
-      <FemaleText/>
-      <GenderNeutralText/>
+      <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
       <ID>96</ID>
-      <DefaultText>对被夹击目标的伤害II</DefaultText>
-      <FemaleText/>
-      <GenderNeutralText/>
+      <DefaultText>夹击伤害加成II</DefaultText>
+      <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
       <ID>97</ID>
       <DefaultText>严重灼烧</DefaultText>
-      <FemaleText/>
-      <GenderNeutralText/>
+      <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
       <ID>98</ID>
       <DefaultText>机能震撼</DefaultText>
-      <FemaleText/>
-      <GenderNeutralText/>
+      <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
       <ID>99</ID>
       <DefaultText>冻伤</DefaultText>
-      <FemaleText/>
-      <GenderNeutralText/>
+      <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
       <ID>100</ID>
       <DefaultText>重伤</DefaultText>
-      <FemaleText/>
-      <GenderNeutralText/>
+      <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
       <ID>101</ID>
       <DefaultText>昏迷</DefaultText>
-      <FemaleText/>
-      <GenderNeutralText/>
+      <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
       <ID>102</ID>
       <DefaultText>西风</DefaultText>
-      <FemaleText/>
-      <GenderNeutralText/>
+      <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
       <ID>103</ID>
       <DefaultText>种族​精准​加成：魂躯</DefaultText>
-      <FemaleText/>
-      <GenderNeutralText/>
+      <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
       <ID>104</ID>
       <DefaultText>种族​精准​加成：野兽</DefaultText>
-      <FemaleText/>
-      <GenderNeutralText/>
+      <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
       <ID>105</ID>
       <DefaultText>种族​精准​加成：原生物</DefaultText>
-      <FemaleText/>
-      <GenderNeutralText/>
+      <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
       <ID>106</ID>
       <DefaultText>种族​精准​加成：灵魂</DefaultText>
-      <FemaleText/>
-      <GenderNeutralText/>
+      <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
       <ID>107</ID>
       <DefaultText>种族​精准​加成：魔物</DefaultText>
-      <FemaleText/>
-      <GenderNeutralText/>
+      <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
       <ID>108</ID>
       <DefaultText>种族​精准​加成：魔物II</DefaultText>
-      <FemaleText/>
-      <GenderNeutralText/>
+      <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
       <ID>109</ID>
       <DefaultText>种族​精准​加成：魂躯II</DefaultText>
-      <FemaleText/>
-      <GenderNeutralText/>
+      <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
       <ID>110</ID>
       <DefaultText>种族​精准​加成：灵魂II</DefaultText>
-      <FemaleText/>
-      <GenderNeutralText/>
+      <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
       <ID>111</ID>
       <DefaultText>种族​精准​加成：原生物II</DefaultText>
-      <FemaleText/>
-      <GenderNeutralText/>
+      <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
       <ID>112</ID>
       <DefaultText>种族​精准​加成：野兽II</DefaultText>
-      <FemaleText/>
-      <GenderNeutralText/>
+      <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
       <ID>113</ID>
       <DefaultText>暴露灵魂</DefaultText>
-      <FemaleText/>
-      <GenderNeutralText/>
+      <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
       <ID>114</ID>
       <DefaultText>白叶戒断症</DefaultText>
-      <FemaleText/>
-      <GenderNeutralText/>
+      <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
       <ID>115</ID>
       <DefaultText>贝松酒戒断症</DefaultText>
-      <FemaleText/>
-      <GenderNeutralText/>
+      <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
       <ID>116</ID>
       <DefaultText>喀柔浆戒断症</DefaultText>
-      <FemaleText/>
-      <GenderNeutralText/>
+      <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
       <ID>117</ID>
       <DefaultText>金须嚼烟戒断症</DefaultText>
-      <FemaleText/>
-      <GenderNeutralText/>
+      <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
       <ID>118</ID>
       <DefaultText>涟绵粉戒断症</DefaultText>
-      <FemaleText/>
-      <GenderNeutralText/>
+      <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
       <ID>119</ID>
       <DefaultText>雪盖菇戒断症</DefaultText>
-      <FemaleText/>
-      <GenderNeutralText/>
+      <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
       <ID>120</ID>
       <DefaultText>幻叶果戒断症</DefaultText>
-      <FemaleText/>
-      <GenderNeutralText/>
+      <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
       <ID>121</ID>
       <DefaultText>鬼门帷戒断症</DefaultText>
-      <FemaleText/>
-      <GenderNeutralText/>
+      <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
       <ID>122</ID>
       <DefaultText>鹿林​的骄傲休息奖励</DefaultText>
-      <FemaleText/>
-      <GenderNeutralText/>
+      <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
       <ID>123</ID>
       <DefaultText>奇异病症</DefaultText>
-      <FemaleText/>
-      <GenderNeutralText/>
+      <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
       <ID>124</ID>
       <DefaultText>伤害减免​III</DefaultText>
-      <FemaleText/>
-      <GenderNeutralText/>
+      <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
       <ID>125</ID>
       <DefaultText>治疗倍率III</DefaultText>
-      <FemaleText/>
-      <GenderNeutralText/>
+      <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
       <ID>126</ID>
       <DefaultText>移动III</DefaultText>
-      <FemaleText/>
-      <GenderNeutralText/>
+      <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
       <ID>127</ID>
       <DefaultText>种族​精准​加成III</DefaultText>
-      <FemaleText/>
-      <GenderNeutralText/>
+      <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
       <ID>128</ID>
       <DefaultText>种族​精准​加成：野兽III</DefaultText>
-      <FemaleText/>
-      <GenderNeutralText/>
+      <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
       <ID>129</ID>
       <DefaultText>种族​精准​加成：原生物III</DefaultText>
-      <FemaleText/>
-      <GenderNeutralText/>
+      <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
       <ID>130</ID>
       <DefaultText>种族​精准​加成：灵魂III</DefaultText>
-      <FemaleText/>
-      <GenderNeutralText/>
+      <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
       <ID>131</ID>
       <DefaultText>种族​精准​加成：魂躯III</DefaultText>
-      <FemaleText/>
-      <GenderNeutralText/>
+      <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
       <ID>132</ID>
       <DefaultText>种族​精准​加成：魔物III</DefaultText>
-      <FemaleText/>
-      <GenderNeutralText/>
+      <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
       <ID>133</ID>
       <DefaultText>消耗品效果时间III</DefaultText>
-      <FemaleText/>
-      <GenderNeutralText/>
+      <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
       <ID>134</ID>
       <DefaultText>夹击伤害加成III</DefaultText>
-      <FemaleText/>
-      <GenderNeutralText/>
+      <FemaleText />
+      <GenderNeutralText />
     </Entry>
   </Entries>
 </StringTableFile>

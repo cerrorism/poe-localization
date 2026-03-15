@@ -131,13 +131,13 @@
     </Entry>
     <Entry>
       <ID>27</ID>
-      <DefaultText>力量影响角色的所有伤害和治疗效果，及其坚韧防御。它也可以用在考验强度和力量的对话和剧情交互中。</DefaultText>
+      <DefaultText>力量影响角色的所有伤害和治疗效果，及其强韧防御。它也可以用在考验强度和力量的对话和剧情交互中。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
     <Entry>
       <ID>28</ID>
-      <DefaultText>体质影响角色的耐力和生命以及坚韧防御。它也可以用于需要承受恶劣物理环境的剧情交互中。</DefaultText>
+      <DefaultText>体质影响角色的耐力和生命以及强韧防御。它也可以用于需要承受恶劣物理环境的剧情交互中。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -197,7 +197,7 @@
     </Entry>
     <Entry>
       <ID>38</ID>
-      <DefaultText>天赋是随着角色成长而逐渐显现的强大能力。职业天赋可以修改现有的职业能力，或赋予角色新的、非内核职业能力。攻击、防御和所有职业都可使用的通用天赋。</DefaultText>
+      <DefaultText>天赋是随着角色成长而逐渐显现的强大能力。职业天赋可以修改现有的职业能力，或赋予角色新的、非内核职业能力。还有攻击、防御和所有职业都可使用的通用天赋。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -347,7 +347,7 @@
     </Entry>
     <Entry>
       <ID>63</ID>
-      <DefaultText>术语条目包含许多用于解决游戏机制的术语的定义和解释。如果你需要查找如何计算暴击或者伤害减免是如何工作的，打开日志看看吧！</DefaultText>
+      <DefaultText>术语条目包含许多用于解决游戏机制的术语的定义和解释。如果你需要查找如何计算暴击或者伤害减免是如何工作的，打开百科看看吧！</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -365,7 +365,7 @@
     </Entry>
     <Entry>
       <ID>66</ID>
-      <DefaultText>永恒之柱支援多国语言。如果你想体验游戏的不同语言，你可以通过选项菜单修改。</DefaultText>
+      <DefaultText>《永恒之柱》支持多语言。如果你想体验游戏的不同语言，可以通过选项菜单修改。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -383,7 +383,7 @@
     </Entry>
     <Entry>
       <ID>69</ID>
-      <DefaultText>一旦你获得了据点，可以在任意时刻通过中心HUD访问据点击单。</DefaultText>
+      <DefaultText>一旦你获得了据点，可以随时通过主界面按钮访问据点管理。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -455,7 +455,7 @@
     </Entry>
     <Entry>
       <ID>81</ID>
-      <DefaultText>您可以通过按住Shift键来发出一系列指令队列。</DefaultText>
+      <DefaultText>你可以通过按住Shift键来发出一系列指令队列。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -467,7 +467,7 @@
     </Entry>
     <Entry>
       <ID>83</ID>
-      <DefaultText>随着你的冒险的展开，你的人物传记会自己自动书写。打开【任务】窗口的日记标签页，可以看到你的进度。</DefaultText>
+      <DefaultText>随着你的冒险展开，角色传记会自动更新。打开【任务】窗口的日记标签页，可以看到你的进度。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -485,7 +485,7 @@
     </Entry>
     <Entry>
       <ID>86</ID>
-      <DefaultText>如果同伴想和你讨论些新的东西，其头像上出现对话图标。</DefaultText>
+      <DefaultText>如果同伴想和你讨论些新的东西，其头像上会出现对话图标。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -521,7 +521,7 @@
     </Entry>
     <Entry>
       <ID>92</ID>
-      <DefaultText>按住shift键点击容器中的物品将会直接将物品移动到您的储物箱中。</DefaultText>
+      <DefaultText>按住Shift键点击容器中的物品，可直接将其移入储物箱。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
