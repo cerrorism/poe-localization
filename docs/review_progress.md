@@ -32,44 +32,44 @@
 
 ---
 
-## Stage 2 — Quest Journals (~115 files)
+## Stage 2 — Quest Journals (~115 files) ✓ COMPLETE
 
 ### 2a — Critical Path + Companions
-- [ ] critical_path/ (3 files)
-- [ ] companions/ (7 files)
+- [x] critical_path/ (act_1: 7 files, act_2: 6 files, act_4: 4 files) — fixed 25 issues: missing 种 (becoming_watcher); garbled 找穿越 + incomplete 20005 (cilant_lis); missing subject 留给我 + missing 我已 (clearing_stronghold); 泉浆果→春莓 consistency (getting_water); missing 他 subject (gilded_vale); 解析→解答 + 3× 示范→例子 (old_watcher); missing 到 + vague 迹象 + awkward 密探想法 (cliaban_rilag); awkward intro + stray 的 (ducal_palace); doubled 神殿神殿 (ff_ruins); 助祭→侍祭 consistency + 判官→正法士 (heritage_hill); double 与 + double 准许许可 + stray 道 (sanitarium); doubled 灵魂灵魂 (confront_lka); wrong measure word 一个熊→一头熊 + missing 的 + awkward 而她要→她赐予 (earn_gods_favor); awkward 混淆→区分 + 污染→折磨 (enter_breith_eaman); abrupt 有个城门 + disjointed 禁区，榆林地 (hunt_down_lka)
+- [x] companions/ (7 files) — fixed 10 issues: ambiguous pronoun 他→亚洛斯 (aloth); awkward closing sentence (durance); garbled 为在圣战期间曾经作 (eder); 令人烦恼→令人不安 + extra 是 + 竭尽所能 rewrite (gm); doubled 的 + 那个时候→目前 + 是因为 redundant (kana); 浪费生命→浪费时间 + 减少→抢走 + 失去意义→失去地位 (pallegina); stray 'j' character (sagani)
 
 ### 2b — Defiance Bay (01–06)
-- [ ] 01_defiance_bay_coppleane/ (8 files)
-- [ ] 02_defiance_bay_first_fires/ (5 files)
-- [ ] 03_defiance_bay_ondras_gift/ (7 files)
-- [ ] 04_defiance_bay_brackenbury/ (5 files)
-- [ ] 05_defiance_bay_heritage_hill/ (2 files)
-- [ ] 06_stronghold/ (15 files)
+- [x] 01_defiance_bay_coppleane/ (8 files) — fixed 8 issues: 囚禁→冒充 (intimate_stranger IDs 10014/20004/20006); double 我 (IDs 30000/30007); broken grammar "会让…的兴趣"→"会让…感兴趣" (two_story ID 10001); "有些旧了"→"是新近签发的" opposite meaning (unwanted ID 10001); fabricated ZH diverging from EN rewritten (unwanted ID 30003)
+- [x] 02_defiance_bay_first_fires/ (5 files) — fixed 3 issues: missing structural 的 in "名叫薇安娜见面的" (built_to_last ID 10001); "对我有所保留"→"对这个项目心存疑虑" wrong referent (built_to_last ID 20000); "维菈"→"怀娜" name inconsistency (song_and_watch ID 30001)
+- [x] 03_defiance_bay_ondras_gift/ (7 files) — fixed 4 issues: "我决定"→past-tense completion form (at_all_costs IDs 30000/30003); "会高兴地得知"→"很高兴得知" future tense wrong for outcome (missing_cargo ID 30000); "杀了杀死戴林的凶手"→"替戴林讨回了公道" awkward duplication (brave_derrin ID 6)
+- [x] 04_defiance_bay_brackenbury/ (5 files) — fixed 4 issues: 他→她 wrong gender pronoun for Nedyn + 的→地 adverb (elder_archives ID 30000); "调查研究做完"→"终止了他的调查" wrong meaning (final_act ID 30002); spurious blank line before ZH text (family_lessons ID 10000); "确信…让…知道了"→"说服…离开…骗…说" loses deception (family_lessons ID 30002)
+- [x] 05_defiance_bay_heritage_hill/ (2 files) — no issues found; both files verified
+- [x] 06_stronghold/ (15 files) — fixed 5 issues: "地下墓穴场中主持讨伐大会"→"地下墓穴中称王称霸" spurious char + wrong meaning (boss_fampyr ID 10000); 弗米纳→费尔米娜 name inconsistency in 3 entries (boss_ranger IDs 1/2/10001); "以佷换取"→"以换取" spurious character (boss_rogue ID 10002)
 
 ### 2c — Other Base Game Areas (07–15)
-- [ ] 07_gilded_vale/ (9 files)
-- [ ] 08_wilderness/ (1 file)
-- [ ] 10_od_nua/ (5 files)
-- [ ] 11_twin_elms_hearthsong/ (3 files)
-- [ ] 12_twin_elms_oldsong/ (5 files)
-- [ ] 13_twin_elms_elms_reach/ (3 files)
-- [ ] 15_yenwood/ (3 files)
+- [x] 07_gilded_vale/ (9 files) — fixed 6 issues: translator commentary leaked into ZH (buried_secrets ID 20002); garbled "uv" artifact (buried_secrets ID 30003); 杀进去→进入内部 wrong meaning (lords_of_a_barren_land ID 10002); 兰加→兰佳 name inconsistency (mothers_plea ID 10002); 挑衅性→主动出击 wrong register (breaking_bread ID 30004); garbled "因为不用再考虑" → natural phrasing (ferry_flotsam ID 30002)
+- [x] 08_wilderness/ (1 file) — no issues found
+- [x] 10_od_nua/ (5 files) — fixed 3 issues: 苏尔加→瑟伽 wrong name for Thulgar (cannibal_ogres ID 3); 我都总管→我的总管 garbled (master_below ID 20014); 誓约→处境 mistranslation of "plight" (master_below ID 30001)
+- [x] 11_twin_elms_hearthsong/ (3 files) — fixed 4 issues: present-tense verbs in outcome IDs 30000/30001/30003 → first-person past (downwind_dyrwood); second-person 你 in narrative range → first-person (hard_bargain ID 10004)
+- [x] 12_twin_elms_oldsong/ (5 files) — fixed 6 issues: 支援→支持 SC-ism (old_queen_new_king IDs 30000/30001); 无法→或许能 opposite meaning (cold_of_noonfrost ID 10001); 他→她 wrong gender for Alwah (cold_of_noonfrost IDs 10003/20000); 发送门→那扇门 garbled (streamstilled ID 10000)
+- [x] 13_twin_elms_elms_reach/ (3 files) — fixed 6 issues: 喝下的毒药→喝下毒药 extra 的 (sacrificial_bloodlines ID 8); 杀都→杀死 typo (sacrificial_bloodlines ID 20005); 你向我展示了→向我展示了 second-person address of deity (servant_of_death ID 10001); 面色苍老→面貌怪异地不见老态 opposite meaning (servant_of_death ID 20000); 3× 让席拉维亚斯不再紧张→感到不安 opposite meaning (true_to_form IDs 20000/20004/20008)
+- [x] 15_yenwood/ (3 files) — fixed 5 issues: 所属权的遇到→所有权上出现 grammar (yenwood_2 ID 10000); 反抗湾区蕨堡区→反抗湾蕨堡区 doubled 区 (yenwood_2 ID 10002); 伪造的见面→假面会 awkward doubled 的 + rewrite (yenwood_2 ID 10006); garbled event order in outcome (yenwood_2 ID 30000); second-person 你 in narrative IDs 10002/10003 → first-person (yenwood_3); 火绳枪→火绳枪手 missing 手 (yenwood_3 ID 20001)
 
 ### 2d — px1 Expansion Quests
-- [ ] px1_00_stalwart_village/ (10 files)
-- [ ] px1_03_wildernesses/ (2 files)
-- [ ] px1_bounties/ (4 files)
-- [ ] px1_companions/ (2 files)
-- [ ] px1_critical_path/ (4 files)
+- [x] px1_00_stalwart_village/ (10 files) — fixed 9 issues: mercenary ID 10008 garbled 时候哦→时候到了 + ID 10003 wrong-tense phrasing; an_unwelcome_guest ID 30003 missing 了; stalwarts_vengeance 6× "菲娅菈"→"费阿" name inconsistency + ID 10001 "那条路来"→"那里"; tsk_lagufaeth_eggs ID 10001 typo 得温泉→的温泉; odrun IDs 20003/20009 second-person 与你→与我 (2 entries); thyrsc ID 20003 stray leading 但
+- [x] px1_03_wildernesses/ (2 files) — fixed 3 issues in soul_twin: ID 10000 direction 西方→东方; ID 5 objective 你幻景→我幻景; ID 20000 stray 边 removed
+- [x] px1_bounties/ (4 files) — no issues found; all 4 bounty files verified correct
+- [x] px1_companions/ (2 files) — fixed 3 issues: devil_of_caroc ID 20002 否则→否认 typo + ID 20003 那工作→那里工作; zahua ID 20002 fabricated phrase removed
+- [x] px1_critical_path/ (4 files) — fixed 5 issues: durgans_battery ID 10002 兽人→巨魔 wrong term + ID 10004 雷南吉尔特→睿娜吉德 name inconsistency + ID 40001 doubled 锻钢要塞 rewritten; matron_beregan ID 10001 missing sentence-final period + ID 20001 garbled "刺探了一部分缓解"→"撬走了一块浮雕"
 
-### 2e — px2 Expansion Quests
-- [ ] px2_00_stalwart_village/ (4 files)
-- [ ] px2_02_durgans_battery/ (1 file)
-- [ ] px2_05_wildernesses/ (3 files)
-- [ ] px2_08_yenwood/ (3 files)
-- [ ] px2_bounties/ (5 files)
-- [ ] px2_companions/ (1 file)
-- [ ] px2_critical_path/ (4 files)
+### 2e — px2 Expansion Quests ✓
+- [x] px2_00_stalwart_village/ (4 files) — fixed 6 issues: ID 10000 rewritten (abydon_shrine: stiff phrasing + "锻锤子和增强铁匠"); ID 20003 missing 了 (lost_child); 告知→告诉了 twice + missing completion (lost_child IDs 20005/20008); doubled 坚忍村的坚忍村采矿场 (tax_collector ID 3); missing subject in ID 10007 (tax_collector); title 低语者→低语 wrong noun (vithrack ID 0); 命令他的→命令她的 wrong gender for Cillan (vithrack ID 20006); 喃喃的说→喃喃地说 + 一种→某种 (vithrack ID 20010)
+- [x] px2_02_durgans_battery/ (1 file) — fixed 4 issues: doubled "说…说" (tower_cannons ID 10001); 钢铁和金属→金属和血肉 wrong EN referent "metal and flesh" (ID 10004); 保证它们温暖的→给它们加热 (ID 20001); missing comma + 溶解剂它→溶解剂，also 移除掉→清除 (ID 20006)
+- [x] px2_05_wildernesses/ (3 files) — fixed 5 issues: 找出你的敌人→找出敌人 second-person 你 (bog ID 3); rewritten "在这之前…用强以打听的" (bog ID 10000); 她被成为盟友的龙→她所谓的两条龙族盟友 garbled grammar (bog ID 30000); 正是你，努亚堡的主人→正是努亚堡的主人 second-person address (bog ID 40001); 相信→想 "I doubt" mistranslated as "I believe" (buyers_remorse ID 10004); 仪式阵围绕着一些符号→描述了仪式阵周围的一些符号 reversed relationship (bogged_down ID 20001)
+- [x] px2_08_yenwood/ (3 files) — fixed 4 issues: 等你→等候 second-person 你 (yenwood_1 ID 10004); 焦木桶酒馆→焦黑酒桶 wrong venue name + doubled 区 twice (yenwood_2 IDs 1/10001); 与你的军队→与我的军队 + 你的军队→我的军队 + 向你赶来→朝我杀来 second-person 你 three times (yenwood_3 IDs 2/10002/10003); 火绳枪→火绳枪手 missing 手 (yenwood_3 ID 20001)
+- [x] px2_bounties/ (5 files) — fixed 1 issue: 流窜至白际山→逃离了白际山 wrong direction (lafda ID 10001); remaining 4 files verified correct
+- [x] px2_companions/ (1 file) — fixed 1 issue: 通往陨月修道院的旅程→前往陨月修道院 noun phrase not imperative objective (maneha ID 1)
+- [x] px2_critical_path/ (4 files) — fixed 6 issues: 进行协商→解决此事 "deal with" mistranslated as negotiate (iron_flail ID 10001); 质疑→审问 wrong term + 出生的庙宇→所来自神殿 mistranslation + rewrite intro sentence (iron_flail ID 10008); 瑞德瑟拉人瑞德赛拉斯人→瑞德赛拉斯人 duplicated/garbled term (abbey_moon ID 10001); 轮班→偷听到 + rewrite (abbey_moon ID 20017); 人类尺寸的版本→人形种族尺寸的复制品 "kith-sized" (ionni_brathr ID 10001); 你的努力→我的努力 second-person (main_umbrella ID 10000); 城寨→营寨 + 那也许就是我在寻找的军队→也许那里就驻扎着我在寻找的军队 (main_umbrella ID 10002)
 
 ---
 
