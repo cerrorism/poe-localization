@@ -1,0 +1,108 @@
+<?xml version="1.0" encoding="utf-8"?>
+<StringTableFile xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+	<Name>conversations\px1_03_wilderness\px1_03_cv_galawain_shrine</Name>
+	<NextEntryID>1</NextEntryID>
+	<EntryCount>18</EntryCount>
+	<Entries>
+		<Entry>
+			<ID>1</ID>
+			<DefaultText>这座简陋的祭坛覆满了厚厚的积雪、落叶与羽毛。两根弯曲的兽骨拱卫其侧。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>2</ID>
+			<DefaultText>[将图腾放上祭坛]</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>3</ID>
+			<DefaultText>[仔细检查祭坛]</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>4</ID>
+			<DefaultText>[离开]</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>5</ID>
+			<DefaultText>这祭坛似乎乏人问津，但石边仍留有旧蜡烛融化后的痕迹。
+
+在薄霜覆盖之下，你注意到祭坛表面有一小块长方形的区域异常干净——仿佛曾经放置过什么东西。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>6</ID>
+			<DefaultText>祭坛自你上次来访后似乎未被动过。风声低回，拂过那双弓形兽骨。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>7</ID>
+			<DefaultText>当你将图腾再次放回祭坛，风势骤起，卷起细雪与落叶于空中翻飞。
+
+你听见远方传来猎犬的嗥声，空气中弥漫着铜和火药的气味。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>8</ID>
+			<DefaultText>熊形雕刻的眼中似有红光一闪，如余烬中残存的火星。
+
+石坛背后，一道道瘦长的影子低伏而行。于那无声的瞬间，你被某种由恐惧与凶性交织而成的暗流拉扯，既有追猎的快感，也有被猎时的惊慌。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>9</ID>
+			<DefaultText>远方传来一声凄厉长嚎。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>10</ID>
+			<DefaultText>熊眼中的红光再度闪现，旋即熄灭，如焚尽的火炭。片刻后，一切归于沉寂。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>11</ID>
+			<DefaultText>[触摸祭坛]</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>12</ID>
+			<DefaultText>当你将指尖贴上石面，一股细微的颤动沿手臂窜升。紧接着，风声骤止，林野的声响也仿佛从你耳中远去。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>13</ID>
+			<DefaultText>然后，一声低沉的咆哮倏然响起，随即有更多的咆哮呼应而至。一段如梦似幻的幻象猛然袭来，仿佛记忆，但又无所属之时空。
+
+在一片无边的黑暗之中，你见到一头巨兽——形体模糊不清，唯独其闪烁獠牙尤为明晰。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>14</ID>
+			<DefaultText>它发出阵阵低吼，暴躁而急促，凶性渐盛。转瞬之间，那怒火如野兽附体，焚烧你的心志。
+
+有什么被夺走了。你的地盘遭人践踏，必得以血偿还……</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>16</ID>
+			<DefaultText>幻象如其来时般骤然消退。祭坛依旧静默无声，鸟鸣声重新填满耳际。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>17</ID>
+			<DefaultText>终于，那力量将你释放，暗影也随日光消融而去。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>18</ID>
+			<DefaultText>终于，那力量将你释放，暗影也随日光消融而去。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>20</ID>
+			<DefaultText>幻象如其来时般骤然消退。祭坛依旧静默无声，鸟鸣声重新填满耳际。</DefaultText>
+			<FemaleText/>
+		</Entry>
+	</Entries>
+</StringTableFile>

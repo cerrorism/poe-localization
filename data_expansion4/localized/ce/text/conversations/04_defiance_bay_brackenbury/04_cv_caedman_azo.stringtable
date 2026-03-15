@@ -1,0 +1,518 @@
+<?xml version="1.0" encoding="utf-8"?>
+<StringTableFile xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <Name>conversations\04_defiance_bay_brackenbury\04_cv_caedman_azo</Name>
+  <EntryCount>65</EntryCount>
+  <Entries>
+    <Entry>
+      <ID>2</ID>
+      <DefaultText>[EN] A round-faced, balding man turns to face you. His upper lip is pulled upward slightly by his pointed nose, exposing his upper teeth when he scowls.
+[ZH] 一个圆脸，秃顶的男人转过来面向你。他的上嘴唇稍稍朝尖鼻子翘起，当他露出怒容时，上牙也露了出来。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>3</ID>
+      <DefaultText>[EN] "What is it NOW?"
+[ZH] “现在怎么样了？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>8</ID>
+      <DefaultText>[EN] "Farewell."
+[ZH] “再会吧。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>9</ID>
+      <DefaultText>[EN] "Ethelmoer told me you're not supposed to be doing any more experiments."
+[ZH] “艾瑟莫尔告诉我你不应该再做实验了。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>16</ID>
+      <DefaultText>[EN] "Yes, well, ETHELMOER hasn't done much good for anybody since he had his soul moved to an INANIMATE OBJECT, so I fail to see why I should let that sway me.
+
+"If animancers all followed the commands of their leaders, where would we be? We'd all be as backward and willfully ignorant as Readceras. We would know NOTHING about life or death, or even ourselves! We would be lost in the dark with no clue as to why."
+[ZH] “是嘛，自从艾瑟莫尔把他的灵魂转移到无生命的物体上之后，就没有对谁做过什么好事，我不知道干嘛要把他的话当回事。
+
+“如果铸魂师都听从他们领导人的命令，我们会怎样？我们都会像瑞德赛拉斯一样愚昧无知。我们将会对生命和死亡一无所知，甚至是我们自己。我们会迷失在黑暗中甚至不知道为什么。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>38</ID>
+      <DefaultText>[EN] "Are you the animancer who's been buying relics from Imatl?"
+[ZH] “你是在伊玛托那买遗物的铸魂师吗？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>39</ID>
+      <DefaultText>[EN] "Are you trying to discredit me? Go dig elsewhere."
+[ZH] “你想让我丢脸吗？找别人去。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>54</ID>
+      <DefaultText>[EN] "Have you tried your experiments on any other subjects?"
+[ZH] “你有在其他对象上做过实验吗啊？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>55</ID>
+      <DefaultText>[EN] "I... have, yes. No point in lying about it, now that Ethelmoer's involved. I asked for volunteers from our patients and a few brave souls came forward.
+
+"I was very close at one time to a breakthrough. They understood that. They understood their sacrifices would mean something."
+[ZH] “我……有的，是的。既然牵扯到了艾瑟莫尔，我就没必要撒谎了。我在患者中找志愿者，有几个勇敢者自告奋勇。
+
+“我有一次差点就取得了突破。他们明白这一点。他们明白自己的牺牲是有意义的。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>65</ID>
+      <DefaultText>[EN] "You toy with things beyond our comprehension. It's dangerous and foolish."
+[ZH] “你在玩弄我们无法理解的事情。这很危险，也很愚蠢。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>66</ID>
+      <DefaultText>[EN] "It seems to me we're still in the dark."
+[ZH] “在我看来，我们仍一无所知。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>67</ID>
+      <DefaultText>[EN] "Surely there are other paths that don't involve risking lives."
+[ZH] “定然有不用冒生命危险的方法。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>68</ID>
+      <DefaultText>[EN] "You're right about that much. There are certain questions that have to be asked."
+[ZH] “你说的很对。有几个问题必须要问下。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>69</ID>
+      <DefaultText>[EN] "I have no interest in arguing about this."
+[ZH] “我不想争论这个。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>70</ID>
+      <DefaultText>[EN] "Are you from Readceras? Are you Waidwen himself risen to smite me for my heretical belief in learning who I am and why I exist? Please. You are afraid because men have taught you to be afraid, because they were taught to be afraid.
+
+"These things are only beyond our comprehension because of the fears of people like you."
+[ZH] “你从瑞德赛拉斯来吗？因为我的异教的信仰，所以维德温亲自派你来杀我吗？拜托。你很害怕，因为人们已经教会你害怕，因为他们都学会了害怕。
+
+“这些事情无法理解只是因为你这样的人心中的恐惧。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>71</ID>
+      <DefaultText>[EN] "Is that a reason to stop TRYING? Shall we remain in the dark until the end of time and have the last breath of the last person alive be breathed in ignorance?
+
+"The gods want us to know. The clues are all around us. In understanding these truths we honor their creation."
+[ZH] “那就是停止尝试的借口吗？难道我们要一辈子浑浑噩噩，直到最后一个人在无知中度过一生吗？
+
+“众神想要我们多学习和了解。线索就在我们周围。了解这些真相就是对他们造物的尊重。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>72</ID>
+      <DefaultText>[EN] "Indeed. Many lives have been spent in such pursuits. Writing treatises and poems. But tell me this, how does one verify the truth of a poem? If some philosopher stumbled across the meaning of our existence, how would we know it from a false one?
+
+"These are wasted lives. In animancy there is progress. We are measurably closer to complete understanding because of our work. And that will be true until our work is complete."
+[ZH] “确实，不少人为了这样的追求，花了毕生精力编写著作和诗歌。但你说我们该如何验证诗歌的真实性？如果哲学家偶然发现了我们存在的意义，我们如何分辨这意义是真是假？
+
+“他们把生命都浪费了。而铸魂学能取得实质上的进展。因为我们的工作，我们很快就能洞悉所有真相。等我们工作完成，就能实现了。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>73</ID>
+      <DefaultText>[EN] "Precisely. I am down here defying my masters because there is good I can do here and I will not let a bureaucracy stand in the way of that."
+[ZH] “正是。我在这里反抗我的主人，因为我能在这里做有意义的事，我不会因为官僚因素而停滞不前。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>74</ID>
+      <DefaultText>[EN] "Who will solve Waidwen's Legacy? Some church? Some warrior? It will be an animancer, or it will be no one at all."
+[ZH] “谁能解决维德温的遗祸？某个教会？某个战士？除了铸魂师，没人能办到。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>75</ID>
+      <DefaultText>[EN] "Like so many who stand idly by while a nation slowly collapses into the dust. Apathy and ignorance are the true curse that dooms the Dyrwood."
+[ZH] “就像那么多看着一个国家慢慢崩溃而袖手旁观一样的人一样。冷漠和无知才是导致鹿林毁灭的真正诅咒。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>76</ID>
+      <DefaultText>[EN] "I need to know if you've seen any unusual behavior out of your patients."
+[ZH] “我要知道你的患者是否有异常行为。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>77</ID>
+      <DefaultText>[EN] "You're going to get a lot of looks, asking questions like that in a sanitarium for the unbalanced.
+
+"In truth I have spent little time treating them since I have been reduced in my capacities. You might have luck with some of our more functional patients. They tend to congregate in the main area, just past the entrance to the patient wards."
+[ZH] “你在疗养院里问这种问题，会招来别人异样的眼光。
+
+“事实上自从我的能力退化后就没花多少时间治疗他们。找更有行动力的病人问问吧。他们通常聚集在主要地区，一进患者病房入口就是。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>78</ID>
+      <DefaultText>[EN] "You've been experimenting on patients against their wills. Mangling their souls. I have witnessed it with my own eyes."
+[ZH] “你一直强迫病人当你的实验对象。我亲眼目睹过你摧残他们的灵魂。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>79</ID>
+      <DefaultText>[EN] Azo's face drains of what little color it had. "How could you POSSIBLY- ?
+
+"Look, it had to be done. Ethelmoer and the others, they took everything from me. Everything when I was THIS CLOSE! I had to know. Had to know where I failed and why."
+[ZH] 亚佐脸上的血色顿时退得干干净净。“你怎么可能——？
+
+“不……我不得不这么做。艾瑟莫尔和其他人，他们把我所有的一切都夺走了。就在我只差一步的时候！我必须知道，我到底哪里错了、为什么会失败。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>80</ID>
+      <DefaultText>[EN] "Imagine the value if I'd succeeded! I had something that could make all those hollow infants into something like a real person. And with a few more patrons and a few years' research, who knows? 
+
+"No one has come that close with the Legacy. It's why I have to continue. Why I have to risk everything here working in secret. It's why you have to lie to Ethelmoer for me. Tell him you've cleared me of all suspicion!"
+[ZH] “你想想——如果我成功了会有多大的价值！我找到的东西能让那些空壳婴儿变得像个真正的人。只要多几个资助者，再给我几年研究，谁知道会怎样？
+
+“从没有人能像我一样这么接近遗祸的真相。这就是为什么我必须继续。为什么我得冒一切风险，在这里暗中工作。这也是为什么你必须对艾瑟莫尔撒谎。跟他说你已经查清了，没有发现我的问题！”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>81</ID>
+      <DefaultText>[EN] "We'll see."
+[ZH] “我会再考虑。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>82</ID>
+      <DefaultText>[EN] "If it means a chance at stopping the Legacy, then you have my silence."
+[ZH] “如果这有可能终结遗祸，那我会保密。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>83</ID>
+      <DefaultText>[EN] "I'm going to expose you for what you are."
+[ZH] “我要揭发你的真面目。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>84</ID>
+      <DefaultText>[EN] [Attack.] "I'd rather you face judgment."
+[ZH] [攻击]“我更希望你受到审判。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>85</ID>
+      <DefaultText>[EN] "Then I can't let you get in my way either."
+[ZH] “那我也不能让你挡我的路。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>86</ID>
+      <DefaultText>[EN] "I trust that you'll do what's right for Dyrwood. Don't hold everyone accountable for my mistakes."
+[ZH] “我相信你会为了鹿林做出正确的事。别让大家因为我的错误而遭殃。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>87</ID>
+      <DefaultText>[EN] Azo nods anxiously. "Good. Good. Then we have an understanding. I promise you I won't waste this opportunity."
+[ZH] 亚佐急切的点点头。“好，好！那我们有共识了。我向你保证，这个机会我不会浪费的。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>88</ID>
+      <DefaultText>[EN] "I heard you were demoted. How did it happen?"
+[ZH] “我听说你被降级了。怎么回事？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>89</ID>
+      <DefaultText>[EN] Azo's nostrils flare and he bares his upper teeth more broadly.
+
+"That's none of your concern! Did one of the others put you up to this? Audmer? That smug weasel.
+
+"Things went... wrong. Everything. I don't know how. I'll never know." He spits on the floor as if to remove a bitter taste from his mouth.
+[ZH] 亚佐的鼻孔张开，露出了更多的上部分牙齿。
+
+“这不关你事儿！是其他人让你这么做的吗？阿德梅？那个自以为是的小人。
+
+“事情变得不对劲。所有的一切。我不知道怎么回事。永远不会知道。他吐了口痰好像想去除嘴里的苦味一样。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>90</ID>
+      <DefaultText>[EN] Bank Node 90
+[ZH] </DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>91</ID>
+      <DefaultText>[EN] "Wael has touched this one," Hiravias chirps from behind you before adding with a whisper "... though I get the feeling he doesn't know it."
+
+He nods to Azo, touching his eye patch in salute. "If we only studied the easy problems, we'd accomplish little and deserve even less."
+[ZH] “沃艾珥触碰了这个家伙，”席拉维亚斯在你身后嘟囔道，又低声加了一句“……不过我觉得他浑然不知。”
+
+他对着亚佐点点头，摸着他的眼罩致意。“如果我们只研究简单的问题，那我们就取得不了什么伟大成就，应得的奖励更微不足道。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>93</ID>
+      <DefaultText>[EN] Bank Node 93
+[ZH] </DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>94</ID>
+      <DefaultText>[EN] "What if the Hollowborn kept happening? What if generations upon generations dealt with this horror? If it could all be stopped by sacrificing a few Dyrwoodans on the altar of study..." his face contorts into a pained smile, "... then I can't argue with his ethical accounting."
+[ZH] “如果空婴不断出现怎么办？如果世世代代都出现这问题，我们永无宁日怎么办？如果在研究的祭坛上牺牲几个鹿林人就能终结这个威胁……”他的脸部扭曲地出现了痛苦的微笑，“……那么我不计较他的道德责任。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>95</ID>
+      <DefaultText>[EN] "What have you DONE?"
+[ZH] “你做了什么啊？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>131</ID>
+      <DefaultText>[EN] "It'll be some time before things calm down here."
+[ZH] “事情平静下来要花些时间。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>136</ID>
+      <DefaultText>[EN] "I'm looking for an expert on Awakenings."
+[ZH] “我正在寻找了解觉醒的专家。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>137</ID>
+      <DefaultText>[EN] "I don't have time to give you directions. Go bother somebody else."
+[ZH] “我没有时间给你指导。去找别人。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>139</ID>
+      <DefaultText>[EN] [Leave] "I don't have time for this."
+[ZH] [离开]“我没这个时间。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>140</ID>
+      <DefaultText>[EN] "I'd like access to the North Ward."
+[ZH] “我想去北病区。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>141</ID>
+      <DefaultText>[EN] "Out of the question. Those patients are in isolation for a reason."
+[ZH] “这是不可能的。我们不是无缘无故隔离那里的病人的。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>142</ID>
+      <DefaultText>[EN] "I've seen your records. I know what you're doing with them."
+[ZH] “我看过你的记录。我知道你在对他们做什么。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>143</ID>
+      <DefaultText>[EN] "So you can coerce them into your experiments? Freyol told me everything."
+[ZH] “为了让你强迫他们当你的试验品吗？弗瑞尤把一切都告诉我了。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>144</ID>
+      <DefaultText>[EN] "Your forehead seems damp all of a sudden. Perhaps I should discuss your insubordination with the Head Warden."
+[ZH] “你的额头突然出汗了。也许我该告诉院长你不服从命令。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>145</ID>
+      <DefaultText>[EN] "I've been given permission to conduct my investigation down here. You'd best cooperate."
+[ZH] “我得到了调查这里的许可。你最好合作点。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>146</ID>
+      <DefaultText>[EN] "Those are private! You have no right!"
+[ZH] “这是我的隐私！你没有权利！”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>147</ID>
+      <DefaultText>[EN] "She's a patient! That blazing woman knows nothing of the nature of my experiments!"
+[ZH] “她是个患者！那个该死的女人对我实验的本质一无所知！”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>148</ID>
+      <DefaultText>[EN] "You smug cretin! How dare you come down here and meddle? You have no idea the importance of my research!"
+[ZH] “你这个自以为是的白痴！竟敢来这里多管闲事？你不知道我的研究有多重要！”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>149</ID>
+      <DefaultText>[EN] He balls up his fist and digs his teeth into his index finger, a growl simmering beneath his breath and a deep scowl compressing his face.
+[ZH] 他握起拳头咬着他的食指，呼吸声里夹着低沉的怒吼，满脸不悦的神色。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>150</ID>
+      <DefaultText>[EN] "My answer is no. Whatever you are looking for, those patients will not be able to help you. The Head Warden will stand by me on this."
+[ZH] “不行。不论你在找什么，这些患者都帮不了你，院长会在这件事上支援我的。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>151</ID>
+      <DefaultText>[EN] Bank Node 151
+[ZH] </DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>152</ID>
+      <DefaultText>[EN] "I never thought I'd find myself in agreement with a statue, but Ethelmoer's right about this fellow, at least."
+
+He sneers at Azo. "How easily ambition masquerades as prudence. I'll bet he's fooled even himself."
+[ZH] “没想到我会和一座雕像看法一致，但至少艾瑟莫尔关于这家伙的看法是对的。”
+
+他嘲笑着亚佐。“野心勃勃只需稍加修饰，就变成了深谋远虑。他自己大概都信以为真了。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>153</ID>
+      <DefaultText>[EN] "Animancers must push the boundaries of knowledge, but you must be careful, Azo. Even Defiance Bay isn't as safe for research as it once was."
+[ZH] “铸魂师必须开拓知识的边界，但是你必须小心，亚佐。在反抗湾搞研究不像以前那么安全了。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>154</ID>
+      <DefaultText>[EN] "Our leaders guide us - and without them we risk losing our way. If this man would strike off on his own, then let him fend for himself, without the benefit of the sanitarium." 
+[ZH] “我们的领导者指引我们——没有他们我们就有迷失方向的危险。如果这个人想自己单干，那就让他单干，疗养院不会支援他。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>155</ID>
+      <DefaultText>[EN] "You'd trust a mad dog to hunt for you? The man has little respect for his subjects. It speaks ill of his dedication to the science."
+[ZH] “你会带一条疯狗去打猎吗？这个人几乎毫不尊重他的学科。说明他对科学并不十分执着。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>156</ID>
+      <DefaultText>[EN] Sagani frowns, shifting her weight. "This is why I prefer the hunt. Kill or be killed is an easy decision."
+[ZH] 萨佳妮皱了眉，调整了下坐姿。“所以我更喜欢狩猎。杀和被杀是个简单的决定。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>158</ID>
+      <DefaultText>[EN] "It's not [Player Name]'s judgment you should be worried about, but the mob's. They don't care much about good intentions."
+[ZH] “你要担心的不是[Player Name]的判决，而是暴徒的。他们不在乎好意。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>160</ID>
+      <DefaultText>[EN] Aloth shakes his head, scowling. "The same fools responsible for the Cruel Salvation thought they'd solved the problem, too.
+
+"A few years of study and a research lab doesn't give someone the moral authority to tinker with souls."
+[ZH] 亚洛斯摇了摇头，皱起了眉。“搞出残酷的救恩的傻瓜们，还以为他们也解决了问题呢。
+
+“在实验室里搞了几年研究并不意味着研究者在道德上有权摆弄他人的灵魂。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>161</ID>
+      <DefaultText>[EN] "There is little warmth in this man... but much fire. But perhaps it takes individuals such as him... willing to risk all to cure the Dyrwood."
+[ZH] “这个男人心中没有什么温暖……只有满腔怒火。但或许正需要这种不惜一切的人……才能挽救鹿林。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>163</ID>
+      <DefaultText>[EN] "What is the meaning of this?"
+[ZH] “你这是什么回事？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>164</ID>
+      <DefaultText>[EN] "Fine! Speak to them, for all the good it'll do you. I'm sure the discussions will be FASCINATING."
+ 
+He pulls a heavy key from one of his pockets and nearly slams it down on the floor before handing it to you.
+[ZH] “好啊，那你就去说吧！祝你们聊得愉快，一定非常有启发性。”
+
+他从口袋里掏出一把沉重的钥匙，几乎要砸到地上似的递给你。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+  </Entries>
+</StringTableFile>

@@ -1,0 +1,476 @@
+<?xml version="1.0" encoding="utf-8"?>
+<StringTableFile xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <Name>quests\px2_critical_path\px2_cp_abbey_moon</Name>
+  <EntryCount>63</EntryCount>
+  <Entries>
+    <Entry>
+      <ID>0</ID>
+      <DefaultText>[EN] The Rising Tide
+[ZH] 涨潮之时</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>1</ID>
+      <DefaultText>[EN] Travel to the Abbey of the Fallen Moon.
+[ZH] 前往陨月修道院</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>2</ID>
+      <DefaultText>[EN] Infiltrate the Abbey of the Fallen Moon.
+[ZH] 潜入陨月修道院</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>3</ID>
+      <DefaultText>[EN] Find out how to reach the reliquary.
+[ZH] 找出如何进入圣物区</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>4</ID>
+      <DefaultText>[EN] Enter the Halls of Silence
+[ZH] 进入静修堂</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>5</ID>
+      <DefaultText>[EN] Recover Ondra's Witness.
+[ZH] 取得昂德拉的见证</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>6</ID>
+      <DefaultText>[EN] Use Ondra's Witness to enter the reliquary.
+[ZH] 使用昂德拉的见证进入圣物区</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>7</ID>
+      <DefaultText>[EN] Examine the skull.
+[ZH] 检查头骨</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>8</ID>
+      <DefaultText>[EN] Complete the Recitation
+[ZH] 完成吟诵</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>9</ID>
+      <DefaultText>[EN] Complete the Recitation and Recover Ondra's Witness
+[ZH] 完成吟诵并恢复昂德拉的见证</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>10</ID>
+      <DefaultText>[EN] Recover Ondra's Witness.
+[ZH] 取得昂德拉的见证</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>10000</ID>
+      <DefaultText>[EN] The Abbey of the Fallen Moon may hold the key to stopping the army I have seen in my dreams.
+[ZH] 陨月修道院也许掌握着阻止我梦中那支大军的关键。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>10001</ID>
+      <DefaultText>[EN] One of Stalwart's delegates sent to parley with the Iron Flail was an Ondrite dispatched from an abbey to the north to try and dissuade the Readcerans from their course. 
+
+It seemed as though the leader of the abbey, a man named Kaoto, knew how to call off the monstrous army. He mentioned that would be done in "the reliquary."
+
+He also spoke of an expected visitor, a "Tidebringer," who would take his place.
+
+From the Ondrite's soul, I was able to absorb knowledge of the path to the abbey. I must travel there if I am to stop this threat.
+[ZH] 与铁枷团谈判的坚忍村使节之一，是由北方某座修道院派出的月神教信徒。她的任务是劝阻瑞德瑟拉人瑞德赛拉斯人的行动。
+
+看来这座修道院的领袖，一个名叫凯奥图的男子，知道如何让那支怪物大军撤退。他提到这事要在“圣物区”中做。
+
+他还提到会有一位预期中的访客，“潮引使”，会接替他的职责。
+
+透过那名月神教信徒的灵魂，我得知了前往修道院的路线。若要阻止这场灾祸，我必须踏上这段旅程。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>10002</ID>
+      <DefaultText>[EN] The abbey is well guarded by Ondrite monks. They will have to be dealt with, or slipped past.
+[ZH] 修道院被昂德拉的僧侣们严密地守卫着。必须解决他们，或者偷偷绕过他们。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>10003</ID>
+      <DefaultText>[EN] The abbey is vast. I must determine the location of the reliquary I saw in the Ondrite's memory, and see about getting inside to call off this army.
+
+Kaoto, the abbot who spoke to the Ondrite in the vision, appears to know how to enter.
+[ZH] 修道院很大。我必须根据月神教信徒的记忆判断圣物区的位置，并且进入里面以叫停这支大军。
+
+月神教信徒的幻景中与之对话的院长，凯奥图，显然知道如何进去。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>10004</ID>
+      <DefaultText>[EN] I won't be able to enter the reliquary without Ondra's Witness, an aspergillum kept in a device on the lower level of the abbey.
+[ZH] 如果没有昂德拉的见证，我就没法进入圣物区。它是个洒水器，被保存在修道院更低楼层的一个设备中。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>10005</ID>
+      <DefaultText>[EN] There is an aspergillum called "Ondra's Witness" that functions as a key of sorts to a device that controls the flow of water through the lower floor of the abbey.
+
+It is possible to flood the Halls of Silence with this, but it may also be possible to open gates that would allow the Low Tide Ondrites to escape.
+[ZH] 这个洒水器被称为“昂德拉的见证”。对于控制水流通过修道院更低楼层的某种设备，它担当着其钥匙的功能。
+
+使用它，可以淹没静修堂，但也可以打开大门、使得枯潮派信徒们逃脱。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>10006</ID>
+      <DefaultText>[EN] I have Ondra's Witness in my possession. It may be what I need to access the reliquary.
+[ZH] 我已经取得了昂德拉的见证。它可能是我访问圣物区的关键。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>10007</ID>
+      <DefaultText>[EN] The reliquary appears to contain only a single relic - the skull of an immense being. 
+
+Somewhere in this enclosure is the means by which Kaoto meant to call off the Eyeless.
+[ZH] 圣物区里看来只包含着一件遗物——一种巨型生物的头骨。
+
+在这个围起来的区域中的某处，有凯奥图可以用来叫停无眼使徒的手段。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>10008</ID>
+      <DefaultText>[EN] If I want to continue impersonating this "Tidebringer" and gain access to the reliquary without opposition, the first step is to perform a ritual recitation before Kaoto.
+[ZH] 如果我想继续假扮成这个“潮引使”并不受反对地访问圣物区，第一步要做的，就是在凯奥图面前进行吟诵仪式。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>10009</ID>
+      <DefaultText>[EN] The high abbot explained that after completing the Rising - the same ritual that Farentis mentioned - I'll replace him as leader of the abbey and gain access to the reliquary. 
+
+The first step is to perform a ritual recitation before Kaoto. Then I'll be free to return to the Halls of Silence and claim the aspergillum Ondra's Witness for myself.
+[ZH] 大院长解释说，在完成升潮——亦即法伦提斯提到的那个仪式——后，我会接替他成为修道院的领导者，于是能够访问圣物区。
+
+第一步就是在凯奥图面前进行吟诵仪式。然后我就能自由返回静修堂并获得洒水器“昂德拉的见证”。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>10010</ID>
+      <DefaultText>[EN] I've learned how Kaoto performed the Rising. He used a secret sign in the Halls of Silence to reach the aspergillum I need to access the reliquary. While convenient, pretending to be the Tidebringer is no longer necessary.
+[ZH] 我已经知道凯奥图是如何进行升潮的了。他在静修堂内使用了一个秘密符文来取得洒水器，而我需要用它进入圣物区。我不再需要假扮成潮引使了，虽然那样还挺方便的。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>20001</ID>
+      <DefaultText>[EN] High Abbot Kaoto has spoken to his faithful about the arrival of the Tidebringer. With any luck, the real Tidebringer will not show up until after I've gone.
+[ZH] 大院长凯奥图已经对他的信徒们说过，潮引使即将到来。如果一切顺利，在真正的潮引使现身之前，我就会溜走了。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>20002</ID>
+      <DefaultText>[EN] I ran into the mercenary escort of a Giftbearer. He believes there are several ways inside the abbey. He said his mistress spoke with some guards beneath a broken archway, who let her through.
+[ZH] 我遇到了一名巡礼者的雇佣兵护卫。他相信有很多办法可以进入修道院。他说他的女主人在一座破拱门下，跟几个守卫谈话后，就让她通过了。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>20003</ID>
+      <DefaultText>[EN] High Abbot Kaoto has spoken to his faithful about the arrival of the Tidebringer. With any luck, the real Tidebringer will not show up until after I've gone.
+[ZH] 大院长凯奥图已经对他的信徒们说过，潮引使即将到来。如果一切顺利，在真正的潮引使现身之前，我就会溜走了。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>20004</ID>
+      <DefaultText>[EN] I found a book in the abbey library, "The Giftbearer's Pilgrimage" that tells of the burdens of being a Giftbearer. The lessons contained within may prove valuable.
+[ZH] 我在修道院的图书馆里找到了一本书，“巡礼者的朝圣”记录的是成为一名巡礼者的负担。包含在里面的课程可能会有用。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>20005</ID>
+      <DefaultText>[EN] Outside the abbey there is a mural that depicts phases of the tide as they wash over an ocean shore. The mural is a quadriptych, and each section is labeled. There is Anthu: The End, Saman: The Flood, Disaman: The Ebb, and Dianthu: The Beginning.
+[ZH] 在修道院外，有一幅描绘潮汐拍打海岸不同阶段的壁画。这幅壁画由四个部分组成，每一部分都有标注。Anthu：终结，Saman：洪潮，Disaman：退潮，Dianthu：起始。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>20006</ID>
+      <DefaultText>[EN] I glimpsed an important memory of the high abbot. It showed him performing a strange sign before four panels in an underground hallway, then retrieving a rod-like relic from a nearby device and using it to pass through a doorway of water into a walled enclosure somewhere outside the abbey.
+[ZH] 我瞥见到了大院长的一处重要记忆。他在地下走廊的四格壁画上施展了一个奇怪的手势，然后从附近的设备中取出了一个棒子状的遗物，并用它穿过一个水帘门廊，进入了修道院外某个被墙壁围住的地方。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>20007</ID>
+      <DefaultText>[EN] I found an account written by the high abbot about a recurring dream. In the dream, he performed a strange sign before four panels, then retrieved a rod-like relic from a nearby device and used it to pass through a doorway of water somewhere outside the abbey.
+[ZH] 我找到了大院长写的一本账本上面记录的是他经常做的梦。在梦中，他在地下走廊的四格壁画上施展了一个奇怪的手势，然后从附近的设备中取出了一个棒子状的遗物，并用它穿过一个水帘门廊，进入了修道院外某个被墙壁围住的地方。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>20008</ID>
+      <DefaultText>[EN] Farentis wishes for the Low Tide to be set free. He said it requires a particular relic that lies in the Halls of Silence and suggested that the high abbot would know how to reach it.
+[ZH] 法伦提斯希望让枯潮派解脱。他说这需要位于静修堂的特殊遗物，并且提示大院长可能知道如何取得它。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>20009</ID>
+      <DefaultText>[EN] I glimpsed an important memory of the high abbot. It showed him performing a strange sign before four panels in an underground hallway, then retrieving a rod-like relic from a nearby device and using it to pass through a doorway of water into a walled enclosure somewhere outside the abbey.
+[ZH] 我瞥见到了大院长的一处重要记忆。他在地下走廊的四格壁画上施展了一个奇怪的手势，然后从附近的设备中取出了一个棒子状的遗物，并用它穿过一个水帘门廊，进入了修道院外某个被墙壁围住的地方。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>20010</ID>
+      <DefaultText>[EN] I found a book in the abbey library, "The Giftbearer's Pilgrimage" that tells of the burdens of being a Giftbearer. The lessons contained within may prove valuable.
+[ZH] 我在修道院的图书馆里找到了一本书，“巡礼者的朝圣”记录的是成为一名巡礼者的负担。包含在里面的课程可能会有用。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>20011</ID>
+      <DefaultText>[EN] Outside the abbey there is a mural that depicts phases of the tide as they wash over an ocean shore. The mural is a quadriptych, and each section is labeled. There is Anthu: The End, Saman: The Flood, Disaman: The Ebb, and Dianthu: The Beginning.
+[ZH] 在修道院外，有一幅描绘潮汐拍打海岸不同阶段的壁画。这幅壁画由四个部分组成，每一部分都有标注。Anthu：终结，Saman：洪潮，Disaman：退潮，Dianthu：起始。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>20012</ID>
+      <DefaultText>[EN] I found a record of a recurring dream of the high abbot. It showed him performing a strange sign before four panels, then retrieving a rod-like relic from a nearby device and using it to pass through a doorway of water into a walled enclosure somewhere outside the abbey.
+[ZH] 我找到了院长经常做的梦的记录。他在地下走廊的四格壁画上施展了一个奇怪的手势，然后从附近的设备中取出了一个棒子状的遗物，并用它穿过一个水帘门廊，进入了修道院外某个被墙壁围住的地方。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>20013</ID>
+      <DefaultText>[EN] Kaoto has requested that I bring Ondra's Witness to him as part of the fulfillment of the Rising.
+[ZH] 作为圆满完成升潮的一部分，凯奥图要求我将昂德拉的见证带给他。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>20014</ID>
+      <DefaultText>[EN] I set the Low Tide free. The other Ondrites will almost certainly disapprove. I'll have to reach the reliquary and use Ondra's Witness to enter without Kaoto's help.
+[ZH] 我让枯潮派自由了。其他的月神教信徒很显然不同意。我得在没有凯奥图的帮助下使用昂德拉的见证以进入圣物区。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>20015</ID>
+      <DefaultText>[EN] I've learned that the high abbot, Kaoto, has been suffering strange nightmares recently and that his quarters lie on the eastern side of The Halls of Silence.
+[ZH] 我已经了解了院长凯奥图，最近一直在忍受奇怪的噩梦而他的住处就位于静修堂的东边。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>20016</ID>
+      <DefaultText>[EN] I found a record of a recurring dream of the high abbot. It showed him performing a strange sign before four panels, then retrieving a rod-like relic from a nearby device and using it to pass through a doorway of water into a walled enclosure somewhere outside the abbey.
+[ZH] 我找到了院长经常做的梦的记录。他在地下走廊的四格壁画上施展了一个奇怪的手势，然后从附近的设备中取出了一个棒子状的遗物，并用它穿过一个水帘门廊，进入了修道院外某个被墙壁围住的地方。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>20017</ID>
+      <DefaultText>[EN] I overheard an exchange between two Ondrites about the high abbot, who used something called "the Witness" to pass through some kind of doorway they called "the Veil of Tears."
+[ZH] 我听到了两名月神教信徒轮班有关院长的对话，院长会使用叫做“见证”的东西，以通过他们称为“圣泪之幕”的某种门庭。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>20018</ID>
+      <DefaultText>[EN] I found a record of a recurring dream of the high abbot. It showed him performing a strange sign before four panels, then retrieving a rod-like relic from a nearby device and using it to pass through a doorway of water into a walled enclosure somewhere outside the abbey.
+[ZH] 我找到了院长经常做的梦的记录。他在地下走廊的四格壁画上施展了一个奇怪的手势，然后从附近的设备中取出了一个棒子状的遗物，并用它穿过一个水帘门廊，进入了修道院外某个被墙壁围住的地方。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>20019</ID>
+      <DefaultText>[EN] I spoke to a Giftbearer who imparted to me that all things forgotten belong to Ondra, and that all things that belong to Ondra are forgotten.
+[ZH] 我与一名巡礼者交谈过，对方告诉我——所有被遗忘之物皆属于昂德拉，而凡属于昂德拉之物，必将被遗忘。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>20020</ID>
+      <DefaultText>[EN] I spoke to a Giftbearer who imparted to me that all things forgotten belong to Ondra, and that all things that belong to Ondra are forgotten.
+[ZH] 我与一名巡礼者交谈过，对方告诉我——所有被遗忘之物皆属于昂德拉，而凡属于昂德拉之物，必将被遗忘。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>20021</ID>
+      <DefaultText>[EN] I glimpsed an important memory of the high abbot. It showed him performing a strange sign before four panels in an underground hallway, then retrieving a rod-like relic from a nearby device and using it to pass through a doorway of water into a walled enclosure somewhere outside the abbey.
+[ZH] 我瞥见到了大院长的一处重要记忆。他在地下走廊的四格壁画上施展了一个奇怪的手势，然后从附近的设备中取出了一个棒子状的遗物，并用它穿过一个水帘门廊，进入了修道院外某个被墙壁围住的地方。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>20022</ID>
+      <DefaultText>[EN] Farentis wishes for the Low Tide to be set free. He said it requires a particular relic that lies in the Halls of Silence, the same that Kaoto has sent me to recover and use to flood the halls, Ondra's Witness.
+[ZH] 法伦提斯希望让枯潮派获得自由。他说，这需要一件藏在静修堂的特定圣物，那正是凯奥图派我去寻回、并用来淹没大厅的物品——昂德拉的见证。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>20023</ID>
+      <DefaultText>[EN] The monks of the abbey pointed be to the high abbot, Kaoto, who waits for the Tidebringer beyond a room called the Chamber of the Fallen Moon.
+[ZH] 僧侣们指出，院长凯奥图在一间名叫陨月之室的房间到后头，等待着潮引使。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>20024</ID>
+      <DefaultText>[EN] I overheard an exchange between two Ondrites where they revealed that only the high abbot used something called the "Witness" to cross The Veil of Tears, and thus reach The Reliquary.
+[ZH] 我听到两名月神教信徒的交谈，发现只有院长可以使用某个叫做“见证”的东西，穿过圣泪之幕，然后到达圣物区。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>20025</ID>
+      <DefaultText>[EN] I glimpsed into the scattered memories of a long dead Ondrite. He was locked alongside other faithful in the Halls of Silence. Their memories eroded over time, driving them to insanity and, strangely, to react violently to the slightest noise.
+[ZH] 我瞥见到了一名很久之前就死去的月神教信徒的支碎记忆。他和其他的信徒一起被关在了静修堂。他们的记忆随着时间被侵蚀，把他们逼疯了，并且奇怪的是，对最轻微的噪音都会产生激烈的反应。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>20026</ID>
+      <DefaultText>[EN] The high abbot, believing me to be the Tidebringer, intends to show me the reliquary. But he requires that I complete a recitation first.
+[ZH] 院长相信我就是潮引使，打算向我展示圣物区。但是他要求我先完成一项吟诵。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>20027</ID>
+      <DefaultText>[EN] I seem to have freed a group of maddened Ondrites. The other Ondrites will almost certainly disapprove.
+[ZH] 看起来我得解放一群发疯的月神教信徒。而其他的月神教信徒肯定会不同意的。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>20028</ID>
+      <DefaultText>[EN] Kaoto advised me to examine the library as well as a mural outside, and to speak with Giftbearers to gain insight.
+[ZH] 凯奥图建议我检查一下图书馆，以及外面的一幅壁画，并且与巡礼者谈谈，从而找出头绪。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>20029</ID>
+      <DefaultText>[EN] Kaoto advised me to examine the library as well as a mural outside, and to speak with Giftbearers to gain insight.
+[ZH] 凯奥图建议我检查一下图书馆，以及外面的一幅壁画，并且与巡礼者谈谈，从而找出头绪。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>20030</ID>
+      <DefaultText>[EN] I found a book in the abbey library, "The Giftbearer's Pilgrimage" that tells of the burdens of being a Giftbearer. The lessons contained within may prove valuable.
+[ZH] 我在修道院的图书馆里找到了一本书，“巡礼者的朝圣”记录的是成为一名巡礼者的负担。包含在里面的课程可能会有用。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>20031</ID>
+      <DefaultText>[EN] Outside the abbey there is a mural that depicts phases of the tide as they wash over an ocean shore. The mural is a quadriptych, and each section is labeled. There is Anthu: The End, Saman: The Flood, Disaman: The Ebb, and Dianthu: The Beginning.
+[ZH] 在修道院外，有一幅描绘潮汐拍打海岸不同阶段的壁画。这幅壁画由四个部分组成，每一部分都有标注。Anthu：终结，Saman：洪潮，Disaman：退潮，Dianthu：起始。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>20032</ID>
+      <DefaultText>[EN] I spoke to a Giftbearer who imparted to me that all things forgotten belong to Ondra, and that all things that belong to Ondra are forgotten.
+[ZH] 我与一名巡礼者谈了谈，她传授说：一切被遗忘的事物，都属于昂德拉；而一切属于昂德拉的事物，都被遗忘了。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>20033</ID>
+      <DefaultText>[EN] I completed the recitation. Kaoto now expects me to find Ondra's Witness in the Halls of Silence and use the aspergillum to flood the area. Farentis believes I can instead use this device to save him and his Low Tide Ondrites.
+[ZH] 我完成了吟诵。凯奥图现在期望我在静修堂找到昂德拉的见证，然后使用这个洒水器淹没这片区域。法伦提斯相信我可以反过来，使用此设备来解救他和他的枯潮派信徒们。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>20034</ID>
+      <DefaultText>[EN] Kaoto is dead. I will have to enter the reliquary on my own.
+[ZH] 凯奥图死了。我得靠自己进入圣物区。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>20035</ID>
+      <DefaultText>[EN] Kaoto advised me to examine the library as well as a mural outside, and to speak with Giftbearers to gain insight.
+[ZH] 凯奥图建议我检查一下图书馆，以及外面的一幅壁画，并且与巡礼者谈谈，从而找出头绪。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>20036</ID>
+      <DefaultText>[EN] I found a book in the abbey library, "The Giftbearer's Pilgrimage" that tells of the burdens of being a Giftbearer. The lessons contained within may prove valuable.
+[ZH] 我在修道院的图书馆里找到了一本书，“巡礼者的朝圣”记录的是成为一名巡礼者的负担。包含在里面的课程可能会有用。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>20037</ID>
+      <DefaultText>[EN] Outside the abbey there is a mural that depicts phases of the tide as they wash over an ocean shore. The mural is a quadriptych, and each section is labeled. There is Anthu: The End, Saman: The Flood, Disaman: The Ebb, and Dianthu: The Beginning.
+[ZH] 在修道院外，有一幅描绘潮汐拍打海岸不同阶段的壁画。这幅壁画由四个部分组成，每一部分都有标注。Anthu：终结，Saman：洪潮，Disaman：退潮，Dianthu：起始。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>20038</ID>
+      <DefaultText>[EN] I spoke to a Giftbearer who imparted to me that all things forgotten belong to Ondra, and that all things that belong to Ondra are forgotten.
+[ZH] 我与一名巡礼者谈了谈，她传授说：一切被遗忘的事物，都属于昂德拉；而一切属于昂德拉的事物，都被遗忘了。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>20039</ID>
+      <DefaultText>[EN] I've found a strange set of mechanical panels before a chasm in the Halls of Silence. Despite having arranged them in the proper order, it seems that there's something else I need in order to complete the sequence and trigger whatever mechanism it governs.
+[ZH] 我在静修堂的峡谷前找到了一组奇怪的机械面板。尽管它们已经以合适的次序被排列，看起来为了完成这个串行以及打开机械设备，我还需要其它东西。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>20040</ID>
+      <DefaultText>[EN] I've found a strange set of mechanical panels before a chasm in the Halls of Silence. Despite having arranged them in the proper order, it seems that there's something else I need in order to complete the sequence and trigger whatever mechanism it governs.
+[ZH] 我在静修堂的峡谷前找到了一组奇怪的机械面板。尽管它们已经以合适的次序被排列，看起来为了完成这个串行以及打开机械设备，我还需要其它东西。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>30000</ID>
+      <DefaultText>[EN] Atop the Abbey of the Fallen Moon, I found the reliquary and the answers I sought. The Eyeless are the army of my dreams. They will destroy me and thousands of others to protect Ondra's secrets.
+[ZH] 在陨月修道院的顶部，我找到了圣物区以及我寻求的答案。无眼使徒就是我梦中的军队。为了保护昂德拉的秘密，他们会消灭我以及成千上万的其他人。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+  </Entries>
+</StringTableFile>

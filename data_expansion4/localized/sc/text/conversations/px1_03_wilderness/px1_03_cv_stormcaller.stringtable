@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<StringTableFile xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+	<Name>conversations\px1_03_wilderness\px1_03_cv_stormcaller</Name>
+	<NextEntryID>1</NextEntryID>
+	<EntryCount>3</EntryCount>
+	<Entries>
+		<Entry>
+			<ID>1</ID>
+			<DefaultText>当你抓起那把弓时，它随即震动起来，散发出一种既陌生又熟悉的能量。你在背包里翻找，找到了那根你曾从一只受伤冬狼身上拔出的银箭。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>2</ID>
+			<DefaultText>当你将弓与箭一同握在手中时，那支箭忽然“啪”地一声嵌入弓身。你听见一阵哔哔作响的低鸣，一道淡淡的光带在弓的两端之间缓缓成形。
+
+当你拉开弓弦时，感觉到一股十分坚实的张力。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>3</ID>
+			<DefaultText>你拿着箭的时候，它随即震动起来，散发出一种既陌生又熟悉的能量。你在背包里翻找，找到了你在锻钢要塞附近的塔楼中发现的弓。</DefaultText>
+			<FemaleText/>
+		</Entry>
+	</Entries>
+</StringTableFile>

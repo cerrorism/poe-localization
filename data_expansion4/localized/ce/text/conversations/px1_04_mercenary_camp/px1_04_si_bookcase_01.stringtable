@@ -1,0 +1,103 @@
+<?xml version="1.0" encoding="utf-8"?>
+<StringTableFile xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <Name>conversations\px1_04_mercenary_camp\px1_04_si_bookcase_01</Name>
+  <EntryCount>12</EntryCount>
+  <Entries>
+    <Entry>
+      <ID>1</ID>
+      <DefaultText>[EN] The shelves of this bookcase overflow with books, loose pages, and miscellaneous artifacts. Many of the spines you can see are scrawled with indecipherable glyphs, and more are completely blank.
+
+A proper search of this mess would probably take hours.
+[ZH] ​书柜的架子上堆满了书、散落的纸页和各式各样的神器。许多你看到的书脊上都潦草地写着无法辨认的符号，还有更多是完全空白的。
+
+要好好搜索这堆乱七八糟的东西，大概得花上好几个小时。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>2</ID>
+      <DefaultText>[EN] [Search the bookcase.]
+[ZH] [搜索书柜]</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>3</ID>
+      <DefaultText>[EN] [Leave.]
+[ZH] [离开]</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>4</ID>
+      <DefaultText>[EN] Near the back of one shelf you find a tome covered in strange symbols. It doesn't look like much at first, but you eventually recognize the symbols as incantations and the book and a grimoire.
+[ZH] ​你在书架后端发现了一本写有奇怪符号的书典。一开始没什么特别，但你最终注意到符号是魔法符咒，这是本魔典。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>5</ID>
+      <DefaultText>[EN] You leaf through the pages of one especially large book and find several scrolls wedged inside.
+[ZH] ​你翻阅一本特别厚重的书页，发现里面夹着几张卷轴。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>6</ID>
+      <DefaultText>[EN] You find an old book on one of the top shelves. It's covered in dust, so you almost miss it. But as you brush it off and flip through the pages, you recognize it as an early copy of "The Iroccian Calendar."
+[ZH] ​你在书架顶层找到一本古书。由于布满灰尘，你差点没发现。拂去灰尘，翻开书，你认出这本书是“依洛齐奥历”的早期抄本。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>8</ID>
+      <DefaultText>[EN] Hours of searching leave your back aching and your eyes sore.
+
+You don't find anything else of value.
+[ZH] ​数小时的搜索让你眼酸背痛。
+
+你没再发现什么有价值的东西。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>9</ID>
+      <DefaultText>[EN] Bank Node 9
+[ZH] </DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>10</ID>
+      <DefaultText>[EN] One of the books is especially heavy. Pulling it out, you see that it's a book on coinage with an assortment of actual coins pasted to the pages.
+
+You peel the coins away and take them.
+[ZH] ​其中一本特别重。你将其拉出来，发现这是本关于铸造钱币的书，不同分类的真正钱币贴在书页上。
+
+你将钱币从书上剥下来拿走。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>11</ID>
+      <DefaultText>[EN] You found a tome with a gem-encrusted cover. The pages are illegible, but you're able to pop the gems out of their setting.
+[ZH] ​你发现一本书的封面上镶嵌着宝石。书本内容已经难以辨识，但你成功将宝石取了下来。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>12</ID>
+      <DefaultText>[EN] Scattered across one shelf are springs, wires, and other assorted components. You recognize that they're actually pieces of a trap. You assemble it and pack it away.
+[ZH] ​书架上到处放着弹簧，金属线，和其他各种组件。你发现它们实际上是制作陷阱的组件。你将其组合起来拿走。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>13</ID>
+      <DefaultText>[EN] You search through several unlabeled jars of herbs and dried fungi. You discover one filled with carow golan.
+[ZH] ​你搜索数个没有标记的药草和干真菌的罐子。你发现其中一个装满了喀柔浆。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+  </Entries>
+</StringTableFile>

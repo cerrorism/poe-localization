@@ -1,0 +1,217 @@
+<?xml version="1.0" encoding="utf-8"?>
+<StringTableFile xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <Name>quests\px2_05_wildernesses\px2_05_qst_buyers_remorse</Name>
+  <EntryCount>30</EntryCount>
+  <Entries>
+    <Entry>
+      <ID>0</ID>
+      <DefaultText>[EN] Bleak Oath
+[ZH] 荒芜的誓言</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>1</ID>
+      <DefaultText>[EN] Travel to Haddi's house.
+[ZH] 前往哈笛的房子</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>2</ID>
+      <DefaultText>[EN] Search the house.
+[ZH] 搜索房屋</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>3</ID>
+      <DefaultText>[EN] Find Eska.
+[ZH] 找到艾斯卡</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>4</ID>
+      <DefaultText>[EN] Confront the paladins.
+[ZH] 对质圣武士</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>5</ID>
+      <DefaultText>[EN] Check up on Haddi.
+[ZH] 调查哈笛的状况</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>6</ID>
+      <DefaultText>[EN] Return to Kern.
+[ZH] 回去见柯恩</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>10000</ID>
+      <DefaultText>[EN] Angry and more than a little drunk, a Stalwart villager by the name of Kern managed to inadvertently hire a Bleak Walker paladin to resolve a long-standing feud. The matter has now escalated beyond his control.
+[ZH] 在愤怒且醉得不轻时，一个名叫柯恩的坚忍村民无意中雇佣了一名荒芜行者圣武士去解决其长期的宿怨。事态现在已经升级，超出了他的控制。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>10001</ID>
+      <DefaultText>[EN] I met a dwarf named Kern in the Gréf's Rest. He begged me to find and stop Cevestin, a Bleak Walker paladin, before he can harm Haddi and his family. Haddi's house can be found to the east of Stalwart in Whitestone Hollow, close to a trade road. 
+[ZH] 我在总督居遇到了一个名叫柯恩的矮人。他求我找到并阻止那个名叫赛维斯汀的荒芜行者圣武士，在他伤害哈笛以及他的家人之前。哈笛的房子在坚忍村的东部的白石湖，靠近一条商道。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>10002</ID>
+      <DefaultText>[EN] In Whitestone Hollow, I came across the scene of an apparent raid. The inhabitants' neighbors were too afraid to come inside. Perhaps I can make some sense of the remains.
+[ZH] 在白石湖，我遇到了骇人的突袭景象。居民的邻居们都很害怕不敢进去。也许我可以从遗骸上了解一些有用的东西。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>10003</ID>
+      <DefaultText>[EN] By reading Haddi's soul, I learned of the circumstances leading to his death. The trio behind the killing are intent on tracking down Haddi's son, Eska, at the mill in Dyrford and finishing the job.
+[ZH] 通过读取哈笛的灵魂，我知道了导致他死亡的情形。这起凶杀背后的三人组打算追踪哈笛的儿子艾斯卡，他在鹿滩的磨坊还在工作中。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>10004</ID>
+      <DefaultText>[EN] I've reached Dyrford Mill- and found Eska facing off against the Bleak Walkers inside. I doubt the paladins will appreciate the interruption.
+[ZH] 我已经到达鹿滩镇磨坊——在里面发现艾斯卡正在和荒芜行者对峙着。我相信圣武士们不会感激这种打扰的。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>10005</ID>
+      <DefaultText>[EN] According to the neighbors, Haddi was recently visited by a group of heavily armed and dangerous-looking individuals. They're afraid to go inside, and have turned to me for help.
+[ZH] 据邻居说，哈笛最近受到了一群全副武装、看起来很危险的人的拜访。他们很害怕不敢进去，于是向我寻求帮助。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>10006</ID>
+      <DefaultText>[EN] The paladins have been dealt with. Kern will be waiting back at the Gréf's Rest in Stalwart. I'm sure he'll want an update on the situation.
+[ZH] 圣武士们已经被处理掉了。柯恩在坚忍村的总督居正等待着。我确信他会希望得知情况的新消息的。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>20000</ID>
+      <DefaultText>[EN] In Stalwart I spoke to Kern, a local man who confessed to having inadvertently hired a Bleak Walker to resolve a long-standing feud between himself and Haddi. Clearly things have escalated beyond his control. He begged me to resolve the matter.
+[ZH] 在坚忍村我跟柯恩进行了交谈，这个当地人坦白说，自己无意间雇佣了荒芜行者去解决他和哈笛之间由来已久的宿怨。很明显事情已经超出了他的控制范围。他求我化解这个事端。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>20001</ID>
+      <DefaultText>[EN] Haddi and his wife have been killed. The Bleak Walker is nowhere to be seen. There may be hints within the house as to where they've gone.
+[ZH] 哈笛和他的妻子已经被杀了。这里哪儿也看不到荒芜行者。屋子里可能有线索提示他们去了哪。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>20002</ID>
+      <DefaultText>[EN] Eska has been killed.
+[ZH] 艾斯卡被杀死了。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>30000</ID>
+      <DefaultText>[EN] Someone critical to this quest has died.
+[ZH] 这个任务的某个关键人物已经死了。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>30001</ID>
+      <DefaultText>[EN] With the paladins and Eska all dead, this matter has come to a bloody close.
+[ZH] 随着圣武士们和艾斯卡都死了，这起事端以流血收场。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>30002</ID>
+      <DefaultText>[EN] I told Kern the outcome of the battle with the Bleak Walker paladins. He was distraught at what his actions brought upon Haddi's family, and resolved to redeem himself if possible. For now, he thanked me for enacting some degree of justice.
+[ZH] 我告诉柯恩与荒芜行者圣武士战斗的结果。他对自己的行为给哈笛的家族带来的结果感到痛心疾首，并且如果有可能的话他希望可以进行补偿。而目前，他感谢我挽回了一定程度的正义。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>30003</ID>
+      <DefaultText>[EN] I told Kern the outcome of the encounter with the Bleak Walker paladins. He was very grateful to me for saving Eska's life, though he doubts the lad will ever forgive him for what befell his family.
+[ZH] 我告诉了柯恩有关与荒芜行者圣武士遭遇战的结果。他很感激我救了艾斯卡的命，不过他怀疑，关于降临到他家人身上的不幸，这个小伙子是否会原谅他。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>30004</ID>
+      <DefaultText>[EN] I decided that Bleak Walker associates could be useful, and convinced two of their number to turn on their leader. Eska hasn't survived the encounter- but I've come out of it with new allies.
+[ZH] 我断定这些荒芜行者的副手们可能会有用，并说服他们中的两人反叛了他们的首领。艾斯卡没有在遭遇战中幸存下来——但是我从中获得了新的盟友。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>30005</ID>
+      <DefaultText>[EN] Kern was more than a little displeased to hear that I hired on the Bleak Walkers at the expense of Eska's life.
+[ZH] 我以牺牲艾斯卡的生命为代价，雇佣了这些荒芜行者。柯恩在听到后相当不满。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>30006</ID>
+      <DefaultText>[EN] I decided that Bleak Walker associates could be useful, and convinced two of their number to turn on their leader. Kern was pleased to hear that Eska survived the encounter.
+[ZH] 我断定这些荒芜行者的副手们可能会有用，并说服他们中的两人反叛了他们的首领。听到艾斯卡在遭遇战中幸存了下来，柯恩很高兴。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>30007</ID>
+      <DefaultText>[EN] I slew the Bleak Walker paladins, saving Eska in the process. He was pleased to hear that Kern had paid for bringing so much death upon Eska's family- and very grateful for my intervention.
+[ZH] 我杀光了荒芜行者圣武士，在这个过程中还拯救了艾斯卡。他很高兴听到，由于给艾斯卡的家族带来如此多的死难，柯恩已经付出了代价——并且他非常感激我的介入。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>30008</ID>
+      <DefaultText>[EN] I decided that Bleak Walker associates could be useful, and convinced two of their number to turn on their leader - much to Eska's consternation. The lad escaped unharmed, and I now have a paladin in my employ.
+[ZH] 我断定这些荒芜行者的副手们可能会有用，并说服他们中的两人反叛了他们的首领——令艾斯卡感到很惊愕。这个小伙子成功脱险，而现在我的雇员中多了一名圣武士。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>30009</ID>
+      <DefaultText>[EN] Kern was more than a little displeased to hear that I hired on the Bleak Walkers at the expense of Eska's life. He even refused to pay. He came around.
+[ZH] 我以牺牲艾斯卡的生命为代价，雇佣了这些荒芜行者。柯恩在听到后相当不满。他甚至拒绝付钱。但他又回心转意了。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>30010</ID>
+      <DefaultText>[EN] I slew the Bleak Walker paladins, saving Eska in the process. He was grateful for the rescue, though the death of his family weighed heavily on him.
+[ZH] 我杀光了荒芜行者圣武士，在这个过程中还拯救了艾斯卡。他很感激我救了他，不过他家人的死亡沉重地打击了他。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>40001</ID>
+      <DefaultText>[EN] One of the locals in Whitestone Hollow was visited by ominous, armed strangers, and has not been seen since. His neighbors assume the worst.
+[ZH] 在白石湖的一名当地人受到了不详的、全副武装的陌生人的拜访，并且之后就失踪了。他的邻居们猜测发生了最糟糕的情况。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>40002</ID>
+      <DefaultText>[EN] A home in Whitestone Hollow has become the site of a massacre. The perpetrators are long gone.
+[ZH] 白石湖里的一座房子变成了一场大屠杀的地点。凶犯们早就离开了。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+  </Entries>
+</StringTableFile>

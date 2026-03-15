@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<StringTableFile xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <Name>conversations\04_defiance_bay_brackenbury\04_bs_animancer_male_02</Name>
+  <EntryCount>5</EntryCount>
+  <Entries>
+    <Entry>
+      <ID>1</ID>
+      <DefaultText>[EN] "Welcome to the finest animancy center in the Dyrwood."
+[ZH] ​“欢迎来到鹿林最好的铸魂学中心。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>2</ID>
+      <DefaultText>[EN] "Feel free to look around. You might be able to see a demonstration."
+[ZH] ​“请随便转转。你说不定还能看到实验示范。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>3</ID>
+      <DefaultText>[EN] The animancer bobs his head in greeting.
+[ZH] ​铸魂师点头问候你。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>4</ID>
+      <DefaultText>[EN] "One day, more people will see the value in what we do here."
+[ZH] ​“总有一天，更多人会发现我们在这里做研究的价值。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>5</ID>
+      <DefaultText>[EN] "It's a shame that the Dyrwood is ruled by so much fear and superstition."
+[ZH] ​“现在的鹿林人普遍胆小迷信，真遗憾啊。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+  </Entries>
+</StringTableFile>

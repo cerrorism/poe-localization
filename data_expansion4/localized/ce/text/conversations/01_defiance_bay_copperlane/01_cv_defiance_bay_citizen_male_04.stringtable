@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<StringTableFile xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <Name>conversations\01_defiance_bay_copperlane\01_cv_defiance_bay_citizen_male_04</Name>
+  <EntryCount>5</EntryCount>
+  <Entries>
+    <Entry>
+      <ID>6</ID>
+      <DefaultText>[EN] "Fine weather for a stroll." 
+[ZH] ​“天气不错，非常适合闲逛。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>7</ID>
+      <DefaultText>[EN] "Copperlane's the best district in the city. Plenty of entertainment, and safe too!"
+[ZH] ​“铜板巷是这个城市最好的地方。供娱乐的东西应有尽有，而且还安全！”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>8</ID>
+      <DefaultText>[EN] "I have my eye on a stelgaer rug... but I don't think my wife would like it." 
+[ZH] ​“我看上了一张狮尾虎地毯……但是我不觉得我的老婆会喜欢。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>9</ID>
+      <DefaultText>[EN] "Did you hear about the kid who cut his fingers off with a dagger?"
+[ZH] ​“你听说过是谁用匕首砍下那个小孩的手指吗？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>10</ID>
+      <DefaultText>[EN] "The new Crucible Captain seems like a very honorable man. I wish him luck." 
+[ZH] ​“新一任的坩埚队长好像一个非常荣耀的男人。我祝他好运。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+  </Entries>
+</StringTableFile>

@@ -1,0 +1,112 @@
+<?xml version="1.0" encoding="utf-8"?>
+<StringTableFile xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <Name>conversations\00_dyrwood\00_cv_leaden_key_agent_soul</Name>
+  <EntryCount>11</EntryCount>
+  <Entries>
+    <Entry>
+      <ID>1</ID>
+      <DefaultText>[EN] A haze of essence lingers over the body, as faint and insubstantial as a dust plume in a rider's wake. 
+
+Yet as you draw closer, whispered instructions echo in your ears and anticipation warms your blood.
+[ZH] 一缕灵魂的迷雾悬浮在躯体上，如同骑者驰过后空中残留的尘埃般淡薄而虚无。
+
+但当你靠近时，耳边隐约响起低语般的指令，血液也被某种期待温热起来。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>2</ID>
+      <DefaultText>[EN] In a vision, you see the same stone machine you approached moments ago, but from a different height and angle, as if through different eyes. 
+
+You'd heard rumors that some of your brethren were sent here months before. Yet you see no sign that anyone has been here - in fact, the cobblestones are covered in a fine layer of dust. Ash.
+
+You know suddenly what this will cost you. And you are ready.
+[ZH] 在幻景中，你看到了方才接近的那个石造机械，但是从不同的高度和角度，仿佛是通过他人之眼所看到的。
+
+你曾听闻数月前有同袍被派遣至此，却始终未见他们的踪迹。而眼前的石地板布满细尘──也许更像是灰烬。
+
+你霎时明白，自己将付出什么代价。而你已经做好准备。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>3</ID>
+      <DefaultText>[EN] You and your companions take up your positions. You share a final look of affirmation between yourselves. They don't know your name and you don't know theirs, but you know that you're doing the work of the gods together. None of the rest matters.
+[ZH] 你与其他同伴各就各位。彼此交换最后一眼肯定的目光。你们之间互不知名，但你们都明白，自己正在为诸神执行神圣的任务，其余的一切都不重要。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>4</ID>
+      <DefaultText>[EN] Two carved bands of stone in the middle of the machine grind into motion. They rotate in opposite directions, picking up speed until they spin like freshly greased carriage wheels. 
+
+A wind shrieks through the cavern, accelerating with the stone rings. You press your hands to your ears and grit your teeth against the noise. You're about to shut your eyes when you glimpse new movement.
+[ZH] 机器中央两道刻有纹饰的石环开始转动，彼此方向相反，速度渐增，转动得如同刚上油的车轮。
+
+风声在洞穴中尖啸着，随着石环的转速变得愈发刺耳。你双手捂住耳朵，咬紧牙关抵抗那震耳欲聋的噪音。正欲闭上双眼时，你瞥见机器出现新的变化。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>5</ID>
+      <DefaultText>[EN] [Stay.]
+[ZH] [呆着]</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>6</ID>
+      <DefaultText>[EN] [Leave.]
+[ZH] [离开]</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>7</ID>
+      <DefaultText>[EN] Rows of triangular flaps around the machine open like petals. You don't know what's happening in the machine, but you feel a tingling at your extremities. Searing pain spreads through your body, a hot knife separating every tissue and ligament within you.
+
+All the while, it feels as if you're falling toward the machine, your stomach mashed against your spine.
+[ZH] 环绕机体的三角形襟瓣宛如花瓣绽开。你无法理解机器内部正发生什么，但四肢开始刺痛，一股灼热的痛楚迅速蔓延──就像一把炙热的刀将你体内每一寸肌腱与组织切割开来。
+
+同时，你感觉自己正在坠入机器之中，胃部紧缩得仿佛被硬生生压入脊椎骨。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>8</ID>
+      <DefaultText>[EN] What happens next is too fast to process. 
+
+You awaken from the vision to find yourself kneeling and gasping for air. Holding your head, you let the tiles between your knees gradually come into focus.
+
+As you catch your breath, you remember the strange scene you saw outside Cilant Lîs, where several robed figures fell amidst a howling bîaŵac. 
+[ZH] 接下来发生的一切快得让人无法捕捉。
+
+你猛然自幻景中惊醒，跪地喘息，双手抱头，试图让眼前的石板地重新聚焦清晰。
+
+在你努力平复呼吸时，脑海浮现出锡兰尼斯外发生的景象──那场咆哮的别瓦寇之中，数字身披长袍的人接连倒下。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>9</ID>
+      <DefaultText>[EN] Looking at the ash scattered across the cavern floor, it is apparent that the Leaden Key has been doing this - whatever it is - all over the Dyrwood.
+[ZH] 望着四周地面上残留的灰烬，你已无庸置疑：鹿林的一切都是由灰钥社所造成的。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>14</ID>
+      <DefaultText>[EN] Trigger Conv Node 14
+[ZH] </DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>15</ID>
+      <DefaultText>[EN] The orders were clear. The effects of the machine in Clîaban Rilag were wearing off - a child had been born not far from Dyrford recently, its soul intact. The machine would need to be reactivated.
+[ZH] 命令非常明确。卡利班·里格的机器效力正在消退——最近有婴儿在鹿滩附近的不远处诞生，并带着完整的灵魂。机器必须重新启动。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+  </Entries>
+</StringTableFile>

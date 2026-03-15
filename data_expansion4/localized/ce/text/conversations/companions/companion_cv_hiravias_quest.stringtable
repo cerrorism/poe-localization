@@ -1,0 +1,665 @@
+<?xml version="1.0" encoding="utf-8"?>
+<StringTableFile xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <Name>conversations\companions\companion_cv_hiravias_quest</Name>
+  <EntryCount>70</EntryCount>
+  <Entries>
+    <Entry>
+      <ID>1</ID>
+      <DefaultText>[EN] ""
+[ZH] “”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>2</ID>
+      <DefaultText>[EN] Hiravias skims over the Glanfathan script, clears his throat, and reads aloud.
+
+"Is not the water sacrificed unto the plant? And the plant sacrificed unto livestock? And livestock unto man?
+
+"When the lesser soul is sacrificed to strengthen the greater soul, the whole of our family grows stronger."
+[ZH] 席拉维亚斯快速浏览过格兰芬瑟的刻文，清了清喉咙，朗声念出：
+
+“水不就是为植物所献的吗？植物又献给牲畜？而牲畜则为人所献？
+
+“当较低等的灵魂为了强化更高的灵魂而献出自己，我们整个家族便因此而更强大。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>3</ID>
+      <DefaultText>[EN] He look at you with a furrowed brow. "I suppose I get the argument - we all have to kill and eat, constantly for that matter, to live. This sounds like it's talking about the Blood Sands rituals - I wonder how, or even if, this is relevant to me."
+[ZH] 他皱着眉看着你。“我懂他们在说什么啦——活着就得不停杀生吃东西，这是事实。这段听起来像是在讲血沙仪式——但这跟我到底有什么关系。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>5</ID>
+      <DefaultText>[EN] "You wear an eyepatch of Wael - I thought you were supposed to love cryptic information like this."
+[ZH] “你戴着沃艾珥眼罩——不是说你们最爱这种神神秘秘的话吗。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>6</ID>
+      <DefaultText>[EN] Hiravias stares at you with a smile. "A fair point. Wael wanted me to see this so... what about it applies to me?"
+
+His voice sinks and his face turns pale. "Am I the lesser soul? Was being cast out of my tribe the sacrifice that made the greater soul stronger?"
+
+
+[ZH] 席拉维亚斯笑着盯着你看。“这说得倒也公平。既然沃艾珥要我看到这段话……那它想让我明白什么意思？”
+
+他声音沉下来，脸色也跟着发白。“我是那个较低等的灵魂吗？我被部族放逐，是为了让某个更大的灵魂变得更强？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>7</ID>
+      <DefaultText>[EN] "I don't know, just sounds like they're trying to justify their practices of killing people.
+
+"Come on, let's see what the other tablets have to say."
+[ZH] “我不知道，但听起来像是他们在替杀人行径找借口。
+
+“走吧，看看其他石碑写了什么。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>8</ID>
+      <DefaultText>[EN] He bites his lip and falls silent for a moment.
+
+"So the other tablets spoke of the Stelgaer judging - reuniting. And that other one spoke of recombining souls that split over the ages.
+
+"I guess... I'm supposed to use my power to sacrifice others or... BE sacrificed? Not sure I like the sound of either."
+[ZH] 他咬着下唇，沉默了一会。
+
+“其他石碑提到了狮尾虎的审判——还有重聚。另一块讲的是灵魂在历史中分裂又重组。
+
+“我猜……我的能力是要拿来献祭别人，还是……让我自己被献祭？听起来都不怎么妙。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>9</ID>
+      <DefaultText>[EN] "Have you considered that the Autumn Stelgaer may have been sacrificed to you - that Galawain was making you stronger?"
+[ZH] “你有没有考虑过，秋之狮尾虎也许是被献给你的吗──是伽拉温想让你变得更强？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>10</ID>
+      <DefaultText>[EN] His good ear stiffens while his mangled ear twitches and shakes.
+
+"It hadn't occurred to me but... I did win the fight. If Galawain were truly displeased with me, I can't imagine I'd have walked away from that trial alive."
+[ZH] 他那只完好的耳朵猛地竖了起来，而那只破损的耳朵则一阵颤动。
+
+“我倒真没这样想过……但我确实赢了那场战斗。如果伽拉温真的对我不满，我根本不可能活着走出那场试炼吧。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>11</ID>
+      <DefaultText>[EN] "We already read this inscription - let's try another one."
+[ZH] “这块我们已经看过了──换一块吧。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>12</ID>
+      <DefaultText>[EN] "Each generation," Hiravias reads from the Glanfathan text, "the anamfath must stand before the Autumnal beast in judgment."
+
+Hiravias coughs uncomfortably and continues, "The wise endure, passing on their strength. The weak are eaten - their souls ripped to pieces and lost for all time - removing such weakness from the cycle."
+[ZH] “每一代人，”席拉维亚斯念着格兰芬瑟文本，“安纳法沙必须在秋之兽面前接受审判。”
+
+席拉维亚斯不自在地咳嗽，继续说道，“智者得以存续，将力量传承下去；弱者则会被吞噬──他们的灵魂被撕裂、永远失落──将这等软弱从轮回中剔除。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>13</ID>
+      <DefaultText>[EN] "Well... I guess maybe my tribe wasn't entirely wrong about my spirit form being some sort of soul-terror. I suppose I was hoping to hear a different answer on the matter but..."
+
+Hiravias shrugs, his arms slump to his sides.
+[ZH] “嗯……所以我部族说我的灵魂形态是某种‘灵魂杀器’，也许不算完全瞎说。我本来还希望能听到不一样的答案，但……”
+
+席拉维亚斯耸耸肩，手臂垂落。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>14</ID>
+      <DefaultText>[EN] "But it's worth asking - in all your times walking in the Autumn Stelgaer's fur, how many souls have YOU destroyed?"
+[ZH] “不过值得问问——你披着秋之狮尾虎的皮毛行走这些年，有消灭过多少灵魂？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>15</ID>
+      <DefaultText>[EN] "That I'm aware of? None," he says, resolutely as his face turns red.
+
+"I get what you're saying - I merely wear the form of the Autumn Stelgaer - it's not in control of me, nor the sum of who I am."
+[ZH] “以我所知？一个都没有，”他坚定地说，脸也渐渐涨红。
+
+“我懂你的意思——我只是披着秋之狮尾虎的皮毛，它不是在操控我，它也不是我全部的样子。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>16</ID>
+      <DefaultText>[EN] He lets out a long sigh and relaxes.
+
+"For years I've been telling myself my tribe judged me unfairly... guess they weren't completely wrong."
+[ZH] 他长长吐了一口气，终于放松下来。
+
+“这些年我一直告诉自己部族对我太不公平……看来他们也不完全是错的。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>17</ID>
+      <DefaultText>[EN] "Well enough pontification for the moment," he says, patting down a cowlick of hair. "I need to know more - let's look at those other tablets."
+[ZH] “感慨时间到此为止吧，”他说，顺了顺额前翘起的一撮毛发。“我得弄清楚更多事──我们去看看其石碑。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>18</ID>
+      <DefaultText>[EN] "So that other tablet mentioned Burial Isle, and another spoke of souls splitting over time and sacrificing being some counter to this..."
+[ZH] “之前那块提到的是葬仪岛，另一块说的是灵魂随时间分裂、而献祭是某种对抗之法……”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>19</ID>
+      <DefaultText>[EN] "Is it safe to say Wael brought you to where you needed to be?"
+[ZH] “那么，沃艾珥是不是把你带到你该去的地方了？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>20</ID>
+      <DefaultText>[EN] "You could most certainly say that," Hiravias says with a smile.
+
+"So, my tribe was right - the Autumn Stelgaer IS some sort of soul-destroying beast but I merely borrow the creature's form - not its reason for being."
+[ZH] “你可以这么说，”席拉维亚斯笑着说。
+
+“所以我部族是对的——秋之狮尾虎的确是某种会摧毁灵魂的怪物，但我只是借用了它的形体，不是它存在的理由。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>21</ID>
+      <DefaultText>[EN] "I doubt I'll change their minds about anything - and it's not like I want to develop a new group of druidic peers amongst these... artisans of sacrifice."
+[ZH] “我可不觉得能说服他们改观——而且我也不打算在这些……献祭的匠人之中培养什么新的德鲁伊同道。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>22</ID>
+      <DefaultText>[EN] "So what now?"
+[ZH] “那接下来呢？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>23</ID>
+      <DefaultText>[EN] "Adding it up, I want to head to the Burial Isle - the name was mentioned in the tablets and it's implied there might be other Autumn Stelgaers there."
+
+
+[ZH] “照目前拼凑出来的线索，我想去葬仪岛。那些石碑中有提到那个地方，意思好像是那里可能还有其他秋之狮尾虎。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>24</ID>
+      <DefaultText>[EN] "I did not want to hear verification that the Autumn Stelgaer was such a terrifying monster, but I am thankful to Wael for bringing me to these tablets. The truth is valuable, especially when it is painful."
+[ZH] “我本来不想听到这头兽确实是什么骇人的怪物，不过我还是得感谢沃艾珥让我见到这些石碑。真相是有价值的，尤其是当它刺痛人心的时候。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>25</ID>
+      <DefaultText>[EN] "Do you want a rematch with the Autumn Stelgaer?"
+[ZH] “你想再和秋之狮尾虎打一场吗？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>26</ID>
+      <DefaultText>[EN] "Not exactly. I'm older, wiser, and stronger than when we last tussled, but um... I can't really afford to lose any more eyes or ears. I'm fresh out of redundant organs."
+[ZH] “不完全是。我现在比上次交手时年长、聪明、也更强，但嗯……我真的伤不起了，我的眼睛跟耳朵都快用完，身上已经没什么多余的器官可损失了。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>27</ID>
+      <DefaultText>[EN] "If and when we make it to the Burial Isle, I'd like to explore the area. The tablets suggest that many have gone there to be murdered - sorry, judged - by the beast."
+
+He clears his throat and gives you a nervous smile. "Not exactly dying to see it again, but Wael and Galawain both seem insistent on leading toward that event. So when you are ready, let's head to this Burial Isle."
+[ZH] “如果我们真的到了葬仪岛，我想仔细探索一下。那些石碑上暗示过，许多人去那里是为了——呃，不好意思，是为了被审判，而不是被杀。”
+
+他清了清喉咙，露出一抹略显不安的笑容。“我可没急着再见到它一面，但沃艾珥和伽拉温似乎都不约而同地把我往那一步推。所以，当你准备好后，我们就上路吧，前往葬仪岛。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>29</ID>
+      <DefaultText>[EN] "Do you think you have some destiny to consume someone's soul?"
+[ZH] “你认为你注定要吞噬别人的灵魂？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>30</ID>
+      <DefaultText>[EN] "It's a notion that has always troubled me. Maybe eating souls is like fucking - I just meet the right person, instinct will take over, and I'll feel ashamed yet smug the following morning."
+[ZH] “这想法一直困扰着我。也许吞噬灵魂就像做爱——我遇见对的人，接下来交给本能，第二天早上我就感到又羞耻又沾沾自喜。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>31</ID>
+      <DefaultText>[EN] "What now?"
+[ZH] “现在呢？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>32</ID>
+      <DefaultText>[EN] "Are you rethinking your opinion of Galawain's gift to you?"
+[ZH] “你在重新考虑对伽拉温赐予你天赋的看法吗？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>33</ID>
+      <DefaultText>[EN] Hiravias' face squirms and he rocks his head side to side. "Well... yes... and no."
+
+His fists ball up and he releases a long sigh. "Yeah, this puts a lot of things into perspective. If you take a step back from it, Galawain must be having a great laugh over how slow a study I am to learn his lessons."
+[ZH] 席拉维亚斯的脸摇来摇去。“唔……是……也不是。”
+
+他攥紧拳头，发出长长的叹息。“是呀，这要考虑很多东西。如果你后退一步，伽拉温一定会嘲笑我研究进展的缓慢。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>34</ID>
+      <DefaultText>[EN] "I doubt any of this knowledge will change the opinions of my home tribe. And having met some of the other druidic practices out there, I think I'd rather remain a drifter."
+[ZH] “我不觉得这些知识会改变我部落的想法。在见过世上其他德鲁伊的某些做法之后，我宁愿继续做一个流浪者。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>35</ID>
+      <DefaultText>[EN] "A truth is revealed to you and you whine about your distaste for the answer? Wael would be ashamed of you."
+[ZH] “真相摆在你面前，你就开始嫌东嫌西？沃艾珥会为你感到羞耻。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>36</ID>
+      <DefaultText>[EN] Hiravias blinks at you several times. "Two things. First off: don't lecture me on Wael. Second: you're absolutely right."
+
+His hands tug at his tunic. and he straightens his posture. "I should be excited by the act of learning, not faltering on my own expectations - Wael would want that."
+[ZH] 席拉维亚斯眨了几下眼睛，愣了愣。“两件事。第一：别用沃艾珥来教训我。第二：你说得一点也没错。”
+
+他拉了拉自己的上衣，把背挺直。“我该为能学到新东西感到兴奋，而不是因为答案不合我意就唉声叹气——沃艾珥肯定会这么想。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>37</ID>
+      <DefaultText>[EN] "Did it ever occur to you that Galawain was testing you and you passed?"
+[ZH] “你就没想过，也许伽拉温是给你试炼，而你通过了？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>38</ID>
+      <DefaultText>[EN] "That's..." Hiravias' intact ear stands up and a smile crosses his face. "That's a very good point. Why didn't I think of that?"
+
+He runs his hands along the scars near his eye, his posture becomes alive with nervous thought.
+
+"Maybe I've been thinking about this all wrong. I mean... I survived an encounter with the Autumn Stelgaer - plenty of anamfatha can't say the same."
+[ZH] “这……”席拉维亚斯那只完好的耳朵一竖，脸上慢慢浮现出笑容。“你这话真有意思，怎么我自己就没想到？”
+
+他伸手摸了摸眼角的伤疤，神情像是脑袋突然塞满了念头，整个人也跟着活跃了起来。
+
+“也许我整件事都搞错方向了。说到底，我可是从秋之狮尾虎爪下活着走下来——不少安纳法沙可没这本事。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>39</ID>
+      <DefaultText>[EN] "You seem so sad to have the spiritform of such a legendary beast. Don't tell me you never wished for power like that."
+[ZH] “你对自己能变形那么传奇的野兽看起来反而一脸哀伤。别告诉我你从来没渴望过那样的力量。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>40</ID>
+      <DefaultText>[EN] His face becomes a scowl and he aims his one eye at you. "If it meant not being ostracized, I'd have spiritshifted into a mound of weasel droppings!"
+
+His anger subsides and he looks at you for a long moment as he attempts to put his words together.
+
+"You make a... fine point. I did pray to Galawain for assistance in being a better hunter..."
+[ZH] 他脸色一沉，独眼狠狠瞪过来。“要是能不被逐出部族，我就算变成一堆鼬鼠粪都甘愿！”
+
+火气冒完，他又沉默下来，像是在嘴里反复咀嚼自己的话。
+
+“你这话……还真有点道理。我确实曾向伽拉温祈求，想成为更好的猎人……”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>41</ID>
+      <DefaultText>[EN] "As souls split into multitudes," Hiravias says with dramatic gusto as he reads the Glanfathan runes from the tablet, "many lives come from one.
+
+"The Truest of power comes from sacrificing the shard to return its strength to the mother stone."
+[ZH] “如同灵魂分裂为无数碎片，”席拉维亚斯带着一种夸张的戏剧口气大声念出石碑上的格兰芬瑟符文，“众生源于一体。
+
+“至高之力，来自于将碎片献祭，将其力量归还于母石。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>42</ID>
+      <DefaultText>[EN] "Hmmm... The 'many lives from one' sounds familiar - I was taught that sometimes, between death and rebirth, a soul splits perfectly in two - creating two viable souls from one.
+
+"Sounds strange, but it makes sense when you think about how the population has risen in generations. It's kind of a mathematical necessity that some process like this is happening."
+[ZH] “嗯……‘众生源于一体’听起来很熟悉——我以前学到过，灵魂有时在死亡与重生之间会一分为二，变成两个完整独立的新灵魂。
+
+“听起来怪是怪了，但你仔细想也挺有道理——你看这几代人口越来越多，某种灵魂分裂的机制总得存在，才能让这数学凑得上。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>43</ID>
+      <DefaultText>[EN] "Thanks for the animancy lesson - but what do you think this has to do with you?"
+[ZH] “谢谢你的铸魂学课——不过你觉得这跟你有什么关系？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>44</ID>
+      <DefaultText>[EN] "I suppose..." Hiravias pauses and re-reads the tablet, his mouth silently wording the Glanfathan script.
+
+"Well, I guess all of us - most of us - have a soul that has lived many lives and split at one or many points."
+[ZH] “我想……”席拉维亚斯停下来继续读石碑，嘴里默默地念着格兰芬瑟文字。
+
+“唔，我想我们所有人——我们大多数人的灵魂都已经活了很多代，并且分裂成了许多片。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>45</ID>
+      <DefaultText>[EN] "I just can't shake the fear that I'm the 'shard' and my destiny is to be fed to something greater."
+
+Hiravias stares at you, wide-eyed and silent for several moments.
+
+"Guess worrying won't do me any good - let's read those other tablets."
+[ZH] “只是我老是挥不掉我就是那个‘碎片’的感觉，而我的命运就是被拿去喂养什么更伟大的东西。”
+
+席拉维亚斯瞪着你看了好一会儿，眼睛睁得老大，像在等什么答案。
+
+“不过烦恼也没用，还是看看其他石碑吧。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>46</ID>
+      <DefaultText>[EN] Hiravias looks at you pensively.
+
+"So that one tablet talked about the Stelgaer culling the weak anamfath - and the other one suggesting that the beast can make things whole.
+
+"Am I the mother stone or the shard in the allegory? Wael must be enjoying my confusion."
+[ZH] 席拉维亚斯若有所思地看着你。
+
+“有一块石碑讲的是狮尾虎会扑杀弱小的安纳法沙，另一块则说那头野兽能让破碎的东西重归完整。
+
+“我到底是寓言中的母石还是碎片？沃艾珥一定在享受我的困惑。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>47</ID>
+      <DefaultText>[EN] "Maybe the Autumn Stelgaer has a very important role to play in this life cycle of souls."
+[ZH] “也许秋之狮尾虎在整个灵魂循环里有着非常重要的角色。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>48</ID>
+      <DefaultText>[EN] "Sorry sir, I'm not eating your soul, I'm merely serving a vital role in the natural process," Hiravias rolls his eye. "I see what you're getting at it, but it's not making me feel better."
+
+"Fungus that grows on shit has an important role in the natural order - that wouldn't make me thrilled to spiritshift into a shit blossom."
+[ZH] “对不起喔先生，我不是在吞你灵魂，我只是在履行自然界的重要职责，”席拉维亚斯翻了个白眼。“我懂你意思，但你这说法可一点都没让我感觉更好。
+
+“就像大便上的蕈菇在自然界也很重要，可那也不代表我会高高兴兴地变形成一朵屎花。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>49</ID>
+      <DefaultText>[EN] "So why did Wael lead you to this tablet?"
+[ZH] “那么，沃艾珥为什么要带你来看这块石碑？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>50</ID>
+      <DefaultText>[EN] Hiravias scratches at his ear stump as his gaze drags along the floor. "If that druid really wanted me to see this tablet... and if Wael really is guiding my quest for knowledge..."
+
+"There's someone out there who has the same 'soul past' as me? So what? That's probably true of most of us."
+[ZH] 席拉维亚斯抓了抓他的耳朵残迹，目光在地上游走。“如果那个德鲁伊真想让我看到这些……如果沃艾珥真的在引导我去追寻真相……
+
+“世上还有人与我有相同的‘过去的灵魂’？就算有，那对我们大多数人来说也不是什么罕见的事吧。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>51</ID>
+      <DefaultText>[EN] Hiravias clears his throat and reads the Glanfathan script on the tablet: "Upon Burial Isle, the two men meet again for the first time, though it was the last thing they did. The many-colored beast rent them both asunder. They were, in death, merged and made whole again."
+[ZH] 席拉维亚斯清了清喉咙，读起石碑上的格兰芬瑟文字：“于葬仪岛，二人首度重逢，却也是他们最后的行动。多彩之兽将其撕裂于腹中，两者于死后重合，灵魂得以整合为一。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>52</ID>
+      <DefaultText>[EN] He looks at you and chuckles nervously. "Cute story - two guys 'meet' in the belly of a soul-eating creature. Maybe someday I'll eat two of the most insipid Dyrwoodan lumberjacks and they'll spend an eternity discussing beer whilst haunting my colon."
+[ZH] 他看向你，干笑几声。“真是个感人的小故事——两个家伙在一只吞魂怪的肚子里来个‘久别重逢’。说不定哪天我吃下两个脑袋里只有啤酒的鹿林伐木工，他们就会在我肠子里永世纠缠，讨论该喝哪种啤酒。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>53</ID>
+      <DefaultText>[EN] "Perhaps the idea is that the Autumn Stelgaer might not really destroy the souls."
+[ZH] “也许意思是秋之狮尾虎并不是真的会摧毁灵魂。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>54</ID>
+      <DefaultText>[EN] "That could be true," Hiravias mutters, "But I guess I don't know what to make of this. I've never - knowingly, at least - eaten ANYONE'S soul... maybe it's a trick I've yet to learn. Lucky me!"
+[ZH] “也许吧，”席拉维亚斯嘀咕着，“但我实在搞不懂。我从来没有——至少我知道的范围内——吃过谁的灵魂……也许这是我还不会招式？真是幸运呢！”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>55</ID>
+      <DefaultText>[EN] "Still, I have a hard time believing that me spiritshifting and mauling anyone is going to make anybody 'whole again' despite what this tablet says.
+
+"I'd like to look at the other tablets and see what they have to say."
+[ZH] “但老实说，我很难相信我一变形就撕人是什么‘让灵魂重归完整’的过程，哪怕这块石碑这么说。
+
+“我想看看其他石碑是怎么说的。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>56</ID>
+      <DefaultText>[EN] "I mean, if you add what the other tablets were saying... about the Stelgaer judging the anamfatha and reuniting lesser souls and such..."
+
+Hiravias folds his arms and looks at you pensively.
+
+"Okay, the druid was right - I did need to read these tablets... too bad I'm still confused."
+[ZH] “我的意思是，如果把它们加在一起的话……像是那块讲狮尾虎审判安纳法沙的、还有那块讲什么灵魂重聚的……”
+
+席拉维亚斯抱起手臂，用思考中的眼神看着你。
+
+“好吧，那个德鲁伊说得没错，我是真的需要看看这些石碑……只是结果还是满头雾水。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>57</ID>
+      <DefaultText>[EN] "Why so flippant? It sounds like Galawain gave you an incredible power. You were the one to ask for his help - it's not like he came to you."
+[ZH] “你怎么这么轻描淡写？听起来伽拉温赐给你的是一种了不起的力量。你可是自己去求祂的——又不是祂自己跑来找你。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>58</ID>
+      <DefaultText>[EN] "Yes well..." he stares at you for a long moment.
+[ZH] “嗯哼……”他盯着你许久。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>59</ID>
+      <DefaultText>[EN] Hiravias stares at you longer still, his chin resting in his hand.
+[ZH] 席拉维亚斯又继续盯着你，手撑着下巴。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>60</ID>
+      <DefaultText>[EN] "Fine fine - you make a good point. I guess I've been mad about the details when, in fact, I was able to master the spiritshift after petitioning Galawain... just as I asked."
+
+Hiravias runs his fingers along the scars that connect his missing eye to his missing ear. "I wanted be a better hunter... the greatest. There's probably some lesson here about tempering one's desires."
+[ZH] “好啦好啦——你说得对。我一直在气那些细节，却没意识到我其实真的学会了变形，正如我请求伽拉温的那样。”
+
+席拉维亚斯指尖滑过自己从眼到耳的那道伤疤。“我那时候只是想当个好猎人……不，最强的那种。现在看来，这里头恐怕还藏着点关于‘欲望要节制’的教训。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>61</ID>
+      <DefaultText>[EN] "I know now that Galawain sent his emissary to maul me for a good reason - it wasn't strictly malice. And I was sort of hoping to find out that the soul eating talk was just rumors... alas..."
+
+He smiles a nervous grin and shrugs. "Maybe I'll meet the prey Galawain wants me to hunt... or I'll find out I'm the quarry."
+[ZH] “我现在知道了，伽拉温派那野兽来撕我，并不是纯粹想搞死我——那是有原因的。而我原本还希望这些什么吃灵魂的传说只是吓唬人的……结果嘛，呵呵……”
+
+他勉强挤出个笑容，耸了耸肩。“说不定接下来我会碰到伽拉温指定要我猎杀的猎物……也可能我其实就是那只猎物。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>63</ID>
+      <DefaultText>[EN] Hiravias pants and wheezes, his one good eye locked on Scathden's corpse. Blood and sweat drip down his fur, and he rocks back and forth on the balls of his feet, as though expecting the body to stand back up.
+[ZH] 席拉维亚斯大口喘着气，他那只完好的眼睛紧盯着煞斯登的尸体。血和汗水从他的皮毛滴下，他来回踱着步，仿佛期待着尸体会自己站起来。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>64</ID>
+      <DefaultText>[EN] "Amused, I suppose. Wael showed me that Galawain was answering my prayers - he made me the great hunter I wished to be. The mauling wasn't a punishment, just a very, very hard test."
+
+Hiravias looks down at Scathden's body and smirks. "And I think Wael showed me just right now what I will become if I let this facet of my life be all-consuming."
+[ZH] “有点好笑吧？我现在总算明白，沃艾珥是在让我看到——伽拉温确实听见了我的祈求。祂让我成了我梦寐以求的那种猎人。那场撕咬不是什么惩罚，只是……一场非常、非常艰难的考验。”
+
+席拉维亚斯低头看着煞斯登的尸体，笑了起来。“而我想，沃艾珥刚刚也让我清楚地看到——如果我让这个身份主宰了整个人生，我会变成什么样子。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>65</ID>
+      <DefaultText>[EN] Hiravias slowly nods and smiles. "Excellent," he says after a long pause.
+
+He paces several times around Scathden, his gait proud and relaxed. "I endured Galawain's trial, and vanquished my equal. The only thing I regret now are the years I wasted viewing this whole thing as a curse. The ostracism was, no doubt, just another way of Galawain forcing me to be stronger."
+[ZH] 席拉维亚斯缓缓点头，露出笑容。“很好，”他沉默一会儿后说。
+
+他绕着煞斯登的身体踱了几步，步伐稳健从容，带着自信与骄傲。“我挺过了伽拉温的试炼，也击败了与我旗鼓相当的对手。我唯一后悔的——就是这么多年来，我一直把这一切当成诅咒。其实，就连被放逐也只是伽拉温逼我变得更强的一种方式罢了。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>66</ID>
+      <DefaultText>[EN] "How do you feel?"
+[ZH] “你感觉如何？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>67</ID>
+      <DefaultText>[EN] "Are we done here?"
+[ZH] “我们完事了吗？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>68</ID>
+      <DefaultText>[EN] Hiravias nods. "Yes, I've had enough of Galawain's tests and trials. Even if I could best every other man that wears the Autumn Stelgaer mantle, what's the point? My heart isn't in the hunt like it used to be"
+
+He looks at Scathden's mangled body and shakes his head. "Which is almost a shame, since I'm a pretty amazing, and modest, hunter. But to answer your question: yes, I'm done here."
+[ZH] 席拉维亚斯点点头。“是的，我已经受够了伽拉温的考验和试炼。即使我是最好的披有秋之狮尾虎皮毛之人，又有什么意义呢？我的心并不像过去一样在狩猎上了。”
+
+他看着煞斯登残缺不全的身体，摇了摇头。“这几乎是一种耻辱，因为我是一个相当令人惊奇而谦逊的猎人。但你问题的答案是：没错，完事了。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>69</ID>
+      <DefaultText>[EN] "Almost," he says as he kneels before Scathden's body, bows his head, and quietly chants.
+
+You barely make out his solemn words: "We thank thee, Galawain, for guiding our hunt; for today we grow strong off the flesh of the weaker." 
+
+He stands up, straights his tunic and smiles at you with a nod. "I think we're done here."
+[ZH] “差不多，”他说着，随即跪在煞斯登的遗体前，低下头，轻声念诵着什么。
+
+你几乎听不清他那庄严的祷词：“我们感谢祢，伽拉温，指引我们的狩猎；今日我们借由吞食弱者之肉而更加强大。”
+
+他站起身，理了理衣襟，对你点头一笑。“现在好了，我们可以走了。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>70</ID>
+      <DefaultText>[EN] [Examine Scathden's corpse.]
+[ZH] [检查煞斯登的尸体]</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>71</ID>
+      <DefaultText>[EN] As your eyes relax and your vision adjusts to the hum of the invisible, you see a swirling pile of red, orange, and yellow leaves. The cyclone of foliage flies apart, and the leaves drift off into parts unknown.
+
+As Scathden's essence fades from view, you see a handful of autumn leaves circle about Hiravias as his soul glows a bolder shade of orange.
+[ZH] 当你放松视线，让双眼适应那无形中散发出的波动时，你看见一团由红、橙、黄叶组成的旋风在空中盘旋。叶片忽地四散飞离，像是被吹往了四面八方的未知之地。
+
+就在煞斯登的灵魂消散的瞬间，你注意到几片秋叶在席拉维亚斯周围打着旋，随着他灵魂的光芒转为更深更亮的橘色而徐徐落下。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>73</ID>
+      <DefaultText>[EN] As he starts to walk away, he abruptly whirls on his feet muttering: "Before the vultures get to him..."
+
+He walks over to Scathden's corpse and places his hand in the dead man's mouth and tugs with all his might. Tendons and cartilage rip and tear with wet, gristly eruptions of blood until at last, the mandible is torn free.
+
+"Figured I should take a reminder," he says with a blushing smile as he examines his blood-soaked trophy.
+[ZH] 他转身准备离开，却忽然在半途停下，猛地转身，喃喃道：“趁秃鹰还没动手之前……”
+
+他走回煞斯登的尸体旁，把手伸进死者的嘴里，用力一扯。肌腱与软骨发出湿黏又令人作呕的撕裂声，鲜血四溅，直到他终于扯下整个下颌骨。
+
+“想说带个纪念品回去，”他一边端详着那件血淋淋的战利品，一边不好意思地笑了笑，脸上泛着微微红晕。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>74</ID>
+      <DefaultText>[EN] At last his body relaxes and he looks over at you and smiles. "Looks like he tangled with the wrong runt."
+[ZH] 最后他的身体放松，看着你微笑。“看起来他选错了对象。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+  </Entries>
+</StringTableFile>

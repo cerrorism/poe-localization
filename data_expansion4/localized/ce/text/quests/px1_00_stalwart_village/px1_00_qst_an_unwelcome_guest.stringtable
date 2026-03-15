@@ -1,0 +1,194 @@
+<?xml version="1.0" encoding="utf-8"?>
+<StringTableFile xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <Name>quests\px1_00_stalwart_village\px1_00_qst_an_unwelcome_guest</Name>
+  <EntryCount>25</EntryCount>
+  <Entries>
+    <Entry>
+      <ID>0</ID>
+      <DefaultText>[EN] Overstaying His Welcome
+[ZH] 不受欢迎的逾期逗留</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>1</ID>
+      <DefaultText>[EN] Speak to the orlan in the Gréf's Rest.
+[ZH] 和总督居的绒精交谈。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>2</ID>
+      <DefaultText>[EN] Track down the slave hunter.
+[ZH] 追捕奴隶猎人。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>3</ID>
+      <DefaultText>[EN] Trick Ailef into leaving Stalwart.
+[ZH] 诱骗艾利芙离开坚忍村。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>4</ID>
+      <DefaultText>[EN] Return to Ailef.
+[ZH] 回去见艾利芙。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>5</ID>
+      <DefaultText>[EN] Return to Defala in the Russetwood.
+[ZH] 返回褐叶林，去见狄珐拉。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>6</ID>
+      <DefaultText>[EN] Return to Defala in the Russetwood.
+[ZH] 返回褐叶林，去见狄珐拉。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>10000</ID>
+      <DefaultText>[EN] Haeferic, the innkeeper at the Gréf's Rest, thinks there's something suspicious about one of his guests. According to him, the orlan staying in one of the rooms has been behaving strangely, and Haeferic would like someone to get to the bottom of things.
+[ZH] 总督居的老板，海菲理克，认为他的一名客人非常可疑。据他所说，待在房间里一个绒精行为非常奇怪，海菲理克希望有人可以把事情弄清楚。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>10001</ID>
+      <DefaultText>[EN] Haeferic is convinced that his orlan guest is up to no good. The orlan showed up a few days ago and has been hiding out in one of the rooms.
+
+Haeferic would like me to get rid of him, but he doesn't want me to hurt him.
+[ZH] 海菲理克坚信他的绒精客人不是什么好人。绒精几天前出现的，在房间里已经躲藏了好多天。
+
+海菲理克想让我把他赶走，但不能伤害他。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>10002</ID>
+      <DefaultText>[EN] Ailef is hiding from Defala, a slave hunter who followed him from Readceras. He can't leave town until she's been dealt with.
+
+Rumor has it that a party of Readcerans has made camp somewhere west of town.
+[ZH] 艾利芙正在躲避狄珐拉，这个奴隶猎人从瑞德赛拉斯一直跟踪着他。在她被解决之前，他无法离开这个小镇。
+
+传言说一个小队的瑞德赛拉斯人驻扎在小镇的西面。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>10003</ID>
+      <DefaultText>[EN] Defala provided a few details that Ailef neglected to mention - specifically, that he signed himself into indentured servitude and that he killed his master's young son during his escape.
+
+She's asked me to lure him back onto the roads. She promised me a share of his bounty.
+[ZH] 狄珐拉提供了一些艾利芙拒绝提及的细节——他为自己签署了卖身契，并在逃脱的过程中杀害了主人的小儿子。
+
+她要求我把他诱骗到路上来。她答应和我共享悬赏。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>10004</ID>
+      <DefaultText>[EN] The slave hunter is dead. Ailef will be relieved to hear of it.
+[ZH] 奴隶猎人已死。艾利芙听到这个消息一定会松一口气。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>10005</ID>
+      <DefaultText>[EN] I convinced Ailef to leave town. The slave hunters should have little trouble apprehending him. Defala will be waiting with my reward.
+[ZH] 我说服艾利芙离开小镇。奴隶猎人应该不会有什么麻烦就能逮到他。狄珐拉将会带着奖金等着我。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>10006</ID>
+      <DefaultText>[EN] Ailef's dead, but perhaps Defala will be satisfied with that outcome.
+[ZH] 艾利芙已死，或许狄珐拉会对这样的结果满意。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>20000</ID>
+      <DefaultText>[EN] Ailef has been killed. The slave hunter won't be getting paid - and it's likely I won't either.
+[ZH] 艾利芙被杀了。奴隶猎人无法得到赏赐——好像我也拿不到了。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>20001</ID>
+      <DefaultText>[EN] Defala was on edge when I spoke to her again after our deal. If I don't get on with the job, she's going to think that I'm betraying her.
+[ZH] 我们达成交易之后，当我再次和狄珐拉交谈时，她已经非常不耐。如果我不完成任务，她会认为我背叛了她。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>30000</ID>
+      <DefaultText>[EN] Quest Failed
+[ZH] 任务失败</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>30001</ID>
+      <DefaultText>[EN] Quest Failed
+[ZH] 任务失败</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>30002</ID>
+      <DefaultText>[EN] I dealt with the slave hunter for Ailef, and he thanked me for it.
+[ZH] 我为艾利芙解决了奴隶猎人，他很感谢我。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>30003</ID>
+      <DefaultText>[EN] I tricked Ailef into running right into the hands of the slave hunters. Defala stayed behind to give me my payment before heading back to Readceras.
+[ZH] 我诱骗艾利芙落入奴隶猎人之手。狄珐拉在出发去瑞德赛拉斯之前给我奖金。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>30004</ID>
+      <DefaultText>[EN] I got Ailef out of the room and dealt with him and the slave hunter out in the wilds. Haeferic should be pleased that they're gone, at least.
+[ZH] 我带艾利芙离开房间并在荒野上解决了他和奴隶猎人。至少，海菲理克会对他们的消失不见感到开心。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>30005</ID>
+      <DefaultText>[EN] Defala was not happy about my having taken things into my own hands. She attacked.
+[ZH] 狄珐拉并不满意我掌控事情的方式。她攻击了。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>30006</ID>
+      <DefaultText>[EN] Ailef may not deserve to be enslaved, but he is a murderer - I decided to take him prisoner. It'll clear him out of Haeferic's inn, at least.
+[ZH] 艾利芙或许不应该被奴役，但是他是个杀人犯——我决定把他关起来。至少这可以保证他不再出现在海菲理克的旅店。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>30007</ID>
+      <DefaultText>[EN] Defala and Ailef are both dead.
+[ZH] 狄珐拉和艾利芙都死了。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>40001</ID>
+      <DefaultText>[EN] Ailef, a runaway slave, is hiding in the Gréf's Rest in Stalwart. He wants help evading his pursuers.
+[ZH] 艾利芙是一名在逃奴隶，正躲在坚忍村的总督居。他需要帮忙逃脱他的追捕者。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+  </Entries>
+</StringTableFile>

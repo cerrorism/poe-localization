@@ -1,0 +1,1682 @@
+<?xml version="1.0" encoding="utf-8"?>
+<StringTableFile xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <Name>conversations\px1_00_stalwart_village\px1_00_cv_thyrsc</Name>
+  <EntryCount>228</EntryCount>
+  <Entries>
+    <Entry>
+      <ID>1</ID>
+      <DefaultText>[EN] This dwarf is busy staring into the fire, slowly puffing away on his pipe. As you greet him, he's visibly startled and his pipe clatters to the floor. 
+[ZH] 这个矮人盯着火焰，慢慢地吸烟斗。你对他打招呼，他吓了一跳，烟斗掉在了地上。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>2</ID>
+      <DefaultText>[EN] "[Player Name]." Thyrsc greets you with a nod.
+[ZH] “[Player Name]。”希尔斯对你点头示意。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>3</ID>
+      <DefaultText>[EN] "Watch yourself on the mountain. In these lean times, everything looks like prey to something." 
+[ZH] “在山上时小心点。在这个消瘦的时期，在某个东西看来，一切都像是猎物。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>4</ID>
+      <DefaultText>[EN] [Leave.] "Farewell."
+[ZH] [离开]“再会吧。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>5</ID>
+      <DefaultText>[EN] "How did you get injured?"
+[ZH] “你是怎么受伤的？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>6</ID>
+      <DefaultText>[EN] "Wasn't the ogres, I can tell you that. Put a few arrows in one of those and they generally have the good sense to back off."
+[ZH] “不是巨魔干的，我可以告诉你。用弓箭射死其中一个，他们大体上还是有不错的理智的，会选择退走。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>7</ID>
+      <DefaultText>[EN] "Sorry. Didn't hear you come in. My ears aren't what they used to be." He stoops, wincing, to retrieve his pipe. When he rises again he has a hand against his side.
+[ZH] “抱歉。没听到你进来。我的耳朵没有以前好使了。”他弯下腰，捡起自己的烟斗。他用手撑着地才能站起来。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>8</ID>
+      <DefaultText>[EN] "I have some questions."
+[ZH] “我有些问题要问。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>9</ID>
+      <DefaultText>[EN] "Who are you?" 
+[ZH] “你是谁？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>10</ID>
+      <DefaultText>[EN] "I'm Thyrsc. I've lived here long enough that kith have started calling me 'the old hunter,' and that's about all I can say for myself."
+[ZH] “我是希尔斯。我在这里住了很久，人们已经开始叫我‘老猎人’了，那就是我的自我介绍。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>11</ID>
+      <DefaultText>[EN] "You made a good showing against that last group, by the way. I think you've given them reason to think twice about coming back." 
+[ZH] “顺便一提，你教训上一批家伙教训得好。我想你给了他们一个理由，让他们下次再来之前先掂量掂量。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>12</ID>
+      <DefaultText>[EN] "You made a good showing against that last group. Didn't expect you'd be one of the godlike. But then, if anyone was going to turn up here at the ass-end of nowhere to save our hides..." 
+[ZH] “顺便一提，你教训上一批家伙教训得好。没想到你会神嗣之一。但也是啊，还有谁会出现在这个鸟不拉屎的鬼地方来拯救我们……”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>13</ID>
+      <DefaultText>[EN] "Coming to your elders for advice, is it? What can I do for you?" 
+[ZH] “来问老人的意见，是吗？我能为你做什么？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>14</ID>
+      <DefaultText>[EN] "What can you tell me about Stalwart?" 
+[ZH] “关于坚忍村你能告诉我什么？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>15</ID>
+      <DefaultText>[EN] "You must have some interesting hunting stories."
+[ZH] “你一定有很多有意思的打猎故事。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>16</ID>
+      <DefaultText>[EN] "That's all the questions I had."
+[ZH] “我的问题就这么多。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>17</ID>
+      <DefaultText>[EN] Thyrsc only inclines his head in acknowledgment, tapping out his pipe. 
+[ZH] 希尔斯点头承认，敲了敲自己的烟斗。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>18</ID>
+      <DefaultText>[EN] "Why is the hunting so poor?" 
+[ZH] “为什么打猎收成这么差？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>19</ID>
+      <DefaultText>[EN] "Has the Legacy struck Stalwart as well?" 
+[ZH] “遗祸也影响到坚忍村了吗？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>20</ID>
+      <DefaultText>[EN] "I can tell you it won't be here much longer, if things go on as they are. With the mines closed, we've lost what put us on the map in the first place." 
+[ZH] “我能告诉你，如果事情继续发展下去，这不会持续太久。由于矿井关了，我们已经失去了我们在地图上存在的那个最初的理由。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>21</ID>
+      <DefaultText>[EN] "Not everyone's been so unlucky, of course. You'll see a few pampered sprats around."
+[ZH] “当然，并不是所有人都这么不幸。你在附近能看到几个娇生惯养的小子。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>22</ID>
+      <DefaultText>[EN] "Been a colder season than usual, and the elk herds aren't faring well. We're stuck fighting with the ogre clans and the wolves over what's left."
+[ZH] “这个季节比平常更冷，麋鹿很少。我们想要得到猎物，就得同巨魔和狼群竞争。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>23</ID>
+      <DefaultText>[EN] "Just the one, really. And you've given that tale as grand an ending as it was ever going to get. The rest is just an old man's memories."
+[ZH] “其实就是这样。而你给这个故事带来了一个结尾。剩下的就只是老人的记忆了。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>24</ID>
+      <DefaultText>[EN] "Got the better of me, this last time. Distracted me long enough for one of its kin to turn up- nearly bit me clean in half." He winces. "I'm a few weeks out from trying again."
+[ZH] “在上一次，它占了上风。让我分神了足够时间，它的一只族狼突然出现——差点把我咬成两截。”他缩了缩身子。“我在这好几周才是都不敢重新尝试了。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>25</ID>
+      <DefaultText>[EN] "Welcome. Have a seat by the fire, if the cold's gotten into your bones." 
+[ZH] “欢迎。如果觉得冷，就做到火旁边吧。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>26</ID>
+      <DefaultText>[EN] "Do you know a man by the name of Harmke?"
+[ZH] “你认识一个叫哈姆克的人吗？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>27</ID>
+      <DefaultText>[EN] Thyrsc nods. "Sure, I know Harmke. He'll be out with his men at the logging stand. Just north of the road, if you head out west." 
+[ZH] 希尔斯点点头。“当然，我认识哈姆克。他和他的人正打算去伐木站。如果你出门往西走，他们就在路的北方。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>28</ID>
+      <DefaultText>[EN] "With Suldrun gone, gods mend him, perhaps the village will stand a better chance. But what a price to pay."
+[ZH] “没了萨德朗，也许村庄能有更好的机会。但这个代价确实很沉重。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>29</ID>
+      <DefaultText>[EN] "Not to mention the occasional beast. We've lost a lot of young hunters."
+[ZH] “更不要说时而出现的那头野兽了。我们失去了很多年轻的猎人。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>31</ID>
+      <DefaultText>[EN] "You said this thing is a wolf?" 
+[ZH] “你说这个家伙是一匹狼？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>32</ID>
+      <DefaultText>[EN] "Where is this beast?"
+[ZH] “这个野兽在哪？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>33</ID>
+      <DefaultText>[EN] "I see..."
+[ZH] “我明白了……”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>34</ID>
+      <DefaultText>[EN] "I'll keep an eye out for it."
+[ZH] “我会注意它的。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>35</ID>
+      <DefaultText>[EN] "It needs doing. But I warn you, this beast is not to be trifled with. It must make its lair somewhere to the west. If you mean to go there, keep your wits about you."
+[ZH] “这事儿需要有人做。但我警告你，这个野兽容不得你轻敌。它的巢穴肯定在西边某个地方。如果你想要到那里去，一定要注意安全。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>37</ID>
+      <DefaultText>[EN] "I don't appreciate being lied to." 
+[ZH] “我不喜欢被人骗。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>40</ID>
+      <DefaultText>[EN] "And I regret that it was necessary. No - that I believed it necessary. I thought you might balk at the task if you knew what Suldrun had once been."
+[ZH] “我很遗憾，那是必须的。不——我认为那是必须的。我以为如果你知道萨德朗以前的身份，也许你会对这个任务有犹豫。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>42</ID>
+      <DefaultText>[EN] "I'm sorry I couldn't get through to him."
+[ZH] “抱歉我没能通过他。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>48</ID>
+      <DefaultText>[EN] "Long hours checking snares and waiting out elk, mostly. Used to hunt some of the big ones - bear, stelgaer. But up here it comes down to necessity." 
+[ZH] “大多数时候就是检查陷阱和等着捕捉麋鹿。以前经常狩猎一些大家伙——熊、狮尾虎。但现在它们的数量已经不多了。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>49</ID>
+      <DefaultText>[EN] "Difficult as it must have been, you did what you had to. The people of Stalwart are that much safer for it."
+[ZH] “尽管很艰难，但你做了应该做的。坚忍村的人们更加安全了。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>52</ID>
+      <DefaultText>[EN] "Can you tell me about your previous encounters?" 
+[ZH] “你能告诉我你以前的经验吗？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>53</ID>
+      <DefaultText>[EN] "Are you hurt?" 
+[ZH] “你受伤了？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>54</ID>
+      <DefaultText>[EN] "It has. We had some hope, in the early days, that we'd be spared, isolated as we are. That hope died in a hurry."
+[ZH] “确实。我们曾经希望我们会躲过去，由于我们与世隔绝。但那个希望很快破灭了。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>55</ID>
+      <DefaultText>[EN] "No ordinary wolf. A monster. This creature is big. And I see the signs it leaves behind... the mess it made of the last couple of hunters, and the elk."
+[ZH] “不是普通的狼。一个怪物。这个生物非常巨大。我看到它留下的印记……几个猎人的尸体，还有麋鹿的。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>56</ID>
+      <DefaultText>[EN] "It roams the Russetwood, out to the west. Seems to have decided the lake is a good place to find prey."
+[ZH] “它在褐叶林游荡，村外的西边。看起来认为湖水可以很好地藏匿猎物。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>57</ID>
+      <DefaultText>[EN] "Nothing to tell. Near-misses, all of them. One time he clambered right up the cliffs to avoid my snares. Another time he chased a bear into my camp." 
+[ZH] “没什么可说的。几乎都是死里逃生罢了。有一次，他爬上悬崖来躲过我的陷阱。另一次他把一头熊赶进了我的营地。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>58</ID>
+      <DefaultText>[EN] "We're losing people every month. Too many mouths to feed, and not enough to support them. Even the game's dwindling."
+[ZH] “我们每个月都会失去一些人。我们需要养活很多人，但人手不够。甚至打猎都在缩减。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>59</ID>
+      <DefaultText>[EN] "If I'm honest? I think I've caught myself a bout of optimism. I can see us surviving another winter, if Taena really can whip these lads into shape." 
+[ZH] “如果我坦诚的话？我觉得我是个乐观的人。如果泰娜真的能让这些家伙派上用场，我们就能从下一个寒冬中生存下来。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>60</ID>
+      <DefaultText>[EN] "Guess you've been something of an inspiration to us. That's no small feat." 
+[ZH] “你给我们带来了一些启发。这不是小事。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>61</ID>
+      <DefaultText>[EN] "Guess you've scared them into fighting form. No small feat, that." 
+[ZH] “看来你把他们吓得想要战斗了。那不是小事。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>63</ID>
+      <DefaultText>[EN] "I would have given my life to see it done. But if the ogres returned and I was killed, Suldrun would remain out there. When you arrived, I came to hope that you might succeed where I failed."
+[ZH] “我愿意为它献出生命。但如果巨魔回来，而我被杀掉了，萨德朗应该待在外面。当你到来时，我希望你能完成我未能完成的事情。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>66</ID>
+      <DefaultText>[EN] "I think I ran into your 'wolf'. He's a spiritshifter. Something's wrong with him." 
+[ZH] “我认为我碰到了你的‘狼’。他是一个。他有一些毛病。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>67</ID>
+      <DefaultText>[EN] "Don't know about any giant wolves, but I did kill a spiritshifter out there."
+[ZH] “我没听说过巨狼，不过我杀掉了一个变身者。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>68</ID>
+      <DefaultText>[EN] "But... I've been hunting this wolf for near a year now. A maneater. Cunning, nasty thing. Every time I get close, it slips away."
+[ZH] “但是……我已经追猎这条狼几乎一年时间了。一个吃人者。狡猾的家伙。每次我一接近，它就溜掉了。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>69</ID>
+      <DefaultText>[EN] "It's picked off some scattered ogres, from time to time. But mostly it's been going after hunters, travelers."
+[ZH] “它时不时地会挑一些落单的巨魔下手。不过大多数时候它都是冲着猎人和旅行者去的。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>70</ID>
+      <DefaultText>[EN] "It doesn't always finish its meals. Damn thing might be sick. Might have a bullet in its jaw, something."
+[ZH] “它有些时候不会吃完自己的事物。这真的很恶心。应该给它的下巴上来一发箭什么的。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>71</ID>
+      <DefaultText>[EN] "He charged headlong into the tree to get at me. Nearly knocked me off my perch - and when I righted myself, he was gone."
+[ZH] “他冲进树林里想要抓到我。差点把我击晕——等我回过神来，他已经走了。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>72</ID>
+      <DefaultText>[EN] "No animal is going to best me. I'll bring it down."
+[ZH] “没有动物能够比我更优秀。我会搞定它的。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>73</ID>
+      <DefaultText>[EN] "Which means keeping Stalwart fed, or else keeping it safe." Thyrsc grunts. "Thing is, the last hunt didn't go so well. As you can see."
+[ZH] “这意味着给坚忍村带来足够多的食物，或者保护它的安全。”希尔斯嘟囔着说。“问题是，上次打猎结果很不好。正如你所知的那样。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>74</ID>
+      <DefaultText>[EN] "I'm a hunter myself. I can track this wolf for you."
+[ZH] “我自己就是一个猎人。我可以为你追踪这只狼。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>75</ID>
+      <DefaultText>[EN] [Read his soul.]
+[ZH] [读取他的灵魂]</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>76</ID>
+      <DefaultText>[EN] Thyrsc's soul is a vibrant, stolid thing, and as you reach out for it with your senses, you see your breath begin to fog in the air... 
+[ZH] 希尔斯的灵魂充满活力但又很呆板，当你用自己的意识来搜索它的灵魂时，你只感觉到如同处在大雾中一样……</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>77</ID>
+      <DefaultText>[EN] [Read his soul.]
+[ZH] [读取他的灵魂]</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>78</ID>
+      <DefaultText>[EN] Thyrsc's soul is a vibrant, stolid thing, and as you reach out for it with your senses, you see your breath begin to fog in the air... 
+[ZH] 希尔斯的灵魂充满活力但又很呆板，当你用自己的意识来搜索它的灵魂时，你只感觉到如同处在大雾中一样……</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>79</ID>
+      <DefaultText>[EN] You find yourself far above the ground, wedged into the juncture of two branches. 
+
+The moonlight is bright upon the snow, and in the distance your quarry steps out onto the ice as if onto an illuminated stage. 
+[ZH] 你发现自己被卡在了两个树枝之间，远离地面。
+
+雪上的月光非常明亮，在远处，你的猎物踏着步子来到冰面之上，就像来到被照亮的舞台。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>80</ID>
+      <DefaultText>[EN] You still your breath, and draw back your arrow.
+
+Warmth bleeds back into your limbs, frost and snow giving way to the smoky interior of Thyrsc's home.
+[ZH] 你稳定住自己的呼吸，然后拿出了弓箭。
+
+温暖随血液流进你的四肢，霜雪退去，你再次看到了希尔斯的房子。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>81</ID>
+      <DefaultText>[EN] You find yourself far above the ground, wedged into the juncture of two branches. The moonlight is bright upon the snow, and in the distance your quarry steps out onto the ice as if onto an illuminated stage. 
+[ZH] 你发现自己被卡在了两个树枝之间，远离地面。雪上的月光非常明亮，在远处，你的猎物踏着步子来到冰面之上，就像来到被照亮的舞台。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>82</ID>
+      <DefaultText>[EN] You still your breath, and draw back your arrow.
+
+Warmth bleeds back into your limbs, frost and snow giving way to the smoky interior of Thyrsc' home.
+[ZH] 你稳定住自己的呼吸，然后拿出了弓箭。
+
+温暖随血液流进你的四肢，霜雪退去，你再次看到了希尔斯的房子。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>83</ID>
+      <DefaultText>[EN] "You got the look of someone with his teeth around a secret." Her cold fingers are locked around your arm. Her black eyes search you.
+[ZH] “你看上去在努力保守着什么秘密。”她冰冷的手指搭在你的肩膀上。她黑色的眼睛打量着你。</DefaultText>
+      <FemaleText>[EN] "You got the look of someone with her teeth around a secret." Her cold fingers are locked around your arm. Her black eyes search you.
+[ZH] “你看上去在努力保守着什么秘密。”她冰冷的手指搭在你的肩膀上。她黑色的眼睛打量着你。</FemaleText>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>84</ID>
+      <DefaultText>[EN] "The beast has already claimed many lives. The first victim was my son, Suldrun." Thyrsc looks down at his pipe for a moment, features hardening. 
+[ZH] “那个野兽已经夺走了很多生命。第一个受害者是我的儿子，萨德朗。”希尔斯低下头看着自己的烟斗，表情僵硬。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>88</ID>
+      <DefaultText>[EN] "I found this 'wolf' of yours..." 
+[ZH] “我找到了你的‘狼’……”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>89</ID>
+      <DefaultText>[EN] Thyrsc grunts. "I've been lucky. I've hides and horns enough to keep the traders happy. But now the ogres are picking the rest of us off."
+[ZH] 希尔斯嘟囔着说。“我很幸运。我有皮毛和角，足以让商人开心。但现在巨魔正在威胁我们其他人。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>90</ID>
+      <DefaultText>[EN] "What can you tell me about the ogres?" 
+[ZH] “关于巨魔，你能告诉我什么？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>91</ID>
+      <DefaultText>[EN] "The moment we started looking into Durgan's Battery it was like we'd kicked a hornet's nest."
+[ZH] “我们打算打开锻钢要塞，就像捅了马蜂窝。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>92</ID>
+      <DefaultText>[EN] Thyrsc's shoulders stiffen - and then he sags, as if suddenly weary. "I see. Is it done? Is he dead?" 
+[ZH] 希尔斯的肩膀很僵硬——然后又放松了下来，就像突然感到疲惫了一样。“我明白了。完成了吗？它死了？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>93</ID>
+      <DefaultText>[EN] "The beast is dead."
+[ZH] “那个野兽已经死了。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>94</ID>
+      <DefaultText>[EN] "You didn't tell me I'd have to kill a druid." 
+[ZH] “你没告诉我我必须得杀一个德鲁伊。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>95</ID>
+      <DefaultText>[EN] "You know him, don't you? I had a vision of his transformation."
+[ZH] “你认识他，不是吗？我看到了他的变化。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>96</ID>
+      <DefaultText>[EN] "Suldrun is gone. He's no longer trapped in his spiritshift form." 
+[ZH] “萨德朗已经不在了。他已经不再被困在变身的形体中了。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>97</ID>
+      <DefaultText>[EN] "When I learned of my son's ability, I encouraged him. He could take his wolf shape to aid us in the hunt."
+[ZH] “当我认识到我儿子的能力，我鼓励了他。他可以变成野狼形态来帮我们打猎。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>98</ID>
+      <DefaultText>[EN] "I know all too well it is a terrible task I ask of you. But it must be done."
+[ZH] “我知道我让你做的是一个糟糕的任务。但我必须找人来做这件事。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>99</ID>
+      <DefaultText>[EN] "I am glad to see you well, [Player Name], after all that has happened. Is there something you need?" 
+[ZH] “我很高兴你没事，[Player Name]，在发生了这么多之后。你需要什么吗？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>100</ID>
+      <DefaultText>[EN] Thyrsc's soul is a vibrant, stolid thing, and as you reach out for it with your senses, you see your breath begin to fog in the air... 
+[ZH] 希尔斯的灵魂充满活力但又很呆板，当你用自己的意识来搜索它的灵魂时，你只感觉到如同处在大雾中一样……</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>101</ID>
+      <DefaultText>[EN] [Read his soul.]
+[ZH] [读取他的灵魂]</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>102</ID>
+      <DefaultText>[EN] "Then it is done at last." Thyrsc gives you a weary nod, and turns toward the fire. 
+[ZH] “这一切终于结束了。”希尔斯非常劳累地点点头，然后转身对着火焰。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>103</ID>
+      <DefaultText>[EN] "I did not, and I am sorry for it. I feared you might balk at the task if you knew what Suldrun had once been." 
+[ZH] “我没有，非常抱歉。我以为如果你知道萨德朗以前的身份，也许你会对这个任务有犹豫。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>104</ID>
+      <DefaultText>[EN] "The totem? All this, over that piece of wood? To think I'd given up hope, when I might have helped him sooner! All that death..." 
+[ZH] “那个图腾？这一切都是为了那片木头？想到我已经放弃了希望，我应该早点帮他！那些死亡……”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>105</ID>
+      <DefaultText>[EN] "What? How can that be? You saw him changed? But I thought him mad. An animal..." 
+[ZH] “什么？怎么会这样？你看到他改变了？但我以为他疯了。一个动物……”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>106</ID>
+      <DefaultText>[EN] "I'm a Watcher. That played a part in finding the cure."
+[ZH] “我是个观察者。这对于找到治愈方法很重要。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>107</ID>
+      <DefaultText>[EN] "He took a totem from the shrine of Galawain, and was cursed for it." 
+[ZH] “他从伽拉温圣坛那里拿走了一个图腾，并因此受到了诅咒。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>108</ID>
+      <DefaultText>[EN] [Lie] "He could have changed back any time." 
+[ZH] [说谎]“他现在随时可能变回来。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>109</ID>
+      <DefaultText>[EN] "Then your arrival truly was a blessing. To think I'd given up hope, when I might have helped him sooner..." 
+[ZH] “那么你的到来真的是一件幸事。想到我已经放弃了希望，我应该早点帮他！”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>110</ID>
+      <DefaultText>[EN] "Then I was fooling myself, to think it was an affliction upon him. I should have known better than to hope that beast was not my son all along."
+[ZH] “我认为他是个灾难，这种想法真是愚蠢。我应该更了解他，而不是一直希望自己没有这样的儿子。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>111</ID>
+      <DefaultText>[EN] "...will take some time, but-" Thyrsc looks up as you approach. "[Player Name]!"
+
+"Suldrun explained some part of what you did to save him, but I still cannot quite believe it. To think, all this time..."
+[ZH] “……需要点时间，但——”随着你靠近，希尔斯抬起了头。“[Player Name]！
+
+“关于你拯救他所做的事情，萨德朗解释了一部分，但我依然很难相信这些。一想到都经过这么久了……”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>112</ID>
+      <DefaultText>[EN] "This is him, Father. The man who helped me." 
+[ZH] “就是他，父亲。那个帮助了我的人。”</DefaultText>
+      <FemaleText>[EN] "This is her, Father. The woman who helped me." 
+[ZH] “就是她，父亲。那个帮助了我的人。”</FemaleText>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>113</ID>
+      <DefaultText>[EN] "The gods give and take as they please." He looks at Suldrun. 
+[ZH] “神的取舍总是难以捉摸。”他看着萨德朗。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>114</ID>
+      <DefaultText>[EN] "P- Perhaps I can help, Father." 
+[ZH] “也……也许我能帮忙，父亲。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>115</ID>
+      <DefaultText>[EN] "Maybe so." Thyrsc takes a puff from his pipe. 
+[ZH] “也许如此。”希尔斯抽了一口烟。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>116</ID>
+      <DefaultText>[EN] "You couldn't have known, Father. Everything that happened, it was my doing. I tried to free myself, but I-" 
+[ZH] “你无法知道的，父亲。所有发生的事情，都是我造成的。我尝试过回复自我。但——”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>117</ID>
+      <DefaultText>[EN] "There's no reward I can offer that will match that. But I hope you will accept this." 
+[ZH] “我无法给你足够的奖励。但我希望你能接受这个。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>118</ID>
+      <DefaultText>[EN] "The spiritshifter- Did you know him?"
+[ZH] “变形者——你认识他？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>119</ID>
+      <DefaultText>[EN] Thyrsc's face spasms with grief. "He was my son. Once."
+[ZH] 希尔斯的脸抽搐着，带着悲伤。“他是我的儿子，曾经是。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>120</ID>
+      <DefaultText>[EN] "Welcome. What can we do for you?"
+[ZH] “欢迎。我们能为你做什么？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>121</ID>
+      <DefaultText>[EN] "Suldrun explained some part of what you did to save him, but I still cannot quite believe it. To think, all this time..."
+[ZH] “萨德朗解释了你拯救他所做的事情，但我依然很难相信这些。想到这段时间……”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>122</ID>
+      <DefaultText>[EN] "Once, perhaps. Now I have only the one tale. We both know how it ended. I would sooner not recount it." 
+[ZH] “曾经，也许。现在我只有一个故事。我们都知道它的结局是什么样的。我早就不愿再提了。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>123</ID>
+      <DefaultText>[EN] "He was killing villagers. There wasn't any other way."  
+[ZH] “他杀掉了很多村民。没有别的办法。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>124</ID>
+      <DefaultText>[EN] "Yes, he's dead."
+[ZH] “是的，他死了。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>125</ID>
+      <DefaultText>[EN] "You have to understand - to think my son capable of what he did... That was not Suldrun. The beast devoured my boy.  And so, you did the right thing." 
+[ZH] “你必须理解——想到我儿子的所作所为……那不是萨德朗。野兽吞噬了我的儿子。而你，做了正确的事情。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>126</ID>
+      <DefaultText>[EN] "So long as you're convinced."
+[ZH] “只要你相信就行。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>127</ID>
+      <DefaultText>[EN] "Then... it is done. After all that, it's finished before I thought to ask if of you." 
+[ZH] “这一切……终于结束了。我甚至还没来得及向你询问。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>128</ID>
+      <DefaultText>[EN] "Wait- you saw him? And he lives, still? Then I must be honest with you, and I apologize that it has taken this long." 
+[ZH] “等等——你看到了他？而他还活着？那我必须对你坦诚一些，我很抱歉花了这么长时间。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>129</ID>
+      <DefaultText>[EN] "What are you trying to pull? That 'beast' is a druid." 
+[ZH] “你想要干什么？那个’野兽‘是个德鲁伊。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>130</ID>
+      <DefaultText>[EN] "There will be time enough for that... Let us not dwell on it now." 
+[ZH] “有足够的时间……我们别老是想着这个。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>131</ID>
+      <DefaultText>[EN] "Glad to be of assistance."
+[ZH] “很高兴为你帮忙。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>132</ID>
+      <DefaultText>[EN] "I should be going."
+[ZH] “我该走了。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>133</ID>
+      <DefaultText>[EN] "After all that, surely you can spare some coin." 
+[ZH] “我们做了这么多，你定然能给我们一些钱币。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>134</ID>
+      <DefaultText>[EN] "Wait- it's not what you might think. I should have told you from the beginning. I thought you might balk at the task, if you knew what he had once been - even if he is not that any longer." 
+[ZH] “等等——不是你想的那样。我从一开始就应该告诉你。我以为如果我告诉你他曾经的状态——尽管他已经不再是以前的样子了，你可能会对任务有所犹豫。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>135</ID>
+      <DefaultText>[EN] "Not yet." 
+[ZH] “还没。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>136</ID>
+      <DefaultText>[EN] "Then please, return to your hunt. Every night that passes will bring more bloodshed." 
+[ZH] “拜托，继续你的狩猎吧。每天晚上都会有更多人牺牲。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>137</ID>
+      <DefaultText>[EN] "About the wolf..." 
+[ZH] “关于那个狼……”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>138</ID>
+      <DefaultText>[EN] "He was long gone. If there was any way to get through to him, I would have found it by now. " Thyrsc looks down, jaw tightening.
+[ZH] “他很久以前就不在了。如果有办法能联系到他，我早就找到了。”希尔斯低下头，咬紧了下巴。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>140</ID>
+      <DefaultText>[EN] "Yes? What news do you have? Is it finished?" 
+[ZH] “什么？你有什么消息？完成了吗？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>144</ID>
+      <DefaultText>[EN] "You sent me to kill your son?" 
+[ZH] “你让我去杀你的儿子？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>145</ID>
+      <DefaultText>[EN] "I would have done it myself - I have tried to. But with the ogre attacks coming more frequently, I may well have died before ever I have the chance. I could not risk it."
+[ZH] “我本来想自己动手——我试过。但由于巨魔一直在频繁攻击，我可能还没来得及出手就被杀掉了。我不能冒险。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>146</ID>
+      <DefaultText>[EN] "The ogres come more frequently now, and I may not live to finish the task. You cannot let him live."
+[ZH] “现在巨魔到来得更频繁了，我可能没法活着完成任务。你不能让他活着。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>147</ID>
+      <DefaultText>[EN] "In the vision, I saw him drop something. Do you remember seeing a totem?" 
+[ZH] “在那个幻景中，我看到他扔下了什么东西。你是否记得看到过一个图腾？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>148</ID>
+      <DefaultText>[EN] "You should have told me from the beginning." 
+[ZH] “你从一开始就应该告诉我。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>149</ID>
+      <DefaultText>[EN] "Then I will find him, and stop him." 
+[ZH] “那么我会找到他并阻止他的。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>150</ID>
+      <DefaultText>[EN] [Show him the totem.] "Do you recognize this?" 
+[ZH] [让他看看图腾]“你是否认得这个？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>151</ID>
+      <DefaultText>[EN] "Thank you. I would not ask this of you if there were any other way. Gods guide your steps." 
+[ZH] “谢谢你。如果还有别的方法，我就不会要求你这么做了。愿神指引你的道路。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>152</ID>
+      <DefaultText>[EN] "Yes, you're right. But that he is my son only gives me cause for grief - it does not change what must be done. Please, put an end to that monster." 
+[ZH] “是的，你是对的。但他是我儿子只是会让我悲伤而已——这不能改变我必须要做的事。拜托，请结束那个怪物吧。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>153</ID>
+      <DefaultText>[EN] "I think he found something like that, the day he lost control. He told me it would bring us fortune on the hunt." 
+
+Thyrsc grimaces, and brings a hand up to his temple. 
+[ZH] “我觉得在他失控那天，他找到了类似的某个东西。他说这会在打猎中给我们带来好运。”
+
+希尔斯表情痛苦，用手按着太阳穴。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>154</ID>
+      <DefaultText>[EN] "It did nothing of the kind, as you can see. Better you were rid of it." Thyrsc shakes his head. "Forgive me. I need a moment." 
+[ZH] “就像你看到的，它完全没用。最好你还是把它扔掉。”希尔斯摇了摇头。“原谅我，我需要一点时间。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>155</ID>
+      <DefaultText>[EN] "The blood must have driven him mad. Or perhaps he was too long in that form. I don't know."
+[ZH] “血液一定让他变得疯狂了。或者也许是因为他困在那个形体中时间太久了。我不知道。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>156</ID>
+      <DefaultText>[EN] "A vision? But then you must have seen-" Thyrsc sighs. "It's not what you might think. I thought you might balk at the task, if you knew what he had once been."
+[ZH] “一个幻景？但你肯定看到过——”希尔斯叹了一口气。“不是你想的那样。我以为如果你知道苏尔谆以前的身份，也许你会对这个任务有犹豫。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>157</ID>
+      <DefaultText>[EN] "Yes. Yes, of course. We have little enough need of it, here. Suldrun, hand me that tin." That done, Thyrsc hands the tin to you. It rattles with coins.
+[ZH] “是的。是的，当然。我们对它有足够的需求，这里。萨德朗，给我那个锡罐。”完成之后，希尔斯把锡罐交给了你。里面响着钱币的声音。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>158</ID>
+      <DefaultText>[EN] [Nod.]
+[ZH] [点头]</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>159</ID>
+      <DefaultText>[EN] "You will always be welcome here. May the gods turn their gaze from you, stranger - and may your path be clear."
+[ZH] “你在这里永远是受欢迎的。愿神庇佑你，陌生人——并祝你前路顺畅。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>160</ID>
+      <DefaultText>[EN] "Wait - your son?"
+[ZH] “等等——你的儿子？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>161</ID>
+      <DefaultText>[EN] "Yes. He is- he was my son. It was a cruel trick of the gods, to give him a gift that brought him such joy, and then to twist it." 
+[ZH] “是的。他是——曾经是我的儿子。神开了一个恶意的玩笑，给了他一种能带来欢乐的天赋，然后又扭曲了它。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>162</ID>
+      <DefaultText>[EN] "You've brought me what peace the gods will allow me. This served me well in my younger days, and I hope that it will do the same for you."
+[ZH] “你给我带来了我应有的平静。这个在我年轻时对我帮助很大，我希望它也能给你提供帮助。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>164</ID>
+      <DefaultText>[EN] "I'll be on my way." 
+[ZH] “我要走了。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>165</ID>
+      <DefaultText>[EN] "But where has he gone?" 
+[ZH] “不过他去哪了？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>166</ID>
+      <DefaultText>[EN] "He was ashamed of what he's done. He asked me to tell you he was sorry."
+[ZH] “他对自己的所作所为十分惭愧。他要我告诉你他很抱歉。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>167</ID>
+      <DefaultText>[EN] "Down the mountain, I suppose."
+[ZH] “我想是下山了吧。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>168</ID>
+      <DefaultText>[EN] [Shrug.] 
+[ZH] [耸肩]</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>169</ID>
+      <DefaultText>[EN] "I pray that I never see him again. Would that you had slain him! I can be thankful, at least, that he is gone - and Stalwart will not suffer from his presence." 
+[ZH] “我希望再也不会见到他。真希望你杀了他！至少我可以感谢它消失了——坚忍村不会再被他困扰。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>170</ID>
+      <DefaultText>[EN] "Here - for your trouble. And now, please, leave me be." 
+
+Thyrsc turns away from you, his broad shoulders sagging.
+[ZH] “给你——为你的麻烦。现在拜托让我静静吧。”
+
+希尔斯背过身去，他宽阔的肩膀微微下垂。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>171</ID>
+      <DefaultText>[EN] "Foolish boy. What does he have to apologize for, when I am the one who failed him?" Thyrsc looks away, his eyes wet. 
+[ZH] “傻孩子。他有什么可道歉的，明明是我辜负了他啊？”希尔斯看向远方，眼角微微湿润。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>172</ID>
+      <DefaultText>[EN] "Perhaps it's for the best. There will be questions, in the village. Too many bad memories. He can make a decent life for himself, far away from all this." 
+
+He takes a shaky breath, and clears his throat.
+[ZH] “也许这样是最好的。村子里会有疑问的。太多悲伤的故事了。他可以远离这一切好好过日子。”
+
+他颤抖着呼了口气，清清喉咙。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>173</ID>
+      <DefaultText>[EN] "Here. I set this aside for you. It will never match the gift you have given me. But I hope it will help you on your journeys."
+[ZH] “给。这是给你的。它肯定比不上你送我的礼物。不过希望会在你的旅途中有帮助。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>174</ID>
+      <DefaultText>[EN] "Thank you, stranger, for putting an end to that beast. For avenging my son, in some way."
+[ZH] “陌生人，感谢你终结了那头野兽。为我的儿子复仇。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>175</ID>
+      <DefaultText>[EN] "Stalwart owes you a debt. And some part of it is mine to pay. This has served me well on many hunts. I only hope that it is as much of a help to you in turn." 
+[ZH] “坚忍村欠你个人情。其中一部分得由我来补偿。这在许多次狩猎中对我十分有用。我只希望作为回报也能帮到你。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>176</ID>
+      <DefaultText>[EN] "Thank you, stranger. I can't say I ever hoped this day would come, but it was inevitable." 
+[ZH] “谢谢你，陌生人。我不能说我希望这一天会到来，不过十分明显。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>177</ID>
+      <DefaultText>[EN] "Then I'll be on my way."
+[ZH] “那么我该出发了。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>178</ID>
+      <DefaultText>[EN] "Surely this deserves a reward of some kind?" 
+[ZH] “这定然可以换来某种报酬吧？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>179</ID>
+      <DefaultText>[EN] "Then I wish you luck on your journey. The wilds will be safer for your actions. Stalwart owes you a great debt."
+[ZH] “那么便祝你旅途顺利。这片荒野因为有你而更加安全。坚忍村欠你一份恩情。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>180</ID>
+      <DefaultText>[EN] "Yes, of course. Stalwart owes you a great debt, and I will pay my portion of it." 
+[ZH] “是的，没错。坚忍村欠你个大人情，我会补偿属于我的那部分。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>181</ID>
+      <DefaultText>[EN] "Here. This has served me well in days past, and I hope that it will do the same for you. Thank you, stranger. For putting an end to it." 
+[ZH] “给。这东西在过去帮了我不少的忙，希望它也能帮到你。谢谢你，陌生人。感谢你终结这一切。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>182</ID>
+      <DefaultText>[EN] "It must be soon. Two days, no more..."
+[ZH] “很快了。最多两天……”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>183</ID>
+      <DefaultText>[EN] You find yourself seated at the crest of a hill, overlooking the mountain pass below. The sky is bright and clear, and your furs are proof against the mountain chill. 
+[ZH] 你发现自己坐在一座山顶之上，俯视着下方的群山。天空明亮而清澈，你的毛发能防止山间的寒冷。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>184</ID>
+      <DefaultText>[EN] "Apa!" A child, barely old enough to walk, burbles happily as he wobbles towards you. He points down at the elk herd picking its way across the river, and you smile proudly. 
+[ZH] “阿帕！”一个刚刚能走路的小孩子，一边嘟囔着什么一边摇摇摆摆向你走来。他指向正穿过河流的麋鹿群，你自豪地笑了起来。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>185</ID>
+      <DefaultText>[EN] The vision fades, and with it goes the swell of joy. There is a tight knot of regret within your chest, and only when the last of the vision has faded does it leave you.
+[ZH] 幻景和愉悦感渐渐消失了。你感觉胸中有一股郁结，就在幻景消失的时候。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>186</ID>
+      <DefaultText>[EN] "I nearly had him, once. I could hear him below, eating, and I had the gun aimed right for him... until the wind changed."
+[ZH] “有一次，我差点就逮到他了。我可以听到他在下面进食，并且我已经正对着他瞄准好了枪口……直到风向改变。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>187</ID>
+      <DefaultText>[EN] "Only that they've been coming down in force, again and again, trying to drive us out or kill us outright."
+[ZH] “只有他们一次又一次强行过来想驱逐或杀掉我们。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>188</ID>
+      <DefaultText>[EN] "Treating them like precious stones won't see them grow up any faster. If at all." 
+
+The sudden sorrow in his features belies his soft laughter. 
+[ZH] “把他们当成宝贝石头来照顾，也不见他们成长得更快一点。如果真有成长的话。”
+
+他轻笑着，但同时他的面容突然露出悲伤。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>189</ID>
+      <DefaultText>[EN] "Perhaps I can sleep a little better, knowing that monster no longer wanders the woods."
+[ZH] “知道那怪物不会再出现在森林里，也许我能好好睡一觉了。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>190</ID>
+      <DefaultText>[EN] "And now, if you please... I would like a moment to myself." Thyrsc turns away.
+[ZH] “现在，如果可以的话……请让我一个人静静。”希尔斯转过身。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>191</ID>
+      <DefaultText>[EN] "In any case, it needs to be put down."
+[ZH] “不管怎样都要干掉它。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>192</ID>
+      <DefaultText>[EN] "Stranger, I never imagined- I could not hope to see my son again. But you have returned him to me." 
+[ZH] “陌生人，我从没想过——有过再次见到我儿子的念头，但你带回他给我。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>193</ID>
+      <DefaultText>[EN] "One day, we were set upon by an ogre. He turned to defend us..."
+[ZH] “一天，我们被一只巨魔袭击了。他变形来保护我们……”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>194</ID>
+      <DefaultText>[EN] "He turned on me. Slaughtered men and women he once called friends. I couldn't stop him."
+[ZH] “他突然开始攻击我。杀掉从前被他称作朋友的人。我无法阻止他。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>196</ID>
+      <DefaultText>[EN] Random Node 89
+[ZH] </DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>197</ID>
+      <DefaultText>[EN] "Careful. She's looking at you the way I've seen Itumaak look at your pig."
+[ZH] “小心，她看你的眼光跟伊图马克看你的宠物猪的眼光一模一样。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>198</ID>
+      <DefaultText>[EN] "Careful. She's looking at you the way I've seen Itumaak look at your cat."
+[ZH] “小心，她看你的眼光跟伊图马克看你的宠物猫的眼光一模一样。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>199</ID>
+      <DefaultText>[EN] "Her mind fills with questions... with calculations..."
+[ZH] “她脑袋里全是问题……以及解决方法……”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>200</ID>
+      <DefaultText>[EN] "My, but it's gotten warm in here!" He laughs awkwardly.
+[ZH] “啊，天气好像变热了！”他尴尬地大笑起来。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>201</ID>
+      <DefaultText>[EN] "That's enough." Pallegina places a feathered hand on the Devil's shoulder, like a mother attempting to pull away an overly intrusive child.
+[ZH] “够了。”帕蕾吉娜拍了拍魔鬼的肩膀，犹如母亲安抚自己的孩子一样。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>202</ID>
+      <DefaultText>[EN] "I wouldn't call it a secret. It's more like a mysterious thing he doesn't like to talk about."
+[ZH] “这不算秘密。顶多只是个他不想公开的事。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>203</ID>
+      <DefaultText>[EN] "Glad I'm not the only one who knows not to trust your kind, Watcher. You'd do well not to trust hers."
+[ZH] “看来我不是唯一知道不该信任你这种人的人，灵视者。你要是聪明的话，就最好别相信她。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>204</ID>
+      <DefaultText>[EN] "She's looking at you the way attractive female lions look at me."
+[ZH] “她看你的眼光就跟母狮看我的眼光一样。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>205</ID>
+      <DefaultText>[EN] "Yes, well, if we could all keep our teeth to ourselves..."
+[ZH] “要是大家都能守口如瓶就好了……”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>206</ID>
+      <DefaultText>[EN] "Well. What're we waiting for, [Player Name]?"
+[ZH] “嗯，我们还在等什么呢，[Player Name]？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>207</ID>
+      <DefaultText>[EN] Random Node 238
+[ZH] </DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>208</ID>
+      <DefaultText>[EN] "Read a Vailian mystery that started out like this. It ended badly."
+[ZH] “有个瓦利亚的未解之谜是这样开始的。结局很悲惨。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>209</ID>
+      <DefaultText>[EN] "You would give this woman the vengeance she craves? What good shall come of it?"
+[ZH] “你会让这个女人进行她的复仇吗？这有什么好处呢？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>210</ID>
+      <DefaultText>[EN] "We're not really going to do this, are we? Tell me we're not doing this."
+[ZH] “我们不会真要这么做吧？告诉我这不是真的。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>211</ID>
+      <DefaultText>[EN] "Be careful how far you follow this revenge plot. It may bring her some small satisfaction, but I doubt anything good will come our way."
+[ZH] “小心处理这个复仇计划。这也许会让她稍稍满意，但我们得不到任何好处。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>212</ID>
+      <DefaultText>[EN] "Don't worry, we're not looking to murder him or anything."
+
+He winks at you.
+[ZH] “别担心，我们不会杀了他或是什么。”
+
+他向你眨眨眼。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>213</ID>
+      <DefaultText>[EN] "The metal abomination has set her claws deep in your flesh. No good can come from it, Watcher."
+[ZH] “金属的邪物已经把她的爪子深深陷入你的肉体里了。这不会发生什么好事的，灵视者。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>214</ID>
+      <DefaultText>[EN] "Harmke? Oh right, the guy the Devil wanted to-"
+
+The Devil of Caroc shoots Hiravias a glance, and he clamps his own mouth shut, covering it with a hand. 
+
+He looks at Thyrsc and smiles innocently.
+[ZH] “哈姆克？好吧，是魔鬼想要的那个家伙——”
+
+卡洛克恶魔看了席拉维亚斯一眼，他立刻用手紧紧捂上了嘴。
+
+他看向希尔斯，无辜的笑着。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>215</ID>
+      <DefaultText>[EN] "Are we the supporting cast in a revenge ballad, now? They never make it to the final verse..."
+[ZH] “我们现在是这场复仇的配角吗？他们永远到不了终幕的……”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>216</ID>
+      <DefaultText>[EN] "The only way to be free of revenge is to never pursue it. Turn the other way, and never look back."
+[ZH] “从复仇中解放出来的唯一方法就是永不追逐它。转身离去，永不回头。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>217</ID>
+      <DefaultText>[EN] "Everyone thinks what we do must be the will of the gods. What nonsense."
+[ZH] “大家都觉得我们一定在遵照神明的旨意。真是一派胡言。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>218</ID>
+      <DefaultText>[EN] "Who says violence never solves anything?"
+[ZH] “谁说暴力不能解决一切？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>219</ID>
+      <DefaultText>[EN] "I love swapping tales. Anyone have a pipe?"
+[ZH] “我喜欢分享故事。谁还有烟吗？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>220</ID>
+      <DefaultText>[EN] "That's shit luck."
+[ZH] “真是坏运气。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>221</ID>
+      <DefaultText>[EN] "Some trace of the man must live in him still. He can't be truly lost..."
+[ZH] “他体内一定还有些人性。他不会就这么迷失了……”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>222</ID>
+      <DefaultText>[EN] "You got the look of someone with his teeth around a secret." Her cold fingers are locked around your arm. Her black eyes search you.
+[ZH] “你看上去在努力保守着什么秘密。”她冰冷的手指搭在你的肩膀上。她黑色的眼睛打量着你。</DefaultText>
+      <FemaleText>[EN] "You got the look of someone with her teeth around a secret." Her cold fingers are locked around your arm. Her black eyes search you.
+[ZH] “你看上去在努力保守着什么秘密。”她冰冷的手指搭在你的肩膀上。她黑色的眼睛打量着你。</FemaleText>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>223</ID>
+      <DefaultText>[EN] Random Node 196
+[ZH] </DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>224</ID>
+      <DefaultText>[EN] "Careful. She's looking at you the way I've seen Itumaak look at your pig."
+[ZH] “小心，她看你的眼光跟伊图马克看你的宠物猪的眼光一模一样。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>225</ID>
+      <DefaultText>[EN] "Careful. She's looking at you the way I've seen Itumaak look at your cat."
+[ZH] “小心，她看你的眼光跟伊图马克看你的宠物猫的眼光一模一样。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>226</ID>
+      <DefaultText>[EN] "Her mind fills with questions... with calculations..."
+[ZH] “她脑袋里全是问题……以及解决方法……”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>227</ID>
+      <DefaultText>[EN] "My, but it's gotten warm in here!" He laughs awkwardly.
+[ZH] “啊，天气好像变热了！”他尴尬地大笑起来。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>228</ID>
+      <DefaultText>[EN] "That's enough." Pallegina places a feathered hand on the Devil's shoulder, like a mother attempting to pull away an overly intrusive child.
+[ZH] “够了。”帕蕾吉娜拍了拍魔鬼的肩膀，犹如母亲安抚自己的孩子一样。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>229</ID>
+      <DefaultText>[EN] "I wouldn't call it a secret. It's more like a mysterious thing he doesn't like to talk about."
+[ZH] “这不算秘密。顶多只是个他不想公开的事。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>230</ID>
+      <DefaultText>[EN] "Glad I'm not the only one who knows not to trust your kind, Watcher. You'd do well not to trust hers."
+[ZH] “看来我不是唯一知道不该信任你这种人的人，灵视者。你要是聪明的话，就最好别相信她。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>231</ID>
+      <DefaultText>[EN] "She's looking at you the way attractive female lions look at me."
+[ZH] “她看你的眼光就跟母狮看我的眼光一样。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>232</ID>
+      <DefaultText>[EN] "Yes, well, if we could all keep our teeth to ourselves..."
+[ZH] “要是大家都能守口如瓶就好了……”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>233</ID>
+      <DefaultText>[EN] "I have news about Suldrun." 
+[ZH] “我有萨德朗的消息了。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>234</ID>
+      <DefaultText>[EN] "My son? You found him? Is... Did he attack you? Forgive me- I would have warned you, given the chance."
+[ZH] “我的儿子？你找到他了？他……他攻击你了吗？原谅我——我本该警告你的。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>235</ID>
+      <DefaultText>[EN] "Suldrun is no longer trapped in his spiritshift form." 
+[ZH] “萨德朗不再被困于变身形态了。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>236</ID>
+      <DefaultText>[EN] "Tealdor said I should talk to you before I head to Longwatch Falls."
+[ZH] “提尔铎说，在我出发到远望瀑布之前，应该先来找你聊聊。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>237</ID>
+      <DefaultText>[EN] "If I'm being honest, though, I'd say those beasts are still going to be a challenge for you."
+[ZH] “不过说实话，我得说那些野兽对你而言仍然是个挑战。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>238</ID>
+      <DefaultText>[EN] "But if I'm being honest, you may not even need them. You handled those ogres well enough, and you look like you could hold your own against these lagufaeth, too."
+
+He taps his pipe ash into the fire pit.
+[ZH] “不过说实话，你可能根本用不着。你收拾那些巨魔的时候干净俐落，对付这些鱼人应该也不会差到哪去。”
+
+他把烟灰敲进火坑里。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>239</ID>
+      <DefaultText>[EN] "These'll come in handy. Use 'em if you get into trouble." He hands you a few sealed bottles.
+
+The old hunter looks you up and down, puffing on his pipe.
+[ZH] “这些也许能帮上忙，要是打起来吃紧，就拿来用。”他递给你几瓶封好的药剂。
+
+他上下打量了你一眼，烟斗里缓缓吐出一缕烟。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>240</ID>
+      <DefaultText>[EN] ""
+[ZH] “”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>241</ID>
+      <DefaultText>[EN] "And good thing you did. Hot springs north of the road are crawling with lagufaeth. I'm surprised Tealdor found himself out there."
+[ZH] “那可说对了。路北边的温泉现在满是鱼人。提尔铎居然还能从那种地方回来，倒让我意外。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>242</ID>
+      <DefaultText>[EN] "The thing to know about lagufaeth is they're fast. Tolerant to cold, too, so try another angle of attack."
+
+Something seems to occur to him. He pats his pockets, clenching his pipe between his teeth.
+[ZH] “记住，鱼人速度快，对寒冷也几乎免疫，别用那种手段对付它们，得换个法子。”
+
+说到这，他好像突然想到什么，一边叼着烟斗，一边拍了拍口袋。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>243</ID>
+      <DefaultText>[EN] "I know you held your own against those ogres, but it might be wise to wait a spell before taking on these lagufaeth." He taps his pipe ash into the fire pit.
+[ZH] “我知道你能对付巨魔，不过先对鱼人施放些法术会更好。”他把烟斗的烟灰弹进火堆里。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>244</ID>
+      <DefaultText>[EN] "They came to tell me about the Battery - how you've gone ahead and done the impossible." 
+[ZH] “他们来告诉过我关于要塞的事——你是怎样去完成了不可能的事。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>245</ID>
+      <DefaultText>[EN] "You have my respect. That fortress has been haunting us for ages. A shared dream nobody could get their hands on.
+
+Maybe this will be the kick in the rear that Stalwart needs."
+[ZH] “我敬佩你。那座堡垒困扰我们好久了。一个谁也无法实现的共同梦想。
+
+“也许这会是坚忍村需要的推动力。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>246</ID>
+      <DefaultText>[EN] "Just a shame Renengild didn't live to see it. It was her dream, really. A lot of us had already given up on Stalwart.
+
+Can't see that changing, now."
+[ZH] “很可惜睿娜吉德没能活着看到这一切。这真的是她的梦想。我们很多人都已经对坚忍村失去希望了。
+
+现在看来，这一切也不会改变。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>248</ID>
+      <DefaultText>[EN] "Now that you've cut the head off the biggest clan, we shouldn't have much trouble from them. Well done."
+[ZH] “既然你已经干掉了最大的氏族首领，我们应该就不会有什么麻烦了。做得好。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>249</ID>
+      <DefaultText>[EN] "Heard you managed something like a civil agreement with Beregan's clan. Hope you have some kind of plan, there. They're not very good at alliances."
+[ZH] “听说你和贝拉刚的氏族达成了一种类似和平协议的共识。希望你对此有什么周全的计划，因为他们可不太擅长结盟。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>250</ID>
+      <DefaultText>[EN] "Didn't have a speck of hope you'd get the Battery open, but you've done it. 
+
+Truth is, between the White Forge and all Renengild's plans, I think we have a fair chance."
+[ZH] “我并没希望你真的能打开要塞，但你做到了。
+
+说实话，有了白铸炉和睿娜吉德所有的计划，我觉得我们有很大的机会。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>251</ID>
+      <DefaultText>[EN] "Didn't have a speck of hope you'd get the Battery open, but you've gone and done it. Best shot this town has had in years.
+
+But without Renengild we're just treading water. Don't see anyone taking up the mantle of mayor anytime soon."
+[ZH] “我并没指望你真的能打开要塞，但你做到了。这是这座小镇近年来最好的机会。
+
+但是没了睿娜吉德，我们只会原地踏步。看不出近期有谁会接手村长的衣钵。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>252</ID>
+      <DefaultText>[EN] "That's more than we've had in a long time. All thanks to you."
+[ZH] “这比我们长久以来做的都要多。谢谢你做的一切。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>253</ID>
+      <DefaultText>[EN] Zahua leans in eagerly. "Go on."
+
+Thyrsc furrows his brow a moment, but continues anyway.
+[ZH] 扎奥华热切地凑近。“继续。”
+
+希尔斯皱了一会眉头，还是继续说了下去。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+  </Entries>
+</StringTableFile>

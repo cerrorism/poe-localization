@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<StringTableFile xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <Name>game\areanotifications</Name>
+  <NextEntryID>1</NextEntryID>
+  <EntryCount>1</EntryCount>
+  <Entries>
+    <Entry>
+      <ID>8</ID>
+      <DefaultText>The Eyeless disappeared beneath the lake, their bond to Ondra finally severed. With this threat ended, hope returned to the White March.
+
+Hunters returned to the wildernesses and travelers to the roads. Tales of the Watcher's bravery replaced stories of monsters in the woods. The villagers of Stalwart busied their hands with work and their tongues with song, eager to seize on the promise of peace.</DefaultText>
+      <FemaleText />
+    </Entry>
+  </Entries>
+</StringTableFile>

@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<StringTableFile xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <Name>conversations\prototype_2\p2_cv_villager_female_01</Name>
+  <EntryCount>4</EntryCount>
+  <Entries>
+    <Entry>
+      <ID>1</ID>
+      <DefaultText>[EN] "I hope you like our village, traveler. Good season for foraging in the wild."
+[ZH] “希望你喜欢我们的村子，旅行者。野外觅食的好季节。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>2</ID>
+      <DefaultText>[EN] "Talk to Hendyna if you need salves. That woman's saved my day more than once."
+[ZH] “需要药膏找亨黛娜。那女人救过我不止一次。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>3</ID>
+      <DefaultText>[EN] The villager looks at you, nods and continues with what she was doing.
+[ZH] 村民看了你一眼，点了点头后继续忙自己的事去了。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>4</ID>
+      <DefaultText>[EN] "Keep your ears open. I heard a noble went missing recently."
+[ZH] “留心周围的动静。我听说一位贵族最近失踪了。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+  </Entries>
+</StringTableFile>

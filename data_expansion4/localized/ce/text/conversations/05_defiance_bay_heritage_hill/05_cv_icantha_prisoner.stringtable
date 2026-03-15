@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="utf-8"?>
+<StringTableFile xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <Name>conversations\05_defiance_bay_heritage_hill\05_cv_icantha_prisoner</Name>
+  <EntryCount>11</EntryCount>
+  <Entries>
+    <Entry>
+      <ID>1</ID>
+      <DefaultText>[EN] "You- you're not one of Icantha's servants. Please, you've got to get us out of here before she feeds on us!"
+[ZH] ​“你不是凯珊的仆从。求你了，在她吃掉我们之前，你得带我们离开这里！”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>2</ID>
+      <DefaultText>[EN] "What happened to you?"
+[ZH] ​“你怎么了？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>3</ID>
+      <DefaultText>[EN] "We're just groundskeepers. When the district fell into chaos, Icantha took us in, said we'd be safe until the Knights got things under control."
+[ZH] ​“我们只是园丁而已。这个城区陷入混乱后，凯珊收留了我们，说在坩埚骑士控制局势之前，保证我们安全。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>4</ID>
+      <DefaultText>[EN] "Instead, she locked us in here. Every week one of those monsters who serves her comes in and takes one of us away.
+
+"I don't know what she's doing, but sometimes we can hear the screams..."
+[ZH] ​“但她将我们锁在这里。为她服务的怪物每周都会过来带走我们中的一员。
+
+“我不知道她在做什么，但有时我们能听到尖叫声……”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>5</ID>
+      <DefaultText>[EN] "Is it safe for us to leave yet?"
+[ZH] ​“我们现在能安全离开了吗？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>6</ID>
+      <DefaultText>[EN] "Please get us out of here."
+[ZH] ​“请带我们离开这里。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>7</ID>
+      <DefaultText>[EN] "Stay here for now."
+[ZH] ​“暂时呆在这里。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>8</ID>
+      <DefaultText>[EN] "The way to the district exit should be safe. Go now."
+[ZH] ​“通往出口的道路应该很安全。快点离开。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>9</ID>
+      <DefaultText>[EN] [Lie] "You can't get out of the district, but the top of the tower is safe. Aldhelm will take care of you."
+[ZH] ​[说谎]“你们无法离开这个城区，但高塔顶部是安全的。亚亥姆会照顾好你们的。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>10</ID>
+      <DefaultText>[EN] "I wish we could leave Heritage Hill entirely, but even the tower has to be better than here. Thank you!"
+[ZH] ​“我们很想离开古迹岭，但那高塔也比这好。谢谢你！”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>11</ID>
+      <DefaultText>[EN] "Thank you! We'll never forget this!"
+[ZH] ​“谢谢！我们永远不会忘记你的恩情！”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+  </Entries>
+</StringTableFile>

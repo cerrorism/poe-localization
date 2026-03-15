@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<StringTableFile xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <Name>conversations\px1_00_stalwart_village\px1_00_bs_ambient_battery_complete</Name>
+  <EntryCount>2</EntryCount>
+  <Entries>
+    <Entry>
+      <ID>1</ID>
+      <DefaultText>[EN] "Told you the White Forge was in there! Now, you owe me-"
+[ZH] ​“告诉你了白铸炉就在那里！现在，你欠我——”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>2</ID>
+      <DefaultText>[EN] "Shh, look! That's the man who found it!"
+[ZH] ​“嘘，看！那就是找到它的那个人！”</DefaultText>
+      <FemaleText>[EN] "Shh, look! That's the woman who found it!"
+[ZH] “嘘，看！那就是找到它的那个人！”</FemaleText>
+      <GenderNeutralText/>
+    </Entry>
+  </Entries>
+</StringTableFile>

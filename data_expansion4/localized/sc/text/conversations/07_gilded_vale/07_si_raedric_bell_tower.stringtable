@@ -1,0 +1,106 @@
+<?xml version="1.0" encoding="utf-8"?>
+<StringTableFile xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+	<Name>conversations\07_gilded_vale\07_si_raedric_bell_tower</Name>
+	<NextEntryID>1</NextEntryID>
+	<EntryCount>19</EntryCount>
+	<Entries>
+
+		<Entry>
+			<ID>1</ID>
+			<DefaultText>​城堡的钟楼高高耸立在你的面前，墙上爬满了厚厚的藤蔓，在石头之间交织缠绕。藤蔓几乎覆盖了整面墙，一直蔓延到雉堞上。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>2</ID>
+			<DefaultText>检查墙壁。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>3</ID>
+			<DefaultText>跳起抓住藤蔓。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>5</ID>
+			<DefaultText>​离开。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>6</ID>
+			<DefaultText>​那些藤蔓看似相当牢固，但能否承受住一个人的重量则不得而知。远处高高的城垛上，你发现一处墙垣崩塌，露出了防御工事的缺口。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>7</ID>
+			<DefaultText>​你从护城河的岸边助跑，奋力一跃，抓向一束粗壮的藤蔓。藤蔓剧烈晃动，上方传来一声令人不安的断裂声，但藤蔓仍旧支撑住了你的重量。高耸的钟楼在你头顶上方若隐若现。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>11</ID>
+			<DefaultText>​抓住这些藤蔓爬上去。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>12</ID>
+			<DefaultText>​返回护城河岸。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>14</ID>
+			<DefaultText>​你稳健地攀爬着城墙，经过漫长而艰辛的攀登，墙顶终于触手可及。你奋力将自己拉上去，翻过了城垛。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		
+		<Entry>
+			<ID>16</ID>
+			<DefaultText>​外墙攀爬起来漫长而费力。[SkillCheck 0]逐渐落后，显得疲惫不堪。但坚持不懈之下，墙顶终于触手可及。你奋力将自己拉上去，翻过了城垛。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>17</ID>
+			<DefaultText>​外墙攀爬起来漫长而费力。[SkillCheck 0]和[SkillCheck 1]逐渐落后，显得疲惫不堪。但坚持不懈之下，墙顶终于触手可及。你奋力将自己拉上去，翻过了城垛。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>18</ID>
+			<DefaultText>​外墙攀爬起来漫长而费力。[SkillCheck 0]、[SkillCheck 1]和[SkillCheck 2]逐渐落后，显得疲惫不堪。但坚持不懈之下，墙顶终于触手可及。你奋力将自己拉上去，翻过了城垛。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>19</ID>
+			<DefaultText>​外墙攀爬起来漫长而费力。[SkillCheck 0]、[SkillCheck 1]、[SkillCheck 2]和[SkillCheck 3]逐渐落后，显得疲惫不堪。但坚持不懈之下，墙顶终于触手可及。你奋力将自己拉上去，翻过了城垛。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>20</ID>
+			<DefaultText>​外墙攀爬起来漫长而费力。不久之后，只有[SkillCheck 0]能保持稳定的攀爬速度，其他人都逐渐落后。但坚持不懈之下，墙顶终于触手可及。所有人都费力地拉起身体，翻过了城垛。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>21</ID>
+			<DefaultText>​外墙攀爬起来漫长而费力。你的步伐很快便慢了下来，所有人都筋疲力尽地努力攀爬，生怕松手摔落。仿佛经过了永恒的折磨，所有人都费力地拉起身体，翻过了城垛。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>22</ID>
+			<DefaultText>​抓住这些青籐爬上去。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>23</ID>
+			<DefaultText>​你非常稳妥的往墙上爬。经过一段漫长而费力的攀爬，墙顶终于触手可及。你奋力将自己拉上去，翻过了城垛。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>24</ID>
+			<DefaultText>​外墙攀爬起来漫长而费力，你的一些队员已经体力不支了。但坚持不懈之下，墙顶终于触手可及。你奋力将自己拉上去，翻过了城垛。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		
+		<Entry>
+			<ID>26</ID>
+			<DefaultText>​外墙攀爬起来漫长而费力。你因为疲劳而落后了。但坚持不懈之下，墙顶终于触手可及。你奋力将自己拉上去，翻过了城垛。</DefaultText>
+			<FemaleText/>
+		</Entry>
+	</Entries>
+</StringTableFile>

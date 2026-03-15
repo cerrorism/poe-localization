@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<StringTableFile xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+	<Name>conversations\05_defiance_bay_heritage_hill\05_cv_crucible_watch_female_01</Name>
+	<NextEntryID>1</NextEntryID>
+	<EntryCount>4</EntryCount>
+	<Entries>
+
+		<Entry>
+			<ID>1</ID>
+			<DefaultText>​“有死人在古迹岭上游荡呢。”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>2</ID>
+			<DefaultText>​“如果让我来决定，我会烧了这个城区。我们在那里已经损失太多了。”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>3</ID>
+			<DefaultText>​“我不希望你们成为山里这些东西的新成员。”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		
+		<Entry>
+			<ID>5</ID>
+			<DefaultText>​“他们说，无论是什么干掉了那一大群人，它甚至连草和树木的生命力都吸干了。”</DefaultText>
+			<FemaleText/>
+		</Entry>
+	</Entries>
+</StringTableFile>

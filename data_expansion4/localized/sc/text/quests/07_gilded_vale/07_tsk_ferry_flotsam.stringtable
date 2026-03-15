@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="utf-8"?>
+<StringTableFile xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+	<Name>quests\07_gilded_vale\07_tsk_ferry_flotsam</Name>
+	<NextEntryID>1</NextEntryID>
+	<EntryCount>11</EntryCount>
+	<Entries>
+		<Entry>
+			<ID>0</ID>
+			<DefaultText>渡船的残骸</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>1</ID>
+			<DefaultText>找到残骸。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>4</ID>
+			<DefaultText>回去见裴丽甘。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>10000</ID>
+			<DefaultText>我遇到了一位名叫裴丽甘的商人，她位于离破损的梅德慕桥不远的地方。她曾有只渡船用来摆渡，但后来风暴把船打成了碎片。
+
+裴丽甘希望我能帮助她把货物从渡船的残骸里找回来。一些劫掠者正试图把货物捞出来据为己有，而手无寸铁的裴丽甘凭自己是没指望夺回货物的。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>10001</ID>
+			<DefaultText>我应该立即到梅德慕桥的下游去寻找失事货物的踪迹。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>10004</ID>
+			<DefaultText>我应该返回裴丽甘那里告诉她货物的下落。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>20004</ID>
+			<DefaultText>想夺得裴丽甘货物的所谓“劫掠者”原来只是些不名一文的风暴中的幸存者。我告诉他们说我会撒谎没找到任何东西，这样韩汶就可以留下货物了。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>20005</ID>
+			<DefaultText>劫掠者们被消灭了，货物——至少是剩下的货物，被追回了。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>30000</ID>
+			<DefaultText>我归还了裴丽甘的物品，她奖励我了一些钱币，还保证说以后我可以在她位于反抗湾的商店里做交易。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>30001</ID>
+			<DefaultText>为了保护韩汶和她的朋友们，我对裴丽甘撒了谎，说她的货物都被冲走了。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>30002</ID>
+			<DefaultText>裴丽甘死了，因为不用再考虑归还她的货物了。</DefaultText>
+			<FemaleText/>
+		</Entry>
+	</Entries>
+</StringTableFile>

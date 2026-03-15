@@ -1,0 +1,184 @@
+<?xml version="1.0" encoding="utf-8"?>
+<StringTableFile xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+	<Name>conversations\06_stronghold\06_cv_visitor_war_vet</Name>
+	<NextEntryID>1</NextEntryID>
+	<EntryCount>32</EntryCount>
+	<Entries>
+
+		<Entry>
+			<ID>1</ID>
+			<DefaultText>​“大人。我也不想打扰你，但是……我有件私事真的需要你帮忙。”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>2</ID>
+			<DefaultText>​“此事……说来话长。我叫奥黛娜。我跟我的大部分同胞一样，参与过圣战。我只是服从命令，不过因缘际会，我逐渐打出了名声。”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		
+		
+		<Entry>
+			<ID>5</ID>
+			<DefaultText>​“那好吧。说来听听吧。”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>6</ID>
+			<DefaultText>​[离开]“现在不行。”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>7</ID>
+			<DefaultText>​你聚集起你的队友们，然后示意请愿者走上前来。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>8</ID>
+			<DefaultText>​“我做过的事……让我常常不得安眠。我可一点也不想要这些关注。我只想一个人静静。求求你，你是唯一能帮我的人了。”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>9</ID>
+			<DefaultText>​“听起来你需要些休息。”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>10</ID>
+			<DefaultText>​“过去的你，无可逃避。”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>11</ID>
+			<DefaultText>​“也许我这里的某位同伴可以帮助你。”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>12</ID>
+			<DefaultText>​“我当前无法帮助你。”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		
+		<Entry>
+			<ID>14</ID>
+			<DefaultText>​“你的意思是前往深山野林？我在反抗湾是不得安宁的，因为我的大部分邻居都加入了十二人众。”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>15</ID>
+			<DefaultText>​“没那么简单。我根本没有选择。每一天，我总是会想起我做过的事。那些我直到现在依然不确定是否正确的事。”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>16</ID>
+			<DefaultText>​“是么？你是指？”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>17</ID>
+			<DefaultText>​“艾德尔也经历过战争洗礼。也许他可以劝导你。”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>18</ID>
+			<DefaultText>​“玛奈哈是个很好的聆听者。她可以帮你减轻下压力。”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>19</ID>
+			<DefaultText>​[给她5000铜币]“在鹿林以外的地方比较少人认识你。这些金钱足以让你移居他乡。”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>20</ID>
+			<DefaultText>​“我会通知十二人众，叫他们别再骚扰你。”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>21</ID>
+			<DefaultText>​“原来如此。那么谈谈别的吧。”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>22</ID>
+			<DefaultText>​“我没有多少被人过度关注的经历，但是也许我们会有共同的话题。”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>23</ID>
+			<DefaultText>​“我本身也参与过数场战斗。没经历过的人是无法体会的。”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>24</ID>
+			<DefaultText>​“真的？太好了。只要一点点时间就够了，我确定。谢谢你，大人！”</DefaultText>
+			<FemaleText>“真的？太好了。只要一点点时间就够了，我确定。谢谢你，女士！”</FemaleText>
+		</Entry>
+		<Entry>
+			<ID>25</ID>
+			<DefaultText>​“那是……哇。我都不知道该如何道谢你了！我马上去收拾行装出城。太感谢你了，大人！”</DefaultText>
+			<FemaleText>“那是……哇。我都不知道该如何道谢你了！我马上去收拾行装出城。太感谢你了，女士！”</FemaleText>
+		</Entry>
+		<Entry>
+			<ID>26</ID>
+			<DefaultText>​“太好了……这应该会有效。谢谢你，[Player Name]大人。你不知道这对我有多重要。”</DefaultText>
+			<FemaleText>“太好了……这应该会有效。谢谢你，[Player Name]女士。你不知道这对我有多重要。”</FemaleText>
+		</Entry>
+		<Entry>
+			<ID>27</ID>
+			<DefaultText>​“你有什么好主意吗？”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>28</ID>
+			<DefaultText>​“欢迎你逗留在这里，直到你想要回去为止。”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>29</ID>
+			<DefaultText>​“真的吗？非常感谢你，[Player Name]大人！你是个好人。”
+
+奥黛娜满脸欣喜地鞠了鞠躬。</DefaultText>
+			<FemaleText>“真的吗？非常感谢你，[Player Name]大人！你是个好人。”
+
+奥黛娜满脸欣喜地鞠了鞠躬。</FemaleText>
+		</Entry>
+		<Entry>
+			<ID>30</ID>
+			<DefaultText>​“你很生气人们赞扬崇拜你？你真是个不懂感恩的懦夫。”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>31</ID>
+			<DefaultText>​“也许吧。我想这个答案应该足够了。谢谢你抽空搭理我，大人。”
+
+奥黛娜的目无表情没有透露出任何生气或者不满。她简略地躬了躬身，转身离开。</DefaultText>
+			<FemaleText>“也许吧。我想这个答案应该足够了。谢谢你抽空搭理我，女士。”
+
+奥黛娜的目无表情没有透露出任何生气或者不满。她简略地躬了躬身，转身离开。</FemaleText>
+		</Entry>
+		<Entry>
+			<ID>32</ID>
+			<DefaultText>​“咬紧牙关挺过去。你不是一个人在战斗。”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>33</ID>
+			<DefaultText>​“我……”奥黛娜叹息。“是呀，你说得对。谢谢你抽空，[Player Name]大人。”
+
+她躬了躬身，转身离开。</DefaultText>
+			<FemaleText>“我……”奥黛娜叹息。“是呀，你说得对。谢谢你抽空，[Player Name]女士。”
+
+她躬了躬身，转身离开。</FemaleText>
+		</Entry>
+		<Entry>
+			<ID>34</ID>
+			<DefaultText>​“大家称呼我为英雄。我经过任何地方，都获得无数的握手和赞美。十二人众把我当成代言人之类的。”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>35</ID>
+			<DefaultText>​“有空吗？希望跟你谈一谈。”</DefaultText>
+			<FemaleText/>
+		</Entry>
+	</Entries>
+</StringTableFile>

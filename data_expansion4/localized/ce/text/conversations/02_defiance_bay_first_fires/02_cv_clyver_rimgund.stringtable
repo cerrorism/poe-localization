@@ -1,0 +1,790 @@
+<?xml version="1.0" encoding="utf-8"?>
+<StringTableFile xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <Name>conversations\02_defiance_bay_first_fires\02_cv_clyver_rimgund</Name>
+  <EntryCount>101</EntryCount>
+  <Entries>
+    <Entry>
+      <ID>1</ID>
+      <DefaultText>[EN] Commander Clyver stands in front of a massive table, studying a map. His expression is set in a grim frown. "Refugees from every corner of the Dyrwood. The Dozens getting them all riled up about animancy. At this rate, we'll need twice the soldiers to patrol Defiance Bay."
+
+He opens his mouth to say something to one of his men, but he follows the soldier's gaze over his shoulder to you. "Yes? Can I help you with something?"
+[ZH] 正法长克莱维站在大桌前，研究着地图。他皱着眉，一脸愁容。“鹿林各地的难民不断涌进，十二人众又在煽动他们对铸魂学的仇恨。照这情况发展下去，我们得多出一倍兵力才能勉强维持反抗湾的秩序。”
+
+他正打算跟手下说话，随即顺着那士兵的眼神看到了你。“嗯？有什么事吗？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>2</ID>
+      <DefaultText>[EN] "Was there something else I can do for you?"
+[ZH] “还有什么能帮你的吗？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>3</ID>
+      <DefaultText>[EN] "Have you found that Vailian yet? Dunstan needs her research."
+[ZH] “你找到那瓦利亚人了吗？邓斯坦需要她的研究。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>4</ID>
+      <DefaultText>[EN] "What are you standing about for? Dunstan's waiting on that research."
+[ZH] “你还呆在这里做什么？邓斯坦在等着那研究。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>5</ID>
+      <DefaultText>[EN] "Dunstan will complete the first squad of forge knights in no time. Now the High Justice will want to have his forge masters at Fleetbreaker Castle create more."
+[ZH] “邓斯坦很快就会完成第一批锻炉骑士。现在高义爵希望沉舟堡的铸师能锻造更多的锻炉骑士。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>6</ID>
+      <DefaultText>[EN] "Commander Aranroed is scheduled to arrive at Anslög's Compass presently. The sooner she can return to Fleetbreaker Castle with that research, the better."
+[ZH] “阿岚罗伊正法长不久就会到达安斯罗格的罗经。她越早将研究带回沉舟堡，就越好。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>7</ID>
+      <DefaultText>[EN] Commander Clyver wipes a streak of blood from his forehead. "One minute, my justiciars were training the forge knights, and the next, they were being cut to pieces." 
+[ZH] 正法长克莱维抹了下额头前的血迹。“前一刻，正法士还在训练锻炉骑士，下一刻，他们就被那些锻炉骑士切成了碎片。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>8</ID>
+      <DefaultText>[EN] "Why don't you have enough soldiers?"
+[ZH] “为什么你的人手这么紧？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>9</ID>
+      <DefaultText>[EN] "You're in charge of the Crucible Knights?"
+[ZH] “你掌管坩埚骑士团？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>10</ID>
+      <DefaultText>[EN] "Goodbye."
+[ZH] “再见。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>11</ID>
+      <DefaultText>[EN] DEBUG: Set Conditions for Quest Resolution = True
+[ZH] </DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>12</ID>
+      <DefaultText>[EN] For a second, he looks as if he won't say anything, but he surrenders his resolve with a sigh. 
+
+"Fleetbreaker Castle. The High Justice has summoned almost half of my novitiates and more of my justiciars to a keep on the other side of New Heomar." Frustration flickers behind his eyes. "It's not for me to question the High Justice's orders, but it's left us short-handed. And mark me, we're just a couple sparks away from anarchy."
+[ZH] 有那么一片刻，你觉得他什么都不会说。不过随后他叹了口气，放弃了那决心。
+
+“沉舟堡。高义爵把我手下一半的见习骑士、还有不少正法士都调去新锡玛那头的要塞。”他眼中闪过一丝无奈。“我无权质疑高义爵的命令，但这使得我们人手不足。记住我的话——这城市离失控，只差一把火。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>14</ID>
+      <DefaultText>[EN] "I've got Vianna's notes."
+[ZH] “我得到了薇安娜的笔记。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>19</ID>
+      <DefaultText>[EN] "Tell me about the Knights of the Crucible."
+[ZH] “跟我说说坩埚骑士。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>20</ID>
+      <DefaultText>[EN] He crosses his hands behind his back. "We're the only professional army in Defiance Bay, or in the Dyrwood, for that matter. We defended the city in Hadret's day. We've improved our training since then, but Dunryd Row can certify that many of our officers come from good Dyrwoodan fighting stock."
+[ZH] 他双手背在身后。“我们是反抗湾——也是整个鹿林——唯一的正规军。从哈德莱特时代起我们就负责保卫这座城市。如今我们的训练更为严谨，遁亚路的人也能证明，我们的许多军官都来自战功卓着的鹿林家族。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>31</ID>
+      <DefaultText>[EN] "How may I be of assistance?"
+[ZH] “有什么能帮你的吗？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>40</ID>
+      <DefaultText>[EN] He nods. "Well done. Bring them to Dunstan at once. When you've finished, I may have more work for you."
+[ZH] 他点点头。“干得好。立即将其带给邓斯坦。完成之后，我可能有更多任务要交给你。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>41</ID>
+      <DefaultText>[EN] "I've made a copy of Vianna's research, and the High Justice has sent a courier to Anslög's Compass to retrieve it. The Dozens have gotten too active for the courier to come to Defiance Bay. And after Vianna's kidnapping, we've got to assume they know about our plans."
+
+He points the finger of one polished gauntlet at you. "That's why I'm sending you to deliver the research. You shouldn't be recognizable to the Dozens. Yet."
+[ZH] “我弄了份薇安娜研究的拷贝，高义爵已派送信至安斯罗格的罗经来取回该研究。十二人众活动太频繁了，信差不能到反抗湾来。在薇安娜被绑后，我们估计他们知道我们的计划。”
+
+他指尖指着你，手上的手套精致、光亮。“所以我派你去寄送这份研究。十二人众目前应该认不出你。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>43</ID>
+      <DefaultText>[EN] "Anslög's Compass is a small lagoon just north of Defiance Bay. Your contact will be a commander named Aranroed - she'll meet you by the docks.
+
+"Return to me when you've finished. The High Justice has made the expansion of the forge knights his top priority, which means it's mine as well."
+[ZH] “安斯罗格的罗经是反抗湾北侧的一处小礁湖。同你联系的是阿岚罗伊正法长——她会在码头处与你会面。
+
+“完成后就回来找我。高义爵将扩建锻炉骑士视为他的优先事务，那意味着我也该优先处理这事。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>44</ID>
+      <DefaultText>[EN] "Consider it done."
+[ZH] “包在我身上。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>45</ID>
+      <DefaultText>[EN] "I need to think about this."
+[ZH] “我得好好想想。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>46</ID>
+      <DefaultText>[EN] He scratches his graying beard. "I'll send word to Fleetbreaker Castle immediately. We clearly didn't understand the forge knights as well as we thought. For now, we'll have to continue recruiting the old-fashioned way."
+[ZH] 他挠了挠他那灰白胡子。“我会立即通知沉舟堡。我们显然不了解锻炉骑士。现在，我们会继续按原来的方法来招募士兵。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>47</ID>
+      <DefaultText>[EN] "I need an audience with Duc Aevar. I'd like to attend the hearings."
+[ZH] “我需要拜见艾瓦公爵。我希望参加听证会。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>48</ID>
+      <DefaultText>[EN] He arches an eyebrow. "If you want a favor, you'd better be prepared to pay your dues. And lately I've been having personnel issues..."
+[ZH] 他皱了下眉毛。“如果你希望别人帮你的话，你最好准备好偿还。最近我私事很多……”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>49</ID>
+      <DefaultText>[EN] "And we'll be glad to have you with us. Aevar will no doubt find your presence persuasive. And we need all possible support to see that he gives animancy a fair chance."
+[ZH] “有你加入我们，我们十分高兴。艾瓦无疑会发现有你到场，会很令人信服。我们需要任何可能的支援，来确保他对铸魂学有个公平交代。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>50</ID>
+      <DefaultText>[EN] Clyver looks at his map again. "I appreciate your help in retrieving the forge knight research, but I still need the plans delivered to the High Justice's courier. I'm afraid I can't address anything else until that's taken care of."
+[ZH] 克莱维再次看了看地图。“你取回了锻炉骑士的研究，对此我表示感激。不过我仍然需要将这计划寄送给高义爵的信差。我担心在搞定这事之前，我无暇顾及任何事。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>52</ID>
+      <DefaultText>[EN] "Forge Master Dunstan is working with an animancy scholar to build what we're calling forge knights - warriors that can patrol our streets without suffering fatigue, disobedience, or fear. Some agitator throws a rock at 'em, we don't have to worry about things getting out of hand.
+
+"He's constructed the armor, but we need the scholar's research. Unfortunately, she hasn't been around the last few times my novitiates have checked."
+[ZH] “铸师邓斯坦正同铸魂师合作，打算建造我们称之为‘锻炉骑士’的东西。锻炉骑士能在街道上巡逻，根本不用担心他们会疲惫，违抗命令或者有所恐惧。有些煽动人士给它们泼脏水，但我们没必要担心事情会失控。
+
+“他已经建造好了护甲，但我们需要那学者的研究。不幸的是，我手下见习骑士上几次去查看的时候，她都不在。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>53</ID>
+      <DefaultText>[EN] "Here in Defiance Bay, anyhow. The High Justice is the leader of our order, but he's currently stationed at Fleetbreaker Castle.
+
+"My job is to oversee our forces in Defiance Bay and to keep order for the duc."
+[ZH] “在反抗湾。高义爵是我们的骑士团首领，但他现在在沉舟堡。
+
+“我的职责是监察我们在反抗湾的队伍，并替公爵维护骑士团秩序。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>54</ID>
+      <DefaultText>[EN] "About that invitation to the animancy hearings..."
+[ZH] “关于铸魂学听证会的邀请……”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>55</ID>
+      <DefaultText>[EN] "Have you found Vianna's research for Dunstan? We can discuss favors once you've proven yourself."
+[ZH] “你找到邓斯坦所需的薇安娜研究吗？当你证明自己，完成这事后，我们再谈好处。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>56</ID>
+      <DefaultText>[EN] "I'd like to help you, but I can't until I see to the High Justice's directive. Orders are orders, even for me."
+[ZH] “我希望帮你，不过没高义爵的命令，我不能帮你。即便我这种人，都无法违抗。命令就是命令。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>58</ID>
+      <DefaultText>[EN] [Give him the Heart of White March.] "I have a gem you've been looking for..."
+[ZH] [将白际山之心交给他]“我找到了你一直在找的宝石……”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>59</ID>
+      <DefaultText>[EN] He gasps as looks at the glowing jewel in his hand. He closes his gauntlet around it, yet the soft light still seeps between his fingers. "Fine work indeed. I don't know how you managed this, but make sure you keep this between us."
+[ZH] 他惊讶得看着手中那发光的珠宝。他拿手套包着它，但指套尖仍然透出了微弱的光芒。“做得不错。我不知道你是怎么办到的，但别告诉其他人。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>60</ID>
+      <DefaultText>[EN] He looks at the jewel in your hands and scoffs. "A fake. And hardly a good one."
+
+He turns away from you. "Show yourself out."
+[ZH] 他看着你手中的珠宝，嘲笑着。“假的。还是粗劣的假货。”
+
+他转过身去。“出去吧。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>61</ID>
+      <DefaultText>[EN] "I understand you're looking for the Heart of White March. Interested in buying it from me?"
+[ZH] “我知道你在找白际山之心。想从我这买吗？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>62</ID>
+      <DefaultText>[EN] "With so many newcomers, can't you just recruit more soldiers?"
+[ZH] “有那么多新来的人，你就不能招募更多的士兵吗？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>63</ID>
+      <DefaultText>[EN] "More recruits means more training, which means more time from experienced soldiers that I don't have."
+
+He half-turns away from you. "Anyhow, I hardly see how this is any of your concern. But if you've got the time to ask me about it, then perhaps you've got time to do something constructive."
+[ZH] “更多的新兵意味着更多的训练，意味着老兵需要花更多时间去训练他们，我可没那么多时间。”
+
+他半转过身去。“总之，我觉得这应该不关你什么事。但你如果有时间来询问的话，也许你有时间来做些有意义的事。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>64</ID>
+      <DefaultText>[EN] "Quit being dramatic. You chose this career."
+[ZH] “别这么夸张。你自己选择这职业的。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>65</ID>
+      <DefaultText>[EN] A scowl darkens his expression. "It's more than just a career, and I've never regretted it for a second. My calling is to defend this city and everyone in it. Even swaggering ingrates like you."
+
+He takes a step closer while his officers look on silently. "And if you dragged yourself all the way over here just to blow hot air, then you've got time to do something constructive."
+[ZH] 他表情中有着一丝怒意。“不仅仅是职业而已，对此我从未后悔。我的职务是保护这城市，和这城市里的所有人。即便是像你这种傲慢、忘恩负义的人。”
+
+他朝你迈近了一步，其他人员则默默看着。“如果你大老远来这里只是为了扯些不切实际的东西，你肯定有时间来做些有意义的事。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>66</ID>
+      <DefaultText>[EN] "Is there any way I can help? I know how to handle myself."
+[ZH] “有什么能帮你的吗？我自己知道该怎么处理。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>67</ID>
+      <DefaultText>[EN] "What's wrong? Can't keep a bunch of desperate, homeless, half-starved civilians in line?"
+[ZH] “怎么了？管不好一群绝望、无家可归、并且饥饿着的市民？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>68</ID>
+      <DefaultText>[EN] "That's unfortunate."
+[ZH] “真不幸。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>69</ID>
+      <DefaultText>[EN] "And I suppose you know how to defend an entire city? How to patrol it with your forces at half-strength? How to police agitated masses without inciting them to violence?"
+
+He takes a step closer while his officers look on silently. "If you dragged yourself all the way over here just to blow hot air, then you've got time to do something constructive."
+[ZH] “我以为你知道怎么守卫整个城市？怎么派遣实力一般的部队来巡逻？怎么控制好情绪激动的人群，不煽动他们发生暴乱？”
+
+他朝你迈近了一步，其他人员则默默看着。“如果你大老远来这里只是为了扯些不切实际的东西，你肯定有时间来做些有意义的事。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>70</ID>
+      <DefaultText>[EN] "It is. And if you've got nothing better to do than state the obvious, you can help me out."
+[ZH] “确实。如果你除了陈述显而易见的事实外，就没有其它事好做。那么你可以来帮帮我。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>71</ID>
+      <DefaultText>[EN] He gives you a thin smile. "Always refreshing to meet someone who'd rather fix a problem than complain about it."
+[ZH] 他微微朝你笑了笑。“能遇见一个希望解决问题，而非抱怨问题的人，这的确令我耳目一新。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>72</ID>
+      <DefaultText>[EN] "Vianna lives with the rest of the scriveners out in Copperlane, but I haven't the soldiers to spare at the moment. Go to the scriveners' dormitory and see if you can find her. When you get the research, just bring it to Dunstan. This is his area of expertise, anyway."
+[ZH] “薇安娜同其他书记员一起，住在铜板巷。但当下我腾不出人手。你可以到书记员住所去，看看能不能找到她。当你拿到研究后，就把它带给邓斯坦。那毕竟是他的擅长领域。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>75</ID>
+      <DefaultText>[EN] "I can appreciate caution, but just remember where the real power in Defiance Bay lies. We're doing the work of the duc, after all."
+[ZH] “谨慎是件好事，不过得记住反抗湾真正实权在谁手上。我们毕竟是为公爵办事。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>76</ID>
+      <DefaultText>[EN] "We can talk once all these damn forge knights in the Keep have been taken down!"
+[ZH] “当解决完堡垒内的那些该死锻炉骑士后，我们再谈！”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>77</ID>
+      <DefaultText>[EN] "That might be for the best. The forge knights are obviously too unpredictable to use safely."
+[ZH] “也许那样最好。锻炉骑士显然有着太多的不确定性，无法安全使用。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>78</ID>
+      <DefaultText>[EN] "So lives were lost for nothing? Keep researching the forge knights - I'm sure you'll find a way to keep them under control. "
+[ZH] “那些生命就白白牺牲了？继续研究锻炉骑士——我确定你能找到方法控制住他们。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>79</ID>
+      <DefaultText>[EN] He nods. "I'm glad you agree with my assessment of the situation. And, if I'd listened to Dunstan, none of this would've happened in the first place. I won't make that mistake again."
+[ZH] 他点点头。“我很高兴，你能同意我对这一情况的看法。不过，当初我如果能听从邓斯坦的意见，这一切就不会发生了。我不会再犯那错误了。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>80</ID>
+      <DefaultText>[EN] He stares at you a moment, then smiles slightly. "It's a rare person who can get me to change my mind. Very well. We'll continue with the research, keeping only one forge knight active at a time, and under heavy guard."
+[ZH] 他稍微看了下你，然后轻微笑了下。“很少有人能让我改变想法。那好吧。我们会继续研究，每次只启用一名锻炉骑士，并派重兵把守观察。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>81</ID>
+      <DefaultText>[EN] "However, it's been brought to my attention that you're a close ally of House Doemenel. As much as I appreciate your help, we simply can't associate with criminals."
+[ZH] “但是，我注意到你是多伊门内家族的亲密盟友。虽然我对你的帮助表示感激，但我们不想同罪犯扯上关系。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>82</ID>
+      <DefaultText>[EN] "However, it's been brought to my attention that you're a close ally of the Dozens." He scowls. "I'm sure you understand that further association puts us in a precarious position."
+[ZH] “但是，我注意到你是十二人众的亲密盟友。”他怒视着你。“我很确定你知道，我们间的任何进一步联系都会置我们于危险境地。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>83</ID>
+      <DefaultText>[EN] "We just don't have the manpower."
+[ZH] “我们没有那人力。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>85</ID>
+      <DefaultText>[EN] "Was there more you needed me to do?"
+[ZH] “还需要我做其它事吗？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>86</ID>
+      <DefaultText>[EN] "I've decided I want to help your cause. What do you need me to do?"
+[ZH] “我决定帮助你。你想让我做什么？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>87</ID>
+      <DefaultText>[EN] He smiles warmly. "What may I do for you?"
+[ZH] 他热情地笑着。“能为你做些什么？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>88</ID>
+      <DefaultText>[EN] "Is this the research that you're looking for?"
+[ZH] “这就是你想找的研究吗？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>89</ID>
+      <DefaultText>[EN] Clyver examines the notes, nodding slowly. "This looks right. Take it to Dunstan right away - he's waiting by the forge. Come back when you've finished and I may have more work for you."
+[ZH] 克莱维检查着下笔记，缓慢点了点头。“应该没错。立即将它带给邓斯坦——他就在锻炉旁等着。完成之后就回来找我，我可能有更多任务要交给你。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>90</ID>
+      <DefaultText>[EN] "Once you've brought him the research, he can sell you any arms or armor if you have need. He forges and repairs all of our equipment - you won't find a more capable smith in Defiance Bay."
+[ZH] “你把研究交给他后，他就会向你出售任何武器、护甲。他锻造，修理我们的所有装备——你在反抗湾绝对找不到更能干的铁匠。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>92</ID>
+      <DefaultText>[EN] "Once you've brought him the research, he can sell you any arms or armor if you have need. He forges and repairs all of our equipment - you won't find a more capable smith in Defiance Bay."
+[ZH] “你把研究交给他后，他就会向你出售你需要的任何武器、护甲。他锻造、修理我们的所有装备——你在反抗湾绝对找不到更能干的铁匠。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>93</ID>
+      <DefaultText>[EN] "But after this, I expect they'll learn of your association with us, and they won't be too happy about it. Neither will the Doemenels." He snorts. "They're trying to expand the family business, and they resent us for standing in the way."
+[ZH] “但这事之后，我预计他们知道了你和我们间的关系，他们肯定不会感到高兴。多伊门内家族同样也不会高兴。”他冷哼一声。“他们打算扩张家族生意，于是因为我们碍到了他们而怨恨着我们。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>94</ID>
+      <DefaultText>[EN] "Now, we're responsible for patrolling the city and keeping the peace. With so many refugees pouring in from the countryside, that's become more important than ever. Unfortunately, that's earned us enemies, particularly among the Dozens and some of the more... enterprising families in Defiance Bay."
+[ZH] “现在，我们负责在城市里巡逻，维护和平。太多人从乡下蜂拥而至，这使得巡逻变得更加重要。不幸的是，这同样给我们招来了不少敌人，尤其是十二人众和反抗湾里某些更……有野心的家族。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>95</ID>
+      <DefaultText>[EN] "What do the Dozens have against you?"
+[ZH] “十二人众为什么敌视你们？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>96</ID>
+      <DefaultText>[EN] "Tell me about these 'enterprising families.'"
+[ZH] “跟我说说那些‘有野心’的家族。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>97</ID>
+      <DefaultText>[EN] "I see."
+[ZH] “我明白了。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>98</ID>
+      <DefaultText>[EN] He snorts. "They're demagogues and troublemakers. They forget that Defiance Bay is one of the largest cities in the world and not some frontier outpost.
+
+"Most of them are mercenaries on a good day and street thugs the rest of the time. Needless to say, they've no patience for law and order."
+[ZH] 他冷哼一声。“他们是些肇事的捣乱分子。他们忘记了反抗湾是最大的城市，而不是什么边境哨所。
+
+“他们大多数在好日子里是雇佣兵。其它时候，基本上就是街头恶棍。更不用说，他们不在乎法律和秩序。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>99</ID>
+      <DefaultText>[EN] "House Doemenel, namely. They're one of the city's oldest noble families and its largest criminal organization.
+
+"Their patriarch, Gedmar, has been trying to take advantage of the turmoil to expand his operations. We've kept on top of him, and he hasn't been too happy about that."
+[ZH] “指的是多伊门内家族。他们是城里最古老的贵族家族之一，也是最大的犯罪组织。
+
+“他们的元老，盖德玛——一直想利用这混乱来扩大他的行动。我们紧盯着他，他对此一直心怀不满。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>100</ID>
+      <DefaultText>[EN] "But the survivors owe their lives to your skill."
+
+He turns to you, his gaze tempered by respect. "You fought valiantly. Worthy of any seasoned soldier. In fact, I'm naming you an honorary justiciar. As a reward for your service, please accept this blade and armor worthy of a Knight of the Crucible. If there's anything else I can do for you, you need only ask."
+[ZH] “但是因为你，那些幸存者才能存活。”
+
+他朝向你，眼神中有着敬畏。“你战斗时很勇敢。不输于一名老兵。我要任命你为崇高的正法士。作为你的奖励，请接受这与坩埚骑士相匹配的剑和护甲。如果还有其他需要我的地方，直接就说好了。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>101</ID>
+      <DefaultText>[EN] "Animancy is tolerated in most parts of the Republics, but some Vailians prefer the community in Defiance Bay for their research. I hope she hasn't been forced out of the city - or worse."
+[ZH] “共和国的绝大地方都能容忍铸魂学，但是有些瓦利亚人更喜欢反抗湾的研究环境。希望她没被逐出城外——或者发生更糟的事。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>102</ID>
+      <DefaultText>[EN] Bank Node 115
+[ZH] </DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>103</ID>
+      <DefaultText>[EN] "High Justice? This sounds big."
+[ZH] “高义爵？这听起来是个很高的职位。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>104</ID>
+      <DefaultText>[EN] "Not much the Dozens DO recognize, other than things that make them feel threatened."
+[ZH] “除了那些对他们构成威胁的人外，十二人众可认不出其他人。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>105</ID>
+      <DefaultText>[EN] "Securing the city against the Dozens' agitating seems like a worthwhile goal. It's certainly too important to be entrusted to a common courier."
+[ZH] “确保城市人员不受十二人众的煽动听起来是个值得努力的目标。这显然太重要了，不能托付给普通信差。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>106</ID>
+      <DefaultText>[EN] "You sure you want to get yourself embroiled with this intrigue? We could always sneak a look at the research notes if we say yes..."
+[ZH] “你确定你想卷入这滩浑水？我们可以偷瞄一眼研究笔记……”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>107</ID>
+      <DefaultText>[EN] "'Yet.' Now there's a revealing word."
+[ZH] “尚未。这个词很说明问题。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>108</ID>
+      <DefaultText>[EN] "We're in the thick of it now, if the High Justice is involved. Considering a political career out here, [Player Name]?" 
+[ZH] “我们现在是最紧张的时刻，如果牵扯到高义爵。考虑过在这开始政治生涯吗，[Player Name]？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>109</ID>
+      <DefaultText>[EN] "Our city falling down around our heads, and those damned fools from the Dozens attack us in the streets. I'd like to hang every last one of them."
+[ZH] “我们的城市在分崩离析，而十二人众那群蠢货却在大街上袭击我们。我很想吊死他们每个人。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>110</ID>
+      <DefaultText>[EN] "But after this, I expect they'll learn of your association with us, and they won't be too happy about it. Neither will the Doemenels." He snorts. "They're trying to expand the family business, and they resent us for standing in the way.
+
+"I need someone I can trust, and you've proven your integrity both in my service and in Defiance Bay."
+[ZH] “但在此之后，我认为他们得知你与我们的关系了，因此他们不会太高兴。多伊门内家也不会。”他冷哼一声。“他们试图扩张家族企业，因为我们的干预他们非常恨我们。
+
+“我需要个能信任的人，而你在为我效劳和反抗湾时都证明了自己的正直。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>111</ID>
+      <DefaultText>[EN] "But after this, I expect they'll learn of your association with us, and they won't be too happy about it. Neither will the Doemenels." He snorts. "They're trying to expand the family business, and they resent us for standing in the way.
+
+"I need someone who can handle this without attracting undue attention. You've proven your discretion both in my service and in Defiance Bay."
+[ZH] “但在此之后，我认为他们得知你与我们的关系了，因此他们不会太高兴。多伊门内家也不会。”他发出哼声。“他们试图扩张家族企业，因为我们的干预他们非常恨我们。
+
+“我需要个能不引起过度注意力，且搞定这事的人。你在为我效劳和反抗湾时都证明了自己的明判力。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>112</ID>
+      <DefaultText>[EN] "But after this, I expect they'll learn of your association with us, and they won't be too happy about it. Neither will the Doemenels." He snorts. "They're trying to expand the family business, and they resent us for standing in the way.
+
+"I need someone who can handle any unexpected contingencies. You've proven yourself equal to any threat both in my service and in Defiance Bay."
+[ZH] “但在此之后，我认为他们得知你与我们的关系了，因此他们不会太高兴。多伊门内家也不会。”他冷哼一声。“他们试图扩张家族企业，因为我们的干预他们非常恨我们。
+
+“我需要个能处理任何意料外偶发情况的人。你在为我效劳和反抗湾时都证明了自己能胜任任何威胁。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>113</ID>
+      <DefaultText>[EN] "But after this, I expect they'll learn of your association with us, and they won't be too happy about it. Neither will the Doemenels." He snorts. "They're trying to expand the family business, and they resent us for standing in the way.
+
+"I need someone who can think quickly if the situation demands it. You've got a sharp tongue but a sharper mind, [Player Name]."
+[ZH] “但在此之后，我认为他们得知你与我们的关系了，因此他们不会太高兴。多伊门内家也不会。”他发出哼声。“他们试图扩张家族企业，因为我们的干预他们非常恨我们。
+
+“如果形势需要，我想要个思维敏捷的人。你不仅说话敏锐，而且头脑更敏锐，[Player Name]。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>114</ID>
+      <DefaultText>[EN] He stares at you a moment, then smiles slightly. "It's a rare person who can get me to change my mind. Still, I've come to trust you and your steadfast principles. Very well. We'll continue with the research, keeping only one forge knight active at a time, and under heavy guard."
+[ZH] 他盯着你看了一会，然后轻微一笑。“很少有人能让我改变主意。不过，我慢慢信任你和你坚定的原则了。那好吧。我们会继续研究，一次只保持一位锻炉骑士处于活动状态，且在严密看守下。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>115</ID>
+      <DefaultText>[EN] He nods. "Knowing how firmly you stand by your principles, I'm glad you agree with my assessment of the situation. And, if I'd listened to Dunstan, none of this would've happened in the first place. I won't make that mistake again."
+[ZH] 他点点头。“知道你如此坚定地遵守原则，很高兴你同意我对形势的评估。还有，如果我听了邓斯坦的话，这一切从头到尾都不可能发生了。我不会再犯这样的错。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>116</ID>
+      <DefaultText>[EN] "I understand that the Crucible Knights are attending the animancy hearings at the palace."
+[ZH] “我知道坩埚骑士们在宫殿开铸魂学听证会。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>117</ID>
+      <DefaultText>[EN] "Indeed." He clasps his hands behind his back. "Duc Aevar looks to the Knights for prudent counsel as well as defense. I suspect our future as a city and a nation will depend in no small part on how we handle this matter."
+[ZH] “确实。”他将双手交叉到背后。“艾瓦公爵向骑士寻求谨慎的建议和防御方面的事。我认为作为一个城市和国家，我们的未来在很大程度上将取决于我们如何处理此事。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>118</ID>
+      <DefaultText>[EN] "What do you think about animancy?"
+[ZH] “你怎么看铸魂学？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>119</ID>
+      <DefaultText>[EN] "We'd be fools not to investigate it further. I've seen what those researchers in Brackenbury can do - building constructs, diagnosing soul maladies, harnessing raw essence. There's great potential.
+
+"Detractors say that it's too dangerous, that it angers the gods. Superstition and nonsense. There are risks to delving into souls, of course, but the greater risk lies with doing nothing at all while the Legacy eats away at us."
+[ZH] “不深入调查我们就成傻子了。我见过蕨堡区那群研究员的本事——制造构装体、诊断灵魂疾病、驯服粗糙的灵魂精粹。潜力很大。
+
+“贬低者们说这太危险，而且会惹怒众神。都是迷信和胡扯。当然，深入研究灵魂确实有风险，但什么都不做，坐等遗祸侵蚀我们，风险只会更大。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>120</ID>
+      <DefaultText>[EN] "Despite what happened with the forge knights, animancy merits further study in other contexts. There's much yet that animancers could do to cure soul maladies, strengthen essence, perhaps even ameliorate the effects of the Legacy."
+
+He scratches his chin. "We won't know until we try. And we can't afford to sit on our hands while our rivals watch us grow weak."
+[ZH] “不管锻炉骑士到底出了什么事，铸魂学都值得深入钻研。铸魂师能做的还有很多，比如治疗灵魂疾病，强化灵魂精粹，甚至减轻遗祸的效果。”
+
+他挠了挠下巴。“不试的话我们永远不知道。而且我们也承受不起什么都不做，让敌人看着我们变弱。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>121</ID>
+      <DefaultText>[EN] "Tell me about the hearings."
+[ZH] “跟我说说听证会。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>122</ID>
+      <DefaultText>[EN] He gives you a gruff frown. "They're progressing slower than I'd like. The Dozens raise a ruckus whenever anyone so much as mentions animancy, and the Doemenels are obfuscating matters on purpose. Nevertheless, I'm confident Aevar will see reason eventually."
+[ZH] 他不友好地朝你皱了皱眉头。“他们的进度比我想要的还慢。只要有人哪怕提及铸魂学，十二人众就引起骚动，多伊门内家也故意妨碍这件事。不管怎样，我相信艾瓦最终会明白。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>123</ID>
+      <DefaultText>[EN] "Let's talk about something else."
+[ZH] “让我们说说其它事吧。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>127</ID>
+      <DefaultText>[EN] "Indeed."
+[ZH] “确实。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>128</ID>
+      <DefaultText>[EN] [Lie] "Indeed."
+[ZH] [说谎]“确实。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>129</ID>
+      <DefaultText>[EN] "I'll make sure he sees reason."
+[ZH] “我会确保他想明白的。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>131</ID>
+      <DefaultText>[EN] "And we'll be glad to have you with us. Even with your... colorful reputation, Aevar will no doubt find your presence persuasive. And we need all possible support to see that he gives animancy a fair chance."
+[ZH] “我们很高兴有你的加入。甚至只要你的……名气在，艾瓦也无疑会认为你的到来很有说服力。我们需要所有可能的支援来确保他给铸魂学一次机会。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>132</ID>
+      <DefaultText>[EN] "I knew they were trouble, but I couldn't imagine the Dozens would dare..." He shakes his head. "They shall pay for the marshal's death tenfold."
+[ZH] “我就知道他们是祸害，但无法想像十二人众竟敢……”他摇摇头。“他们会为司令的十重死亡付出代价。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>133</ID>
+      <DefaultText>[EN] "Damn Gedmar Doemenel and damn his fool ambition." He shakes his head. "I knew he was ambitious, but I never dreamed he'd murder a marshal in this very keep."
+[ZH] “该死的盖德玛·多伊门内和他愚蠢的野心。”他摇摇头。“我就知道他野心勃勃，但我从没想过他会在这要塞里杀死一位司令。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>134</ID>
+      <DefaultText>[EN] "As a guest of the Knights? Given your ties to certain... criminal elements in Brackenbury, I'm afraid that's out of the question."
+[ZH] “作为骑士团的客人？鉴于你与某些……蕨堡区罪犯的关系，恐怕这不可能了。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>135</ID>
+      <DefaultText>[EN] "As a guest of the Knights? Given your ties to those troublemakers at the expedition hall, I'm afraid that's out of the question."
+[ZH] “作为骑士团的客人？鉴于你与探险大厅那些惹是生非者的关系，恐怕这不可能了。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+  </Entries>
+</StringTableFile>

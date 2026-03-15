@@ -1,0 +1,93 @@
+<?xml version="1.0" encoding="utf-8"?>
+<StringTableFile xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <Name>quests\px2_00_stalwart_village\px2_00_qst_tax_collector</Name>
+  <NextEntryID>1</NextEntryID>
+  <EntryCount>17</EntryCount>
+  <Entries>
+    <Entry>
+      <ID>0</ID>
+      <DefaultText>Risk Tolerance</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>1</ID>
+      <DefaultText>Meet Nesta in the Gref's Rest in Stalwart Village.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>2</ID>
+      <DefaultText>Meet Nesta outside the fishery in Stalwart Village.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>3</ID>
+      <DefaultText>Meet Nesta in the Stalwart mines in Stalwart Village.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>4</ID>
+      <DefaultText>Meet Nesta at the White Forge in Durgan's Battery.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>5</ID>
+      <DefaultText>Rescue Nesta from the brigands outside Durgan's Battery.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>6</ID>
+      <DefaultText>Meet Nesta at the White Forge in Durgan's Battery.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>7</ID>
+      <DefaultText>Return to Tarfos.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>10000</ID>
+      <DefaultText>Mayor Tarfos wants me to escort Nesta around Stalwart and help hammer out the terms for a trade agreement with Defiance Bay. Tarfos has no confidence in his own negotiation abilities, so he wants me to handle it instead.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>10001</ID>
+      <DefaultText>Nesta is waiting for me inside the Gref's Rest. I'll have to meet with her to start the trade negotiation.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>10002</ID>
+      <DefaultText>Nesta wants to meet me outside the fishery in Stalwart Village. She said something about the fishery's operation being a liability to Stalwart's prosperity.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>10003</ID>
+      <DefaultText>Nesta has moved on to the Stalwart mines to assess the security of the mines. She'll be waiting for me near the foreman's office.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>10004</ID>
+      <DefaultText>Nesta wants to meet at the White Forge in Durgan's Battery. She has concerns about the skill of the smiths assigned to the Forge.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>10005</ID>
+      <DefaultText>Nesta is being pursued by brigands outside Durgan's Battery. I doubt she can handle them on her own.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>10006</ID>
+      <DefaultText>Now that the incident with the brigands is over, Nesta has resumed her journey to the White Forge in Durgan's Battery. She says she'll meet me there.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>10007</ID>
+      <DefaultText>I negotiated a rough draft of the trade agreement with Nesta. Tarfos will be eager to hear how things turned out. He should still be waiting near the mines in Stalwart.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>30000</ID>
+      <DefaultText>I successfully negotiated a trade agreement between Stalwart and Defiance Bay.</DefaultText>
+      <FemaleText />
+    </Entry>
+  </Entries>
+</StringTableFile>

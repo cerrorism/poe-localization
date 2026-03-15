@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<StringTableFile xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <Name>conversations\06_stronghold\06_bs_gramrfel_prisoner</Name>
+  <EntryCount>6</EntryCount>
+  <Entries>
+    <Entry>
+      <ID>1</ID>
+      <DefaultText>[EN] "Hrm. A fine place to find myself." 
+[ZH] ​“嗯。地方不错。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>2</ID>
+      <DefaultText>[EN] "I don't suppose I could convince you to release me out of the kindness of your own heart?" 
+[ZH] ​“我该不会能够说服你，出于你善良的之心，放我走吧？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>3</ID>
+      <DefaultText>[EN] "If you cut down all your captives, you'll find yourself rather alone down here." 
+[ZH] ​“如果这里的战俘少了，你会觉得很孤单的。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>4</ID>
+      <DefaultText>[EN] "You... have a monstrous appetite for inflicting pain. I recognize the affliction, you see." 
+[ZH] ​“你……对负面效果有着巨大的兴趣。我懂得那种负面效果。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>5</ID>
+      <DefaultText>[EN] "Will you leave me to rot in here? Let me free! You'll profit by it." 
+[ZH] ​“你就留我在这腐烂？放了我吧！会有你的好处的。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>6</ID>
+      <DefaultText>[EN] "You... find me at a bad time... my lord." 
+[ZH] ​“大人，现在有点不合时宜。”</DefaultText>
+      <FemaleText>[EN] "You... find me at a bad time... my lady." 
+[ZH] “大人，现在有点不合时宜。”</FemaleText>
+      <GenderNeutralText/>
+    </Entry>
+  </Entries>
+</StringTableFile>

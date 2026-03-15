@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<StringTableFile xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <Name>conversations\px1_00_stalwart_village\px1_00_bs_inn_drunkard</Name>
+  <EntryCount>4</EntryCount>
+  <Entries>
+    <Entry>
+      <ID>1</ID>
+      <DefaultText>[EN] "Here's to - hic - surviving another day in this frozen pit!" 
+[ZH] ​“干杯——敬又在这个寒冷的鬼地方多活了一天！”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>2</ID>
+      <DefaultText>[EN] "Raise a drink to the ogre-slayer!"
+[ZH] ​“让我们为巨魔屠杀者干杯！”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>3</ID>
+      <DefaultText>[EN] "Just three more and then you can cut me off, Haefic. Haeferin. Havoc?"
+[ZH] ​“再来三杯，你就可以干掉我了，Haefic，Haeferin，Havoc？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>4</ID>
+      <DefaultText>[EN] "Wow, they still let you in here, huh? Have a drink!" 
+[ZH] ​“哇，他们竟然还让你进来？来喝一杯！”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+  </Entries>
+</StringTableFile>

@@ -1,0 +1,91 @@
+<?xml version="1.0" encoding="utf-8"?>
+<StringTableFile xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <Name>quests\px2_05_wildernesses\px2_05_tsk_bogged_down</Name>
+  <EntryCount>12</EntryCount>
+  <Entries>
+    <Entry>
+      <ID>0</ID>
+      <DefaultText>[EN] Bogged Down
+[ZH] 深陷泥潭</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>1</ID>
+      <DefaultText>[EN] Find Benno.
+[ZH] 找到贝诺。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>2</ID>
+      <DefaultText>[EN] Find a way to free Benno.
+[ZH] 想办法解放贝诺。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>10000</ID>
+      <DefaultText>[EN] A pair of traders was split up after their cart became mired in the bog. Their trip to Stalwart's on hold until the two are reunited.
+[ZH] 在一对贸易商的马车陷入泥沼地后，他们分开了。直到两人重聚前，他们前往坚忍村的旅程只好暂缓。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>10001</ID>
+      <DefaultText>[EN] Herla's waiting on her partner, Benno, so they can get back to the business of taking her wares to Stalwart. It seems he's run off into the bog in a fit of temper. She'd like me to track him down.
+[ZH] 赫拉在等待着她的伙伴，贝诺，这样他们才可以继续带着她的货物前往坚忍村做生意。看来他一怒之下跑到了泥沼里去。她希望我能追踪到他。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>10002</ID>
+      <DefaultText>[EN] It looks like Benno's fallen awry of a magical trap of some kind. He seems to think it has something to do with the locals. I may be able to find more clues nearby.
+[ZH] 看起来贝诺落入了某种魔法陷阱中。他认为这一定跟当地人有关系。我也许可以在附近找到一点线索。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>20000</ID>
+      <DefaultText>[EN] I found a letter referring to a ritual circle in the bog. It seems like this 'Badrwn' might know how it works.
+[ZH] 我在泥沼中找到了一封提到仪式阵的信。看起来这个巴德温也许知道它是如何运作的。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>20001</ID>
+      <DefaultText>[EN] I've found a note on the corpse of a wizard describing some of the symbols around the ritual circle. Perhaps this will help me get Benno out of the trap.
+[ZH] 我在一名法师的尸体上找到了一张便条，一个仪式阵围绕着一些符号。也许这能够帮助贝诺摆脱陷阱。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>30000</ID>
+      <DefaultText>[EN] Someone critical to this quest has died.
+[ZH] 这个任务的某个关键人物已经死了。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>30001</ID>
+      <DefaultText>[EN] I was able to free Benno from the ritual circle, after dealing with some resentful spirits. Unaltered by their magic, Benno remains his usual charming self. 
+[ZH] 在处理掉一些恶灵之后，我成功地将贝诺从仪式阵中解救了出来。没有被他们的魔法改变，贝诺还是一如既往地讨人喜欢。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>30002</ID>
+      <DefaultText>[EN] Benno was freed from the ritual circle once a cadre of bound spirits had a go at 'improving' upon his personality. He seems more polite, at the very least. With luck he'll make the best of his new outlook on life.
+[ZH] 在一群束缚的灵体尝试‘改进了’他的性格后，贝诺被从仪式圈中解救了出来。至少，他看起来更加有礼貌了。幸运的话，他将可以充分利用他对人生新的视角。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>40001</ID>
+      <DefaultText>[EN] A wayward trader has gotten himself trapped inside some kind of magical barrier. He's rather desperate to be released.
+[ZH] 一个任性的贸易商让自己落入了某种魔法屏障之中。他极度渴望被释放。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+  </Entries>
+</StringTableFile>

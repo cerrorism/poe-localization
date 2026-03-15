@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="utf-8"?>
+<StringTableFile xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+	<Name>conversations\px1_03_wilderness\px1_03_cv_lagufaeth_nests</Name>
+	<NextEntryID>1</NextEntryID>
+	<EntryCount>9</EntryCount>
+	<Entries>
+
+		<Entry>
+			<ID>1</ID>
+			<DefaultText>​你凝视着水池。池水很干净，但你什么都看不见。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>2</ID>
+			<DefaultText>​你的斗篷撩起一阵水花。你认为你看到了……
+
+但不对，那只是深处的水泡。这个池子是空的。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>3</ID>
+			<DefaultText>​转向第三个池子，你看到湖底有个彩色圆形的东西。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>4</ID>
+			<DefaultText>​你感觉有人轻轻推了你的后背。
+
+你转过身去。但身后并没有人，但你又感到有人再推你了。
+
+有什么东西在你的包裹里乱动。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>5</ID>
+			<DefaultText>​你打开你的包裹然后听到了一声嘟囔。当你翻东西的时候，你的手突然碰到了什么光滑的东西。
+
+是一个鱼人小宝宝。它好奇地看着你，身上还有蛋壳的碎片。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>6</ID>
+			<DefaultText>​“你是他它出生后看到的第一个人。它现在把你当成爸爸了。这个四只胳膊的鱼宝宝现在是你的儿子了。”
+
+艾德尔笑容满面。“我真为你感到高兴。”</DefaultText>
+			<FemaleText>“你是她它出生后看到的第一个人。它现在把你当成妈妈了。这个四只胳膊的鱼宝宝现在是你的儿子了。”
+
+艾德尔笑容满面。“我真为你感到高兴。”</FemaleText>
+		</Entry>
+		<Entry>
+			<ID>7</ID>
+			<DefaultText>​[带上它]</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>8</ID>
+			<DefaultText>​[不管它]</DefaultText>
+			<FemaleText/>
+		</Entry>
+		
+		<Entry>
+			<ID>10</ID>
+			<DefaultText>​你的身体在温暖的水里感到有些刺痛，你潜了下去，然后把那个球状的东西捞了出来。它比看起来的要重，而且表面很光滑。
+
+你把它放进了包里。</DefaultText>
+			<FemaleText/>
+		</Entry>
+	</Entries>
+</StringTableFile>

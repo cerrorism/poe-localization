@@ -1,0 +1,511 @@
+<?xml version="1.0" encoding="utf-8"?>
+<StringTableFile xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <Name>conversations\player_voice_set_m_stoic</Name>
+  <EntryCount>72</EntryCount>
+  <Entries>
+    <Entry>
+      <ID>1</ID>
+      <DefaultText>[EN] "Yeah?"
+[ZH] “什么事？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>2</ID>
+      <DefaultText>[EN] "Hm?"
+[ZH] “嗯？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>3</ID>
+      <DefaultText>[EN] "Huh?"
+[ZH] “哈？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>4</ID>
+      <DefaultText>[EN] "Sure."
+[ZH] “当然。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>5</ID>
+      <DefaultText>[EN] "Right."
+[ZH] “哦，对。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>6</ID>
+      <DefaultText>[EN] "Mm-hm."
+[ZH] “嗯哼。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>7</ID>
+      <DefaultText>[EN] "Let's go."
+[ZH] “我们走。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>8</ID>
+      <DefaultText>[EN] "Take 'em down."
+[ZH] “干掉他们。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>9</ID>
+      <DefaultText>[EN] "Raaaargh!"
+[ZH] “啊啊啊！”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>10</ID>
+      <DefaultText>[EN] [Coughing] "Ugh."
+[ZH] “啊。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>11</ID>
+      <DefaultText>[EN] "Looks bad."
+[ZH] “看上去很糟。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>12</ID>
+      <DefaultText>[EN] "I'm bleeding."
+[ZH] “我流血不止。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>13</ID>
+      <DefaultText>[EN] [Grunt/cry]
+[ZH] [咕噜声/哭泣]</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>14</ID>
+      <DefaultText>[EN] [Grunt/cry]
+[ZH] [咕噜声/哭泣]</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>15</ID>
+      <DefaultText>[EN] [Grunt/cry]
+[ZH] [咕噜声/哭泣]</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>16</ID>
+      <DefaultText>[EN] [Death grunt/cry]
+[ZH] [濒死咕哝/呼喊]</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>17</ID>
+      <DefaultText>[EN] [Death grunt/cry]
+[ZH] [濒死咕哝/呼喊]</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>18</ID>
+      <DefaultText>[EN] [Death grunt/cry]
+[ZH] [濒死咕哝/呼喊]</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>19</ID>
+      <DefaultText>[EN] "Could use some rest."
+[ZH] “需要休息一下。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>20</ID>
+      <DefaultText>[EN] "Ready to sleep like the dead."
+[ZH] “准备好睡得像死猪一样了。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>21</ID>
+      <DefaultText>[EN] [Yawn.]
+[ZH] [打哈欠]</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>22</ID>
+      <DefaultText>[EN] "No!"
+[ZH] “不！”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>23</ID>
+      <DefaultText>[EN] "Fight it!"
+[ZH] “坚持！”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>24</ID>
+      <DefaultText>[EN] "No, damn it!"
+[ZH] “不，他妈的！”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>25</ID>
+      <DefaultText>[EN] "Keep your guard up!"
+[ZH] “保持警惕！”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>26</ID>
+      <DefaultText>[EN] "Watch it!"
+[ZH] “小心！”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>27</ID>
+      <DefaultText>[EN] "Down by one!"
+[ZH] “倒下一个！”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>28</ID>
+      <DefaultText>[EN] "Lost another!"
+[ZH] “又一个！”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>29</ID>
+      <DefaultText>[EN] "No good."
+[ZH] “不妙。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>30</ID>
+      <DefaultText>[EN] "Got 'em."
+[ZH] “逮到他们了。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>31</ID>
+      <DefaultText>[EN] "Almost..."
+[ZH] “差点……”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>32</ID>
+      <DefaultText>[EN] "Can't move now."
+[ZH] “现在动不了。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>33</ID>
+      <DefaultText>[EN] "Nice 'n slow."
+[ZH] “慢点。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>34</ID>
+      <DefaultText>[EN] "Keeping quiet."
+[ZH] “保持安静。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>35</ID>
+      <DefaultText>[EN] "Steady does it."
+[ZH] “稳点。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>36</ID>
+      <DefaultText>[EN] "Stop that!"
+[ZH] “停下！”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>37</ID>
+      <DefaultText>[EN] "Enough!"
+[ZH] “够了！”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>38</ID>
+      <DefaultText>[EN] "On your side!"
+[ZH] “你旁边！”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>39</ID>
+      <DefaultText>[EN] "Found something."
+[ZH] “有发现。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>40</ID>
+      <DefaultText>[EN] "Worth a look."
+[ZH] “值得一看。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>41</ID>
+      <DefaultText>[EN] "I'll get it open."
+[ZH] “我去打开。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>42</ID>
+      <DefaultText>[EN] "Bye."
+[ZH] “再见。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>43</ID>
+      <DefaultText>[EN] "Enemies ahead."
+[ZH] “前方有敌人。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>44</ID>
+      <DefaultText>[EN] "Not worth it!"
+[ZH] “不值得！”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>45</ID>
+      <DefaultText>[EN] [Effort grunt]
+[ZH] [尝试的咕噜声]</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>46</ID>
+      <DefaultText>[EN] [Effort grunt]
+[ZH] [尝试的咕噜声]</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>47</ID>
+      <DefaultText>[EN] [Effort grunt]
+[ZH] [尝试的咕噜声]</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>48</ID>
+      <DefaultText>[EN] [Pained grunt]
+[ZH] [痛苦的咕噜声]</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>49</ID>
+      <DefaultText>[EN] [Pained grunt]
+[ZH] [痛苦的咕噜声]</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>50</ID>
+      <DefaultText>[EN] [Pained grunt]
+[ZH] [痛苦的咕噜声]</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>51</ID>
+      <DefaultText>[EN] [Coughing] "That doesn't feel right."
+[ZH] [咳嗽]“这感觉不太对。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>52</ID>
+      <DefaultText>[EN] "That's not supposed to happen."
+[ZH] “不该是这样的。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>53</ID>
+      <DefaultText>[EN] "I've got it."
+[ZH] “我得手了。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>54</ID>
+      <DefaultText>[EN] "Not happening."
+[ZH] “不是真的。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>55</ID>
+      <DefaultText>[EN] "Finished."
+[ZH] “结束了。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>56</ID>
+      <DefaultText>[EN] "I'm stuck."
+[ZH] “我被困住了。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>57</ID>
+      <DefaultText>[EN] "Follow me."
+[ZH] “跟着我。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>58</ID>
+      <DefaultText>[EN] "A ulu thenn."
+[ZH] “A ulu thenn.”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>59</ID>
+      <DefaultText>[EN] "Moeith ixi anath."
+[ZH] “Moeith ixi anath.”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>60</ID>
+      <DefaultText>[EN] "Lavaru bion sik."
+[ZH] “Lavaru bion sik.”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>61</ID>
+      <DefaultText>[EN] "Brith u lichna."
+[ZH] “Brith u lichna.”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>62</ID>
+      <DefaultText>[EN] "Athek werthan roth."
+[ZH] “Athek werthan roth.”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>63</ID>
+      <DefaultText>[EN] "Join arms!"
+[ZH] “加入战斗！”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>64</ID>
+      <DefaultText>[EN] "Attack!"
+[ZH] “进攻！”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>65</ID>
+      <DefaultText>[EN] "I bring your end."
+[ZH] “我会终结你的。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>66</ID>
+      <DefaultText>[EN] "Craeft afyllath thyr lim..."
+[ZH] “Craeft afyllath thyr lim...”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>67</ID>
+      <DefaultText>[EN] "Cwethe sealmes mihtum..."
+[ZH] “Cwethe sealmes mihtum...”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>68</ID>
+      <DefaultText>[EN] "Werde byldan sawel..."
+[ZH] “Werde byldan sawel...”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>69</ID>
+      <DefaultText>[EN] "Cro ak ten!"
+[ZH] “Cro ak ten!”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>70</ID>
+      <DefaultText>[EN] "Sak ri thu!"
+[ZH] “Sak ri thu!”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>71</ID>
+      <DefaultText>[EN] "Ix maru!"
+[ZH] “Ix maru!”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>72</ID>
+      <DefaultText>[EN] [Unintelligible, layered whispers]
+[ZH] [莫名其妙，一阵阵的窃窃私语]</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+  </Entries>
+</StringTableFile>

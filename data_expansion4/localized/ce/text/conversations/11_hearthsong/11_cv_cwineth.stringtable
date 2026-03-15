@@ -1,0 +1,514 @@
+<?xml version="1.0" encoding="utf-8"?>
+<StringTableFile xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <Name>conversations\11_hearthsong\11_cv_cwineth</Name>
+  <EntryCount>59</EntryCount>
+  <Entries>
+    <Entry>
+      <ID>1</ID>
+      <DefaultText>[EN] A slender woman in dusty leathers locks eyes with you. "It's good to see someone from more... civilized lands around here." Her unkempt hair sprouts in wavy black tufts. Despite the fine features that sculpt her face, a cleft chin completes her boyish appearance.
+[ZH] 一名身穿灰尘斑斑皮革的瘦削女子与你四目相接。“在这鬼地方看到来自……比较文明土地的人，还真是让人欣慰。”她那蓬乱的黑发卷曲地张扬着，虽然五官精致，但下巴上的凹痕让她的脸多了几分少年气。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>2</ID>
+      <DefaultText>[EN] Cwineth hides in the tall underbrush. Twigs poke out of her hair. Chunks of dried mud cling waist-high to her leather leggings. "Quiet. Keep low." 
+[ZH] 席纹尼丝藏身于茂密的灌木丛中，头发上沾着树枝，皮革绑腿及腰处黏着干泥块。“安静。趴低。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>3</ID>
+      <DefaultText>[EN] "Hurry. The expedition will camp at the Northweald, by the ruins next to the pilgrim's path. Good luck."
+[ZH] “快点。探险队会在北旷野扎营，就在朝圣者信道的遗迹旁边。祝你好运。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>4</ID>
+      <DefaultText>[EN] "Friend... have you come back to reconsider my proposal?"
+[ZH] “朋友……你回来是要重新考虑我的提议吗？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>5</ID>
+      <DefaultText>[EN] "What help do you need?"
+[ZH] “你需要什么帮助？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>6</ID>
+      <DefaultText>[EN] "I'm busy, perhaps another time."
+[ZH] “我很忙，或许下次吧。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>7</ID>
+      <DefaultText>[EN] "My friends have drawn some... unwanted attention." Cwineth looks to both sides, scanning for uninvited listeners.
+
+"Glanfathan scouts... and not just any mob of local zealots, the Fangs!" She pauses to let the name settle in the air. "The Fangs are a brutal, relentless bunch - eager to make an example of troublesome outsiders."
+[ZH] “我的同伴惹来了些……不该惹的注意。”席纹尼丝左右张望，似乎在确认四周没有不速之客。
+
+“是格兰芬瑟的斥候……而且不只是什么当地的狂热暴徒，是‘尖牙’！”她停了一下，仿佛等你消化这个名字的份量。“尖牙极其野蛮、残忍——最爱拿‘麻烦的异族人’来立威。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>8</ID>
+      <DefaultText>[EN] "I'll help you warn the expedition."
+[ZH] “我会帮助你警告探险队的。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>9</ID>
+      <DefaultText>[EN] Cwineth, her gloved hands half-buried on the waves of her rebellious hair, watches your approach incredulous. "You did it!" Her dimples frame a beaming smile.
+
+She lets out a sigh of relief and wags her finger at you. "We'll be chanting your name back in the Gift. Everyone will know what you've done for us, I promise."
+[ZH] 席纹尼丝那带着手套的手半插在凌乱的头发里，用狐疑的眼神看着你走过来。“你做到了！”她笑了，露出两个酒窝。
+
+她长舒了一口气，向你摆着手。“我们会在福地传颂你的事迹的。我保证，所有人都会知道你为我们做的事情。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>10</ID>
+      <DefaultText>[EN] "Without your help, my friends are as good as dead. Please, help me save them."
+[ZH] “没有你的帮助，我的朋友必死无疑。求你了，请帮助我救救他们。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>11</ID>
+      <DefaultText>[EN] "I'd like to learn from your skills."
+[ZH] “我想向你学习。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>12</ID>
+      <DefaultText>[EN] "I prefer good coin, instead."
+[ZH] “我更喜欢钱。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>13</ID>
+      <DefaultText>[EN] "No reward is necessary."
+[ZH] “不需要什么报酬。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>14</ID>
+      <DefaultText>[EN] Cwineth nods enthusiastically, "I was hoping you'd say that." She removes the gloves from her hands, stowing them in her back pocket.
+
+"When you spend as much time as I do in the ruins, you learn to strike first... and to strike without warning."
+
+She holds her estoc out in front of her, its blade parallel to the ground. "The key is efficiency of movement."
+[ZH] 席纹尼丝热情地点点头，“我就希望你这么说。”她摘下手套，把他们放在后面的口袋里。
+
+“当你花在遗迹的时间和我一样长的时候，你首先要学习如何突袭……而且是不带预兆的突袭。”
+
+她手持穿甲剑，剑锋与地面平行。“关键是要迅速移动。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>15</ID>
+      <DefaultText>[EN] "Only a fool works for charity," she says with a wink.
+
+She counts out a large sum of copper. "I wish I had the coin to match my gratitude, but this will have to suffice."
+
+With that, she nods and turns to leave. "Thank you again my friend, we will not forget what you did for us this day."
+[ZH] “只有傻子才做无用功，”她眨了下眼。
+
+她数出一堆硬币。“我希望我有足够的钱来表达我的感激之情，但是这应该足够了。”
+
+拿着那个，她点了下头离开了。“再次谢谢你，我的朋友，我们不会忘记你今天为我们所做的一切。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>16</ID>
+      <DefaultText>[EN] Cwineth's eyes widen. "If... are you-?" She shakes her head and smiles, her dimples turning flush.
+
+"Your generosity humbles me, but I pay my debts. If you change your mind, meet me at Expedition Hall in Defiance Bay."
+
+She bows deeply. "Until then my friend, I bid you farewell."
+[ZH] 席纹尼丝睁大了双眼。“如果……你是——？”她摇了摇头，笑了，露出两个酒窝。
+
+“在你的慷慨大方面前，我是多么卑微啊，但是我也付出了代价。如果你改变了注意，来反抗湾的探险大厅和我见面。”
+
+她深深地鞠了一躬。“直到那时之前，我的朋友，祝你保重。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>17</ID>
+      <DefaultText>[EN] "I'm learning firsthand the many shortcomings of Glanfathan hospitality." Her gloved hands come to rest on the pommel of a long estoc cinched low on her hip.
+
+"I can almost forgive the hostility toward outsiders, but the temperate taverns and these watered-down drinks... inexcusable."
+[ZH] “我现在可是亲身体会到格兰芬瑟人待客之道有多拙劣了。”她戴着手套的手搭在垂挂腰间的穿甲剑的剑柄上。
+
+“对外族人的敌意我勉强还能忍，但这些没气的酒馆，还有这种稀到像是水的酒……不可原谅。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>18</ID>
+      <DefaultText>[EN] "I hope I don't seem too forward, but I need to help my friends and you look like the right person for the job." A sly smile carves a dimple on her cheek.
+
+"Which is to say, you're not Glanfathan... making you the closest thing I've got to an ally in this paranoid land." She gives you a coquettish sideways glance. "And allies, well, they help each other, do they not?"
+[ZH] “希望我不算太冒昧，但是我需要去帮助我的朋友，而你看上去正合适这个工作。”笑脸牵出她脸颊上的酒窝。
+
+“也就是说，你不是格兰芬瑟人……这使你成为了我在这个混乱的地方最接近盟友的人。”她朝你斜睨一眼。“而盟友嘛……自然得互相帮助，不是吗？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>19</ID>
+      <DefaultText>[EN] "Who are you?"
+[ZH] “你是谁？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>20</ID>
+      <DefaultText>[EN] "Tell me more about your expedition."
+[ZH] “跟我讲讲你的探险经历。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>22</ID>
+      <DefaultText>[EN] "As for why I need your help," her smile widens as she speaks, "I need someone to warn the expedition that trouble is coming... and I need someone ready to fight, if it comes to that."
+
+She taps her hand on the pommel of her estoc. "With any luck, we'll reach my friends before the Fangs do. But if not, the Fangs have a reputation to uphold, so this might require spilling blood."
+[ZH] “至于我需要你做什么嘛，”她的笑容慢慢浮现，“我得有人帮我去警告探险队有麻烦要来了……还得有人准备好，如果真的打起来，也能杀出一条血路。”
+
+她拍了拍腰间穿甲剑的剑柄。“如果我们运气好，就能赶在尖牙之前找到我朋友。但要是来不及，尖牙可有名声要维持——那可就不是单靠说话能解决的事了。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>24</ID>
+      <DefaultText>[EN] "I hope I don't seem too forward, but I've heard of you." A sly smile carves a dimple on her cheek. "You're famed among the Dozens... and that makes us allies." She gives you a coquettish sideways glance. "And allies, well, they help each other, do they not?"
+[ZH] “希望我不算太冒昧……但我听过你的名号。”笑脸牵出她脸颊上的酒窝。“你在十二人众里可算有些声望——那就代表我们是盟友了。”她朝你斜睨一眼。“而盟友嘛……自然得互相帮助，不是吗？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>26</ID>
+      <DefaultText>[EN] "I like to think we're on a mission of reclamation." Cwineth darts a shrewd smile. "It is said that our armies left behind many valuables in their hasty retreat from Eir Glanfath at the end of the War of Black Trees."
+
+"So the way I see it, we're simply gathering up what our ancestors left behind. I doubt the Glanfathans agree with me on this," she adds with a dimpled grin.
+[ZH] “我喜欢想像我们正在执行一个开荒的任务。”席纹尼丝狡猾的笑了笑。“据说我们的敌人在焦木之战之后从艾尔·格兰芬瑟快速撤退之时，留下了大量值钱的东西。
+
+“所以我觉得我们只是在搜集我们的祖先遗留下来的东西。我猜格兰芬瑟人在这一点上也会认同我的，”她点头微笑着，露出一个酒窝。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>30</ID>
+      <DefaultText>[EN] The woman pats the dust off her leggings and gives you an exaggerated curtsy. "Where did I leave my ambassadorial manners?" She flashes a mocking smile. "I am Cwineth, pleasure to meet you."
+[ZH] 那女人拍了拍自己裤子上的尘土，向你做了个夸张的屈膝礼。“我的使节礼仪都丢哪去了？”她自嘲的笑着。“我叫席纹尼丝，很高兴认识你。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>31</ID>
+      <DefaultText>[EN] She lifts an eyebrow with a blushing smirk. "For the time being though, I'm just another estramor minding her own business."
+[ZH] 她扬起一边眉毛，脸上泛起红晕般的笑意。“不过嘛，现在的我也只是个管好自己事的外族人罢了。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>32</ID>
+      <DefaultText>[EN] Cwineth's smiles with an overt display of dimples. "Excellent! I knew I could count on you."
+
+She leans in and whispers. "Assuming the Fangs didn't already get them, my friends should now be at or around the pilgrim's trail in the Northweald. The plan was to camp along a trail leading to a temple of Hylea."
+[ZH] 席纹尼丝露出大大的笑容，酒窝若隐若现。“太好了！我就知道你靠得住。”
+
+她靠近你，低声说道。“只要尖牙还没下手，我的人应该还在北旷野那边的朝圣小径附近。原本的计划，是在通往海丽娅神殿的那条路上扎营。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>34</ID>
+      <DefaultText>[EN] "Find my comrades, warn them the Fangs are coming, and help them clear out of the forest. I'll head out first on my own to see if I can't lead the Fangs astray and buy us some time."
+
+She pulls her estoc a few inches out of its scabbard and cracks a smile. "If the gods smile on us, we won't have to draw steel. Should it come to that, I'm glad you are on our side."
+[ZH] “你找到我那群同伴，警告他们尖牙要来了，帮他们撤出森林。我会先动身，想办法把追兵引开，替大家争取点时间。”
+
+她轻轻拔出穿甲剑几寸，笑得意味深长。“若众神垂怜，我们或许能不动刀剑。但要真开打了——我很庆幸你站在我们这边。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>35</ID>
+      <DefaultText>[EN] "My expedition set out from Defiance Bay heading directly east to cross into Glanfathan lands. I split off once we arrived at The Bael, the natural frontier between our nations."
+
+"The plan was for me to keep my eyes on the Glanfathans while the main group scoured the target area. For days, we eluded them." She walks her fingers over the back of her leather glove, leaving a trail on its dusty surface. "But the Fangs got wise to our presence."
+[ZH] “我的探险队从反抗湾出发，直往东方穿越格兰芬瑟的土地。我们抵达了巴尔——那是我们两国之间的天然边界——我就在那里与主队分开了。
+
+“计划是我负责盯紧格兰芬瑟人，让主队能安心在目标区域搜索。一连几天，我们避开了他们。”她一边说，一边用手指在皮手套上来回划过，留下一条条浅痕。“但尖牙还是嗅到了气味。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>36</ID>
+      <DefaultText>[EN] "Take a look." She points up to the ridge. "My friends are up there. Over the lip of the hill."
+[ZH] “看看那里。”她指向山脊。“我的朋友们在那上面，就在山坡的边缘。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>37</ID>
+      <DefaultText>[EN] "There were signs of the battle at the camp."
+[ZH] “营地里有战斗的痕迹。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>38</ID>
+      <DefaultText>[EN] "What's going on?"
+[ZH] “这里怎么回事？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>39</ID>
+      <DefaultText>[EN] "How did the Fangs get here?"
+[ZH] “尖牙是怎么到这儿来的？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>41</ID>
+      <DefaultText>[EN] "I'll see what I can do."
+[ZH] “我看看我能为你做什么。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>42</ID>
+      <DefaultText>[EN] Cwineth nods, her lip lower lip crushed beneath her teeth. "I wasn't fast enough. Pox-ridden Fangs... Magran burn them all."
+[ZH] 席纹尼丝点点头，下唇被咬得死死的。“我没来得及。那些瘟疫缠身的尖牙……愿玛珈岚把他们都烧死。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>43</ID>
+      <DefaultText>[EN] "The Fangs must have caught the scent and rushed the group." She begins to run her gloved fingers over her hair and stops. The pressure snaps one of the twigs stuck on her black curls. "Some of my friends are still alive, but the Fangs have them surrounded."
+[ZH] “尖牙们一定闻到了气味，然后突袭了他们。”她开始用戴着手套的手指顺了顺头发，然后停了下来。压力折断了一根卡在她黑色卷发上的树枝。“我有些朋友还活着，但是他们被尖牙围住了。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>44</ID>
+      <DefaultText>[EN] Cwineth looks down to her feet, shaking her head slowly. "I cut a decoy path, set false camp fires, and dusted over every footprint I could find... It didn't slow them much."
+[ZH] 席纹尼丝看着自己的双脚，慢慢地摇着头。“我开辟了一条作为诱导的小路，生起了假的营火，清除了我能找到的所有足迹……这并没有拖延很长时间。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>45</ID>
+      <DefaultText>[EN] Cwineth nods. "Maybe you can find a way around the Fangs - there's got to be another way up to that ridge."
+
+She wipes away the sweat from her brow, her glove leaving behind a dirty smudge. "You aren't dressed like my men... perhaps you could try talking to the Fangs? They might not think you're with us."
+[ZH] 奎尼斯点点头。“或许你可以在尖牙周围开辟另外一条道路——一定要开辟另外一条去山顶的路。”
+
+她擦去了眉头上的汗，她的手套被弄脏了。“你的穿着不像我们的人……或许你可以尝试去和尖牙聊聊？他们或许不会察觉你是我们的人。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>46</ID>
+      <DefaultText>[EN] "The expedition..." Cwineth brings her hand back to the pommel of her estoc. "Or what remains of it, has taken cover in some ruins above these cliffs. The Fangs must be toying with them, or letting them starve a bit before the next attack. We need to act or they're as good as dead."
+[ZH] “探险队……”席纹尼丝将手重新放在穿甲剑的剑柄上。“或者队里的仅剩人员，已经躲在了悬崖上的遗迹内。尖牙一定在玩弄着他们，或者打算在下次进攻前，让他们先忍饥挨饿。我们得采取行动，不然他们就死了。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>47</ID>
+      <DefaultText>[EN] "Over here. Hurry!"
+[ZH] “这边！快点！”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>50</ID>
+      <DefaultText>[EN] She scratches her cleft chin with her free hand and gives you a measuring look. "But, you're the type to deserve more than just praise. Coin? Weaponry?" She rubs her gloved fingers together. "Or if nothing tangible suits your fancy, I'd gladly share my skills with you."
+[ZH] 她用空着的手搔了搔下巴，仔细地打量着你。“但是，你理应得到比赞美更好的东西。钱财？武器？”她用戴着手套的手指相互搓了搓。“如果没有什么实质的东西合你心意，我愿意将我的技艺传授给你。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>51</ID>
+      <DefaultText>[EN] "My line of work requires all the weaponry I can get."
+[ZH] “干我这一行，需要我获得尽可能多的武器。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>52</ID>
+      <DefaultText>[EN] Cwineth nods with a smile and rummages through her pack. "Our treasure hunt wasn't a total wash. We found a few relics along the way and," she pulls out a canvas bundle, "I think this will suit your needs."
+
+With a wink, she turns and takes her leave.
+[ZH] 席纹尼丝点头一笑，随后在背包里翻找起来。“我们的寻宝之旅并非一无所获。我们沿途找到了一些遗物，而且。”她拿出一捆帆布。“我想这会符合你的需求。”
+
+她眨了眨眼，转身离开了。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>53</ID>
+      <DefaultText>[EN] Esmar watches Cwineth disappear into the thick foliage. He turns to face you. "I'm ready... I think" He unwraps the locket from his hand and ties it around his neck. "At least some of my men are leaving Eir Glanfath alive."
+[ZH] 艾斯玛看着席纹尼丝消失在树丛中。他转头看着你。“我准备好了……”他打开手里的吊坠，将其系在了脖子上。“至少我的一些人活着离开了艾尔·格兰芬瑟。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>54</ID>
+      <DefaultText>[EN] "What did your friends do to draw the attention of the Fangs?"
+[ZH] “你朋友到底做了什么，会被尖牙盯上？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>56</ID>
+      <DefaultText>[EN] "Why aren't you with the rest of your friends? Why not warn them yourself?"
+[ZH] “你为什么没跟妳朋友在一起？你为什么不亲自去提醒他们？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>57</ID>
+      <DefaultText>[EN] Her posture stiffens at the question. "It was my turn to handle far patrol. I spotted the Fangs on my trek back to camp. I knew that rejoining the main group would risk leading the enemy right back to the expedition. I know the woods and I know how to stay quiet... but I didn't want to stake my friends' lives on my ability to sneak past expert hunters like the Fangs."
+[ZH] 听到这话，她的身子微微绷紧。“轮到我负责远巡。我是在巡逻回营地的路上发现尖牙。要是我当时直接回去，等于亲自把敌人引到探险队面前。我对这片林子熟得很，也知道怎么潜行……但我不敢把我朋友的命全押在自己能瞒过一群专业猎手身上。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>58</ID>
+      <DefaultText>[EN] "Just setting foot in Eir Glanfath is a good way to offend the tribes. I don't know how they picked up our trail - I suspect one of our newer scouts didn't cover his tracks well enough. When I spotted the Fangs, they were retracing a path the expedition had taken days before."
+[ZH] “光是踏进艾尔·格兰芬瑟的土地，就够让部族不爽了。我不知道他们是怎么发现我们行踪的——不过我怀疑是某个新手斥候没把痕迹掩好。我看到尖牙时，他们正沿着探险队几天前走过的路线追踪。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>59</ID>
+      <DefaultText>[EN] "If they noticed me warning my friends, we'd have been overrun."
+
+Cwineth tilts her head to the side and points to you with a grin. "But if they notice me AND some reinforcements... like say, you... well at least then we can scare them off or put up a good a fight."
+[ZH] “如果他们发现我偷偷去通风报信——我们早就全军覆没了。”
+
+席纹尼丝歪着头，朝你一笑，抬手指向你。“但如果他们发现的是我——还带着些援军……比如你……嗯，那我们起码还能吓吓他们，或者拼一场好仗。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>60</ID>
+      <DefaultText>[EN] "Your friends are trespassing. By local custom, they're criminals."
+[ZH] “你的朋友在非法入侵。按当地习俗，他们就是罪犯。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>61</ID>
+      <DefaultText>[EN] Cwineth frowns and blinks at you several times. "You'll forgive me if I'm not sympathetic with facepainters and their barbaric laws. I'm not pretending that what we're doing is noble, I just don't believe trespassing is a crime that warrants execution."
+[ZH] 席纹尼丝皱了下眉，朝你眨了数眼。“我并不同情那些彩面者和他们野蛮的法律。这点请你原谅。我们所做的也并非高尚之事，这点我并不否定。但我只是不相信，非法入侵是一种必须处以死刑的罪行。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>63</ID>
+      <DefaultText>[EN] "But time is of the ess-" She puts a gloved finger to her mouth and stops herself.
+
+"I understand your apprehension, but I hope you will reconsider - and soon." She nods to you and turns away.
+[ZH] “但时间紧——”她将戴着指套的手指放在嘴上，阻止了自己说下去。
+
+“我了解你的顾虑，但我希望你能重新考虑。”她朝你点了下头，随后转过身去。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>64</ID>
+      <DefaultText>[EN] She grabs your hand, squeezing it. "Please help... I already have enough friends to bury."
+
+Cwineth releases your hand and crouches down into the vegetation, blending back into the brush.
+[ZH] 她抓住你的手，紧紧地握着。“求你帮帮忙……我已经有太多朋友要埋葬了。”
+
+席纹尼丝放开你的手，弯身钻进植物丛中，再次融入灌木丛里。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>65</ID>
+      <DefaultText>[EN] She walks you through several footwork drills that focus on quiet footfalls and measured breathing.
+
+"Place all your weight on the final step when you're ready to strike!" she yells for emphasis as she demonstrates a swift, silent lunge.
+
+As you follow her examples, she nods in satisfaction. "I think you've got the grasp of it. I'm honored I could teach you something new." She half-curtsies, and turns to take her leave.
+[ZH] 她带着你做了几套步法训练，重点放在轻盈的脚步和平稳的呼吸上。
+
+“当你准备出击时，把所有重心放在最后一步上！”她大声喊道，同时示范了一个迅速而无声的弓步。
+
+当你跟着她练习时，她满意地点点头。“我想你已经掌握了。我很荣幸能教你一些新东西。”她半屈膝行礼，然后转身离开。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>68</ID>
+      <DefaultText>[EN] Her smile cracks for a moment as she looks off to the distance. "Don't know if we'll see Esmar again, but his sacrifice has saved the expedition. We couldn't have negotiated our way out of this without your help."
+
+
+[ZH] 她的笑容在望向远方时瞬间凝固。“不知道我们还能不能再见到艾斯玛，但他的牺牲拯救了整支探险队。没有你的帮助，我们不可能谈判脱身。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>69</ID>
+      <DefaultText>[EN] "I realize Esmar will need to be your prisoner if we are to honor the agreement. An odd arrangement but it'll save the expedition."
+
+She shrugs and gives you a sly smile. "Besides, I'm sure your dungeon is far more... enjoyable... than whatever the Fangs do with their prisoners."
+[ZH] “我我明白，如果我们要遵守协议，艾斯玛必须成为你的囚犯。这是个奇怪的安排，却能拯救整支探险队。”
+
+她耸耸肩，狡黠地笑了笑。“而且，我相信你的地牢肯定比那些尖牙对待囚犯的方式要好得多。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>70</ID>
+      <DefaultText>[EN] Cwineth smiles at your approach as one hand idly twirls a lock of black hair. "Finally decided you want your reward? What'll it be - coin, weapons, or training?"
+[ZH] 奎尼斯边懒散地捻弄着一绺头发，边冲你笑了笑。“终于决定好想要什么奖励了？是什么呢？——钱财，武器，还是训练？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>71</ID>
+      <DefaultText>[EN] "Hold on, I'll be back in a bit."
+[ZH] “等下，我马上就回来。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>72</ID>
+      <DefaultText>[EN] Cwineth shrugs. "Take your time..." she says with a hefty dose of sarcasm. "I'll be here when you finally decide."
+[ZH] 席纹尼丝耸了耸肩。“不着急……”她讥讽得说道。“当你做好决定之时，我会在这里。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>73</ID>
+      <DefaultText>[EN] "My hero of the Northweald!" Cwineth sings as you approach. "The expedition would never have made it home without you! Thank you [Player Name], we will not forget your valiant efforts."
+[ZH] “我在北旷野的英雄！”席纹尼丝唱到。“多亏了你，探险队才能安然回家！谢谢你，[Player Name]，我们不会忘记你的恩情。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+  </Entries>
+</StringTableFile>

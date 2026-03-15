@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="utf-8"?>
+<StringTableFile xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <Name>conversations\03_defiance_bay_ondra_gift\03_cv_harassing_thug_leader_01</Name>
+  <EntryCount>8</EntryCount>
+  <Entries>
+    <Entry>
+      <ID>1</ID>
+      <DefaultText>[EN] "Grab his purse and go!"
+[ZH] “抢走他的钱包就跑！”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>7</ID>
+      <DefaultText>[EN] "What have we here? Another tourist in the Gift?" He nods to his shifty-eyed companions. "Let's give him a proper welcome."
+[ZH] “呦，这儿来了什么？又一个来昂德拉福地观光的？”他朝贼眉鼠眼的同伴点点头。“咱们好好欢迎一下他。”</DefaultText>
+      <FemaleText>[EN] "What have we here? Another tourist in the Gift?" He nods to his shifty-eyed companions. "Let's give her a proper welcome."
+[ZH] “呦，这儿来了什么？又一个来昂德拉福地观光的？”他朝贼眉鼠眼的同伴点点头。“咱们好好欢迎一下她。”</FemaleText>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>8</ID>
+      <DefaultText>[EN] "I'll give you money. Just leave me alone."
+[ZH] “我给你们钱，放过我吧。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>9</ID>
+      <DefaultText>[EN] "Let's talk this through."
+[ZH] “我们有话好说。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>10</ID>
+      <DefaultText>[EN] [Attack] "I don't think so."
+[ZH] [攻击]“我可不这么认为。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>11</ID>
+      <DefaultText>[EN] He draws a sharpened blade and smiles. "I'm afraid you're missing the point, friend."
+[ZH] 他笑着拔出一把锋利的剑。“恐怕你没搞清楚状况，朋友。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>12</ID>
+      <DefaultText>[EN] "Well, if it isn't Defiance Bay's favorite foreigner." He nods to his shifty-eyed companions. "Let's give him a proper welcome."
+[ZH] “好嘛，这不是反抗湾最受欢迎的外地人么。”他朝贼眉鼠眼的同伴点点头。“咱们好好欢迎一下他。”</DefaultText>
+      <FemaleText>[EN] "Well, if it isn't Defiance Bay's favorite foreigner." He nods to his shifty-eyed companions. "Let's give her a proper welcome."
+[ZH] “好嘛，这不是反抗湾最受欢迎的外地人么。”他朝贼眉鼠眼的同伴点点头。“咱们好好欢迎一下她。”</FemaleText>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>13</ID>
+      <DefaultText>[EN] "Looks like we've got ourselves a highborn. Foreign one, too." He nods to his shifty-eyed companions. "Let's give him a proper welcome."
+[ZH] “看起来好像我们有幸见到了一位名门贵族。还是个外地来的。”他朝贼眉鼠眼的同伴点点头。“咱们好好欢迎一下他。”</DefaultText>
+      <FemaleText>[EN] "Looks like we've got ourselves a highborn. Foreign one, too." He nods to his shifty-eyed companions. "Let's give her a proper welcome."
+[ZH] “看起来好像我们有幸见到了一位名门贵族。还是个外地来的。”他朝贼眉鼠眼的同伴点点头。“咱们好好欢迎一下她。”</FemaleText>
+      <GenderNeutralText/>
+    </Entry>
+  </Entries>
+</StringTableFile>

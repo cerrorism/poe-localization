@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<StringTableFile xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <Name>conversations\px2_05_wildernesses\px2_05_si_battering_ram</Name>
+  <NextEntryID>1</NextEntryID>
+  <EntryCount>7</EntryCount>
+  <Entries>
+    <Entry>
+      <ID>1</ID>
+      <DefaultText>These logs seem recently cut, and from their size they once numbered amongst the older trees surrounding the pass. </DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>2</ID>
+      <DefaultText>The logs piled here appear to have been left behind as the fort's forces pulled back into the keep. They are large, solid pieces of timber, suitable for construction.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>3</ID>
+      <DefaultText>Just ahead of you, the gates to the fort remain shut fast. You spy archers moving along the tops of the watch-towers, scanning the surroundings, and the chill breeze carries the scent of burning pitch.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>4</ID>
+      <DefaultText>[Launch an assault on the fort with a battering ram.]</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>5</ID>
+      <DefaultText>[Leave it for now.]</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>6</ID>
+      <DefaultText>Flush with ambition, you stride forward to set your hands around the nearest log and pull. It does not budge. Clambering up for a better angle only threatens to leave you buried under a pile of timber.
+
+You decide to try something else.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>7</ID>
+      <DefaultText>Each taking up some section of the burden, you and your companions are able to haul one of the logs up and away from the rest. 
+
+Improvised battering ram in tow, you march for the gates ahead...</DefaultText>
+      <FemaleText />
+    </Entry>
+  </Entries>
+</StringTableFile>

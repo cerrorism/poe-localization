@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<StringTableFile xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <Name>conversations\03_defiance_bay_ondra_gift\03_bs_brothel_chef</Name>
+  <EntryCount>4</EntryCount>
+  <Entries>
+    <Entry>
+      <ID>1</ID>
+      <DefaultText>[EN] "The patrons and the courtesans work up a fierce appetite, if you know what I mean. Keeps me busy."
+[ZH] “顾客和妓女累了就会胃口大开，如果你懂我的意思的话。让我忙个不停。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>2</ID>
+      <DefaultText>[EN] "Best fried eel in the whole city, right here in this kitchen."
+[ZH] “这个城市里最好的煎鳗鱼，就在这个厨房里。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>3</ID>
+      <DefaultText>[EN] "A pint of bitter and my famous boiled crab would settle those troublemakers outside."
+[ZH] “一杯啤酒和我著名的水煮蟹会搞定外面的那些惹事精。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>4</ID>
+      <DefaultText>[EN] "If you're just going to stand there, could you pass the salt?"
+[ZH] “如果你想站在那里，你能把盐递给我吗？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+  </Entries>
+</StringTableFile>

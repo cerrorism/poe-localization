@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="utf-8"?>
+<StringTableFile xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <Name>conversations\07_gilded_vale\07_bs_gv_inn_villagers</Name>
+  <EntryCount>8</EntryCount>
+  <Entries>
+    <Entry>
+      <ID>1</ID>
+      <DefaultText>[EN] "Thought this place was going under after the owner left, but it's held out." 
+[ZH] “本来以为老板走了之后这间店就撑不下去，没想到竟然还撑着。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>2</ID>
+      <DefaultText>[EN] "The food here's been awful lately. Think rats have gotten into the larder?" 
+[ZH] “最近这里的食物真是难吃死。你说会不会是老鼠跑到储藏室里去？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>3</ID>
+      <DefaultText>[EN] "We've been having some of Raedric's old guards running in here lately, shouting about monsters. Witless cowards, the lot of them." 
+[ZH] “最近瑞德利克以前的一些守卫老是跑来这里，大喊大叫说有怪物。真是没用的胆小鬼，一个个都吓得魂飞魄散。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>4</ID>
+      <DefaultText>[EN] "Good to see new faces around. Feels like the village gets smaller by the day." 
+[ZH] “看到新面孔真好啊。感觉村子一天比一天小。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>5</ID>
+      <DefaultText>[EN] "They say Lord Raedric's been murdered. They'll have an army out here soon, I bet."
+[ZH] “他们说瑞德利克领主被杀了。我打赌，他们会马上派军队到这里。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>6</ID>
+      <DefaultText>[EN] "Wish we had some minstrels in here." 
+[ZH] “真希望这里有几个吟游诗人。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>7</ID>
+      <DefaultText>[EN] "Anyone seen Perly around? He's usually drinking his head off this hour of the day." 
+[ZH] “有人在附近看到佩利吗？他这个时候通常都喝醉头了。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>8</ID>
+      <DefaultText>[EN] "Nice and dry in here." 
+[ZH] “里面真是温暖又干燥啊。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+  </Entries>
+</StringTableFile>

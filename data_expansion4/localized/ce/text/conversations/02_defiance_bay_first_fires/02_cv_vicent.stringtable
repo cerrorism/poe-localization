@@ -1,0 +1,435 @@
+<?xml version="1.0" encoding="utf-8"?>
+<StringTableFile xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <Name>conversations\02_defiance_bay_first_fires\02_cv_vicent</Name>
+  <EntryCount>58</EntryCount>
+  <Entries>
+    <Entry>
+      <ID>1</ID>
+      <DefaultText>[EN] "What can this humble servant of the Republics do for you?"
+[ZH] “我这共和国的卑微仆人有什么能帮上你的？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>2</ID>
+      <DefaultText>[EN] "Aimico! So good to see you again! What can I do for you?"
+[ZH] “朋友！很高兴再见到你！有什么可以为你效劳的？”</DefaultText>
+      <FemaleText>[EN] "Aimica! So good to see you again! What can I do for you?"
+[ZH] “朋友！很高兴再见到你！有什么可以为你效劳的？”</FemaleText>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>3</ID>
+      <DefaultText>[EN] "You've brought me good news, I hope?"
+[ZH] “有好消息吗？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>4</ID>
+      <DefaultText>[EN] "It's good to see you, aimico."
+[ZH] “很高兴再见到你，朋友。”</DefaultText>
+      <FemaleText>[EN] "It's good to see you, aimica."
+[ZH] “很高兴再见到你，朋友。”</FemaleText>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>6</ID>
+      <DefaultText>[EN] "Pallegina said you could use my help with something."
+[ZH] “帕蕾吉娜说你需要我的帮助。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>7</ID>
+      <DefaultText>[EN] "What do you do here?"
+[ZH] “你在这里干什么？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>8</ID>
+      <DefaultText>[EN] "Farewell."
+[ZH] “再会吧。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>9</ID>
+      <DefaultText>[EN] DEBUG: Set Conditions for Quest Resolution = True.
+[ZH] </DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>10</ID>
+      <DefaultText>[EN] "Ah, yes! Very true!" His jovial countenance hardens. "I have heard word of Mestre Verzano's death. While it is regrettable, even he had to know this fate was a possibility given the sort of people he was crossing."
+[ZH] “是的！非常正确！”他那高兴的面容阴了下来。“我听说弗扎诺先生死亡了。这虽然很遗憾，不过他在惹恼了那些人后，应该预料到有这可能。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>12</ID>
+      <DefaultText>[EN] "I met with the Forgotten, but it didn't go quite like you planned it."
+[ZH] “我同遗忘者见面了，但事情并没像你打算的那样发展。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>13</ID>
+      <DefaultText>[EN] "Oh? You weren't able to learn anything about their smuggling operation, then?"
+[ZH] “哦？你没了解到他们走私的任何情况？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>15</ID>
+      <DefaultText>[EN] "Ah, yes! This is true." His jovial countenance hardens. "I'm told you are the one who killed Mestre Verzano. His fate was not entirely undeserved. Though I'm sure you afforded him a quicker and cleaner death than the Doemenels would have offered."
+[ZH] “是的！没错。”他那高兴的面容阴暗下来。“我听说是你杀死了弗扎诺先生。也不能说他命不该如此。不过我相信比起多伊门内家族，你给了他一个更加干净利落的死亡。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>16</ID>
+      <DefaultText>[EN] "As the Vailian ambassador, my job is to ensure trade with the Dyrwood remains strong and profitable."
+[ZH] “作为瓦利亚共和国的大使，我的工作是确保同鹿林之间有着牢靠，有益的贸易关系。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>18</ID>
+      <DefaultText>[EN] "Of course, of course! Word has reached my ears how you crossed blades with the Doemenels - and yet here you are still. Quite impressive! Verzano was most fortunate you came along."
+[ZH] “当然！我听说你跟多伊门内家族的人起了争斗——你现在安然无恙地在这里。真是不可思议！有你出现，弗扎诺真是十分幸运。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>19</ID>
+      <DefaultText>[EN] "But, onto business. A rather notorious adventuring party calling themselves the Forgotten have made a name for themselves by raiding Engwithan ruins in the Dyrwood and selling the stolen relics to their patrons back in the Vailian Republics.
+
+"I need them stopped. I'm sure you're aware that trade in Engwithan relics is strictly forbidden in the Dyrwood. Were it known that prominent nobles in the Republics were flagrantly defying the duc's ban on the looting of Engwithan ruins, it would put a number of valuable trade agreements in jeopardy or even cause Defiance Bay to embargo Vailian goods. I can't let that happen."
+[ZH] “但是，说回商业上来。一个叫做遗忘者的相当臭名昭著的冒险队伍，他们的名声在于，他们入侵鹿林的英格维仙遗迹，然后把遗物卖给在瓦利亚共和国的赞助者们。
+
+“我要他们停下来。你知道买卖英格维仙遗物在鹿林是被禁止的。如果共和国的重要贵族们公然违反公爵禁止掠夺英格维仙遗迹的禁令被人们知道，那会使很多价值不菲的贸易协定处在危险之中，甚至反抗湾会禁止与瓦利亚进行贸易往来。我不能容许那种事发生。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>38</ID>
+      <DefaultText>[EN] ""
+[ZH] </DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>39</ID>
+      <DefaultText>[EN] "They are currently skulking around the Bridge District, undoubtedly preparing for another one of their expeditions. I need them dealt with quickly and quietly."
+[ZH] “目前他们鬼鬼祟祟地在大桥一带活动，显然是在准备着另一次所谓的探险。我要你迅速安静地处理掉他们。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>40</ID>
+      <DefaultText>[EN] "If there's nothing else, I must return to my duties."
+[ZH] “如果没有别的事，我要回到我的岗位上去了。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>41</ID>
+      <DefaultText>[EN] "Tell me about the Vailian Republics."
+[ZH] “跟我说说瓦利亚共和国的事。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>42</ID>
+      <DefaultText>[EN] "They are rich in all ways - in wealth, in style, in culture. If you were to go to the Republics, you would not want to leave. Why would you? The people are beautiful and charming.
+
+"I am here because the songretta ducala wishes it, but when my appointment is done, I will be on the first ship out, and I will sing from here to Selona."
+[ZH] “瓦利安共和国是个富庶的地方，无论是财富、风格，还是文化，都是如此。如果你去过共和国，你一定会流连忘返。那里的人们个个美若天仙，风度翩翩。
+
+“我之所以来到这里，是因为公爵议会想要我来，但我完成任期后，就会登上第一艘出港的船，一路唱着歌回到瑟洛拿。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>44</ID>
+      <DefaultText>[EN] "Which brings me to your part in this. You have a rather... aggressive reputation, and I'd like you to confront the Forgotten. Perhaps they'll back down."
+[ZH] “这就是我找你来的原因。你有个相当……积极的声望，我希望你能对质遗忘者。也许他们会退缩的。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>45</ID>
+      <DefaultText>[EN] "I've gotten more than one formal complaint from the duc himself, but what am I expected to do? The Forgotten are not Vailian citizens, and even if they were, their patrons in the Republics are powerful enough that I'd find myself reassigned to some backwater post in the White Marches."
+[ZH] “公爵已经向我正式控诉了不止一次了，但是我该怎么做呢？遗忘者不是瓦利亚市民，就算他们是，他们的赞助者在共和国也有很大的势力，我会被发配到白际山的穷乡僻壤的。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>46</ID>
+      <DefaultText>[EN] "Which brings me to your part in this. You apparently have a knack for convincing people to do what you want, and I'd like you to confront the Forgotten."
+[ZH] “我来找你是因为这个。你有着能说服别人按你要求做事的本领，而我想要你来对质遗忘者。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>47</ID>
+      <DefaultText>[EN] "Which brings me to your part in this. You apparently have a knack for convincing people to see reason, and I'd like you to confront the Forgotten."
+[ZH] “我来找你是因为这个。你有着能说服别人明白事理的本领，而我想要你来对质遗忘者。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>48</ID>
+      <DefaultText>[EN] "You resolved the situation with Verzano. I was hoping you could do it again with the Forgotten."
+[ZH] “你解决了弗扎诺的这个情况。我希望你也能再一次解决遗忘者。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>52</ID>
+      <DefaultText>[EN] "A lucky break for me. A prominent merchant in the Republics, Mestre Barcozzi, has also developed an interest in obtaining Engwithan relics and sent a buyer to Defiance Bay to meet with the Forgotten. I arranged for the Knights of the Crucible to detain the buyer for questioning - I may have 'suggested' that the buyer was a wanted criminal."
+[ZH] “我只是走运。共和国著名的商人巴寇济先生，也对英格维仙遗物产生了兴趣，他派了一位买家到反抗湾和遗忘者见面。我安排坩埚骑士扣留了这个买家询问一些问题——我可能暗示了这个买家是个通缉犯。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>53</ID>
+      <DefaultText>[EN] "I'll need someone to go in the buyer's place, pose as Barcozzi's representative, and learn how the Forgotten are smuggling the relics through Defiance Bay. With that knowledge, I can take steps to dismantle their operation and discredit them in the eyes of their patrons."
+[ZH] “我需要一个人来顶替买家的角色，假扮成巴寇济的代表，去了解遗忘者是怎么通过反抗湾走私遗物的。有了这些了解，我就能一步步拆除他们的运营链，让他们在赞助者面前颜面无存。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>54</ID>
+      <DefaultText>[EN] "I'll consider it."
+[ZH] “我会考虑的。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>55</ID>
+      <DefaultText>[EN] "Please do."
+[ZH] “拜托了。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>56</ID>
+      <DefaultText>[EN] "I'll help. What do you need me to do?"
+[ZH] “我会帮你的。你想让我做什么？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>57</ID>
+      <DefaultText>[EN] "Why not just have them killed?"
+[ZH] “为什么不杀了他们呢？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>58</ID>
+      <DefaultText>[EN] "I'll consider it."
+[ZH] “我会考虑的。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>59</ID>
+      <DefaultText>[EN] ""
+[ZH] “”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>60</ID>
+      <DefaultText>[EN] "I'll help. What do you need me to do?"
+[ZH] “我会帮你的。你想让我做什么？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>61</ID>
+      <DefaultText>[EN] He smiles in relief. "Thank you. A prominent merchant in the Republics, Mestre Barcozzi, has also developed an interest in obtaining Engwithan relics and sent a buyer to Defiance Bay to meet with the Forgotten. I arranged for the Knights of the Crucible to detain the buyer for questioning - I may have 'suggested' that the buyer was a wanted criminal."
+[ZH] 他如释重负的笑了。“谢谢。共和国著名的商人巴寇济先生，也对英格维仙遗物产生了兴趣，他派了一位买家到反抗湾和遗忘者见面。我安排坩埚骑士扣留了这个买家询问一些问题——我大概已经暗示过了：这个买家是个通缉犯。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>62</ID>
+      <DefaultText>[EN] "I'll need you to go in the buyer's place, posing as Barcozzi's representative, and learn how the Forgotten are smuggling the relics through Defiance Bay. With that knowledge, I can take steps to discreetly dismantle their operation and discredit them in the eyes of their patrons."
+[ZH] “我需要你来顶替买家的角色，假扮成巴寇济的代表，去了解遗忘者是怎么通过反抗湾走私遗物的。有了这些了解，我就能一步步拆除他们的运营链，让他们在赞助者面前颜面无存。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>64</ID>
+      <DefaultText>[EN] "Why not just have the Forgotten killed?"
+[ZH] “为什么不杀了遗忘者呢？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>65</ID>
+      <DefaultText>[EN] He shakes his head. "I hear the town criers now: 'Vailian ambassador hires assassins!'
+
+"No, that option is too risky for me."
+[ZH] 他摇了摇头。“我现在听到了城镇布告人：瓦利亚大使雇佣了刺客！
+
+“不，这个选项对我来说太冒险了。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>66</ID>
+      <DefaultText>[EN] "I'll consider it."
+[ZH] “我会考虑的。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>67</ID>
+      <DefaultText>[EN] "Please do. I trust, of course, that nothing that's been said here will leave the embassy."
+[ZH] “拜托了，当然，我相信这里说的话不会传到外面去。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>68</ID>
+      <DefaultText>[EN] "I've gotten more than one formal complaint from the duc himself, but what am I expected to do? The Forgotten are not Vailian citizens, and even if they were, their patrons in the Republics are powerful enough that I'd find myself reassigned to some backwater post in the White Marches."
+[ZH] “公爵已经向我正式控诉了不止一次了，但是我该怎么做呢？遗忘者不是瓦利亚市民，就算他们是，他们的赞助者在共和国也有很大的势力，我会被发配到白际山的穷乡僻壤的。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>69</ID>
+      <DefaultText>[EN] "Which brings me to your part in this. You have a rather... aggressive reputation, and I'd like you to confront the Forgotten. Perhaps they'll back down."
+[ZH] “我来找你是因为这个。你有个相当……积极的声望，我希望你能对质遗忘者。也许他们会退却。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>70</ID>
+      <DefaultText>[EN] "They are currently skulking around the Bridge District, undoubtedly preparing for another one of their expeditions. I need them dealt with quickly and quietly."
+[ZH] “目前他们鬼鬼祟祟地在桥区，显然是在准备着另一次探险。我要他们快读而安静的被处理掉。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>71</ID>
+      <DefaultText>[EN] "Which brings me to your part in this. You apparently have a knack for convincing people to do what you want, and I'd like you to confront the Forgotten."
+[ZH] “我来找你是因为这个。你有着能说服别人按你要求做事的本领，而我想要你来对质遗忘者。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>72</ID>
+      <DefaultText>[EN] "Which brings me to your part in this. You apparently have a knack for convincing people to see reason, and I'd like you to confront the Forgotten."
+[ZH] “我来找你是因为这个。你有着能说服别人明白事理的本领，而我想要你来对质遗忘者。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>73</ID>
+      <DefaultText>[EN] "You resolved the situation with Verzano. I was hoping you could do it again with the Forgotten."
+[ZH] “你解决了弗扎诺的这个情况。我希望你也能再一次解决遗忘者。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>74</ID>
+      <DefaultText>[EN] "The authorities in Defiance Bay have no idea this smuggling is going on?"
+[ZH] “反抗湾当局不知道这些走私是怎么进行的？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>75</ID>
+      <DefaultText>[EN] "I'm sure rumors have reached their ears, but if they suspected that there was any truth to them, they'd have summoned me before them. That hasn't happened yet."
+[ZH] “我确定他们听到传言了，但是如果他们怀疑这是真的话，他们会传唤我去见面的。那还没有发生。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>77</ID>
+      <DefaultText>[EN] "It was going well, but then they discovered I wasn't really Barcozzi's representative."
+[ZH] “本来挺顺利的，但是他们发现了我不是真正的巴寇济的代表。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>78</ID>
+      <DefaultText>[EN] "Their orlan friend showed up at the wrong time, and now they're dead. Pay me."
+[ZH] “他们的绒精朋友在错误的时间出现，现在他们死了。付钱给我。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>79</ID>
+      <DefaultText>[EN] "I just attacked and killed them all. It was simpler that way."
+[ZH] “我攻击了他们并杀死了他们。那样会更简单点。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>80</ID>
+      <DefaultText>[EN] "I see. I'm glad you survived the experience."
+[ZH] “我明白了。我很高兴你活了下来。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>82</ID>
+      <DefaultText>[EN] "I'm not quite sure what that meant, but they're all dead, you say?"
+[ZH] “我不是很明白那是什么意思，但是你说他们都死了？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>83</ID>
+      <DefaultText>[EN] "Simpler for you, perhaps. At least my hands are somewhat clean in this matter since all I asked of you was to get information, not kill them."
+[ZH] “也许对你来说是更简单了。至少我的手在这件事情上是干净的，因为我只是要你去收集消息，而不是杀了他们。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>84</ID>
+      <DefaultText>[EN] He rubs his chin. "I'd hoped that I could resolve this situation with subtlety, but what's done is done. I have no idea what may come of this.
+
+"But, that's my problem, not yours. Take these gems as payment for your service."
+[ZH] 他揉了揉他的下巴。“我希望我本能巧妙地化解这种状况，但是事情已经这样了。我不知道接下来会发生什么。
+
+“但是，这是我的问题，不是你的。这些宝石是给你的报酬。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>85</ID>
+      <DefaultText>[EN] "If there's an embargo, it would be my head!"
+[ZH] “如果有什么被禁运的话，那一定会是我的头！”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>86</ID>
+      <DefaultText>[EN] "I've decided to help you with your smuggling problem."
+[ZH] “我决定帮你解决走私问题了。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>87</ID>
+      <DefaultText>[EN] "These Dyrwoodans are mad. Their duc is murdered, and so they nearly burn down the city?"
+
+He raises his hands and looks to the ceiling. "Such sciòderie. It will be a relief to return to Ozia after this."
+[ZH] “这些鹿林人发疯了。他们的公爵被杀害了，所以他们就几乎烧光了这个地方？”
+
+他抬起他的头看着天花板。“真是愚蠢，经过这事之后回到奥齐亚是一种解脱。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+  </Entries>
+</StringTableFile>

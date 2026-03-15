@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<StringTableFile xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <Name>conversations\px4\px4_cv_fulvano_blunderbuss</Name>
+  <EntryCount>5</EntryCount>
+  <Entries>
+    <Entry>
+      <ID>1</ID>
+      <DefaultText>You notice something out of place among the adra and copper, an object of wood and steel tucked behind the monument's ear.</DefaultText>
+      <FemaleText />
+      <GenderNeutralText />
+    </Entry>
+    <Entry>
+      <ID>2</ID>
+      <DefaultText>[Grab the item.]</DefaultText>
+      <FemaleText />
+      <GenderNeutralText />
+    </Entry>
+    <Entry>
+      <ID>3</ID>
+      <DefaultText>[Leave it be.]</DefaultText>
+      <FemaleText />
+      <GenderNeutralText />
+    </Entry>
+    <Entry>
+      <ID>4</ID>
+      <DefaultText>Standing upon the railing, you lean against the overlarge ear. You stretch your free hand towards the object until your fingers brush, then find purchase on, the wooden extremity. You pull it free and climb back down to the platform to examine your prize.</DefaultText>
+      <FemaleText />
+      <GenderNeutralText />
+    </Entry>
+    <Entry>
+      <ID>5</ID>
+      <DefaultText>The weapon, a short funnel of steel anchored in a sturdy stock, seems a rather hard-used blunderbuss. The steel barrel boasts numerous scratches, while the treated hardwood of the grip bears chips and gouges. The firearm smells of smoke and the sea.</DefaultText>
+      <FemaleText />
+      <GenderNeutralText />
+    </Entry>
+  </Entries>
+</StringTableFile>

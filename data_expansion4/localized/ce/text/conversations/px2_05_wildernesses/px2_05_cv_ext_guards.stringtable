@@ -1,0 +1,433 @@
+<?xml version="1.0" encoding="utf-8"?>
+<StringTableFile xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <Name>conversations\px2_05_wildernesses\px2_05_cv_ext_guards</Name>
+  <EntryCount>60</EntryCount>
+  <Entries>
+    <Entry>
+      <ID>1</ID>
+      <DefaultText>[EN] The soldiers watch you warily as you approach. Once you're within speaking distance, one of them gestures with his pistol.
+[ZH] ​士兵们在你走上前时谨慎地看着你。当你进入了谈话的距离时，其中一个挥舞着手枪示意道。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>2</ID>
+      <DefaultText>[EN] "That's far enough. What are you doing here? You lost?" 
+[ZH] ​“别再靠近了。你在这里做什么？迷路了吗？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>3</ID>
+      <DefaultText>[EN] "I meant to ask you the same thing."
+[ZH] ​“这正是我想问你们的。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>4</ID>
+      <DefaultText>[EN] "Get out of my way."
+[ZH] ​“别挡路。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>5</ID>
+      <DefaultText>[EN] "Sorry. Didn't mean to intrude."
+[ZH] ​“抱歉。我无意冒犯。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>6</ID>
+      <DefaultText>[EN] "I need to speak to whoever's in charge."
+[ZH] ​“我要和总管的人谈谈。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>7</ID>
+      <DefaultText>[EN] "That so? About what?"
+[ZH] ​“是吗？你要谈些什么？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>8</ID>
+      <DefaultText>[EN] "I want to know if you mean to attack Caed Nua."
+[ZH] ​“我要知道你们是否准备攻击努亚堡。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>9</ID>
+      <DefaultText>[EN] "That's my business."
+[ZH] ​“那不关你的事。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>10</ID>
+      <DefaultText>[EN] "The Commander? I doubt it. But I might- if the Lord of Caed Nua keeps pestering me."
+[ZH] ​“指挥官？我不确定他是否愿意见你。不过——要是努亚堡的领主一直缠着我的话，我或许会和他见一面。”</DefaultText>
+      <FemaleText>[EN] "The Commander? I doubt it. But I might- if the Lady of Caed Nua keeps pestering me."
+[ZH] “指挥官？我不确定她是否愿意见你。不过——要是努亚堡的女主人一直缠着我的话，我或许会和她见一面。”</FemaleText>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>11</ID>
+      <DefaultText>[EN] "I'm here to speak with the Commander." 
+[ZH] ​“我到这里来是要和指挥官说话的。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>12</ID>
+      <DefaultText>[EN] "The Commander's not receiving any more visitors."
+
+He looks you over, frowning.
+[ZH] ​“指挥官已经不接见任何访客了。”
+
+他看着你，皱起了眉头。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>13</ID>
+      <DefaultText>[EN] "Did Stalwart send you?"
+[ZH] ​“是坚忍村那里派你来的吗？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>14</ID>
+      <DefaultText>[EN] The man levels his pistol at you. You hear the creak of a bowstring as another soldier follows suit.
+[ZH] ​这个人对你举起了手枪。你从另一名士兵那里听到了弓弦绷紧的声音。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>15</ID>
+      <DefaultText>[EN] "You're trespassing. Turn around, or die where you stand."
+[ZH] ​“你已经越界了。立刻回去，不然就死在这里吧。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>16</ID>
+      <DefaultText>[EN] "Yes."
+[ZH] ​“是的。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>17</ID>
+      <DefaultText>[EN] "I came here of my own accord."
+[ZH] ​“我是来和谈的。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>18</ID>
+      <DefaultText>[EN] "No."
+[ZH] ​“不。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>19</ID>
+      <DefaultText>[EN] "What are you doing out here?"
+[ZH] ​“你在这做什么？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>20</ID>
+      <DefaultText>[EN] "You're trespassing. Lucky for you, I'm nice enough to tell you so. Best you turn around."
+[ZH] ​“你已经越界了。幸运的是，我是那种会事先警告的好人。所以你最好现在就回头。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>21</ID>
+      <DefaultText>[EN] "Why is there a fort out here?"
+[ZH] ​“这里为什么会有个城堡？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>22</ID>
+      <DefaultText>[EN] "What are you doing out here?"
+[ZH] ​“你们在这做什么？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>23</ID>
+      <DefaultText>[EN] "The Iron Flail is here under the command of Adaryc Cendamyr."
+[ZH] ​“铁枷团受厄达克·森达米尔之命来到这里。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>24</ID>
+      <DefaultText>[EN] "And you're trespassing."
+[ZH] ​“你已经越界了。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>25</ID>
+      <DefaultText>[EN] "But why are you here?"
+[ZH] ​“但为什么你们在这儿？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>26</ID>
+      <DefaultText>[EN] "No need for that. I just have some questions."
+[ZH] ​“没必要动武。我只是有些问题要问。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>27</ID>
+      <DefaultText>[EN] He snorts. "Then ask them quickly."
+[ZH] ​他冷哼一声。“那就快点问。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>28</ID>
+      <DefaultText>[EN] [Attack.] "I don't think so."
+[ZH] ​[攻击]“我可不这么觉得。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>29</ID>
+      <DefaultText>[EN] "I have to speak with Adaryc."
+[ZH] ​“我要和厄达克对话。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>30</ID>
+      <DefaultText>[EN] "Adaryc has said that there will be a great battle. We are here to hold the pass, and defend Readceras." 
+[ZH] ​“厄达克说大战即将开始。我们在这里是为了守住要道，并保卫瑞德赛拉斯。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>31</ID>
+      <DefaultText>[EN] "He has seen this, in a dream."
+[ZH] ​“他已经在一个梦里预见到了这些。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>32</ID>
+      <DefaultText>[EN] "He had a vision?"
+[ZH] ​“他只是在梦里看到了？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>33</ID>
+      <DefaultText>[EN] "That's crazy."
+[ZH] ​“那太疯狂了。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>34</ID>
+      <DefaultText>[EN] Aloth blinks at you but says nothing.
+[ZH] ​亚洛斯眨了一下眼睛，但什么都没说。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>35</ID>
+      <DefaultText>[EN] "Haven't you people learned your lesson about would-be prophets?"
+[ZH] ​“你们这些人还没有从那些伪先知中得到教训吗？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>36</ID>
+      <DefaultText>[EN] "Why else? We're to take the Battery, once the siege engines are complete. Adaryc hoped to convince Stalwart to negotiate peaceful terms."
+[ZH] ​“还有什么好说的？我们是来占领要塞的，只要拿下那里，一切都会准备就绪。厄达克希望能和坚忍村和平解决这个问题。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>37</ID>
+      <DefaultText>[EN] "He was wrong to trust them."
+[ZH] ​“他不该相信他们。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>38</ID>
+      <DefaultText>[EN] [Leave] "Fine, I'm going."
+[ZH] ​[离开]“好吧，我走了。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>39</ID>
+      <DefaultText>[EN] [Leave] "Farewell."
+[ZH] ​[离开]“再会吧。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>40</ID>
+      <DefaultText>[EN] "Here for your delegates? The Commander has them in a cell. We'll have the truth out of them, one way or the other."
+[ZH] ​“你是为你的那些代表而来的吗？指挥官把他们都关起来了。他们终究会交代实情的，我们有的是手段。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>41</ID>
+      <DefaultText>[EN] "Another spy, skulking about. Get him!"
+[ZH] ​“有一个间谍，在那里偷偷摸摸的。抓住他！”</DefaultText>
+      <FemaleText>[EN] "Another spy, skulking about. Get her!"
+[ZH] “有一个间谍，在那里偷偷摸摸的。抓住她！”</FemaleText>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>42</ID>
+      <DefaultText>[EN] "I won't warn you again."
+[ZH] ​“下次我可就不会只是警告你了。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>43</ID>
+      <DefaultText>[EN] "Intruders! Keep them from the gates!"
+[ZH] ​“入侵者！别让他们接近大门！”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>44</ID>
+      <DefaultText>[EN] "You're too curious for your own good, then. Go on, get out of here. I won't warn you again."
+[ZH] ​“你的好奇心会害了你的。走吧，离开这里。下次我可就不会只是警告你了。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>45</ID>
+      <DefaultText>[EN] "A battle against who?"
+[ZH] ​“向谁开战？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>46</ID>
+      <DefaultText>[EN] "Who else would wish to destroy Readceras? The Dyrwood hungers for our lives, just as Stalwart hungered for the Battery."
+[ZH] ​“还有谁要摧毁瑞德赛拉斯？鹿林想要取我们的命，就好像坚忍村想要夺取要塞一样。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>47</ID>
+      <DefaultText>[EN] "You've asked more than enough questions. Go on, get out of here. I won't warn you again."
+[ZH] ​“你已经问的太多了。走吧，离开这里。下次我可就不会只是警告你了。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>48</ID>
+      <DefaultText>[EN] "Adaryc doesn't claim to be Waidwen reborn." The soldier's tone is clipped, offended.
+[ZH] ​“厄达克从未自称是维德温再世。”这名士兵一下子说不出话了，并且面有愠色。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>49</ID>
+      <DefaultText>[EN] "Just what he has seen is his own concern. Adaryc leads us well. We don't question his orders." 
+[ZH] ​“他看到了什么是他自己的事情。厄达克是我们的好领袖。我们从不怀疑他的命令。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>50</ID>
+      <DefaultText>[EN] "Hm." The soldier's mouth twitches.
+[ZH] ​“嗯。”这名士兵的嘴角抽动了一下。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>51</ID>
+      <DefaultText>[EN] "As for you- Adaryc wants nothing more to do with messengers or diplomats. You're too late."
+[ZH] ​“至于你——厄达克已经不再接见信使和外交官了。你已经来晚了。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>52</ID>
+      <DefaultText>[EN] [Attack] "I'm tired of talking anyway."
+[ZH] ​[攻击]“我已经不想再废话了。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>53</ID>
+      <DefaultText>[EN] "Can you tell me about Adaryc?"
+[ZH] ​“你能跟我讲讲厄达克吗？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>54</ID>
+      <DefaultText>[EN] "A good man, with great hopes for Readceras. That's all I'll say."
+[ZH] ​“一个好人，他是瑞德赛拉斯的希望。我要说的就是这些。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>55</ID>
+      <DefaultText>[EN] "Deryan said that Adaryc has come here because he had a vision."
+[ZH] ​“德瑞安说厄达克来这里是因为他自己看见了一个幻景。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>56</ID>
+      <DefaultText>[EN] "Then this Deryan, at least, speaks the truth."
+[ZH] ​“那么，这个德瑞安至少说的是实话。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>57</ID>
+      <DefaultText>[EN] "What if, theoretically, someone else had a vision like that?"
+[ZH] ​“如果，只是假设啊，有别人也看到过这种幻景呢？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>58</ID>
+      <DefaultText>[EN] He frowns, then shrugs. "After this mess with the delegates, I wouldn't bring it up."
+[ZH] ​他皱了下眉头，然后耸了耸肩。“在见识那些代表们的遭遇后，我是不会提及这些事情的。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>59</ID>
+      <DefaultText>[EN] "You'll want to pick a side, and soon. Anyhow, Adaryc wants nothing more to do with messengers or diplomats. You're too late."
+[ZH] ​“不久之后，你就必须选择你的立场。不管怎样，厄达克已经不再接见信使和外交官了。你已经来晚了。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>60</ID>
+      <DefaultText>[EN] Script Node 60
+[ZH] </DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+  </Entries>
+</StringTableFile>

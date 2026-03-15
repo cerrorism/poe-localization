@@ -1,0 +1,193 @@
+<?xml version="1.0" encoding="utf-8"?>
+<StringTableFile xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <Name>conversations\01_defiance_bay_copperlane\01_cv_gareth</Name>
+  <EntryCount>26</EntryCount>
+  <Entries>
+    <Entry>
+      <ID>1</ID>
+      <DefaultText>[EN] A man skulks near the bar. He seems like he's trying to blend in with the wood paneling, and he watches the other patrons out of the corner of his eye. He gives you a quick nod as you approach.
+[ZH] ​有一个人鬼鬼祟祟躲在吧台附近。他仿佛要挤进那些木镶板之间，并且他从眼角观察着其他的顾客。当你走近的时候，他迅速地朝你点点头。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>2</ID>
+      <DefaultText>[EN] He peels his gaze away from the bar. "Yeah?"
+[ZH] ​他把他的视线从吧台上移开。“什么事？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>5</ID>
+      <DefaultText>[EN] "Verzano has a delivery for you."
+[ZH] ​“弗扎诺有一个包裹给你。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>6</ID>
+      <DefaultText>[EN] "What do you do here?"
+[ZH] ​“你在这里干什么？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>7</ID>
+      <DefaultText>[EN] "Goodbye."
+[ZH] ​“再见。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>9</ID>
+      <DefaultText>[EN] He glances around and snatches the pouch from you. "Keep your voice down, will you? The Doemenels have spies everywhere."
+[ZH] ​他朝四周看了看，然后一把把包裹从你手里拿走。“小声点，好吧？到处都有多伊门内家族的眼线。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>10</ID>
+      <DefaultText>[EN] "Messy business with Verzano and the Doemenels. Now you can see why I stay out of it."
+[ZH] ​“弗扎诺以及多伊门内的烂事。现在你明白了我为什么不想插手此事了吧。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>15</ID>
+      <DefaultText>[EN] "Me? I'm just minding my own business."
+[ZH] ​“我？我只关系我自己的事。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>25</ID>
+      <DefaultText>[EN] "Are we done?"
+[ZH] ​“我们结束了吗？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>26</ID>
+      <DefaultText>[EN] "Tell me what was in that pouch."
+[ZH] ​“告诉我那袋子里是什么。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>27</ID>
+      <DefaultText>[EN] "Did I just do something illegal?"
+[ZH] ​“我刚干了什么犯法的事吗？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>28</ID>
+      <DefaultText>[EN] "Bitter squash seeds. They interrupt pregnancies. Even though they're not exactly legal, many folk nowadays prefer them to the risk of Hollowborn. Or celibacy." He pulls a wry frown.
+[ZH] ​“苦瓜种子。可以避孕。即使他们不是特别合法，许多人依然非常愿意冒这个风险，也不想生出空婴。或者禁欲。”他皱了一下眉。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>29</ID>
+      <DefaultText>[EN] He tucks the pouch away. "You tell Verzano this is the last time I'm buying from him. This is getting too dangerous for me."
+[ZH] ​他卷起包裹。“你和弗扎诺说这是我最后一次从他那里购买。对我来说这太冒险了。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>30</ID>
+      <DefaultText>[EN] "Um... no?" He grins weakly.
+[ZH] ​“嗯……不？”他微笑着。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>31</ID>
+      <DefaultText>[EN] "Yeah, we're done. Now get out of here before-"
+[ZH] ​“好了，我们搞定。现在离开这里，在——”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>32</ID>
+      <DefaultText>[EN] "What do the Doemenels have to do with this?"
+[ZH] ​“多伊门内和此事有什么关系？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>33</ID>
+      <DefaultText>[EN] "You have no idea, do you? Let's just say that the Doemenels have, uh, 'exclusive' rights to trade certain merchandise within the city.
+
+"Verzano likes to make some extra coin from time to time by dealing in the same merchandise. Undercutting the competition, he says."
+[ZH] ​“你真的不知道，对吧？这么说吧，在这个城市里，对于某些商品来说，多伊门内有特许经营权。
+
+“弗扎诺却总是想要涉足多伊门内的特许经营范围，妄图分一杯羹。用低价与其竞争，他说。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>35</ID>
+      <DefaultText>[EN] "There's no hiding from the Doemenels in Defiance Bay. I never should have trusted that damned Vailian..."
+[ZH] ​“反抗湾的一切尽在多伊门内家族的掌握之中。我就不该信任那个该死的瓦利亚人……”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>36</ID>
+      <DefaultText>[EN] "I don't think I've heard of the Doemenels."
+[ZH] ​“我没听说过多伊门内家族。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>37</ID>
+      <DefaultText>[EN] "The more important thing is making sure they don't hear of you. They're old Brackenbury stock, but these days the Doemenels are known for their business activities. Most of which involve some degree of bribery, extortion, theft, or murder."
+[ZH] ​“更重要的是，你别让他们听说你。他们出身古老的蕨堡区，但是现在多伊门内却是以商业活动而闻名。大多数都不同程度地涉及到贿赂、勒索、偷窃和谋杀。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>38</ID>
+      <DefaultText>[EN] "Right."
+[ZH] ​“哦，对。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>39</ID>
+      <DefaultText>[EN] "Of course. You're standing by yourself in the corner of a tavern, and you're not drinking anything. Not suspicious at all."
+[ZH] ​“当然。你独自一人站在酒吧的角落里，没点任何酒。一点都不可疑。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>40</ID>
+      <DefaultText>[EN] "Maybe I should ask some of these other patrons what that business is..."
+[ZH] ​“也许我该问问其他顾客，那到底是什么生意……”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>41</ID>
+      <DefaultText>[EN] Gareth's nervous eyes dart around the room. "Keep it down, will you? I really am here to do business, but it's the kind of thing that requires discretion. And unless a mutual friend has sent you to me, that's all I've got to say on the subject."
+[ZH] ​盖瑞斯紧张地扫视着整个房间。“低调点，好吗？我真的是来做生意的，我要干的事情需要我提高警惕。除非是我们的共同的朋友介绍你来的，否则的话我该说的话都已经说完了。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>42</ID>
+      <DefaultText>[EN] "And if you don't want a scene, you'll tell me what that means."
+[ZH] ​“如果你不想难堪的话，你得告诉我那到底是什么意思。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>43</ID>
+      <DefaultText>[EN] He glances around and snatches the pouch from you. "Glad Verzano finally picked someone with a bit of discretion. Guess he's finally realized the Doemenels are onto him."
+[ZH] ​他朝四周看了看，然后一把把包裹从你手里拿走。“真高兴弗扎诺派了个稍微有点谨慎的人来。我猜他终于意识到多伊门内在盯着他。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+  </Entries>
+</StringTableFile>

@@ -1,0 +1,313 @@
+<?xml version="1.0" encoding="utf-8"?>
+<StringTableFile xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <Name>game\factions</Name>
+  <EntryCount>51</EntryCount>
+  <Entries>
+    <Entry>
+      <ID>0</ID>
+      <DefaultText>Unknown</DefaultText>
+      <FemaleText />
+      <GenderNeutralText />
+    </Entry>
+    <Entry>
+      <ID>1</ID>
+      <DefaultText>NPC</DefaultText>
+      <FemaleText />
+      <GenderNeutralText />
+    </Entry>
+    <Entry>
+      <ID>2</ID>
+      <DefaultText>Monster</DefaultText>
+      <FemaleText />
+      <GenderNeutralText />
+    </Entry>
+    <Entry>
+      <ID>3</ID>
+      <DefaultText>Dyrford Village</DefaultText>
+      <FemaleText />
+      <GenderNeutralText />
+    </Entry>
+    <Entry>
+      <ID>4</ID>
+      <DefaultText>Gilded Vale</DefaultText>
+      <FemaleText />
+      <GenderNeutralText />
+    </Entry>
+    <Entry>
+      <ID>5</ID>
+      <DefaultText>Eccentric</DefaultText>
+      <FemaleText />
+      <GenderNeutralText />
+    </Entry>
+    <Entry>
+      <ID>6</ID>
+      <DefaultText>Oddity</DefaultText>
+      <FemaleText />
+      <GenderNeutralText />
+    </Entry>
+    <Entry>
+      <ID>7</ID>
+      <DefaultText>Merciful Brute</DefaultText>
+      <FemaleText />
+      <GenderNeutralText />
+    </Entry>
+    <Entry>
+      <ID>8</ID>
+      <DefaultText>Dark Hero</DefaultText>
+      <FemaleText />
+      <GenderNeutralText />
+    </Entry>
+    <Entry>
+      <ID>9</ID>
+      <DefaultText>Maniac</DefaultText>
+      <FemaleText />
+      <GenderNeutralText />
+    </Entry>
+    <Entry>
+      <ID>10</ID>
+      <DefaultText>Ally</DefaultText>
+      <FemaleText />
+      <GenderNeutralText />
+    </Entry>
+    <Entry>
+      <ID>11</ID>
+      <DefaultText>Friend</DefaultText>
+      <FemaleText />
+      <GenderNeutralText />
+    </Entry>
+    <Entry>
+      <ID>12</ID>
+      <DefaultText>Hero</DefaultText>
+      <FemaleText />
+      <GenderNeutralText />
+    </Entry>
+    <Entry>
+      <ID>13</ID>
+      <DefaultText>Defender</DefaultText>
+      <FemaleText />
+      <GenderNeutralText />
+    </Entry>
+    <Entry>
+      <ID>14</ID>
+      <DefaultText>Champion</DefaultText>
+      <FemaleText />
+      <GenderNeutralText />
+    </Entry>
+    <Entry>
+      <ID>15</ID>
+      <DefaultText>Troublemaker</DefaultText>
+      <FemaleText />
+      <GenderNeutralText />
+    </Entry>
+    <Entry>
+      <ID>16</ID>
+      <DefaultText>Rascal</DefaultText>
+      <FemaleText />
+      <GenderNeutralText />
+    </Entry>
+    <Entry>
+      <ID>17</ID>
+      <DefaultText>Villain</DefaultText>
+      <FemaleText />
+      <GenderNeutralText />
+    </Entry>
+    <Entry>
+      <ID>18</ID>
+      <DefaultText>Scoundrel</DefaultText>
+      <FemaleText />
+      <GenderNeutralText />
+    </Entry>
+    <Entry>
+      <ID>19</ID>
+      <DefaultText>Terror</DefaultText>
+      <FemaleText />
+      <GenderNeutralText />
+    </Entry>
+    <Entry>
+      <ID>20</ID>
+      <DefaultText>Benevolent</DefaultText>
+      <FemaleText />
+      <GenderNeutralText />
+    </Entry>
+    <Entry>
+      <ID>21</ID>
+      <DefaultText>Cruel</DefaultText>
+      <FemaleText />
+      <GenderNeutralText />
+    </Entry>
+    <Entry>
+      <ID>22</ID>
+      <DefaultText>Clever</DefaultText>
+      <FemaleText />
+      <GenderNeutralText />
+    </Entry>
+    <Entry>
+      <ID>23</ID>
+      <DefaultText>Stoic</DefaultText>
+      <FemaleText />
+      <GenderNeutralText />
+    </Entry>
+    <Entry>
+      <ID>24</ID>
+      <DefaultText>Aggressive</DefaultText>
+      <FemaleText />
+      <GenderNeutralText />
+    </Entry>
+    <Entry>
+      <ID>25</ID>
+      <DefaultText>Diplomatic</DefaultText>
+      <FemaleText />
+      <GenderNeutralText />
+    </Entry>
+    <Entry>
+      <ID>26</ID>
+      <DefaultText>Passionate</DefaultText>
+      <FemaleText />
+      <GenderNeutralText />
+    </Entry>
+    <Entry>
+      <ID>27</ID>
+      <DefaultText>Rational</DefaultText>
+      <FemaleText />
+      <GenderNeutralText />
+    </Entry>
+    <Entry>
+      <ID>28</ID>
+      <DefaultText>Honest</DefaultText>
+      <FemaleText />
+      <GenderNeutralText />
+    </Entry>
+    <Entry>
+      <ID>29</ID>
+      <DefaultText>Deceptive</DefaultText>
+      <FemaleText />
+      <GenderNeutralText />
+    </Entry>
+    <Entry>
+      <ID>30</ID>
+      <DefaultText>Good</DefaultText>
+      <FemaleText />
+      <GenderNeutralText />
+    </Entry>
+    <Entry>
+      <ID>31</ID>
+      <DefaultText>Bad</DefaultText>
+      <FemaleText />
+      <GenderNeutralText />
+    </Entry>
+    <Entry>
+      <ID>32</ID>
+      <DefaultText>Mixed</DefaultText>
+      <FemaleText />
+      <GenderNeutralText />
+    </Entry>
+    <Entry>
+      <ID>33</ID>
+      <DefaultText>Neutral</DefaultText>
+      <FemaleText />
+      <GenderNeutralText />
+    </Entry>
+    <Entry>
+      <ID>34</ID>
+      <DefaultText>Defiance Bay</DefaultText>
+      <FemaleText />
+      <GenderNeutralText />
+    </Entry>
+    <Entry>
+      <ID>35</ID>
+      <DefaultText>Twin Elms</DefaultText>
+      <FemaleText />
+      <GenderNeutralText />
+    </Entry>
+    <Entry>
+      <ID>36</ID>
+      <DefaultText>Knights of the Crucible</DefaultText>
+      <FemaleText />
+      <GenderNeutralText />
+    </Entry>
+    <Entry>
+      <ID>37</ID>
+      <DefaultText>The Dozens</DefaultText>
+      <FemaleText />
+      <GenderNeutralText />
+    </Entry>
+    <Entry>
+      <ID>38</ID>
+      <DefaultText>Dunryd Row</DefaultText>
+      <FemaleText />
+      <GenderNeutralText />
+    </Entry>
+    <Entry>
+      <ID>39</ID>
+      <DefaultText>House Doemenel</DefaultText>
+      <FemaleText />
+      <GenderNeutralText />
+    </Entry>
+    <Entry>
+      <ID>40</ID>
+      <DefaultText>Ethik Nôl</DefaultText>
+      <FemaleText />
+      <GenderNeutralText />
+    </Entry>
+    <Entry>
+      <ID>41</ID>
+      <DefaultText>Ovates of the Golden Grove</DefaultText>
+      <FemaleText />
+      <GenderNeutralText />
+    </Entry>
+    <Entry>
+      <ID>42</ID>
+      <DefaultText>The Fangs</DefaultText>
+      <FemaleText />
+      <GenderNeutralText />
+    </Entry>
+    <Entry>
+      <ID>43</ID>
+      <DefaultText>Gilded Vale</DefaultText>
+      <FemaleText />
+      <GenderNeutralText />
+    </Entry>
+    <Entry>
+      <ID>44</ID>
+      <DefaultText>Bleak Walkers</DefaultText>
+      <FemaleText />
+      <GenderNeutralText />
+    </Entry>
+    <Entry>
+      <ID>45</ID>
+      <DefaultText>Darcozzi Paladini</DefaultText>
+      <FemaleText />
+      <GenderNeutralText />
+    </Entry>
+    <Entry>
+      <ID>46</ID>
+      <DefaultText>Goldpact Knights</DefaultText>
+      <FemaleText />
+      <GenderNeutralText />
+    </Entry>
+    <Entry>
+      <ID>47</ID>
+      <DefaultText>Kind Wayfarers</DefaultText>
+      <FemaleText />
+      <GenderNeutralText />
+    </Entry>
+    <Entry>
+      <ID>48</ID>
+      <DefaultText>Shieldbearers of St. Elcga</DefaultText>
+      <FemaleText />
+      <GenderNeutralText />
+    </Entry>
+    <Entry>
+      <ID>49</ID>
+      <DefaultText>Frermàs mes Canc Suolias</DefaultText>
+      <FemaleText />
+      <GenderNeutralText />
+    </Entry>
+    <Entry>
+      <ID>50</ID>
+      <DefaultText>Stalwart</DefaultText>
+      <FemaleText />
+      <GenderNeutralText />
+    </Entry>
+  </Entries>
+</StringTableFile>

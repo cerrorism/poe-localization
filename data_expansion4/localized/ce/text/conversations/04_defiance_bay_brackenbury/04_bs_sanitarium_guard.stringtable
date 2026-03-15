@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<StringTableFile xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <Name>conversations\04_defiance_bay_brackenbury\04_bs_sanitarium_guard</Name>
+  <EntryCount>5</EntryCount>
+  <Entries>
+    <Entry>
+      <ID>1</ID>
+      <DefaultText>[EN] "Sometimes we get people in here trying to make trouble for the animancers."
+[ZH] ​“有时会有人来这试图给铸魂师添麻烦。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>2</ID>
+      <DefaultText>[EN] "I wouldn't mind being better armed. So what if it makes the clients a little nervous?"
+[ZH] ​“我不介意配备更好的武器。让顾客们紧张一下有什么不好？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>3</ID>
+      <DefaultText>[EN] "I never thought I'd be taking orders from a talking statue."
+[ZH] ​“我从没想过我会听从一塑会说话的雕像的命令。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>4</ID>
+      <DefaultText>[EN] "If you're here as a client, you'll want to be talking to an animancer, not me."
+[ZH] ​“如果你是以顾客的身份，你要找的是铸魂师，不是我。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>5</ID>
+      <DefaultText>[EN] "I'd best be getting back to my watch."
+[ZH] ​“我最好还是回去继续看守吧。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+  </Entries>
+</StringTableFile>

@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<StringTableFile xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <Name>conversations\07_gilded_vale\07_bs_eothas_spirit_c</Name>
+  <EntryCount>2</EntryCount>
+  <Entries>
+    <Entry>
+      <ID>1</ID>
+      <DefaultText>"This stain will sit upon our souls..." </DefaultText>
+      <FemaleText />
+      <GenderNeutralText />
+    </Entry>
+    <Entry>
+      <ID>2</ID>
+      <DefaultText>"...until the final turn of the wheel..." </DefaultText>
+      <FemaleText />
+      <GenderNeutralText />
+    </Entry>
+  </Entries>
+</StringTableFile>

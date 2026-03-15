@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<StringTableFile xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <Name>conversations\04_defiance_bay_brackenbury\04_bs_noble_sanitarium_04</Name>
+  <EntryCount>4</EntryCount>
+  <Entries>
+    <Entry>
+      <ID>1</ID>
+      <DefaultText>[EN] "It's okay, dear, the animancers are here to help you. "
+[ZH] ​“没事，亲爱的，铸魂师会帮助你。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>2</ID>
+      <DefaultText>[EN] "The treatments are expensive, but I'd gladly pay tenfold to cure my daughter of her nightmares."
+[ZH] ​“治疗很昂贵，但只要能让我女儿不做噩梦，我愿意付十倍的钱。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>3</ID>
+      <DefaultText>[EN] "The animancers say she's haunted by a previous life. She wakes up screaming."
+[ZH] ​“铸魂师说她前世的经历依然挥之不去。她常常尖叫着醒来。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>4</ID>
+      <DefaultText>[EN] "I'll never understand those fanatics in the Dozens. If their children suffered like mine, they'd be lined up for an appointment, no question."
+[ZH] ​“我一直不理解十二人众的那些狂热分子。如果他们的孩子遭受像我这样的痛苦，他们肯定也会来这里排队治疗。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+  </Entries>
+</StringTableFile>

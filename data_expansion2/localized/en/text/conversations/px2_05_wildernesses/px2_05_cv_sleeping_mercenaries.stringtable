@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="utf-8"?>
+<StringTableFile xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <Name>conversations\px2_05_wildernesses\px2_05_cv_sleeping_mercenaries</Name>
+  <NextEntryID>1</NextEntryID>
+  <EntryCount>12</EntryCount>
+  <Entries>
+    <Entry>
+      <ID>1</ID>
+      <DefaultText>A small group of pale elves lies sleeping on these cots. Despite the chill, they appear to be sleeping soundly, their chests rising and falling.
+
+One of them snores intensely.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>2</ID>
+      <DefaultText>[Silently slit their throats.]</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>3</ID>
+      <DefaultText>[Leave them be.]</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>4</ID>
+      <DefaultText>You set your hand over the first elf's mouth, then sink a blade into his throat and draw it across in one smooth motion. His rapidly weakening struggles produce little noise.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>5</ID>
+      <DefaultText>You creep forward, knife at the ready... and at the last moment, the elf's eyes snap open, his gaze set upon you.
+
+Quickly, you sink a blade into his throat - but not before his alarmed cry rings out across the camp. </DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>6</ID>
+      <DefaultText>You treat the other elven mercenaries in kind, making your way silently down the line of sleeping men. </DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>7</ID>
+      <DefaultText>Your companions follow suit, ending the lives of the sleeping mercenaries before any of them has time to shout.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>8</ID>
+      <DefaultText>The remaining mercenaries scramble to their feet. </DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>9</ID>
+      <DefaultText>[Quickly strike down one of the sleeping men.] </DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>10</ID>
+      <DefaultText>You step forward, grip the nearest elf about the ears, and twist-
+
+There's a sharp, broken-off cry and a sickening crunch. The elf goes slack in your grip.  </DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>11</ID>
+      <DefaultText>You step forward, take aim, and swing your weapon down viciously. You hear a fleshy crunch as the blow lands - as do the mercenary's fellows.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>12</ID>
+      <DefaultText>You step forward, grip the nearest elf about the ears, and try to twist-
+
+He squirms reflexively in your grip, shouting an alarm, and slips your grasp.</DefaultText>
+      <FemaleText />
+    </Entry>
+  </Entries>
+</StringTableFile>

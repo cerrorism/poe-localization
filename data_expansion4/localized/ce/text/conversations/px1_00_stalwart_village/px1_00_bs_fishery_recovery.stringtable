@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<StringTableFile xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <Name>conversations\px1_00_stalwart_village\px1_00_bs_fishery_recovery</Name>
+  <EntryCount>5</EntryCount>
+  <Entries>
+    <Entry>
+      <ID>1</ID>
+      <DefaultText>[EN] "Just a few minutes more and the fishery would've burned, too."
+[ZH] ​“要是再晚几分钟，渔场也会被烧掉的。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>2</ID>
+      <DefaultText>[EN] "Half my shift was on the militia. We lost a lot of people."
+[ZH] ​“一半的时间里，我都要待在民兵组织里。我们失去了很多人。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>3</ID>
+      <DefaultText>[EN] "Grynde tallied the dead. Gonna have us work extra shifts to make quota."
+[ZH] ​“盖恩德清点了死亡的人数。肯定会让我们额外轮班来完成指针。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>4</ID>
+      <DefaultText>[EN] "Another attack like that and we won't have enough hands to feed the village."
+[ZH] ​“如果再有一次那样的攻击，我们剩下的人就不够为村庄提供给养了。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>5</ID>
+      <DefaultText>[EN] "What? Sorry, my ears are still ringing."
+[ZH] ​“什么？抱歉，我的耳朵还在耳鸣。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+  </Entries>
+</StringTableFile>

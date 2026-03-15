@@ -1,0 +1,1646 @@
+<?xml version="1.0" encoding="utf-8"?>
+<StringTableFile xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+	<Name>game\stronghold</Name>
+	<NextEntryID>1</NextEntryID>
+	<EntryCount>282</EntryCount>
+	<Entries>
+		<Entry>
+			<ID>0</ID>
+			<DefaultText>{0}到期。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>1</ID>
+			<DefaultText>{0}已新增！任务将于{1}后到期。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>2</ID>
+			<DefaultText>{0}建造完成！</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>3</ID>
+			<DefaultText>制作原料收集完成。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>4</ID>
+			<DefaultText>佣兵发薪日！</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>5</ID>
+			<DefaultText>{0}正在离开。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>6</ID>
+			<DefaultText>{0}收到了{1}的薪水。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>7</ID>
+			<DefaultText>{0}收到了{1}的薪水，并重返工作岗位。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>8</ID>
+			<DefaultText>{0}没收到{1}的薪水。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>9</ID>
+			<DefaultText>{0}没收到{1}的薪水，因此离开工作岗位。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>10</ID>
+			<DefaultText>{0}完成了！{1}带着{2}回到了据点。战利品在主厅的财宝箱里等着你！</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>11</ID>
+			<DefaultText>{0}攻击了据点！</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>12</ID>
+			<DefaultText>{0}没收到{1}的薪水，因此离开了据点。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>13</ID>
+			<DefaultText>{0}攻击了据点，但没有造成伤害！</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>14</ID>
+			<DefaultText>{0}被摧毁了。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>15</ID>
+			<DefaultText>{0}被杀了。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>16</ID>
+			<DefaultText>你欠下{0}。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>17</ID>
+			<DefaultText>收到税款。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>18</ID>
+			<DefaultText>强盗打劫了{0}。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>19</ID>
+			<DefaultText>收入{0}。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>20</ID>
+			<DefaultText>你的债务还清了！</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>21</ID>
+			<DefaultText>你的债务减少到{0}。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>22</ID>
+			<DefaultText>所有收入都落到了强盗手里。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>23</ID>
+			<DefaultText>发生越狱！{0}逃出了地牢！</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>24</ID>
+			<DefaultText>发生绑架！{0}从据点被绑架了！</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>25</ID>
+			<DefaultText>{0}被绑匪杀掉了！</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>26</ID>
+			<DefaultText>{0}被{1}救出了。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>27</ID>
+			<DefaultText>{0}前来据点拜访。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>28</ID>
+			<DefaultText>安全报告说{0}将在{1}后攻击据点！</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>29</ID>
+			<DefaultText>{0}来了，寻求工作。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>30</ID>
+			<DefaultText>一组人前来希望释放{0}。作为交换条件，他们提供{1}或{2}。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>31</ID>
+			<DefaultText>{0}完成护送{1}并返回据点。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>32</ID>
+			<DefaultText>{0}遗弃了{1}。他们将返回据点。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>33</ID>
+			<DefaultText>一名恳求者已从{0}到来，寻求{1}或护送员。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>34</ID>
+			<DefaultText>你对{0}的所作所为的记忆正在消退，你的威望已恢复。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>35</ID>
+			<DefaultText>{0}来了，提供以{2}出售{1}给你。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>36</ID>
+			<DefaultText>你忽略了恳求者，他离开了据点。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>37</ID>
+			<DefaultText>你忽略了恳求者，她离开了据点。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>38</ID>
+			<DefaultText>{0}离开了据点。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>39</ID>
+			<DefaultText>{0}在前来努亚堡的路上遇到强盗而不得不逃离。考虑提高你的安全度以确保旅行者的安全。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>40</ID>
+			<DefaultText>{0}经验</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>41</ID>
+			<DefaultText>钱</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>42</ID>
+			<DefaultText>物品</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>43</ID>
+			<DefaultText>{0}的威望</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>44</ID>
+			<DefaultText>{0}和{1}</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>45</ID>
+			<DefaultText>没有新情况可报告。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>46</ID>
+			<DefaultText>一个北方残忍的统治者{0}来到了据点。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>47</ID>
+			<DefaultText>一个当地的傻瓜{0}溜进了据点并准备住上一段时间。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>48</ID>
+			<DefaultText>一个叫做{0}的通缉罪犯来到了据点。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>49</ID>
+			<DefaultText>一位​圣战​的老英雄{0}已经来到了据点。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>50</ID>
+			<DefaultText>一个叫{0}的富有贵族来到了据点。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>51</ID>
+			<DefaultText>一名聚鹿高官{0}来到了据点。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>52</ID>
+			<DefaultText>一个异国商人{0}带着稀有物品来到了据点并打算提供贸易。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>53</ID>
+			<DefaultText>{0}到达据点，提供钱物希望解决麻烦或安全护送通过野外。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>54</ID>
+			<DefaultText>{1}的一位远亲抵达据点，并提供钱物请求释放他们。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>55</ID>
+			<DefaultText>一位​瑞德赛拉斯​的奴隶主{0}已经到达据点，并请求购买一个囚犯。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>56</ID>
+			<DefaultText>一个铸魂师{0}已经到达据点，并请求给他一个囚犯来进行实验。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>57</ID>
+			<DefaultText>第{0}回合</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>58</ID>
+			<DefaultText>{4}年{6}{3}日{2}时</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>59</ID>
+			<DefaultText>于{0}后完成。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>60</ID>
+			<DefaultText>于{0}后离开。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>61</ID>
+			<DefaultText>{0}剩余</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>62</ID>
+			<DefaultText>他在路上差点被强盗袭击，但你的巡逻队及时赶到阻止了。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>63</ID>
+			<DefaultText>她在路上差点被强盗袭击，但你的巡逻队及时赶到阻止了。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>65</ID>
+			<DefaultText>总工资：{0}。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>66</ID>
+			<DefaultText>来袭迫在眉睫，但你的巡逻队粉碎了他们的攻势。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>67</ID>
+			<DefaultText>敌军正在接近你的据点。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>68</ID>
+			<DefaultText>一项升级完成了。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>69</ID>
+			<DefaultText>一位访客到达了。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>70</ID>
+			<DefaultText>敌人袭击了你的据点。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>71</ID>
+			<DefaultText>雇兵收到了工资。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>72</ID>
+			<DefaultText>收到税款。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>73</ID>
+			<DefaultText>在你的据点可以开始一次新冒险。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>74</ID>
+			<DefaultText>一次冒险已经完成。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>75</ID>
+			<DefaultText>一个囚犯逃走了。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>76</ID>
+			<DefaultText>一名访客被绑架了。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>77</ID>
+			<DefaultText>我在铜板巷发现了奈尼德，这个暴徒被雇用冒充一个欠供应商债的幻叶果商人。他使用这层身份销售幻叶果，从而弥补供应商的损失。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>78</ID>
+			<DefaultText>奈德尔是灰钥社派来的密探，企图在暴风壁峡谷伏击我。发现她的同伴们都不敢面对我之后，她动摇了，最终选择了投降。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>79</ID>
+			<DefaultText>科丝卓克是一名盘踞在奥德努亚无终古径的蛛人斥候。它哀求着死亡，但我认为将它囚禁在地牢中才是更好的选择。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>80</ID>
+			<DefaultText>艾弗雷是十二人众的成员，其策划了一场针对咸桅杆客人的骚扰行动。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>81</ID>
+			<DefaultText>艾斯默船长发现自己在侵入格兰芬瑟人领地时被包围了。格兰芬瑟人同意我俘虏他之后放他走了。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>82</ID>
+			<DefaultText>爱欧恩是一名因谋杀坩埚骑士而遭通缉的逃犯。我发现他藏在反抗湾下面的墓穴并选择以我自己的正义让他为罪行付出代价。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>83</ID>
+			<DefaultText>穿行在玛珈岚岔路时，我遭遇了格兰菲尔率领的一群嗜血亡命之徒的袭击。出乎意料的是，他面对死亡时显得手足无措，竟向我哀求，希望能将他关进监狱。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>84</ID>
+			<DefaultText>{0}：已死亡</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>85</ID>
+			<DefaultText>{0}：被绑架</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>86</ID>
+			<DefaultText>事件</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>87</ID>
+			<DefaultText>{0}：已忽略</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>88</ID>
+			<DefaultText>其它</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>89</ID>
+			<DefaultText>在坚忍村，我遇到一个契约佣工，为了逃脱奴役他采取了一些致命的措施。我把他关在努亚堡而不是让他回到奴隶主那里。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>90</ID>
+			<DefaultText>{0}，一个​圣战​的英雄，已经到达据点。她要求与你拜见。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>91</ID>
+			<DefaultText>{0}正在跟{1}讲他们在战争中的经历。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>92</ID>
+			<DefaultText>在一起度过一些时间后，{0}得以帮助{1}与她的过去和解。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>93</ID>
+			<DefaultText>象牙号角</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>94</ID>
+			<DefaultText>在​艾尔·格兰芬瑟​的探险家们发现了出处有争议的象牙号角。许多格兰芬瑟人相信它是从英格维仙遗迹偷来的，但探险家们声称它是由早期的矮人探险队掉落的。
+
+探险者们在艾娜之息等待​鹿林​的仲裁时，有盗贼袭击了他们，杀死了几个成员并偷走了号角。其目前的下落被怀疑是在艾瑟茵恩河沿岸的某个地方。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>95</ID>
+			<DefaultText>{0}一直跟踪偷走象牙号角的盗贼到分岔谷。在一场小冲突后，有两个盗贼死了。剩下的盗贼没有选择为了号角而死，他扔下号角逃走了。{0}重新取得了号角并把它归还给艾娜之息的仲裁人。在一个对他们有利的裁决后，探险队的残部给了{0}澳格莱蒙的鹦鹉螺，一个来自亡焰列岛的奇妙的附魔贝壳。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>96</ID>
+			<DefaultText>象牙号角</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>97</ID>
+			<DefaultText>在​艾尔·格兰芬瑟​的探险家们发现了出处有争议的象牙号角。许多格兰芬瑟人相信它是从英格维仙遗迹偷来的，但探险家们声称它是由早期的矮人探险队掉落的。
+
+探险者们在艾娜之息等待​鹿林​的仲裁时，有盗贼袭击了他们，杀死了几个成员并偷走了号角。其目前的下落被怀疑是在艾瑟茵恩河沿岸的某个地方。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>98</ID>
+			<DefaultText>{0}一直跟踪偷走象牙号角的盗贼到分岔谷。在一场小冲突后，有两个盗贼死了。剩下的盗贼没有选择为了号角而死，他扔下号角逃走了。{0}重新取得了号角并把它归还给艾娜之息的仲裁人。在一个对他们有利的裁决后，探险队的残部给了{0}澳格莱蒙的鹦鹉螺，一个来自亡焰列岛的奇妙的附魔贝壳。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>99</ID>
+			<DefaultText>黑水与破墓</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>100</ID>
+			<DefaultText>在​艾尔·格兰芬瑟​的东南边境，孤立的城镇艾莲娜之泪，坐落在浸墓之湖北岸。
+
+最近，一个奇怪的现象令清澈的湖水变黑了。更奇怪的是，镇上的石墓被从里面破开，其中的骸骨慢慢地行进到水边并进入深处。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>101</ID>
+			<DefaultText>经过几个晚上的徒劳等待，{0}终于发现湖的黑水的由来：一个多世纪前曾在艾莲娜之泪定居的一个女巫的赛恩・古菈。当地人不小心犁出了她的墓地。她的遗体在一场激烈的风暴中滑进了湖里。
+
+之前满意于出没于田野的这个灵体，开始呼唤她的老邻居们到湖底下去陪她。在当地人的帮助下，{0}让灵体得到安息。
+
+大部分尸体都得以返回到他们的坟墓，但并非所有的坟墓都能被重建。{0}带回了一座神秘的坟墓的一块碎片作为纪念。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>102</ID>
+			<DefaultText>笔误</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>103</ID>
+			<DefaultText>在​圣战​快结束前，​鹿林​人在仁慈谷之战遭到了他们的北方邻居​瑞德赛拉斯​人的痛击。当侵略者们洗劫蜿蜒火焰教会时，许多玛珈岚的圣​人遗物丢失了。
+
+在战争结束以来的多年里，人们相信所有的遗物的去向都已经被弄清。但直到最近，玛珈岚的信众才发觉，有三个物品被错误地标记为已找到：圣伊格拉兹之手，圣达丹的一绺头发，和圣勃拉吉亚之泪。
+
+玛珈岚信徒正在​鹿林​四处调查着它们的下落。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>104</ID>
+			<DefaultText>{0}在​鹿林​到处打听，并在新锡玛的珍奇店找到了圣伊格拉兹之手，在原木居的一个女孩的洋娃娃上找到了圣达丹的头发，在终途镇的一个凶恶的佣兵的脖子上找到了圣勃拉吉亚之泪。
+
+蜿蜒火焰教会的重建要感谢这三个遗物的回归，但在{0}的调查中，玛珈岚的两个高级牧师对圣勃拉吉亚的爱国心产生了怀疑​。使用来自她的履历的正本作为证据，牧师们发起批判，以至于教会不情愿地摈弃了圣勃拉吉亚之泪。他们的损失成了{0}的收益。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>105</ID>
+			<DefaultText>神圣的皮</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>106</ID>
+			<DefaultText>来自裂矢部的斥候声称，一个疯狂的精灵德鲁伊冲进了​艾尔·格兰芬瑟​的较小的西部的遗迹之一，然后带着部落在五代人前所捕杀的一只巨大的熊的皮潜逃。
+
+流浪者部落一直以来都无法找到这个德鲁伊，他们也没有得到任何来自他们的同胞格兰芬瑟人的帮助。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>107</ID>
+			<DefaultText>从裂矢部那里得到了足够的消息，{0}追赶着疯狂的德鲁伊进入鹿滩北部的森林。和德鲁伊的谈话是困难的，因为她的情绪转变得很迅速且毫无预兆，通常很激烈。
+
+{0}最终弄明白，她的灵魂在她变身的过程中被唤醒了。她觉醒的灵魂变得痴迷于找到并取回他当年在几代前猎杀的熊皮。最后，德鲁伊攻击{0}和一些鹿滩当地人，并在随后的混战中被打死。
+
+裂矢部者为重新得到熊的藏身处的消息而感激不已，并对这严酷的考验的结束方式而唏嘘不已。他们给了{0}一双精制的狩猎靴作为临别礼物。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>108</ID>
+			<DefaultText>破天者</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>109</ID>
+			<DefaultText>多年来，人们一直看见一个老法师在​鹿林​西北海岸的非常猛烈的风暴中进行实验。当地人从来都不确定法师是否在利用天气，或者是否是她自己在引发这一现象。
+
+近几个月来，人们一直没有见过法师，但农民们报告一片翻滚着的暗云在穿过本来晴朗的天空。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>110</ID>
+			<DefaultText>在跟踪奇怪风暴的过程中，{0}发现，老法师不知怎么的把她自己变成了一种独特类型的魔力魂怪。以这风暴状形态，她继续在​鹿林​之上漂浮，无法变回她原来的精灵的身体。
+
+通过观察一系列令人迷惑的雷声和闪电，{0}得以费力的与她沟通。法师指引{0}前往她在饰金谷的郊区的实验室。在实验室执行了一系列简单操作后，{0}得以将充满感激的法师变回到她的自然形态。出于感激，她给了{0}一根生成风暴的长杖。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>111</ID>
+			<DefaultText>被遗忘的空洞</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>112</ID>
+			<DefaultText>二十年前，在被称为布莱克威尔的茂密的森林的某处，原木居的一个樵夫让一名昂德拉的巡礼者埋葬他亡妻的痛苦回忆。
+
+自从他最近去世后，他的女儿一直在寻找她的母亲的消息。她的父亲没有留下任何线索，而当地人在过去十年里只见过那个巡礼者两次。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>113</ID>
+			<DefaultText>通过跟踪巡礼者，{0}得以推断出女孩的母亲的所有物的长眠之地，一棵古老的死橡树。不幸的是，这棵大树已经成为一个大型群落的木甲虫的宿主。
+
+经过一些仔细的侦察和一些战斗，{0}获得了所有物，并将其还给了女孩。然而，女孩意识到物品中一枚奇怪的木制戒指并不属于她的母亲。她把它给了{0}作为答谢。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>114</ID>
+			<DefaultText>女巫的步行</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>115</ID>
+			<DefaultText>每几年里，一群来自艾欧拉东域周围的德鲁伊在玛珈岚岔路会面，并沿着一条他们认为曾经被英格维仙人使用过的古道进行为期一周的游行。近年来，人们已经很少使用这条古道，但野兽和魔怪却经常光顾它。
+
+由于游行的性质，德鲁伊没有携带武器，并誓言放弃暴力。他们正在寻求值得信赖的佣兵和冒险者，在他们的纪念活动保护他们。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>116</ID>
+			<DefaultText>虽然游行漫长而充满危险，对{0}的安全的唯一真正威胁是来自一个冒险连队的攻击，希望绑架德鲁伊以向他们各自的团体勒索赎金。
+
+在德鲁伊的雇佣兵的帮助下，{0}得以轻松打败攻击者。不幸的是，老德鲁伊之一在袭击中死亡，可能是由于形势的压力。作为勇敢服务的答谢，{0}得到了老德鲁伊的帽子。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>117</ID>
+			<DefaultText>夜之镜</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>118</ID>
+			<DefaultText>在​艾尔·格兰芬瑟​的西部边境的一系列令人不安的谋杀和自杀和最近出土的英格维仙文物的传言联系到了一起。受害者们谈到在月圆之夜，一面大的锡镜子向那些凝视它的人低声发出令人发狂的消息。
+
+遁亚路和蕨堡区疗养院试图询问幸存者，但他们的大多数都受惊过度，无法就发生了什么事或镜子被带到了哪里给出一致的解释。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>119</ID>
+			<DefaultText>在秘密的绒精译灵使的帮助下，{0}得以在​艾尔·格兰芬瑟​西南部的一个偏远地区找到所谓的夜之镜。不料，夜之镜奴役着几个格兰芬瑟人，他们全都愿意为了保护镜子而杀戮。
+
+在一场持久战里，{0}和译灵使得以打碎镜子并打破施加在那几个格兰芬瑟人身上的魔咒。
+
+当尘埃落定，译灵使的一些“同伙”到来，显然是某个不知名的组织的密探。绒精害羞地向{0}道歉，解释说夜之镜的残余不得不被带走保管。他对于事情的结果如此的骄傲，以至于在整个谈话中都没有注意到{0}正站在一块镜子碎片上。很自然地，{0}把它带回了努亚堡以作纪念。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>120</ID>
+			<DefaultText>灵体的法庭</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>121</ID>
+			<DefaultText>在饰金谷西南，旅人们报告一群愤怒的灵体聚集在一圈破碎的魂珀柱附近。那些敢于接近灵体附近的人报告说，它们似乎在争论一些长期被遗忘的法律事务。
+
+虽然当地人很快就学会走一条完全绕过魂珀柱的路线，但不少到达终途镇的外地商人成为了幽影的祭品。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>122</ID>
+			<DefaultText>{0}准备和那些灵体战斗，但很快发现它们只是想解决一批老纠纷。令人惊讶的是，灵体们花长达几个小时的时间介绍他们的案例。{0}担任这群灵体的仲裁者，宣布决定并让这群灵体得到安息。
+
+随着最后一对争吵的幽影消失至灵界，{0}发现以前的侵入者的遗体，包括一个不幸的武僧的腰带上的精美的冥想挂铃。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>123</ID>
+			<DefaultText>灰烬的花环</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>124</ID>
+			<DefaultText>在帕米尼亚瓦利亚共和国，一群蓄意破坏者袭击了一个军事墓地，焚烧了留给死者们的贡品。虽然这让女公爵困扰，但她却没有多少当地的资源来处理这个问题。
+
+因为共和国很快就要庆祝拉贡·皮莱拉战役50周年，女公爵想快速而安静地解开谜团。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>125</ID>
+			<DefaultText>在帕米尼亚的女公爵的祝福下，{0}开始认真调查在军事墓地的蓄意破坏行为。在大量挖掘后，{0}得以追查到元凶，是一个因为在拉贡·皮莱拉战役中的怯懦而被处刑的士兵的孙子。
+
+根据这个年轻人所供，他的祖父是被诬蔑的，处刑是不公平的。女公爵和帕米尼亚的公爵议会检阅了那个男人的证据，决定在拉贡·皮莱拉的纪念馆上题写他的祖父的名字，以恢复他的祖父的尊严。然而，那个年轻人仍然有罪，因为他违反了帕米尼亚一长串的法律和习俗。女公爵把他从岛上终生放逐了出去。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>126</ID>
+			<DefaultText>未翻开的一页</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>127</ID>
+			<DefaultText>一系列谋杀案震惊和恐吓了白石岛的书吏们。隔离在月神之靴的岛屿修道院里，他们几乎没办法向大陆寻求帮助。
+
+虽然素以正直和艺术才华著称，书吏们可能在不知不觉中庇护着正企图破坏他们的“禁”书工作的人。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>128</ID>
+			<DefaultText>在未能阻止另外两个人的死亡后，{0}和武僧们得以追查到凶手，是教团里的其他武僧们以为已经死去多年的一个秘书书吏。
+
+在现实中，这个书吏一直躲在修道院之下的地下墓穴，并逐步破坏那些他认为传播了关于诸神的起源的谎言的“旁门左道”的作品。当武僧们开始发觉时，他杀了任何起疑的人。
+
+没有选择面对处罚，书吏从修道院的最高的塔上跳下而死。在书吏的地下实验室，{0}发现了几个装着厚厚的棕色液体的可疑的小瓶。修道院的药剂师鉴定其为一种烈性毒药，很可能是被用来杀死武僧们的同一种毒药。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>129</ID>
+			<DefaultText>通向水线</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>130</ID>
+			<DefaultText>一个努瓦泰商船在​瑞德赛拉斯​的东海岸被聚鹿海盗击沉。在船被卷入海浪前，海盗们掠走各种珍贵的宝物，其中许多是反抗湾和斯毕壬托的铸魂学实验法器或航海设备。
+
+有关的货物的可能的收件人们各自寻求潜在的帮助。他们希望在海盗们了解到那些宝物的价值之前取回它们。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>131</ID>
+			<DefaultText>在从神锤堡垒向北旅行后，{0}抵达​瑞德赛拉斯​的奔海港。有几个海盗已经到达那里并卖掉了许多被盗的赃物。
+
+商人和犯罪分子的提示和传言引领{0}到了骨头岛，一个位于​瑞德赛拉斯​西北的小群岛。有勇无谋的海盗们拚命抵抗，但他们中的大多数都带着少量货物逃走了。
+
+最后，{0}设法找回了超过一半的被盗货物。但有一件物品，一座小而稀奇的潜水钟，在商人里无人认领。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>132</ID>
+			<DefaultText>如石头般静止</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>133</ID>
+			<DefaultText>在以撒密陀平原的艾帕辉罗农民们，在一个僻静的南部山谷发现了由小型魂珀柱组成的一个精心布置的大环。
+
+虽然被假设以某种方式和英格维仙人有关，这些柱子似乎没有和任何遗迹有关联。然而，自从这个地点被发现后，远至五十英里以外的农民们都失踪了，最终于数天或数周后在石环里被发现，被永久地石化。
+
+由于艾帕辉罗人没有多少魂珀柱的经验，他们向​瑞德赛拉斯​人、鹿林​人和格兰芬瑟人求救。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>134</ID>
+			<DefaultText>到以撒密陀平原的旅途基本平安无事，但{0}在到达艾帕辉罗魂珀环时发现了一个可怕的景象。超过五十个当地人在石头之间被永久地石化了。
+
+调查花了好几天时间，但{0}了解到，一切绑架都发生在晚上的特定时间，并遵循着固定的模式：总在石头周围的数英里内。在艾帕辉罗数学家和哲学家的协助下，{0}得以揭露凶手的身份，是保护着这个魂珀环已达数百年的一个极为强大的魂珀妖。当人们发现这个秘密的地方，她就开始系统地跟踪并石化住在从这个地点的步行可及的距离以内的任何人。
+
+在当地人的帮助下，{0}领导了对这个生物的一场持久战。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>135</ID>
+			<DefaultText>哀悼之圈</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>136</ID>
+			<DefaultText>一个铸魂师的秘密团体一直在艾欧拉东域周游，承诺为那些失去了亲人的人们恢复亲人的生命。他们在各个城市进行秘密会议，举行他们的仪式，在一个地方停留从未超过几天。
+
+尽管一些生命的火花似乎恢复到了他们复活的身体上，当局怀疑该集团是绑架、谋杀、活体解剖、以及他们的方法所必需的其它恐怖行为的背后主使。更糟糕的是，这些恢复了生命的人在他们复活的几天内迅速分解或发疯。
+
+有关的铸魂师和各种民间机构正在寻求帮助来追查这帮元凶。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>137</ID>
+			<DefaultText>这个秘密团体，被称为哀悼之圈，多次逃避{0}的追踪。只要{0}发现了他们的最新位置，他们就开始移动到一个新城镇。原来，哀悼之圈有一个广泛的间谍网路。
+
+最后，{0}设法捉住了团体里一个愿意交待她的兄弟姐妹的消息的高级成员。在终途镇的像停尸房一样的房子里，{0}和曼赫姆家族信任的士兵们，与邪教的领导者们对峙并杀死了他们。
+
+虽然团体的一些成员逃脱了，狱门郡的伯爵，弗莱亚·曼赫姆，相信他们在​鹿林​的力量已经被打破了。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>138</ID>
+			<DefaultText>给母亲的头骨</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>139</ID>
+			<DefaultText>在贝瑞之井的遗迹深处某个地方，一对腐妖杀害旅客们，并将他们祭祀给他们的“妈妈”。
+
+在过去，旅客们只知道要避开所有通向井的路，但在近几年，腐妖扩大了他们的狩猎范围。旅客在藉慰谷和密林镇之间的路上被绑架或杀害。
+
+由于那里的遗迹的宗教意义，格兰芬瑟人在进入贝瑞之井时很谨慎，但是这并没有停止受影响的城镇居民向​鹿林​内部求助。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>140</ID>
+			<DefaultText>{0}广泛的探索贝瑞之井的遗迹，在古城摇摇欲坠的房屋和宫殿里发现了一系列的危险。
+
+虽然腐妖一直仇视外人，{0}却得以与他们说话，并意识到他们在心智上被别人控制了。增加的攻击的来源是一个被她的父亲否认关系并随后被从裂矢部放逐的绒精译灵使。
+
+尤其擅长精神控制，这个译灵使利用腐妖在倒霉的旅客们身上发一些小财。然而，一旦{0}把她拉到外面的空地，过于自信的译灵使很快就被击败。
+
+在译灵使在贝瑞之井的心脏附近的巢穴里，{0}发现了一个可怕的宝物：腐妖用这个绒精的被谋杀的父亲的牙齿做成的一条项链。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>141</ID>
+			<DefaultText>绑起来埋了</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>142</ID>
+			<DefaultText>在终途镇附近的迷信的人们一直在按照一个传言行事，这个传言说，一个被绑起来活埋的死的处女的头发可以治疗​空婴。它不仅造成了对年轻女性的恐怖攻击，奸商们还弄到头发来卖给那些没有胆子自己动手的人。
+
+终途镇的子爵已经指定代理人去根除这个问题，但他们一点成效都没有。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>143</ID>
+			<DefaultText>虽然{0}无法找到困扰着终途镇和狱门郡伯爵领的周边的那些传言的源头，地方当局协助打击了暴民，惩罚了可能的谋杀者，并防止了更多的年轻女性被活埋。在凯尔山墓地有一大群暴民，{0}不得不集合当地士兵来打倒这些主要麻烦制造者。
+
+在最大的好战者的身上，{0}找到一根他打算用在当地一个年轻女子身上的古怪的魔法绳子。狱门郡伯爵的一个法师顾问怀疑绳子是由最初散布传言和煽动攻击的同一个人制作的。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>144</ID>
+			<DefaultText>编织者之歌</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>145</ID>
+			<DefaultText>在斯派伦图的编织者波尼赛塔的丰富多彩的服装闻名整个艾欧拉东域。在一年多前，她在前往反抗湾的途中时，她的船在猛烈的风暴中，于珍珠岸沉没。不可思议的是，许多乘客幸存了下来。
+
+波尼赛塔的尸体没有被找到，于是她被推测已经死亡。然而，在反抗湾的一个瓦利亚商人最近从一批不起眼的纺织品货物里认出了一些明显是波尼赛塔所作的作品。他和其他人交谈，得知几批发到不同的商家的货物具有相同的包含隐情的模式。
+
+现在，许多商人相信波尼赛塔正被关押在某处，并试图通过她的作品传递消息。无论这消息是什么，没有人能够破译它，也不知道它来自哪里。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>146</ID>
+			<DefaultText>{0}发现对于波尼赛塔的下落的调查遇到了令人惊讶的阻力。抓走她的人不想让人知道她的位置。
+
+在斯派伦图的领袖的命令下，一队瓦利亚密码学家企图破译波尼赛塔编织的消息的片段。他们轮流把这些线索告诉{0}。经过和训练有素的雇佣兵的几次残忍的战斗，{0}到达了关押波尼赛塔的监狱，在吉尔拉拉附近的一所编织房。那家绑架了她的瓦利亚纺织商行立即被瓦利亚共和国各阶层人民驱逐。
+
+为了感谢救命之恩，波尼赛塔为{0}返回努亚堡的旅途织了一件附魔的斗篷。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>147</ID>
+			<DefaultText>冰冷泥土的诅咒</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>148</ID>
+			<DefaultText>横跨整个艾欧拉东域，人们被埋葬在墓地，并以吸血妖的形态从死亡里回来。当地人的检查发现，铸魂师曾在葬礼前破坏了几个墓地。
+
+当地领主已经发布悬赏捉拿元凶。不幸的是，事件的迅速蔓延导致许多人相信，在实验背后是一个群体，而不是一个人。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>149</ID>
+			<DefaultText>{0}从绞吏修道院前往皇冠湾，调查关于吸血妖的出现的各种报告。在每个案例里，{0}发现这些墓地周围埋有精心制作的玻璃、铜、和魂珀设备。
+
+那些设备的独特复杂度被追溯到了一个因为在瑟洛拿和安瑟泽的令人不愉快的行为而被人敬而远之的瓦利亚矮人。被捉住后，矮人声称他的意图不是创造吸血妖，而是要恢复生命。那些吸血妖被创造出来，是由于矮人无力用他的机械设备解决一个基本问题。矮人之所以频繁活动，并不是由于同谋，而是他大量使用药物让他在接连数日里保持清醒和疯狂。
+
+被对质后，矮人没有反抗就接受了羁押。当{0}离开他时，他正在塔兰尼尔等待着审判。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>150</ID>
+			<DefaultText>圣伊芬的结</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>151</ID>
+			<DefaultText>鑫兰的传说认为，圣伊芬创造了一个奇迹般的结，不忠的人都无法解开。
+
+最近，有一次大胆的入​室盗窃，把​鑫兰匠人大厅里的无数珍贵遗物偷了个精光。在每个宝物曾经的位置，都绑着一根绳子，连到大厅中央的一个复杂的结上。以对圣伊芬的书面祈祷词的形式，小偷留下了一个挑衅的线索，但谜语难倒了当地人。
+
+对找回制品感到绝望的牧师们，转而向雇佣兵和冒险者求助。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>152</ID>
+			<DefaultText>在​鑫兰，{0}和亚拜登的牧师们开会讨论谁偷了匠人大厅的制品及其目的。
+
+在调查过程中，沃艾珥的一个古怪的牧师以怪异的形式“帮助”众人：以新的谜语来回答小偷的谜语。通过一系列的额外线索追查被盗的每一个制品后，{0}和亚拜登的牧师意识到沃艾珥的牧师就是小偷。
+
+对自己非常满意，他毫不反对被抓获并送往鑫兰的伯爵以接受处罚。当{0}离开亚拜登的牧师们时，他们仍在试图确定这场盗窃的意义。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>153</ID>
+			<DefaultText>井里有什么</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>154</ID>
+			<DefaultText>燃光谷以北几英里坐落着一个叫白花环的小村庄。这个村子是如此之小，以至于它常常被地图和纳税记录忽略，而且村子和​鹿林​的其它地方鲜有往来。尽管村子很小，但却有着悠久的历史，可以追溯到三个世纪以前其被用作格兰芬瑟部落营地的时候。
+
+这个社群最突出的特点是一口深井，其顶部是由英格维仙魂珀制成。虽然对格兰芬瑟人不具备任何宗教意义，但所有看到井的人都同意它真的很古老。近年来，当地人报告说从井内传出奇怪的声音。有人形容它是动物的叫声，还有人形容是用外来语言在说奇怪的话。没有人敢冒险下到井里，村民们在从中取水时也变得紧张。
+
+虽然该社群可以调度的资源很有限，他们还是到附近的领主处救助了。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>155</ID>
+			<DefaultText>冒险进入白花环之井的深处，{0}发现，虽然井的根基是用一块活魂珀所制成，但声音的来源是被他们的母亲投进井里的​鬼童。
+
+共有十二个来自白花环村和和周围的树林的女人，在得知她们的孩子将变成​鬼童​后，把他们扔进了井里。有些已经死了，但许多没有摔死，靠小老鼠和其它在英格维仙地道里流浪的小动物为食。
+
+{0}被迫和那些侵略性的​鬼童​战斗，之后从井里出来，并把发生的事情告诉村里人。有些母亲立即供认了她们所做的事。其他的则逃离了村庄。最终，没有人想要为已经发生的事而惩罚任何人。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>156</ID>
+			<DefaultText>司仪的挽歌</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>157</ID>
+			<DefaultText>自​圣战​结束后，​鹿林​人在伊万德尔桥聚集，纪念为了打败圣维德温而献出生命的十二人众的牺牲。由玛珈岚的牧师来领导游行并以唱挽歌的方式来结束仪式，已经成为了惯例。
+
+今年，当牧师试图唱挽歌时，他的舌头在他的喉咙肿胀起来，他在聚集的人群面前痛苦的死去。一个月后，当另一个牧师试图唱挽歌时，也遭受了同样的命运。一些人认为神是牧师们的死亡的罪魁祸首。其他人怀疑记仇的​瑞德赛拉斯​人。
+
+无论是谁，玛珈岚的神职人员和神锤堡垒的士兵们都希望能将他们绳之以法。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>158</ID>
+			<DefaultText>伊万德尔桥上的两个玛珈岚牧师可怕的死亡在神锤堡垒造成了大量的悲痛和愤怒。
+
+{0}很快就发觉是​瑞德赛拉斯​人搞的鬼。两个法师布置了那个杀死牧师的诅咒，但是他们有许多参与过​圣战​的​瑞德赛拉斯​几十个老兵做后援。由于法师没兴趣与{0}或玛珈岚教徒谈判，战争爆发了，大部分就发生在战争时期的同样的战场上。
+
+到最后，法师们被杀死，而剩下的​瑞德赛拉斯​人也溃不成军。在最初的攻击中死去的牧师们被埋葬在大桥附近，{0}被赠与了牧师长老的仪式手套，以示感谢。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>159</ID>
+			<DefaultText>芦苇中的哨声</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>160</ID>
+			<DefaultText>在以撒密陀平原，座青湖因每年春天几个星期中岸边上长出的美丽的鲜花而著名。当地的农夫会采摘这些鲜花，为附近所有的村子的春节做准备。
+
+在过去3年中，总共有4个人在采摘鲜花的过程中失踪。没有人目击到绑架的过程，但是附近的人声称听到了来自高高的芦苇丛中的尖锐的哨声。被绑架的人们几天后出现在湖岸上的时候，他们的脸上带着笑容，一副幸福的感觉，但是却感觉不到周边的世界。这些充满喜悦的受害者们再也没有从这个状态中恢复过来，大多数人都在几周里死去了。
+
+座青湖附近的修道院里的哲学家建议当地统治者寻求外界帮助来解决这个问题。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>161</ID>
+			<DefaultText>在发生更多的绑架事件之后，{0}发现这些攻击的幕后黑手是一只未知的野兽。一只奇怪的红宝石甲虫捕捉当地人民，以他们最可怕的记忆为食。
+
+虽然受害者们最初会进行反击，但是很快就会陷入一种幸福的状态然后放弃了抵抗。不幸的是，这个甲虫会最终吞食掉他们的记忆，使得他们的大脑一片空白，脱离了世界。{0}得以追踪到甲虫的巢穴然后将其杀掉。
+
+当地人听说甲虫被杀死之后都松了一口气，但是在听到巢穴中有孵化了的虫卵之后又变得担心起来。座青修道院的一个哲学家用一根长在湖边芦苇丛中的红色芦苇为{0}制造了一个魔杖，以此作为离别的礼物。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>162</ID>
+			<DefaultText>人迹罕至之径</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>163</ID>
+			<DefaultText>按照善行旅者的传统，当一名骑士团成员自然死亡的时候，按习俗该圣武士会要求埋葬在难以到达的地方。而在履行逝去同志的要求的过程中，善行旅者员会为其他人开辟一条更容易走的路线。
+
+当老圣武士艾哲姆·德尔法死时，他的兄弟姐妹开始了向遥远的​瑞德赛拉斯​东方的赤英湖进发，但是他们没能抵达目的地。在艾欧拉东域那个部分剩下没几个团员，因而善行旅者向外寻求援手，以找回他们的同志并且帮助他们到达安息之地。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>164</ID>
+			<DefaultText>通往赤英湖的路途比善行旅者的长老们预计的还要凶险得多。他们认为是巨魔发起的对艾哲姆·德尔法的送葬队伍的攻击。事实上，{0}和善行旅者的新人发现了双头魔——又巨大又凶残的扭曲的、有两个脑袋的巨魔。
+
+夺回圣武士的尸体付出了极大的代价，在这过程中共有5名新人付出了生命。最后，{0}和7个善行旅者团员到达了赤英湖。在那里，他们为艾哲姆·德尔法以及其他冲顶过程中死掉的人举办了一场葬礼。
+
+下来的路上，新人沿路放置了有标记的石冢，以此表明这里被善行旅者清除的时间——还有付出的代价。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>165</ID>
+			<DefaultText>无名指</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>166</ID>
+			<DefaultText>残忍，而且连部落最好的猎手也抓不到，尼亨是一个声名狼藉的格兰芬瑟杀人犯。当他终于被抓住并处死之后，他的尸体被埋葬在卡利班·里格附近的一个秘密地点。一个智者们提出一个不寻常的建议，希望英格维仙遗迹能抓获这个杀手的灵魂并阻止他回到神轮之中。
+
+在最近的一个大清扫庆典上，一个绒精小孩偶然发现了尼亨的坟墓。她并不知道自己发现了什么，所以告诉了自己的父母，她的父母猜出了那是什么并且告诉了部落中其他的成员。仅仅一天时间，尼亨的埋葬地点被几个蛮干的格兰芬瑟人破坏掉了，尸体出于仪式的目的被带走了。剩下的就只有他右手的无名指。
+
+安纳法沙反对使用尼亨的尸体准备神圣物品的行为，并且会奖励任何将尸体归还的人。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>167</ID>
+			<DefaultText>搜索尼亨尸体的过程很艰难，因为格兰芬瑟人为了包庇那些有责任的人不停的撒谎。一个绒精心灵猎手帮{0}发觉出了事实，最终找回了这个死去杀手的全部身体。
+
+尽管格兰芬瑟人非常乐意为他们的所做所为撒谎，但是当{0}和心灵猎手与他们对峙的时候却没有人动粗。一个安纳法沙命令心灵猎手把尸体埋在一个比起卡利班·里格附近的路线更少有人经过的地方。
+
+在回到努亚堡的路上，{0}发觉安纳法沙从没有要回尼亨的无名指……</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>168</ID>
+			<DefaultText>唤醒星辰的人</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>169</ID>
+			<DefaultText>预言了爱人潮会摧毁昂德拉福地的格兰芬瑟天文学家，拿走了很多仪器和笔记并且藏了起来以免被聚鹿人抓到。
+
+战争结束几十年后，部落发现了天文学家的杰作。不幸的是，所有最初的天文学家都死掉了并且他们的笔迹大多都是用一种未知编码写成的。
+
+两个瓦利亚公爵给任何帮助格兰芬瑟人破译编码的人一笔奖励。部落的人很不情愿让任何人看到笔记，但是他们相信分享学识总比拥有一个未知的秘密要好。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>170</ID>
+			<DefaultText>尽管背靠两位瓦利亚公爵雄厚的财力和庞大的情报网，{0}却在破解格兰芬瑟天文学家的密码时遇到了重重阻碍。许多起初看似乐于助人的格兰芬瑟人，后来都露出了真面目，原来他们深信外人绝不可能得到格兰芬瑟的秘密。
+
+一连串的埋伏和在​艾尔·格兰芬瑟​的亡命追逐后，{0}终于追上了那位预测“爱人潮”的绒精天文学家曾曾孙女。她扬言要毁掉破译密码的关键，但{0}成功地与她谈判，取得了一部分关键天文信息的翻译。
+
+最终，瓦利亚公爵们多少有些失望，因为他们原本希望获得更多格兰芬瑟天文学的秘密。然而，即便如此，{0}所获得的信息依然令瓦利亚的天文学家们大为着迷。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>171</ID>
+			<DefaultText>受难的眼睛</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>172</ID>
+			<DefaultText>在低墟庭上有一个高耸的魂珀雕塑，与活着的树错综复杂地交织着。雕塑可以追溯到英格维仙人的时代，被认为是那个失落帝国的一个绒精统治者的象征。
+
+尽管雕塑受到了时间的侵蚀，格兰芬瑟人还是记得在早先殖民时期的一次破坏行为。在碎石战争的混乱中，聚鹿探险者深入​艾尔·格兰芬瑟​进行探险，抵达了臣服灰土法庭，然后为了取下一只眼睛而损害雕像，那只眼睛是由纯的魂晶制成，大小如海裔的脑袋一般。那只探险队的大部分人都被格兰芬瑟人抓住并且杀害，但是眼睛一直没有找到。
+
+近年间，一个传言在艾欧拉东域散布开来，一个新的眼睛主人试图在隐蔽市场卖掉眼睛。至少三个部落的安纳法沙愿意奖励取回眼睛的人。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>173</ID>
+			<DefaultText>经过三个世纪广泛的搜索和探究，{0}终于发现了被偷走的魂晶眼睛的踪迹。在碎石战争之后，海裔窃贼向南到达了埃贝特，然后到了纳斯塔寇。在这些寒地矮人中，窃贼找到了一名富有的买家，一个富饶的部落的酋长。一个世纪之后，这个部落遭遇不幸，被亡焰列岛的海盗和来自若移冰地的苍精灵打劫了。苍精灵把失窃的眼睛卖给了旧瓦利亚的商人，随后又带给了北方的达寇茨的王子。它被放在了那里两个世纪的时间。
+
+当达寇茨宫殿被洗劫时，其中一名入侵的士兵把眼睛作为战利品带走了，漂洋过海来到了瓦利亚共和国的奥齐亚。当{0}到达时它还在那。尽管拥有眼睛的酋长开出了高昂的价码，格兰芬瑟安纳法沙还是毫不犹豫地付了这笔钱。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>174</ID>
+			<DefaultText>情人之光</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>175</ID>
+			<DefaultText>在最近的两年间，在席梅那之耀上的水手们看到了一对光束在深夜的浪尖上跳动。靠近观察的人声称听见了两个女人的声音，唱着一首动听得无与伦比的歌曲。有些人相信那是艾莱萨和佩兰尼的灵魂，两个来自一个世纪前的不幸的爱人，她们被暴民驱逐出安瑟泽然后被推下了悬崖。
+
+安瑟泽的女公爵谴责暴民的行为，但是毫无同情心的公爵议会并没有严厉的惩罚罪犯。传言传开之后，浪漫的瓦利亚人涌向悬崖，甚至在晚上划着小船离开海岸，就为了撇上两个灵体一眼。
+
+安瑟泽的新公爵在尽力遏制这种行为，但是他相信正确的补救的做法是让两个灵体安息——从她们出现的时间和地点看来，这可不是个小任务。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>176</ID>
+			<DefaultText>一个昂德拉的牧师和一群贪婪的水手把{0}带到了佩兰尼和艾莱萨的灵体唱歌的地方。不幸的是，混乱的风暴掀翻了小船。{0}、牧师和水手们都陷入了席梅那之耀。奇迹的是，大多数人出现在了巴尔鞑附近的一个巨大海蚀洞。
+
+虽然山洞的入口被隐藏在了海面之下，内部却别有洞天：沉默的战船、贸易船只、不幸的旅者的尸体。衣衫褴褛的{0}等人发现了一个幸存者的部落，他们在山洞中的一系列食人行为和有限的掠夺中存活了下来。长期的山洞生活使得他们变得愚蠢和野蛮。虽然有些人攻击了这批刚刚沉没之船的船员们，{0}成功地吓跑了其他人。
+
+最终，队伍发现了一堆骸骨，里面就有艾莱萨和佩兰尼的尸体。昂德拉的牧师把两人的尸体埋在一起并且进行了一场葬礼。至此，两个灵体脱离了世间走向了灵界。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>177</ID>
+			<DefaultText>制蜡人</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>178</ID>
+			<DefaultText>在聚鹿南部的玛哈南省，一位名叫加莱弗的法师兼发明家花费了数十年时间，创造出能仿真魔法效果和属性的设备。他的同行法师对加莱弗的成就不屑一顾，但有一项研究领域甚至引起了精英阶层的兴趣：一种可以拷贝整个魔法物品的设备。
+
+加莱弗研究的关键在于一种魔法模具。加莱弗老死之后，他偏远的工作室最终被南方的野蛮人洗劫一空，这些野蛮人多年来一直肆虐该省。人们认为他的所有研究成果都已经遗失了。
+
+近期，一个匿名出资人在艾欧拉东域各地寻求帮助，根据未知手段获得的线索，寻找加莱弗的一些研究笔记。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>179</ID>
+			<DefaultText>{0}的出资人对线索的来源守口如瓶，但这些笔记很快证明了其价值。赛林的一场魔典拍卖会和一位已故​瑞德赛拉斯​法师的笔记，指明了另外三位法师的方向，他们不经意间展示出了一些根据加莱弗的失窃的笔记做出的研究。
+
+这些巫师分散在艾欧拉东域各地，，虽然和善，但却不愿意放弃自己的大量笔记。在向出资人的仆从报告之后，{0}发现没有被要求额外的服务。直到回到努亚堡之后，{0}知晓了三名法师离奇的死讯。
+
+不久之后，一个包裹被护卫周全地送来。包裹的收件人是{0}，内附的纸条上用古老的笔迹简单写着：“礼物”。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>180</ID>
+			<DefaultText>薰衣草与碱液</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>181</ID>
+			<DefaultText>在亡焰列岛的一个偏远的岛屿，著名的药剂师塔玛·瓦图亚制造的药剂和药膏，从纳斯塔寇到艾欧拉东域南部边缘都享誉盛名。
+
+他夸口说他成功的秘密是他在群岛的位置，在那里不仅仅有着大量的本地动植物，还有来自世界各个定居点的商人们。
+
+最近，塔玛的家和实验室受到了海盗的攻击，逼迫他几乎天天都从一个岛屿逃亡到另一座岛屿。药剂师的客户和塔玛的孩子们恳求海盗们停止追捕。他们没有得到海盗的同情，也没有获得埃贝特大陆的统治者的帮助，只得向艾欧拉东域的雇佣兵寻求帮助。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>182</ID>
+			<DefaultText>{0}加入了另外5个艾欧拉东域雇佣兵，成为了一个海裔长船的一个乘客。这艘船速度迅捷，上面装满了武装的水手，在追踪塔玛的绑架者的途中卷进了与海盗的战斗中。
+
+最终，{0}和船员们发现了绑架着塔玛的瓦利亚快船，并且在它到达公海之前超过了它。雇佣兵和海裔水手在一番格斗和技巧之后与{0}一起登陆了快船。甲板上的战斗充满了厚厚的硝烟，使得难以分别敌我。
+
+在混乱的肉搏战中，{0}和海盗船长面对面了。在随后的混战中，长船与快船发生了碰撞，使得快船过度倾斜。船长滑下了甲板然后被一个没有固定好的炮管打下了甲板。老大掉下海之后，剩下的海盗要么是投降了要么跳下水逃往附近的岛屿。
+
+塔玛回来后，他的朋友和家人举办了一个巨大的宴会，以此向{0}和其他帮忙救他的人致敬。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>183</ID>
+			<DefaultText>巨大寂静之地</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>184</ID>
+			<DefaultText>5年前，伊施特洛奇的12名资深武僧开始了前往泰特拉特克图安的沉默的朝圣之旅，当地人称那里是禁山，山上天气恶劣，被认为是神的诅咒。武僧们今年本应回来了，但是他们没有回来。
+
+由新人们组成的探险队在泰特拉特克图安发现了他们的营地，但是他们震惊地发现他们的师父们坐成一圈，只剩下空洞的皮囊，保持着冥想的姿势冻成了冰块。伊施特洛奇的内核集团有一个理论，他们认为大师们超越了原先的物理形态，可能还在艾欧拉东域游荡。
+
+他们给​瑞德赛拉斯​和​鹿林​的领主们带去话，伊施特洛奇很希望能让大师们回归，以便把他们的智慧就传给下一代。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>185</ID>
+			<DefaultText>{0}在艾欧拉东域各地进行旅行并调查，希望能查到失踪的武僧的线索。武僧们一个接一个以各种不同的形态出现在{0}的旅途中——有些以人类形态，有的以野兽形态，还有的以独特的形态。
+
+武僧们显然忘记了他们开始冥想的原因，所以拉着{0}进行了一场亢长的哲学探讨。最后，每个武僧都通过他们创造出的心智迷宫中返回，触发了自发的感悟和回到原本的形态之后随后的“蜕变”。
+
+等他们都回到修道院之后，他们向{0}赠送了一套编钟。每个武僧献出了十二个钟的一个，最终完成了这件乐器。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		
+		<Entry>
+			<ID>187</ID>
+			<DefaultText>玻璃树</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>188</ID>
+			<DefaultText>传说在盎然之地的一个隐藏的山谷中每天都有奇妙的生物直接从地表生出，每日都有新的植物开花发芽。有些人称这个地方是神的圣地，神在那里用地表下的原初元素创造出形形色色的人和怪。
+
+许多神话描绘出了一颗巨大的令人窒息的玻璃树，它有着直指云端和遍布山谷的枝干。据说它的根基由一个不祥的武士在守护，该勇士全副武装，从头到脚都是闪闪发光的护甲。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>189</ID>
+			<DefaultText>{0}从盎然之地南岸分别进行了三次探险才得以到达寓言中的玻璃山谷。尽管传说有些夸张，但是山谷的真实情况也是令人窒息的。这里有艾欧拉其它地区从没见过的动植物群，巨大的伐木野兽和翱翔在高高的云中几乎要看不见的带翅膀的可怕生物。在这正中间耸立着的，正是那棵巨大的“玻璃”树。
+
+当{0}查看它的时候，很明显那根本不是由玻璃构成，而是一种迷人的清晰的木头，树枝和树干上面流淌着透明的树液。虽然故事里的带头盔的武士没有出现，{0}的确在树根的地方找到了一双闪闪发光的木质手套。不清楚是谁知道的，是否是由这棵树的木材制造，为什么会被留在这里。
+
+路线终于被规划出来之后，其他的探险者开始抵达玻璃山谷，但是随后的游客报告动植物群开始慢慢消失了。有些人推测是外来者的到来造成了山谷的魔力退回了艾欧拉深处。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>190</ID>
+			<DefaultText>孤单的标记</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>191</ID>
+			<DefaultText>从艾欧拉东域到聚鹿再到旧瓦利亚，老老少少的左侧大腿内侧出现了一个奇怪的与众不同的标记。每个人之间似乎没有任何关联，也没有关于标记产生的副作用的任何报道，但是没几个人认为这会是好事要发生的预兆。
+
+有些经常旅行的瓦利亚人宣称一个不算秘密的社团对有记号的人产生了兴趣，并且可能抱有邪恶的想法。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>192</ID>
+			<DefaultText>在这么大的区域内找出对这个对被标记的人有兴趣的教派对{0}来说是件难事。最终，{0}还是找到了一群异教徒的老窝，然后发现一堆秘密文件。
+
+这个团体自称“白色之焰”，他们相信被标记的人是注定要被用来作为俄撒斯“转世”的容器。这个邪教开始绑架被标记的人，把他们带到关押区域进行观察和实验。{0}发现的一张地图显示出几个牢房的分布还有他们打算作为目标的地点。
+
+在圣伊尔佳盾卫的帮助下，{0}得以袭击他们在赛林的一个据点。白色之焰的力量是不是真的被打倒还尚不清楚，但是在{0}的介入之后，绑架事件很快就停止了。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>193</ID>
+			<DefaultText>阈限的空间</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>194</ID>
+			<DefaultText>瓦利亚铸魂师艾赛塔，因她对活魂珀的特性的研究而出名，当她告诉同行她相信所有活魂珀都是和艾欧拉的心相连时，在比亚结皮造成了不小的轰动。这个声明本身并不受人非议，但是艾赛塔夸口说她创造了一个能够让她本身能通过活魂珀的信道抵达他们的来源的设备。
+
+她声称自己所看到的东西在一些更加虔诚的铸魂师之间造成了不小的骚动，他们中很多人都认为这个声明是对神明的亵渎。几天之后，艾赛塔失踪了，她的家也被彻彻底底的洗劫了。
+
+有些人担心她是因为自己的夸口而死。其他人担心她的声明是事实，艾赛塔使用她自己的发明永远地进入了“间里”，因而逃出了她同行的愤怒。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>195</ID>
+			<DefaultText>穿过艾欧拉坚硬的石头追踪一个铸魂师对{0}来说相当困难。在与不同的瓦利亚制图师和探险者进行调查之后，{0}得以通过几条魂珀静脉的瓜尔菲的群山中的山洞网路。
+
+在五个同行的铸魂师的帮助下联系到了艾赛塔，随后艾赛塔通过魂珀传回了几幅画面作为回应。不幸的是，魂珀中的脉冲引起了一个充满敌意的蛛人社群的警报，他们暂时逼迫了{0}和铸魂师撤退到山洞网路的另一部分。
+
+尽管{0}说她没法回来，她提示她处在一个全新的完美的地方。广阔、惊奇的空间的图片充斥了{0}和铸魂师们的脑海，虽然联系中断了。铸魂师们试着恢复联系，但是在几天的尝试之后，他们断定这是徒劳的。
+
+比亚结皮的公爵议会决定艾赛塔的房产应该分给城中的铸魂师们以支援他们的研究。至于{0}，他们给他了一个奇怪而精致的铜和魂珀制成的头盔。不少铸魂师对公爵议会的决定表示愤怒，但是无法说服公爵否决他们。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>196</ID>
+			<DefaultText>吃煤者</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>197</ID>
+			<DefaultText>在埃贝特的黑山里有东西觉醒了，一个巨大的可怕的泰坦，从地底升起，为了吞食煤矿然后毁灭经过的工人。就连从埃贝特附近赶来的亡焰列岛的水手都看见了这个在尖啸崖边上行走的巨兽。
+
+没人确定这个生物从哪来，什么时候会停下对黑山的恐吓，但是埃贝特的统治家族对直接干预好像没什么兴趣。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>198</ID>
+			<DefaultText>当{0}到达埃贝特的黑山时，很轻易地就找到了这个巨大的怪物。几里开外，只要是眼神好点的人就能发现它，光凭它沿路留下的破坏的痕迹就能找到。双腿直立行走，它的皮肤就跟它吞食的煤炭一般黑，大量的黑色泥土从它身上脱落。
+
+虽然矿工们最先不知道是什么吵醒了这个生物，{0}明白了这个生物出现的矿洞已经挖进了一个古代的埃贝特之前文明的地下遗迹。一名来自埃贝特的海裔学着帮助{0}研究了废墟的深处，翻译出了描绘出泰坦在多年前觉醒的碑文。
+
+{0}敲响了城市废墟中的一系列的钟，把怪物召回了它醒来的地方。不幸的是，它的归来造成了废墟大部分地区的坍塌。即便如此，埃贝特的学者对他的发现还是感到满足。这片区域里的矿工虽然不愿意重新开始工作，不过至少对这个巨大的吃煤者不再是个威胁而松了一口气。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>199</ID>
+			<DefaultText>在所有已知事物的边缘</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>200</ID>
+			<DefaultText>著名又富有的努瓦泰学者阿梅娅在其长寿的一生中，一直在编纂一部关于艾欧拉的形形色色的传说的巨著宝典。从海裔、聚鹿人、旧瓦利亚、以撒密陀平原和纳斯塔寇所收集的资料，汇总起来相当庞大，足足有几千页。
+
+虽然她有簿记在过去的20年间不停地抄写她目前的作品，有一些民间传说她还是没能触及。她试图联系若移冰地的长老格兰费伦，安排了与聚鹿人伊内·西弛儒阿的一场特殊的会面，并且身处最著名的​艾尔·格兰芬瑟​智者们之间。所有如上尝试，由于路途中各种各样的凶险的威胁，她都没有成功。
+
+这些最后的课题将会是她一生的工作中最后的几个章节，她正在寻求有经验的冒险者来帮助她。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>201</ID>
+			<DefaultText>{0}尝试了至少三次才得以在不被攻击的情况下联系上若移冰地的格兰费伦。当阿梅娅终于能够和长者交谈的时候，她写下了他们关于格兰费伦的来历，他们是如何在很久以前来到世界底端的故事。
+
+为了访问聚鹿皇帝们的神圣的魂珀墓棺，伊内·希斯瑞拉，用到的可不止是一点小手段。虽然阿梅娅只能和死去皇帝的灵体交谈几分钟，这已经足够完成她的那部分研究了。
+
+艾尔·格兰芬瑟​的智者们，满足了阿梅娅的要求，但是他们对她进行了几天的询问，以此确保她不会分享他们神圣的秘密，也不会对他们进行不好的描述。智者们讲述了​艾尔·格兰芬瑟​早期的故事，他们如何到达那里，以及如何收到永远守卫英格维仙遗迹的命令。
+
+阿梅娅对完成研究感到十分满足，回到了努瓦泰攥写她最后的章节，然后让簿记们复写了起来。尽管完成的副本还要花上几年才能出现，她将她工作的精华部分的浓缩版宝典送给了{0}，里面包括附魔在最后几页上的大量法术。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>203</ID>
+			<DefaultText>查看报告</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>204</ID>
+			<DefaultText>{0}正在护送{1}到瑟因沼泽。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>205</ID>
+			<DefaultText>{1}在{0}的帮助下成功的抵达了瑟因沼泽。{1}表达了他的问候，并承诺很快就再来拜访。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>206</ID>
+			<DefaultText>一个来自反抗湾的信使到了。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>207</ID>
+			<DefaultText>一个来自反抗湾的信使到了努亚堡。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>208</ID>
+			<DefaultText>弗洛温元帅带着紧急消息来到了努亚堡。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>209</ID>
+			<DefaultText>{0}，一个聚鹿高官来到了据点。他请求你在即将展开的与瑟因沼泽附近的渔鹤部的代表的会议中帮忙。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>210</ID>
+			<DefaultText>{0}接受了你的建议，正径直赶往瑟因沼泽。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>211</ID>
+			<DefaultText>{0}在路上遭遇了几处周折，但是还是成功的在指定的日期抵达了会议。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>212</ID>
+			<DefaultText>按照你的建议，{0}途径瓦利亚共和国到达瑟因沼泽。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>213</ID>
+			<DefaultText>{0}比预期的时间晚了很多才到瑟因沼泽，但是成功的安排了与渔鹤部的第二次会面。{0}表达了他的问候，并承诺很快就再来拜访。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>214</ID>
+			<DefaultText>{0}​雇佣了一些雇佣兵护送他到瑟因沼泽。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>215</ID>
+			<DefaultText>在你的支援下，{0}到达了与渔鹤部的会议。{0}表达了他的问候，并承诺很快就再来拜访。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>216</ID>
+			<DefaultText>由于你的通行令，{0}在通往瑟因沼泽的路上没遇到什么困难。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>217</ID>
+			<DefaultText>{0}正在教导{1}昂德拉的习俗，以及如何最好的吐露出自己过去的负担。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>218</ID>
+			<DefaultText>{0}得以帮助{1}克服她的骚动。{1}获得了平静。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>219</ID>
+			<DefaultText>一位名叫{0}的富有的贵族到达了据点。他恳求你的协助，希望你能帮他守住城堡，抵御宿敌的逼近。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>220</ID>
+			<DefaultText>{0}，一名本地的醉汉，踉跄着闯入了据点的领地。他嘴里嘀咕着债务缠身，希望你帮忙解决。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>221</ID>
+			<DefaultText>在你的慷慨援助下，{1}带着钱款离开了努亚堡，打算偿还他的债务。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>222</ID>
+			<DefaultText>{1}回到了鹿滩镇，最初遭遇一片敌意，但最终设法平息了风波。多亏了你的帮助，他成功偿还了债务。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>223</ID>
+			<DefaultText>{0}和{1}一同离开，来帮助他更好的理解并控制他的成瘾。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>224</ID>
+			<DefaultText>{1}以一个全新的面貌回到了努亚堡。在​鹿林​附近旅行的过程中，{0}指导{1}使用药物提自己的意识。{1}没法偿还债务，但是他现在踏上了不同的道路，并且打算与过去诀别。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>225</ID>
+			<DefaultText>{0}和{1}一同离开，护送他到瓦利亚共和国。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>226</ID>
+			<DefaultText>{0}得以把{1}交到一些受人尊重的铸魂师的手上。他们同意偿还他的债务，条件是他要在几个试验中当志愿者。{1}有没有回到鹿滩镇没人知道。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>227</ID>
+			<DefaultText>你把{1}赶走，并放出话去说十二人众不管他走到哪里都暴打他。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>228</ID>
+			<DefaultText>{1}从努亚堡出发，踏上一段前往反抗湾的漫长而艰辛的旅程。他曾短暂回到故乡鹿滩镇，却遭到驱逐，无处容身。最终，他被安排登上一艘前往盎然之地的船只，远离​鹿林​，前路茫茫。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>229</ID>
+			<DefaultText>回到据点。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>230</ID>
+			<DefaultText>{1}离开了努亚堡，打算按照你的规格加强他的主楼的防御。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>231</ID>
+			<DefaultText>在几次尝试之后，{1}的对手放弃了对他宝库的攻击。{1}夺回领地之后，向你表示了谢意。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>232</ID>
+			<DefaultText>一个公文被送到坩埚堡的指挥官手上，告知了他们{1}的城堡需要部队。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>233</ID>
+			<DefaultText>{0},一位北方的残暴领主，抵达了你的据点。他希望能与你会面，商讨一场当地的叛乱。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>234</ID>
+			<DefaultText>你成功说服了{1}放弃对农民采取暴力手段。{1}离开了你的据点。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>235</ID>
+			<DefaultText>他回去后，{1}成功平息了叛乱。虽然当地贸易放缓，但是你被视为当地的英雄。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>236</ID>
+			<DefaultText>{1}认为你处理农民起义的手段过于宽容，怀怒离开了你的城堡。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>237</ID>
+			<DefaultText>{1}试图以武力镇压领地上的暴动农民，此举激怒了众人。{1}最终遭到推翻并丧命于民众之手。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>238</ID>
+			<DefaultText>{1}带着你提供的金钱离开，准备雇佣佣兵。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>239</ID>
+			<DefaultText>在你资助下，{1}雇佣的佣兵成功驱散了闹事者。当地人不会忘却你的名字。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>240</ID>
+			<DefaultText>你派{0}前往警告闹事者，揭露{1}图谋杀害他们的计划。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>241</ID>
+			<DefaultText>{0}及时的联系到了闹事者，使他们得以逃离。{1}的土地如今人去楼空，却未染一滴血。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>242</ID>
+			<DefaultText>派{0}在路上埋伏{1}，解决他。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>243</ID>
+			<DefaultText>{0}接近你领土时遇见{1}的阵营。{0}潜入阵营，最后到达了{1}的帐篷。次日早上，{0}在回家的路上，而{1}则不知所终。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>244</ID>
+			<DefaultText>你派{0}去谨慎地处理{1}。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>245</ID>
+			<DefaultText>通过一些恰当的魔法和神秘灵能，{0}得以“说服”{1}的对手去别处寻求财路。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>246</ID>
+			<DefaultText>你送走了{1}，承诺多伊门内很快就会来的。他离开后，你给多伊门内写了一封信，说明了你对{1}宝藏的真实意图。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>247</ID>
+			<DefaultText>在掠夺的混乱期间，多伊门内洗劫了宝藏室和储物室。窃贼们跑了，但是{1}和他的守卫被杀死了。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>248</ID>
+			<DefaultText>你派{0}护送{1}回他保管。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>249</ID>
+			<DefaultText>在{1}地的混乱期间，{0}溜到了地窖，把能带走的全带走了。她跑了，但是{1}和他的守卫被杀死了。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>250</ID>
+			<DefaultText>一个叫{0}的通缉犯到了据点试图逃离​鹿林。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>251</ID>
+			<DefaultText>{0}，一个来自​瑞德赛拉斯​的奴隶贩子到了你的管辖地，想要寻求你商务上的一些建议。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>252</ID>
+			<DefaultText>{0}，一位铸魂师想要见你。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>253</ID>
+			<DefaultText>有了你的钱币在手，{1}直奔最近的港口。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>254</ID>
+			<DefaultText>{1}从亡焰列岛发来问候，感谢你给了她新的开始。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>255</ID>
+			<DefaultText>和多伊门内护卫一起，{1}前往了最近的港口。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>256</ID>
+			<DefaultText>你说服了{1}继续他的旅途期间不停下来休息。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>257</ID>
+			<DefaultText>大概两星期就到了，但是{1}成功把绒精奴隶转移到了以撒密陀。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>258</ID>
+			<DefaultText>知道新锡玛会是途中较为安全的一个停靠站后，{1}就离开了。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>259</ID>
+			<DefaultText>{1}从以撒密陀发来问候，感谢你帮他迅速到达了此地。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>260</ID>
+			<DefaultText>{1}和你友军一起离开了你的管辖地，前往以撒密陀。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>261</ID>
+			<DefaultText>{1}从以撒密陀发来问候，感谢你帮他迅速到达了以撒密陀。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>262</ID>
+			<DefaultText>{1}开始了返回吉尔拉拉的旅途。你派{0}跟着他。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>263</ID>
+			<DefaultText>{0}到达了吉尔拉拉成功解放了很多奴隶。据说{1}非常生气。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>264</ID>
+			<DefaultText>{1}雇佣了很多雇佣兵围捕来自古迹岭的魂躯，以进行实验。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>265</ID>
+			<DefaultText>{1}成功围捕了她的实验对象。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>266</ID>
+			<DefaultText>{1}孤身前往了古迹岭。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>267</ID>
+			<DefaultText>你听说一位叫{1}的铸魂师被发现死在了古迹岭中。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>268</ID>
+			<DefaultText>{1}雇佣了一小队捕兽人，以围捕玛格岚岔路附近荒野的野兽。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>269</ID>
+			<DefaultText>{0}在帮助{1}狩猎她的实验对象。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>270</ID>
+			<DefaultText>{0}被派过去和{1}一起帮她完成研究。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>271</ID>
+			<DefaultText>{0}跟着{1}去了她实验室，杀了{1}并烧了那地方。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>272</ID>
+			<DefaultText>{0}正在护送{1}去玛珈岚岔路。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>273</ID>
+			<DefaultText>{0}到了{1}的实验室，迅速地摧毁了她。然后他洗劫了实验室，窃取了{1}所有的研究成果。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>274</ID>
+			<DefaultText>{0}被处死了。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>275</ID>
+			<DefaultText>{0}，一位异国商人到了你的管辖地，请求你的接见。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>276</ID>
+			<DefaultText>{0}被派去帮助{1}确保贸易安全不受强盗抢劫。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>277</ID>
+			<DefaultText>有了{0}的帮忙，{1}应该能够确保贸易路的安全，也能说服当地商人和供应商提供货物的。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>278</ID>
+			<DefaultText>伯爵收取了{0}。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		
+		<Entry>
+			<ID>280</ID>
+			<DefaultText>你的据点赢得了{0}威望。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>281</ID>
+			<DefaultText>你的据点获得了{0}安全度。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>282</ID>
+			<DefaultText>{0}企图逃离地牢，不过被你的守卫发现了。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>283</ID>
+			<DefaultText>{0}建设开始了。</DefaultText>
+			<FemaleText/>
+		</Entry>
+	</Entries>
+</StringTableFile>

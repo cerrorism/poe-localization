@@ -1,0 +1,670 @@
+<?xml version="1.0" encoding="utf-8"?>
+<StringTableFile xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <Name>conversations\px2_02_durgans_battery\px2_02_si_elevator</Name>
+  <NextEntryID>1</NextEntryID>
+  <EntryCount>124</EntryCount>
+  <Entries>
+    <Entry>
+      <ID>1</ID>
+      <DefaultText>The lift makes slow, jouncing progress. It lurches every few feet, the rusted chains groaning like the dead.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>2</ID>
+      <DefaultText>It comes to a trembling stop, and the entire platform swings precariously. A sharp, metallic odor emanates from one of the winches.
+
+You hear screeching. At first, you think it's coming from the winch, but then you realize it's coming from above...</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>3</ID>
+      <DefaultText>An enormous skuldrak swoops from the shadows. You feel the air from its passage as it whooshes past you, but before you can catch more than a glimpse, it's circling back, searching for you with ear-splitting shrieks.
+
+Rustling wings and a heavy musk alert you to the presence of more of the beasts. As they close, the platform continues to sway and bounce.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>4</ID>
+      <DefaultText>[Make a stand in the center of the platform.]</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>5</ID>
+      <DefaultText>[Scatter to the edges of the platform and brace for an attack.]</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>6</ID>
+      <DefaultText>[Send someone to fix the winch.]</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>7</ID>
+      <DefaultText>The largest skuldrak dives for the middle of the lift. Its screeches turn to hisses as it spews sizzling acid across the platform.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>8</ID>
+      <DefaultText>[Hold your ground in the center.]</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>9</ID>
+      <DefaultText>Smoke rises from the rattling, grinding winch. Repairing it will be a chore.
+
+In addition, the skuldrak sweep through the air above the platform, their ears swiveling and twitching as they listen for movement. 
+
+Who will go?</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>10</ID>
+      <DefaultText>[Do it yourself.]</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>11</ID>
+      <DefaultText>[Send [Slot 0].]</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>12</ID>
+      <DefaultText>[Send [Slot 1].]</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>13</ID>
+      <DefaultText>[Send [Slot 2].]</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>14</ID>
+      <DefaultText>[Send [Slot 3].]</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>15</ID>
+      <DefaultText>[Send [Slot 4].]</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>16</ID>
+      <DefaultText>[Send [Slot 5].]</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>17</ID>
+      <DefaultText>You split up and dash for opposite sides of the swaying platform.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>18</ID>
+      <DefaultText>You scramble noisily toward the winch, your footfalls echoing in the dark shaft.
+
+A skuldrak pulls away from the pack and flits toward you, drawn by the ruckus.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>19</ID>
+      <DefaultText>Head low, [Specified 0] darts toward the winch on quick, silent feet.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>20</ID>
+      <DefaultText>The smaller skuldrak zip past in tighter and tighter circles as they close. Meanwhile, the largest of the bunch is wheeling back, preparing for another attack.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>21</ID>
+      <DefaultText>The big skuldrak plunges toward the center again, spraying it with acid.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>22</ID>
+      <DefaultText>[SkillCheck 0] trips, and the swinging motion sends [SkillCheck 0] tumbling toward the edge.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>23</ID>
+      <DefaultText>You all make it to the edges of the swinging lift and turn to face the large skuldrak. </DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>24</ID>
+      <DefaultText>The beast glides away and disappears into the shadows overhead. 
+
+However, the smaller skuldrak land on the platform and advance toward you.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>25</ID>
+      <DefaultText>[Specified 0] rolls over the side but grabs the lip of the platform, barely holding on.
+
+[Specified 0] calls for help as the platform tilts downward.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>26</ID>
+      <DefaultText>"Hold on, [Specified 0]!"</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>27</ID>
+      <DefaultText>[Do nothing.]</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>28</ID>
+      <DefaultText>[Specified 0] falls screaming into darkness.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>29</ID>
+      <DefaultText>[Rush over and grab [Specified 0].]</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>30</ID>
+      <DefaultText>[Use Wild Sprint to rush over and save [Specified 0].]</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>31</ID>
+      <DefaultText>You reach the edge just as [Specified 0]'s fingers slip.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>32</ID>
+      <DefaultText>[Use Flagellant's Path to rush over and save [Specified 0].]</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>34</ID>
+      <DefaultText>You grip [Specified 0]'s hand, pulling your companion to safety.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>36</ID>
+      <DefaultText>The beast dives toward the middle of the platform, spewing acid. Most of it lands on the tiles, where it bubbles and sizzles, but [Slot 0] is caught in the spray.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>37</ID>
+      <DefaultText>The beast glides away and disappears into the shadows overhead. 
+
+However, the smaller skuldrak land on the platform and advance toward you.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>38</ID>
+      <DefaultText>You check your own footing and look back to the center of the platform, where the large skuldrak is already descending.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>39</ID>
+      <DefaultText>You dart toward the winch on quick, silent feet, keeping your head low.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>40</ID>
+      <DefaultText>You reach the winch and set to work on the jammed, rusted cogs within.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>41</ID>
+      <DefaultText>But you draw yourself up to your full height and throw your shoulders back. 
+
+The skuldrak yelps and speeds past you, rejoining the pack.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>42</ID>
+      <DefaultText>With a hiss, the skuldrak spits a gob of acid into your face before flying away to rejoin the pack.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>43</ID>
+      <DefaultText>Within moments, you've cleared the jam.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>44</ID>
+      <DefaultText>The problem isn't as simple as you'd hoped. You see the solution in the snarled metal, but you'll need another minute to fix it.
+
+And the skuldrak overhead are growing bolder.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>45</ID>
+      <DefaultText>[Continue fixing the winch.]</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>46</ID>
+      <DefaultText>[Prepare to defend against the skuldrak.]</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>47</ID>
+      <DefaultText>You turn your attention back to the swooping beasts.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>48</ID>
+      <DefaultText>The problem looks more complex than you'd hoped. You're not certain how long it will take you to fix the snarled mess of gears.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>49</ID>
+      <DefaultText>You rush toward the lever. 
+
+As you do, the large skuldrak swoops overhead and sprays the platform with acid. It misses you, but you hear a cry of pain somewhere behind you.
+
+You yank on the lever.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>50</ID>
+      <DefaultText>Within moments, you've cleared the jam.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>51</ID>
+      <DefaultText>Yet some of the creatures turn to the winch, their ears twitching at the clanging racket. 
+
+It's not clear how much longer it will take to repair the device.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>52</ID>
+      <DefaultText>The largest skuldrak dives for the middle of the lift. Its screeches turn to hisses as it spews sizzling acid across the platform.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>53</ID>
+      <DefaultText>The chains rattle and clink, and the platform starts to move. The skuldrak scatter.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>54</ID>
+      <DefaultText>The smaller skuldrak zip past in tighter and tighter circles as they close. Meanwhile, the largest of the bunch is wheeling back, preparing for another attack.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>55</ID>
+      <DefaultText>As the lift resumes its climb, the startled skuldrak retreat back into the shadows. 
+
+The platform rises from the tower, and you feel a cold wind on your face.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>56</ID>
+      <DefaultText>[Continue fixing the winch.]</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>57</ID>
+      <DefaultText>[Prepare to defend against the skuldrak.]</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>58</ID>
+      <DefaultText>You turn your attention back to the swooping beasts.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>59</ID>
+      <DefaultText>[Make a stand in the center of the platform.]</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>60</ID>
+      <DefaultText>One skuldrak breaks from the pack and plummets toward you, ramming your shoulder with its blunt head.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>61</ID>
+      <DefaultText>Within moments, you've cleared the jam.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>62</ID>
+      <DefaultText>You keep working at the winch, but the effort feels more and more futile.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>63</ID>
+      <DefaultText>[Specified 0] scrambles noisily toward the winch, footfalls echoing in the dark shaft.
+
+A skuldrak pulls away from the pack and flits toward [Specified 0], drawn by the ruckus.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>64</ID>
+      <DefaultText>[Specified 0] reaches the winch and sets to work on the jammed, rusted cogs within.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>65</ID>
+      <DefaultText>Within moments, [Specified 0] has cleared the jam.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>66</ID>
+      <DefaultText>The problem isn't as simple as [Specified 0] had hoped. You see the solution in the snarled metal, but [Specified 0] will need another minute to fix it.
+
+And the skuldrak overhead are growing bolder.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>67</ID>
+      <DefaultText>Unfortunately, the problem looks increasingly complex. It's not clear how quickly - or whether - [Specified 0] can repair the winch.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>68</ID>
+      <DefaultText>But [Specified 0] adopts a fearsome stance, shoulders back and head high.
+
+The skuldrak yelps and speeds past [Specified 0], rejoining the pack.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>69</ID>
+      <DefaultText>With a hiss, the skuldrak spits a gob of acid into [Specified 0]'s face before flying away to rejoin the pack. [Specified 0] screams in pain.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>70</ID>
+      <DefaultText>[Continue fixing the winch.]</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>71</ID>
+      <DefaultText>[Prepare to defend against the skuldrak.]</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>72</ID>
+      <DefaultText>[Specified 0] returns to defend alongside the party.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>73</ID>
+      <DefaultText>[Specified 0] rushes back to the lever. 
+
+Just then, the large skuldrak swoops overhead and spews acid. It misses [Specified 0] but catches you and the rest of the platform in the spray.
+
+[Specified 0] yanks on the lever.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>75</ID>
+      <DefaultText>As the lift resumes its climb, the startled skuldrak retreat back into the shadows. 
+
+The platform rises from the tower, and you feel a cold wind on your face.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>76</ID>
+      <DefaultText>The largest skuldrak dives for the middle of the lift. Its screeches turn to hisses as it spews sizzling acid across the platform.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>77</ID>
+      <DefaultText>The smaller skuldrak zip past in tighter and tighter circles as they close. Meanwhile, the largest of the bunch is wheeling back, preparing for another attack.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>78</ID>
+      <DefaultText>Within moments, [Specified 0] has cleared the jam.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>79</ID>
+      <DefaultText>Yet some of the creatures turn to the winch, their ears twitching at the clanging racket. 
+
+It's not clear how much longer it will take to repair the device.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>80</ID>
+      <DefaultText>[Continue fixing the winch.]</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>81</ID>
+      <DefaultText>[Prepare to defend against the skuldrak.]</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>82</ID>
+      <DefaultText>[Specified 0] returns to defend alongside the party.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>83</ID>
+      <DefaultText>[Make a stand in the center of the platform.]</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>84</ID>
+      <DefaultText>One skuldrak breaks from the pack and plummets toward the winch, ramming [Specified 0]'s shoulder with its blunt head.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>85</ID>
+      <DefaultText>Within moments, [Specified 0] has cleared the jam.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>86</ID>
+      <DefaultText>[Specified 0] keeps working at the winch, but the effort appears more and more hopeless.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>88</ID>
+      <DefaultText>[Fix the winch.]</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>90</ID>
+      <DefaultText>[SkillCheck 1] trips, and the swinging motion sends [SkillCheck 1] tumbling toward the edge.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>94</ID>
+      <DefaultText>[Toss a rope to [Specified 0].]</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>95</ID>
+      <DefaultText>[Specified 0] grabs the rope and climbs to safety.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>96</ID>
+      <DefaultText>[Slot 0] reaches the edge just as [Specified 0]'s fingers slip.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>97</ID>
+      <DefaultText>[Slot 0] grips [Specified 0]'s hand, pulling [Specified 0] to safety.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>99</ID>
+      <DefaultText>[Slot 1] reaches the edge just as [Specified 0]'s fingers slip.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>103</ID>
+      <DefaultText>[Slot 2] reaches the edge just as [Specified 0]'s fingers slip.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>107</ID>
+      <DefaultText>[Slot 3] reaches the edge just as [Specified 0]'s fingers slip.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>111</ID>
+      <DefaultText>[Slot 4] reaches the edge just as [Specified 0]'s fingers slip.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>115</ID>
+      <DefaultText>[Slot 5] reaches the edge just as [Specified 0]'s fingers slip.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>118</ID>
+      <DefaultText>[Slot 1] grips [Specified 0]'s hand, pulling [Specified 0] to safety.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>119</ID>
+      <DefaultText>[Slot 2] grips [Specified 0]'s hand, pulling [Specified 0] to safety.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>120</ID>
+      <DefaultText>[Slot 3] grips [Specified 0]'s hand, pulling [Specified 0] to safety.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>121</ID>
+      <DefaultText>[Slot 4] grips [Specified 0]'s hand, pulling [Specified 0] to safety.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>122</ID>
+      <DefaultText>[Slot 5] grips [Specified 0]'s hand, pulling [Specified 0] to safety.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>123</ID>
+      <DefaultText>The beast dives toward the middle of the platform, spewing acid. Most of it lands on the tiles, where it bubbles and sizzles, but you are caught in the spray.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>124</ID>
+      <DefaultText>The big skuldrak plunges toward the center again, spraying it with acid.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>125</ID>
+      <DefaultText>The big skuldrak plunges toward the center again, spraying it with acid.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>126</ID>
+      <DefaultText>[Send someone to help [Specified 0].]</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>127</ID>
+      <DefaultText>Who will go?</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>128</ID>
+      <DefaultText>[Send [Slot 0].]</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>129</ID>
+      <DefaultText>[Send [Slot 1].]</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>130</ID>
+      <DefaultText>[Send [Slot 2].]</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>131</ID>
+      <DefaultText>[Send [Slot 3].]</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>132</ID>
+      <DefaultText>[Send [Slot 4].]</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>133</ID>
+      <DefaultText>[Send [Slot 5].]</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>134</ID>
+      <DefaultText>[Slot 0] races for the other edge of the lift, but [Specified 0]'s grip falters.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>135</ID>
+      <DefaultText>[Slot 1] races for the other edge of the lift, but [Specified 0]'s grip falters.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>136</ID>
+      <DefaultText>[Slot 2] races for the other edge of the lift, but [Specified 0]'s grip falters.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>137</ID>
+      <DefaultText>[Slot 3] races for the other edge of the lift, but [Specified 0]'s grip falters.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>138</ID>
+      <DefaultText>[Slot 4] races for the other edge of the lift, but [Specified 0]'s grip falters.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>139</ID>
+      <DefaultText>[Slot 5] races for the other edge of the lift, but [Specified 0]'s grip falters.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>140</ID>
+      <DefaultText>It scalds you. Your own scream rings in your ears, and you smell burning flesh.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>141</ID>
+      <DefaultText>You hear a scream and smell burning flesh.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>142</ID>
+      <DefaultText>It scalds you. Your own scream rings in your ears, and you smell burning flesh.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>143</ID>
+      <DefaultText>You howl in pain as it splashes you.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>144</ID>
+      <DefaultText>You hear more howls of pain.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>145</ID>
+      <DefaultText>You howl in pain as it splashes you.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>146</ID>
+      <DefaultText>The largest skuldrak dives for the middle of the lift. Its screeches turn to hisses as it spews sizzling acid across the platform.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>147</ID>
+      <DefaultText>The largest skuldrak dives for the middle of the lift. Its screeches turn to hisses as it spews sizzling acid across the platform.</DefaultText>
+      <FemaleText />
+    </Entry>
+  </Entries>
+</StringTableFile>

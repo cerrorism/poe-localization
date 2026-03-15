@@ -1,0 +1,519 @@
+<?xml version="1.0" encoding="utf-8"?>
+<StringTableFile xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <Name>conversations\07_gilded_vale\07_cv_giacco</Name>
+  <EntryCount>73</EntryCount>
+  <Entries>
+    <Entry>
+      <ID>1</ID>
+      <DefaultText>[EN] This young man's face is badly bruised, and his gaunt form is covered in a threadbare shirt. He watches you, shivering, with a measure of hope in his eyes. "I don't know who you are, but... will you help me?" 
+[ZH] 这位年轻人的脸伤的很重，瘦骨嶙峋的身体上穿着一件破衬衫。他颤抖着看着你，眼中带着一丝希望。“我不知道你是谁，但……你能救救我吗？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>2</ID>
+      <DefaultText>[EN] He gazes nervously past you, at the open cell door. "I-I don't think I can fight my way out." 
+[ZH] 他不安地望着你，又看了看敞开的牢门。“我、我不觉得我有能力打出去。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>3</ID>
+      <DefaultText>[EN] "Is it safe?" 
+[ZH] “安全吗？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>4</ID>
+      <DefaultText>[EN] "You're free. Make a run for it."
+[ZH] “你自由了。快跑吧。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>5</ID>
+      <DefaultText>[EN] "This place is still dangerous. Wait here for now." 
+[ZH] “这地方仍然很危险。暂时在这等着。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>6</ID>
+      <DefaultText>[EN] "You must be Giacco. Nedmar sent me to find you."
+[ZH] “你一定是贾克。耐德玛派我来找你的。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>7</ID>
+      <DefaultText>[EN] "I take it you ended up here after assaulting the keep with Kolsc and his men."
+[ZH] “你是跟寇沙和他的手下一起攻打城堡后被抓到这里来的吧？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>8</ID>
+      <DefaultText>[EN] "Goodbye."
+[ZH] “再见。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>10</ID>
+      <DefaultText>[EN] Giacco nods hurriedly, swallowing. "Of course. I'll stay here until you give the word."
+[ZH] 贾克慌忙点头，吞咽着口水。“当然了，你没叫我跑的话我会一直留在这。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>11</ID>
+      <DefaultText>[EN] "Nedmar...?" Giacco gives a quiet laugh of disbelief. "The priest sent you? I thought..." 
+[ZH] “耐德玛……？”贾克难以置信地安静一笑。“那个牧师派你来的？我还以为……”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>12</ID>
+      <DefaultText>[EN] "Well, I thought he'd leave me here to rot. He wasn't too happy when I left the keep. I told him I could do far more good with Kolsc than as an acolyte. He accused me of joining a band of outlaws." Giacco looks down at his feet. "I guess we were both wrong." 
+[ZH] “唔，我还以为他会让我烂在这里呢。我离开城堡的时候他可不是太高兴。我告诉他，我跟寇沙走要比做助祭能做更多好事。他指责我加入一伙不法分子。”贾克低头看着自己的脚。“我猜我们都错了。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>13</ID>
+      <DefaultText>[EN] "Yes." He looks away. "It seemed a good plan. We got in without incident, and I knew the way. But we were surprised in the dungeons. And most of us..." 
+[ZH] “是的。”他把目光移开。“当时看起来是个很好的计划。我们没有遇到任何阻碍就进入了城堡，我也认识路。但我们在地牢里被袭击了。我们的大部分人……”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>14</ID>
+      <DefaultText>[EN] Giacco shudders. "You'll have seen some of them. Fought them. Their bodies, at least. Not their minds, anymore. But their souls..."
+[ZH] 贾克颤抖着。“你已经见过几个我们的人了，跟他们打过。至少，是跟他们的身体打过。他们的心智已经不在了，但他们的灵魂……”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>15</ID>
+      <DefaultText>[EN] "The woman down here - Raedric's animancer... Her name is Osrya. I've heard her speaking, sometimes, talking about a cure. Lord Raedric calls on her often. But she's not curing anyone. She's only turned men and women into monsters." He shudders. "I watched her take the others. I was sure I'd be next." 
+[ZH] “在这里的那个女人——瑞德利克的铸魂师……她叫奥瑟亚。我偶尔会听到她在说话，谈论到什么治疗。瑞德利克领主经常找她。但她没有治疗任何人。她只是把男男女女变成怪物。”他颤抖着。“我看到她带走了其他人，我以为我将会是下一个。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>16</ID>
+      <DefaultText>[EN] "P-please don't leave me here." Giacco shivers. "What if something comes back?" 
+[ZH] “别把我丢在这里。”贾克颤抖着说。“如果有什么东西回来怎么办？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>17</ID>
+      <DefaultText>[EN] "What can you tell me about Nedmar?" 
+[ZH] “你能跟我讲讲耐德玛么？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>18</ID>
+      <DefaultText>[EN] "Tell me about Osrya."
+[ZH] “跟我说说奥瑟亚。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>19</ID>
+      <DefaultText>[EN] "Nedmar's been a father to me, really. My actual father was a trader, and he died in a bandit raid when I was young. I don't remember him much. I remember the days after, though - stuck here in Gilded Vale, begging for food." 
+[ZH] “耐德玛真得待我像亲生儿子一样。我的亲生父亲是个商人，在我很小的时候，他死在了来抢劫的强盗手里。我对他的记忆不多。但之后的日子我倒是记得很清楚。那时候我困在饰金谷，挨家乞食。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>20</ID>
+      <DefaultText>[EN] "Nedmar was a priest of the Scattered God back then. He took me in, and raised me in the church. I was going to follow in his footsteps. Even after he converted, and we turned to the Twinned God." 
+[ZH] “那时候耐德玛还是破碎之神的牧师。他把我带到教堂，收养了我。我原本打算跟随他的步伐，即使他后来改信了双生之神，我们也一起侍奉新神。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>21</ID>
+      <DefaultText>[EN] "But I started seeing what was happening to Gilded Vale - what Raedric was doing. And Nedmar, he just kept on saying that things would work out. That we had to stand by the lord of the keep. Kolsc was the only one who seemed to be willing to do anything about it, instead of... well, preaching." He smiles sadly. "So that's two fathers I've left behind." 
+[ZH] “但是我开始意识到饰金谷出了问题——瑞德利克做了什么。而耐德玛呢，他嘴里就只会念叨着一切都会好起来，要我们对领主忠心耿耿。寇沙是唯一一个似乎有意愿做点什么的人，而不是……唔，只会讲道劝诫。”他伤感地笑了笑。“于是我便抛下了第二位父亲。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>22</ID>
+      <DefaultText>[EN] "There's something not right about her. A bad feeling, I mean. I knew the moment she arrived, things would take a turn for the worse." he shivers. "There's nothing good comes of dealing with animancers. Unnatural, the lot of them." 
+[ZH] “那女人给我的感觉很不对劲，说不上来就是一股子邪气。她一来，我就知道事情要糟。”他嗫嚅着。“跟那些铸魂师打交道肯定没好事。他们都是些违反自然的存在。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>23</ID>
+      <DefaultText>[EN] "She's the one who transformed them. Changed my friends into monsters. Said she was doing it for the good of Gilded Vale." Giacco clenches a fist. "More like the good of her coinpurse and her sick curiosity."
+[ZH] “就是她转化了他们，把我的朋友们变成了怪物。她还说她是为了饰金谷好。”贾克握紧了拳头。“我看她是为了填饱自己的荷包，满足自己的变态好奇心吧。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>24</ID>
+      <DefaultText>[EN] "She's dangerous. And who knows what else she's got in her laboratory. I wouldn't go in there. She... she has a convincing manner. Spells, no doubt." 
+[ZH] “她很危险。谁知道她的实验室里还藏着什么鬼东西。我劝你别进去。她……劝服别人很有一套。毫无疑问，是魔法。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>26</ID>
+      <DefaultText>[EN] "Thank you, stranger! I have to get back to the Fork... but first some food and rest, I think." He hesitates. "If you would dare the upper floors, please tell Nedmar I live yet. Tell him... tell him I still have the carving he gave me, of the Pale Knight. That should convince him, and perhaps he can help you somehow." 
+[ZH] “谢谢你，陌生人！我得回去岔路那……但首先，我得吃点东西，休息一下。”他犹豫了一下说。“如果你敢去楼上，请告诉耐德玛我还活着。告诉他……告诉他我还留着他送给我的苍白骑士的雕像。这应该能说服他，或许他能帮到你什么。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>27</ID>
+      <DefaultText>[EN] "Hey, over here!"
+[ZH] “嘿，这儿！”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>28</ID>
+      <DefaultText>[EN] "Get me out of this cell, please!"
+[ZH] “求你了，放我出去！”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>29</ID>
+      <DefaultText>[EN] "Can you pick the lock? I think that animancer has the key..." 
+[ZH] “你能把锁撬开么？我想那铸魂师应该有钥匙……”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>30</ID>
+      <DefaultText>[EN] Giacco seems much improved for his time out of the dungeons, though a few fading bruises linger. "It's good to see you again. I don't know if I can ever really thank you enough for your help." 
+[ZH] 贾克从地牢里出来后，看起来好多了，虽然脸上还留着几块瘀青。“很高兴再见到你。我不知道我该如何报答你的大恩大德。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>31</ID>
+      <DefaultText>[EN] Giacco stares at you bleakly. "Why? Why have you done this? You know what Raedric is capable of. You could have changed everything. And now you've taken what hope we had." 
+[ZH] 贾克阴郁地看着你。“为什么？你为什么要这么做？你明明知道瑞德利克是什么样的人。你本可以改变一切。但现在，你把我们的希望都夺走了。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>32</ID>
+      <DefaultText>[EN] "You should leave this place. You don't want to be here for what's coming." 
+[ZH] “你最好赶紧离开这个地方。不然绝不会有什么好果子吃。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>33</ID>
+      <DefaultText>[EN] "What is this place?" 
+[ZH] “这是什么地方？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>34</ID>
+      <DefaultText>[EN] "Don't worry. Raedric's on his way to the next life." 
+[ZH] “别担心。瑞德利克马上就回来了。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>35</ID>
+      <DefaultText>[EN] "You have one chance, Giacco. Leave now." 
+[ZH] “你只有一次机会，贾克。赶紧走。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>36</ID>
+      <DefaultText>[EN] [Attack.] "I'm taking more than that." 
+[ZH] [攻击]“就只有这种程度么。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>37</ID>
+      <DefaultText>[EN] "But... but that's worse - why do this at all? To doom our town? Now we have no one to turn to." 
+[ZH] “可是……可是那真的不好啊——到底为什么这么做？为什么要给我们镇子上降临厄运？现在我们已经没有可以依赖的人了。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>39</ID>
+      <DefaultText>[EN] "Please... you've done enough harm. Leave me be." 
+[ZH] “求你了……住手吧，你造成的伤害够多了。放我一马吧。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>40</ID>
+      <DefaultText>[EN] Giacco hesitates, glancing towards the door - but only for a moment. "May your soul splinter beneath the Wheel," he hisses, running past you. "Gods forbid we meet again." 
+[ZH] 贾克踌躇着，目光移向门口——不过只有那么一瞬间。“愿你的灵魂碾碎在神轮下面，”他喉咙里嘶吼出一句，匆匆跑过你。“神不允许我们再次相见。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>41</ID>
+      <DefaultText>[EN] "What?" Giacco's smile fades. He glances at Kolsc, where he stands speaking with one of his men. Giacco lowers his voice. "W-what have you done?" 
+[ZH] “什么？”贾克的笑容消失了。他瞥了寇沙一眼，他正在和自己的人交谈着什么。贾克压低了嗓子。“你都做了什么？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>42</ID>
+      <DefaultText>[EN] [Attack.] "A pity you turned from Berath, priest. You'll meet him soon enough." 
+[ZH] [攻击]“真遗憾你是贝拉斯那边的，牧师。你很快就能见到他了。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>43</ID>
+      <DefaultText>[EN] "Getting here was a little more exciting than I'd hoped, what with all the wolves. But Kolsc and the others have been helping me. I'll be back in the thick of it soon enough." He smiles brightly. "And then maybe I can return the favor, right?" 
+[ZH] “到这儿来比我想像中的刺激多了，有这么多野狼。不过有寇沙和其他人一起帮助我。我很快就会回来的。”他明亮地笑了笑。“或许我能还了这份人情，你说呢？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>44</ID>
+      <DefaultText>[EN] "Any news from the Hold?" 
+[ZH] “堡垒那里有什么新消息么？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>45</ID>
+      <DefaultText>[EN] [Leave] "Farewell."
+[ZH] [离开]“再会吧。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>46</ID>
+      <DefaultText>[EN] "Used to be someone's home, I suppose. Now it's where we meet, sometimes. Kolsc says it was abandoned when they found it. It's not, er, all that secret, is it? But I suppose it's far enough away from the Hold..." 
+[ZH] “我猜已经被用作某个人的房子了吧。现在是我们时不时会面的地方。寇沙说他们发现的时候就遗弃了。那并不完全是什么秘密，对么？不过我猜这里离要塞很远……”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>47</ID>
+      <DefaultText>[EN] "Osrya's dead." 
+[ZH] “奥瑟亚死了。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>48</ID>
+      <DefaultText>[EN] Giacco breathes in sharply, surprised, before sagging with relief. "Good. She deserved far worse. Maybe with her gone, the people she's changed can pass on to the next life. I hope so, anyway." 
+[ZH] 贾克一脸愕然，呼吸变得急促，手里的雕像落了下来。“很好。她本该得到更严厉的惩罚。或许她死了以后，她改变的那些人就可以到转世的地方去了。起码，我希望如此吧。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>49</ID>
+      <DefaultText>[EN] "Brave of you to take her on. Those animancers... You never know what they're capable of." 
+[ZH] “你能把她打败真的是很勇敢。那群铸魂师们……你永远猜不透他们能做些什么。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>50</ID>
+      <DefaultText>[EN] "Thank you, stranger! I have to get back to the Fork... but first some food and rest, I think. Tell Nedmar... well, tell him I still have the carving of the Pale Knight he gave me as a boy. And that I hope he is well." 
+[ZH] “谢谢你，陌生人！我必须得回到玛珈岚岔路……不过我得先吃点东西并休息休息。告诉耐德玛……唔，告诉他，他在我小时候给我的那个‘苍白骑士’的雕像，我仍然保留着。我希望他一切都好。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>51</ID>
+      <DefaultText>[EN] "Good luck, and may the gods keep you safe." 
+[ZH] “祝你好运，并愿神保佑你平安。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>52</ID>
+      <DefaultText>[EN] "Good luck, and may the gods keep you safe."
+[ZH] “祝你好运，并愿神保佑你平安。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>53</ID>
+      <DefaultText>[EN] Aloth shakes his head. "Men and women turn to this evil to cure Hollowborn? Madness."
+[ZH] 亚洛斯摇了摇头。“为了治愈空婴，男男女女们居然求助于这个魔道？真是疯了。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>54</ID>
+      <DefaultText>[EN] Bank Node 54
+[ZH] </DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>55</ID>
+      <DefaultText>[EN] Sagani stares at him, eyes narrowed with revulsion. "What kind of person treats a prisoner this way?"
+[ZH] 萨佳妮死死盯着他，眼里充满了厌恶。“到底是什么样的人能这么对待一个囚徒？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>56</ID>
+      <DefaultText>[EN] Edér looks pained. "Our noble lord at work."
+[ZH] 艾德尔露出痛苦的表情。“我们尊贵的大人干的好事。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>57</ID>
+      <DefaultText>[EN] "Merla! What have they done to him?"
+[ZH] “天啊！他们对他做了什么？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>58</ID>
+      <DefaultText>[EN] "Wael only knows what depravities have been inflicted on this man... something tells me this man's crimes, if indeed there are any, don't warrant this treatment."
+[ZH] “只有沃艾珥知道这个男人犯下了什么样的罪孽……我隐隐觉得，这个男人就算真有什么罪过，也并不代表他理应受到这样的对待。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>60</ID>
+      <DefaultText>[EN] "Gods. What have people become in this place?"
+[ZH] “天啊。这个地方的人们究竟都是怎么了？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>61</ID>
+      <DefaultText>[EN] "Poor lad's taken a beating. We're trespassing as it is - let's set him free and take a single scolding for it." 
+[ZH] “可怜的小子被痛揍过一顿。既然我们这是非法入侵——咱们顺便把他放了，顶多挨两句数落呗。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>62</ID>
+      <DefaultText>[EN] "Stop asking questions and get moving. There isn't time." 
+[ZH] “别多话问问题，赶紧走。没时间了。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>63</ID>
+      <DefaultText>[EN] "What I had to." 
+[ZH] “我必须得这么做。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>64</ID>
+      <DefaultText>[EN] "Don't push this, Giacco." 
+[ZH] “别逼我，贾克。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>65</ID>
+      <DefaultText>[EN] [Haul him over by the arm.] "Get moving, or I'll throw you out." 
+[ZH] [一把抓住他的胳膊]“赶紧走，不然我就把你扔出去。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>66</ID>
+      <DefaultText>[EN] "Please, just go. You don't need to die here." 
+[ZH] “求你，走吧。你没必要死在这里。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>67</ID>
+      <DefaultText>[EN] Giacco gapes at you for a few moments still. At last, he takes a step forward, past you. Head bowed, he heads for the door - a little too quickly, but Kolsc only glances up briefly before letting him past.
+[ZH] 贾克冲着你张着嘴愣了半天。最后他往前跨了一步，穿过你走了。他低下头，直冲着门口走过去——他步行速度非常快，但是寇沙在他经过时仅仅短暂地瞥了一眼。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>68</ID>
+      <DefaultText>[EN] Giacco stares at you, his eyes wide. He shakes his head - slowly, then with sudden determination. "No - no, I won't let you do this!" 
+[ZH] 贾克眼睛睁的大大的瞪着你。他慢慢地摇了摇脑袋，然后突然——下定了决心。“不——不，我不能让你这么做！”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>69</ID>
+      <DefaultText>[EN] "Kolsc! Kolsc, he's turned! Raedric sent him!" 
+[ZH] “寇沙！寇沙，他回来了！瑞德利克把他派来了！”</DefaultText>
+      <FemaleText>[EN] "Kolsc! Kolsc, she's turned! Raedric sent her!" 
+[ZH] “寇沙！寇沙，她回来了！瑞德利克把她派来了！”</FemaleText>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>70</ID>
+      <DefaultText>[EN] [Cut Giacco's throat.]
+[ZH] [割断贾克的喉咙]</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>71</ID>
+      <DefaultText>[EN] "It's not what you think!" 
+[ZH] “不是你想的那样！”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>72</ID>
+      <DefaultText>[EN] "Stupid boy!" 
+[ZH] “愚蠢的孩子！”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>73</ID>
+      <DefaultText>[EN] In one swift movement you draw your blade across the young man's throat. He falls back, clutching at the yawning wound in his neck. Behind you, you hear the scrape of steel as Kolsc moves, too late, to stop you.
+[ZH] 那么一瞬间你拔出刀来直接割在了这个年轻人的喉咙上。他脖子上出现了一道巨大的伤口，往后倒了下去。就在你身后，你听到寇沙移动的时候钢铁吱嘎的声音，但是那速度太慢了，已经挡不住你了。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>74</ID>
+      <DefaultText>[EN] "To arms, comrades! There is a traitor among us!" 
+[ZH] “兄弟们，拿好武器！我们中间出现了叛徒！”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>75</ID>
+      <DefaultText>[EN] "No kings, no ducs, no thayns. Make your own way." 
+[ZH] “这里没有国王，没有公爵，也没有子爵。做好你自己的事就好。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>76</ID>
+      <DefaultText>[EN] Giacco stares at you. "You're... you're one of - you're mad! Stay away from me!" He runs past you, headed for the door.
+[ZH] 贾克死死地盯着你。“你……你是……你疯了！离我远点！”他匆匆穿过你，直冲着门口跑去。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>77</ID>
+      <DefaultText>[EN] "You'll have to figure it out yourself, then, won't you?" 
+[ZH] “你必须得自己想明白，你会么？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+  </Entries>
+</StringTableFile>

@@ -1,0 +1,713 @@
+<?xml version="1.0" encoding="utf-8"?>
+<StringTableFile xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <Name>conversations\px2_00_stalwart_village\px2_00_cv_terenat</Name>
+  <EntryCount>95</EntryCount>
+  <Entries>
+    <Entry>
+      <ID>1</ID>
+      <DefaultText>[EN] The vithrack stares at you, its spiderlike features unreadable.
+
+Its speech, as it forms within your thoughts, is delivered in an even, low timbre.
+[ZH] ​蛛人看着你，它那类蜘蛛的特征令人无法读出表情。
+
+它的话语在你脑海中形成，音色平均而低沉。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>2</ID>
+      <DefaultText>[EN] "Why have you come here, [Player Race]-spawn? You slip from shadow to shadow. What are you plotting?"
+[ZH] ​“你怎么到这里来了，[Player Race]后裔？你在阴影里穿梭。你在计划着什么？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>3</ID>
+      <DefaultText>[EN] "Why have you come here, [Player Race]-spawn? To slaughter our people?"
+[ZH] ​“你怎么到这里来了，[Player Race]后裔？你是来屠杀我们的？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>4</ID>
+      <DefaultText>[EN] "How is it you speak Aedyran so clearly?"
+[ZH] ​“你的聚鹿语为什么讲得这么清楚？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>5</ID>
+      <DefaultText>[EN] "Our people are capable of much. Some simply hold less interest in learning your tongue."
+[ZH] ​“我们有诸多能耐。不过有些不太喜欢学习你们的话语罢了。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>6</ID>
+      <DefaultText>[EN] "Some of the Stalwart miners are being affected by your colony."
+[ZH] ​“你的群落影响到了坚忍村的一些矿工。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>7</ID>
+      <DefaultText>[EN] "That's none of your business."
+[ZH] ​“这不关你的事。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>8</ID>
+      <DefaultText>[EN] "Perhaps we share a common enemy, [Player Race]. You seek to help these kith, and I would save my colony."
+
+[ZH] ​“也许我们有共同的敌人。你希望帮助那些人，我希望拯救我的群落。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>9</ID>
+      <DefaultText>[EN] "Nridek spoke your name, [Player Race], and told of your encounter at Lle a Rhemen."
+[ZH] ​“尼瑞戴提起过你，谈及了你在瑞·阿·内门的相遇。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>10</ID>
+      <DefaultText>[EN] "You have lasted this long, explorer. Perhaps you can help. I would not ask it of you, if I had another choice."
+[ZH] ​“探险者，你坚持了这么久。也许你能帮上忙。如果我有其它选择的话，我绝不会拜托你。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>11</ID>
+      <DefaultText>[EN] "Your name is unknown to our people. I offer a chance to prove friend or foe."
+[ZH] ​“我们并不认识你。我给你提供个机会来证明你是敌是友。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>12</ID>
+      <DefaultText>[EN] "We have heard of your encounter with Tcharek, far beneath Caed Nua. I am told Sstrvek'narith will have the secret of adra with which to strengthen its walls."
+[ZH] ​“我们听过你在努亚堡深处，与查瑞克遭遇了。我听说Sstrvek'narith会获得用魂珀巩固其墙壁的秘密。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>13</ID>
+      <DefaultText>[EN] "What is a Radiant Spore?"
+[ZH] ​“什么是发光菌怪？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>14</ID>
+      <DefaultText>[EN] [Leave] "I want nothing to do with the vithrack."
+[ZH] ​[离开]“我不想和蛛人扯上关系。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>15</ID>
+      <DefaultText>[EN] "What can I do to help?"
+[ZH] ​“有什么我能帮上忙的？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>16</ID>
+      <DefaultText>[EN] "Well. Then we have no more to say to one another." 
+
+The vithrack makes a rattling grunt, then falls silent.
+[ZH] ​“好吧。那么我们之间就没话好说了。”
+
+蛛人咯咯咕哝着，随后沉默不语。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>17</ID>
+      <DefaultText>[EN] "We have heard of your dealings with Tanoss, apprentice to the wizard Concelhaut. He abandoned our colony, our protection."
+[ZH] ​“我听说你处理掉了法师康赛豪的学徒——塔诺斯。他抛弃了我们的群落和我们的保护。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>18</ID>
+      <DefaultText>[EN] "An infection has claimed our people. It began when the scouts came upon a strange plant. A... Radiant Spore."
+[ZH] ​“我们的族人们受到感染。这源于斥候发现了一株奇特植物。一个……发光菌怪。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>19</ID>
+      <DefaultText>[EN] "They brought it into our territory, not seeing the danger. It was a matter of days before many of us had ingested the spores."
+[ZH] ​“他们将它带回我们的领地，完全没有意识到其中的危险。不久后，我们许多人就开始摄取孢子。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>20</ID>
+      <DefaultText>[EN] "I sealed it within the common house at the center of our territory. I could not let our people bring the Spore to the colony at Moltuls'qu'mirr."
+[ZH] ​“我将它封锁在领地中央的活动室内。我不能让我们的族人们将那孢子带到 Moltuls'qu'mirr 群落。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>21</ID>
+      <DefaultText>[EN] "Perhaps my kin were wrong about you. Leave me, [Player Race]-spawn."
+[ZH] ​“也许我的同胞错怪你了。离开吧，[Player Race]后裔。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>22</ID>
+      <DefaultText>[EN] "The spores strengthened our abilities. Many believed we might all be made more powerful. But what began as study, became addiction. It only took one to fall victim to the compulsion."
+[ZH] ​“孢子能强化我们的能力。许多人民相信我们可以变得更加强大。但这研究逐渐成了沉溺。一个孢子，就已经沉沦上瘾。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>23</ID>
+      <DefaultText>[EN] "Where did you hide the crystal?"
+[ZH] ​“你将那水晶藏在了哪里？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>24</ID>
+      <DefaultText>[EN] "What happened to the other Vithrack?"
+[ZH] ​“其他蛛人发生了什么？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>25</ID>
+      <DefaultText>[EN] "Why did your people consume the spores?"
+[ZH] ​“你的族人们为什么要摄取孢子？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>26</ID>
+      <DefaultText>[EN] "Where is the Radiant Spore now?"
+[ZH] ​“发光菌怪现在在哪里？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>27</ID>
+      <DefaultText>[EN] "Those who consumed the spores began to hear its words. Then its instructions. We fought, at first. Tried to control it. Failed."
+[ZH] ​“那些摄取孢子的子民开始听到它的呼喊。随后听到它的指示。最先，我们开始抵抗，企图控制它。但是我们失败了。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>28</ID>
+      <DefaultText>[EN] "The door to that chamber is sealed with a glyph. There is a crystal which, held before that glyph, resonates with a specific tone - that tone opens the doors."
+[ZH] ​“那房间的房门由符文所封印。需要特殊的水晶来打开。将那水晶放在符文前，就能发生共鸣，产生特殊的音调来打开房门。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>29</ID>
+      <DefaultText>[EN] "I have hidden it in the nests to the south. The...pillars, made of webbing. It is in the pod farthest from the door."
+[ZH] ​“我将那水晶藏在了南段的巢穴里。那些柱子是由蛛网构成的。它在门远程的卵囊内。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>30</ID>
+      <DefaultText>[EN] [Leave.]
+[ZH] ​[离开]</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>31</ID>
+      <DefaultText>[EN] "Hsst."
+[ZH] ​“吱。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>32</ID>
+      <DefaultText>[EN] "I'm just exploring."
+[ZH] ​“随便瞧瞧。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>33</ID>
+      <DefaultText>[EN] "I just saved you. The least you can do is answer my questions."
+[ZH] ​“我刚救了你。你至少该回答我的问题。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>34</ID>
+      <DefaultText>[EN] "What is it you wish to know?"
+[ZH] ​“你想知道什么？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>35</ID>
+      <DefaultText>[EN] "As you say."
+
+His mandibles twitch.
+[ZH] ​“如你所说。”
+
+他的下腭稍微抽搐了下。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>36</ID>
+      <DefaultText>[EN] "Why did the other Vithrack lock you up?"
+[ZH] ​“其他蛛人为什么将你锁起来？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>37</ID>
+      <DefaultText>[EN] "You return." 
+
+You feel the vithrack's irritation almost as your own. Frustration pulses from him like a palpable aura. 
+[ZH] ​“你回来了。”
+
+你能清楚感受到那蛛人的恼怒。满是沮丧。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>38</ID>
+      <DefaultText>[EN] "I... hid something important to them. The resonance crystal."
+[ZH] ​“我……藏了对他们来说很重要的某样东西。那东西就是共振水晶。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>39</ID>
+      <DefaultText>[EN] "Please, hurry. The longer the spore keeps its hold upon us, the more my people suffer."
+[ZH] ​“请快点。孢子控制我们越久，就会有越多的同胞遭受折磨。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>40</ID>
+      <DefaultText>[EN] "There is a crystal - great, beautiful, enchanted - which grants us passage into the common house."
+[ZH] ​“我们有块巨大、美丽、附魔的水晶，靠它我们能进入活动室。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>41</ID>
+      <DefaultText>[EN] "It has grown to enormous size in little time. One center stalk, vines like pillars. It has used our own gifts against us. The connection between our kin, it uses to spread its own words, its thoughts."
+[ZH] ​“它很快就长得巨大。由一中心茎秆支撑，它的籐蔓如柱子般巨大。它利用我们的天赋来对付我们。借助我们族民内的联系，来散播它自身的话语和想法。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>42</ID>
+      <DefaultText>[EN] "You want my help? Tell me what's going on."
+[ZH] ​“你想要我帮你？跟我说说发生了什么。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>43</ID>
+      <DefaultText>[EN] "You return." 
+
+You feel the vithrack's irritation almost as your own. Frustration pulses from him like a palpable aura. 
+[ZH] ​“你回来了。”
+
+你能清楚感受到那蛛人的恼怒。满是沮丧。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>44</ID>
+      <DefaultText>[EN] "You are generous to listen. You must have seen some of my poor kin. The infected ones."
+[ZH] ​“你肯听我说，真是太好了。你一定见过我的一些可怜同胞——那些受感染的蛛人。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>45</ID>
+      <DefaultText>[EN] "Our minds are returned, and Moltuls'qu'mirr is safe. You have done a great thing, [Player Race]."
+[ZH] ​“我们恢复了自己的思想， Moltuls'qu'mirr 安全了。你帮了我们大忙。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>46</ID>
+      <DefaultText>[EN] "My people are lost, but the spore is dead. My colony, at least, is safe."
+[ZH] ​“我的族人们死亡了，那孢子也死了。但我的群落至少安全了。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>47</ID>
+      <DefaultText>[EN] From the tilt of his head, the vithrack appears to be thinking. You hear a series of low, hollow clicks. 
+[ZH] ​蛛人斜着头，应该是在思考。你听到一系列的低而又空洞的敲击声。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>48</ID>
+      <DefaultText>[EN] "It lived alongside a nest of spiders, each deriving sustenance from the other. A marvel of nature. Something that we might use."
+[ZH] ​“它跟一个巢穴的蜘蛛们住在一起，彼此汲取对方做食物。真是个大自然的奇迹。也许，我们也可以学着那样。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>49</ID>
+      <DefaultText>[EN] "I thank you, [Player Race]."
+[ZH] ​“谢谢你，[Player Race]。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>50</ID>
+      <DefaultText>[EN] "I will tell my people they are in your debt."
+[ZH] ​“我会告诉族人们，说我们欠你个人情。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>51</ID>
+      <DefaultText>[EN] "The absence corrupted him. You did well to end his life."
+[ZH] ​“他受到侵蚀。你终结了他的生命，这是个正确的选择。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>53</ID>
+      <DefaultText>[EN] "He sought an end to the wasting blight upon our young. The soul stone from the Builders' tomb may be the key."
+[ZH] ​“他寻求终结这发生在我们年轻族民上的灾祸。也许筑者坟墓里的灵魂石是解决的关键。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>54</ID>
+      <DefaultText>[EN] "I hoped that my kin would improve, if they were prevented from returning there. But it only made them desperate."
+[ZH] ​“我觉得如果我的同胞们无法返回这里，他们会有所好转。但这却使他们变得绝望。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>55</ID>
+      <DefaultText>[EN] "Do you know what's happening to the miners?"
+[ZH] ​“你知道矿工们发生了什么？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>56</ID>
+      <DefaultText>[EN] "For a long time, we simply avoided the kith tunnels. But the infection has heightened my people's power over...weaker minds." 
+[ZH] ​“一直以来，我们都避开那些有人类的地道。但这感染强化了我的族人们控制意志……薄弱者的能力。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>57</ID>
+      <DefaultText>[EN] "The infected ones project their thoughts, their awareness... They find themselves in strange, soft bodies, and have no care what damage they do."
+[ZH] ​“被感染者们投射出自己的想法和意识……他们发现自己身处奇怪的、柔软的身体里，并且不在乎他们造成什么损伤。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>58</ID>
+      <DefaultText>[EN] "It is madness."
+
+You feel a sweeping aura of regret from the vithrack.
+[ZH] ​“一切都太疯狂了。”
+
+你能感受到蛛人的后悔。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>59</ID>
+      <DefaultText>[EN] "The door, [Player Race]! Release me."
+[ZH] ​“开门，[Player Race]！放了我。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>60</ID>
+      <DefaultText>[EN] "That is what we came to call the creature, for there was a light about it... I have seen similar beasts in the caverns, but never quite like this."
+[ZH] ​“我们就是这么叫那生物的，因为它发着光……我在洞穴里见过相似的野兽，但从没见过这种。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>62</ID>
+      <DefaultText>[EN] "Why aren't you infected?"
+[ZH] ​“你怎么没被感染？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>63</ID>
+      <DefaultText>[EN] "I was... cautious. I did not partake. Some were forced, by those infected, to consume the spores."
+[ZH] ​“我只是好奇。但我并没有摄取。有些人在感染者的胁迫下，被迫摄取了孢子。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>64</ID>
+      <DefaultText>[EN] "I hid myself. Until I could retrieve the crystal."
+
+You feel a faint pulse of shame alongside the admission.
+[ZH] ​“我一直躲着。直到我能重新拿回水晶。”
+
+你能感受到话语中的一些悔意。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>65</ID>
+      <DefaultText>[EN] "Is this the crystal you mentioned?"
+[ZH] ​“这就是你所提及的水晶？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>66</ID>
+      <DefaultText>[EN] "Yes! That is it. With that, you can enter the common house, and deal with the Radiant Spore."
+[ZH] ​“对的！就是它。有了它，你就能进入活动室，并消灭发光菌怪。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>67</ID>
+      <DefaultText>[EN] The vithrack stares at you, its spiderlike features unreadable.
+
+Its speech, as it forms within your thoughts, is delivered in an even, low timbre.
+[ZH] ​蛛人看着你，它那类蜘蛛的特征令人无法读出表情。
+
+它的话语在你脑海中形成，音色平均而低沉。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>68</ID>
+      <DefaultText>[EN] "So, it is you, [Player Race]-spawn, who has dealt with the radiant spore?" 
+[ZH] ​“[Player Race]后裔，是你消灭了发光菌怪？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>69</ID>
+      <DefaultText>[EN] "We have heard of your dealings with our kin in the past. It is a great relief to find that you are truly so powerful."
+[ZH] ​“我听说你在过去也见过我的同胞。知道你真的那么强大，我很宽慰。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>70</ID>
+      <DefaultText>[EN] "I would not have expected this of you. But you have my gratitude all the same. You have saved my colony."
+[ZH] ​“我没想到你会这么做。但我依旧要谢谢你。你拯救了我的群落。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>71</ID>
+      <DefaultText>[EN] "You have my gratitude, [Player Race]. And doubtless that of my colony. You have saved what remains of us."
+[ZH] ​“谢谢你，[Player Race]。我的群落子民也谢谢你。你拯救了我们仅剩的一切。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>72</ID>
+      <DefaultText>[EN] "Glad I could help."
+[ZH] ​“很高兴能帮上忙。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>73</ID>
+      <DefaultText>[EN] "I didn't do this for you."
+[ZH] ​“我这么做可不是为了你。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>74</ID>
+      <DefaultText>[EN] "Do you know anything about what happened here?"
+[ZH] ​“你是否知道这发生了什么？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>75</ID>
+      <DefaultText>[EN] "How is it you speak Aedyran so clearly?"
+[ZH] ​“你的聚鹿语为什么讲得这么清楚？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>76</ID>
+      <DefaultText>[EN] "Our people are capable of much. Some simply hold less interest in learning your tongue."
+[ZH] ​“我们有诸多能耐。不过有些不太喜欢学习你们的话语罢了。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>77</ID>
+      <DefaultText>[EN] "All too much. You have seen the end of our great mistake. Perhaps I can explain the beginning."
+[ZH] ​“实在是太多了。你见到了我们所犯的错误。也许我可以从头开始讲起。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>78</ID>
+      <DefaultText>[EN] "Yes. For the kith, perhaps? For their miners? Even so, I am grateful. Your coming has ended a grave threat."
+[ZH] ​“是的。也许是为了族民？为了矿工？即便如此，谢谢你。你为我们铲除了巨大的威胁。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>79</ID>
+      <DefaultText>[EN] "I will tell all in Moltuls'qu'mirr who it is they have to thank for their freedom. Your name will be remembered."
+[ZH] ​“我会告诉 Moltuls'qu'mirr 的族民是你拯救了他们。我们会永远记住你的。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>80</ID>
+      <DefaultText>[EN] [Leave.] "Farewell."
+[ZH] ​[离开]“再会吧。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>81</ID>
+      <DefaultText>[EN] "What happened to the other Vithrack?"
+[ZH] ​“其他蛛人发生了什么？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>82</ID>
+      <DefaultText>[EN] "Why did the other Vithrack lock you up?"
+[ZH] ​“其他蛛人为什么将你锁起来？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>83</ID>
+      <DefaultText>[EN] "Why did your people consume the spores?"
+[ZH] ​“你的族人们为什么要摄取孢子？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>84</ID>
+      <DefaultText>[EN] "Why weren't you infected?'
+[ZH] ​“你怎么没被感染？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>85</ID>
+      <DefaultText>[EN] "I was... cautious. I did not partake. Some were forced, by those infected, to consume the spores."
+[ZH] ​“我只是好奇。但我并没有摄取。有些人在感染者的胁迫下，被迫摄取了孢子。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>86</ID>
+      <DefaultText>[EN] "I hid myself. Until I could retrieve the crystal."
+
+You feel a faint pulse of shame alongside the admission.
+[ZH] ​“我一直躲着。直到能重新拿回水晶。”
+
+你能感受到话语中的一些悔意。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>87</ID>
+      <DefaultText>[EN] "What happened to the miners?"
+[ZH] ​“矿工怎么了？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>88</ID>
+      <DefaultText>[EN] "An infection claimed my people. It began when the scouts came upon a strange plant. A Radiant Spore."
+[ZH] ​“我们的族人们受到感染。这源于斥候发现了一株奇特植物。一个……发光菌怪。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>89</ID>
+      <DefaultText>[EN] "It lived alongside a nest of spiders, each deriving sustenance from the other. A marvel of nature. Something that we might use."
+[ZH] ​“它跟一穴的蜘蛛住在一起，彼此汲取对方做食物。真是个大自然的奇迹。也许，我们也可以学着那样。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>90</ID>
+      <DefaultText>[EN] "They brought it into our territory, not seeing the danger. It was a matter of days before many of us had ingested the spores."
+[ZH] ​“他们将它带回我们的领地，完全没有意识到其中的危险。不久后，我们许多人就开始摄取孢子。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>91</ID>
+      <DefaultText>[EN] "The spores strengthened our abilities. Many believed we might all be made more powerful. But what began as study, became addiction. It only took one to fall victim to the compulsion."
+[ZH] ​“孢子能强化我们的能力。许多人民相信我们可以变得更加强大。但这研究逐渐成了沉溺。一个孢子，就已经沉沦上瘾。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>92</ID>
+      <DefaultText>[EN] "Those who consumed the spores began to hear its words. Then its instructions. We fought, at first. Tried to control it. Failed."
+[ZH] ​“那些摄取孢子的子民开始听到它的呼喊。随后听到它的指示。最先，我们开始抵抗，企图控制它。但是我们失败了。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>93</ID>
+      <DefaultText>[EN] "I... hid something important to them. The resonance crystal."
+[ZH] ​“我……藏了对他们来说很重要的某样东西。共振水晶。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>94</ID>
+      <DefaultText>[EN] "The same one you used to enter the common house and defeat the spore. I thought to keep my people from the spore... It only made them desperate."
+[ZH] ​“你用来进入活动室并击败孢子的水晶。我以为能阻止我的族人们远离孢子……但这却让他们变得绝望。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>95</ID>
+      <DefaultText>[EN] "For a long time, we simply avoided the kith tunnels. But the infection heightened my people's power over...weaker minds."
+[ZH] ​“一直以来，我们都避开那些有人类的地道。但这感染强化了我的族人们控制意志……薄弱者的能力。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>96</ID>
+      <DefaultText>[EN] "The infected ones project their thoughts, their awareness, without even intending to... They find themselves in strange, soft bodies, and have no care what damage they do."
+[ZH] ​“被感染者们并非有意地投射出自己的想法和意识……他们发现自己身处奇怪的、柔软的身体里，并且不在乎他们造成什么损伤。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>97</ID>
+      <DefaultText>[EN] "It was... madness."
+
+You feel a sweeping aura of regret from the vithrack.
+[ZH] ​“这……太疯狂了。”
+
+你能感受到蛛人的后悔。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+  </Entries>
+</StringTableFile>

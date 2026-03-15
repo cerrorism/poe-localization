@@ -1,0 +1,119 @@
+<?xml version="1.0" encoding="utf-8"?>
+<StringTableFile xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <Name>quests\01_defiance_bay_coppleane\01_tsk_unwanted</Name>
+  <EntryCount>16</EntryCount>
+  <Entries>
+    <Entry>
+      <ID>0</ID>
+      <DefaultText>[EN] Unwanted
+[ZH] 棘手的通缉犯</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>1</ID>
+      <DefaultText>[EN] Find Eorn.
+[ZH] 找到爱欧恩。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>5</ID>
+      <DefaultText>[EN] Decide Eorn's fate.
+[ZH] 决定爱欧恩的命运。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>6</ID>
+      <DefaultText>[EN] Report to the Crucible Keep.
+[ZH] 向坩埚堡报告。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>10000</ID>
+      <DefaultText>[EN] The Crucible Knights are calling for the arrest of an orlan man named Eorn. Apparently he's eluded capture thus far, though the Knights continue to hunt for him.
+[ZH] 坩埚骑士正在逮捕一个名叫爱欧恩的绒精。显然他还没有被抓到，不过骑士们会继续追捕他的。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>10001</ID>
+      <DefaultText>[EN] The Edict of Arrest I found is recently dated. Eorn could not have traveled far, and it seems unlikely he could get past the guards at the gates. I should look for him in the city.
+[ZH] 我找到的逮捕令有些旧了。爱欧恩不会走远，他不太可能穿过大门的守卫。我可以在城市里找他。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>10005</ID>
+      <DefaultText>[EN] I met an orlan named Eorn down in the catacombs. He told me he's being hunted by the Crucible Knights for the crime of murder. He's trying to flee Defiance Bay, but doesn't have enough pands to get out of the city, and has begged me to keep his secret long enough that he can gather the necessary coin.
+[ZH] 我在地下墓穴里遇到了一个叫爱欧恩的绒精。他告诉我坩埚骑士正在追捕他，因为犯了杀人罪。他要逃离反抗湾，但是他没有足够的铜板来离开城市，他请求我帮他保守秘密，以给他争取时间去攒钱。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>10006</ID>
+      <DefaultText>[EN] I've killed Eorn, a man wanted for murder. Someone at Crucible Keep will likely be interested in knowing that I've solved this problem for them.
+[ZH] 我杀了因谋杀而被通缉的爱欧恩。坩埚堡的某人很可能会有兴趣知道我帮他们解决了问题。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>20000</ID>
+      <DefaultText>[EN] I found Eorn hiding down in the catacombs. He's trying to flee Defiance Bay, but doesn't have enough pands to get out of the city. I must decide what's to be done about him.
+[ZH] 我发现爱欧恩就藏在地下墓穴里。他要逃离反抗湾，但是没有足够的铜板。我必须要决定该怎么办。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>20003</ID>
+      <DefaultText>[EN] Aldmar told me a rumor that Eorn hides in the catacombs under Copperlane.
+[ZH] 阿尔玛告诉我，有传言说爱欧恩藏在铜板巷的地下墓穴里。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>20004</ID>
+      <DefaultText>[EN] I recall meeting an orlan in the Copperlane catacombs. Aldmar might want to hear of it.
+[ZH] 我回忆起我在铜板巷的地下墓穴里遇到一个绒精。阿尔玛会很想听我说说这事。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>30000</ID>
+      <DefaultText>[EN] I found the fugitive, Eorn, hiding from the Crucible Knights in the catacombs. I killed him on behalf of the city guard, and reported the deed to Steadman Aldmar. He thanked me for my service to the city, and the Knights in particular, and gave me a sizable reward. 
+[ZH] 我找到了逃亡者爱欧恩，他藏在地下墓穴里，躲避坩埚骑士的追捕。我代替城市守卫杀了他，并把这事报告给了正法士阿尔玛。他感谢我为城市做了贡献，尤其是对坩埚骑士，并给了我丰厚的奖赏。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>30001</ID>
+      <DefaultText>[EN] I found the fugitive, Eorn, hiding from the guards in the catacombs. He pleaded for me to keep his location a secret, but I decided to turn him in to the authorities. Steadman Aldmar sent a group of Crucible Knights down into the catacombs to finish him off, and gave me a sizable reward for finding the fugitive.
+[ZH] 我找到了逃亡者爱欧恩，他藏在地下墓穴里，躲避守卫的追捕。他哀求我不要把他告发出去，但是我决定把他交给当局。正法士阿尔玛派出一组坩埚骑士来到了地下墓穴并解决了他，然后给了我丰厚的奖赏。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>30002</ID>
+      <DefaultText>[EN] In the catacombs, I found an orlan named Eorn who's hiding from the Crucible Knights. He was trying to scrape up enough money to leave Defiance Bay. I gave him enough coin to buy passage out of the city. He thanked me and told me that he would never forget my kindness.
+[ZH] 在地下墓穴，我找到了一个叫爱欧恩的绒精，他正在躲避坩埚骑士的追捕。他正在积攒离开反抗湾的钱。我给了他足够的钱让他离开城市。他感谢了我，并说永远不会忘记我的善良。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>30003</ID>
+      <DefaultText>[EN] I found the fugitive, Eorn, hiding from the Crucible Knights in the catacombs. He pleaded for me to keep his location a secret. I decided he didn't deserve the Knights' vengeance or his freedom. I took him prisoner myself and sent him to the dungeon at my stronghold.
+[ZH] 我找到了逃亡者爱欧恩，他藏在地下墓穴里，躲避坩埚骑士的追捕。他很高兴我没有把他告发出去，我想他既不能被骑士抓去，也不能让他自由。于是我自己囚禁了他，把他送到了要塞的地牢里。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>30004</ID>
+      <DefaultText>[EN] Someone critically important to this quest has died.
+[ZH] 此任务中的某个重要人物已死亡。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+  </Entries>
+</StringTableFile>

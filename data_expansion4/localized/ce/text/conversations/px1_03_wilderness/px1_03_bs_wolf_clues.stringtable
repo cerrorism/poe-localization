@@ -1,0 +1,91 @@
+<?xml version="1.0" encoding="utf-8"?>
+<StringTableFile xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <Name>conversations\px1_03_wilderness\px1_03_bs_wolf_clues</Name>
+  <EntryCount>12</EntryCount>
+  <Entries>
+    <Entry>
+      <ID>1</ID>
+      <DefaultText>[EN] A tuft of gray-white fur has snagged on this bramble. 
+[ZH] 一撮灰白毛皮缠在了黑莓灌木上。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>2</ID>
+      <DefaultText>[EN] You spy a tuft of fur, caught on the shrub. You recognize the scent of wolf. 
+[ZH] 你发现灌木丛上有一簇毛。你闻到了狼的味道。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>3</ID>
+      <DefaultText>[EN] A set of large footprints leads off to the north. 
+[ZH] 一组巨大的脚印延伸到北方。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>4</ID>
+      <DefaultText>[EN] You recognize several footprints as belonging to a wolf, though they are much larger than expected.
+[ZH] 你认出有一些脚印是狼的，但这些脚印比想像中大得多。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>5</ID>
+      <DefaultText>[EN] This carcass steams in the snowy chill; the kill is recent.
+[ZH] 这具尸体在寒冷的雪地里冒着热气，最近刚死的。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>6</ID>
+      <DefaultText>[EN] The teeth marks upon the deer bones suggest a large predator. 
+[ZH] 鹿骨上的牙印表明猎食者体型庞大。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>7</ID>
+      <DefaultText>[EN] Something about the smell strikes you as familiar.
+[ZH] 这股气味让你觉得有些熟悉。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>8</ID>
+      <DefaultText>[EN] This blood still glistens wetly upon the ice.
+[ZH] 冰面上的鲜血仍潮湿得反光。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>9</ID>
+      <DefaultText>[EN] Streaks of blood mark the site where something was wounded and dragged to the northwest. 
+[ZH] 一道道血迹显示那里有什么生物受伤了，并被拖向西北方向。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>10</ID>
+      <DefaultText>[EN] Bank Node 10
+[ZH] </DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>11</ID>
+      <DefaultText>[EN] Bank Node 11
+[ZH] </DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>12</ID>
+      <DefaultText>[EN] Bank Node 12
+[ZH] </DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+  </Entries>
+</StringTableFile>

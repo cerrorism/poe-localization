@@ -1,0 +1,531 @@
+<?xml version="1.0" encoding="utf-8"?>
+<StringTableFile xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <Name>conversations\01_defiance_bay_copperlane\01_cv_dalton</Name>
+  <EntryCount>72</EntryCount>
+  <Entries>
+    <Entry>
+      <ID>1</ID>
+      <DefaultText>[EN] This elderly man paces back and forth, taking short, hobbled steps. His gaze is distant, and beneath it are the dark rings of many restless nights. He appears to be having a conversation with someone who isn't there.
+[ZH] 一名老人来回踱步，步履蹒跚。他的目光空洞，眼圈下是一圈圈的黑眼圈，显然是多夜未眠。他似乎在和一个不存在的人交谈。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>2</ID>
+      <DefaultText>[EN] "Who are you talking to?" 
+[ZH] “你在跟谁说话？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>3</ID>
+      <DefaultText>[EN] "Watch where you're going, you babbling old fool." 
+[ZH] “走路看着点，你这个老糊涂。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>4</ID>
+      <DefaultText>[EN] [Leave.]
+[ZH] [离开]</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>5</ID>
+      <DefaultText>[EN] The man looks up at you, startled. "My - oh, by the flame. For just a moment I thought I heard her." He puts a hand on his chest, catching his breath.
+[ZH] 男人惊讶地抬头看着你。“我——哦，圣火在上。我刚才还以为听到了她的声音。”他把手放在胸口上，喘着气。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>8</ID>
+      <DefaultText>[EN] "I'll search the catacombs for a sign of Rowyna." 
+[ZH] “我要去地下墓穴寻找罗维娜。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>9</ID>
+      <DefaultText>[EN] "I have other matters to attend to."
+[ZH] “我还有别的事要办。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>10</ID>
+      <DefaultText>[EN] Tears spring to the old man's eyes. "There's an entrance just southwest of here, on the other side of the canal." He sniffs and wipes his eyes. "You are truly a gift from the gods. If there's anything you can find of her..."
+[ZH] 眼泪从老汉眼里涌出。“在西南方有个入口，就在水渠另一边。”他抽泣着并擦干眼泪。“你是神派来的礼物。如果你能够找到她……”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>11</ID>
+      <DefaultText>[EN] He nods slowly. "Plenty of villains to fight and treasures to find, I'm sure. But if you ever change your mind, I'll be here, waiting for her."
+[ZH] 他慢慢地点点头。“我相信有的是坏人要打，有的是宝藏要找。不过如果你什么时候改变了想法，我会在这里，等着她。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>12</ID>
+      <DefaultText>[EN] His eyes are wide and distant. "I hear you, my darling. You sound so near."
+[ZH] 他睁大了双眼，目光深邃。“我听到了，亲爱的。你听得很清楚。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>13</ID>
+      <DefaultText>[EN] His tired eyes brighten. "Did you find her?"
+[ZH] 他无神的双眼突然变得明亮。“你找到她了？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>18</ID>
+      <DefaultText>[EN] "I'm still searching." 
+[ZH] “还在找。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>19</ID>
+      <DefaultText>[EN] [Show him the amulet.] "Yes, but not as you expected." 
+[ZH] [把护符给他看]“是，但不是你想的那样。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>20</ID>
+      <DefaultText>[EN] The old man studies the amulet. "Rowyna used to wear this. Where did you get it?" 
+[ZH] 老人研究着护符。“这是罗维娜以前戴着的。你从哪里得到的？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>21</ID>
+      <DefaultText>[EN] [Lie] "I'm sorry, Dalton. Rowyna is gone. It was just a dream."
+[ZH] [说谎]“抱歉，达尔顿。罗维娜死了。这只是个梦。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>23</ID>
+      <DefaultText>[EN] Dalton looks stricken. "But how could I have imagined something so vivid? I was sure I heard her voice..." He sighs and shakes his head. "I've lived past my time. Better that I'd died on that plain with my brothers and sisters in arms."
+[ZH] 达尔顿伤心欲绝。“我怎么会想像出那么生动的景象？我明明听到她的声音了……”他他叹了口气，摇了摇头。“我已经活得太久了。我应该在那片平原上和我的兄弟姐妹们一起战死才对。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>27</ID>
+      <DefaultText>[EN] Dalton cradles the amulet in both hands, gazing into it with wonder and bewilderment. "She's here. Back with me at last." He holds it to his cheek, as if hoping to hear her voice or feel her caress. "Perhaps her presence, even like this, will bring me peace."
+[ZH] 达尔顿双手捧着护符，目不转睛地盯着它看，心里满是惊讶和疑惑。“她在这里。终于回到了我身边。”他捧着它贴近自己的脸颊，似乎期待听到她的声音霍斯感受她的爱抚。“或许她的存在，即使以这种方式，也会带给我安详。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>35</ID>
+      <DefaultText>[EN] "...and the way you fought, cutting down two at a time. We shared quite a victory, you and I."
+[ZH] “……还有你那战斗，一刀砍倒两个敌人。你我并肩作战，取得了胜利。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>36</ID>
+      <DefaultText>[EN] "What troubles you?"
+[ZH] “是什么让你烦心？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>39</ID>
+      <DefaultText>[EN] "Just the memories of my youth in the Northwatch Rangers. Trials and adventures from a lifetime ago." He shakes his head. "Of late, the memory of lost battles and fallen friends has been especially vivid."
+[ZH] “想起我年轻时在北境岗哨游侠队的经历，真是感慨万千啊。那些试炼和冒险，就像是上辈子的事了。”他摇了摇头。“最近，那些败仗和死去的战友，在我的记忆中变得格外清晰。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>40</ID>
+      <DefaultText>[EN] "Tell me about these memories." 
+[ZH] “跟我说说这些回忆。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>41</ID>
+      <DefaultText>[EN] "Make it quick, old man."
+[ZH] “长话短说，老头。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>42</ID>
+      <DefaultText>[EN] "It's been nearly sixty years. We were known throughout the Dyrwood then. We thought we'd adventure together forever, collecting coppers and inspiring songs." The wrinkles around his eyes deepen. "That was until we faced Helig of Thein."
+[ZH] “六十年过去了，那时候我们在鹿林名声大噪。我们以为会永远在一起冒险，收集铜币并唱着豪歌。”他眼角的皱纹加深。“直到我们碰到了塞恩的赫里格。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>43</ID>
+      <DefaultText>[EN] "He was a wizard whose experiments in necromancy left a trail of bodies - some reanimated - from Solace Vale to Midwood. We tracked him as he fled toward the Vailian Republics, catching him just west of the Lake of Drowned Tombs." 
+[ZH] “他是一名法师，他的死灵法术实验留下了一条尸体的踪迹——有些被复活了——从藉慰谷到密林镇。我们追踪他逃向瓦利亚共和国，就在浸墓之湖的西面抓到了他。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>44</ID>
+      <DefaultText>[EN] "We were fools. Seasoned as we were, we were not prepared for his foul magic. Our numbers were nothing against his power." 
+[ZH] “我们太傻了。尽管我们经验丰富，但我们没有为他的邪恶魔法做好准备。我们一群人对他的力量毫无应付办法。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>46</ID>
+      <DefaultText>[EN] "A wiser man would have ordered a retreat. Not me. By some curse of the gods, I was knocked out, and when I awoke, my rangers... my Rowyna... they were all dead." He holds empty air in his arms.
+[ZH] “如果明智的话，本应该让大家撤离的。可我没有。在众神的某种诅咒下，我被打昏了，而等我醒来时，我的游侠队……我的罗维娜……他们全都死了。”他抱着空荡荡的空气。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>47</ID>
+      <DefaultText>[EN] "Who is Rowyna?" 
+[ZH] “罗维娜是谁？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>48</ID>
+      <DefaultText>[EN] "And now you hear this woman's voice?"
+[ZH] “现在你听到这个女人的声音了吗？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>49</ID>
+      <DefaultText>[EN] "My friend, my comrade in arms, and my love. We'd planned to adventure together until we grew old enough to settle down and enjoy our fortunes. Young as we were, we couldn't imagine anything would tear us apart."
+[ZH] “我的朋友，我所关心的同伴，还是我的爱人。我们已经计划好一起冒险直到我们老的走不动了，到了那一天就安定下来并享受荣华富贵。那时还太年轻，未曾想到任何事都有可能分散我们。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>50</ID>
+      <DefaultText>[EN] "I know this sounds like an old man's madness, but I hear her. A voice just over my shoulder, calling to me in my dreams. At night, I see her wandering the catacombs beneath the city, trying to escape."
+[ZH] “我知道这听起来像是一个老头在疯言疯语，但我听见她了。一个声音像在我耳边，在梦里呼唤我。在夜晚，我看见她游荡在城下的地下墓穴里，想要逃出来。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>52</ID>
+      <DefaultText>[EN] "Foolish as it sounds, I can't shake the idea that she's somehow down there, waiting for me. I've even ventured below, though it damn near cost me my life." He hesitates. 
+
+"Were I half the warrior I was in my youth, I'd search every grave and rathole. As it is, I'm stuck with this feeble body and the agonizing notion that my love is somehow down there, beyond my help."
+[ZH] “听起来很荒谬，但我就是摆脱不了这个念头，觉得她就在下面某处，等着我。我甚至还下去探险过，虽然那差点要了我的命。”他犹豫了。
+
+“要是我还有年轻时一半的本事，我一定会把每个坟墓和老鼠洞都搜个遍。可现在，我只能拖着这副老骨头，活在爱人就在下面，却无能为力的痛苦中。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>53</ID>
+      <DefaultText>[EN] Dalton takes it and touches the brilliant crimson gem. "In whatever time I have left, this will be enough. To have her close, to visit her in my dreams, to relive our memories together."
+[ZH] 达尔顿拿了红宝石并触摸它光鲜的表面。“无论我还剩下多少日子，都足以偿还这一切了。靠近她，在梦里见到她，一起重温我们的记忆。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>60</ID>
+      <DefaultText>[EN] "You want me to chase a dream?" 
+[ZH] “你想让我去追一个梦吗？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>61</ID>
+      <DefaultText>[EN] "It's more than that, I know it. My dreams were never more than faded memories, but this feels as real and as fresh as the conversation we're having now. 
+
+"If it's payment you're concerned about, I still have plenty of weapons from my old adventuring days. They're well-made, and they'll serve you on the battlefield or at a merchant's stall, as you choose."
+[ZH] “不是梦，我很确定。我以前的梦不过是褪色的记忆，但这个感觉就像我们现在这样对话一样真实、一样鲜活。
+
+“如果你担心报酬的话，我年轻时冒险留下的武器还多的是。它们做工精良，不管是拿去战场用，还是去商店卖，随你高兴。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>62</ID>
+      <DefaultText>[EN] [Give him the amulet.] "From your old adversary, Helig. He trapped her soul inside it."
+[ZH] [把护符给他]“从你的老对手赫里格那里拿来的。他把她的灵魂困在里面了。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>63</ID>
+      <DefaultText>[EN] "I have no answers for you." 
+[ZH] “我这里没有你想要的答案。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>64</ID>
+      <DefaultText>[EN] "Why should I care? I just want my reward." 
+[ZH] “我为什么要关心这些？还不是为了我的报酬。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>65</ID>
+      <DefaultText>[EN] "I'm afraid not. All I found was this amulet." 
+[ZH] “我看不是。我能看到的只是这枚护符。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>67</ID>
+      <DefaultText>[EN] The man stills as he notices the amulet around your neck. "That was hers... Where did you get it?" 
+[ZH] 男人停下来注视着你脖子上挂着的护符。“那是她的护符……你从哪里得到的？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>68</ID>
+      <DefaultText>[EN] "This isn't what you want to hear, but releasing her soul back into the cycle would be best for both of you." 
+[ZH] “这并不是你想听到的，现在关键是要释放出她的灵魂让她转世，这对你我来说是最好的选择。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>70</ID>
+      <DefaultText>[EN] "Destroy it?" He clutches at the amulet. "But to have her back after so long... I couldn't bear to lose her again. Having her near me again would be enough." 
+[ZH] “毁掉它？”他抓紧护符。“但是经过这么久再让她回到身边……我无法忍受再次失去她。就这样把这护符留在身边让她如此贴近我就满足了。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>71</ID>
+      <DefaultText>[EN] "In any case, it's your choice now."
+[ZH] “无论如何，都是你自己的选择。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>76</ID>
+      <DefaultText>[EN] "I don't have time for stories. Farewell." 
+[ZH] “我没时间听故事了。再会吧。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>77</ID>
+      <DefaultText>[EN] "A sad tale, but I must leave." 
+[ZH] “一个悲伤的故事，但我必须得离开了。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>78</ID>
+      <DefaultText>[EN] "Silly old fool. I don't have time for your delusions." 
+[ZH] “老笨蛋。我没时间听你说胡话。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>79</ID>
+      <DefaultText>[EN] His eyes harden, and he draws his mouth into a tight line. "I know she's down there. So help me, I'll find a way."
+[ZH] 他睁大了双眼，双唇紧闭成一条线。“我知道她就在那下面。所以帮帮我吧，我会想出办法来的。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>80</ID>
+      <DefaultText>[EN] "I see. I must be going." 
+[ZH] “我明白了。我必须要走了。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>82</ID>
+      <DefaultText>[EN] "I forget the impatience of youth."
+[ZH] “我忘记了年轻人没什么耐心。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>88</ID>
+      <DefaultText>[EN] The old man rubs his eyes and mutters to himself.
+[ZH] 老汉擦着双眼低声自语。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>89</ID>
+      <DefaultText>[EN] "Thank you. My Rowyna and I can finally have peace."
+[ZH] “谢谢。我和我的罗维娜最后会安息的。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>90</ID>
+      <DefaultText>[EN] "Better that you'd stayed in the catacombs, you heartless creature."
+[ZH] “你最好留在那个地下墓穴里算了，你这无情的东西。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>92</ID>
+      <DefaultText>[EN] He sighs wearily. "My Rowyna was slain along with the rest of the Rangers by a necromancer called Helig of Thein."
+[ZH] 他无力地叹了叹气。“我的罗维娜连同其余的游侠们都被一个叫‘塞恩的赫里格’的死灵法师杀死了。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>93</ID>
+      <DefaultText>[EN] "It's been almost sixty years, but suddenly the memories are as fresh and sharp as if they were yesterday. And the dreams..." He shakes his head again.
+[ZH] “都将近60年过去了，但这些记忆突然变得如此明了生动，仿佛一切就发生在昨天。还有那些梦……”他又摇了摇头。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>95</ID>
+      <DefaultText>[EN] "Still looking for Rowyna?"
+[ZH] “还在寻找罗维娜？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>96</ID>
+      <DefaultText>[EN] "From Helig, who's kept her soul trapped inside it for decades. It's time to set her free."
+[ZH] “赫里格。他将她的灵魂困在这里面几十年了。是时候释放她了。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>97</ID>
+      <DefaultText>[EN] Dalton's eyes widen in horror. "No, please! After searching for her for so long..." He gazes at the amulet. "Just to have her close to me, to visit her in my dreams... that would be enough."
+[ZH] 达尔顿惊恐地睁大双眼。“不，请不要！我找了她那么久……”他凝视着护符。“就这样把这护符留在身边让她如此接近我，在梦里见她……已经满足了。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>98</ID>
+      <DefaultText>[EN] "Enough for you, but what about her? If you'd keep her trapped in this amulet for the sake of your own comfort, you're no better than the wizard who imprisoned her."
+[ZH] “你满足了，但她呢？如果你为了一己私欲继续把她困在护符里，你和封印她的法师比也好不了哪里去。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>99</ID>
+      <DefaultText>[EN] "Perhaps she found you now so that you could finally say goodbye."
+[ZH] “或许她现在找到了你，以便你终于能跟她好好道别了。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>100</ID>
+      <DefaultText>[EN] [Give him the amulet.] "If this is really what you want, then take it."
+[ZH] [把护符给他]“如果这是你想要的，那就拿走你的护符。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>101</ID>
+      <DefaultText>[EN] [Destroy the amulet.] "This isn't your choice. Rowyna wants to be released, and I'll honor her wishes."
+[ZH] [毁掉护符]“这由不得你选择。罗维娜想要得到释放，而我会尊重她的意愿。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>102</ID>
+      <DefaultText>[EN] Dalton's expression withers. "You're right. Please, let me do it." He draws a club with a trembling hand and crushes the amulet. As the gem cracks, you feel essence rush from it.
+[ZH] 达尔顿面无表情。“你说得对。拜托了，让我来释放她的灵魂。”他用颤抖的手拿出一根棒子捅碎了护符。宝石碎裂后，你感受到一股灵魂精粹从里面冲出。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>103</ID>
+      <DefaultText>[EN] The old man looks at the shattered gemstone. "Thank you for showing me reason. Perhaps she'll wait for me in the next life." He looks at his hands, shaking. "By the flame, she won't have to wait long."
+[ZH] 老汉看着碎裂一地的宝石。“谢谢你让我做了正确的事。或许她会在下辈子等我。”他看着自己颤抖的双手。“圣火在上，她不会等太久。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>104</ID>
+      <DefaultText>[EN] "Please, take this." He hands you the club. "It's from my old adventuring days. I think it's time I finally let them go."
+[ZH] “请，拿着。”他把棍棒交给了你。“这是我以前冒险时的棍棒。我想是时候放手了。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>105</ID>
+      <DefaultText>[EN] The bloodstone shatters, and as essence departs from the gem, a wail escapes Dalton's lips. He falls to his knees, scooping up the broken fragments and sobbing. 
+[ZH] 血石破碎，一股灵魂精粹从宝石里冲出，达尔顿哀嚎起来。他跪倒在地，拿起碎片开始哭诉。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>106</ID>
+      <DefaultText>[EN] "You were so lovely back then..."
+[ZH] “你那时候是那么的可爱……”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>107</ID>
+      <DefaultText>[EN] [Give him the amulet.] "Her soul is trapped in this amulet I acquired in the catacombs."
+[ZH] [把护符给他]“她的灵魂被困在这枚我在地下墓穴获得的护符里。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>108</ID>
+      <DefaultText>[EN] "Helig bound her soul in this amulet. Since I found it, I'm keeping it."
+[ZH] “赫里格把她的灵魂封印在了这枚护符里。既然是我找到了它，我就会留着它。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>110</ID>
+      <DefaultText>[EN] His hands ball into fists and his eyes blaze with fury. "Monster! You're no better than Helig. If I had the strength I'd..."
+
+Tears well up in his eyes. "Get away from me. I want nothing more to do with you."
+[ZH] 他的双手握拳两眼冒火。“怪物！你和赫里格没什么两样。如果我还有力气我就……”
+
+眼泪从他的双眼涌出。“离我远点。我不想再和你有任何瓜葛。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>111</ID>
+      <DefaultText>[EN] "Even now, he feels the soul of his beloved... recognizes the spirit that haunts his memories, his dreams.
+
+"He would happily drown in them. Yet what kind of fate is it for his beloved, trapped between lives for his comfort?"
+[ZH] “即使是现在，他还能感觉到深爱之人的灵魂……她的灵体出没在他的记忆里，梦境里。
+
+“他快乐地沉浸其中。看着自己的心爱之人与自己阴阳两隔，而他还以此宽慰自己，这是怎样的命运啊？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>112</ID>
+      <DefaultText>[EN] "Helig kept her soul trapped in this amulet for decades. It's time to set her free."
+[ZH] “赫里格把她的灵魂困在这枚护符里已有几十年了。是时候释放她的灵魂了。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>113</ID>
+      <DefaultText>[EN] "You know what it is to cling to hope, don't you? You wouldn't give up, I can feel it. I know this sounds like an old man's madness, but I hear her. A voice just over my shoulder, calling to me in my dreams. At night, I see her wandering the catacombs beneath the city, trying to escape."
+[ZH] “你知道抓着仅有的一丝希望是什么感受，不是吗？你不会放弃的，我能感觉到。我知道这听起来像是一个老头在疯言疯语，但我听到了她的呼唤。这个声音从我的肩膀传来，在梦里调用我。在夜晚，我看到她在城市下面的地下墓穴游荡，想从里面逃出。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>114</ID>
+      <DefaultText>[EN] "You..." He gives you a closer look. "I met others of your order in my younger days. Braving perilous territory to help the helpless.
+
+"I know this sounds like an old man's madness, but I hear her. A voice just over my shoulder, calling to me in my dreams. At night, I see her wandering the catacombs beneath the city, trying to escape."
+[ZH] “你……”他更仔细地看着你。“我在年轻时见过像你这样的人。他们冒着生命危险也要帮助那些无助者。
+
+“我知道这听起来像是一个老头在疯言疯语，但我听到了她的呼唤。这个声音从我的肩膀传来，在梦里调用我。在夜晚，我看到她在城市下面的地下墓穴游荡，想从里面逃出。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+  </Entries>
+</StringTableFile>

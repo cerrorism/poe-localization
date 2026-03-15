@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="utf-8"?>
+<StringTableFile xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <Name>conversations\companions\poi\poi_bs_sun_in_shadow</Name>
+  <EntryCount>8</EntryCount>
+  <Entries>
+    <Entry>
+      <ID>1</ID>
+      <DefaultText>[EN] Bank Node 1
+[ZH] </DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>2</ID>
+      <DefaultText>[EN] "Correct me if I'm wrong, but didn't we note a rather sharp drop somewhere around here?"
+[ZH] “我没听错的话，在这附近某处，是不是有什么东西猛地掉下来了？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>3</ID>
+      <DefaultText>[EN] "Anyone hear an echo?"
+[ZH] “有人听到回声吗？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>4</ID>
+      <DefaultText>[EN] "Hello? Is everyone still there?" 
+[ZH] “喂？大家都还在吗？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>5</ID>
+      <DefaultText>[EN] "Even my stelgaer eyes can't see in this darkness."
+[ZH] “即使我这狮尾虎一样的眼睛也什么看不到。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>7</ID>
+      <DefaultText>[EN] "These ruins... like a great grave for a soul."
+[ZH] “这些废墟……像一个灵魂的巨大坟墓。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>8</ID>
+      <DefaultText>[EN] "Can't see much, but I hear a noise like a pig choking on wet feed. So I guess Durance is breathing at least."
+[ZH] “看不太清，但我听到一个声音像猪在拱食湿饲料。所以我猜至少杜兰斯在呼吸。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>12</ID>
+      <DefaultText>[EN] "Do not be deceived by the darkness. It is an illusion. There is a path here."
+[ZH] “不要被黑暗欺骗。这是一种幻象。这里有条路。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+  </Entries>
+</StringTableFile>

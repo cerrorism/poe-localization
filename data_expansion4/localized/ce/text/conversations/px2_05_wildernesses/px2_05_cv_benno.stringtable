@@ -1,0 +1,761 @@
+<?xml version="1.0" encoding="utf-8"?>
+<StringTableFile xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <Name>conversations\px2_05_wildernesses\px2_05_cv_benno</Name>
+  <EntryCount>102</EntryCount>
+  <Entries>
+    <Entry>
+      <ID>1</ID>
+      <DefaultText>[EN] "Hey, you! I need help!"
+[ZH] “嘿，你！帮帮我！”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>2</ID>
+      <DefaultText>[EN] This man is half-obscured by the riot of lights and sigils emerging from the mud around him. He brings up an arm to shield his eyes, peering out at you.
+[ZH] 这个男人半身被从泥地中冒出的绚丽光芒与魔印遮掩。他举起一只手臂遮住眼睛，朝你这边瞇眼看来。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>3</ID>
+      <DefaultText>[EN] "Are you one of them? You don't look like some mad bog-cultist." 
+
+He looks behind you, searching.
+[ZH] “你是他们的一员吗？你看起来不像那些疯狂的泥沼邪教徒。”
+
+他朝你身后张望，像在搜索什么。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>4</ID>
+      <DefaultText>[EN] "Are you trapped?"
+[ZH] “你被困住了？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>5</ID>
+      <DefaultText>[EN] "I'll take that as a compliment."
+[ZH] “我就当这是称赞了。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>6</ID>
+      <DefaultText>[EN] "They've got some kind of settlement out here." He points to the west. 
+
+"I ran in the opposite direction. Stumbled onto this mess."
+[ZH] “他们在这附近建了某种聚落。”他指向西边。
+
+“我朝反方向跑，结果却栽进这堆麻烦。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>7</ID>
+      <DefaultText>[EN] "I take it you met Llengrath's people."
+[ZH] “我估计你刚刚见到了郎歌世的人。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>8</ID>
+      <DefaultText>[EN] "Are you Benno?"
+[ZH] “你就是本诺吧？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>9</ID>
+      <DefaultText>[EN] [Leave] "Farewell."
+[ZH] [离开]“再会吧。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>10</ID>
+      <DefaultText>[EN] "You're back! Get me out of here!"
+[ZH] “你回来啦！带我离开这！”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>11</ID>
+      <DefaultText>[EN] "Llengrath? Is that one of those hut-dwellers?"
+[ZH] “郎歌世？是那帮棚居佬中的一个么？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>12</ID>
+      <DefaultText>[EN] "Yeah, it's a... wall, or something. Not sure what's going on, but it's got to be some kind of spell, right? I don't know the slightest thing about magic."
+
+He presses his palms against what seems to be thin air to demonstrate.
+[ZH] “是呀，是……一堵墙。其实我也不太清楚怎么回事，有点像法术一样，对吧？我对魔法一点也不了解啊。”
+
+作为演示，他手掌按压在了看似稀薄的空气上。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>13</ID>
+      <DefaultText>[EN] "What? Yeah, that's me. How did- Wait, did Herla send you? Ha! I knew she couldn't be entirely useless!" 
+[ZH] “什么？对，就是我。怎么——等等，是赫拉派你来的吗？哈！我就知道她不会完全没用！”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>14</ID>
+      <DefaultText>[EN] "Look, help me out. I've been stuck here for ages. This thing's some kind of wall. It's got to be some kind of spell, right? I don't know the first thing about magic."
+
+He presses his palms against what seems to be thin air to demonstrate.
+[ZH] “听着，帮我一把吧。我被困在这好久了。这东西像堵墙，肯定是某种魔法吧？我对魔法一窍不通。”
+
+他双手按向看起来像是空气的地方，展示给你看。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>15</ID>
+      <DefaultText>[EN] "Look, never mind. I need help. You've got to get me out of here. I don't want to end up in some cultist's stew, or whatever they're planning."
+[ZH] “咳，无所谓。我需要帮助。你得带我离开这儿。我不想被某些异教徒吃了，或者不论他们在计划着的什么。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>16</ID>
+      <DefaultText>[EN] "You ran towards the corpse?"
+[ZH] “你是朝那尸体跑来？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>17</ID>
+      <DefaultText>[EN] "Why were you over here?"
+[ZH] “你为什么在这儿？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>18</ID>
+      <DefaultText>[EN] "I, uh... Look, we've had a real bad time getting our goods to Stalwart. I thought I could find something to make up for our losses."
+[ZH] “我，呃……听着，我们运货去坚忍村的路上真的很倒楣。我想着能不能找到点什么，补偿我们的损失。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>19</ID>
+      <DefaultText>[EN] "I'm trying. I'll see what I can find."
+[ZH] “我正在试。我会看看我能发现什么。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>20</ID>
+      <DefaultText>[EN] "I think I prefer you in there."
+[ZH] “我觉得我更希望你就呆在那儿算了。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>21</ID>
+      <DefaultText>[EN] "Not my problem."
+[ZH] “不关我的事。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>22</ID>
+      <DefaultText>[EN] "You did it! I'm free!" 
+[ZH] “你做到了！我自由了！”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>23</ID>
+      <DefaultText>[EN] "It's strange, I've never felt better. I'm not sure what I was worried about."
+[ZH] “真奇怪，我从没感觉这么好。我不知道自己刚刚在担心什么。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>24</ID>
+      <DefaultText>[EN] "You...you killed her!"
+[ZH] “你……你杀了她！”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>26</ID>
+      <DefaultText>[EN] "I'll have a look around."
+[ZH] “我会四处看看的。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>27</ID>
+      <DefaultText>[EN] "Do you feel any strange effects?"
+[ZH] “你有没有感觉到什么奇怪的影响？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>28</ID>
+      <DefaultText>[EN] "No... Well, there's this... whispering, I guess. I thought it was just more of those wizard types."
+
+He shifts uncomfortably.
+[ZH] “没有……嗯，有种……低语声吧，我想。我以为只是那些法师之类的家伙在搞乱。”
+
+他不安地挪动了一下身子。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>30</ID>
+      <DefaultText>[EN] "You can rot here, for all I care."
+[ZH] “你就死在这儿吧，关我屁事。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>31</ID>
+      <DefaultText>[EN] "Not like this poor fool would miss it." 
+[ZH] “反正这可怜家伙也不会在意了。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>32</ID>
+      <DefaultText>[EN] "What are you even doing out here?"
+[ZH] “那你来这干嘛？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>33</ID>
+      <DefaultText>[EN] "Does it matter?" He sighs. "I'm a trader, right? We were delivering goods out to Stalwart. On top of a real nightmare of a trip, our cart got stuck in the mud."
+[ZH] “这重要吗？”他叹了口气。“我是个商人，看得出吧？我们当时正在把货物送往坚忍村。这次旅行简直是一场噩梦，而在它的最高点，我们的马车陷到了泥里。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>34</ID>
+      <DefaultText>[EN] "I told Herla to be careful hauling that thing! She's probably still standing there. Didn't even bother coming to check on me."
+[ZH] “我告诉过赫拉小心点的！她也许还在那站着呢。甚至都不肯劳烦过来检查下我怎么了。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>35</ID>
+      <DefaultText>[EN] "You left her alone in this bog?"
+[ZH] “你把她一个人丢在了泥沼里？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>36</ID>
+      <DefaultText>[EN] "What? She can take care of herself. I'm out here alone too, you know!"
+[ZH] “什么？她可以照顾好自己的。你瞧，我不也一个人在这嘛！”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>37</ID>
+      <DefaultText>[EN] "Come on, you can't leave me here! I'm begging you!"
+[ZH] “拜托了，你不能把我扔在这！求求你了！”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>38</ID>
+      <DefaultText>[EN] "Great! Thank you for this. You won't regret it!"
+[ZH] “太好了！谢谢。我不会让你后悔的！”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>39</ID>
+      <DefaultText>[EN] "Come on, you can't leave me here! I'm begging you!"
+[ZH] “拜托了，你不能把我扔在这！求求你了！”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>40</ID>
+      <DefaultText>[EN] "You're very demanding."
+[ZH] “你真是强人所难。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>41</ID>
+      <DefaultText>[EN] "You want me to beg? I'll beg! PLEASE let me out..."
+[ZH] “你想让我求你吗？我求你！请放出我去吧……”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>42</ID>
+      <DefaultText>[EN] "Be sensible! You want money? I'm sure Herla can pay you. Get me out of here and I'll see to it!"
+[ZH] “讲道理！你是不是要钱？我肯定赫拉会给你钱的。带我出去，然后我会让她拿！”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>43</ID>
+      <DefaultText>[EN] "Herla! Where are you?!" 
+[ZH] “赫拉！你在哪？！”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>44</ID>
+      <DefaultText>[EN] "I'm going to go see if Herla's all right. I'll meet you by the wagon."
+[ZH] “我去看看赫拉是否平安。我会在货车旁等你。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>45</ID>
+      <DefaultText>[EN] At the edge of the ritual circle, scratched into the mud, you notice five familiar characters- just like the ones in the note you found. Without knowing what to look for, they'd be no more than furrows in the dirt.
+[ZH] 在仪式圈的边缘，你注意到泥地上刻着五个熟悉的符号——正是你在笔记中见过的那几个。如果不知道该找什么，这些符号看起来不过是泥土中的几道沟痕。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>46</ID>
+      <DefaultText>[EN] [Stomp out the symbols.]
+[ZH] [用脚踩出符号]</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>47</ID>
+      <DefaultText>[EN] [Leave it for now.]
+[ZH] [暂且不动它]</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>48</ID>
+      <DefaultText>[EN] [Examine the symbols more closely.]
+[ZH] [更仔细地检查这些符号]</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>49</ID>
+      <DefaultText>[EN] You crouch down, but you can't see anything inherently interesting about the scratches.
+[ZH] 你蹲下来，但这些刻痕本身并没有什么特别引人注目的地方。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>50</ID>
+      <DefaultText>[EN] "What? Did you find something?" 
+
+Past the barrier, Benno watches you with rapt interest. 
+[ZH] “什么？你发现什么了？”
+
+在屏障另一边，本诺满怀兴趣地注视着你。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>51</ID>
+      <DefaultText>[EN] A flicker of movement catches your attention, and you look up to see that you've gained an audience.
+[ZH] 一丝动静吸引了你的注意，你抬起头，发现有人在偷看你。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>52</ID>
+      <DefaultText>[EN] "Wait." As you move to destroy the symbols, a quiet, calm voice breaks the silence.
+[ZH] “等下。”当你正打算毁掉符号时，一个安静且冷静的声音打破了沉默。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>53</ID>
+      <DefaultText>[EN] "Thanks again! If I ever step foot in this place again, it'll be too soon."
+[ZH] “再一次谢谢你！我再也不想到这鬼地方来了。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>54</ID>
+      <DefaultText>[EN] "Thank you for releasing me. I have a lot to think about."
+[ZH] “谢谢你解救了我。我有很多事情要思考。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>58</ID>
+      <DefaultText>[EN] Script Node 58
+[ZH] </DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>59</ID>
+      <DefaultText>[EN] Script Node 59
+[ZH] </DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>60</ID>
+      <DefaultText>[EN] "What are you talking about?"
+[ZH] “你在说什么啊？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>61</ID>
+      <DefaultText>[EN] "A-ah, shit. Look, I didn't mean to trespass or any of that, I just-"
+
+He trails off, squinting past the lights.
+[ZH] “啊啊，靠。咳，其实我不想闯入，我只是——”
+
+他一溜烟地穿过光线跑了。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>62</ID>
+      <DefaultText>[EN] "Wait, you're no cultist. You're too clean."
+[ZH] “等下，你不是异教徒。你太干净了。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>63</ID>
+      <DefaultText>[EN] "I might be able to dispel this."
+[ZH] “我也许能够驱散这个法术。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>64</ID>
+      <DefaultText>[EN] "Really? Great! Worth a shot, right?" 
+[ZH] “真的？太好了！值得一试，对吧？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>65</ID>
+      <DefaultText>[EN] "Let me ask you something, first."
+[ZH] “我先问你件事。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>66</ID>
+      <DefaultText>[EN] "What? What do you want to know? I'm stuck! Captive audience for your questions, I guess."
+[ZH] “什么？你想知道什么？我被困住了！我猜我也只好充当你的问题的听众了。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>67</ID>
+      <DefaultText>[EN] "That's all the questions I had."
+[ZH] “我的问题就这么多。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>68</ID>
+      <DefaultText>[EN] "Good. Great. Now can you help me out?"
+[ZH] “好。太好了。你现在能帮我了吗？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>69</ID>
+      <DefaultText>[EN] [Examine the barrier.]
+[ZH] [检查屏障。]</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>70</ID>
+      <DefaultText>[EN] "Well, maybe not."
+[ZH] “也许不行。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>71</ID>
+      <DefaultText>[EN] "Right, uh... Maybe the locals know a thing or two? There's got to be some way out of here!"
+[ZH] “好吧，额……也许本地人能知道点啥？肯定有办法出去！”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>72</ID>
+      <DefaultText>[EN] At the edge of the ritual circle, scratched into the mud, you notice a series of arcane characters. Without knowing what to look for, they'd be no more than furrows in the dirt.
+[ZH] 在仪式圈的边缘，你注意到泥地上刻着一系列法术符号。如果不知道该找什么，这些符号看起来不过是泥土中的几道沟痕。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>73</ID>
+      <DefaultText>[EN] You spend a few moments looking around the vicinity, but can't sense any weak points in the barrier, nor spy any relevant details.
+
+Watching you anxiously, Benno finally sighs in disappointment.
+[ZH] 你在附近四处查看了许久，但还是找不出屏障的任何弱点。
+
+焦急地看着你，本诺最终失望地叹息。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>74</ID>
+      <DefaultText>[EN] [Leave it for now.]
+[ZH] [暂且不动它]</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>75</ID>
+      <DefaultText>[EN] In this dim light, the spirit is nearly invisible, a shimmer of essence that you can barely pick out against the bog. You begin to see more shapes, coalescing in the fog.
+
+The first raises its hands.
+[ZH] 在这昏暗的光线中，灵体几乎是隐形的，只是一团微弱的精粹，在泥沼的背景下勉强可辨。你开始看到更多形体，在雾气中逐渐凝聚。
+
+灵体举起双手。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>76</ID>
+      <DefaultText>[EN] "Wait. Please."
+[ZH] “等下。拜托。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>77</ID>
+      <DefaultText>[EN] "Who are you?"
+[ZH] “你是谁？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>78</ID>
+      <DefaultText>[EN] "Stay back."
+[ZH] “站那儿别动。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>79</ID>
+      <DefaultText>[EN] "Did you trap this man here?"
+[ZH] “是你把这个人困在这里的吗？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>80</ID>
+      <DefaultText>[EN] "What? Who is it? Save me!"
+
+Benno turns, looking around wildly. 
+[ZH] “什么？谁在那？！救救我！”
+
+本诺转过身，惊慌失措地四处张望。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>81</ID>
+      <DefaultText>[EN] "What? Thought we went over that. You feeling all right?"
+[ZH] “什么？还以为我们已经结束了这个问题了。你有啥不对劲吗？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>82</ID>
+      <DefaultText>[EN] "Badrwn called us here, but his spirit slips our grasp. We would continue our work, if you will let us. It is all the purpose that remains to us."
+[ZH] “巴德温召唤我们来此，但他的灵魂从我们手中溜走。我们希望继续我们的工作，如果你允许的话。这是我们仅存的目标。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>83</ID>
+      <DefaultText>[EN] "The betterment of the self. The craft of virtue."
+[ZH] “自我提升。塑造美德。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>84</ID>
+      <DefaultText>[EN] "This man, Benno. He is pocked-through with jealousy, with petty lusts. He thieves from his partner. He abandoned his child."
+[ZH] “这个男人，本诺。他是一个满身嫉妒和琐碎欲望的小人。他从同伴那里偷窃。他抛弃了自己的孩子。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>85</ID>
+      <DefaultText>[EN] "And while your soul, Watcher, is a bright and fierce thing, his is fragmented, weak. Let us mend it. Shape it."
+[ZH] “而你的灵魂，灵视者，是一团明亮而炽烈的存在，他的却是破碎而脆弱的。让我们修补它。塑形它。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>86</ID>
+      <DefaultText>[EN] "But his essence holds the same brilliant potential of any man."
+[ZH] “但他的精粹与任何人一样，拥有璀璨的潜能。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>87</ID>
+      <DefaultText>[EN] "How would you do that?"
+[ZH] “你们要怎么做？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>88</ID>
+      <DefaultText>[EN] "That's not really my decision."
+[ZH] “这真的不是我能决定的。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>89</ID>
+      <DefaultText>[EN] "You can't just alter a man's nature at your whim. No matter what his flaws."
+[ZH] “你不能随意改变一个人的本性。不管他有什么缺点。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>90</ID>
+      <DefaultText>[EN] "Can you shape anyone's soul?"
+[ZH] “你能塑造任何人的灵魂吗？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>91</ID>
+      <DefaultText>[EN] "What do you want from me, then?"
+[ZH] “那你们想我怎样做？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>92</ID>
+      <DefaultText>[EN] [Stomp out the symbols.]
+[ZH] [踩坏这些符号]</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>93</ID>
+      <DefaultText>[EN] You see the spell barrier ripple, and Benno looks up in excited anticipation.
+[ZH] 你看见魔法屏障发出涟漪，而本诺激动和期待地抬起头来。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>94</ID>
+      <DefaultText>[EN] But you sense too, a sudden energy in the air, an upswell in the soul essence bound to this place. The gathered spirits howl in thwarted frustration, and this time Benno flinches at the sound.
+[ZH] 但是你又感觉到，空中突现能量。有个肿起的灵魂精粹被束缚在了这个地方。因失败而受挫的灵体，聚集起来发出哀号。而这一次，本诺在这诡异的声音面前退缩了。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>95</ID>
+      <DefaultText>[EN] "Those set before us freely. Those weakened by many turns upon the wheel. Yours has been strengthened by your journey, like tempered steel."
+[ZH] “那些曾经让我们自由的人。那些因无限的神轮而虚弱的人。你却由于你的旅程而变得如钢铁般强大。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>96</ID>
+      <DefaultText>[EN] "As one might carve the rot from an apple. It is painless. Freeing. He would feel himself unburdened."
+[ZH] “就像从苹果中剜去腐烂的部分。不会痛。只是解放。他会感到自己卸下了重担。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>97</ID>
+      <DefaultText>[EN] "There is no one else. Badrwn had only his teachings, his hopes to guide him. You can see us. Hear us."
+[ZH] “没有其他人了。巴德温只有他的教诲和希望指引他。你能看见我们。听见我们。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>98</ID>
+      <DefaultText>[EN] "Are the drunkard and his vice inseparable? Do we do harm in teaching a cruel man the pain his actions cause? Or easing the bitterness of loss?"
+[ZH] “酒鬼与他的陋习难道密不可分吗？教会一个残酷的人明白自己行为带来的痛苦，这算是错吗？若能减轻失去的苦涩，这又算是错吗？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>99</ID>
+      <DefaultText>[EN] "You cannot be the same as you were at the beginning of your journey here. But are you not yourself?"
+[ZH] “你已不再是踏上这段旅程时的那个自己，但你不依然还是你吗？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>100</ID>
+      <DefaultText>[EN] "Give us the time to work upon him. Then we shall release him. And you may do with him as you please."
+[ZH] “给我们时间来改造他。然后我们会释放他。你可以随意处置他。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>101</ID>
+      <DefaultText>[EN] "Do it, then."
+[ZH] “那就做吧。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>102</ID>
+      <DefaultText>[EN] You see the spell barrier ripple, and Benno looks up in excited anticipation.
+[ZH] 你看到魔法屏障泛起波纹，本诺抬起头，满怀期待地望着。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>103</ID>
+      <DefaultText>[EN] "I couldn't care less what you do to him." 
+[ZH] “你们对他做什么，我一丁点也不关心。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>104</ID>
+      <DefaultText>[EN] "Get away from him."
+[ZH] “别碰他。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>105</ID>
+      <DefaultText>[EN] But you sense, too, a sudden cold weight in the air. The gathered spirits shine all the brighter, as if strengthened by your permission. They move towards Benno, and you lose sight of him beneath the whirling lights.
+[ZH] 但你也感受到空气中突然涌现一股冰冷的沉重感。聚集的灵魂光芒更加耀眼，仿佛因你的许可而获得了力量。它们朝本诺移动，你在旋转的光芒中失去了他的身影。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>106</ID>
+      <DefaultText>[EN] "Badrwn called us here, but it is by our choice that we remain. We would continue our work, if you will let us. It is all the purpose that remains to us."
+[ZH] “巴德温召唤我们来此，但是我们是自己决定要留下来的。我们希望继续我们的工作，如果你允许的话。这是我们仅存的目标。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>107</ID>
+      <DefaultText>[EN] Script Node 107
+[ZH] </DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+  </Entries>
+</StringTableFile>

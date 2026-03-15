@@ -1,0 +1,116 @@
+<?xml version="1.0" encoding="utf-8"?>
+<StringTableFile xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <Name>conversations\08_wilderness\08_si_enter_cave</Name>
+  <EntryCount>15</EntryCount>
+  <Entries>
+    <Entry>
+      <ID>1</ID>
+      <DefaultText>[EN] A lively breeze ruffles your clothes as you approach the edge of the bluff. A cave mouth yawns from the cliff face. It's only a dozen feet below your position, but the weathered rock is too smooth to scale.
+
+A rock perches near the precipice. It feels like a sturdy anchor.
+[ZH] ​提神的微风在你靠近悬崖边缘时吹动着你的衣角。悬崖面的洞口裂开了。洞口就在你所处位置下方的几尺处，但风化的岩石太滑了，无法攀爬。
+
+岩石坐落于悬崖边缘。感觉就像是坚固的锚。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>4</ID>
+      <DefaultText>[EN] [Leave.]
+[ZH] ​[离开]</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>5</ID>
+      <DefaultText>[EN] Your rope, tied to the rock, hangs over the edge of the bluff.
+[ZH] ​你绑在岩石上的绳子悬挂在悬崖边缘。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>6</ID>
+      <DefaultText>[EN] [Tie your rope to the rock, securing it with your grappling hook, and climb down.]
+[ZH] ​[将绳子绑在岩石上，用抓钩固定住后向下攀爬]</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>7</ID>
+      <DefaultText>[EN] You fasten your rope to the rock and descend. Suddenly, a strong gust of wind whips along from the bay. You struggle to hold onto the rope as the breeze tosses you around.
+[ZH] ​你抓紧绳子向下攀爬。突然，一阵强风从海湾处刮来。当风吹得你左右摇摆时你捏紧了绳子。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>8</ID>
+      <DefaultText>[EN] The wind whistles through the crags, but you hold tight to the rope.
+[ZH] ​风穿过峭壁啸啸吹来，但你抓紧了绳子。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>9</ID>
+      <DefaultText>[EN] The wind picks up and knocks [SkillCheck 0] into the wall. [SkillCheck 0] loses hold of the rope and begins to plummet.
+[ZH] ​风力变大并将[SkillCheck 1]吹向壁面。[SkillCheck 1]松开绳子并开始向下坠落。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>10</ID>
+      <DefaultText>[EN] As the wind continues, [SkillCheck 0] and [SkillCheck 1] tire from holding the rope, grunting and straining with effort.
+[ZH] ​当风继续吹时，[SkillCheck 0]和[SkillCheck 1]渐渐抓不住绳子了，呻吟着并努力试图抓紧。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>11</ID>
+      <DefaultText>[EN] Moments later, the gale subsides and you make your way to the mouth of the cave.
+[ZH] ​几分钟后，风平息下来，你可以朝洞口爬去。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>12</ID>
+      <DefaultText>[EN] A sudden surge knocks [SkillCheck 0] into the side of the cliff. [SkillCheck 0] cries out but holds tight to the swaying rope.
+[ZH] ​一阵突然的大风将[SkillCheck 0]吹向悬崖侧面。[SkillCheck 0]大声喊叫，但紧紧抓住摇晃的绳子。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>13</ID>
+      <DefaultText>[EN] As the wind continues, [SkillCheck 0], [SkillCheck 1], and [SkillCheck 2] tire from holding the rope, grunting and straining with effort.
+[ZH] ​当风继续吹时，[SkillCheck 0]、[SkillCheck 1]和[SkillCheck 2]渐渐抓不住绳子了，呻吟着并努力试图抓紧。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>14</ID>
+      <DefaultText>[EN] As the wind continues, [SkillCheck 0], [SkillCheck 1], [SkillCheck 2], and [SkillCheck 3] tire from holding the rope, grunting and straining with effort.
+[ZH] ​当风继续吹时，[SkillCheck 0]、[SkillCheck 1]、[SkillCheck 2]和[SkillCheck 3]渐渐抓不住绳子了，呻吟着并努力试图抓紧。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>15</ID>
+      <DefaultText>[EN] As the wind continues, all but [SkillCheck 0] tire from holding the rope, grunting and straining with effort.
+[ZH] ​当风继续吹时，所有人除了[SkillCheck 0]渐渐抓不住绳子了，呻吟着并努力试图抓紧。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>16</ID>
+      <DefaultText>[EN] As the wind continues, everyone tires from holding the rope, grunting and straining with effort.
+[ZH] ​当风继续吹时，所有人渐渐都抓不住绳子了，呻吟着并努力试图抓紧。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>17</ID>
+      <DefaultText>[EN] Without hesitation, [SkillCheck 1] reaches out and grabs [SkillCheck 0]. The weight wrenches [SkillCheck 1]'s shoulder but saves [SkillCheck 0] from certain death.
+[ZH] ​[SkillCheck 0]毫不犹豫伸出手抓住[SkillCheck 1]。重量扭转了[SkillCheck 0]的肩膀，但无疑救下了[SkillCheck 1]的性命。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+  </Entries>
+</StringTableFile>

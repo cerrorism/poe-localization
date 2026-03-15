@@ -1,0 +1,118 @@
+<?xml version="1.0" encoding="utf-8"?>
+<StringTableFile xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <Name>conversations\05_defiance_bay_heritage_hill\05_cv_tayr_nowneth_machine_01</Name>
+  <EntryCount>13</EntryCount>
+  <Entries>
+    <Entry>
+      <ID>4</ID>
+      <DefaultText>[EN] A jagged adra pillar rises in front of you, encased in stonework and run through with copper veins. Unintelligible runes cover the panel.
+[ZH] ​一根锯齿状的魂珀柱耸立在你眼前，外围被石工包裹，并贯穿着铜质脉络。操作面板上刻满了无法辨识的符文。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>6</ID>
+      <DefaultText>[EN] [Inspect the machine.]
+[ZH] [检查机器]</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>10</ID>
+      <DefaultText>[EN] [Leave.]
+[ZH] [离开]</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>11</ID>
+      <DefaultText>[EN] [Choose "End."]
+[ZH] [选择“终止”]</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>12</ID>
+      <DefaultText>[EN] [Maximize the machine's throttle in hopes of overloading the device.]
+[ZH] [功率开至最大，使机器重载]</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>14</ID>
+      <DefaultText>[EN] As the command words leave your lips, the dial sinks into the adra under your hand. Something like a thunderclap sounds overhead.
+
+The glow fades from the machine as it falls dormant.
+[ZH] ​当指令密语自你口中说出，转盘便沉入你手下的魂珀中。头顶传来如雷般的轰鸣。
+
+机器的光芒渐渐黯淡，终于沉寂下来。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>15</ID>
+      <DefaultText>[EN] Muttering a command, you give the dial a violent twist. The moving spires spin faster and faster, wobbling from their axes. The light filling the machine quickly becomes too bright to behold.
+
+You look away and cover your ears, but the thunderous crash that follows shakes the floor beneath you. When you look back, the machine is in ruins, never to be used again.
+[ZH] ​你低声念出指令，猛地将转盘扭向极限。那些活动的尖塔旋转得越来越快，轴心开始摇晃。机器内的光芒迅速变得耀眼难视。
+
+你转头掩耳，但紧接而来的雷鸣巨响仍震撼了整个地面。当你回头望去，机器已经完全毁坏，再也无法使用。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>21</ID>
+      <DefaultText>[EN] A sunburst of copper filaments surrounds a dial that looks to be about twice the size of a hen's egg. The filaments cross and diverge, ending in bead-tipped nodes. Each wire has a point of origin somewhere along the edge of the dial.
+
+Runes are inscribed around the dial.
+[ZH] ​一道铜质丝线构成的日轮状图案环绕着中央的转盘，，那转盘大约有鸡蛋两倍大。铜丝交织并分岔，末端是颗粒状的节点。每条丝线都从转盘边缘某处延伸而出。
+
+转盘周围刻有符文。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>27</ID>
+      <DefaultText>[EN] [Redirect the flow of essence to yourself according to Aldhelm's instructions.]
+[ZH] ​[依照亚亥姆提供的操作指令，引导精粹流向自己]</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>28</ID>
+      <DefaultText>[EN] A jagged adra pillar rises in front of you, encased in stonework and run through with copper veins. The panel is covered with runes, which you can now understand.
+
+You recognize words for "End," and for "Hold." The dial is currently fixed on "Hold." You also recognize by an inscription that the manner in which you turn the dial is a means of throttling the device.
+[ZH] ​一根锯齿状的魂珀柱耸立在你眼前，外围被石工包裹，并贯穿着铜质脉络。操作面板上刻满了你现在能理解的符文。
+
+你辨认出代表“终止”和“保持”的字。转盘目前固定在“保持”的位置。你也识别出一段刻文，说明转动转盘的方式会影响设备的“节流”——即控制输出的强度。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>29</ID>
+      <DefaultText>[EN] [Turn the dial.]
+[ZH] [转动转盘]</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>30</ID>
+      <DefaultText>[EN] Nothing happens.
+[ZH] ​没有任何反应。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>31</ID>
+      <DefaultText>[EN] You look at the copper wires and recall what Aldhelm showed you. You twist the dial to the furthest set of nodes and command the machine to release the essence.
+
+Your bones hum and your teeth rattle as a strange power fills you. Your blood feels like it's boiling, and you press your hands to your head to contain the building pressure. Just as you're about to scream, the pain ceases, and you feel only power.
+[ZH] ​你望着铜丝，回想起亚亥姆曾示范的方式。你将转盘扭向最远程的节点，命令机器释放精粹。
+
+你全身骨骼嗡嗡作响，牙齿颤动，一股奇异的力量灌入你的体内。你的血液仿佛在沸腾，你双手摀住头颅，试图压制不断膨胀的压力。正当你快要尖叫时，剧痛骤然消散，只剩下一种……力量的感觉。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+  </Entries>
+</StringTableFile>

@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="utf-8"?>
+<StringTableFile xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+	<Name>conversations\px2_companions\poi\px2_poi_bs_rising_drown</Name>
+	<NextEntryID>1</NextEntryID>
+	<EntryCount>9</EntryCount>
+	<Entries>
+
+		
+		<Entry>
+			<ID>2</ID>
+			<DefaultText>​“命令就是命令，我觉得。”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>3</ID>
+			<DefaultText>​“路是他们自己选的。而你结束了他们的痛苦。但是很难想我们是对的。”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>4</ID>
+			<DefaultText>​“如果你不淹死他们，灵视者，那么他们哭鼻子的女神会哭出一湖的泪水。”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>5</ID>
+			<DefaultText>​“残忍的慈悲。”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		
+		<Entry>
+			<ID>7</ID>
+			<DefaultText>​“昂德拉的牙齿啊，所有这些人……”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>8</ID>
+			<DefaultText>​“这些人真是死的悲惨。而且想到昂德拉的无数代信众已经毫无疑问的这么做了很久了。”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		
+		<Entry>
+			<ID>10</ID>
+			<DefaultText>​“我不觉得你也有信仰。”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>11</ID>
+			<DefaultText>​“从折磨中他们什么也没得到。他们能重新开始才是更好的。”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>12</ID>
+			<DefaultText>​“愿昂德拉的潮水能将他们带到和平的地方。”</DefaultText>
+			<FemaleText/>
+		</Entry>
+	</Entries>
+</StringTableFile>

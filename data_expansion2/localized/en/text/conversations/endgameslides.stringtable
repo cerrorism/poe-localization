@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<StringTableFile xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <Name>conversations\endgameslides</Name>
+  <NextEntryID>1</NextEntryID>
+  <EntryCount>2</EntryCount>
+  <Entries>
+    <Entry>
+      <ID>135</ID>
+      <DefaultText>As the fragment of Ionni Brathr crumbled around you, it pulled you into the frigid depths of Cayron's Scar. 
+
+You died secure in the knowledge that the threat of the Eyeless died with you.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>136</ID>
+      <DefaultText>Unfortunately, you would have little time to contemplate the matter. Soon after your victory at Sun in Shadow, rumors of a monstrous army swept the Dyrwood.
+
+What first sounded like superstition and drunkards' tales turned out to be much more. Enormous creatures of flesh and iron found you and brought the walls of your keep down upon you.</DefaultText>
+      <FemaleText />
+    </Entry>
+  </Entries>
+</StringTableFile>

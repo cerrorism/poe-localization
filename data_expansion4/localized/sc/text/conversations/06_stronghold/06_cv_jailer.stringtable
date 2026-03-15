@@ -1,0 +1,262 @@
+<?xml version="1.0" encoding="utf-8"?>
+<StringTableFile xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+	<Name>conversations\06_stronghold\06_cv_jailer</Name>
+	<NextEntryID>1</NextEntryID>
+	<EntryCount>46</EntryCount>
+	<Entries>
+
+		<Entry>
+			<ID>1</ID>
+			<DefaultText>​“您好，大人。我的职责是看守这些牢房。如果您在旅途中抓住囚犯，我会确保他们按您的要求处置。”</DefaultText>
+			<FemaleText>“您好，大人。我的职责是看守这些牢房。如果您在旅途中抓住囚犯，我会确保他们按您的要求处置。”</FemaleText>
+		</Entry>
+		<Entry>
+			<ID>2</ID>
+			<DefaultText>​“这里暂时没人，但……我相信您很快会带人来！”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>3</ID>
+			<DefaultText>​“您有什么指示吗？想怎么处置这些囚犯？”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>4</ID>
+			<DefaultText>​“让他们知道谁才是大人。我要定期鞭打他们。”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>5</ID>
+			<DefaultText>​“我想释放一名囚犯。”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>6</ID>
+			<DefaultText>​[离开]“我暂时没任何需要。”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>7</ID>
+			<DefaultText>​“哦？今天谁是这个幸运儿？”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>8</ID>
+			<DefaultText>​“释放爱欧恩。”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>9</ID>
+			<DefaultText>​“释放奈尼德。”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		
+		<Entry>
+			<ID>11</ID>
+			<DefaultText>​“释放艾弗莉。”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>12</ID>
+			<DefaultText>​“我想释放格兰菲尔。”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>13</ID>
+			<DefaultText>​“我想释放科丝卓克。”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>14</ID>
+			<DefaultText>​“我想释放娜尔德。”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>15</ID>
+			<DefaultText>​“释放艾斯玛。”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>16</ID>
+			<DefaultText>​“大人，你捕获的那头……生物，科丝卓克……她一直在惹事。您想怎么处理？”</DefaultText>
+			<FemaleText>“大人，你捕获的那头……生物，科丝卓克……她一直在惹事。您想怎么处理？”</FemaleText>
+		</Entry>
+		
+		<Entry>
+			<ID>18</ID>
+			<DefaultText>​“让他知道惹怒努亚堡领主的下场。”</DefaultText>
+			<FemaleText>“让他知道惹怒努亚堡领主的下场。”</FemaleText>
+		</Entry>
+		
+		
+		
+		<Entry>
+			<ID>22</ID>
+			<DefaultText>​“让她知道惹怒努亚堡领主的下场。”</DefaultText>
+			<FemaleText>“让她知道惹怒努亚堡领主的下场。”</FemaleText>
+		</Entry>
+		
+		<Entry>
+			<ID>24</ID>
+			<DefaultText>​“让她知道惹怒努亚堡领主的下场。”</DefaultText>
+			<FemaleText>“让她知道惹怒努亚堡领主的下场。”</FemaleText>
+		</Entry>
+		<Entry>
+			<ID>25</ID>
+			<DefaultText>​“那好吧，大人……您想怎么个惩罚法？”</DefaultText>
+			<FemaleText>“那好吧，大人……您想怎么个惩罚法？”</FemaleText>
+		</Entry>
+		<Entry>
+			<ID>26</ID>
+			<DefaultText>​“您好，大人！来参观地牢吗？”</DefaultText>
+			<FemaleText>“您好，大人！来参观地牢吗？”</FemaleText>
+		</Entry>
+		<Entry>
+			<ID>27</ID>
+			<DefaultText>​“大人，有急事！”</DefaultText>
+			<FemaleText>“大人，有急事！”</FemaleText>
+		</Entry>
+		<Entry>
+			<ID>28</ID>
+			<DefaultText>​“大人，奈尼德最近老惹事。您要我怎么处理？”</DefaultText>
+			<FemaleText>“大人，奈尼德最近老惹事。您要我怎么处理？”</FemaleText>
+		</Entry>
+		<Entry>
+			<ID>29</ID>
+			<DefaultText>​“大人，娜尔德老惹事。您想我怎么处理？”</DefaultText>
+			<FemaleText>“大人，娜尔德老惹事。您想我怎么处理？”</FemaleText>
+		</Entry>
+		<Entry>
+			<ID>30</ID>
+			<DefaultText>​“您自己看着办。不关我的事。”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		
+		
+		<Entry>
+			<ID>33</ID>
+			<DefaultText>​“三鞭。”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		
+		
+		<Entry>
+			<ID>36</ID>
+			<DefaultText>​“打断他们一人一根手指。”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>37</ID>
+			<DefaultText>​“砍掉几根手指。”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>38</ID>
+			<DefaultText>​“如您所愿，大人！”</DefaultText>
+			<FemaleText>“如您所愿，大人！”</FemaleText>
+		</Entry>
+		<Entry>
+			<ID>39</ID>
+			<DefaultText>​“就照您说的，大人！失陪了，大人。”</DefaultText>
+			<FemaleText>“就照您说的，大人！失陪了，大人。”</FemaleText>
+		</Entry>
+		<Entry>
+			<ID>40</ID>
+			<DefaultText>​“我改主意了。时刻留意就行。”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>41</ID>
+			<DefaultText>​“没问题，大人。”</DefaultText>
+			<FemaleText>“没问题，大人。”</FemaleText>
+		</Entry>
+		<Entry>
+			<ID>42</ID>
+			<DefaultText>​“遵命。”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>43</ID>
+			<DefaultText>​“就这么办。”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>44</ID>
+			<DefaultText>​“好吧，如果您确定……我一直不怎么喜欢切除‘零件’……”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>45</ID>
+			<DefaultText>​“马上，大人。”</DefaultText>
+			<FemaleText>“马上，大人。”</FemaleText>
+		</Entry>
+		<Entry>
+			<ID>46</ID>
+			<DefaultText>​“马上，大人。”</DefaultText>
+			<FemaleText>“马上，大人。”</FemaleText>
+		</Entry>
+		
+		<Entry>
+			<ID>48</ID>
+			<DefaultText>​“如果……如果您确定，大人。”</DefaultText>
+			<FemaleText>“如果……如果您确定，大人。”</FemaleText>
+		</Entry>
+		<Entry>
+			<ID>49</ID>
+			<DefaultText>​“马上，大人。”</DefaultText>
+			<FemaleText>“马上，大人。”</FemaleText>
+		</Entry>
+		<Entry>
+			<ID>50</ID>
+			<DefaultText>​“马上，大人。”</DefaultText>
+			<FemaleText>“马上，大人。”</FemaleText>
+		</Entry>
+		<Entry>
+			<ID>51</ID>
+			<DefaultText>​“马上，大人。”</DefaultText>
+			<FemaleText>“马上，大人。”</FemaleText>
+		</Entry>
+		<Entry>
+			<ID>52</ID>
+			<DefaultText>​“马上，大人。”</DefaultText>
+			<FemaleText>“马上，大人。”</FemaleText>
+		</Entry>
+		
+		<Entry>
+			<ID>54</ID>
+			<DefaultText>​“算了。”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>55</ID>
+			<DefaultText>​狱卒露出了邪恶的笑容。“我喜欢有人陪。
+
+“还有其它事吗？”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>56</ID>
+			<DefaultText>​“释放艾利芙。”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>57</ID>
+			<DefaultText>​“马上，主人。”</DefaultText>
+			<FemaleText>“马上，主人。”</FemaleText>
+		</Entry>
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		<Entry>
+			<ID>67</ID>
+			<DefaultText>​“如你所愿，大人！”</DefaultText>
+			<FemaleText>“如你所愿，大人！”</FemaleText>
+		</Entry>
+	</Entries>
+</StringTableFile>

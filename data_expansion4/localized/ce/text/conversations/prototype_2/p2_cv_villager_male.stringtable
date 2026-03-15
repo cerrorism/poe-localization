@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<StringTableFile xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <Name>conversations\prototype_2\p2_cv_villager_male</Name>
+  <EntryCount>4</EntryCount>
+  <Entries>
+    <Entry>
+      <ID>1</ID>
+      <DefaultText>[EN] "Try the inn if you need a roof over your head while you stay around here."
+[ZH] ​“你呆在这里这段期间想找个地方住的话，去旅店问问。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>2</ID>
+      <DefaultText>[EN] "Osmaer serves decent food but I always go for a strong drink first."
+[ZH] ​“奥斯马尔卖的食物不错，但我总是先喝杯烈酒。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>3</ID>
+      <DefaultText>[EN] The villager bows his head in your direction.
+[ZH] ​村民朝你鞠了个躬。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>7</ID>
+      <DefaultText>[EN] "The whole town knows about you, Ogre-Slayer. I don't think Rumbald's thanks was enough for what you have done for all of us."
+[ZH] ​“整个村都知道你，巨魔杀手。我觉得朗博德的感谢不足以报答你为我们所有人做的一切。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+  </Entries>
+</StringTableFile>

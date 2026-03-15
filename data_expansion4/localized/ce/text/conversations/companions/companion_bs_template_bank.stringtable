@@ -1,0 +1,91 @@
+<?xml version="1.0" encoding="utf-8"?>
+<StringTableFile xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <Name>conversations\companions\companion_bs_template_bank</Name>
+  <EntryCount>12</EntryCount>
+  <Entries>
+    <Entry>
+      <ID>1</ID>
+      <DefaultText>[EN] Bank Node 1
+[ZH] </DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>2</ID>
+      <DefaultText>[EN] LR ALOTH: Aloth reacts to
+[ZH] LRALOTH:亚洛斯做出反应针对</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>3</ID>
+      <DefaultText>[EN] LR EDER: Eder reacts to 
+[ZH] LREDER:艾德尔做出反应针对</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>4</ID>
+      <DefaultText>[EN] LR GGP: Durance reacts to 
+[ZH] LRGGP:杜兰斯做出反应针对</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>5</ID>
+      <DefaultText>[EN] LR GM: Grieving Mother reacts to 
+[ZH] LR哀悼之母：哀悼之母做出反应</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>6</ID>
+      <DefaultText>[EN] LR KANA: Kana reacts to 
+[ZH] LR卡纳：卡纳做出反应</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>7</ID>
+      <DefaultText>[EN] LR PALLEGINA: Pallegina reacts to 
+[ZH] LR帕蕾吉娜：帕蕾吉娜做出反应</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>8</ID>
+      <DefaultText>[EN] LR HIRAVIAS: Hiravias reacts to 
+[ZH] LR席拉维亚斯：席拉维亚斯做出反应</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>9</ID>
+      <DefaultText>[EN] LR SAGANI: Sagani reacts to 
+[ZH] LR萨佳妮：萨佳妮做出反应</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>11</ID>
+      <DefaultText>[EN] LR CAROC: Devil reacts to
+[ZH] LR CAROC: 魔鬼作出反应</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>12</ID>
+      <DefaultText>[EN] LR ZAHUA: Zahua reacts to
+[ZH] LR ZAHUA: 扎奥华作出反应</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>13</ID>
+      <DefaultText>[EN] LR MANEHA: Maneha reacts to
+[ZH] LR MANEHA: Maneha作出反应</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+  </Entries>
+</StringTableFile>

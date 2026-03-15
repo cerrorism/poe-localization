@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<StringTableFile xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <Name>conversations\07_gilded_vale\07_bs_kolsc_cronies</Name>
+  <EntryCount>5</EntryCount>
+  <Entries>
+    <Entry>
+      <ID>1</ID>
+      <DefaultText>[EN] "Talk to Kolsc. He's the one with the plans." 
+[ZH] “与寇沙克交谈。他有一些计划。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>2</ID>
+      <DefaultText>[EN] "You made the right choice, brother. We'll turn this village around." 
+[ZH] “你做了正确的选择，弟兄。我们会让村子好转起来的。”</DefaultText>
+      <FemaleText>[EN] "You made the right choice, sister. We'll turn this village around." 
+[ZH] “你做了正确的选择，姊妹。我们会让村子好转起来的。”</FemaleText>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>3</ID>
+      <DefaultText>[EN] "We'll burn Raedric out of his keep if we have to. Like all his imperial kin." 
+[ZH] “如果不得已我们会一把火烧了他的城堡，把瑞德利克熏出来。就像他的王室亲戚一样。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>4</ID>
+      <DefaultText>[EN] "We'll send a letter to the duc. Explain how things are going to be." 
+[ZH] “我们会给公爵送一封信。告诉他事情的经过。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>5</ID>
+      <DefaultText>[EN] "It's a new day for Gilded Vale!" 
+[ZH] “饰金谷迎来黎明！”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+  </Entries>
+</StringTableFile>

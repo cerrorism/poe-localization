@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<StringTableFile xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <Name>conversations\06_stronghold\06_bs_visitor_relative</Name>
+  <EntryCount>2</EntryCount>
+  <Entries>
+    <Entry>
+      <ID>1</ID>
+      <DefaultText>[EN] "My Lord - I've come to beg your mercy..." 
+[ZH] ​“大人——我乞求你的怜悯……”</DefaultText>
+      <FemaleText>[EN] "My Lady - I've come to beg your mercy..."
+[ZH] “大人——我乞求你的怜悯……”</FemaleText>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>2</ID>
+      <DefaultText>[EN] "I'm sure we can come to some agreement." 
+[ZH] ​“我相信我们可以达成共识。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+  </Entries>
+</StringTableFile>

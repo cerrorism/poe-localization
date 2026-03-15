@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<StringTableFile xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+	<Name>conversations\px1_03_wilderness\px1_03_cv_cursed_estoc_progression</Name>
+	<NextEntryID>1</NextEntryID>
+	<EntryCount>6</EntryCount>
+	<Entries>
+		<Entry>
+			<ID>1</ID>
+			<DefaultText>​穿甲剑接近英格维仙的机器时似乎发出哼鸣声。钢剑和这一古老设备的魂珀内核之间有某种弧线连接。
+
+穿甲剑发出的声音逐渐减弱，它感觉上更有威力了。
+
+剑身显出新的字迹。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>2</ID>
+			<DefaultText>​脚下松软的土壤发出怪声，某种隐形之物从中升起。
+
+你感到微弱、几乎不可见的灵魂精粹从墓园漂浮而起。幽眠黯刃似乎以此为食，怪声也渐渐减弱。
+
+剑身上又显出一段话。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>3</ID>
+			<DefaultText>​魂珀柱子上散发出深沉而强大的力量。与幽眠黯刃产生共鸣。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>4</ID>
+			<DefaultText>​[跪下]</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>5</ID>
+			<DefaultText>​[离开]</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>6</ID>
+			<DefaultText>​随着你跪下，幽眠黯刃中的声音变成低沉而平和的和声。一股能量充盈剑身，然后万籁俱寂。
+
+你感觉诅咒就像烂掉的带子一样断了。</DefaultText>
+			<FemaleText/>
+		</Entry>
+	</Entries>
+</StringTableFile>

@@ -1,0 +1,355 @@
+<?xml version="1.0" encoding="utf-8"?>
+<StringTableFile xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <Name>conversations\04_defiance_bay_brackenbury\04_cv_leaving_vision</Name>
+  <EntryCount>48</EntryCount>
+  <Entries>
+    <Entry>
+      <ID>1</ID>
+      <DefaultText>[EN] As you near the apparition, you are overcome suddenly by a powerful anxiety that sits like a stone in your stomach. The feeling is not quite real, the recollection of an emotion rather than the emotion itself. It wrenches your insides nevertheless.
+
+The apparition's brow is tensed, a look of concern plain across its face.
+[ZH] 当你靠近那幻影，一股强烈的焦虑感突然涌上心头，沉沉地压在你胃里。这情绪并不完全真实，更像是对某种情绪的回忆，但它仍搅乱了你的内在。
+
+幻影眉头紧蹙，脸上明显写着忧虑。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>2</ID>
+      <DefaultText>[EN] "My mind has been elsewhere."
+[ZH] “我的心思一直在别处。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>3</ID>
+      <DefaultText>[EN] "They lie."
+[ZH] “他们在撒谎。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>4</ID>
+      <DefaultText>[EN] The apparition raises its eyebrows. "Oh? And what troubles you?"
+[ZH] 幽灵挑了挑眉毛。“哦？你有什么烦恼？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>5</ID>
+      <DefaultText>[EN] The apparition waves off your defense with its hands. "They speak out of concern for you. Now, tell me. Is there something to their concerns?"
+[ZH] 幻影挥手挡下你的辩解。“他们是出于对你的关心才这么说的。跟我说吧，他们的忧虑，是否有根有据？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>6</ID>
+      <DefaultText>[EN] "Forgive me, Eminence. I wish to leave the order."
+[ZH] “请原谅，阁下。我想离开组织。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>7</ID>
+      <DefaultText>[EN] "You have been an apt student and your convictions have inspired those around you. May I ask what has changed to make you feel this way?"
+[ZH] “你一向是个优秀的学生，你的信念鼓舞了你身边很多人。能让我知道，究竟是什么改变了你的心意？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>8</ID>
+      <DefaultText>[EN] "My family has not taken my new faith well. They no longer speak to me."
+[ZH] “我的家人对我的新信仰不以为然，他们都不再跟我说话了。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>9</ID>
+      <DefaultText>[EN] "The people we intended to convert... they committed unspeakable acts. Sacrifices. Mutilations."
+[ZH] “我们本打算说服的人……他们做出无法言说的行为。献祭、自残。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>10</ID>
+      <DefaultText>[EN] "We were attacked on my last mission."
+[ZH] “我们上一次任务中受到了攻击。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>11</ID>
+      <DefaultText>[EN] "I've done something unforgivable."
+[ZH] “我做了很多不可原谅的事情。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>12</ID>
+      <DefaultText>[EN] "The trials of faith can be without mercy. Separating us from those we love. Leaving no easy answers."
+[ZH] “信仰的考验可以是没有怜悯的。将我们与我们所爱的人分开。没有留下简单的答案。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>13</ID>
+      <DefaultText>[EN] "I have failed the gods. I have broken my oath."
+[ZH] “我辜负了众神。我打破了自己的誓言。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>14</ID>
+      <DefaultText>[EN] The apparition shakes its head at you, never breaking eye contact. "You have failed no one. The gods would not ask you to abandon your family. It is your family that has failed you."
+[ZH] 幽灵冲你摇了摇头，眼睛一直都没从你身上离开过。“你没有辜负任何人。诸神绝不会要你舍弃家人，是你的家人辜负了你。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>16</ID>
+      <DefaultText>[EN] "They stand by their beliefs."
+[ZH] “他们坚持自己的信念。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>17</ID>
+      <DefaultText>[EN] "Yet they do not allow you the same. They would have you trade your deepest beliefs for their affections. If you allow this, you will gain their acceptance but lose their respect."
+[ZH] “但他们却不容你拥有自己的信念。他们要你拿最深的信仰去换取他们的爱。如果你答应了，你会赢回他们的接受，但会失去他们的尊重。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>18</ID>
+      <DefaultText>[EN] "What other choice do I have?"
+[ZH] “我还能有什么选择？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>19</ID>
+      <DefaultText>[EN] "Hold firm to your convictions. Continue your work. Believe in the power of the gods to reach all people. Your family will find them on their own."
+[ZH] “坚持你的信念，继续你正在做的事。相信神会对众生伸出援手，然后你的家人会靠自己找到祂们。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>20</ID>
+      <DefaultText>[EN] "What if they don't?"
+[ZH] “要是他们找不到呢？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>21</ID>
+      <DefaultText>[EN] "As long as you worship the gods, you will never be without family. You needn't choose between the two."
+[ZH] “只要你仍然敬奉众神，你永远不会没有家人。你无须在神与家人之间做选择。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>22</ID>
+      <DefaultText>[EN] "Will you stay with us? Finish what you started?"
+[ZH] “你愿意留下吗？完成你所开始的使命？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>23</ID>
+      <DefaultText>[EN] "These are the ways of the heathen world."
+[ZH] “那就是异教世界的习性。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>24</ID>
+      <DefaultText>[EN] "Surely the gods would do better to destroy us all and start anew."
+[ZH] “如果真是这样，那神明还不如将我们全数毁灭，重新开始。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>25</ID>
+      <DefaultText>[EN] The man chuckles mirthlessly. "Perhaps they would. It may come to that one day. This is why we must not fail.
+
+"The heathens are beyond the gods' reach. They do not know better. We are tasked with delivering them to the gods, so that the gods may heal their souls."
+[ZH] 那人发出一声没有半点欢愉的笑声。“也许他们会吧。有朝一日，或许真会走到那一步。这就是为什么——我们绝不能失败。
+
+“异教徒是诸神所不能及的，因他们不知悔改。我们肩负着送他们去见诸神的任务，好让诸神来治愈他们的灵魂。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>27</ID>
+      <DefaultText>[EN] "Is such a thing possible?"
+[ZH] “这种事真的可能吗？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>28</ID>
+      <DefaultText>[EN] The spectre smiles wearily. "I have seen it with my own eyes. You will see it, too... if you choose to remain."
+[ZH] 那幽影疲惫地笑了笑。“我亲眼见过。你也能见到……只要你坚持。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>29</ID>
+      <DefaultText>[EN] "There is no greater calling than the one we have chosen. Neither words, nor wealth, nor battle will end this suffering. Only the gods. Will you give them that chance?"
+[ZH] “没有比我们选择的使命更崇高的呼唤。不是言语，不是财富，不是战争，能结束这场苦难。唯有众神。你愿意给祂们这个机会吗？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>30</ID>
+      <DefaultText>[EN] "You feel you were responsible for this?"
+[ZH] “你觉得你对此事有责任？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>31</ID>
+      <DefaultText>[EN] "Other missionaries were badly hurt because of my decisions. Some will never be the same."
+[ZH] “其他传教士都因为我的决定而受到很严重的伤，有些人甚至永远都不能像以往一样了。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>32</ID>
+      <DefaultText>[EN] The apparition gives a solemn nod. "Ours is not an easy calling. People are frightened by new beliefs. They sometimes react with violence. These are the risks we all assume when we take the oath."
+[ZH] 幽灵坚定地点了点头。“我们的使命并不容易。人们被新的信仰吓坏，有时候他们还会动用暴力来反应。这些都是我们在宣誓时便知道要承担的风险。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>33</ID>
+      <DefaultText>[EN] "I put them at risk. I made the wrong choice."
+[ZH] “我把他们置于危险之中。我做了错误的选择。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>34</ID>
+      <DefaultText>[EN] "If you approached the heathens because you believed it was what the gods would want you to do, then there was no mistake, and you bear no guilt."
+[ZH] “如果你接近异教徒是因为你相信诸神希望你做的，那么就没有过错，你也不需要为此承担罪恶感。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>35</ID>
+      <DefaultText>[EN] "How can that be?"
+[ZH] “这怎么可能？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>36</ID>
+      <DefaultText>[EN] "The gods gave us many gifts, but clairvoyance was not among them. They do not judge our actions by their outcomes. They judge them by our reasons. Act out of love for the gods, and you can never be wrong in their sight."
+[ZH] “诸神给了我们很多天赋，但未卜先知并不在其中。祂们不会以结果来审判我们的行为，而是以我们的理由。只要你心中爱着神，在祂们看来你就不会是错的。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>37</ID>
+      <DefaultText>[EN] "This was a tragedy you went through, and it will never leave your memory. But you needn't let it burden your soul as well. Leave judgment to the gods."
+[ZH] “这是你经历的一场悲剧，而它永远不会离开你的记忆。但你不需要让它也成为你灵魂的负担，因审判是诸神的事。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>38</ID>
+      <DefaultText>[EN] "I see. And you would cast yourself out, is that it?"
+[ZH] “我明白了。你想自我放逐，是这样吗？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>39</ID>
+      <DefaultText>[EN] "What I've done, no god would have me now."
+[ZH] “以我所做的一切，没有神会收留我。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>40</ID>
+      <DefaultText>[EN] The apparition looks wounded. "If you believe that, then I have failed you as a teacher. There are many gods so that all people are looked after, no matter who they are or what they've done."
+[ZH] 幽灵看起来很受伤。“如果你那么认为，那我作为老师就辜负你了。神很多位，所以众生才得以得到看顾。不管他们是谁，也不管他们做过些什么。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>41</ID>
+      <DefaultText>[EN] "The only ones who need fear anything are those who abandon their gods, thinking all is lost. But for those who beg help and forgiveness, the gods always provide."
+[ZH] “真正会感到恐惧的人是那些抛弃了他们的神，那些认为一切都失去了的人。但对于那些乞求帮助和宽恕的人，众神总是提供帮助。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>42</ID>
+      <DefaultText>[EN] "Only for the deserving. "
+[ZH] “只给予应得的人。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>43</ID>
+      <DefaultText>[EN] "I will tell you the truth. There may be some among the gods who would see you punished. But after punishment comes absolution. Redemption."
+[ZH] “我要告诉你真相。众神中有几位可能会想要你受到惩罚，但是惩罚过后就是宽赦、救赎。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>44</ID>
+      <DefaultText>[EN] "Whatever stain there is upon your soul, the gods can wash it clean. But you must dedicate yourself to them in return. THAT is what makes one deserving. Will you return the faith they put in you?"
+[ZH] “无论你的灵魂上有什么污点，众神都能把它洗得一干二净，但是作为回报你必须把自己献给祂们。那样，你才能配得上诸神的帮助。你会回报祂们对你的信任吗？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>45</ID>
+      <DefaultText>[EN] "I will..."
+[ZH] “我会……”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>46</ID>
+      <DefaultText>[EN] "The other missionaries say you have been neglectful of your duties."
+[ZH] “其他传教士说你怠忽职守。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>47</ID>
+      <DefaultText>[EN] The pain in your stomach deepens, and you feel for a moment as though you are about to be sick. Your mouth has gone dry.
+[ZH] 你腹中的疼痛加深，突然之间你感觉自己快要呕吐了。你的嘴干得发苦。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>48</ID>
+      <DefaultText>[EN] The man folds his fingers together and presses them to his mouth, thoughtful.
+[ZH] 那人双手交握，指尖抵着嘴唇，陷入沉思。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>49</ID>
+      <DefaultText>[EN] The apparition exhales slowly and its lips press together, a sympathetic rapport in its eyes. It places its hand on your shoulder.
+[ZH] 幻影慢慢地呼气，它的嘴唇紧紧地贴在一起，眼中闪过同情的目光。他伸手放在你的肩膀上。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>53</ID>
+      <DefaultText>[EN] The knot in your stomach seems to loosen all at once, and the anxiety is replaced with something else entirely, something warm and soothing, and it is something you know you can never repay.
+
+As the vision fades, you start to become cognizant of the many odd looks aimed in your direction. Your last response echoes in your mind.
+[ZH] 你腹中紧绷的结突然松开了，焦虑感瞬间退去，取而代之的是另一种感受——温暖、抚慰人心，让你不禁感到一种无法偿还的深沉恩情。
+
+当异象褪去，你开始察觉周围许多目光正异样地盯着你看。而你刚才最后一句话，仍在你脑海中回荡不去。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+  </Entries>
+</StringTableFile>

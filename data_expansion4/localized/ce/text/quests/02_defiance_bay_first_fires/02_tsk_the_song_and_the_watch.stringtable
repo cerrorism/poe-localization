@@ -1,0 +1,112 @@
+<?xml version="1.0" encoding="utf-8"?>
+<StringTableFile xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <Name>quests\02_defiance_bay_first_fires\02_tsk_the_song_and_the_watch</Name>
+  <EntryCount>15</EntryCount>
+  <Entries>
+    <Entry>
+      <ID>0</ID>
+      <DefaultText>[EN] Missing Sentries
+[ZH] 失踪的哨兵</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>1</ID>
+      <DefaultText>[EN] Enter Heritage Hill.
+[ZH] 进入古迹岭</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>2</ID>
+      <DefaultText>[EN] Find the missing guards.
+[ZH] 找到失踪的守卫</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>3</ID>
+      <DefaultText>[EN] Speak to Wyla.
+[ZH] 和怀娜谈话</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>10000</ID>
+      <DefaultText>[EN] Wyla, a justiciar in the Crucible Knights, has had several of her novitiates standing guard outside Heritage Hill go missing under mysterious circumstances.
+[ZH] 怀娜是坩埚骑士的正法士，她让几个见习骑士驻守在古迹岭外围，但他们竟在值守期间离奇失踪，杳无音信。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>10001</ID>
+      <DefaultText>[EN] The gate to Heritage Hill is sealed, but Wyla told me that the guards would be expecting me.
+[ZH] 通往古迹岭的大门被封死了，但是怀娜告诉我守卫在等着我。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>10002</ID>
+      <DefaultText>[EN] The missing guards are likely somewhere in Heritage Hill.
+[ZH] 失踪的护卫很可能在古迹岭里。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>10003</ID>
+      <DefaultText>[EN] I've dealt with Leyra and she will no longer trouble the Crucible Knights - or anyone else - in Heritage Hill. I should go to Crucible Keep in First Fires and tell Wyla what happened.
+[ZH] 我已经搞定了蕾拉，她将不会在给古迹岭中的坩埚骑士或是其他什么人找麻烦了。我应该去火源区的坩埚堡，并告诉怀娜发生了什么事。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>20000</ID>
+      <DefaultText>[EN] The guard at the gate said one of the guards on the last watch heard someone shouting an order. It sounded like it came from the northeast.
+[ZH] 在门口站岗的守卫说，最后一次巡逻时他听到有人在下达什么命令。这听起来好像是从东北边传来的。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>20001</ID>
+      <DefaultText>[EN] The guard at the gate mentioned that both times the guards disappeared, the gate was unlocked. It's possible that the missing guards went inside Heritage Hill on their own for some reason.
+[ZH] 在门口站岗的守卫提到，守卫们消失的那两次，大门都没上锁。很可能是因为某种不为人知的原因，他们进了古迹岭。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>20002</ID>
+      <DefaultText>[EN] I've found the corpse of what appears to be a commander of the Crucible Knights. Wyla mentioned that one had disappeared just before Heritage Hill was locked up.
+[ZH] 我找到了一具似乎是坩埚骑士指挥官的尸体。怀娜提到那人在古迹岭被封闭前就不见了。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>30000</ID>
+      <DefaultText>[EN] I told Wyla that I'd dealt with Leyra's restless spirit in Heritage Hill. She was grateful to know what had happened to her missing novitiates.
+[ZH] 我告诉怀娜我会摆平蕾拉在古迹岭无法安息的灵体。知道了她见习骑士发生了什么事之后，她很欣慰。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>30001</ID>
+      <DefaultText>[EN] I told Wyla that I'd dealt with Leyra's restless spirit in Heritage Hill. She was grateful that not all her missing novitiates were dead. 
+[ZH] 我告诉维菈我会摆平蕾拉在古迹岭无法安息的灵体。她很欣慰并不是所有的见习骑士都死了。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>30002</ID>
+      <DefaultText>[EN] I told Wyla that I'd dealt with Leyra's restless spirit in Heritage Hill. She was grateful to know that all of her missing novitiates were safe.
+[ZH] 我告诉怀娜我会摆平蕾拉在古迹岭无法安息的灵体。她很欣慰所有的见习骑士都还安全。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>30004</ID>
+      <DefaultText>[EN] With Wyla dead, her missing novitiates are no longer of any concern to me.
+[ZH] 随着怀娜之死，她失踪的见习骑士对我来说已经无关紧要了。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+  </Entries>
+</StringTableFile>

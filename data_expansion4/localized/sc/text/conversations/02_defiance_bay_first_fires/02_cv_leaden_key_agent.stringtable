@@ -1,0 +1,387 @@
+<?xml version="1.0" encoding="utf-8"?>
+<StringTableFile xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+	<Name>conversations\02_defiance_bay_first_fires\02_cv_leaden_key_agent</Name>
+	<NextEntryID>1</NextEntryID>
+	<EntryCount>65</EntryCount>
+	<Entries>
+		<Entry>
+			<ID>1</ID>
+			<DefaultText>几位身披斗篷的身影排成一列，站在一个戴着兜帽的女人对面。队伍最前方的那个人走向她，女人伸出手，放在陌生人的额头上。
+
+在你注视下，他们站着无声交流。片刻之后，陌生人退到一旁，回到雕像周围的圆圈中。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>11</ID>
+			<DefaultText>“我一直在等你的报告。快点。
+
+“女子勾了勾手指让你靠近。她用另一只手压在你的额头上，通过你厚厚的兜帽你也能感觉到她掌心的热度。
+
+她的声音如此之低而柔软，以致你没法确定是她说出口来，还是只在你的脑袋里响。
+
+“说出你的名字和目的。”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>13</ID>
+			<DefaultText>“这是什么地方？”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>14</ID>
+			<DefaultText>“你是谁？”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>15</ID>
+			<DefaultText>“再会。”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>16</ID>
+			<DefaultText>“这是娥狄卡神庙的断壁残垣。”侍祭向你展示了被信徒们包围的壮观建筑。
+
+“革命的火焰摧毁了我们上方的一切，而剩下的则被遗弃。非常适合我们的目的。”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>17</ID>
+			<DefaultText>“我是侍祭。你只需要知道这一点就够了。”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>19</ID>
+			<DefaultText>房间里所有目光都落到你身上，随后你听到他们互相交换着急切而愤怒的低吼。
+
+“弟兄姊妹们——我们当中有一名入侵者。干掉他！”</DefaultText>
+			<FemaleText>房间里所有目光都落到你身上，随后你听到他们互相交换着急切而愤怒的低吼。
+
+“弟兄姊妹们——我们当中有一名入侵者。干掉她！”</FemaleText>
+		</Entry>
+		<Entry>
+			<ID>21</ID>
+			<DefaultText>“我的名字属于神明，我的双手为其效劳。”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>22</ID>
+			<DefaultText>“不关你的事。”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>23</ID>
+			<DefaultText>她的声音再次发出鸣响，饱满而洪亮。“你寻求何种同伴？”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>24</ID>
+			<DefaultText>“我寻求阴影的陪伴，以使我们的劳作得以保密。”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>25</ID>
+			<DefaultText>“这是在邀请我？”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>26</ID>
+			<DefaultText>“告诉我你的劳作。”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>27</ID>
+			<DefaultText>“确保基斯和妖魔，不会扰乱诸神所埋葬的骸骨。”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>28</ID>
+			<DefaultText>[攻击]“我宁愿直接让你见识一下。”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>29</ID>
+			<DefaultText>声音就像钟声在你耳朵之间回响。“我们如何知晓你的意图？”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>30</ID>
+			<DefaultText>“通过我舌的坦白，我手的行为，以及我灵魂的誓言来证明。”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>31</ID>
+			<DefaultText>“是我先问你的。”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>32</ID>
+			<DefaultText>“你的誓言如何受到守护？”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>33</ID>
+			<DefaultText>“誓言由灰钥社封印。”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>34</ID>
+			<DefaultText>“我已经受够了。”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>35</ID>
+			<DefaultText>[低声咕哝]</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>36</ID>
+			<DefaultText>她的声音像细语一样先滑入你一只耳朵，然后另一只。“欢迎，侍者。告诉我你的功绩。”
+
+你的脑海中浮现一座建筑，宏伟壮丽，点缀着棚架和瓷砖，坐落在一条洁净的大道旁。富有而博学的人们进进出出，交换着知识和财富。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>37</ID>
+			<DefaultText>然而，那里也藏匿着苦难与疯狂。在其腐朽的内核深处，坐着一个男人，头发打结，眼神却警惕。他观察着，等待着，一个自愿的囚徒。
+
+侍祭的问题在你脑海中回荡。“他还在等待吗？”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>38</ID>
+			<DefaultText>“是。”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>39</ID>
+			<DefaultText>“不。”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>40</ID>
+			<DefaultText>“不知道。”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>41</ID>
+			<DefaultText>侍祭的幻象将你从反抗湾带到荒野中的一座小镇，那里有一座水磨坊。一条小路的路标上写着“鹿滩”。几个身影挤在一起，都裹在斗篷和兜帽里。
+
+一幅废墟的景象突然在你脑海中浮现。两具骨骼雕像矗立在山腰的一个裂缝两旁。
+
+“他们抵达了吗？”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>42</ID>
+			<DefaultText>“是。”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>43</ID>
+			<DefaultText>“不。”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>44</ID>
+			<DefaultText>“还不确定。”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>45</ID>
+			<DefaultText>“你的情报将会被传达。现在，是你的下一个任务……”
+
+废墟的景象从你的脑海中消退，取而代之的是一片叠加的街区景象。破败的房产围绕着一片墓地和一座古塔而建。凶暴的人影在街道上徘徊，而在塔楼里，一个男人正佝偻着身子摆弄着一个奇怪的设备。你看不清他的脸，但他身上散发着某种非自然的气息。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>46</ID>
+			<DefaultText>“我会。”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>47</ID>
+			<DefaultText>[攻击]“其实，我是来阻止你的。”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>48</ID>
+			<DefaultText>她的手轻轻落在你头上。“你有什么问题吗，侍者？”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>49</ID>
+			<DefaultText>“再跟我说说古塔里那个人。”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>50</ID>
+			<DefaultText>“我能再看到遗迹的幻景吗？”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>51</ID>
+			<DefaultText>“带我去见那个囚犯。”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>52</ID>
+			<DefaultText>你看到了一片叠加的街区景象。破败的房产围绕着一片墓地和一座古塔而建。凶暴的人影在街道上徘徊，而在塔楼里，一个男人正佝偻着身子摆弄着一个奇怪的设备。你看不清他的脸，但他身上散发着某种非自然的气息。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>53</ID>
+			<DefaultText>侍祭的幻象将你从反抗湾带到荒野中的一座小镇，那里有一座水磨坊。路边的一个路标写着“鹿滩”。几个身影挤在一起，都裹在斗篷和兜帽里。
+
+突然间，你的脑海中浮现出一片遗迹的景象。两具骷髅雕像矗立在一座山腰的裂缝两侧。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>54</ID>
+			<DefaultText>你的脑海中浮现一座建筑，宏伟壮丽，点缀着棚架和瓷砖，坐落在一条洁净的大道旁。富有而博学的人们进进出出，交换着知识和财富。
+
+然而，那里也藏匿着苦难与疯狂。在其腐朽的内核深处，坐着一个男人，头发打结，眼神却警惕。他观察着，等待着，一个自愿的囚徒。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>55</ID>
+			<DefaultText>你的脚下躺着一个女人的尸体。她穿着一件缝着类似钥匙一般记号的黑色长袍。
+
+当你靠近女人的尸体时，愤怒的情绪侵袭了你。死去女人的声音在你耳边哀号，她萦绕的意识困扰着你。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>57</ID>
+			<DefaultText>[退开]</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>58</ID>
+			<DefaultText>她的灵魂精粹刺痛着你的骨头和膜。耳朵之间和眼睛后的空间被无形填补了，深深刺入你的内核。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>61</ID>
+			<DefaultText>你将所有精神集中成一道意念，犹如一根像固定陈列柜里的昆虫一样将愤怒灵魂钉住的尖针。情况得到控制之后，你终于可以检查这个灵魂和其中三个盘旋不去的念头了。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>62</ID>
+			<DefaultText>[查看古塔的思想]</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>63</ID>
+			<DefaultText>[审讯关于囚犯]</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>64</ID>
+			<DefaultText>[仔细调查遗迹]</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>65</ID>
+			<DefaultText>你看到了一片叠加的街区景象。破败的房产围绕着一片墓地和一座古塔而建。凶暴的人影在街道上徘徊，而在塔楼里，一个男人正佝偻着身子摆弄着一个奇怪的设备。你看不清他的脸，但他身上散发着某种非自然的气息。
+
+附近某个地方，你看到一个心口有疤痕的女人。你清楚，她拥有他需要的东西。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>66</ID>
+			<DefaultText>你的脑海中浮现一座建筑，宏伟壮丽，点缀着棚架和瓷砖，坐落在一条洁净的大道旁。富有而博学的人们进进出出，交换着知识和财富。
+
+然而，那里也藏匿着苦难与疯狂。在其腐朽的内核深处，坐着一个男人，头发打结，眼神却警惕。他观察着，等待着，一个自愿的囚徒。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>67</ID>
+			<DefaultText>侍祭的幻象将你从反抗湾带到荒野中的一座小镇，那里有一座水磨坊。路边的一个路标写着“鹿滩”。几个身影挤在一起，都裹在斗篷和兜帽里。
+
+突然间，你的脑海中浮现出一片遗迹的景象。两具骷髅雕像矗立在一座山腰的裂缝两侧。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>68</ID>
+			<DefaultText>她立刻收回手。刺耳的尖叫声从她兜帽中传出。“冒牌货！”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>69</ID>
+			<DefaultText>“以后吧。”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>72</ID>
+			<DefaultText>“小心点。不管他们是谁，我觉得他们没指望看到……新成员。”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>73</ID>
+			<DefaultText>“阻止他。而且最重要的是……”你看到一个脸色苍白如纸，心口有疤痕的女人。“……别让他见到她。”
+
+侍僧向你展示了塔楼底部的一扇门，那是一块看似坚不可摧的石头和铜板。但接着她展示了完美契合的两半之间那道看不见的裂缝，你明白了铜线是如何将指令转化为动作的。那条指令涌入你的脑海，带着一种令人惊讶的熟悉感。
+
+你知道如何打开那扇门。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>74</ID>
+			<DefaultText>你还看到塔楼底部的一扇门，那是一块看似坚不可摧的石头和铜板。但接着她展示了完美契合的两半之间那道看不见的裂缝，你明白了铜线是如何将指令转化为动作的。
+
+你知道如何打开那扇门。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>75</ID>
+			<DefaultText>“阻止他。而且最重要的是……”你看到一个脸色苍白如纸，心口有疤痕的女人。“……别让他见到她。”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>76</ID>
+			<DefaultText>女人的眼睛在面具后变窄了，因为她注意到了你毫无遮盖的脸。“闯入者！”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>77</ID>
+			<DefaultText>女子转向你。她看到你那件不合身的兜帽，愣了一下。
+
+“你迟到了，侍者。”
+
+尽管她的脸被蒙住了，你还是在她低沉的声音和房间里其他人突然的寂静中感受到她的怒火。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>78</ID>
+			<DefaultText>女子转向你。
+
+“你迟到了，侍者。”
+
+尽管她的脸被蒙住了，你还是在她低沉的声音和房间里其他人突然的寂静中感受到她的怒火。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>79</ID>
+			<DefaultText>蒙面女子越过你，看了看你身后的队友。其他人也朝你身后看去，口中嘟哝着什么。
+
+女子用纤长的手指指着你。“拦住他们！”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>80</ID>
+			<DefaultText>她的灵魂精粹闪耀着与你战斗，使你​的血液沸腾，让你的记忆灼痛，并从内部打碎你的骨头。但在它攻击的间隙，你看到有别的东西在闪烁——古塔，囚犯和废墟。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>81</ID>
+			<DefaultText>[尝试查看任务]</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>82</ID>
+			<DefaultText>你看到穿着跟她一样长袍的男男女女聚集起来，他们的脸上都戴着面具。他们一个个靠近她，被称为是“侍祭”的人，然后她将手放在每个人的额头上，搜索着他们的想法。
+
+她拿仪式问题测试了他们，他们回答道自己的誓言是“被灰钥社封印。”她又询问了他们的任务。然后给了他们新的。自始至终一声未出。</DefaultText>
+			<FemaleText/>
+		</Entry>
+	</Entries>
+</StringTableFile>

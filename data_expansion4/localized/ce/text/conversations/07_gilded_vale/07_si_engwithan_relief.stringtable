@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="utf-8"?>
+<StringTableFile xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <Name>conversations\07_gilded_vale\07_si_engwithan_relief</Name>
+  <EntryCount>7</EntryCount>
+  <Entries>
+    <Entry>
+      <ID>1</ID>
+      <DefaultText>[EN] A relief of a man's face gapes at you from the wall. The surrounding sunburst has chipped away in places, but the details of his head, from the tight curls of hair to the ridges of his pointed ears, still showcase remarkable craftsmanship. One eye socket is empty - a gem fills the other.
+[ZH] ​墙上，一幅男人脸部的浮雕正瞪视着你。阳光的照射使得它的某些地方有些斑驳脱落，但他的头部细节依旧栩栩如殊，从紧密卷曲的头发到尖锐耳朵的轮廓，无不展现着令人惊叹的技艺。一个眼窝空洞洞的，另一只则镶嵌着一颗宝石。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>2</ID>
+      <DefaultText>[EN] A viscous slick of something dark and tar-like runs down this wall. The shapes and bulges in the ooze suggest that something lies beneath it, but you can't tell what.
+[ZH] ​墙上有一道黏稠的黑色液体缓缓流淌而下，像焦油一样。液体隐约能看到一些形状，似乎有什么东西藏在里面，但你无法辨识。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>3</ID>
+      <DefaultText>[EN] Use your waterskin to clear off the ooze.
+[ZH] ​用你的水袋清除黏液。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>4</ID>
+      <DefaultText>[EN] Leave.
+[ZH] ​离开。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>5</ID>
+      <DefaultText>[EN] You rinse the ooze away, revealing an intricate relief of a man's face. The sunburst surrounding it has chipped away in places, but the details of his head, from the tight curls of hair to the ridges of his pointed ears, still showcase remarkable craftsmanship. One eye socket is empty - a gem fills the other.
+[ZH] ​你冲洗掉那滩黏液，露出底下隐藏的人头浮雕。阳光的照射使得它的某些地方有些斑驳脱落，但他的头部细节依旧栩栩如殊，从紧密卷曲的头发到尖锐耳朵的轮廓，无不展现着令人惊叹的技艺。一个眼窝空洞洞的，另一只则镶嵌着一颗宝石。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>6</ID>
+      <DefaultText>[EN] Place the gem in the eye socket.
+[ZH] ​将宝石放入眼窝。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>7</ID>
+      <DefaultText>[EN] The chamber begins to rumble, stray rocks dancing across the tile floor. Finally, a large section of the wall gives way.
+[ZH] ​房间里传来一阵轰隆隆的巨响，碎石在瓷砖地板上跳跃。最终，墙壁的一大块轰然倒塌。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+  </Entries>
+</StringTableFile>

@@ -1,0 +1,330 @@
+<?xml version="1.0" encoding="utf-8"?>
+<StringTableFile xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <Name>conversations\08_wilderness\08_si_sky_dragon_ridge</Name>
+  <EntryCount>45</EntryCount>
+  <Entries>
+    <Entry>
+      <ID>1</ID>
+      <DefaultText>[EN] A winding stair hugs the cliffside, providing an impressive view as you work your way higher and higher. 
+
+Not too far along the path, however, you find your progress interrupted. A large boulder appears to have fallen onto the road from somewhere up above - and it now sits squarely in your way.
+[ZH] ​一条蜿蜒的石阶紧贴着悬崖边盘旋而上，让你一路攀登时得以饱览壮丽景色。
+
+然而你走了没多远便遇上阻碍。一块巨大的岩石似乎是从上方某处坠落，正卡在道路中央，挡住了去路。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>2</ID>
+      <DefaultText>[EN] The boulder is nearly flush with the cliff face, preventing you from passing by on that side. Along the edge of the cliff, however, there is a narrow space just wide enough to follow across to the other side. The boulder's landing has crushed the steps beneath it, however, 
+[ZH] ​岩石几乎与崖壁齐平，让你无法从那侧通过。不过沿着悬崖边，还有一条窄窄的缝隙，勉强可以侧身绕过到另一边。然而，岩石坠落时已将阶梯下方压毁。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>3</ID>
+      <DefaultText>[EN] [Use a hammer and chisel to clear the way.]
+[ZH] [用锤子和凿子清路]</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>4</ID>
+      <DefaultText>[EN] [Push the boulder out of the way.]
+[ZH] [把石头清理出去]</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>6</ID>
+      <DefaultText>[EN] [Try to step around the boulder.]
+[ZH] [尝试绕过大石头]</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>12</ID>
+      <DefaultText>[EN] [Leave.]
+[ZH] [离开]</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>13</ID>
+      <DefaultText>[EN] You hear the echoing clatter of the rocks tumbling down the side of the cliff. The sound seems to stir something overhead. A shadow crosses the path, quick as lightning, and vanishes before you can catch a glimpse of what has cast it. But you do see the rapidly growing silhouettes of several more rocks, flung down at you from above.
+[ZH] ​你听见岩石滚落山崖的声响在峭壁间回荡。这声音似乎惊动了上方某个东西。一道影子如闪电般掠过小径，在你来不及看清之前便已消失。但你确实看到数块投掷而下的巨岩剪影迅速逼近。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>14</ID>
+      <DefaultText>[EN] Who will clear the way?
+[ZH] ​谁把道路清理干净？</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>15</ID>
+      <DefaultText>[EN] [Slot 0].
+[ZH] [Slot 0]。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>16</ID>
+      <DefaultText>[EN] [Slot 1].
+[ZH] [Slot 1]。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>17</ID>
+      <DefaultText>[EN] [Slot 2].
+[ZH] [Slot 2]。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>18</ID>
+      <DefaultText>[EN] [Slot 3].
+[ZH] [Slot 3]。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>19</ID>
+      <DefaultText>[EN] [Slot 4].
+[ZH] [Slot 4]。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>20</ID>
+      <DefaultText>[EN] [Slot 5].
+[ZH] [Slot 5]。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>21</ID>
+      <DefaultText>[EN] No one.
+[ZH] ​什么人都没。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>22</ID>
+      <DefaultText>[EN] You step back to consider your options.
+[ZH] ​你后退了一步思考对策。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>23</ID>
+      <DefaultText>[EN] [Slot 0] heaves at the boulder, and after a few difficult moments it starts sliding and rolling haltingly across the cracked steps - then plunges over the side and away. 
+[ZH] ​[Slot 0]用力推动巨石，经过一番艰难挣扎后，巨石总算开始在龟裂的石阶上缓慢滑动、滚动，最后翻落崖边，消失无踪。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>24</ID>
+      <DefaultText>[EN] [Slot 0] sets a shoulder against the boulder, and strains to move it. After a while, however, it becomes clear that the stone isn't going to budge. 
+[ZH] ​[Slot 0]肩膀紧贴巨石，用尽全力想将它移开。但推了一会儿后，发现这块石头根本纹丝不动。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>25</ID>
+      <DefaultText>[EN] [Slot 1] heaves at the boulder, and after a few difficult moments it starts sliding and rolling haltingly across the cracked steps - then plunges over the side and away. 
+[ZH] ​[Slot 1]用力推动巨石，经过一番艰难挣扎后，巨石总算开始在龟裂的石阶上缓慢滑动、滚动，最后翻落崖边，消失无踪。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>26</ID>
+      <DefaultText>[EN] [Slot 1] sets a shoulder against the boulder, and strains to move it. After a while, however, it becomes clear that the stone isn't going to budge. 
+[ZH] ​[Slot 1]肩膀紧贴巨石，用尽全力想将它移开。但推了一会儿后，发现这块石头根本纹丝不动。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>27</ID>
+      <DefaultText>[EN] [Slot 2] heaves at the boulder, and after a few difficult moments it starts sliding and rolling haltingly across the cracked steps - then plunges over the side and away. 
+[ZH] ​[Slot 2]用力推动巨石，经过一番艰难挣扎后，巨石总算开始在龟裂的石阶上缓慢滑动、滚动，最后翻落崖边，消失无踪。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>28</ID>
+      <DefaultText>[EN] [Slot 2] sets a shoulder against the boulder, and strains to move it. After a while, however, it becomes clear that the stone isn't going to budge. 
+[ZH] ​[Slot 2]肩膀紧贴巨石，用尽全力想将它移开。但推了一会儿后，发现这块石头根本纹丝不动。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>29</ID>
+      <DefaultText>[EN] [Slot 3] heaves at the boulder, and after a few difficult moments it starts sliding and rolling haltingly across the cracked steps - then plunges over the side and away. 
+[ZH] ​[Slot 3]用力推动巨石，经过一番艰难挣扎后，巨石总算开始在龟裂的石阶上缓慢滑动、滚动，最后翻落崖边，消失无踪。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>30</ID>
+      <DefaultText>[EN] [Slot 3] sets a shoulder against the boulder, and strains to move it. After a while, however, it becomes clear that the stone isn't going to budge. 
+[ZH] ​[Slot 3]肩膀紧贴巨石，用尽全力想将它移开。但推了一会儿后，发现这块石头根本纹丝不动。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>31</ID>
+      <DefaultText>[EN] [Slot 4] heaves at the boulder, and after a few difficult moments it starts sliding and rolling haltingly across the cracked steps - then plunges over the side and away. 
+[ZH] ​[Slot 4]用力推动巨石，经过一番艰难挣扎后，巨石总算开始在龟裂的石阶上缓慢滑动、滚动，最后翻落崖边，消失无踪。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>32</ID>
+      <DefaultText>[EN] [Slot 4] sets a shoulder against the boulder, and strains to move it. After a while, however, it becomes clear that the stone isn't going to budge. 
+[ZH] ​[Slot 4]肩膀紧贴巨石，用尽全力想将它移开。但推了一会儿后，发现这块石头根本纹丝不动。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>33</ID>
+      <DefaultText>[EN] [Slot 5] heaves at the boulder, and after a few difficult moments it starts sliding and rolling haltingly across the cracked steps - then plunges over the side and away. 
+[ZH] ​[Slot 5]用力推动巨石，经过一番艰难挣扎后，巨石总算开始在龟裂的石阶上缓慢滑动、滚动，最后翻落崖边，消失无踪。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>34</ID>
+      <DefaultText>[EN] [Slot 5] sets a shoulder against the boulder, and strains to move it. After a while, however, it becomes clear that the stone isn't going to budge. 
+[ZH] ​[Slot 5]肩膀紧贴巨石，用尽全力想将它移开。但推了一会儿后，发现这块石头根本纹丝不动。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>35</ID>
+      <DefaultText>[EN] Chiseling away at the boulder proves a slow and wearying endeavor, especially when several sections of the boulder prove too hard to carve through, forcing you to aim elsewhere. After a long while, your efforts pay off, and a section of the boulder splits away.
+[ZH] ​凿岩的工作进展缓慢且劳累，尤其是当岩石某些区块过于坚硬、无法雕凿时，你只得转移目标，从其他地方下手。过了好一会儿，你的努力终于有所回报，一块岩层应声断裂崩落。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>36</ID>
+      <DefaultText>[EN] Without a moment's pause, you duck under a small, rocky protrusion along the cliff face. The rocks strike the earth hard, and bounce away down the steps or else over the side of the slope. 
+[ZH] ​说时迟那时快，你毫不犹豫地俯身，钻入崖壁边缘一块突出的岩石下方。石块重重砸落地面，有些在石阶上弹跳，有些则直接滚落山坡之外。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>37</ID>
+      <DefaultText>[EN] Scrambling to action, the party ducks under a small, rocky protrusion along the cliff face - but [SkillCheck 0] stumbles, and is left just short of shelter. A sudden hailstorm of fist-sized rocks and scattered debris rains down upon them.
+[ZH] ​你们一行人急忙行动，纷纷钻进崖壁下方的岩石屏蔽处——但[SkillCheck 0]绊了一下，没能及时躲入，还差最后一步。拳头大小的石块与散乱的碎石顿时如雨般砸落在他身上。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>38</ID>
+      <DefaultText>[EN] Your ordeal past, you continue your climb, and the rest of the journey proceeds without incident. 
+
+At last, you find yourself at the base of a final twisting set of steps, above which you can see the towering pillars of Hylea's Nest.
+[ZH] ​渡过难关后，你继续攀登，接下来的路程总算风平浪静，未再遭遇阻碍。
+
+终于，你来到最后一段蜿蜒曲折的石阶下方，抬头望去，只见海丽娅之巢高耸入云的石柱矗立于顶端。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>39</ID>
+      <DefaultText>[EN] Battered and bruised, [SkillCheck 0] leaps the final distance to safety. After a short while, the thundering rumble of falling stones fades away. 
+[ZH] ​遍体鳞伤的[SkillCheck 0]最后一跃，总算逃进了安全地带。过了一会儿，隆隆的落石声逐渐平息。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>40</ID>
+      <DefaultText>[EN] Approaching the boulder, it becomes clear that the lip of rock can barely accommodate a boot. The scattered debris makes every step precarious. A moment's hesitation, and a rock tumbles away under [Slot 0]'s weight, rolling off the edge. Recovering as quickly as possible, [Slot 0] rushes to the other side.
+[ZH] ​当你靠近巨石时，很快便发现那沿着悬崖边缘突出的岩石几乎只容得下一只靴子宽。四散的碎石让每一步都危机四伏。稍一迟疑，一块岩石就在[Slot 0]脚下松动，滚落崖边。[Slot 0]连忙稳住身形，迅速跨步越过，冲向另一侧。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>41</ID>
+      <DefaultText>[EN] Approaching the boulder, it becomes clear that the lip of rock can barely accommodate a boot. The scattered debris makes every step precarious. A moment's hesitation, and a rock tumbles away under [Slot 1]'s weight, rolling off the edge. Recovering as quickly as possible, [Slot 1] rushes to the other side.
+[ZH] ​当你靠近巨石时，很快便发现那沿着悬崖边缘突出的岩石几乎只容得下一只靴子宽。四散的碎石让每一步都危机四伏。稍一迟疑，一块岩石就在[Slot 1]脚下松动，滚落崖边。[Slot 1]连忙稳住身形，迅速跨步越过，冲向另一侧。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>42</ID>
+      <DefaultText>[EN] Approaching the boulder, it becomes clear that the lip of rock can barely accommodate a boot. The scattered debris makes every step precarious. A moment's hesitation, and a rock tumbles away under [Slot 2]'s weight, rolling off the edge. Recovering as quickly as possible, [Slot 2] rushes to the other side.
+[ZH] ​当你靠近巨石时，很快便发现那沿着悬崖边缘突出的岩石几乎只容得下一只靴子宽。四散的碎石让每一步都危机四伏。稍一迟疑，一块岩石就在[Slot 2]脚下松动，滚落崖边。[Slot 2]连忙稳住身形，迅速跨步越过，冲向另一侧。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>43</ID>
+      <DefaultText>[EN] Approaching the boulder, it becomes clear that the lip of rock can barely accommodate a boot. The scattered debris makes every step precarious. A moment's hesitation, and a rock tumbles away under [Slot 3]'s weight, rolling off the edge. Recovering as quickly as possible, [Slot 3] rushes to the other side.
+[ZH] ​当你靠近巨石时，很快便发现那沿着悬崖边缘突出的岩石几乎只容得下一只靴子宽。四散的碎石让每一步都危机四伏。稍一迟疑，一块岩石就在[Slot 3]脚下松动，滚落崖边。[Slot 3]连忙稳住身形，迅速跨步越过，冲向另一侧。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>44</ID>
+      <DefaultText>[EN] Approaching the boulder, it becomes clear that the lip of rock can barely accommodate a boot. The scattered debris makes every step precarious. A moment's hesitation, and a rock tumbles away under [Slot 4]'s weight, rolling off the edge. Recovering as quickly as possible, [Slot 4] rushes to the other side.
+[ZH] ​当你靠近巨石时，很快便发现那沿着悬崖边缘突出的岩石几乎只容得下一只靴子宽。四散的碎石让每一步都危机四伏。稍一迟疑，一块岩石就在[Slot 4]脚下松动，滚落崖边。[Slot 4]连忙稳住身形，迅速跨步越过，冲向另一侧。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>45</ID>
+      <DefaultText>[EN] Approaching the boulder, it becomes clear that the lip of rock can barely accommodate a boot. The scattered debris makes every step precarious. A moment's hesitation, and a rock tumbles away under [Slot 5]'s weight, rolling off the edge. Recovering as quickly as possible, [Slot 5] rushes to the other side.
+[ZH] ​当你靠近巨石时，很快便发现那沿着悬崖边缘突出的岩石几乎只容得下一只靴子宽。四散的碎石让每一步都危机四伏。稍一迟疑，一块岩石就在[Slot 5]脚下松动，滚落崖边。[Slot 5]连忙稳住身形，迅速跨步越过，冲向另一侧。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>46</ID>
+      <DefaultText>[EN] You creep gracefully around the thin margin of space around the boulder, and make it to the other side without incident.
+[ZH] ​你缓缓地在大卵石薄薄的边缘挪动着，有惊无险地爬到了另一边。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>47</ID>
+      <DefaultText>[EN] You.
+[ZH] ​你。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>48</ID>
+      <DefaultText>[EN] You heave at the boulder, putting all your strength behind the action. The boulder slides and rolls haltingly across the cracked steps - then plunges over the side and away. 
+[ZH] ​你双手抵住巨石，将全身力气灌注其中，用力一推。巨石在龟裂的石阶上缓缓滑动、滚动，最后翻落崖边，消失无踪。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>49</ID>
+      <DefaultText>[EN] You press your hands to the side of the boulder, and heave forward with all your strength. Try as you might, you cannot get it to budge - the stone is far too heavy. 
+[ZH] ​你双手撑住巨石，鼓足全力往前推。尽管你使出吃奶的力气，这块石头却连纹丝不动——它实在太重了。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>50</ID>
+      <DefaultText>[EN] Approaching the boulder, it becomes clear that the lip of rock can barely accommodate a boot. The scattered debris makes every step precarious. A moment's hesitation, and a rock tumbles away under your weight, rolling off the edge. Recovering as quickly as possible, you rush to the other side.
+[ZH] ​当你靠近巨石时，很快便发现那沿着悬崖边缘突出的岩石几乎只容得下一只靴子宽。四散的碎石让每一步都危机四伏。稍一迟疑，一块岩石就在你脚下松动，滚落崖边。你连忙稳住身形，迅速跨步越过，冲向另一侧。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>51</ID>
+      <DefaultText>[EN] [Examine the area.]
+[ZH] ​[检查该区域]</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+  </Entries>
+</StringTableFile>

@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="utf-8"?>
+<StringTableFile xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+	<Name>conversations\07_gilded_vale\07_cv_ruins_vision</Name>
+	<NextEntryID>1</NextEntryID>
+	<EntryCount>10</EntryCount>
+	<Entries>
+
+		<Entry>
+			<ID>1</ID>
+			<DefaultText>​突然间，设备安静下来，空气也凝固了。紧接着，一声震耳欲聋的巨响，强光刺得你睁不开眼，把你重重地摔倒在地。后脑勺磕在地上，剧痛瞬间袭来，把你的最后一丝意识都冲散，你昏迷了过去。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>2</ID>
+			<DefaultText>​睁开眼，映入眼帘的是一个全然不同的时空。你站在一个巨大的圆形房间里，穹顶高耸，墙壁上装饰着闪闪发光的魂珀，镶嵌着青铜饰边。房间的风格古老，但丝毫没有风化的痕迹。
+
+房间的尽头，一根巨大的魂珀柱子从地板下顶起，闪烁的纹路让人产生一种无底洞的错觉。
+
+这根柱子周围环绕着一个设备，跟之前你见过的那个很像，不过这个更加巨大、复杂，由许多面组成，相互交织在一起。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>3</ID>
+			<DefaultText>​你的思绪既像属于你，又好像不属于你，它们似乎在你想到之前就已经存在了，而且全是疑问。急切的疑问，令人不安的疑问。必须找到答案，否则……否则…</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>4</ID>
+			<DefaultText>​你看到柱子基座处站着一个留着浓密灰胡子的男人，身穿礼袍，头上戴着奇怪的头饰。
+
+你认识这个人。你正快步朝他走去，但又努力装作若无其事的样子。
+
+你有个问题想问他，一个对于你至关重要的问题，而这个问题一直萦绕在你脑海中……</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>5</ID>
+			<DefaultText>​你醒来后发现不适感消失了，取而代之的是更令人担忧的东西。你耳边隐约能听到细语声，就像挥之不去的耳鸣。
+
+眼角余光瞥到什么东西一闪而过，你转过身去看，却什么也看不见。你发现自己不由自主地四处乱瞟，就像得了妄想症一样。 如果这是一种病，那如果不及时治疗，可能会很危险。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		
+		<Entry>
+			<ID>7</ID>
+			<DefaultText>​你发现卡莉莎就躺在离你不远的地方，他脑袋下铺满了血液。她的嘴唇没有任何吐息的迹象。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>8</ID>
+			<DefaultText>​你发现席欧丹离你不远，并躺在自己血泊中。他的身体一动不动。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>9</ID>
+			<DefaultText>​席欧丹和卡莉莎倒在凹凸不平的鹅卵石上，浑身是血，他们的尸体在死后不自然地扭曲着。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>10</ID>
+			<DefaultText>​你形单影只，孤立无援。饰金谷应该是你在事态恶化之前接受治疗的最大希望。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>11</ID>
+			<DefaultText>​机器旁的人站在原地一动不动，血肉被灰烬所取代了。而领导他们的男人却不见踪影。</DefaultText>
+			<FemaleText/>
+		</Entry>
+	</Entries>
+</StringTableFile>

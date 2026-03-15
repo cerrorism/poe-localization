@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<StringTableFile xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+	<Name>conversations\px1_02_durgans_battery\px1_02_cv_ghosts_last_stand</Name>
+	<NextEntryID>1</NextEntryID>
+	<EntryCount>4</EntryCount>
+	<Entries>
+
+		<Entry>
+			<ID>1</ID>
+			<DefaultText>​“我会组织部队守卫楼梯。我们应该能抵挡住它们一会儿。”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>2</ID>
+			<DefaultText>​“你这话不是认真的吧。我们就静候那些怪物离开吧。亚拜登不会允许——”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		
+		
+		<Entry>
+			<ID>5</ID>
+			<DefaultText>​“瓦塞尔正在修理那些守卫者。艾露恩正在准备——”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		
+		
+		<Entry>
+			<ID>8</ID>
+			<DefaultText>​“亚拜登会犒赏那些认真工作的人，而不是那些乞讨和畏缩之人。我们得赶快。”</DefaultText>
+			<FemaleText/>
+		</Entry>
+	</Entries>
+</StringTableFile>

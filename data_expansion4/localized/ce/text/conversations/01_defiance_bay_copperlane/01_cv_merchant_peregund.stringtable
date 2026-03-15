@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="utf-8"?>
+<StringTableFile xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <Name>conversations\01_defiance_bay_copperlane\01_cv_merchant_peregund</Name>
+  <EntryCount>11</EntryCount>
+  <Entries>
+    <Entry>
+      <ID>1</ID>
+      <DefaultText>[EN] "Hello there!" the orlan merchant smiles as you approach. "You look like the adventuring sort. In the market for expedition supplies? I've got everything you'll need!"
+[ZH] “那边的你好！”当你靠近的时候绒精向微笑。“你看起来像是个探险者。在集市上寻找探险者物品？我这有你需要的所有东西！”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>2</ID>
+      <DefaultText>[EN] "Show me your wares."
+[ZH] “给我看看你的货物。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>3</ID>
+      <DefaultText>[EN] "Are you selling any daggers made of March Steel?" 
+[ZH] “你这有白际钢制成的匕首吗？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>4</ID>
+      <DefaultText>[EN] [Leave.]
+[ZH] [离开]</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>5</ID>
+      <DefaultText>[EN] "March Steel? I wish had some to sell you but alas, I do not. Look for Igrun, the weaponsmith. He's the aumaua over there. He often has a robust selection - best to ask him."
+[ZH] “白际钢？我希望我有一些可以卖给你但是很抱歉，我没有。找找伊格朗，那个造武器的铁匠。他在那儿，是个海裔。他货源充沛——最好去问问他吧。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>6</ID>
+      <DefaultText>[EN] "Is there anything I can do for you?" 
+[ZH] “有什么事我可以为你效劳的吗？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>7</ID>
+      <DefaultText>[EN] "Adventuring supplies... you need them, I have them," the orlan woman says with a smile. "Care to see my selection?"
+[ZH] “探险者供给品……你需要它们，而我有。”女绒精微笑着说道。“想看看我的物品吗？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>38</ID>
+      <DefaultText>[EN] "Hello again," the orlan woman says in a familiar tone. "Thanks for visiting my store."
+
+"I'm still trying to recover from losing that cargo," she says with a huff. "My inventory isn't what it used to be but... hopefully I've got something you'll like."
+[ZH] “又见面了。”女绒精用熟悉的语气说道。“感谢来光临小店。
+
+“上次那批货丢了，我还在心疼呢”她轻哼了一声。“现在店里的货色是没以前那么齐全，不过……希望还能找到你喜欢的。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>39</ID>
+      <DefaultText>[EN] The orlan woman bounces up and down at your approach. "Remember me? We met by Madhmr Bridge."
+
+She slaps you playfully on the shoulder. "Thanks for helping me out back there. As promised, I'll give you the best prices in town. If it weren't for you, I'd still be broke!"
+[ZH] 女绒精在你靠近时，兴奋地跳了跳。“还记得我吗？我们在梅德慕桥那边见过。”
+
+她轻快地拍了拍你的肩膀。“谢谢你当时在那儿帮助我。正如我承诺过的，给你全城最优惠的价格。要不是你，我现在还穷着呢！”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>41</ID>
+      <DefaultText>[EN] "Show me your wares."
+[ZH] “给我看看你的货物。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>42</ID>
+      <DefaultText>[EN] "Show me your wares."
+[ZH] “给我看看你的货物。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+  </Entries>
+</StringTableFile>

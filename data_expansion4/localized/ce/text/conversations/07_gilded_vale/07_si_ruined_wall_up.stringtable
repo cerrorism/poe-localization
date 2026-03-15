@@ -1,0 +1,308 @@
+<?xml version="1.0" encoding="utf-8"?>
+<StringTableFile xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <Name>conversations\07_gilded_vale\07_si_ruined_wall_up</Name>
+  <EntryCount>43</EntryCount>
+  <Entries>
+    <Entry>
+      <ID>1</ID>
+      <DefaultText>[EN] These aged walls appear to have once encircled this entire glade. Only a small fragment remains, and the stairs leading to the top of the structure have crumbled away. 
+[ZH] ​这古老的墙垣似乎曾经环绕着整个沼泽地，如今只留下残垣断壁，通往顶部的阶梯也已经坍塌。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>2</ID>
+      <DefaultText>[EN] Examine the wall more closely.
+[ZH] ​更仔细地检查墙壁。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>3</ID>
+      <DefaultText>[EN] Use a grappling hook.
+[ZH] ​使用抓钩。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>4</ID>
+      <DefaultText>[EN] Leave.
+[ZH] ​离开。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>5</ID>
+      <DefaultText>[EN] The heavy bricks are slick with moss, presenting a hindrance to climbing, but the stones themselves seem sturdy enough. Given the right tools, one might easily reach the top.
+[ZH] ​厚重的砖块上覆盖着青苔，滑腻难爬。但石砖本身还算坚固，只要有合适的工具，应该可以轻易到达顶部。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>6</ID>
+      <DefaultText>[EN] You give the grappling hook a few swings for momentum and let fly - and the hook lodges easily behind a pile of stones at the upper edge of the wall. A few tugs on the rope suggest that it will stay put.
+[ZH] ​你用力甩了几下抓钩，然后将其抛出。抓钩轻而易举地卡在了墙壁上缘的一堆石砖后面。拉了拉绳子，感觉很牢固。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>7</ID>
+      <DefaultText>[EN] Climb to the top.
+[ZH] ​爬上顶部。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>8</ID>
+      <DefaultText>[EN] With the help of the rope, you make your way up the face of the wall and over the side.
+[ZH] ​利用绳索，你开始攀爬城墙向上移动。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>9</ID>
+      <DefaultText>[EN] Scale the wall.
+[ZH] ​攀登城墙。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>10</ID>
+      <DefaultText>[EN] You find a handhold upon one of the large stones, and start to pull yourself up. You make your way steadily up the crumbling ruin, and over the top. 
+[ZH] ​你摸到一块可以作为支撑的大石，便开始攀爬。你稳步向上攀爬，最终翻越了坍塌的城墙。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>11</ID>
+      <DefaultText>[EN] You find a handhold upon one of the large stones, and start to pull yourself up. But the uneven bricks and odd angle of ascent make the climb difficult, and after a short distance your arms begin to burn too fiercely. You are forced to drop back down to the ground. 
+[ZH] ​你摸到一块可以作为支撑的大石，便开始攀爬。然而，城墙上高低不平的砖块和倾斜的角度大大增加了攀爬的难度，没爬多远，你的手臂就开始酸痛灼烧，你被迫松开抓握，缓缓降落回到地面。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>12</ID>
+      <DefaultText>[EN] Scale the wall.
+[ZH] ​攀登墙壁。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>13</ID>
+      <DefaultText>[EN] The crumbling wall is of a considerable height, even now, and its uneven surface promises a difficult climb. Who will scale it? 
+[ZH] ​摇摇欲坠的石墙有着相当的高度，即使是现在，其不平坦的表面表明了这是异常艰难攀爬的。谁会攀爬它呢？</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>14</ID>
+      <DefaultText>[EN] Climb up yourself.
+[ZH] ​自己往上爬。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>15</ID>
+      <DefaultText>[EN] Ask [Slot 0] to climb up.
+[ZH] ​叫[Slot 0]攀爬。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>16</ID>
+      <DefaultText>[EN] Ask [Slot 1] to climb up.
+[ZH] ​叫[Slot 1]攀爬。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>17</ID>
+      <DefaultText>[EN] Ask [Slot 2] to climb up.
+[ZH] ​叫[Slot 2]攀爬。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>18</ID>
+      <DefaultText>[EN] Ask [Slot 3] to climb up.
+[ZH] ​叫[Slot 3]攀爬。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>19</ID>
+      <DefaultText>[EN] Ask [Slot 4] to climb up.
+[ZH] ​叫[Slot 4]攀爬。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>20</ID>
+      <DefaultText>[EN] Ask [Slot 5] to climb up.
+[ZH] ​叫[Slot 5]攀爬。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>21</ID>
+      <DefaultText>[EN] Don't scale the wall.
+[ZH] ​不要攀爬墙壁。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>22</ID>
+      <DefaultText>[EN] You find a handhold upon one of the large stones, and start to pull yourself up. The bricks are slick with moss, and sit at strange angles, but you make your way steadily up the crumbling ruin. 
+[ZH] ​你摸到一块可以作为支撑的大石，便开始攀爬。砖块上面盖满了苔藓，并以奇怪的角度坐落着，但你仍稳步向上，爬上了这座摇摇欲坠的废墟。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>23</ID>
+      <DefaultText>[EN] Once there, you are able to help the rest of your company up and over the side. 
+[ZH] ​你爬上去以后，你能够帮助其他的伙伴攀上墙壁。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>24</ID>
+      <DefaultText>[EN] [Slot 0] finds a handhold upon one of the large stones, and starts the climb. Despite a few loose rocks and awkward angles, [Slot 0] makes swift progress, and quickly arrives at the top of the wall. 
+[ZH] ​[Slot 0]摸到一块可以作为支撑的大石，便开始攀爬。尽管有一些松动的岩石和不易攀爬的角度，[Slot 0]动作俐落，很快就到达了城墙顶端。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>25</ID>
+      <DefaultText>[EN] [Slot 0] finds a handhold upon one of the larger stones, and starts up the wall. But the uneven footing makes the climb difficult, and after a short distance [Slot 0] is forced to come back down.
+[ZH] ​[Slot 0]摸到一块可以作为支撑的巨石，便开始攀爬。但是不均匀的基石使得攀爬异常艰难，爬了一小段距离后[Slot 0]不得不爬下来。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>26</ID>
+      <DefaultText>[EN] Once there, [Slot 0] helps you up and over the side.
+[ZH] ​爬上以后，[Slot 0]帮你爬上了顶部。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>27</ID>
+      <DefaultText>[EN] [Slot 1] finds a handhold upon one of the large stones, and starts the climb. Despite a few loose rocks and awkward angles, [Slot 1] makes swift progress, and quickly arrives at the top of the wall. 
+[ZH] ​[Slot 1]摸到一块可以作为支撑的大石，便开始攀爬。尽管有一些松动的岩石和不易攀爬的角度，[Slot 1]动作俐落，很快就到达了城墙顶端。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>28</ID>
+      <DefaultText>[EN] [Slot 1] finds a handhold upon one of the larger stones, and starts up the wall. But the uneven footing makes the climb difficult, and after a short distance [Slot 1] is forced to come back down.
+[ZH] ​[Slot 1]摸到一块可以作为支撑的巨石，便开始攀爬。但是不均匀的基石使得攀爬异常艰难，爬了一小段距离后[Slot 1]不得不爬下来。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>29</ID>
+      <DefaultText>[EN] Once there, [Slot 1] helps you up and over the side.
+[ZH] ​爬上以后，[Slot 1]帮你爬上了顶部。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>30</ID>
+      <DefaultText>[EN] [Slot 2] finds a handhold upon one of the large stones, and starts the climb. Despite a few loose rocks and awkward angles, [Slot 2] makes swift progress, and quickly arrives at the top of the wall. 
+[ZH] ​[Slot 2]摸到一块可以作为支撑的大石，便开始攀爬。尽管有一些松动的岩石和不易攀爬的角度，[Slot 2]动作俐落，很快就到达了城墙顶端。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>31</ID>
+      <DefaultText>[EN] [Slot 2] finds a handhold upon one of the larger stones, and starts up the wall. But the uneven footing makes the climb difficult, and after a short distance [Slot 2] is forced to come back down.
+[ZH] ​[Slot 2]摸到一块可以作为支撑的巨石，便开始攀爬。但是不均匀的基石使得攀爬异常艰难，爬了一小段距离后[Slot 2]不得不爬下来。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>32</ID>
+      <DefaultText>[EN] [Slot 3] finds a handhold upon one of the large stones, and starts the climb. Despite a few loose rocks and awkward angles, [Slot 3] makes swift progress, and quickly arrives at the top of the wall. 
+[ZH] ​[Slot 3]摸到一块可以作为支撑的大石，便开始攀爬。尽管有一些松动的岩石和不易攀爬的角度，[Slot 3]动作俐落，很快就到达了城墙顶端。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>33</ID>
+      <DefaultText>[EN] [Slot 3] finds a handhold upon one of the larger stones, and starts up the wall. But the uneven footing makes the climb difficult, and after a short distance [Slot 3] is forced to come back down.
+[ZH] ​[Slot 3]摸到一块可以作为支撑的巨石，便开始攀爬。但是不均匀的基石使得攀爬异常艰难，爬了一小段距离后[Slot 3]不得不爬下来。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>34</ID>
+      <DefaultText>[EN] [Slot 4] finds a handhold upon one of the large stones, and starts the climb. Despite a few loose rocks and awkward angles, [Slot 4] makes swift progress, and quickly arrives at the top of the wall. 
+[ZH] ​[Slot 4]摸到一块可以作为支撑的大石，便开始攀爬。尽管有一些松动的岩石和不易攀爬的角度，[Slot 4]动作俐落，很快就到达了城墙顶端。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>35</ID>
+      <DefaultText>[EN] [Slot 4] finds a handhold upon one of the larger stones, and starts up the wall. But the uneven footing makes the climb difficult, and after a short distance [Slot 4] is forced to come back down.
+[ZH] ​[Slot 4]摸到一块可以作为支撑的巨石，便开始攀爬。但是不均匀的基石使得攀爬异常艰难，爬了一小段距离后[Slot 4]不得不爬下来。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>36</ID>
+      <DefaultText>[EN] [Slot 5] finds a handhold upon one of the large stones, and starts the climb. Despite a few loose rocks and awkward angles, [Slot 5] makes swift progress, and quickly arrives at the top of the wall. 
+[ZH] ​[Slot 5]摸到一块可以作为支撑的大石，便开始攀爬。尽管有一些松动的岩石和不易攀爬的角度，[Slot 5]动作俐落，很快就到达了城墙顶端。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>37</ID>
+      <DefaultText>[EN] [Slot 5] finds a handhold upon one of the larger stones, and starts up the wall. But the uneven footing makes the climb difficult, and after a short distance [Slot 5] is forced to come back down.
+[ZH] ​[Slot 5]摸到一块可以作为支撑的巨石，便开始攀爬。但是不均匀的基石使得攀爬异常艰难，爬了一小段距离后[Slot 5]不得不爬下来。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>38</ID>
+      <DefaultText>[EN] Once there, [Slot 2] helps you up and over the side.
+[ZH] ​爬上以后，[Slot 2]帮你爬上了顶部。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>39</ID>
+      <DefaultText>[EN] Once there, [Slot 3] helps you up and over the side.
+[ZH] ​爬上以后，[Slot 3]帮你爬上了顶部。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>40</ID>
+      <DefaultText>[EN] Once there, [Slot 4] helps you up and over the side.
+[ZH] ​爬上以后，[Slot 4]帮你爬上了顶部。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>41</ID>
+      <DefaultText>[EN] Once there, [Slot 5] helps you up and over the side.
+[ZH] ​爬上以后，[Slot 5]帮你爬上了顶部。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>42</ID>
+      <DefaultText>[EN] Climb up the wall.
+[ZH] ​爬上墙壁。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>43</ID>
+      <DefaultText>[EN] You make your way up the crumbling ruin, and over the top of the wall. 
+[ZH] ​你爬上了摇摇欲坠的废墟，并到达了墙壁顶部。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+  </Entries>
+</StringTableFile>

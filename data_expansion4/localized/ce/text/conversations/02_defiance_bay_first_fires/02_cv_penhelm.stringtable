@@ -1,0 +1,569 @@
+<?xml version="1.0" encoding="utf-8"?>
+<StringTableFile xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <Name>conversations\02_defiance_bay_first_fires\02_cv_penhelm</Name>
+  <EntryCount>70</EntryCount>
+  <Entries>
+    <Entry>
+      <ID>1</ID>
+      <DefaultText>[EN] The young novitiate's armor is recently shined, and his hair is clean and neatly combed. It's hard to believe he's ever seen battle, or that the scarred antique breastplate he wears could possibly be his.
+
+"Are you looking for something?"
+[ZH] 这位年轻见习骑士的护甲最近刚被擦过。他的头发梳理得干净整齐。很难相信他经历过战争，也很难相信他穿着的那布满裂痕的古旧胸甲真归他所有。
+
+“你在找什么东西吗？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>2</ID>
+      <DefaultText>[EN] Penhelm nods his meticulously groomed head. "What brings you back to the Keep?"
+[ZH] 潘赫姆点了下他那精心修整过的头。“你来堡垒所为何事？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>3</ID>
+      <DefaultText>[EN] "Does the name 'Osric' sound familiar?"
+[ZH] “你认识奥斯尼克吗？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>5</ID>
+      <DefaultText>[EN] "Farewell."
+[ZH] “再会吧。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>8</ID>
+      <DefaultText>[EN] "Tell me about the Knights of the Crucible."
+[ZH] “跟我说说坩埚骑士。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>9</ID>
+      <DefaultText>[EN] "We're the primary defenders of Defiance Bay. The order's founders were the first to rally for Dyrwoodan independence." He waves his hand. "Of course, that's ancient history now."
+
+
+[ZH] “我们是反抗湾的保卫者。骑士团的诸多创立者是第一批为鹿林独立而抗争的人。”他挥了挥手。“不过，都是过去的历史了。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>10</ID>
+      <DefaultText>[EN] He sniffs. "If you've got any self-respect, you won't associate with him. Or with any of his new friends at the expedition hall, for that matter. Scamps and delinquents, the lot of them."
+[ZH] 他吸了口气。“如果你懂得自重的话，你肯定不会跟他扯上关系。或者跟他在探险大厅的朋友们。他们就是些流氓。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>21</ID>
+      <DefaultText>[EN] "Now, we're the most prestigious company of soldiers in the Dyrwood. It's a glorious line of work." He scrunches up his nose. "If you can forget about the barracks, that is."
+[ZH] “现在，我们是鹿林最具威望的士兵。这是份光荣的工作。”他揉了揉鼻子。“如果你能忘掉这些破旧兵营的话。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>42</ID>
+      <DefaultText>[EN] "How does someone become a Knight?"
+[ZH] “该如何成为骑士呢？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>43</ID>
+      <DefaultText>[EN] "We don't take just anyone. Our members share soul legacies with the very men and women who defended this land a century and a half ago." He shifts his weight and coughs.
+
+"Anyhow, Commander Clyver is responsible for initiations, but he rarely accepts foreigners."
+[ZH] “我们可不是什么人都招。我们的成员跟一个半世纪前守护这片土地的人们有着同样的灵魂。”他挪了挪重心，咳了一下。
+
+“总之，正法长克莱维负责招新人，但他很少接受外来人。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>57</ID>
+      <DefaultText>[EN] "Cheer up! You always thought you were someone special. Soon, everyone will know you are."
+[ZH] “振作点！你一直以为你很特别。很快，人们就会知道你了。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>61</ID>
+      <DefaultText>[EN] "I can see why you don't have any friends at the Keep." He draws his sword.
+
+"I won't let you ruin me like this."
+[ZH] “我知道为什么你在堡垒内没有任何朋友了。”他拔出了剑。
+
+“我不允许你这么毁了我的前程。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>68</ID>
+      <DefaultText>[EN] "Was there anything else?"
+[ZH] “还有别的事吗？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>71</ID>
+      <DefaultText>[EN] Bank Node 71
+[ZH] </DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>72</ID>
+      <DefaultText>[EN] As Penhelm reels from the news, a finger jabs your side. You can smell Hiravias next to you without turning to see him.
+
+"I say this with all due offense - you make me sick. Kill a man for his actions, make him suffer for his words... but don't punish him for the soul he didn't choose."
+[ZH] 潘赫姆还没从这消息中缓过神来，你忽然感到有人戳了你下。你头都不用回，就能闻到席拉维亚斯的气味。
+
+“恕我冒昧这么说——你让我感到恶心。你可以因为他的行为而杀掉他，可以因为他的话语而折磨他……但不能因为他那无法选择的灵魂而惩罚他。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>73</ID>
+      <DefaultText>[EN] Penhelm's face is white. "Just talked to that little cipher, did you? One of my novitiates told me he'd seen someone in the records room."
+
+He takes a slow step toward you, extending his hand. "Give me the affidavit. I've done nothing to you." His other hand comes to rest next to his sword.
+[ZH] 潘赫姆的脸白了。“跟那小译灵使谈过了，对不？我手下的见习骑士说，看到有人进入档案室。”
+
+他缓慢走向你，伸出了手。“把宣证书给我。你我之间无仇无怨。”他另一手放在剑旁。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>74</ID>
+      <DefaultText>[EN] "Don't be a fool. We're in public."
+[ZH] “别傻了。这是公共场合。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>75</ID>
+      <DefaultText>[EN] "Out of the way, little man. You don't stand a chance."
+[ZH] “别挡道，小家伙。你毫无胜算。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>76</ID>
+      <DefaultText>[EN] He looks at the novitiates with him. "Which is why everyone will be shocked to hear that you assaulted a company of Crucible Knights without provocation..."
+[ZH] 他看着他身边的见习骑士。“因此，所有人都会震惊地听说，你居然无缘无故就袭击了一队坩埚骑士……”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>77</ID>
+      <DefaultText>[EN] He laughs uneasily. "I'm part of the greatest order of warriors in the country."
+[ZH] 他紧张地笑着。“我是这国家里最伟大的骑士团战士之一。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>88</ID>
+      <DefaultText>[EN] "I'm not interested in fighting you."
+[ZH] “我不想跟你战斗。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>89</ID>
+      <DefaultText>[EN] "Then you should have minded your own business."
+[ZH] “那么你该管好你自己的事。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>90</ID>
+      <DefaultText>[EN] "...Including one with such a spotless record as mine."
+[ZH] “……其中包括像我这样有着无可挑剔记录的人。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>91</ID>
+      <DefaultText>[EN] "...Until they recall that you're not exactly a friend of the Keep."
+[ZH] “……直到他们想起，你并不算是坩埚堡的朋友。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>92</ID>
+      <DefaultText>[EN] "...Especially knowing that you're so highly regarded in the Keep."
+[ZH] “……尤其在他们知道你在堡垒内有着极高声望的情况下。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>94</ID>
+      <DefaultText>[EN] You hear Hiravias' from behind you say quietly, "Well what do you know... this Watcher has a half flagon of decency..."
+
+As all eyes turn to him, he holds up his hands. "What? Don't mind me, I was talking to myself... too loudly, it seems."
+
+
+[ZH] 你听到席拉维亚斯在背后小声说道，“谁又会知道……这灵视者肚里还有那么半瓶子正直的……”
+
+所有人都转头看着他，他举起了双手。“怎么？别管我，我在自言自语……好像声音有点大了。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>96</ID>
+      <DefaultText>[EN] "Your superiors deserve to know the truth."
+[ZH] “你的上级应该知道真相。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>97</ID>
+      <DefaultText>[EN] "Don't worry. I'm sure the Knights will let you stay to scrub the latrines."
+[ZH] “别担心。我相信坩埚骑士会让你呆着洗茅厕的。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>100</ID>
+      <DefaultText>[EN] "And your admirers in the Keep aren't here to help you."
+[ZH] “而你在堡垒内的仰慕者们可不在这儿；他们救不了你。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>101</ID>
+      <DefaultText>[EN] "As it is, half of my brethren will thank me for getting rid of you."
+[ZH] “事实上，我的同胞们有一半会因为我除掉了你而感谢我。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>102</ID>
+      <DefaultText>[EN] He draws his sword. "I won't let your destroy my career over this."
+[ZH] 他拔出了剑。“我不允许你摧毁我的前程。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>103</ID>
+      <DefaultText>[EN] "Now, I'll have to explain your unprovoked attack to your admirers in the Keep."
+[ZH] “现在，我会不得不跟你在堡垒里的仰慕者们解释你的无端攻击行为了。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>104</ID>
+      <DefaultText>[EN] "Osric has always held some controversial opinions. But they went overlooked for the longest time because his family has such an extensive history of service in the Crucible Knights." He frowns and crosses his arms.
+[ZH] “奥斯尼克一直有些备受争论的观点。但人们经常忽视那些观点，因为他的家族多年来一直为坩埚骑士服务。”他皱着眉头，交叉着双臂。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>105</ID>
+      <DefaultText>[EN] "He finally went too far. He had the gall to suggest that we had strayed too far from our roots, that some of our officers were beginning to resemble Aedyre nobility." He rubs a spot on his bracer with a silk handkerchief.
+
+"He would have us all wear roughspun and fight with forge hammers. I merely reported his statements."
+[ZH] “他最终做过头了。他居然厚颜无耻地表示，我们脱离了最初的本源，我们的有些官员开始变得跟聚鹿贵族一般。”他拿丝巾擦了擦手腕。
+
+“他想让我们所有人都穿布衣，并用锻锤作战。我只是复述下他的大致观点而已。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>107</ID>
+      <DefaultText>[EN] "I don't see the problem."
+[ZH] “感觉没啥问题。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>108</ID>
+      <DefaultText>[EN] "If the Knights obsessed over their past, they wouldn't have grown into the fighting force they are today."
+[ZH] “如果坩埚骑士沉迷于过去，他们就不会成为现今的作战部队。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>109</ID>
+      <DefaultText>[EN] "That history made the Knights what they are now. You can't just cast it aside."
+[ZH] “历史造就了今日的坩埚骑士。你不能抛弃那段历史。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>110</ID>
+      <DefaultText>[EN] He sputters. "People change. Organizations change. The Crucible Knights began as a militia of blacksmiths, but Dunstan's one of the only officers who can wield a hammer these days. We're professional soldiers. Isn't that who you want defending a city?
+
+"Besides, a novitiate has no business maligning his superiors."
+[ZH] 他口沫横飞地说着。“人会变。组织会变。坩埚骑士起初是铁匠组成的义兵，但现在邓斯坦是官员里唯一的铁匠。我们是专业的士兵。保护城市不正需要专业的士兵吗？
+
+“另外，见习骑士不该诽谤他的上级。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>111</ID>
+      <DefaultText>[EN] Penhelm nods. "I quite agree. And that's why Osric has no place here."
+[ZH] 潘赫姆点了点头。“我很同意。因此奥斯尼克不应该呆在这里。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>112</ID>
+      <DefaultText>[EN] "We've outgrown that past." He waves a shining gauntlet. "Sometimes, you need to move on."
+[ZH] “我们成长了，过去已经不适合我们。”他挥了一下戴着闪亮手套的手。“有时候，人得向前走。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>113</ID>
+      <DefaultText>[EN] "He says your affidavit is a forgery."
+[ZH] “他说你的宣证书是伪造的。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>114</ID>
+      <DefaultText>[EN] "What's the story between you two?"
+[ZH] “你们间是怎么回事？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>115</ID>
+      <DefaultText>[EN] "Enough about Osric."
+[ZH] “不谈奥斯尼克了。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>116</ID>
+      <DefaultText>[EN] "On that we can agree."
+[ZH] “我也赞成。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>117</ID>
+      <DefaultText>[EN] "Just what would he know about that? It's perfectly convenient for him to cast aspersions, what with his pedigree in the Knights." He folds his arms.
+
+He blinks at you. "It's a lie, of course."
+[ZH] “他又知道些什么？以他在坩埚骑士团中出身，中伤别人的对他来说真是方便得很。”他叉着手。
+
+他朝你眨眨眼。“那当然是个谎言。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>119</ID>
+      <DefaultText>[EN] "What truth? That over a century ago, I was some Aedyran who's dust in the ground now?"
+
+His hand grips the sword pommel. "I'll ask you one more time. Give that back."
+[ZH] “什么真相？就那一世纪前，我曾是某个现已化为尘土的聚鹿人这一真相？”
+
+他的手握着剑柄。“我再说一次。把那还给我。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>121</ID>
+      <DefaultText>[EN] He draws his sword and spits at your feet. "I won't let you ruin me over this."
+[ZH] 他拔出剑，往你的脚下吐了口唾沫。“我不允许你这么毁了我的前程。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>122</ID>
+      <DefaultText>[EN] [Give Penhelm the affidavit.] "You're right. Take it."
+[ZH] [给潘赫姆宣证书]“你说得对。拿去。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>123</ID>
+      <DefaultText>[EN] He grabs it from you with a trembling hand. "You have no idea what this means to me. I..." He swallows. "Thank you for seeing reason."
+[ZH] 他手颤抖着，战兢地从你这拿过宣誓书。“你不知道这对我来说意味着什么。我……”他咽了下口水。“谢谢你能通情达理。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>124</ID>
+      <DefaultText>[EN] "Now do the same for Osric. Return his family breastplate."
+[ZH] “现在也希望你考虑下奥斯尼克。将他的传家胸甲还给他。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>125</ID>
+      <DefaultText>[EN] "You're welcome. Take care of yourself."
+[ZH] “不客气。保重。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>126</ID>
+      <DefaultText>[EN] He hesitates, clutching the affidavit. "I'm certainly grateful to you, but Osric earned his punishment and then sent you to take his anger out on me. Why should I do anything for him?"
+[ZH] 他犹豫着，紧握着宣证书。“我当然很感激你，但那惩罚是奥斯尼克自找的，而他还派你来找我泄愤。我凭什么帮他？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>127</ID>
+      <DefaultText>[EN] "Is that his breastplate you're wearing?"
+[ZH] “你穿的是他那胸甲吗？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>128</ID>
+      <DefaultText>[EN] "It was." He looks down and admires it. "It became property of the Crucible Knights when he was discharged. Now, it's mine.
+ 
+"And it's not for sale, if that's what you're wondering. Not every day you find armor that was used in the rebellion."
+[ZH] “是的。”他低下头，欣赏着它。“当他被除名的时候，这就成了坩埚骑士的财产。现在，则是我的。
+
+“如果你想问我卖不卖的话，答案是不卖。这种在独立期间所用过的护甲现在可不常见。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>129</ID>
+      <DefaultText>[EN] "Consider it a favor to me."
+[ZH] “就当帮我的忙。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>130</ID>
+      <DefaultText>[EN] "Are you so stuck in the past that you need to wear his armor?"
+[ZH] “你就这么执著于过去吗？需要穿着他的护甲？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>131</ID>
+      <DefaultText>[EN] "Osric's family history is important to him."
+[ZH] “奥斯尼克的家族历史对他来说很重要。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>132</ID>
+      <DefaultText>[EN] "Osric's on his own. He's the one who tried to have me ruined. Take this instead. For yourself."
+
+He gives you a nod and leaves.
+[ZH] “奥斯尼克他自己想办法吧。谁让他企图毁我的前程。不如拿去这个吧。给你自己的。”
+
+他朝你点了点头，离开了。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>133</ID>
+      <DefaultText>[EN] He looks down at the breastplate. "I hadn't thought of it that way." He pulls it off and hands it to you. "I hope this gives him some peace. And perhaps a reason to move on."
+
+He gives you a nod and leaves.
+[ZH] 他低头看着胸甲。“我从没那么想过。”他卸下盔甲，交给了你。“我希望这能给予他一丝安宁。也许能帮他继续他的新生活。”
+
+他朝你点了点头，离开了。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>134</ID>
+      <DefaultText>[EN] "After the way I've helped you, you're going to begrudge him this?"
+[ZH] “我这么帮了你，你却还对他怀恨在心？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>135</ID>
+      <DefaultText>[EN] "And he needs to get over it. You can see where being stuck in the past has gotten him.
+
+"Anyway, I must report back. Thank you again."
+[ZH] “他需要看开点。你也看到了，执著于过去把他弄得成了什么样子。
+
+“总之，我要回去汇报了。再次谢谢你。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>136</ID>
+      <DefaultText>[EN] "It's always nice to see you."
+[ZH] “很高兴见到你。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>137</ID>
+      <DefaultText>[EN] "You've given me a fresh perspective. Thank you."
+[ZH] “你让我了解到了不一样的观点。谢谢你。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>138</ID>
+      <DefaultText>[EN] Sagani frowns. "Outgrown it like an old sealskin coat? You adapt with the times, sure, but that's a bit naive."
+[ZH] 萨佳妮皱着眉。“他当过去是一件旧海豹皮衣，人长大了就不适合了？人确实是该适应时代，但他这话说得有点天真了。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>139</ID>
+      <DefaultText>[EN] "How leaders handle subordinates' defiance says a great deal about their ability to lead, don't you think?" Pallegina says with a wry smile.
+[ZH] “你可以从首领处理叛逆下属的方法中看到他们的领导能力。你难道不这么认为吗？”帕蕾吉娜苦笑着说道。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>140</ID>
+      <DefaultText>[EN] "Just what would he know about that? It's perfectly convenient for him to cast aspersions, what with his pedigree in the Knights." He folds his arms.
+
+He blinks at you. "It's a lie, of course. As should be perfectly obvious to someone as logical as you."
+[ZH] “他又知道些什么？以他在坩埚骑士团中出身，中伤别人的对他来说真是方便得很。”他叉着手。
+
+他朝你眨眨眼。“那当然是个谎言。像你这么有逻辑的人，肯定看得一清二楚。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>141</ID>
+      <DefaultText>[EN] "What good comes of this sentimentality? We've outgrown that past." He waves a shining gauntlet. "Sometimes, you need to move on."
+[ZH] “这等多愁善感又有什么益处？我们成长了，过去已经不适合我们。”他挥了一下戴着闪亮手套的手。“有时候，人得向前走。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>142</ID>
+      <DefaultText>[EN] "What does this mean to you?"
+[ZH] “这对你来意味着什么？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>143</ID>
+      <DefaultText>[EN] "Are you serious? This is my career! I've labored years for it. And it all hangs on some coincidence of a past life.
+
+"Any Dyrwoodan - rich or poor - can aspire to a position in the Crucible Knights. Anyone can rise to the rank of High Justice. Except for those of us born with the wrong soul. Tell me how that's reasonable."
+[ZH] “你是认真的吗？这是我的前程！我为了它做了多少年苦工！结果这一切全取决于前世的巧合。
+
+“任何鹿林人——无论贫富，都能成为坩埚骑士的一员。任何人都可以升职成为高义爵。唯一不可能的，就是那些有着错误灵魂的那些人。你告诉我，这算是讲道理吗。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>144</ID>
+      <DefaultText>[EN] "Are you serious? How would you like it if someone threatened to kick you out of your order, all for some coincidence of a past life you can't even remember?
+
+"Any Dyrwoodan - rich or poor - can aspire to a position in the Crucible Knights. Anyone can rise to the rank of High Justice. Except for those of us born with the wrong soul. Look at me and tell me that's reasonable."
+[ZH] “你是认真的吗？如果有人威胁着开除你，只因为你压根不记得的前世的巧合，你会作何感想？
+
+“任何鹿林人——无论贫富，都能成为坩埚骑士的一员。任何人都可以升职成为高义爵。唯一不可能的，就是那些有着错误灵魂的那些人。你告诉我，这算是讲道理吗。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+  </Entries>
+</StringTableFile>

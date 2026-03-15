@@ -1,0 +1,952 @@
+<?xml version="1.0" encoding="utf-8"?>
+<StringTableFile xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <Name>conversations\07_gilded_vale\07_cv_kolsc</Name>
+  <EntryCount>134</EntryCount>
+  <Entries>
+    <Entry>
+      <ID>1</ID>
+      <DefaultText>[EN] "Hold, sir, but a moment." A hooded man waits upon the road, clad in a green cloak. He strides forward to meet you as you approach, and at a closer distance his features are revealed for those of a younger man, though lined with weariness. 
+[ZH] “留步，先生，只要一会儿就好。”身着绿色斗篷、戴兜帽的男子似乎是在路边等你。在你靠近他的同时，他大步迎上前来。近看之下，他的容貌十分年轻，不过其中带着些许疲惫。</DefaultText>
+      <FemaleText>[EN] "Hold, madam, but a moment." A hooded man waits upon the road, clad in a green cloak. He strides forward to meet you as you approach, and at a closer distance his features are revealed for those of a younger man, though lined with weariness. 
+[ZH] “留步，女士，只要一会儿就好。”身着绿色斗篷、戴兜帽的男子似乎是在路边等你。在你靠近他的同时，他大步迎上前来。近看之下，他的容貌十分年轻，不过其中带着些许疲惫。</FemaleText>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>3</ID>
+      <DefaultText>[EN] "Ah, the helpful stranger. I'm glad you've come. Do you have news for us?" Kolsc's brows furrow. "Strange - I have not had word from the Keep. Have you succeeded? Is Raedric dead?" 
+[ZH] “乐于助人的陌生人。很高兴你来了。有消息吗？”寇沙皱了皱眉。“奇怪了——我没听到要塞那里有任何音讯。你成功了吗？瑞德利克死了吗？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>4</ID>
+      <DefaultText>[EN] "We heard that you had moved against the keep. And yet we have arrived too late. But a moment earlier, and I would have heard his dying breath... No matter." 
+[ZH] “我们一听说你对城堡发动了攻击就马上赶来，但还是来迟了。早到一会儿的话，我就能看到他垂死的样子了……算了。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>6</ID>
+      <DefaultText>[EN] "What is it you want me to do?" 
+[ZH] “你想要我怎么做？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>7</ID>
+      <DefaultText>[EN] "Who are you?"
+[ZH] “你是谁？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>8</ID>
+      <DefaultText>[EN] "I'd rather not get involved." 
+[ZH] “我可不想掺和。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>10</ID>
+      <DefaultText>[EN] The man nods, standing a little straighter. "It is a grim task that I ask of you, but I assure you, there is no other option. Lord Raedric must be stopped." 
+[ZH] 那人点了点头，稍微挺直了身子。“我托付你的这项任务是很严酷，但我向你保证，已经没有其它选择了。必须阻止瑞德利克领主。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>11</ID>
+      <DefaultText>[EN] "I will find Raedric and deal with him."
+[ZH] “我会找到瑞德利克并解决他的。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>14</ID>
+      <DefaultText>[EN] "I see." Kolsc watches you a moment, taking a cautious step back. "He would, of course. Whatever else Raedric is, the man is no fool, nor would he miss an opportunity to poison my allies against me." 
+[ZH] “明白了。”寇沙盯着你看了一会，警觉地退后了一步。“他当然会。无论瑞德利克为人如何，他绝不傻。他绝不会错过蛊惑我盟友，让我们反目成仇的机会。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>15</ID>
+      <DefaultText>[EN] "Gilded Vale will not survive if it continues to suffer Lord Raedric's rule. He must be stopped."
+[ZH] “如果瑞德利克继续统治，饰金谷将不复存在。必须阻止他。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>20</ID>
+      <DefaultText>[EN] "Only a man determined to see Gilded Vale restored to its former glory. There was a time, stranger, when Gilded Vale was worthy of its name. The wheat shone like gold on the hills, and the village's people lived well." 
+[ZH] “不过是一个决心要恢复饰金谷昔日辉煌的男人。陌生人啊，昔日的‘饰金谷’可是名副其实的。麦田如金子般灿烂，而且村里的人们也生活富足。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>21</ID>
+      <DefaultText>[EN] "And what has become of it now? Whatever has caused the blight upon our lands, it is not the fault of its people. Raedric looks to punish us for crimes we have not committed, and in turn he is blind to his own." 
+[ZH] “而现在呢？无论是什么引起的灾祸，全都与这里的人民无关。瑞德利克以那些我们不曾犯过的罪行而惩罚着我们，却无视了自己所犯的罪行。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>22</ID>
+      <DefaultText>[EN] "I am not. And he will pay for what he has done. I, Kolsc, swear it by the flame." 
+[ZH] “我不会那样。而他会为他所做的一切付出代价的。我，寇沙，以圣火之名起誓。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>36</ID>
+      <DefaultText>[EN] "Too long has Gilded Vale suffered under Raedric's madness. He would cure Waidwen's Legacy by ensuring there are none alive in the village to be afflicted. I fear his own wife, Ygrid, may be at risk. The man has no mercy in him." 
+[ZH] “饰金谷经受瑞德利克的疯狂统治已经太久了。瑞德利克对维德温的遗祸的对策，就是确保村里不剩一个会染上遗祸的的活人。我担心他自己的妻子，茵格莉德，也有生命危险。那个男人残暴无情、毫无怜悯之心。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>38</ID>
+      <DefaultText>[EN] "Fling him from the ramparts, or else cut his head from his shoulders. I care not. Once his throne lies empty, Gilded Vale will have the stewardship that it deserves."
+[ZH] “将他赶出要塞，或者杀了他。我无所谓。只要他下台，空出宝座，饰金谷就会有与之相称的人来管理。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>39</ID>
+      <DefaultText>[EN] "Then I commend you on your courage, and thank you for your assistance. But I would not send you onward without due warning." 
+[ZH] “我赞许你的勇气，也对你的帮助表示感激。但在派你去之前，我得提醒你。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>41</ID>
+      <DefaultText>[EN] "Nedmar can help you reach Raedric, but he resides in the upper level of Raedric's Hold, protected by guards and mercenaries. You will have to keep to the shadows, if you mean to reach him without alarming the entire keep."
+[ZH] “耐德玛可以帮你找到瑞德利克，但他居住在瑞德利克堡的上层，那里有很多佣兵和守卫。如果你打算找到他而不惊动整个要塞的话，你就必须保持隐匿。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>42</ID>
+      <DefaultText>[EN] "A frontal assault would be unwise. If you would brave it, you could follow our steps, and seek out the entrance to the sewers at the eastern edge of the moat." He looks away. "But several of my men were captured. It may be the entrance has been found, and sealed anew." 
+[ZH] “直接从正门破门而入，可不是明智之举。如果你敢冒险的话，你可以跟随我们的脚步，在护城河东侧附近寻找下水道的入口。”他扭头看向别处。“但我的一些部下被抓住了。也有可能，他们已经发现了入口，并且把它封死了。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>43</ID>
+      <DefaultText>[EN] "Those men were under my command. I would be in your debt, if you found some means of helping them." 
+[ZH] “那些人是我的手下。如果你找到方法帮助他们的话，我将感激不尽。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>44</ID>
+      <DefaultText>[EN] "Raedric's Hold is crawling with soldiers and sellswords, all loyal to Raedric. They will not take kindly to intruders. In truth, they will be all the more alert for our failed efforts." 
+[ZH] “瑞德利克堡到处都是忠于瑞德利克的士兵和佣兵。他们很不善待入侵者。实际上，因为我们屡次入侵失败，他们现在变得更加警觉。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>45</ID>
+      <DefaultText>[EN] "Once you make it inside, seek out my old friend, Nedmar. He is the high priest - Berathian, now that the Shining God is fallen. A good man, in difficult circumstances. He will listen to reason." 
+[ZH] “你一旦设法进入了要塞，就去寻找我的老朋友，耐德玛。他是个大祭司，不过现在是贝拉斯的了，毕竟‘闪耀之神’已经陨落了。他是这困难时候鲜有的好人。他会讲道理的。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>46</ID>
+      <DefaultText>[EN] "Very well. I'm off."
+[ZH] “那好吧。我这就出发。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>47</ID>
+      <DefaultText>[EN] "Thank you for the advice. I will make good use of it."
+[ZH] “谢谢你的建议。我会牢记的。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>48</ID>
+      <DefaultText>[EN] "I'll carve my own path through. More fun that way." 
+[ZH] “我会杀出条道来的。那样更有趣。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>49</ID>
+      <DefaultText>[EN] "No sense in wasting resources if it isn't necessary. I'll keep your advice in mind."
+[ZH] “没必要的话，就不用浪费资源。我会牢记你的建议。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>50</ID>
+      <DefaultText>[EN] "I consider it a blessing from the gods that I have found someone that understands honor and duty. May Magran bring you victory, friend. I wish you luck." 
+[ZH] “神明有灵，我终于找到了一个懂得荣誉和使命的人。我的朋友，愿玛珈岚保佑你能取得胜利。祝好运。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>51</ID>
+      <DefaultText>[EN] Kolsc studies you for a moment. "So be it. So long as you remember who the real enemy is. Gods guide you, stranger." 
+[ZH] 寇沙打量着你。“那就这样吧。只要你还记得真正的敌人是谁。陌生人，愿神明保佑你。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>52</ID>
+      <DefaultText>[EN] "Spoken like a tactician. Keep your wits about you and I am sure you will prove the victor. I await word of your success." 
+[ZH] “说得不错，像个谋士。保持冷静、随机应变，我相信你会取得胜利的。我静候佳音。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>54</ID>
+      <DefaultText>[EN] "I spoke with Raedric. He had some interesting things to say about you."
+[ZH] “我跟瑞德利克谈过了。他掌握着不少你的有趣事情。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>59</ID>
+      <DefaultText>[EN] "Whatever he has told you, Raedric's crimes are real. He will go on murdering his own people. His family." Kolsc's lip curls. "What manner of lord is that? He lacks the honor of a mad dog." 
+[ZH] “无论瑞德利克他跟你说了什么，他的罪行是切切实实的。他会继续杀害他的子民。他的家人。”寇沙卷着嘴唇。“那算什么大人？他甚至不如可耻的疯狗。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>60</ID>
+      <DefaultText>[EN] [Attack] "You're the honorless one. You used me to try and usurp Raedric's throne."
+[ZH] [攻击]“你才可耻。你利用我，妄图夺取瑞德利克的王座。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>61</ID>
+      <DefaultText>[EN] "I'll consider your words. Perhaps I was too hasty."
+[ZH] “我会认真考虑你所说的话。也许我太轻率了。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>62</ID>
+      <DefaultText>[EN] "Then may the gods bring you victory, friend. I wish you luck." 
+[ZH] “朋友，愿神明保佑你能取得成功。祝好运。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>65</ID>
+      <DefaultText>[EN] "I see." Kolsc frowns. "Well, perhaps you will change your mind once you realize that you are not exempt from Raedric's excesses. When you witness the depths of his crimes." 
+[ZH] “我明白了。”寇沙皱了皱眉。“好吧，或许当你意识到自己也无法幸免于瑞德里克的暴行时，你就会改变主意。等到你亲眼目睹他的罪行有多么深重时。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>68</ID>
+      <DefaultText>[EN] "I must gather my allies. The Hold lies due east. I have ears there, and will await word of some change, in the happy event that you should change your mind." He bows again. "Perhaps we will meet again." 
+[ZH] “我得去召集我的盟友。那堡垒就在正东方。那里有我的眼线。如果你能改变心意，肯定能给他们带来佳音。”他再次鞠了下躬。“或许我们还会再见。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>69</ID>
+      <DefaultText>[EN] "Come, men - clear these bodies from the hall." With that, Kolsc strides eagerly towards the throne. 
+[ZH] “快点——清理掉大堂内的尸体。”寇沙一边说着，一边急切得大步走向王座。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>70</ID>
+      <DefaultText>[EN] "Forgive me, friend - there is much to do. But we will not forget what you have done for us." 
+[ZH] “朋友，抱歉了。要做的事情太多了。但我们绝不会忘记你为我们所做的一切。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>73</ID>
+      <DefaultText>[EN] He appears to be favoring his left leg as he walks, and there is a dark stain upon the fabric of his trousers, under the knee. Even so, he greets you with a polite bow. 
+[ZH] 他走路时似乎偏袒左腿，裤子膝盖下方有一块深色污渍。尽管如此，他还是礼貌地向你鞠躬。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>74</ID>
+      <DefaultText>[EN] "It seems that you have done dear Aufra a great service." The man nods towards the nearby house. "Anslög's Compass is a dangerous place, and yet you were willing to venture there to help her." 
+[ZH] “你帮了埃芙拉大忙。”那人朝附近屋子点了下头。“安斯罗格的罗经是个危险的地方，而你依旧愿意冒险去那里帮助她。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>75</ID>
+      <DefaultText>[EN] "I take it we'll be spared the sight of pitchforks and torches outside of our mill?" The man grins crookedly. "Good work, settling that feud. No doubt Trumbel will sleep more easily." 
+[ZH] “我看我们不用担心看到磨坊外面有拿着火把和叉子的暴民了吧？”那人咧着嘴笑着。“解决了那纠纷，干得漂亮。塔贝尔肯定会睡得更加安心。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>76</ID>
+      <DefaultText>[EN] "I imagine Tuatanu was very grateful for the return of his supplies. He is a good smith. A good man, at that. Beholden to a cruel master, but a good man." 
+[ZH] “我想图塔努一定非常感激他的补给物资回来了。他是一位好铁匠，也是一个好人。虽然他被迫服侍一个残暴的主子，但他仍然是一个好人。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>77</ID>
+      <DefaultText>[EN] "Gilded Vale needs such courage, in these dark times. Stout hearts, willing to do what is necessary to save these people." He turns to look out over the village. "Can I count you among that number?" 
+[ZH] “在这般黑暗时刻，饰金谷需要这样的勇敢之人。需要能尽全力拯救这些人的勇士。”他转头俯瞰着村庄。“我能指望你是那类人吗？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>78</ID>
+      <DefaultText>[EN] "Gilded Vale is full of such people. People who deserve better than to watch their home descend into fear and madness." He turns to look out over the village. "I aim to save them. And I would ask your help in doing so." 
+[ZH] “饰金谷全是那样的人。那些人该有更好的生活，而非看着家庭陷入恐惧和疯狂之中。”他转头俯瞰着村庄。“我旨求拯救他们。我希望你能帮助我去拯救他们。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>79</ID>
+      <DefaultText>[EN] "Gilded Vale has seen too much conflict, these days. The loss of far too many lives, at the behest of fear and starvation. The village will not survive, unless we come together to save it. I would seek your help, stranger, in this task." 
+[ZH] “饰金谷见证了太多的冲突，太多人因恐惧和饥饿而丧生。如果我们不团结起来拯救这村庄的话，那它可能无法继续幸存下去。陌生人，我需要你的帮助来拯救这村庄。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>80</ID>
+      <DefaultText>[EN] "By what right would you unseat a thayn of the Dyrwood?" 
+[ZH] “你有什么权利来推翻鹿林的子爵？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>81</ID>
+      <DefaultText>[EN] "[Lie.] Of course. I'm a very helpful person." 
+[ZH] “[说谎]当然。我乐于助人。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>83</ID>
+      <DefaultText>[EN] "You lied to me." 
+[ZH] “你撒谎。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>84</ID>
+      <DefaultText>[EN] "No. Nor do I mean to do it." 
+[ZH] “不。我不打算那么做。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>85</ID>
+      <DefaultText>[EN] [Leave] "Not yet. I'll return when it is done." 
+[ZH] [离开]“还没。完成之后，我再回来。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>86</ID>
+      <DefaultText>[EN] "Lord Raedric has asked me to rid him of a nuisance. He makes a far more useful ally."
+[ZH] “瑞德利克领主要我帮他铲除掉一个讨厌家伙。他是个更有价值的盟友。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>87</ID>
+      <DefaultText>[EN] "Was it convincing, then? This final, desperate effort of a man who saw, standing before him, an end to his years of cruelty? The whole of his family worshiped Eothas, before the Saint's War, and now he strives to make up for their misplaced faith by shedding his mercy."
+[ZH] “很有说服力，对不？看到他数年残暴统治的终结而所做的这最后、孤注一掷的努力？在圣战之前，他整个家族都崇拜俄撒斯，现在他靠残暴无情来弥补家族所崇拜的错误信仰。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>88</ID>
+      <DefaultText>[EN] "Very well. I'll return with Raedric's head." 
+[ZH] “那好吧。我会带着瑞德利克的头回来的。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>89</ID>
+      <DefaultText>[EN] Kolsc nods, expression relieved. "Put a blade through his heart. That will be enough." 
+[ZH] 寇沙点了点头，表情释然。“刺穿他的心脏。那样就够了。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>90</ID>
+      <DefaultText>[EN] "That is all I could ask of you. Think on it. I'm sure you will make the right decision." 
+[ZH] “那就是我要求的一切。好好考虑下吧。相信你会做出正确的决定。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>91</ID>
+      <DefaultText>[EN] [Attack.] "Save your words. You won't trick me twice." 
+[ZH] [攻击]“省省吧。你不可能连着骗我两次。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>93</ID>
+      <DefaultText>[EN] "It depends. I do not help others out of charity."
+[ZH] “这得看你了。我可不会因为仁慈而去帮别人。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>94</ID>
+      <DefaultText>[EN] "I see." His tone belies some disappointment. "Well, if I cannot appeal to your sense of justice, perhaps your... practical nature will suffice. For the task I ask of you would improve all our fortunes." 
+[ZH] “明白了。”他的话语中带着些许失望。“好吧，如果我不能呼吁你拿出正义感，也许拿出你的实用主义就够了。因为我所请求的任务会改善我们的命运。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>95</ID>
+      <DefaultText>[EN] "I would have used you, yes - to save us all. It seems I chose poorly." He unsheathes his sword. "So be it. I'm sorry, friend. We will have to bring about Gilded Vale's salvation without you." 
+[ZH] “我本想利用你，没错——拯救我们所有人。看来我选错了人。”他拔出了剑。“那就这样吧。抱歉，朋友。看来我们得靠自己来拯救饰金谷了。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>96</ID>
+      <DefaultText>[EN] "So be it. I'm sorry I could not convince you, friend. I will see to it you are given a proper burial." 
+[ZH] “那就这样吧。朋友，未能说服你，我感到很遗憾。我会确保好好埋葬你的。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>97</ID>
+      <DefaultText>[EN] Kolsc frowns, taking a cautious step back. "How do you mean? Have you lost your conviction? I assure you, there is no nobler cause than this. It falls to us to rid the land of tyrants, for they will not fall of their own accord." 
+[ZH] 寇沙皱起眉，警惕地后退了一步。“你什么意思？你失去信仰了吗？我向你保证，没有比这更崇高的事业了。这片土地上的暴君该由我们来铲除，毕竟他们可不会自己倒台。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>98</ID>
+      <DefaultText>[EN] "Yes? Is there something else?" 
+[ZH] “还有别的事吗？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>99</ID>
+      <DefaultText>[EN] "Lied to you? How have I deceived you?" Kolsc watches you a moment, before realization dawns on him. "Ah. Raedric has filled your head with poison. He's no fool. Nor would he miss an opportunity to turn my allies against me." 
+[ZH] “欺骗你？我怎么欺骗你了？”寇沙注视着你，随后才有所明白。“啊。瑞德利克毒害了你的思想。他可不傻。他也不会错过机会来摆布我的盟友，好让我们反目成仇。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>100</ID>
+      <DefaultText>[EN] Kolsc's expression goes cold. "I see. I regret that I could not convince you. I hoped that the serpent's poisoned tongue would not claim another fool - but I was wrong." 
+[ZH] 寇沙的表情变得冷酷。“我明白了。我没能说服你，真是可惜。我曾希望那条毒蛇的花言巧语不会再说服一个傻瓜，但我错了。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>101</ID>
+      <DefaultText>[EN] "I do not know your purpose in traveling this road, friend, but I would warn you against it." He gestures up the path with a sweep of his arm. "For the keep beyond belongs to that tyrant which calls himself lord of Gilded Vale." 
+[ZH] “朋友，我不知道你在这路上旅行有何目的，但我还是得劝你回去。”他手臂一挥，指向那道路。“因为那远处的要塞属于那自称为‘饰金谷领主’的暴君。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>102</ID>
+      <DefaultText>[EN] "Like many tyrants, he has surrounded himself with stronger men and women for fear of retribution." The man smiles thinly. "We should all welcome the assistance of a brave fellow such as yourself, but still I think you would fare better with some allies." 
+[ZH] “像其他暴君一样，他身边都是比他强壮的侍卫，生怕遭到报应。”那人冷冷一笑。“我们都应该欢迎像妳这样勇敢的人帮忙，但我想妳还是找几个盟友比较好。”</DefaultText>
+      <FemaleText>[EN] "Like many tyrants, he has surrounded himself with stronger men and women for fear of retribution." The man smiles thinly. "We should all welcome the assistance of a brave woman such as yourself, but still I think you would fare better with some allies." 
+[ZH] “像其他暴君一样，他身边都是比他强壮的侍卫，生怕遭到报应。”那人冷冷一笑。“我们都应该欢迎像妳这样勇敢的女人帮忙，但我想妳还是找几个盟友比较好。”</FemaleText>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>103</ID>
+      <DefaultText>[EN] "Like many tyrants, he has surrounded himself with stronger men and women for fear of retribution." The man smiles thinly. "And so you are warned. If you would press on despite that, however, I wonder if we might not help one another." 
+[ZH] “像其他暴君一样，他身边都是比他强壮的侍卫，生怕遭到报应。”那人冷冷一笑。“那么我已经警告过你了。如果你还愿意勇闯虎穴，那么我想，我们说不定可以互相帮助。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>104</ID>
+      <DefaultText>[EN] "Who are you?" 
+[ZH] “你是谁？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>105</ID>
+      <DefaultText>[EN] "Who is this tyrant you speak of?" 
+[ZH] “你说的这暴君是谁？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>106</ID>
+      <DefaultText>[EN] "Thank you for the warning. Perhaps I will return later." 
+[ZH] “谢谢你的警告。我也许会再回来。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>107</ID>
+      <DefaultText>[EN] "I can handle any threat on my own." 
+[ZH] “我一个人就能搞定任何威胁。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>108</ID>
+      <DefaultText>[EN] "I hope that you will." The man's expression grows somber. "For we are sorely in need of assistance. You might speak with Pasca at the Black Hound. She can put you in contact with reliable individuals. And if you should find your situation improved, I entreat you - Lord Raedric must be stopped." 
+[ZH] “但愿如此。”那人的表情变得凝重。“因为我们非常需要帮助。你可以去黑猎犬里找帕丝卡谈谈。她可以给你联系些可靠的人。如果你觉得自己准备好了，我恳请你——必须阻止瑞德利克领主。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>109</ID>
+      <DefaultText>[EN] "Then perhaps you will fare better than we have." The man's expression grows somber. "Listen - there is not much time, and if you would hazard your life for curiosity, perhaps you will do the same for a nobler purpose." 
+[ZH] “那也许你的运气会比我们好。”那人的表情变得凝重。“听着——时间不多了，如果你愿意为了好奇心冒险，也许你也会为了更崇高的目的而这么做。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>110</ID>
+      <DefaultText>[EN] "Whatever your reasons, I can promise you that your aid will not go unrewarded. Lord Raedric has amassed the spoils of a long reign. End it, and you may take your fill." 
+[ZH] “无论你有什么理由，我保证：你的帮助将会有慷慨回报。瑞德利克领主统治期间积累了大量财富。结束这一切之后，少不了你的份。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>112</ID>
+      <DefaultText>[EN] "Too long has Gilded Vale suffered under Raedric's madness. He would cure Waidwen's Legacy by ensuring there are none alive left in the village to be afflicted. I fear his own wife, Ygrid, may be at risk. The man has no mercy in him." 
+[ZH] “饰金谷在瑞德利克的疯狂统治下已经苦不堪言了。他为了根除维德温的遗祸，甚至愿意把村里的人都杀光，一个不留。我担心他的妻子茵格莉德也可能遭到毒手。那个男人残暴无情、毫无怜悯之心。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>113</ID>
+      <DefaultText>[EN] "I would face him myself, and put a blade through his rotten heart. But our last attempt proved costly, and Lord Raedric has called for reinforcements. Our time grows short, and in such times I must beg assistance where I can." 
+[ZH] “我真想亲手宰了他，一刀刺穿他腐烂的心脏。可是我们上次的行动付出了惨重的代价，瑞德利克已经召集了援军。我们的时间越来越少，在这种情况下，我不得不向各方求援。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>114</ID>
+      <DefaultText>[EN] "I go now to gather what allies I have. Brave the keep if you dare. See Raedric into his grave, and Gilded Vale will count you as its savior." The man bows again. "May the gods guide your arm." 
+[ZH] “我现在就去召集我的盟友。如果你敢勇闯要塞，送瑞德利克入土，那么饰金谷就会把你视为救星。”那人再次鞠了下躬。“愿众神指引你的手臂。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>115</ID>
+      <DefaultText>[EN] "We have not stood idle. My people and I breached the defenses, intent on ending Raedric's rule ourselves. We entered through the sewers, under cover of night. But we were routed." His face darkens. "There are... dark creatures, down there in the dungeons. The work of Raedric's animancer." 
+[ZH] “我们也没闲着。我和我的手下攻破了防御，打算亲手结束瑞德利克的统治。我们在夜幕的掩护下，从下水道潜入。但我们被打败了。”他的脸色变得阴沉。“在地牢深处有着……黑暗的生物。那是瑞德利克的铸魂师的杰作。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>116</ID>
+      <DefaultText>[EN] "It falls to you. Lord Raedric has called for further reinforcements, and soon there will be no stopping him. Our time grows short, and in this hour I must beg assistance where I can." 
+[ZH] “这事就落在你身上了。瑞德利克已经召集了更多的援军，再过不久就没人能阻止他了。我们时间不多了，在这种情况下，我不得不向各方求援。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>118</ID>
+      <DefaultText>[EN] He glances down at his wound. "But it is not the leg which pains me. We have lost too many to Raedric's defenses. This is why I would turn to you, now, for assistance." 
+[ZH] 他低头看了看自己的伤口“但使我痛苦的并不是这腿伤。我们在瑞德利克的防御下损失了太多人。这就是我现在向你寻求帮助的原因。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>119</ID>
+      <DefaultText>[EN] "He will not be rid of me so easily. If I must march on the Hold with all of Gilded Vale at my back, I will see him pay for what he has done. You will be only the first of his allies to fall." 
+[ZH] “我可不会那么轻易就被他铲除掉。如果我必须朝要塞进军，还有着整个饰金谷的支援，我会确保他会为所做的一切付出代价。而你会成为他第一个倒下的盟友。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>120</ID>
+      <DefaultText>[EN] "Please - Lord Raedric will not stop. He will go on murdering his own people. He has already murdered his family." Kolsc's lip curls. "What manner of lord is that? He is an honorless dog." 
+[ZH] “拜托了——瑞德利克是不会停手的。他会继续杀害他的子民。他已经杀害了他的家人。”寇沙撇嘴道。“那算什么领主？他是条无耻的狗。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>121</ID>
+      <DefaultText>[EN] [Attack.] "I have made my choice. Defend yourself." 
+[ZH] [攻击]“我做了我的选择。做好准备吧。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>122</ID>
+      <DefaultText>[EN] [Attack.] "Lord Raedric sends his regards." 
+[ZH] [攻击]“瑞德利克领主代我向你问好。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>123</ID>
+      <DefaultText>[EN] [Leave] "I'll be going." 
+[ZH] [离开]“我走了。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>124</ID>
+      <DefaultText>[EN] Kolsc unsheathes his blade. "To arms, comrades! There is a traitor among us!" 
+[ZH] 寇沙拔出了剑。“同伴们，拿起武器来！我们之中出了叛徒！”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>125</ID>
+      <DefaultText>[EN] "Perhaps things are different abroad, stranger, but here in the Dyrwood we do not bow before self-made lords, nor suffer the cruel whims of nobles that do not deserve their titles." 
+[ZH] “陌生人，也许在其它地方，事情有所不同。但在鹿林，我们可不会对自封的领主屈膝，也不愿受那些配不上其头衔的贵族们残忍摆布。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>126</ID>
+      <DefaultText>[EN] "Lord Raedric has proven himself incapable of just rule. He has brought his fate upon himself." 
+[ZH] “瑞德利克领主已经证明了他自己做不到公正统治。这个下场是他自作自受。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>128</ID>
+      <DefaultText>[EN] "Raedric." He turns his head to spit upon the ground. 
+[ZH] “瑞德利克。”他转头，朝地上吐了口唾沫。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>129</ID>
+      <DefaultText>[EN] "He is Raedric the VII, descended from the great Aedyran house that allied with Dyrwood during the revolution. The Raedrics have been stewards of the Gilded Vale ever since. They were once worthy of their charge." 
+[ZH] “他是瑞德利克七世，在革命期间与鹿林联盟的聚鹿家族的后裔。自那之后，瑞德利克家族就一直是饰金谷的管理人。他们曾经很胜任。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>130</ID>
+      <DefaultText>[EN] "But no longer. The House of Raedric is led by an oppressor. One who believes that he can purge the curse of Waidwen's Legacy from these lands through force and fire."
+[ZH] “但现已不再是了。瑞德利克家族现在由暴君所率领。他相信他可以靠武力和大火来清除维德温的遗祸。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>131</ID>
+      <DefaultText>[EN] "You have seen the tree, at the center of Gilded Vale. It has stood there since before the first house was raised. And now it is testament to Raedric's cruelty. Every week there are more bodies." He shakes his head. "We must put an end to it." 
+[ZH] “你一定看到了饰金谷中心的那棵树。它在建造第一所房子前，就已经立在那里了。现在它成了瑞德利克暴行的见证人。每周都有新的尸体。”他摇了摇头。“我们必须结束这一切。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>132</ID>
+      <DefaultText>[EN] "It is done. The tyrant is dead, and our village is free to move into a greater future. Gilded Vale owes you a great debt. I owe you a great debt - you have accomplished what I could not." 
+[ZH] “结束了。暴君死了，我们的村庄再次有了光明的未来。饰金谷欠你个大人情。我欠你个大人情——你办到了我办不成的事。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>133</ID>
+      <DefaultText>[EN] "Take what rewards you care to from Raedric's vaults. You have earned them twice over." Kolsc looks over the throne room, smiling. "There is much to do. We must send word to the erl, of course. Revoke the cruel laws Raedric has instated..." 
+[ZH] “去瑞德利克的宝库里拿你想拿的奖赏吧。那些是你应得的。”寇沙微笑地看着王座大殿。“还有很多事要做。我们得给伯爵传话。废除瑞德利克颁布的那些残酷律法……”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>134</ID>
+      <DefaultText>[EN] "But do not think we will forget your assistance. You have brought about great change. Take pride - everyone will remember this moment." 
+[ZH] “但我们是不会忘记你的帮助的。你给此地带来了重大变革。要感到自豪——每个人都会铭记这一刻。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>135</ID>
+      <DefaultText>[EN] "Who are you?" 
+[ZH] “你是谁？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>136</ID>
+      <DefaultText>[EN] "Only a man determined to see Gilded Vale restored to its former glory. There was a time, stranger, when Gilded Vale was worthy of its name. The crops gleamed like gold, and the village's people lived well." 
+[ZH] “不过是一个决心要恢复饰金谷昔日辉煌的男人。陌生人啊，昔日的‘饰金谷’可是名副其实的。麦田如金子般灿烂，而且村里的人们也生活富足。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>137</ID>
+      <DefaultText>[EN] "And what has become of it now? Whatever has caused the blight upon our lands, it is not the fault of its people. Raedric looks to punish us for crimes we have not committed, and in turn he is blind to his own." 
+[ZH] “而现在呢？无论是什么引起的灾祸，全都与这里的人民无关。瑞德利克以那些我们不曾犯过的罪行而惩罚着我们，却无视了自己所犯的罪行。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>138</ID>
+      <DefaultText>[EN] "I am not. And he will pay for what he has done. I swear it by the flame." 
+[ZH] “我不会那样。我以圣火之名发誓。他会为他所做的一切付出代价。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>139</ID>
+      <DefaultText>[EN] "Only a man determined to see Gilded Vale restored to its former glory. There was a time, stranger, when Gilded Vale was worthy of its name. The crops gleamed like gold, and the village's people lived well." 
+[ZH] “不过是一个决心要恢复饰金谷昔日辉煌的男人。陌生人啊，昔日的‘饰金谷’可是名副其实的。麦田如金子般灿烂，而且村里的人们也生活富足。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>140</ID>
+      <DefaultText>[EN] "And what has become of it now? Whatever has caused the blight upon our lands, it is not the fault of its people. Raedric looks to punish us for crimes we have not committed, and in turn he is blind to his own." 
+[ZH] “而现在呢？无论是什么引起的灾祸，全都与这里的人民无关。瑞德利克以那些我们不曾犯过的罪行而惩罚着我们，却无视了自己所犯的罪行。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>141</ID>
+      <DefaultText>[EN] "I am not. And he will pay for what he has done. I, Kolsc, swear it by the flame." 
+[ZH] “我不会那样。而他会为他所做的一切付出代价的。我，寇沙，以圣火之名起誓。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>142</ID>
+      <DefaultText>[EN] "Perhaps you could come with me." 
+[ZH] “也许你可以跟我一起走。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>143</ID>
+      <DefaultText>[EN] "I sorely wish that I could. But I would only hinder you further. One of Raedric's lickspittles slipped a dagger in my leg before he fell. May he be half so lucky in the next life." 
+[ZH] “我希望我可以。但我只会进一步妨碍你。瑞德利克的走狗在死前，刺伤了我的腿。希望他下辈子能有一半那么走运。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>144</ID>
+      <DefaultText>[EN] "Perhaps you could come with me." 
+[ZH] “也许你可以跟我一起走。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>145</ID>
+      <DefaultText>[EN] "I sorely wish that I could. But I would only hinder you further. One of Raedric's lickspittles slipped a dagger in my leg before he fell. May he be half so lucky in the next life." 
+[ZH] “我希望我可以。但我只会进一步妨碍你。瑞德利克的走狗在死前，刺伤了我的腿。希望他下辈子能有一半那么走运。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>146</ID>
+      <DefaultText>[EN] He glances down at his wound. "But it is not the leg which pains me. We have lost too many to Raedric's defenses. This is why I would turn to you, now, for assistance." 
+[ZH] 他低头看了看自己的伤口“但使我痛苦的并不是这腿伤。我们在瑞德利克的防御下损失了太多人。这就是我现在向你寻求帮助的原因。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>147</ID>
+      <DefaultText>[EN] "I don't know about the golden crops, but there were less flies, anyway."
+[ZH] “我不知道金黄的麦田，但至少苍蝇是比较少。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>148</ID>
+      <DefaultText>[EN] "I don't know about the golden crops, but there were less flies, anyway."
+[ZH] “我不知道金黄的麦田，但至少苍蝇是比较少。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>149</ID>
+      <DefaultText>[EN] "He's going to owe us more than some rubble-strewn plot of land after this..."
+[ZH] “在这之后……他欠我们的可不止一块满是碎石的土地……”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>150</ID>
+      <DefaultText>[EN] Bank Node 150
+[ZH] </DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>151</ID>
+      <DefaultText>[EN] "Lord Raedric is clearly mad, but I don't think the ducs would appreciate me being involved in a Dyrwoodan coup... "
+[ZH] “瑞德利克明显是疯了，但我想公爵们可不希望我卷入鹿林的一场政变……”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>152</ID>
+      <DefaultText>[EN] "Such madness is born of this crisis... that a man would murder his own wife... find no love for his own helpless children..."
+[ZH] “这场灾难造就了这般疯狂……使他杀死了他的妻子，无视他那无助的子女……”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>154</ID>
+      <DefaultText>[EN] "I don't know about the golden crops, but there were less flies, anyway."
+[ZH] “我不知道金黄的麦田，但至少苍蝇是比较少。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>155</ID>
+      <DefaultText>[EN] "It used to be this way in the Republics as well. These days the ducs pay the agitators to put down their pitchforks. It works, usually." 
+[ZH] “共和国以前也是这样。现在公爵付钱给煽动者，让他们放下草叉。通常情况下，还算管用。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>156</ID>
+      <DefaultText>[EN] Bank Node 156
+[ZH] </DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>157</ID>
+      <DefaultText>[EN] "We extend the same courtesy to gods that don't deserve their titles as well."
+[ZH] “我们对那些配不上其头衔的神明也致以同样的敬意。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>158</ID>
+      <DefaultText>[EN] Aloth's eyes narrow. "And I suppose this fellow thinks he'd make a better lord? I've heard this one before."
+[ZH] 亚洛斯瞇起双眼。“我猜这家伙以为他能做个更好的领主？我以前听过这套话。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>159</ID>
+      <DefaultText>[EN] Durance chortles, nearly choking on his own disdain. "'Shining God.' He never shone so brightly as when the bomb took him.
+
+"The moniker is obsolete now. Ash does not shine." 
+[ZH] 杜兰斯蔑视地咯咯笑了下，差点呛住。“‘闪耀之神’。在炸弹炸死他的那一刻，他是那么得闪亮。
+
+“那名号已经过时了。灰烬可不会闪亮。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>160</ID>
+      <DefaultText>[EN] "There's merit in this path, Watcher. Many lessons to be taught, and many at the keep in need of teaching."
+[ZH] “这其中有好处，灵视者。要教很多事务，要塞内的许多人也需要教导。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>161</ID>
+      <DefaultText>[EN] "A wise choice."
+[ZH] “明智的选择。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>163</ID>
+      <DefaultText>[EN] "Be nice if he wished us a few extra rebels and maybe a catapult while we're at it."
+[ZH] “在我们忙活的时候，要是他给我们提供几个额外的叛军，或许还有一台投石车，就好了。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>165</ID>
+      <DefaultText>[EN] "I hope that you will. I have heard of the deeds you have already performed in service of our lands. We are sorely in need of one such as you." 
+[ZH] “希望你会那样。我听说了你在我们土地上所做的一切。我们亟需像你这样的人。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>166</ID>
+      <DefaultText>[EN] "You might speak with Pasca at the Black Hound. She can put you in contact with reliable individuals. And if you should find your situation improved, I entreat you - Lord Raedric must be stopped. If we do not stand against him, no one else will." 
+[ZH] “你可以跟黑猎犬里的帕丝卡谈谈。她可以给你联系些值得信赖的人。如果你想改善情况的话，我恳求你阻止瑞德利克领主。如果我们不起来反抗他的话，就没人反抗他了。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>167</ID>
+      <DefaultText>[EN] "Gilded Vale has a great guardian in you. I hear your name spoken often. Be proud, my friend." 
+[ZH] “饰金谷有你这样的守护者。我经常听到人们谈起你的名字。引以为豪吧，朋友。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>168</ID>
+      <DefaultText>[EN] "Whatever ill you have done since... I know that you can accomplish great things."
+[ZH] “无论你做了什么恶事……我知道你会完成伟大的事情。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>169</ID>
+      <DefaultText>[EN] "You are an honest man, and by my honor, I will treat you in kind. We are on the same side, my friend." 
+[ZH] “你为人坦诚。我以名誉担保，我会友善待你。朋友，我们处于同一战线。”</DefaultText>
+      <FemaleText>[EN] "You are an honest woman, and by my honor, I will treat you in kind. We are on the same side, my friend." 
+[ZH] “你为人坦诚。我以名誉担保，我会友善待你。朋友，我们处于同一战线。”</FemaleText>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>170</ID>
+      <DefaultText>[EN] "Whatever small deception I may have achieved, I did so for a good purpose." Kolsc pulls his sword from his scabbard. "I thought you might recognize the tactic, my friend. I am sorry we could not see eye to eye." 
+[ZH] “无论我做了什么样的小小欺骗，都是出于好意。”寇沙从剑鞘中拔出剑。“朋友，你应该认得这策略。我们意见不一，这实在太遗憾了。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>171</ID>
+      <DefaultText>[EN] Kolsc's expression goes cold. "I see. I hoped that a just cause might motivate even your ilk - but I see now that I was wrong to trust in you. Raedric has always relied upon those quick to change their colors." 
+[ZH] 寇沙变得冷酷。“我明白了。我以为这正义事业能激励起你这样的人——不过我错了，我就不该信任你。瑞德利克一直指望着那些善于变卦的人。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>172</ID>
+      <DefaultText>[EN] "It's like if someone was to call you the attractive priest, Durance."
+[ZH] “杜兰斯，这就好比有人想称你为富有魅力的牧师。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>173</ID>
+      <DefaultText>[EN] "I must gather my allies. The Hold lies due east, past the Esternwood. I have ears there, and will await word of some change, in the happy event that you should change your mind." He bows again. "Perhaps we will meet again."
+[ZH] “我得召集我的盟友。要塞就在东林地的正东侧。那里有我的眼线，他们等候着变革的消息。如果你能改变心意，肯定能给他们带来佳音。”他再次鞠了下躬。“也许我们还会再见面。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>175</ID>
+      <DefaultText>[EN] "Spoken like a tactician. Keep your wits about you and I am sure you will prove the victor. You will find Raedric's Hold to the east, past the Esternwood. I await word of your success."
+[ZH] “说得不错，像个谋士。保持冷静、随机应变，我相信你会取得胜利的。瑞德利克堡就在东林地的正东边。我静候佳音。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>176</ID>
+      <DefaultText>[EN] Kolsc studies you for a moment. "So be it. So long as you remember who the real enemy is. His Hold lies past the Esternwood. Gods guide you, stranger."
+[ZH] 寇沙打量着你。“那就这样吧。只要你还记得真正的敌人是谁。要塞就在东林地的正东侧。陌生人，愿神明保佑你。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>177</ID>
+      <DefaultText>[EN] "I consider it a blessing from the gods that I have found someone that understands honor and duty. Raedric's Hold lies past the Esternwood, not far to the east. May Magran bring you victory, friend. I wish you luck."
+[ZH] “神明有灵，我终于找到了一个懂得荣誉和使命的人。瑞德利克堡就在东侧东林地的不远处。我的朋友，愿玛珈岚保佑你能取得胜利。祝好运。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>178</ID>
+      <DefaultText>[EN] "Then may the gods bring you victory, friend. You will find Raedric's Hold to the east, past the Esternwood. I wish you luck."
+[ZH] “朋友，愿神明保佑你能取得成功。瑞德利克堡就在东林地的正东侧。祝好运。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+  </Entries>
+</StringTableFile>

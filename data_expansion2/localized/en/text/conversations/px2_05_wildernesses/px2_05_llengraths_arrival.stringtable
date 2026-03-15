@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="utf-8"?>
+<StringTableFile xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <Name>conversations\px2_05_wildernesses\px2_05_llengraths_arrival</Name>
+  <NextEntryID>1</NextEntryID>
+  <EntryCount>13</EntryCount>
+  <Entries>
+    <Entry>
+      <ID>1</ID>
+      <DefaultText>You notice movement up ahead.
+
+A robed figure rushes forward, stumbling through the muck. He blows a single, piercing tone on a signal horn.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>2</ID>
+      <DefaultText>The sound carries through the bog, echoing off the cloistered trees and ruins.
+
+Beneath it, you hear an ominous rumble, and the murky water to the north begins to bubble and pitch.  </DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>3</ID>
+      <DefaultText>A slick, scaly snout crests the water's surface. It is the only warning you receive before a massive beast rises from the bog in a shower of mud and bog water.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>4</ID>
+      <DefaultText>The dragon shakes vegetation from its horns, then lowers its head to set a keen eye upon you.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>5</ID>
+      <DefaultText>[Wave.]</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>6</ID>
+      <DefaultText>[Brandish your weapon.]</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>7</ID>
+      <DefaultText>The dragon watches you disinterestedly. It stands still, as if waiting.
+
+You notice a small, dark shape, in the distance.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>8</ID>
+      <DefaultText>The dragon inclines its head. You think you spy a glint of amusement in its saucer-sized eyes.
+
+You notice a small, dark shape, in the distance.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>9</ID>
+      <DefaultText>You feel a sudden, buffeting gust of wind from above, as the shape grows. A winged silhouette descends swiftly upon the clearing.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>10</ID>
+      <DefaultText>As the second dragon comes to a heavy landing, you take note of the figure atop its back: a woman with sweeping horns, garbed in flowing robes.
+
+She slides from the dragon's back in one graceful movement.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>11</ID>
+      <DefaultText>[Hold your ground.]</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>12</ID>
+      <DefaultText>[Hold up your hands.]</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>13</ID>
+      <DefaultText>As you step clear of the vines, you come upon a large, quiet clearing. Beyond lies a seemingly endless stretch of deep water and thin trees.</DefaultText>
+      <FemaleText />
+    </Entry>
+  </Entries>
+</StringTableFile>

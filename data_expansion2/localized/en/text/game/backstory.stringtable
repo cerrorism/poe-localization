@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="utf-8"?>
+<StringTableFile xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <Name>game\backstory</Name>
+  <NextEntryID>1</NextEntryID>
+  <EntryCount>13</EntryCount>
+  <Entries>
+    <Entry>
+      <ID>408</ID>
+      <DefaultText>You found the ogre matron Beregan and slew her in her clan's cave in the Russetwood.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>409</ID>
+      <DefaultText>You found the ogre matron Beregan and reached a truce with her. She promised that her clan would not harm you or Stalwart.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>410</ID>
+      <DefaultText>You met Galvino, an eccentric and cantankerous old inventor living near Durgan's Battery. He told you about the tradition of "cantecs" among the Pargrunen dwarves and introduced you to the Devil of Caroc, a construct he built.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>411</ID>
+      <DefaultText>The Devil of Caroc, a sentient construct with the soul of a murderer, asked to join you, and you agreed.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>412</ID>
+      <DefaultText>The Devil of Caroc revealed that she is still hunting for a man who took part in the purge of her village.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>413</ID>
+      <DefaultText>After finding Harmke, the man the Devil of Caroc had sought, you read his soul and explained that he wasn't responsible for what happened in Cold Morn. The Devil let him go.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>414</ID>
+      <DefaultText>After finding Harmke, the man the Devil of Caroc had sought, you read his soul and explained that he was responsible for the destruction of the Devil's home in Cold Morn. She took her revenge on him.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>415</ID>
+      <DefaultText>The Devil of Caroc has been destroyed.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>416</ID>
+      <DefaultText>While in Stalwart, you met Zahua, a monk from Ixamitl, and invited him to travel with you.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>417</ID>
+      <DefaultText>Zahua told you about his training as a warrior and about his master, who held back the final part of Zahua's instruction.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>418</ID>
+      <DefaultText>Zahua has perished.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>419</ID>
+      <DefaultText>You learned how to open the gates of Durgan's Battery and became the first person in two centuries to enter the old fortress.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>423</ID>
+      <DefaultText>After speaking with the Battery's komendants, you bound the souls of the dwarves to the cannons atop the Battery so that they can improve the defense of the mighty fortress they spent generations building.</DefaultText>
+      <FemaleText />
+    </Entry>
+  </Entries>
+</StringTableFile>

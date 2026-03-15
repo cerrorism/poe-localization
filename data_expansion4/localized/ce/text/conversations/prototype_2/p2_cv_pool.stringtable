@@ -1,0 +1,1296 @@
+<?xml version="1.0" encoding="utf-8"?>
+<StringTableFile xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <Name>conversations\prototype_2\p2_cv_pool</Name>
+  <EntryCount>163</EntryCount>
+  <Entries>
+    <Entry>
+      <ID>1</ID>
+      <DefaultText>[EN] As you approach the blood pool, the viscous liquid churns and bubbles. You feel essence rising to the surface, reaching out to you, whispering.
+[ZH] 当你靠近血池时，浓稠的液体翻腾起泡，一股精粹自池中升起，宛如伸手欲触，低语呢喃，召唤你靠近。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>5</ID>
+      <DefaultText>[EN] [Extend your soul to the blood pool.]
+[ZH] [向血池延伸出自己的灵魂]</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>6</ID>
+      <DefaultText>[EN] [Retreat from the blood pool.]
+[ZH] [离开血池]</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>7</ID>
+      <DefaultText>[EN] The faint whispers resolve into a cacophony of voices. You imagine yourself surrounded by a hundred men and women.
+
+Their naked flesh is scourged and bloody, or skinned and covered with flies. Their eyes are missing, replaced by glittering black stones. 
+[ZH] 耳边的低语骤然化作轰鸣，一百张男女声线混杂的鬼魂同声怒吼。
+
+你仿佛被一群人围绕，他们赤裸的身体被鞭打、剥皮，爬满苍蝇，双眼被剜去，眼窝中嵌着发黑闪烁的石头。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>13</ID>
+      <DefaultText>[EN] You draw back. The souls recede and the blood settles.
+[ZH] 你往后退了下。那些灵魂也离开了，血池平稳了下来。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>21</ID>
+      <DefaultText>[EN] A woman's voice replies. "Nobodies. Serfs and thralls and whores, used and thrown away.
+
+"Almost all we had was taken from us. But what little remained, we gave here."
+[ZH] 一个女人的声音回应道。“无名之人。农奴、仆隶、娼妓，遭人利用后就抛弃。
+
+“曾经拥有的一切几乎全被夺走，但我们残存的最后一点……献给了这里。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>66</ID>
+      <DefaultText>[EN] The pool of blood is still and quiet now.
+[ZH] 血池现在显得静止而平稳。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>72</ID>
+      <DefaultText>[EN] Bank Node 72
+[ZH] </DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>73</ID>
+      <DefaultText>[EN] "Someone should clean that up."
+[ZH] “该有人来清理这鬼东西了。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>74</ID>
+      <DefaultText>[EN] "Ugh. Who would create such a vile thing?"
+[ZH] “呃……是谁会造出这种恶心玩意？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>75</ID>
+      <DefaultText>[EN] "Some strange power seems to be animating the blood. I'm going to hazard a guess and say that, whatever it is, it isn't benevolent."
+[ZH] “有某种诡异的力量正在操纵这池血。我敢打赌──不会是什么仁慈之物。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>76</ID>
+      <DefaultText>[EN] "Grotesque masks and pools of blood... They aren't half-hearted in their madness, are they?" Kana wrinkles his nose. 
+[ZH] “可怖的面具、血池……他们疯得彻底，毫不手软？”卡纳皱着鼻子。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>77</ID>
+      <DefaultText>[EN] "A place of death... We should not linger here."
+[ZH] “死亡之地……我们不该久留。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>78</ID>
+      <DefaultText>[EN] "A bubbling cauldron of Skaen's hateful seed. He may be sniveling and cowardly in his ways, but he has never lacked for focus."
+[ZH] “司坎仇恨的酝酿地。他或许总是猥琐胆小，但他的目标一直很明确。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>80</ID>
+      <DefaultText>[EN] Sagani peers at the bubbling pool. "This is the work of something foul. We should keep moving."
+[ZH] 萨佳妮盯着那池翻腾的血液。“这是某种邪物留下的痕迹。我们最好尽快离开。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>81</ID>
+      <DefaultText>[EN] "Who are you?"
+[ZH] “你们是谁？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>82</ID>
+      <DefaultText>[EN] "You were all sacrificed to Skaen, weren't you?"
+[ZH] “你们所有人都献祭给了司坎，对不？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>83</ID>
+      <DefaultText>[EN] A woman's voice replies. "We were sacrificed to the whims and hungers of the rich and powerful. But what we gave here, that was our decision."
+[ZH] 出现一名女性的声音。“我们曾被献祭给权贵们对财富和权力的任性和饥渴。但是我们在这里所献出的一切，则是我们自己的决定。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>84</ID>
+      <DefaultText>[EN] "I see you with eyes of flint, brothers and sisters."
+[ZH] “我以燧石之眼看到了你们，弟兄姊妹们。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>85</ID>
+      <DefaultText>[EN] They hover at your soul's edge, feeling you out. "Our fury burned within us, unquenched and unfed. But hate can be fashioned into a weapon by those willing to pay the price."
+
+Another voice speaks. "In life, we were weak. But in death, we made a choice. Choice carries power."
+[ZH] 他们的灵魂靠近你、感受着你的气息。“我们的怒火曾经无人理会，无人抚平。但憎恨，若有人愿付代价，终能被铸为利刃。”
+
+又出现一个声音。“生时，我们是弱者。但死后，我们作出选择──而选择就是力量。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>86</ID>
+      <DefaultText>[EN] The essence draws nearer, seeking something within you. "Yes. Skaen has left his mark on your soul. You would understand what we do here, then. You would understand the weapons at our disposal. Revenge incarnate."
+[ZH] 灵魂精粹逐渐靠近，寻找着你内心的东西。“是的。司坎在你的灵魂上留下了他的印记。你会知道我们在这里做什么。你会知道这些武器由我们所使用。复仇再生。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>88</ID>
+      <DefaultText>[EN] "What kind of power?"
+[ZH] “什么力量？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>89</ID>
+      <DefaultText>[EN] "The power for revenge."
+[ZH] “复仇的力量。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>90</ID>
+      <DefaultText>[EN] "You can now escape your oppressors and move on."
+[ZH] “你们现在可以摆脱压迫者、安息离去了。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>91</ID>
+      <DefaultText>[EN] "Yes, to exact justice."
+[ZH] “是的，为了伸张正义。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>92</ID>
+      <DefaultText>[EN] "To defend innocents like you."
+[ZH] “为了保护像你们这样的无辜者。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>93</ID>
+      <DefaultText>[EN] A voice cackles. "If you must ask, then you have never had need of revenge."
+[ZH] 有声音咯咯笑着。“若你必须发问，那你从未真正渴望过复仇。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>94</ID>
+      <DefaultText>[EN] "To another life of toil and abuse? Not before we exact our revenge."
+[ZH] “去另一段劳苦与欺凌的人生？不。我们会走，唯有复仇已酬。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>95</ID>
+      <DefaultText>[EN] "Even we are not fool enough to believe in it. Justice is taking the bread from the lord and giving it to the laborer. But we would strip the lord's skin from his body and nail his children to his parapets to feed the ravens."
+[ZH] “连我们都不那么愚蠢地相信这些。正义是从贵族手中夺走面包，分给劳工。而我们要剥了贵族的皮，把他子女钉在塔楼上喂渡鸦。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>96</ID>
+      <DefaultText>[EN] "There are no innocents. Even we, mistreated and downtrodden, gladly forfeit our innocence for revenge."
+[ZH] “没有什么无辜者。即便是我们，被虐待、被践踏，也甘愿放弃所谓清白，只为复仇一刻。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>97</ID>
+      <DefaultText>[EN] "Anger channeled into a fire. Bright enough to terrify the mightiest armies. Hungry enough to consume vast estates. And, planted like a seed in the heart, strong enough to sway a child to murder."
+[ZH] “怒火，若得以引导，便是烈焰。足以吓退最强的军队。贪婪如饥能吞没千顷家产。而若将它埋在心田，如种子般深植，连孩童都能为此举起杀人的手。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>98</ID>
+      <DefaultText>[EN] The voices cry out in unison. "What's this? Another soul come to rage and burn? Or merely to watch?
+
+"You may be a long time in waiting. Our work today is already finished."
+[ZH] 那些声音一致呼喊着。“这是什么？又一个灵魂来此燃烧与咆哮？还是来旁观的？
+
+“你恐怕要等很久了，今日的祭已经结束。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>99</ID>
+      <DefaultText>[EN] "The schemes of the powerless must be subtle. Hollowing the enemy from the inside. Chewing away the foundations of a house so that it collapses on itself before any are the wiser."
+[ZH] “无权者的谋划必须隐微，从内部掏空敌人。如虫蛀屋柱，使房倒屋塌而无人察觉。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>100</ID>
+      <DefaultText>[EN] They probe at the boundaries of your soul, exploring your essence. "You also know the potency of cruelty."
+[ZH] 他们在你灵魂的边界徘徊、探索着你的精粹。“你也懂残酷的力量。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>101</ID>
+      <DefaultText>[EN] They probe at the boundaries of your soul, exploring your essence. "It is a shame there is nothing in you we could use."
+
+The souls sink back into the pool. 
+[ZH] 他们在你灵魂的边界徘徊、探索着你的精粹。“我们从你内心中什么也看不到，真是遗憾。”
+
+灵魂又沉回池中。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>102</ID>
+      <DefaultText>[EN] "You sacrificed the souls of hundreds to strengthen yourself."
+[ZH] “你为了壮大自己，牺牲了百余之魂。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>103</ID>
+      <DefaultText>[EN] "You fed a girl, a child of privilege, to a beast barely clad in the flesh of folk."
+[ZH] “你将一名贵族女孩喂给了披着人皮的怪兽。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>104</ID>
+      <DefaultText>[EN] One voice whispers. "We have a proposal that might suit you."
+
+Another, low and silky, chimes in. "It is so rare that we touch the soul of another. We grow bored. Hungry."
+
+You hear a third voice, trembling at the edge of sanity. "Give us one of your companions. Any of them. Let the essence of another join us, and we will share that power with you. No one will ever know. You need only think the name, and your will shall give us the power to strike your chosen down."
+[ZH] 有声音细语着。“我们有个提议，可能适合你。”
+
+又出现了一个细语，语气低沉。“我们很少有机会触及他人的灵魂……这让我们感到无聊，感到饥渴。”
+
+你听到了另外一个声音，近乎丧失理智。“给我们一个你的伙伴。随便哪个。让另一个精粹加入我们，我们便与你分享这力量。没有人会知道。你只需心中想起那个名字，你的意志便足以使我们将他杀死。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>105</ID>
+      <DefaultText>[EN] "Aloth."
+[ZH] “亚洛斯。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>106</ID>
+      <DefaultText>[EN] "Durance."
+[ZH] “杜兰斯。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>107</ID>
+      <DefaultText>[EN] "Edér."
+[ZH] “艾德尔。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>109</ID>
+      <DefaultText>[EN] "The Grieving Mother."
+[ZH] “哀悼之母。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>110</ID>
+      <DefaultText>[EN] "Hiravias."
+[ZH] “席拉维亚斯。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>111</ID>
+      <DefaultText>[EN] "Pallegina."
+[ZH] “帕蕾吉娜。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>112</ID>
+      <DefaultText>[EN] "Kana Rua."
+[ZH] “卡纳·露瓦。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>113</ID>
+      <DefaultText>[EN] "Sagani."
+[ZH] “萨佳妮。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>114</ID>
+      <DefaultText>[EN] "Done."
+[ZH] “成交。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>115</ID>
+      <DefaultText>[EN] "I won't do this."
+[ZH] “我不会这么做。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>116</ID>
+      <DefaultText>[EN] You feel a jolt of power jump from you to Aloth. He blinks, his eyes turning to you for just a moment.
+
+He falls to his knees, choking and coughing. Blood gushes from his open mouth to the paving stones, running into the pool in a steady stream. Aloth tries to cry out, but the blood filling his throat strangles the sound.
+[ZH] 一股强烈的力量从你体内迸发，直冲向亚洛斯。他眨了眨眼，目光短暂地与你交汇。
+
+他双膝跪地，剧烈地咳嗽，鲜血从他张大的口中喷涌而出，染红了脚下的石板路，流入血池，汇成了一条鲜红的溪流。亚洛斯试图呼喊，但喉咙里涌出的鲜血堵住了他的声道。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>118</ID>
+      <DefaultText>[EN] "Done."
+[ZH] “成交。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>119</ID>
+      <DefaultText>[EN] "Done."
+[ZH] “成交。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>120</ID>
+      <DefaultText>[EN] "Done."
+[ZH] “成交。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>121</ID>
+      <DefaultText>[EN] "Done."
+[ZH] “成交。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>122</ID>
+      <DefaultText>[EN] "Done."
+[ZH] “成交。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>123</ID>
+      <DefaultText>[EN] "Done."
+[ZH] “成交。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>124</ID>
+      <DefaultText>[EN] He collapses at last, sinking into the draining puddle of blood.
+
+You feel another presence in the blood pool, confused and angry. The other souls seem to crowd around it, stifling and smothering it.
+[ZH] 他最终倒下了，慢慢沉入血池之中。
+
+你感觉到血池中还有另一股意识，它既困惑又愤怒。其他的灵魂似乎将它团团围住，压迫着，窒息着。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>125</ID>
+      <DefaultText>[EN] Bank Node 125
+[ZH] </DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>126</ID>
+      <DefaultText>[EN] "Get him away from the pool!"
+[ZH] “别让他靠近池子！”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>127</ID>
+      <DefaultText>[EN] "Wha- what's happening? What's wrong with him?!"
+[ZH] “怎么了？他怎么了？！”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>128</ID>
+      <DefaultText>[EN] "Skaen has laid claim to him. He culls the strong as Magran culls the weak. There is nothing we can do for him."
+[ZH] “司坎夺走了他。他如玛珈岚剔除弱者般，剔除强者。我们无能为力。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>129</ID>
+      <DefaultText>[EN] "Watcher, help him!"
+[ZH] “灵视者，请帮帮他！”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>130</ID>
+      <DefaultText>[EN] "Hold on!" Sagani drops to one knee, placing a steady hand on his shoulder. "It's bleeding him dry!"
+[ZH] “坚持住！”萨佳妮单腿跪地，她手紧握着他肩膀。“他在大量失血！”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>131</ID>
+      <DefaultText>[EN] "Ondra's teeth-! Quick, someone tend to him!" Kana steps forward, only to recoil from the pooling blood at his boots. "W-what malady is this?"
+[ZH] “昂德拉的牙齿啊！快点，来人照顾他！”卡纳走上前，但一见到他鞋边的那滩血就退怯了。“这是什么恶疾？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>132</ID>
+      <DefaultText>[EN] Hiravias turns pale, his eye wide with surprise. "What's happening to him? Someone do something! He's dying, we need to hel-"
+
+His hands move to shield his view of the bloody scene. "I think I'm going to be sick..."
+[ZH] 席拉维亚斯脸变得苍白，他惊讶地睁大了眼睛。“他怎么了？来人帮帮他！他要死了，我们需要——”
+
+他用手遮着眼睛，不希望看到这般景象。“我觉得我要病了……”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>134</ID>
+      <DefaultText>[EN] Bank Node 134
+[ZH] </DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>135</ID>
+      <DefaultText>[EN] "He's... he's gone! What foul magic did we just witness?" Hiravias' good ear stands on end as the orlan looks about in every direction.
+
+"We need to leave this place while we still can!"
+[ZH] “他……他死了！刚才所见识的是什么邪恶魔法？”席拉维亚斯立着耳朵，四下看了看。
+
+“趁着还有能力，我们应该离开这地方！”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>136</ID>
+      <DefaultText>[EN] "But how? He was fine, and then from one moment to the next... We must have stirred some spellwork. A trap of some kind." 
+
+Kana shakes his head. "Let's be out of this place, before it claims another." 
+[ZH] “但怎么回事？他刚才还好好的，随后就忽然……我们一定触发了某种魔法。或某种机关。”
+
+卡纳摇了摇头。“在其他人丧命前，让我们离开这地方。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>138</ID>
+      <DefaultText>[EN] Sagani rises and carefully backs away. "We must go."
+[ZH] 萨佳妮起身，然后小心翼翼地退后。“我们必须离开。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>139</ID>
+      <DefaultText>[EN] "This place is filled with vengeful souls... evil intent..." She looks at you curiously for just a moment, and her outline blurs. Just as quickly, the moment passes, and she turns away.
+
+"Let us leave this place."
+[ZH] “这地方充满了复仇的灵魂……有着恶意……”她好奇得看了你片刻，随后她的轮廓开始变得模糊。片刻之间，她就走开了。
+
+“让我们离开这地方。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>140</ID>
+      <DefaultText>[EN] "An act of petty vengeance for our presence here. Though it is rare for Skaen to act without conspirators." Durance's eyes meet yours, and there is an accusation in them, but he says nothing more.
+[ZH] “因我们闯入这里而进行的一次小心眼的报复。不过司坎居然没有跟同谋者在一起就动手了，这倒挺稀奇的。”杜兰斯和你对视，而眼神中有一种指责，但他没有继续说。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>141</ID>
+      <DefaultText>[EN] A look of shock and horror comes over Pallegina's face, her golden eyes growing wide. "I don't know what pulled him into the Beyond, but we need to leave this place. Now!"
+[ZH] 帕蕾吉娜脸上闪过一丝惊愕和恐惧，她那金色眼睛逐渐睁大。“我不知道是什么将他拖入灵界，但我们得离开这地方。立即离开！”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>142</ID>
+      <DefaultText>[EN] Edér's mouth tightens as the body fades from view. He looks as though he is ready to dive in after it, but he stops himself. He covers his face with one hand.
+
+"Enough of this. Come on."
+[ZH] 艾德尔把嘴抿紧，身形从视线里渐渐消退。他像是要跳进去的样子，但还是止步了。他用一只手摀住自己的脸。
+
+“够了，走吧。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>143</ID>
+      <DefaultText>[EN] You feel a jolt of power jump from you to Durance. He blinks, his eyes turning to you for just a moment.
+
+He falls to his knees, choking and coughing. Blood gushes from his open mouth to the paving stones, running into the pool in a steady stream. Durance tries to cry out, but the blood filling his throat strangles the sound.
+[ZH] 一股强烈的力量从你体内迸发，直冲向杜兰斯。他眨了眨眼，目光短暂地与你交汇。
+
+他双膝跪地，剧烈地咳嗽，鲜血从他张大的口中喷涌而出，染红了脚下的石板路，流入血池，汇成了一条鲜红的溪流。杜兰斯试图呼喊，但喉咙里涌出的鲜血堵住了他的声道。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>144</ID>
+      <DefaultText>[EN] You feel a jolt of power jump from you to Edér. He blinks, his eyes turning to you for just a moment.
+
+He falls to his knees, choking and coughing. Blood gushes from his open mouth to the paving stones, running into the pool in a steady stream. Edér tries to cry out, but the blood filling his throat strangles the sound.
+[ZH] 一股强烈的力量从你体内迸发，直冲向艾德尔。他眨了眨眼，目光短暂地与你交汇。
+
+他双膝跪地，剧烈地咳嗽，鲜血从他张大的口中喷涌而出，染红了脚下的石板路，流入血池，汇成了一条鲜红的溪流。艾德尔试图呼喊，但喉咙里涌出的鲜血堵住了他的声道。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>145</ID>
+      <DefaultText>[EN] You feel a jolt of power jump from you to Hiravias. He blinks, his eyes turning to you for just a moment.
+
+He falls to his knees, choking and coughing. Blood gushes from his open mouth to the paving stones, running into the pool in a steady stream. Hiravias tries to cry out, but the blood filling his throat strangles the sound.
+[ZH] 一股强烈的力量从你体内迸发，直冲向席拉维亚斯。他眨了眨眼，目光短暂地与你交汇。
+
+他双膝跪地，剧烈地咳嗽，鲜血从他张大的口中喷涌而出，染红了脚下的石板路，流入血池，汇成了一条鲜红的溪流。席拉维亚斯试图呼喊，但喉咙里涌出的鲜血堵住了他的声道。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>146</ID>
+      <DefaultText>[EN] You feel a jolt of power jump from you to Kana Rua. He blinks, his eyes turning to you for just a moment.
+
+He falls to his knees, choking and coughing. Blood gushes from his open mouth to the paving stones, running into the pool in a steady stream. He tries to cry out, but the blood filling his throat strangles the sound.
+[ZH] 一股强烈的力量从你体内迸发，直冲向卡纳·露瓦。他眨了眨眼，目光短暂地与你交汇。
+
+他双膝跪地，剧烈地咳嗽，鲜血从他张大的口中喷涌而出，染红了脚下的石板路，流入血池，汇成了一条鲜红的溪流。卡纳·露瓦试图呼喊，但喉咙里涌出的鲜血堵住了他的声道。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>147</ID>
+      <DefaultText>[EN] "Done."
+[ZH] “成交。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>148</ID>
+      <DefaultText>[EN] Aloth covers his face in horror. "Gods, what's wrong with him?"
+[ZH] 亚洛斯恐惧地捂着脸。“神明啊，他怎么了？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>149</ID>
+      <DefaultText>[EN] He takes a step back. "Is he dead?" He slowly turns his head to look at you. "I don't suppose you know..." He swallows. "No matter. We should leave."
+[ZH] 他后退了步。“他死了？”他缓慢转过头，看着你。“你该不会知道是……”他咽了下口水。“不管怎样。我们应该离开这里。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>150</ID>
+      <DefaultText>[EN] "The bargain is struck, Watcher."
+
+A strange power seeps into your soul as the bubbling and churning of the blood pool subsides.
+[ZH] “交易达成，灵视者。”
+
+随着血池中翻腾的血水渐渐平息，你感觉到一股奇怪的力量涌入你的灵魂。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>152</ID>
+      <DefaultText>[EN] Bank Node 152
+[ZH] </DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>153</ID>
+      <DefaultText>[EN] "Get her away from the pool!"
+[ZH] “别让她靠近池子！”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>155</ID>
+      <DefaultText>[EN] Aloth covers his face in horror. "Gods, what's wrong with her?"
+[ZH] 亚洛斯恐惧地捂着脸。“神明啊，她怎么了？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>156</ID>
+      <DefaultText>[EN] "Watcher, help her!"
+[ZH] “灵视者，请帮帮她！”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>157</ID>
+      <DefaultText>[EN] "Skaen has laid claim to her. He culls the strong as Magran culls the weak. There is nothing we can do for her."
+[ZH] “司坎要她的命。他负责强的，而玛珈岚负责弱的。我们也帮不了她。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>158</ID>
+      <DefaultText>[EN] Hiravias turns pale, his eye wide with surprise. "What's happening to her? Someone do something! Someone hel-"
+
+His hands move to shield his view of the bloody scene. "I think I'm going to be sick..."
+[ZH] 席拉维亚斯变得苍白，他的眼睛充满了惊讶。“她怎么了？来人啊！救命——”
+
+他用双手蒙住眼睛避免看到这血腥场面。“我感觉要吐了……”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>159</ID>
+      <DefaultText>[EN] "Wha- what's happening? What's wrong with her?!"
+[ZH] “出——出什么事了？她怎么了？！”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>160</ID>
+      <DefaultText>[EN] "Hold on!" Sagani drops to one knee, placing a steady hand on her shoulder. "It's bleeding her dry!"
+[ZH] “坚持住！”萨佳妮单膝下跪，沉稳地将手摆在她肩上。“她的血要流干了！”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>161</ID>
+      <DefaultText>[EN] "Ondra's teeth-! Quick, someone tend to her!" Kana steps forward, only to recoil from the pooling blood at his boots. "W-what malady is this?"
+[ZH] “昂德拉的牙齿啊——！快，来人救救她！”卡纳向前走了一步，接着却从流到他靴子边的大量的血退缩回来。“这、这到底是什么病？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>162</ID>
+      <DefaultText>[EN] She collapses at last, sinking into the draining puddle.
+
+You feel another presence in the blood pool, confused and angry. The other souls seem to crowd around it, stifling and smothering it.
+[ZH] 她最终倒下了，慢慢沉入血池之中。
+
+你感觉到血池中还有另一股意识，它既困惑又愤怒。其他的灵魂似乎将它团团围住，压迫着，窒息着。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>163</ID>
+      <DefaultText>[EN] Cascade Node 163
+[ZH] </DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>164</ID>
+      <DefaultText>[EN] "An act of petty vengeance for our presence here. Though it is rare for Skaen to act without conspirators." Durance's eyes meet yours, and there is an accusation in them, but he says nothing more.
+[ZH] “因我们闯入这里而进行的一次小心眼的报复。不过司坎居然没有跟同谋者在一起就动手了，这倒挺稀奇的。”杜兰斯和你对视，而眼神中有一种指责，但他没有继续说。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>165</ID>
+      <DefaultText>[EN] "This place is filled with vengeful souls... evil intent..." She looks at you curiously for just a moment, and her outline blurs. Just as quickly, the moment passes, and she turns away.
+
+"Let us leave this place."
+[ZH] “这地方充满了复仇的灵魂……有着恶意……”她好奇得看了你片刻，随后她的轮廓开始变得模糊。片刻之间，她就走开了。
+
+“让我们离开这地方。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>166</ID>
+      <DefaultText>[EN] He takes a step back. "Is she dead?" He slowly turns his head to look at you. "I don't suppose you know..." He swallows. "No matter. We should leave."
+[ZH] 他退了一步。“她死了吗？”他慢慢转过头看着你。“你该不会知道是……”他咽下要说的话。“算了。我们该走了。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>168</ID>
+      <DefaultText>[EN] "She's gone! What foul magic did we just witness?" Hiravias' good ear stands on end as the orlan looks about in every direction.
+
+"We need to leave this place while we still can!"
+[ZH] “她死了！我们刚目睹的是什么邪恶魔法？”席拉维亚斯立起耳朵，而绒精张望着四面八方。
+
+“趁还有机会，我们得离开这地方！”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>169</ID>
+      <DefaultText>[EN] A look of shock and horror comes over Pallegina's face, her golden eyes growing wide. "I don't know what pulled her into the Beyond, but we need to leave this place. Now!"
+[ZH] 帕蕾吉娜脸上闪过一丝惊愕和恐惧，她那金色眼睛逐渐睁大。“我不知道是什么将他拖入灵界，但我们得离开这地方。立即离开！”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>170</ID>
+      <DefaultText>[EN] Sagani rises and carefully backs away. "We must go."
+[ZH] 萨佳妮起身，然后小心翼翼地退后。“我们必须离开。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>171</ID>
+      <DefaultText>[EN] "But how? She was fine, and then from one moment to the next... We must have stirred some spellwork. A trap of some kind." 
+
+Kana shakes his head. "Let's be out of this place, before it claims another." 
+[ZH] “但怎么会这样？她本来还好好的，一眨眼功夫……我们肯定激发了某种魔咒。或者陷阱。”
+
+卡纳摇摇头。“我们赶快离开这儿，趁还没要我们的命。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>172</ID>
+      <DefaultText>[EN] Edér's mouth tightens as the body fades from view. He looks as though he is ready to dive in after it, but he stops himself. He covers his face with one hand.
+
+"Enough of this. Come on."
+[ZH] 艾德尔把嘴抿紧，身形从视线里渐渐消退。他像是要跳进去的样子，但还是止步了。他用一只手摀住自己的脸。
+
+“够了，走吧。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>173</ID>
+      <DefaultText>[EN] You feel a jolt of power jump from you to the Grieving Mother. She blinks, her eyes turning to you for just a moment.
+
+She falls to her knees, choking and coughing. Blood gushes from her open mouth to the paving stones, running into the pool in a steady stream. She tries to cry out, but the blood filling her throat strangles the sound.
+[ZH] 一股强烈的力量从你体内迸发，直冲向哀悼之母。她眨了眨眼，目光短暂地与你交汇。
+
+她双膝跪地，剧烈地咳嗽，鲜血从他张大的口中喷涌而出，染红了脚下的石板路，流入血池，汇成了一条鲜红的溪流。哀悼之母试图呼喊，但喉咙里涌出的鲜血堵住了她的声道。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>174</ID>
+      <DefaultText>[EN] No one else seems to notice.
+[ZH] 其他人似乎没注意到。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>175</ID>
+      <DefaultText>[EN] Bank Node 175
+[ZH] </DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>176</ID>
+      <DefaultText>[EN] "You know, it's probably not even a real blood pool. It's probably just red dye, just there for scaring people."
+[ZH] “那啥，没准它根本就不是真正的血池。只是涂了点颜料来吓人的。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>177</ID>
+      <DefaultText>[EN] "Did you hear something? I thought I heard something... "
+[ZH] “你听到什么声音了吗？我好像听到了……”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>178</ID>
+      <DefaultText>[EN] He crosses his arms and frowns. "I could have sworn I heard something."
+[ZH] 他交叉双臂并皱起眉头。“我发誓我听到什么了。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>179</ID>
+      <DefaultText>[EN] Durance scratches the side of his buttock with the tip of his staff and yawns.
+[ZH] 杜兰斯用法杖的尖端挠了挠屁股并打了个哈欠。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>180</ID>
+      <DefaultText>[EN] Sagani frowns at her fox. "Itumaak. Was that you?"
+[ZH] 萨佳妮朝她的狐狸皱起眉头。“伊图马克。刚刚是你？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>181</ID>
+      <DefaultText>[EN] Kana stills, looking around the chamber. "Strange... I had the oddest feeling that..." He frowns and looks behind himself, expression puzzled.
+[ZH] 卡纳一动不动，环顾着密室。“怪……有种非常奇怪的感觉……”他皱起眉头朝身后看去，表情迷惑不解。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>183</ID>
+      <DefaultText>[EN] Hiravias examines the pool of blood, though he appears unaware of the Grieving Mother's struggle.
+
+"Is it me, or is this pool of blood slowly... growing?" He sniffs the air for several moments before shrugging. "This place is playing tricks on me."
+[ZH] 席拉维亚斯检查了血池，虽然他一副不知道哀悼之母痛苦挣扎的样子。
+
+“是我眼花了，还是说这血池在慢慢……生长？”他嗅了嗅周围的空气后耸了下肩。“这地方想捉弄我。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>184</ID>
+      <DefaultText>[EN] She collapses at last, sinking into the draining puddle.
+
+You feel another presence in the blood pool, confused and angry. The other souls seem to crowd around it, stifling and smothering it.
+[ZH] 她最终倒下了，慢慢沉入血池之中。
+
+你感觉到血池中还有另一股意识，它既困惑又愤怒。其他的灵魂似乎将它团团围住，压迫着，窒息着。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>185</ID>
+      <DefaultText>[EN] Bank Node 185
+[ZH] </DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>186</ID>
+      <DefaultText>[EN] "When we get back to that inn, I'm ordering two roast chickens, and I don't want anyone to judge me for it."
+[ZH] “回旅店以后我要点整整两只烤鸡，谁也别拦我。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>187</ID>
+      <DefaultText>[EN] "Eh. Must have been nothing. We should get moving, though."
+[ZH] “嗯。肯定没事。我们该走了。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>188</ID>
+      <DefaultText>[EN] Aloth scratches his head and shrugs. "Must have been my imagination." He glances back at the blood pool. "I don't suppose you're ready to move on..."
+[ZH] 亚洛斯挠着头耸了耸肩。“肯定是我的想像。”他回瞄了眼血池。“你该不会准备好继续赶路了吧……”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>189</ID>
+      <DefaultText>[EN] Durance burps, and it catches him by surprise. He looks back and forth to see if anyone noticed, and then smiles to himself, satisfied that it will remain his secret.
+[ZH] 杜兰斯打了个嗝，他自己也感到意外。他前后张望确认有没人注意到，然后对自己笑笑，很满意没被人发现。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>190</ID>
+      <DefaultText>[EN] Kana cocks his head, listening, then shrugs one shoulder. 
+
+"I hadn't thought myself affected, but I suppose a few assassination attempts will make anyone overcautious." 
+[ZH] 卡纳竖起头倾听，然后耸了下肩。
+
+“我原以为自己没受到影响，但看来几次暗杀企图让人过于谨慎了。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>191</ID>
+      <DefaultText>[EN] Sagani scratches at her stomach. "All this exploring works up an appetite."
+[ZH] 萨佳妮挠了挠肚子。“这样的探险真让人胃口大开。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>193</ID>
+      <DefaultText>[EN] "All I can smell is blood, blood, and more- wait, is that lavender?" Hiravias sniffs the air, then pulls at his collar and sniffs his tunic.
+
+"Are we done here, or were you planning on having a swim in the blood pool? Let's be going," his voice becomes slow and severe, "I'd kill for some fresh air."
+[ZH] “我只能闻到血液的气味，等等，这是薰衣草的味道吗？”席拉维亚斯嗅了嗅空气，然后拉起衣领闻了闻他的长袍。
+
+“完事没，还是说你打算在血池里游个泳？该走了。”他的声音变得缓慢而苛刻。“能让我呼吸到新鲜空气要我杀人都愿意。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>194</ID>
+      <DefaultText>[EN] You feel a jolt of power jump from you to Pallegina. She blinks, her eyes turning to you for just a moment.
+
+She falls to her knees, choking and coughing. Blood gushes from her open mouth to the paving stones, running into the pool in a steady stream. She tries to cry out, but the blood filling her throat strangles the sound.
+[ZH] 一股强烈的力量从你体内迸发，直冲向帕蕾吉娜。她眨了眨眼，目光短暂地与你交汇。
+
+她双膝跪地，剧烈地咳嗽，鲜血从他张大的口中喷涌而出，染红了脚下的石板路，流入血池，汇成了一条鲜红的溪流。帕蕾吉娜试图呼喊，但喉咙里涌出的鲜血堵住了她的声道。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>195</ID>
+      <DefaultText>[EN] You feel a jolt of power jump from you to Sagani. She blinks, her eyes turning to you for just a moment.
+
+She falls to her knees, choking and coughing. Blood gushes from her open mouth to the paving stones, running into the pool in a steady stream. She tries to cry out, but the blood filling her throat strangles the sound.
+[ZH] 一股强烈的力量从你体内迸发，直冲向萨佳妮。她眨了眨眼，目光短暂地与你交汇。
+
+她双膝跪地，剧烈地咳嗽，鲜血从他张大的口中喷涌而出，染红了脚下的石板路，流入血池，汇成了一条鲜红的溪流。萨佳妮试图呼喊，但喉咙里涌出的鲜血堵住了她的声道。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>196</ID>
+      <DefaultText>[EN] "So you are the force that destroys your enemies from within."
+[ZH] “这么说就是你从敌人的内部消灭他们。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>197</ID>
+      <DefaultText>[EN] "How awful!"
+[ZH] “真可怕！”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>198</ID>
+      <DefaultText>[EN] "That must be satisfying."
+[ZH] “这肯定令人满足。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>199</ID>
+      <DefaultText>[EN] "I hope it's worth it. You're the ones stuck in a blood pool."
+[ZH] “希望值得。被困在血池中的是你们。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>200</ID>
+      <DefaultText>[EN] "The animancer, he draws our essence into a mind where it can find traction. We burrow deeper and deeper until we've corroded every instinct of restraint and mercy. It becomes our vessel for revenge."
+[ZH] “铸魂师将灵魂精粹吸收到能找到吸引力的大脑中。我们越掘越深，直到侵蚀了抑制和仁慈的天性。最终变成了我们复仇的工具。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>201</ID>
+      <DefaultText>[EN] "It is hunger sated after a lifetime of starvation."
+[ZH] “挨饿了一辈子后被满足的饥饿感。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>202</ID>
+      <DefaultText>[EN] You hear rasping, shrieking laughter. "It is temporary, as were our torments in life."
+[ZH] 你听到令人焦躁的尖笑声。“这是暂时的，如同我们一生的折磨。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>203</ID>
+      <DefaultText>[EN] You hear rasping, shrieking laughter.
+[ZH] 你听到令人焦躁的尖笑声。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>204</ID>
+      <DefaultText>[EN] "Then go. We have nothing left to share."
+
+The souls sink back into the blood pool.
+[ZH] “那就快走。我们没什么可分享的了。”
+
+灵魂重新沉入血池中。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>205</ID>
+      <DefaultText>[EN] "Wait, let me ask you more about this place."
+[ZH] “等等，容我再问问关于这地方的情况。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>206</ID>
+      <DefaultText>[EN] [Leave.]
+[ZH] [离开]</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>207</ID>
+      <DefaultText>[EN] "The time for questions is over, Watcher." 
+
+The blood pool is still.
+[ZH] “问答时间已经结束了，灵视者。”
+
+血池安静下来。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>208</ID>
+      <DefaultText>[EN] "What work?"
+[ZH] “什么祭？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>209</ID>
+      <DefaultText>[EN] The pool itself begins to ripple with the sound of a dissonant chorus of perverse laughter that rakes at your ears. The lapping blood stirs a large metal cage, half-submerged in the center of the pool, and it creaks loudly as it rocks back and forth on a rusted pulley, as if in answer to your question.
+[ZH] 血池本身开始荡漾起一层层不和谐的邪恶笑声。折叠的血液掀起一个大型金属笼子，半露在血池的中间，笼子在生锈的滑轮上前后摇动时发出刺耳的嘎吱声，仿佛急着回应你的问题。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>210</ID>
+      <DefaultText>[EN] "Hold. I would know what you've done here."
+[ZH] “别动。你在这儿做了什么我都知道。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>211</ID>
+      <DefaultText>[EN] The pool itself begins to ripple with the sound of a dissonant chorus of perverse laughter that rakes at your ears. The lapping blood stirs a large metal cage, half-submerged in the center of the pool, and it creaks loudly as it rocks back and forth on a rusted pulley, as if in answer to your question.
+[ZH] 血池本身开始荡漾起一层层不和谐的邪恶笑声。折叠的血液掀起一个大型金属笼子，半露在血池的中间，笼子在生锈的滑轮上前后摇动时发出刺耳的嘎吱声，仿佛急着回应你的问题。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>212</ID>
+      <DefaultText>[EN] "The Devil of Caroc."
+[ZH] “卡洛克恶魔。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>213</ID>
+      <DefaultText>[EN] "Zahua."
+[ZH] “扎奥华”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>214</ID>
+      <DefaultText>[EN] "Maneha."
+[ZH] “玛奈哈。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>215</ID>
+      <DefaultText>[EN] "Done."
+[ZH] “成交。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>216</ID>
+      <DefaultText>[EN] "Done."
+[ZH] “成交。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>217</ID>
+      <DefaultText>[EN] "Done."
+[ZH] “成交。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>218</ID>
+      <DefaultText>[EN] You feel a jolt of power jump from you to the Devil of Caroc. She blinks, her black eyes turning to you for just a moment.
+
+She falls to her knees, groaning and coughing. A dark, oily substance gushes from her joints to the paving stones, running into the pool in a steady stream. She tries to cry out, but the fluid strangles the sound.
+[ZH] 一股强烈的力量从你体内迸发，直冲向卡洛克恶魔。她眨了眨眼，目光短暂地与你交汇。
+
+她双膝跪地，剧烈地咳嗽，鲜血从他张大的口中喷涌而出，染红了脚下的石板路，流入血池，汇成了一条鲜红的溪流。卡洛克恶魔试图呼喊，但喉咙里涌出的鲜血堵住了她的声道。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>219</ID>
+      <DefaultText>[EN] You feel a jolt of power jump from you to Maneha. She blinks, her eyes turning to you for just a moment.
+
+She falls to her knees, choking and coughing. Blood gushes from her open mouth to the paving stones, running into the pool in a steady stream. She tries to cry out, but the blood filling her throat strangles the sound.
+[ZH] 一股强烈的力量从你体内迸发，直冲向玛奈哈。她眨了眨眼，目光短暂地与你交汇。
+
+她双膝跪地，剧烈地咳嗽，鲜血从他张大的口中喷涌而出，染红了脚下的石板路，流入血池，汇成了一条鲜红的溪流。玛奈哈试图呼喊，但喉咙里涌出的鲜血堵住了她的声道。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>220</ID>
+      <DefaultText>[EN] "Wasn't me this time!"
+[ZH] “这次可不赖我！”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>221</ID>
+      <DefaultText>[EN] "I'd be lying if I said I didn't wanna learn how to do that."
+[ZH] “要是我说我不想知道那到底是怎么做到的，那我肯定是在说谎。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>222</ID>
+      <DefaultText>[EN] "Wasn't me this time!"
+[ZH] “这次可不赖我！”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>223</ID>
+      <DefaultText>[EN] "I'd be lying if I said I didn't wanna learn how to do that."
+[ZH] “要是我说我不想知道那到底是怎么做到的，那我肯定是在说谎。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>224</ID>
+      <DefaultText>[EN] The Devil of Caroc stands still, her head tilted toward the floor. It's impossible to tell if she's studying an old crust of blood or dozing.
+[ZH] 卡洛克恶魔站在那，脑袋耷拉着。都不知道她是在研究血液还是在打瞌睡。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>225</ID>
+      <DefaultText>[EN] "Never thought I'd be the first to say it, but this place is boring."
+[ZH] “从没想到过我会是第一个开口的，但这地方确实太无聊了。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>226</ID>
+      <DefaultText>[EN] "Someone help me!" Maneha dives and tries to pull him away from the pool, but he's stuck fast.
+[ZH] “帮帮我！”玛奈哈想要把他从池子中拉出来，但他下沉得太快了。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>227</ID>
+      <DefaultText>[EN] "In all my years, I've never seen-" She swallows, hiding the hitch in her voice. "Don't make us stay any longer, [Player Name]."
+[ZH] “我活了这么多年，从来没见过……”她吞了口口水，把声音放低了。“别让我们继续在这儿待下去了，[Player Name]。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>228</ID>
+      <DefaultText>[EN] "Someone help me!" Maneha dives and tries to pull her away from the pool, but she's stuck fast.
+[ZH] “帮帮我！”玛奈哈想要把她从池子中拉出来，但她下沉得太快了。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>229</ID>
+      <DefaultText>[EN] "In all my years, I've never seen-" She swallows, hiding the hitch in her voice. "Don't make us stay any longer, [Player Name]."
+[ZH] “我活了这么多年，从来没见过……”她吞了口口水，把声音放低了。“别让我们继续在这儿待下去了，[Player Name]。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>230</ID>
+      <DefaultText>[EN] "Reminds me of some hot springs in Deadfire. Water's all red because of the minerals. Folk say it does wonders for your skin."
+[ZH] “这让我想起了亡焰的温泉。矿物质让水都变成了红色。人们说这对皮肤很好。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>231</ID>
+      <DefaultText>[EN] "I spent a good three hours soaking in them once, and by the end- oh, we ready to go?"
+[ZH] “我曾在里面泡了三个多小时，但最终——哦，我们该走了？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>232</ID>
+      <DefaultText>[EN] You feel a jolt of power jump from you to Zahua. He blinks, his eyes turning to you for just a moment.
+
+He falls to his knees, choking and coughing. Blood gushes from his open mouth to the paving stones, running into the pool in a steady stream. Zahua tries to cry out, but the blood filling his throat strangles the sound.
+[ZH] 一股强烈的力量从你体内迸发，直冲向扎奥华。他眨了眨眼，目光短暂地与你交汇。
+
+他双膝跪地，剧烈地咳嗽，鲜血从他张大的口中喷涌而出，染红了脚下的石板路，流入血池，汇成了一条鲜红的溪流。扎奥华试图呼喊，但喉咙里涌出的鲜血堵住了他的声道。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>233</ID>
+      <DefaultText>[EN] "Whoa. This is not a good vision."
+[ZH] “哇。这可不是什么好现象。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>234</ID>
+      <DefaultText>[EN] "We should take comfort that he suffered so greatly before he passed."
+[ZH] “他死前经受了巨大的痛苦，我们应该感到宽慰。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>235</ID>
+      <DefaultText>[EN] "Whoa. This is not a good vision."
+[ZH] “哇。这可不是什么好现象。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>236</ID>
+      <DefaultText>[EN] "We should take comfort that she suffered so greatly before she passed."
+[ZH] “她死前经受了巨大的痛苦，我们应该感到宽慰。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>237</ID>
+      <DefaultText>[EN] "This is a nice blood pool. The Nalpazca have a few, but this, this is very nice."
+[ZH] “一个不错的血池。灵现也有一些，但这，这一个很不错。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>238</ID>
+      <DefaultText>[EN] "Does anyone have any bawdy poems they would like to share?"
+[ZH] “有人想朗诵一首淫秽的诗歌吗？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+  </Entries>
+</StringTableFile>

@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<StringTableFile xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+	<Name>conversations\px2_companions\poi\px2_poi_bs_miners</Name>
+	<NextEntryID>1</NextEntryID>
+	<EntryCount>6</EntryCount>
+	<Entries>
+
+		
+		
+		<Entry>
+			<ID>3</ID>
+			<DefaultText>​“你说这些矿工看起来是不是蠢头蠢脑的？”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		
+		<Entry>
+			<ID>5</ID>
+			<DefaultText>​“他们的思想扭曲了……感染了。他们已经不是他们自己了，灵视者。”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		
+		<Entry>
+			<ID>7</ID>
+			<DefaultText>​“我知道在这片儿的人类会有点奇怪，但是……好像不大对劲啊。”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		
+		
+		<Entry>
+			<ID>10</ID>
+			<DefaultText>​“即便对坚忍村而言，那也够疯狂的。”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>11</ID>
+			<DefaultText>​“不论这些矿工抽了什么烟，肯定是好东西。”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>12</ID>
+			<DefaultText>​“你可以明白为什么我曾经准备离开这个镇子了吧。”</DefaultText>
+			<FemaleText/>
+		</Entry>
+	</Entries>
+</StringTableFile>

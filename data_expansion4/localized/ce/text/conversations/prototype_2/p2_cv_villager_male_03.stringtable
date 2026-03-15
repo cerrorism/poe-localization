@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<StringTableFile xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <Name>conversations\prototype_2\p2_cv_villager_male_03</Name>
+  <EntryCount>4</EntryCount>
+  <Entries>
+    <Entry>
+      <ID>1</ID>
+      <DefaultText>[EN] "Tough living around here, but at least we own what we make."
+[ZH] ​“这里生活很艰难，但至少是我们的总归是我们的。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>2</ID>
+      <DefaultText>[EN] "Lots of city folk as of late - too many, if you ask me."
+[ZH] ​“最近有很多城里人——要我说的话，太多了。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>3</ID>
+      <DefaultText>[EN] The villager twists his mouth as he looks at you up and down.
+[ZH] ​村民上下打量你时撇了撇嘴。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>7</ID>
+      <DefaultText>[EN] "First that orlan, now this old man screaming his head off at the inn. I wish these city folk would leave our town alone."
+[ZH] ​“先是那个绒精，现在这老家伙又在旅店里大喊大叫。我希望这些城里人别到我们的镇子来。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+  </Entries>
+</StringTableFile>

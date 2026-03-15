@@ -1,0 +1,804 @@
+<?xml version="1.0" encoding="utf-8"?>
+<StringTableFile xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <Name>conversations\companions\companion_cv_kana_rest</Name>
+  <EntryCount>111</EntryCount>
+  <Entries>
+    <Entry>
+      <ID>1</ID>
+      <DefaultText>[EN] "You know, there are accounts of Watchers in all of the regions I've visited. If the adventuring life doesn't work out for you, you could always read souls for coin. Give people advice. Tell them which family they're related to, and whom they should duel for past offenses." 
+[ZH] “你知道的，在我去过的所有地区有关于灵视者的记载。如果冒险生活不再适合你了，你总可以通过阅读灵魂来赚钱。给人们建议。告诉他们和哪个家庭是相关联的，并且他们应该为过去的恩怨而跟谁对决。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>2</ID>
+      <DefaultText>[EN] "You're a newcomer to the Dyrwood as well, [Player Name] - What do you make of it so far?" 
+[ZH] “你也是一个到鹿林的新来者，[Player Name]——到目前为止，你感觉怎么样？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>7</ID>
+      <DefaultText>[EN] "It can get a little overwhelming." 
+[ZH] “有点承受不住。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>8</ID>
+      <DefaultText>[EN] "Well, you needn't soften your words on my account, if it ever gets to be too much. We'll find the means to cure you, [Player Name]. You've my word on that." 
+[ZH] “唔，如果我说过头了，你不必对我客客气气的。我们会找到办法治愈你的，[Player Name]。我向你保证。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>9</ID>
+      <DefaultText>[EN] "I'm sorry if I was a little tactless, before, about your being a Watcher. I didn't really understand what was involved. Is it hard, hearing the spirits all the time?" 
+[ZH] “对不起，我之前对你是灵视者这事，有点没分寸。我并不真的明白那是怎么回事。一直听到灵体说话，是不是很难受？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>10</ID>
+      <DefaultText>[EN] "I'll keep that in mind." 
+[ZH] “我会记在心里的。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>11</ID>
+      <DefaultText>[EN] "I'm glad you find this so amusing." 
+[ZH] “我真高兴你觉得这是这么有趣啊。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>12</ID>
+      <DefaultText>[EN] "I could probably convince people of all kinds of things." 
+[ZH] “我或许可以说服人们相信各种各样的东西。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>13</ID>
+      <DefaultText>[EN] "Quiet, Kana." 
+[ZH] “安静，卡纳。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>14</ID>
+      <DefaultText>[EN] "Probably safer than fighting off beasts." Kana chuckles. "And you get just as much drama out of it." 
+[ZH] “可能比抵抗野兽更安全。”卡纳笑道。“你好像也是如此。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>15</ID>
+      <DefaultText>[EN] "Sorry. It seems I'm not very good at raising spirits." Kana winces. "That was unintentional." 
+[ZH] “对不起。看来我不是很擅长鼓舞士气。”卡纳皱眉蹙额。“我是无意的。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>16</ID>
+      <DefaultText>[EN] "Well, that's... not quite the approach I was thinking of, but very true." 
+[ZH] “唔，那个……不是我所想的方式，但确实可以。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>39</ID>
+      <DefaultText>[EN] "I haven't had much time to take in the sights." 
+[ZH] “我没有太多的时间看风景。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>40</ID>
+      <DefaultText>[EN] "These people are lunatics." 
+[ZH] “这些人是疯子。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>41</ID>
+      <DefaultText>[EN] "How can you tell I'm not a local?" 
+[ZH] “你怎么能告诉我不是一个地方吗？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>42</ID>
+      <DefaultText>[EN] Kana laughs. "You've got Rauatai written all over you. That's hardly a bad thing, mind." 
+[ZH] 卡纳笑着说。“你身上都是努瓦泰的痕迹。这并不是一件坏事，朋友。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>43</ID>
+      <DefaultText>[EN] "Fair point. I've been here a short time, myself, but the locals leave a strong impression, I find. The, ah, food, too." 
+[ZH] “很公平。我自己只在这里稍作停留，但我发现当地人给我留下了深刻的印象。啊，还有食物。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>44</ID>
+      <DefaultText>[EN] "...Just a feeling I have. In the gut." Kana's mouth twitches. 
+[ZH] “……只是肚子里的一种感觉。”卡纳的嘴在抽搐。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>45</ID>
+      <DefaultText>[EN] "There seems to be trouble brewing." 
+[ZH] “似乎有麻烦了。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>46</ID>
+      <DefaultText>[EN] "The people here seem nice enough." 
+[ZH] “这里的人看起来挺好了。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>47</ID>
+      <DefaultText>[EN] "Oh, nothing embarrassing. I have an ear for accents, and the people here are a, er, colorful lot." 
+[ZH] “哦，没什么尴尬的。我有一双能听出方言的耳朵，不过这里的人们，呃，说的太杂了。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>48</ID>
+      <DefaultText>[EN] "I assume nobody has called you out for a scrap behind the barn yet, then." Kana gives you a lopsided grin. "Nor I. There's much fuss made of the Dyrwood temper, but so far they've largely loosed it on each other." 
+[ZH] “我向想还没有人叫你去收拾谷仓后面的垃圾。”卡纳给你一个侧脸笑容。“我也不会。鹿林人的脾气是很过分，但到目前为止已经好多了。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>49</ID>
+      <DefaultText>[EN] "You think? I'm surprised nobody's called you out for a scrap behind the barn yet. There's nothing a Dyrwoodan seems to love more than a chance to prove how much they hate Aedyrans." 
+[ZH] “你觉得呢？我很惊讶没人叫你去收拾谷仓后面的垃圾。没有几个鹿林人会不喜欢证明他们有多讨厌聚鹿人的机会。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>50</ID>
+      <DefaultText>[EN] "They're a rather refreshing bunch, otherwise, I think. I've whiled away an hour or two talking to the regulars in one tavern or another, and everyone from the merchant to the servant has an opinion to share." 
+[ZH] “否则他们这群人就真让人刮目相看了。我常在酒馆里与里面的常客消磨时光，不管是商人还是侍从，每个人都有观点来分享。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>51</ID>
+      <DefaultText>[EN] "So you have met the locals?" Kana laughs. "I don't know that they're so bad. There's a lot of fuss made of the Dyrwood temper, but they seem to save it up largely for each other." 
+[ZH] “那么你见过当地人了？”卡纳笑着说。“我不知道他们那么糟糕。鹿林人的脾气是很过分，但到目前为止已经好多了。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>52</ID>
+      <DefaultText>[EN] "That seems to be a constant, in these parts. If it isn't trouble with the Glanfathans, it's trouble amongst the Dyrwoodans themselves. I find it strange, that a people surrounded by enemies should tear at each other so." 
+[ZH] “在这里似乎很正常。如果不是和格兰芬瑟人的麻烦，鹿林人自己和自己过不去。周围强敌环伺却还要自相残杀，这让我觉得很奇怪。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>53</ID>
+      <DefaultText>[EN] "There's this work shanty I overheard the sailors singing from time to time. About a woman who gathers the names of the ones she loves - the crew, you see - and with them weaves each sailor a merry fate." 
+[ZH] “这就是我听到水手们不时歌唱的小棚屋。关于一个女人收集她爱人的名字——都是船员——并为每一个水手编织快乐的命运。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>54</ID>
+      <DefaultText>[EN] "Animancy seems to be the topic of the hour here. You've closer dealings with souls than I do - what do you think of it?" 
+[ZH] “铸魂学现在似乎成了我们的主题了。你对灵魂的了解比我多——你觉得呢？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>55</ID>
+      <DefaultText>[EN] "As a scholar I have to acknowledge its potential." 
+[ZH] “作为一名学者我必须了解它的潜能。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>56</ID>
+      <DefaultText>[EN] "I think it's incredible that we hold such power over our own souls." 
+[ZH] “我觉得我们的灵魂竟然隐藏有如此强大的力量，真是不可思议。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>57</ID>
+      <DefaultText>[EN] "You're not as interested in the subject?" 
+[ZH] “你对此不怎么感兴趣吗？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>58</ID>
+      <DefaultText>[EN] "I think I'm tired of hearing about it." 
+[ZH] “我想我已经厌倦了听这些。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>59</ID>
+      <DefaultText>[EN] "Of course." Kana flourishes with a hand. "But in practical terms, you approve?" 
+[ZH] “当然。”卡纳夸张地挥着手。“但实际上，你赞成吗？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>60</ID>
+      <DefaultText>[EN] "Oh, no, I find it fascinating. I don't think you can really study the Engwithans without delving into the techniques and research that animancers are pioneering today." 
+[ZH] “哦，不，我认为它很吸引人。我认为，若不深入了解当今的铸魂师所开拓出来的技术和研究，你就无法真正研究英格维仙人。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>61</ID>
+      <DefaultText>[EN] "It's all very organized, I find. Dosages and measurements. Whereas with the Engwithans, their gifts with adra and soul energy seem more like... art. The one is a star chart, and the other is a ballad sung by a lonely pilot." 
+[ZH] “都是很有条理的，我发现。无论剂量还是用量。而对英格维仙人来说，他们在魂珀和灵魂能量方面的天赋更像……艺术。这是一张星图，而那个是一位孤独的飞行员吟唱的民谣。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>62</ID>
+      <DefaultText>[EN] "I do. By unlocking the secrets of the soul, we can realize our full potential." 
+[ZH] “我同意。通过解开灵魂的秘密，我们能认识到我们所有的潜能。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>63</ID>
+      <DefaultText>[EN] "It is, isn't it? Afflictions of the soul, treated as one might a broken limb... Who knows - we may see the dawn of a golden age." 
+[ZH] “是这样的，对吧？灵魂上的负面效果，比人断了腿还难受……谁知道呢——也许我们正处在一个黄金时代的曙光中。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>64</ID>
+      <DefaultText>[EN] "The animancers have bungled their research time and time again, and it's always innocent people who suffer for it."
+[ZH] “铸魂师总是不断地出差错，而这样的后果总是无辜的人们受伤害。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>65</ID>
+      <DefaultText>[EN] "Surely it's helped many people as well? Those suffering from soul-sickness, or else afflicted with temper and criminal impulse. Even the reading of soul lineages - people have a better sense of their place in the world."
+[ZH] “铸魂学研究真能帮助很多人吗？那些深受精神疾患折磨，或者脾气恶劣者，亦或有犯罪冲动的人。也许能通过分析灵魂的血统——人们能更好地适应环境。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>66</ID>
+      <DefaultText>[EN] "I'd rather my past lives stay in the past." 
+[ZH] “我对自己的过去已经很满意了。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>70</ID>
+      <DefaultText>[EN] "[Player Name]... Do you think a single man might change the course of destiny?" 
+[ZH] “[Player Name]……你认为人能对抗命运吗？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>71</ID>
+      <DefaultText>[EN] Kana sighs. "There are people - yourself included - who seem to change the world around them just by passing through it." 
+
+"And then there are those who maneuver and scheme, pulling strings from the shadows, and by that method topple ducs." 
+[ZH] 卡纳叹了口气。“有一些人——比如说你——他们似乎能不经意间就改变周围的世界。
+
+“而还有一些人，则只能通过处心积虑，费尽心机推翻公爵们。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>72</ID>
+      <DefaultText>[EN] "You don't go for the easy questions, do you?" 
+[ZH] “你不想听到简单的回答，对吧？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>73</ID>
+      <DefaultText>[EN] "A woman might." 
+[ZH] “女人就可以。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>74</ID>
+      <DefaultText>[EN] "Why do you ask?" 
+[ZH] “你为什么问这？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>75</ID>
+      <DefaultText>[EN] "I don't believe in destiny. Fate is what you make of it." 
+[ZH] “我不相信天命。命运是你自己创造的。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>76</ID>
+      <DefaultText>[EN] "No. Things play out as the gods ordain. There's no helping it." 
+[ZH] “不，事情的结果往往证明是众神注定的。无法改变。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>77</ID>
+      <DefaultText>[EN] "If he had the will and the means." 
+[ZH] “如果他有意愿和手段。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>78</ID>
+      <DefaultText>[EN] "But... then might not a god work through you? If Thaos had not murdered the duc, then the riots might never have occurred. Do we play parts already written, or is it simply that we are tugged, inexorably, towards a destination?" 
+[ZH] “但……你感觉不到有神在暗中操纵吗？如果撒奥斯没有谋杀公爵，那么暴乱就不会发生。难道说我们所做的一切都是安排好的，或者说我们被无形的手牵引，不可避免地走向某个结局？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>79</ID>
+      <DefaultText>[EN] "Wait, you're not planning on assassinating anybody, are you?" 
+[ZH] “等等，你不是在计划着刺杀某人，对吧？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>80</ID>
+      <DefaultText>[EN] "Of course not! I only meant to say... I wonder if perhaps I've been going about this wrong." 
+[ZH] “当然不是！我只是在假设……我只是怀疑我是不是做错了。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>81</ID>
+      <DefaultText>[EN] "The means...that's the sticking point, isn't it?" 
+[ZH] “手段……那是关键，对吧？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>82</ID>
+      <DefaultText>[EN] "About time you took a more active approach. Who are we killing?" 
+[ZH] “你对事情总是持积极态度。我们打算杀掉谁呢？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>83</ID>
+      <DefaultText>[EN] "You're asking if I've cracked yet." 
+[ZH] “你这是在问我是否已经疯了。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>84</ID>
+      <DefaultText>[EN] "I'm tired of getting pulled into other people's problems." 
+[ZH] “我不想再卷入别人的麻烦中了。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>85</ID>
+      <DefaultText>[EN] "It's actually been fairly useful." 
+[ZH] “那实际上相当有用。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>86</ID>
+      <DefaultText>[EN] "My apologies. Let's change the subject. ...Fine weather, isn't it?" 
+[ZH] “抱歉。我们换个话题吧。……天气真不错，是吗？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>87</ID>
+      <DefaultText>[EN] "I enjoy the debate it's stirred up. These subjects deserve consideration." 
+[ZH] “我喜欢有争议的话题。那些问题值得考虑。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>88</ID>
+      <DefaultText>[EN] "No. I think we are tampering with matters that are beyond us." 
+[ZH] “不。我想我们杞人忧天了。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>89</ID>
+      <DefaultText>[EN] "Hm. Nor does it seem to agree with Aloth, does it?" 
+
+"Well, thanks for lending an ear. I look forward to seeing where this all goes." 
+[ZH] “嗯。它似乎与亚洛斯也不一致，对吧？
+
+“好吧，谢谢你耐心听我说话。我期待着结局。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>90</ID>
+      <DefaultText>[EN] "There's something to be said for mystery, I suppose." 
+
+"Well, thanks for lending an ear. I look forward to seeing where this all goes." 
+[ZH] “我想，对于这些谜团会有答案的。
+
+“好吧，谢谢你耐心听我说话。我期待着结局。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>91</ID>
+      <DefaultText>[EN] "Nothing good comes from that kind of power." 
+[ZH] “那种力量带不来好事。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>92</ID>
+      <DefaultText>[EN] "I'd rather stay out of the whole thing." 
+[ZH] “我可不愿掺和这事。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>93</ID>
+      <DefaultText>[EN] "Fair enough. Let's change the subject. ...Fine weather, isn't it?" 
+[ZH] “说的也是。我们换个话题吧。……天气真不错，是吗？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>94</ID>
+      <DefaultText>[EN] "I'm not sure how I feel about it yet." 
+[ZH] “我还不确定我对它的看法。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>95</ID>
+      <DefaultText>[EN] "That makes the two of us. I've seen many examples of the good it might do - a cure for soul-sickness, and the reading of soul lineages... But with so many accidents - the Baelreach incident, for one - they've hardly made a good impression here in the Dyrwood." 
+[ZH] “我也持同样看法。我知道很多好的例子——比如治好精神疾患，分析人的灵魂血统……但也有那么多的意外——比如橘临郡事件，鹿林人对此事件记忆犹新。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>96</ID>
+      <DefaultText>[EN] "Nobody deserves a rest more. You've done a great deal to help the people here." Kana sighs. "We'll find a solution. You've my word on that." 
+[ZH] “没人比你更需要休息了。你为这里的人们做了很多事。”卡纳叹了口气。“我们会找到解决办法的。我说到做到。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>97</ID>
+      <DefaultText>[EN] "A pity, since they seem to have a great deal of them." Kana laughs quietly. "Sorry. In any case, I'm sure we'll find a solution. You have my help until we do." 
+[ZH] “可惜，似乎他们有很多人。”卡纳无声地笑了。“抱歉。不管怎样，我都确信我们能解决问题。我会一直帮你的。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>98</ID>
+      <DefaultText>[EN] "You'd think they'd pick up on that after a while." Kana sighs. "Well, we'll find a solution. You have my help until we do." 
+[ZH] “过一阵子他们就会领悟的。”卡纳叹了口气。“好了，我们会找到解决办法的。我会一直帮你的。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>99</ID>
+      <DefaultText>[EN] "You've handled all of this with remarkable calm. I'm not sure I could do the same, if I were in your place." 
+[ZH] “你表现的很冷静。如果我在你的位置，我可不能保证和你一样。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>100</ID>
+      <DefaultText>[EN] "There's no denying that the dead make for excellent sources of information, at times..." Kana coughs. "Sorry. At any rate, we're bound to find a solution for this. You can count on my help until we do." 
+[ZH] “有时，无法拒绝把死者用来做为研究用的极佳原料……”卡纳咳了咳。“抱歉。不管怎样，我们一定要找到解决的办法。你会一直得到我的帮助。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>101</ID>
+      <DefaultText>[EN] "Hardly. You seem to be bearing up well, if you can jest at all hours. I'm glad for your wits - they've seen us through on more than one occasion." 
+[ZH] “看来不用了。从你一直在开玩笑看，你完全能挺得住。你的俏皮话使我开心——好多次了。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>102</ID>
+      <DefaultText>[EN] "You seem sane enough for our purposes." Kana grins. "And in any case, we'll find a solution long before Maerwald's curse sets in. You've my word on that." 
+[ZH] “你似乎对我们的目的有清醒的认识。”卡纳咧嘴一笑。“总之，不用等到梅沃德的诅咒起效，我们就会找到办法的。我保证。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>103</ID>
+      <DefaultText>[EN] "I imagine so. All the gathered dead, clamoring for attention." Kana coughs. "Sorry. At any rate, we're bound to find a solution. You can count on my help until we do." 
+[ZH] “我想是这样。所有那些聚集的死者，喧闹着希望得到注意。”卡纳咳了咳。“抱歉。不管怎样，我们都会找到解决办法的。你会一直得到我的帮助。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>104</ID>
+      <DefaultText>[EN] "What? No! ...Well, that is... No - no, that's not what I mean. I just think I've been going about this wrong." 
+[ZH] “什么？不！……好吗，那是……不——不，我不是那个意思。我只是觉得我这事做错了。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>105</ID>
+      <DefaultText>[EN] "Why tell me this?" 
+[ZH] “为什么告诉我这个？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>106</ID>
+      <DefaultText>[EN] "That's a strange tale."
+[ZH] “简直是奇谈怪论。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>107</ID>
+      <DefaultText>[EN] "If only it were as simple as speaking a name." 
+[ZH] “如果只是象喊声名字那么简单的话。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>108</ID>
+      <DefaultText>[EN] "Is it not? They may be just words - but put one word after the other, and you very often end up with a spell." 
+[ZH] “不是吗？它们也不过就是些词语——将一个词放在另一个后面，到最后你就得到了一个法术。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>109</ID>
+      <DefaultText>[EN] "Add a tune to that, and well - a man might stride singing into battle, no?" Kana chuckles. "In any case, your name, I think, holds power yet. You'll have to do your own weaving, however." 
+[ZH] “给那加上调子，好了——就像勇士大踏步走上战场，还唱着歌，怎样？”卡纳咯咯地笑了。“不管怎么说，我认为你的名字也蕴含着力量。不过，还得靠你自己去编制。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>110</ID>
+      <DefaultText>[EN] "But let's deal with the age we're in for now. After you, my friend." 
+[ZH] “我们还是来应付眼前这个时代的事吧。你先请，我的朋友。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>111</ID>
+      <DefaultText>[EN] "I prefer to keep an open mind about the whole thing." 
+[ZH] “我倾向于对整件事持开放的态度。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>112</ID>
+      <DefaultText>[EN] "Interesting. I wonder if that speaks to your opinion of animancy or of kith. Ha - but I won't trouble you further. Let's be on our way." 
+[ZH] “有意思。我想知道这是否体现了你对铸魂学和对人类的看法。哈——但我不想再继续烦扰你了。我们上路吧。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>113</ID>
+      <DefaultText>[EN] "A fair stance. Well, I'm sure the Dyrwood won't let the matter lie. We're bound to go on hearing about it. Let's be on our way." 
+[ZH] “公正的立场。好了，我相信鹿林人不会听之任之的。还会听到有关消息的。我们上路吧。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>114</ID>
+      <DefaultText>[EN] "So goes the promise... Well, who knows? We may see the dawn of a golden age, just as the animancers prophesy." 
+[ZH] “于是就有了承诺……好吧，天知道？我们也许会看到黄金时代的曙光，就像铸魂师所预言的。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>115</ID>
+      <DefaultText>[EN] "Hm. Perhaps with some regulations, then? Ah, but who would know enough to place adequate limits?" 
+
+"Well, thanks for lending an ear. I look forward to seeing where this all goes." 
+[ZH] “嗯。很可能会有一些规则，这么说？啊，但又有谁那么博学多识能制定出完善的限制规则呢？
+
+“好吧，谢谢你耐心听我说话。我期待着结局。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>116</ID>
+      <DefaultText>[EN] "Well, thanks for lending an ear. I look forward to seeing where all this goes." 
+[ZH] “好吧，谢谢你耐心听我说话。我期待着最终结果。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>117</ID>
+      <DefaultText>[EN] "In short, you seem sane enough for our purposes." Kana grins. "And in any case, we'll find a solution long before Maerwald's curse sets in. You've my word on that." 
+[ZH] “简单地说，你似乎对我们的目的有清醒的认识。”卡纳咧嘴一笑。“总之，不用等到梅沃德的诅咒起效，我们就会找到办法的。我保证。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>118</ID>
+      <DefaultText>[EN] "I don't care about your foolish stories." 
+[ZH] “我不想听你那些愚蠢的故事。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>119</ID>
+      <DefaultText>[EN] "A woman of great appetites, I see." 
+[ZH] “一个胃口很大的女人，我明白。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>120</ID>
+      <DefaultText>[EN] "Oh, idle conversation. But also because I've been thinking about the power of names. This man you chase - this Thaos. He takes an Engwithan name. I wonder if there's some meaning to it." 
+[ZH] “哦，闲聊。也是因为我一直在思考名字的力量。你正在追踪的那个人——撒奥斯。他取的是一个英格维仙人的名字。我想他的名字肯定有某种含义。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>121</ID>
+      <DefaultText>[EN] "I have more important questions for him." 
+[ZH] “我还有一些关于他的重要问题。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>122</ID>
+      <DefaultText>[EN] "Perhaps we can ask him when we find him." 
+[ZH] “也许我们可以在找到他后再问。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>123</ID>
+      <DefaultText>[EN] "I just want to be cured. I don't care who he is." 
+[ZH] “我只想治好病。我不在乎他是谁。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>124</ID>
+      <DefaultText>[EN] "Sorry, I only meant to- ...I'll leave you be." 
+[ZH] “抱歉，我只是想——……随你去吧。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>125</ID>
+      <DefaultText>[EN] "Indeed. I'll have a few questions about the Leaden Key, as well. Oh, but you get the first shot at him, of course. Priorities." 
+[ZH] “确实。我还有一些关于灰钥社的疑问。哦，但你先看到他的，当然。你先吧。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>126</ID>
+      <DefaultText>[EN] "Of course. Apologies. I didn't mean to make light of it. Far from it - perhaps if we understand our enemy, we will find him all the faster." 
+[ZH] “当然。抱歉。我不是轻看它。实际上我很重视——也许我们越了解我们的敌人，就能越早找到他。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>127</ID>
+      <DefaultText>[EN] "And the crew hardly minds sharing, I find." Kana coughs. "At any rate, I find myself thinking about the power of names. This man you're chasing - this Thaos. He takes an Engwithan name. I wonder if there's any meaning to that." 
+[ZH] “而且组员并不介意分享，我发现。”卡纳咳了咳。“我一直在思索名字的力量。你正在追踪的那个人——撒奥斯。他取的是一个英格维仙人的名字。我想他的名字肯定有某种含义。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>128</ID>
+      <DefaultText>[EN] "Most sea shanties have a touch of strangeness, no? Still, I only mention it because I found myself thinking about the power of names. This man you're chasing - this Thaos. He takes an Engwithan name. I wonder if there's any meaning to that." 
+[ZH] “大多数海滨木屋都给人某种陌生的感觉，是吧？我提到这个是因为我发现自己一直在思考名字的力量。你正在追踪的那个人——撒奥斯。他取的是一个英格维仙人的名字。我想他的名字肯定有某种含义。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>129</ID>
+      <DefaultText>[EN] "Lady Webb did say he was a long-lived man..." 
+[ZH] “韦伯夫人说过他是一个长命的人……”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>130</ID>
+      <DefaultText>[EN] "Ha, I doubt it's quite so simple. A symbolic gesture, perhaps. Like naming a blade 'Heart of Fire' in Magran's honor." 
+
+"But I didn't mean to talk your ear off. Let's be on our way." 
+[ZH] “哈，我怀疑就是这么简单。很可能只是个象征。比如说命名一把刀为‘烈火之心’以示对玛珈岚的敬意。
+
+“但我不想喋喋不休惹人烦了。我们上路吧。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>131</ID>
+      <DefaultText>[EN] "You know me. Always digging where I shouldn't." 
+[ZH] “你了解我的。我总是过分好奇。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>132</ID>
+      <DefaultText>[EN] "You can't change what will happen. Why worry about it?" 
+[ZH] “如果你改变不了什么的话，为何还要担心呢？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>133</ID>
+      <DefaultText>[EN] "Causing chaos is one thing. It's another to provoke lasting change." 
+[ZH] “导致混乱是一方面。另一方面是带来持久的变革时期。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>134</ID>
+      <DefaultText>[EN] He laughs softly. "Yes, I think she might." 
+[ZH] 他温和地笑了。“是的，我认为她可以。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>136</ID>
+      <DefaultText>[EN] "What's this really about?" 
+[ZH] “这到底是怎么回事？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>137</ID>
+      <DefaultText>[EN] "I have tried not to. I find it very difficult." Kana's shoulders sag. "But I do think I've been going about this wrong." 
+[ZH] “我试着不那样做。但我发现很难。”卡纳的肩膀耸拉下来。“但我确实认为我做错了。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>138</ID>
+      <DefaultText>[EN] "I suspect you're right... In this case, time will tell - we'll have to see what lessons Defiance Bay draws from its ordeal." 
+[ZH] “我怀疑你是对的……在这种事上，时间会告诉我们结果的——我们不得不等着看反抗湾会从它的磨难中吸取什么教训。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>139</ID>
+      <DefaultText>[EN] "I wonder if I haven't been going about this wrong. Not - not the murder part."
+[ZH] “我想知道我是不是做对了。不——不是谋杀那件事。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>140</ID>
+      <DefaultText>[EN] "I wanted to bring back an artifact, and have it solve all of Rauatai's problems for me. ...After all we've seen and done, I know I'll have to convince them myself. Even if I have to talk their damn ears off." 
+[ZH] “我要带回来一个制品，然后用它解决所有关于努瓦泰的问题。……从现在的情况看，我知道我必须说服他们。即使我把他们那该死的耳朵吵出老茧我也要这么做。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>141</ID>
+      <DefaultText>[EN] "I wanted to bring back an artifact, and have it solve all of Rauatai's problems for me. ...After all we've seen and done, I'm not sure it would have helped." 
+[ZH] “我要带回来一个制品，然后用它解决所有关于努瓦泰的问题。……从现在的情况看，我也不确定是否有用。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+  </Entries>
+</StringTableFile>

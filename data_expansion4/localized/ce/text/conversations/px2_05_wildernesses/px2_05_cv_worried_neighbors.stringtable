@@ -1,0 +1,341 @@
+<?xml version="1.0" encoding="utf-8"?>
+<StringTableFile xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <Name>conversations\px2_05_wildernesses\px2_05_cv_worried_neighbors</Name>
+  <EntryCount>45</EntryCount>
+  <Entries>
+    <Entry>
+      <ID>1</ID>
+      <DefaultText>[EN] "It's bad days coming, I'm telling you."
+
+The pair look up at you as you approach.
+[ZH] ​“我跟你说啊，今天要出事儿。”
+
+当你接近时，那一对儿抬头看着你。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>2</ID>
+      <DefaultText>[EN] "Who's th- Oh. Begging your pardon, Lord."
+
+The villager shuffles to face you.
+[ZH] ​“那是谁——噢。恳求你的原谅，大人。”
+
+村民转身面对你。</DefaultText>
+      <FemaleText>[EN] "Who's th- Oh. Begging your pardon, Lady."
+
+The villager shuffles to face you.
+[ZH] “那是谁——噢。恳求你的原谅，女士。”
+
+村民转身面对你。</FemaleText>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>3</ID>
+      <DefaultText>[EN] "Yes? What do you want?"
+[ZH] ​“嗯？你想干什么？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>4</ID>
+      <DefaultText>[EN] "The world's going up in flames, I swear it."
+[ZH] ​“整个世界都乱成一团。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>5</ID>
+      <DefaultText>[EN] "Maybe we ought to go in and see..."
+[ZH] ​“也许我们应该进去看看……”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>6</ID>
+      <DefaultText>[EN] "Go on, then."
+[ZH] ​“那么，去呗。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>7</ID>
+      <DefaultText>[EN] "Need help?"
+[ZH] ​“需要帮忙吗？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>8</ID>
+      <DefaultText>[EN] "Hey, Brys, he is a guiding paladin..."
+[ZH] ​“嘿，拜尔斯，他是一个领头的圣武士……”</DefaultText>
+      <FemaleText>[EN] "Hey, Brys, she is a guiding paladin..."
+[ZH] “嘿，拜尔斯，她是一个领头的圣武士……”</FemaleText>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>9</ID>
+      <DefaultText>[EN] "Not a very good one."
+[ZH] ​“不怎么样的一个。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>10</ID>
+      <DefaultText>[EN] He turns to you. "Maybe you can help, actually."
+[ZH] ​他转向你。“事实上，也许你能帮忙。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>11</ID>
+      <DefaultText>[EN] "What happened here?"
+[ZH] ​“这儿发生了什么？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>12</ID>
+      <DefaultText>[EN] "Blazes, here's another one! Haven't you done enough?" 
+[ZH] ​“炽火哦，又来了一个！你们干得还不够吗？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>13</ID>
+      <DefaultText>[EN] "What are you talking about?"
+[ZH] ​“你在说些什么？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>14</ID>
+      <DefaultText>[EN] "If you're here to loot the place, you're too late! That pack of dogs probably picked it clean."
+[ZH] ​“如果你来这里是为了抢劫，那你来迟了！那帮狗已经把这里洗劫干净了。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>15</ID>
+      <DefaultText>[EN] "Don't think anybody could help Haddi now."
+[ZH] ​“估计现在谁也帮不了哈笛了。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>16</ID>
+      <DefaultText>[EN] "It might not be too late! Look, we saw some suspicious people leaving Haddi's house. They'd already torched the barn."
+[ZH] ​“可能还不太迟！你看，我们看到有些可疑的人正离开哈笛的屋子。他们已经点燃了谷仓。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>17</ID>
+      <DefaultText>[EN] "Why are you standing out here, then?"
+[ZH] ​“那么，你们为什么站在这儿呢？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>18</ID>
+      <DefaultText>[EN] "We were worried there might be one of them still inside. We're goatherds, not warriors!"
+[ZH] ​“我们担心里面还有他们的人。我们是羊倌，可不是战士！”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>19</ID>
+      <DefaultText>[EN] "Suspicious people?"
+[ZH] ​“可疑的人？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>20</ID>
+      <DefaultText>[EN] "Not just looters, I mean. They were armored up like they were in for battle. And mean looking."
+[ZH] ​“我的是说，不是单纯的劫掠者。他们全副武装，好像有战场经验。而且表情凶恶。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>21</ID>
+      <DefaultText>[EN] "Kern's got something to do with it. I just know it."
+[ZH] ​“柯恩与这事有关。我就知道。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>22</ID>
+      <DefaultText>[EN] "He's a dwarf, lives in Stalwart now. He and Haddi were always at each other's throats over land rights. For years, now."
+[ZH] ​“他是个矮人，现在生活在坚忍村。他和哈笛为了土地权的事争来争去。已经好几年了。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>23</ID>
+      <DefaultText>[EN] "Kern?"
+[ZH] ​“柯恩？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>24</ID>
+      <DefaultText>[EN] "I'll go have a look."
+[ZH] ​“我会去看看的。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>25</ID>
+      <DefaultText>[EN] [Leave] "Farewell."
+[ZH] ​[离开]“再会吧。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>26</ID>
+      <DefaultText>[EN] "I'm looking for a young girl named Mylla."
+[ZH] ​“我在找一个叫迈拉的小姑娘。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>27</ID>
+      <DefaultText>[EN] "There aren't any kids out here! Just bandits and lagufaeth."
+[ZH] ​“这里根本没孩子！只有强盗和鱼人。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>28</ID>
+      <DefaultText>[EN] "Hungry ones, too. Lots of dead deer to the northeast, so be careful if you head that way."
+[ZH] ​“而且还很贪婪。东北方面有很多死鹿，所以你要朝那个方向走的话要小心了。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>29</ID>
+      <DefaultText>[EN] "Uh. Dogs?"
+[ZH] ​“呃，狗？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>30</ID>
+      <DefaultText>[EN] [Leave] "Farewell."
+[ZH] ​[离开]“再会吧。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>31</ID>
+      <DefaultText>[EN] "Ow-! ...What I mean is, we think something bad's happened."
+[ZH] ​“噢！……我的意思是说，我们认为出了些糟糕的事。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>32</ID>
+      <DefaultText>[EN] "Watch it."
+[ZH] ​“小心。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>33</ID>
+      <DefaultText>[EN] The second villager elbows the first, hard.
+[ZH] ​第二个村民狠狠地用肘捅了第一个村民一下。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>34</ID>
+      <DefaultText>[EN] "He means the men that came to pay Haddi a visit."
+[ZH] ​“他指的是那些来找哈笛的人。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>35</ID>
+      <DefaultText>[EN] "I think I know what's going on..."
+[ZH] ​“我想我知道出什么事了……”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>36</ID>
+      <DefaultText>[EN] "We noticed some of Haddi's goats wandering loose. When we came up here, we saw some suspicious people leaving Haddi's house. Looks like they torched the barn."
+[ZH] ​“我们发现哈笛的羊在到处乱跑。所以就来看看怎么回事，结果看见一些可疑的人正离开哈笛的房子。谷仓也像是他们点燃的。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>37</ID>
+      <DefaultText>[EN] "Can guess, I bet. We get a lot of bandits up here. It's just a shame it happened to Haddi."
+[ZH] ​“我猜，这周围一定有很多强盗。哈笛遇上这样的事，真是太可怜了。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>38</ID>
+      <DefaultText>[EN] "Still don't think it's bandits. But hey, have a look and you'll know for certain."
+[ZH] ​“我还是认为那些人不是强盗。不过嘛，进去看看就知道了。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>39</ID>
+      <DefaultText>[EN] "Haddi's dead."
+[ZH] ​“哈笛死了。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>40</ID>
+      <DefaultText>[EN] "Knew it had to be bad... Thanks for letting us know, stranger."
+[ZH] ​“早知道肯定不是好事……谢谢你帮我们，陌生人。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>41</ID>
+      <DefaultText>[EN] Script Node 41
+[ZH] </DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>42</ID>
+      <DefaultText>[EN] "Good man. Hope we're wrong about all this."
+[ZH] ​“好人。真希望我们的担心都是错的。”</DefaultText>
+      <FemaleText>[EN] "Good woman. Hope we're wrong about all this."
+[ZH] “好人。真希望我们的担心都是错的。”</FemaleText>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>43</ID>
+      <DefaultText>[EN] "Might not be him. You shouldn't go accusing people."
+[ZH] ​“可能不是他。你不能乱指责别人。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>44</ID>
+      <DefaultText>[EN] "Snooping around, were you?"
+
+He gives you a disapproving scowl.
+[ZH] ​“在鬼鬼祟祟，是吗？”
+
+他向你皱了皱眉，不满地瞪着你。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>45</ID>
+      <DefaultText>[EN] "What happened here?"
+[ZH] ​“这儿发生过什么？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+  </Entries>
+</StringTableFile>

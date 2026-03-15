@@ -1,0 +1,64 @@
+# ── Backup / original game files ─────────────────────────────────────────────
+original_copy/
+
+# ── Non-localization game data (not needed for translation work) ──────────────
+data/conversations/
+data/quests/
+data/art/
+data/areamusictable/
+
+# ── Other language localizations ──────────────────────────────────────────────
+# EN and SC are kept (EN = source for scripts; SC = Chinese source for CE merge)
+# CE is kept (our output)
+# Everything else is not needed for the CE workflow
+
+data/localized/de/
+data/localized/es/
+data/localized/fr/
+data/localized/it/
+data/localized/pl/
+data/localized/ru/
+data/localized/sc/
+data/localized/tw/
+
+data_expansion1/localized/de/
+data_expansion1/localized/es/
+data_expansion1/localized/fr/
+data_expansion1/localized/it/
+data_expansion1/localized/ko/
+data_expansion1/localized/pl/
+data_expansion1/localized/ru/
+data_expansion1/localized/sc/
+data_expansion1/localized/tw/
+
+data_expansion2/localized/de/
+data_expansion2/localized/es/
+data_expansion2/localized/fr/
+data_expansion2/localized/it/
+data_expansion2/localized/ko/
+data_expansion2/localized/pl/
+data_expansion2/localized/ru/
+data_expansion2/localized/sc/
+data_expansion2/localized/tw/
+
+data_expansion4/localized/de/
+data_expansion4/localized/es/
+data_expansion4/localized/fr/
+data_expansion4/localized/it/
+data_expansion4/localized/ko/
+data_expansion4/localized/pl/
+data_expansion4/localized/ru/
+data_expansion4/localized/tw/
+
+# ── Python ────────────────────────────────────────────────────────────────────
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+
+# ── Generated reports ─────────────────────────────────────────────────────────
+missing_sc_report.txt
+
+# ── IDE / local tooling ───────────────────────────────────────────────────────
+.idea/
+.claude/

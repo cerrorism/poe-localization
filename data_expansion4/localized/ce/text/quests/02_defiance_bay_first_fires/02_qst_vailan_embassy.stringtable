@@ -1,0 +1,91 @@
+<?xml version="1.0" encoding="utf-8"?>
+<StringTableFile xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <Name>quests\02_defiance_bay_first_fires\02_qst_vailan_embassy</Name>
+  <EntryCount>12</EntryCount>
+  <Entries>
+    <Entry>
+      <ID>0</ID>
+      <DefaultText>[EN] The Forgotten
+[ZH] 遗忘者</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>1</ID>
+      <DefaultText>[EN] Go to Aedelwan Bridge.
+[ZH] 去艾迪万桥</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>2</ID>
+      <DefaultText>[EN] Pose as Mestre Barcozzi's buyer at Aedelwan Bridge.
+[ZH] 在艾迪万桥上冒充巴寇济先生的买家</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>3</ID>
+      <DefaultText>[EN] Defeat the Forgotten.
+[ZH] 击败遗忘者</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>4</ID>
+      <DefaultText>[EN] Return to Vicent Agosti at the embassy in First Fires.
+[ZH] 返回火源区的大使馆，去见维森特·阿戈斯提。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>10000</ID>
+      <DefaultText>[EN] Vicent Agosti wants me to stop an adventuring party from looting Engwithan ruins and causing a diplomatic incident.
+[ZH] 维森特·阿戈斯提想让我阻止一支冒险队伍掠英格维仙遗址，以免引发外交事件。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>10001</ID>
+      <DefaultText>[EN] The Forgotten are waiting for Mestre Barcozzi's buyer at Aedelwan Bridge. Agosti wants me to go in the buyer's place in order to uncover details about the Forgotten's Engwithan relic smuggling operation.
+[ZH] 遗忘者在艾迪万桥等待巴寇济先生的买家。阿戈斯提希望我代替买家前往会面，借此揭开遗忘者走私英格维仙文物一案的内幕。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>10002</ID>
+      <DefaultText>[EN] Speak to the Forgotten and pose as Mestre Barcozzi's buyer. Find out how the Forgotten are smuggling Engwithan artifacts out of Defiance Bay.
+[ZH] 与遗忘者接触，假扮成巴寇济先生的买家，查明他们将英格维仙文物运出反抗湾的途径。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>10003</ID>
+      <DefaultText>[EN] The Forgotten won't let me leave Aedelwan Bridge alive. Time to kill them before they kill me.
+[ZH] 遗忘者不肯让我活着离开艾迪万桥。我必须在他们杀了我之前杀了他们。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>10004</ID>
+      <DefaultText>[EN] I should return to Vicent Agosti and let the ambassador know that the Forgotten will no longer be causing any more problems for him.
+[ZH] 我应该回到维森特·阿戈斯提那里，让大使知道遗忘者将不再会给他添乱了。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>30000</ID>
+      <DefaultText>[EN] Vicent Agosti was relieved to hear that the Forgotten won't be looting any more Engwithan ruins and causing him no end of diplomatic headaches.
+[ZH] 听到遗忘者不会再在英格维仙的遗迹中搜刮并引发一大堆外交麻烦，维森特·阿戈斯提感到十分宽慰。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>30001</ID>
+      <DefaultText>[EN] I killed Vicent Agosti before completing his task.
+[ZH] 在完成维森特·阿戈斯提的任务之前，我把他杀了。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+  </Entries>
+</StringTableFile>

@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="utf-8"?>
+<StringTableFile xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <Name>quests\px1_bounties\px1_03_tsk_boss_dottf</Name>
+  <EntryCount>8</EntryCount>
+  <Entries>
+    <Entry>
+      <ID>0</ID>
+      <DefaultText>[EN] Bounty: Disciples of the True Flame
+[ZH] 悬赏：真焰门徒</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>1</ID>
+      <DefaultText>[EN] Kill Firedorn and take his head.
+[ZH] 杀了烈焰多恩并带回他的头颅。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>2</ID>
+      <DefaultText>[EN] Bring Firedorn's head to Tealdor.
+[ZH] 把烈焰多恩的头颅带给提尔铎。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>10000</ID>
+      <DefaultText>[EN] A bounty has been placed on a man known as Firedorn. He was last spotted setting up camp in the wilds around Longwatch Falls.
+[ZH] 一个名叫烈焰多恩的人身上被设立了悬赏。有人看到他在远望瀑布附近的荒野处设立了营地。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>10001</ID>
+      <DefaultText>[EN] Firedorn and his Disciples of the True Flame have been murdering anyone who dares to hunt dragons and their kin. Someone has requested that this senseless violence comes to an end.
+[ZH] 烈焰多恩和他的真焰门徒杀害任何胆敢猎杀龙及其同族的人。有人觉得是时候结束这种毫无意义的暴力了。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>10002</ID>
+      <DefaultText>[EN] Firedorn has been taken care of. I can return his head to Tealdor for payment.
+[ZH] 烈焰多恩已被搞定。我可以拿着他的头颅回去向提尔铎邀赏了。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>30000</ID>
+      <DefaultText>[EN] I claimed the bounty on Firedorn.
+[ZH] 我领取了烈焰多恩的悬赏。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>30001</ID>
+      <DefaultText>[EN] 
+[ZH] </DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+  </Entries>
+</StringTableFile>

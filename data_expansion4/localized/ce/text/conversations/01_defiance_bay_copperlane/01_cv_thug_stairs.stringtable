@@ -1,0 +1,141 @@
+<?xml version="1.0" encoding="utf-8"?>
+<StringTableFile xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <Name>conversations\01_defiance_bay_copperlane\01_cv_thug_stairs</Name>
+  <EntryCount>19</EntryCount>
+  <Entries>
+    <Entry>
+      <ID>1</ID>
+      <DefaultText>[EN] The guard holds up a hand as you approach. "You can turn right back around. The lower floor's all yours, but nobody goes upstairs." 
+[ZH] 守卫见你走近，抬起手示意你停下。“你只能到这里了。楼下随便你逛，但楼上谁都不能去。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>2</ID>
+      <DefaultText>[EN] "Why not?" 
+[ZH] “为什么？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>3</ID>
+      <DefaultText>[EN] "I go where I please." 
+[ZH] “我想去哪里就去哪里。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>4</ID>
+      <DefaultText>[EN] "What's up there?" 
+[ZH] “楼上有什么？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>5</ID>
+      <DefaultText>[EN] "Sorry. I'll be going." 
+[ZH] “抱歉。我走了。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>6</ID>
+      <DefaultText>[EN] He scowls. "Because you'll be breathing through new holes in your neck if you head up there, that's why. Just mind your own business. Once you're on the svef you're not going to much care where you are anyway."
+[ZH] 他怒视着你。“你要是敢上去，我会让你脑袋落地。少管闲事。反正你嗑些幻叶果，之后也不会太在乎自己在什么地方。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>7</ID>
+      <DefaultText>[EN] "Then please go elsewhere," the guard says, rolling his eyes. "Go on. There's nothing up there anyhow." 
+[ZH] “请去别处。”守卫边说边翻著白眼。“去吧。那里什么也没有。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>8</ID>
+      <DefaultText>[EN] The guard shakes his head. "What do you think? The bedroom, all that. Private things, I'm saying. You don't go creeping through other people's rooms." 
+[ZH] 守卫摇了摇头。“你猜呢？卧室什么的。私人空间，懂吗？你不能随便闯进别人的房间。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>9</ID>
+      <DefaultText>[EN] The guard nods curtly. "Enjoy yourself." 
+[ZH] 守卫敷衍得点了下头。“请自便。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>10</ID>
+      <DefaultText>[EN] The guard sighs. "Like I said, the upstairs is off-limits." 
+[ZH] 守卫叹了口气。“我说过了，楼上不准上去。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>11</ID>
+      <DefaultText>[EN] "Why?" 
+[ZH] “为什么？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>12</ID>
+      <DefaultText>[EN] [Give 100 cp.] "Any chance you could look the other way?" 
+[ZH] [付100铜币]“你能不能假装没看见？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>13</ID>
+      <DefaultText>[EN] "Get out of my way or I'll break your sword in half and feed it to you at both ends." 
+[ZH] “让开，否则别怪我不客气。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>14</ID>
+      <DefaultText>[EN] "Fine. I'll be going." 
+[ZH] “好吧。我走了。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>15</ID>
+      <DefaultText>[EN] The guard narrows his eyes... then takes the money. "I do like the view over this way..." He turns around.
+[ZH] 守卫瞇了下眼……随后拿走了钱。“我确实喜欢这边的景色……”他转过身去。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>16</ID>
+      <DefaultText>[EN] The guard pointedly ignores you.
+[ZH] 守卫故意无视你。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>17</ID>
+      <DefaultText>[EN] The guard blinks, and takes a step back. "A-as you like. Gods, man. Just trying to warn you off." 
+[ZH] 守卫眨了眨眼，退后了一步。“随你。神明也好，人也好。只是想告诫你下。”</DefaultText>
+      <FemaleText>[EN] The guard blinks, and takes a step back. "A-as you like. Gods, woman. Just trying to warn you off." 
+[ZH] 守卫眨了眨眼，退后了一步。“随你。神明也好，人也好。只是想告诫你下。”</FemaleText>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>19</ID>
+      <DefaultText>[EN] "I told you to keep clear!" 
+[ZH] “跟你说了，别靠近！”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>20</ID>
+      <DefaultText>[EN] The guard frowns at you as you dig through your pockets. "Maybe you ought to save up what you've got," he says, and shakes his head.
+[ZH] 你匆忙翻着口袋，守卫对此皱了皱眉。“也许你该省着那些钱。”他边说边摇着头。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+  </Entries>
+</StringTableFile>

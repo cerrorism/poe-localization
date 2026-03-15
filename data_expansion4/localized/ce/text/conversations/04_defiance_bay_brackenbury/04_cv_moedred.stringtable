@@ -1,0 +1,779 @@
+<?xml version="1.0" encoding="utf-8"?>
+<StringTableFile xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <Name>conversations\04_defiance_bay_brackenbury\04_cv_moedred</Name>
+  <EntryCount>104</EntryCount>
+  <Entries>
+    <Entry>
+      <ID>1</ID>
+      <DefaultText>[EN] An animancer scribbles feverishly on a parchment scroll while his free hand dances through the air, counting off unseen objects. His lips move in silent discourse.
+[ZH] 一位铸魂师他一手在羊皮卷上飞快的书写，一手在空中挥舞，数着一些看不见的东西。他静静地自言自语着。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>2</ID>
+      <DefaultText>[EN] As your shadow falls over his scroll, he looks up at you with mingled perplexity and irritation.
+[ZH] 当你的影子落在他的卷轴上的时候，他抬头看着你，脸上混合著疑惑和不满的神情。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>3</ID>
+      <DefaultText>[EN] "Can I help you?" He forces a polite smile.
+[ZH] “我有什么能为你效劳的吗？”他挤出一个礼貌的笑容。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>4</ID>
+      <DefaultText>[EN] "What are you working on?"
+[ZH] “你在做什么？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>5</ID>
+      <DefaultText>[EN] "Does the name Helig mean anything to you?"
+[ZH] “你听过赫里格这个名字吗？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>6</ID>
+      <DefaultText>[EN] "Just looking around."
+[ZH] “只是随便转转。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>7</ID>
+      <DefaultText>[EN] "Then be quick about it. And don't touch anything. The sanitarium has a lax visitor policy, but I don't."
+[ZH] “那就快点吧。还有，别碰任何东西。疗养院对访客制度很宽松，但我可不是。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>8</ID>
+      <DefaultText>[EN] "He left his post recently. I believe he was seeking new opportunities in the Vailian Republics." He leans forward. "The advances they're making in animancy really are quite remarkable. Surely you've heard?" He coughs again. "Perhaps you haven't."
+[ZH] “他最近辞职了。我相信他是去了瓦利亚共和国寻找新的机会。”他身子前倾。“他们在铸魂学上取得的成果相当了不起。你肯定听说了吧？”他又咳嗽了起来。“或许你没有。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>9</ID>
+      <DefaultText>[EN] Without another word, he resumes his work.
+[ZH] 他没再说话，重新开始工作。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>10</ID>
+      <DefaultText>[EN] "My area of focus is wichts. More specifically, how to cure them."
+[ZH] “我的工作领域是鬼童。更准确的说是，如何治愈他们。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>12</ID>
+      <DefaultText>[EN] Moedred looks up from his scroll. "Yes?"
+[ZH] 莫德雷德从他的卷轴上抬起头来。“什么事？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>13</ID>
+      <DefaultText>[EN] "I've heard it differently."
+[ZH] “我听的版本不同。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>14</ID>
+      <DefaultText>[EN] "Do you know a woman named Rowyna?" 
+[ZH] “你认识一个叫罗维娜的女人吗？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>15</ID>
+      <DefaultText>[EN] "I see."
+[ZH] “我明白了。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>16</ID>
+      <DefaultText>[EN] He slides his spectacles down his nose. "Just what are you insinuating? If this is your idea of a joke, I assure you, it's in very poor taste."
+[ZH] 他的眼镜滑到了鼻子上。“你在暗示什么？如果你是在开玩笑，我向你保证，这一点也不好笑。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>17</ID>
+      <DefaultText>[EN] "Now, if you'll excuse me, I'm already behind." He waves at the door. "Please show yourself out."
+[ZH] “现在，如果你不介意的话，我已经落后进度了。”他在门口挥着手。“请送你自己出去吧。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>18</ID>
+      <DefaultText>[EN] "So you didn't sink a blade into his chest and dump him in the catacombs? He'll be relieved to hear it." 
+[ZH] “所以你没用一把匕首深深地刺进他的胸膛，然后把他抛尸地下墓穴？听到这个，他就放心了。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>19</ID>
+      <DefaultText>[EN] [Crack your knuckles.] "I insinuate nothing. Subtlety isn't my style."
+[ZH] [把你的指节掰的劈啪作响]“我没暗示任何事。迂回不是我的风格。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>20</ID>
+      <DefaultText>[EN] "Never mind. It's not important."
+[ZH] “算了。这不重要。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>21</ID>
+      <DefaultText>[EN] Moedred pales. "How could...?" 
+[ZH] 莫德雷德脸色变得惨白。“怎么可能……？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>22</ID>
+      <DefaultText>[EN] Moedred gapes at you. "You wouldn't."
+[ZH] 莫德雷德盯着你。“你不会。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>23</ID>
+      <DefaultText>[EN] "I usually do."
+[ZH] “我通常这么做。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>24</ID>
+      <DefaultText>[EN] "Quit wasting my time, animancer."
+[ZH] “铸魂师，别再浪费我的时间。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>25</ID>
+      <DefaultText>[EN] "I would. And I'd enjoy it."
+[ZH] “我会的。而且我乐于此事。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>32</ID>
+      <DefaultText>[EN] "Helig is dead. For good." 
+[ZH] “赫里格终于死透了。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>34</ID>
+      <DefaultText>[EN] "What are you doing? Cathwin, no!" 
+[ZH] “你在干什么？凯瑟文，不！”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>35</ID>
+      <DefaultText>[EN] Moedred starts. "Helig? He was - is, I mean - a colleague of mine. He was primarily a necromancer, but he was involved in animancy, too. He worked at the sanitarium for several years. I daresay everyone here has heard of him." He clears his throat. 
+[ZH] 莫德雷德开始了。“赫里格？他——呃——我的意思是——是我的同事。他主要研究死灵法术，但也研究铸魂学。他在疗养院工作过几年。我敢说这里的每个人都听说过他。”他清了下喉咙。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>37</ID>
+      <DefaultText>[EN] "Helig wasn't joking, and neither am I." 
+[ZH] “赫里格没在开玩笑，我也没有。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>38</ID>
+      <DefaultText>[EN] He sighs and runs a hand over his hair. "...Very well. Yes, I killed him. I killed that beast because nobody else had the spine for it." 
+[ZH] 他叹了口气，用手抚摸着头发。“……那好吧。是的，我杀了他。我把那畜生杀了，因为没有人有这个胆量这么做。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>39</ID>
+      <DefaultText>[EN] "He was a madman. Years of perverse experiments - twisting healthy souls, torturing damaged souls - and for what? He flayed the essence from Glanfathan indigents for his amusement." He waves down the hall. "If the public had known half of his deeds, they'd have razed this place to the ground."
+[ZH] “多年来，那些变态实验——扭曲健全的灵魂，折磨破损的灵魂——究竟是为了什么？他剥离格兰芬瑟的流民的灵魂精粹，只为娱乐。”他对着大厅挥手。“如果大众知道他所做的哪怕一半，这座疗养院早就被夷为平地了。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>40</ID>
+      <DefaultText>[EN] He jabs his finger on the desk. "He used the sanitarium to disguise his own sick proclivities. He brought shame on all of us and put the entire discipline at risk. I regret nothing."
+
+He calms down and sizes you up. "Anyway, now you know the whole grisly story."
+[ZH] 他的手指猛地戳在桌面上。“他拿这座疗养院当掩护，掩饰他那一堆令人作呕的恶趣味。他让我们所有人蒙羞，置整个学科于危险之中。我没有半点后悔。”
+
+他的情绪渐渐缓下来，目光转向你，重新打量。“无论如何，现在你知道整个丑恶的真相了。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>41</ID>
+      <DefaultText>[EN] "I've had enough of these baseless..." Moedred pauses. "Wait. You spoke to Helig?" 
+[ZH] “我已经听过太多这种毫无根据的……”莫德雷德停顿了一下。“等等。你和赫里格谈过话？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>42</ID>
+      <DefaultText>[EN] Moedred nods, taking a deep breath. "Then, if there's nothing else...?"
+[ZH] 莫德雷德点点头，深吸了一口气。“那么，如果没有其他……”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>43</ID>
+      <DefaultText>[EN] "About Helig..."
+[ZH] “关于赫里格……”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>44</ID>
+      <DefaultText>[EN] Moedred smooths his robes. "As I said, he no longer works here." 
+[ZH] 莫德雷德捋了捋他的袍子。“我说了，他不在这里工作了。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>45</ID>
+      <DefaultText>[EN] "No. I don't get out of the sanitarium much." 
+[ZH] “不。我不太离开疗养院。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>46</ID>
+      <DefaultText>[EN] "I'll be on my way." 
+[ZH] “我要走了。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>47</ID>
+      <DefaultText>[EN] "Hardly brave, stabbing a man in his sleep." 
+[ZH] “捅死一个睡着的人，算什么勇敢。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>48</ID>
+      <DefaultText>[EN] "Helig's alive, in a manner of speaking." 
+[ZH] “赫里格还活着，就某种意义上来说。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>49</ID>
+      <DefaultText>[EN] "So you killed him to save your own reputation?" 
+[ZH] “所以你杀了他来维护你自己的名声？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>50</ID>
+      <DefaultText>[EN] "Helig lives. In a manner of speaking." 
+[ZH] “赫里格还活着，就某种意义上来说。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>51</ID>
+      <DefaultText>[EN] "He's talkative for a dead man." 
+[ZH] “作为一个死人，他倒是挺能讲的。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>52</ID>
+      <DefaultText>[EN] "I suppose not. But I heard a different story from Helig, and I intend to get the truth." 
+[ZH] “我猜没有。但是关于赫里格，我还听说了另外一个版本的故事，我打算查明真相。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>55</ID>
+      <DefaultText>[EN] "I see." 
+[ZH] “我明白了。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>56</ID>
+      <DefaultText>[EN] "Yes? What about him?" 
+[ZH] “怎么了？他怎么样？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>57</ID>
+      <DefaultText>[EN] Moedred frowns. "That's not..." He pauses. "No, I suppose it is possible. That mad hound was steeped in all manner of foul arts." 
+[ZH] 莫德雷德皱了一下眉。“这不……”他停顿了一下。“不，我猜这是可能的。那条疯狗精通各种邪术。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>58</ID>
+      <DefaultText>[EN] "You say you spoke to him? How?" 
+[ZH] “你说你和他谈过话了？如何？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>59</ID>
+      <DefaultText>[EN] "But that's..." Moedred frowns. "If anyone figured out how to do that, it would be him, wouldn't it?" He sighs.
+[ZH] “但那……”莫德雷德皱了一下眉。“如果有人知道该怎么做，肯定是他，不是吗？”他叹了口气。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>60</ID>
+      <DefaultText>[EN] "Helig's soul returned to his corpse through sinister magic. He wants revenge." 
+[ZH] “赫里格的灵魂通过邪恶的法术重新回到了他的躯体之中去。他想要复仇。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>63</ID>
+      <DefaultText>[EN] "Helig's soul returned to his corpse through sinister magic. He wants revenge." 
+[ZH] “赫里格的灵魂通过邪恶的法术重新回到了他的躯体之中去。他想要复仇。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>64</ID>
+      <DefaultText>[EN] "No doubt." He spreads his hands wide. "But now you understand why I killed him. Why someone had to."
+[ZH] “毫无疑问。”他张开双手。“但是你现在了解了我为什么要杀他了吧。为什么有人一定要这么做。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>65</ID>
+      <DefaultText>[EN] "Brave enough for my tastes. I heard a rumor he once laid a fifty-man squad to rest on his own." 
+
+"At least I did something." 
+[ZH] “我觉得足够勇敢了。我听过一个传言，他曾靠一己之力摆平了一支五十人的小分队。
+
+“至少我做了点事情。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>66</ID>
+      <DefaultText>[EN] Moedred snorts. "The reputation of the whole discipline, rather. You realize there are groups in this city looking for an excuse to have us all hanged?"
+
+He shakes his head. "I won't see the knowledge we've worked so hard for lost because of one man's madness."
+[ZH] 莫德雷德冷哼一声。“整个学科的声望。你意识到这个城市里有些团体，他们想要寻找一个借口来把我们所有人都绞死。”
+
+他摇摇头。“我不会因为一个男人的疯狂而让我们长久以来的获得的知识成果消失！”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>69</ID>
+      <DefaultText>[EN] "If he's sent you, I only hope I can convince you to return and slay him once and for all." 
+[ZH] “如果是他派你来的，我只是希望我能说服你回去并且杀了他。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>73</ID>
+      <DefaultText>[EN] "I'll finish him." 
+[ZH] “我会解决掉他的。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>74</ID>
+      <DefaultText>[EN] "I'll consider it." 
+[ZH] “我会考虑的。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>75</ID>
+      <DefaultText>[EN] "He has something I need." 
+[ZH] “他有我需要的东西。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>76</ID>
+      <DefaultText>[EN] "Perhaps. I'll be going." 
+[ZH] “也许吧。我走了。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>77</ID>
+      <DefaultText>[EN] Moedred nods, relieved. "Good. I'm glad someone finally will." 
+[ZH] 莫德雷德点点头，如释重负。“很好。我很高兴终于有人愿意了。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>78</ID>
+      <DefaultText>[EN] "I must return to my work. I wish you well." Moedred turns back to his papers.
+[ZH] “我必须去工作了。祝你好运。”莫德雷德转过身对着他的文件。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>79</ID>
+      <DefaultText>[EN] "You'd consider a deal with that monster?" He puts his head in his hands. "If what I've told you hasn't swayed you, I doubt anything will."
+[ZH] “你考虑要和那怪物做交易？”他用手抱着头。“如果连我告诉你的事都改变不了你的想法，那我估计没什么可以了。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>80</ID>
+      <DefaultText>[EN] "Consider also the kind of man he is and the kind of things he's capable of. Don't trust him."
+[ZH] “考虑一下他是一个什么样的人，以及他擅长做什么事。不要相信他。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>81</ID>
+      <DefaultText>[EN] Moedred lets out a long breath. "Then I can rest easy. You've done a great service for animancy, for the sanitarium... and for me. Thank you." 
+[ZH] 莫德雷德长舒了一口气。“那我就可以睡个好觉了。你为铸魂学、疗养院……还有我，做了很多。谢谢你。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>83</ID>
+      <DefaultText>[EN] "Glad to be of help. Farewell." 
+[ZH] “很乐意帮助你。再会吧。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>87</ID>
+      <DefaultText>[EN] "Of course. Take your time." 
+[ZH] “当然。慢慢来。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>88</ID>
+      <DefaultText>[EN] "Wait!" Moedred shoots you a baleful look. "There's no need for that." 
+[ZH] “等等！”莫德雷德恶狠狠瞪你一眼。“没必要这么做。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>89</ID>
+      <DefaultText>[EN] "I confess it. I killed that beast because nobody else had the spine for it." 
+[ZH] “我坦白。我把那畜生杀了，因为没有人有这个胆量这么做。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>90</ID>
+      <DefaultText>[EN] "Never mind." 
+[ZH] “算了。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>92</ID>
+      <DefaultText>[EN] "Helig said you stole a grimoire from him." 
+[ZH] “赫里格说你从他那偷了一本魔典。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>93</ID>
+      <DefaultText>[EN] Moedred's brow furrows. "His grimoire? What's that madman been telling you?" 
+[ZH] 莫德雷德的眉毛皱了起来。“他的魔典？那个疯子和你说了什么？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>94</ID>
+      <DefaultText>[EN] "I'm not in the mood for games, Moedred. Hand it over." 
+[ZH] “我没心情玩游戏，莫德雷德。把它交出来。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>95</ID>
+      <DefaultText>[EN] [Give him the key.] "He said you kept it in that trunk over there." 
+[ZH] [把钥匙给他]“他说你把它放在那边的箱子里。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>96</ID>
+      <DefaultText>[EN] "If you don't have it, where is it?"
+[ZH] “如果不在你这里，那它在哪里？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>97</ID>
+      <DefaultText>[EN] Moedred spreads his hands. "I'm not a wizard, and I want nothing to do with his detestable research. What use would I have for it?" 
+[ZH] 莫德雷德张开了双手。“我不是一个法师，我和他那些龌龊的研究没有任何关系。我拿它有什么用？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>98</ID>
+      <DefaultText>[EN] Moedred takes the key with a trembling hand, his eyes darting to the trunk behind you. 
+
+"You've been misled. There's no grimoire here, and Helig never intended you to find one."
+[ZH] 莫德雷德用颤抖的手拿着钥匙，他的目光快速地投射到你身后的箱子上。
+
+“你被误导了。这里没有魔典，而且赫里格从来就没打算让你找到。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>103</ID>
+      <DefaultText>[EN] "If I know Helig, this is his idea of a joke. Probably not one you or I would appreciate."
+
+"If anything I've told you about him has sunk in, I beg you, return to the catacombs and slay him once and for all. That foul man will cause misery and pain as long as he's around."
+[ZH] “如果我对赫里格的了解没错的话，他把这当作是一个玩笑。或许不是你或我能欣赏的那种。
+
+“如果我说的任何一点打动了你的话，我恳求你，回到地下墓穴去，彻底杀死他。那个卑鄙的男人只要还能四处活动，就会制造悲剧和苦痛。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>104</ID>
+      <DefaultText>[EN] "That wretched thing has an insatiable hunger for blood." He shudders. "Thank you for denying him."
+
+"I hope I can convince you now to return and slay him once and for all."
+[ZH] “那可恶的东西，嗜血如命。”他耸耸肩。“谢谢你拒绝他。
+
+“我只是希望我能说服你回去并且杀了他。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>108</ID>
+      <DefaultText>[EN] "I don't know what he's promised you, but he's already lied to you about the grimoire. I don't have it."
+[ZH] “我不知道他对你承诺了什么，但是他在魔典一事上，已经骗了你。东西不在我这里。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>109</ID>
+      <DefaultText>[EN] "If what I've told you about that evil, deceitful man hasn't swayed you, I don't know what else to say." He turns back to his papers. "Trust him at your own peril."
+[ZH] “如果我和你说的关于那个邪恶、狡诈的男人的话没有改变你的想法，那我不知道还能说什么了。”他转过身对着他的文件。“随你相信他，风险自负。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>110</ID>
+      <DefaultText>[EN] "Are you the animancer who's been buying relics from Imatl?"
+[ZH] “你是在伊玛托那买遗物的铸魂师吗？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>111</ID>
+      <DefaultText>[EN] "Who? I don't have time to barter with adventurers, if that's what this is about."
+[ZH] “谁？我没时间和冒险者做交易，如果就是关于此事的话。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>112</ID>
+      <DefaultText>[EN] "It started with a heavy dose of svef..."
+[ZH] “它使用一剂幻叶果开始……”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>113</ID>
+      <DefaultText>[EN] "Does it matter? He's returned to power and he wants revenge."
+[ZH] “这很重要？他恢复了力量，而他想要复仇。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>114</ID>
+      <DefaultText>[EN] Moedred folds his arms. "Oh, very funny. Laugh while you can, because if that vile man has cheated death, there's no end to the suffering he'll cause."
+[ZH] 莫德雷德抱着手。“哦，真好笑。趁着你还能笑，尽管笑吧，因为如果那个卑鄙的小人真的骗过了死亡，他带来的灾祸将无穷无尽。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>115</ID>
+      <DefaultText>[EN] "What's a wicht?"
+[ZH] “鬼童是什么？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>116</ID>
+      <DefaultText>[EN] "Why do you study wichts?"
+[ZH] “为什么你要研究鬼童？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>117</ID>
+      <DefaultText>[EN] "I see."
+[ZH] “我明白了。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>118</ID>
+      <DefaultText>[EN] "A Hollowborn who received a transplanted animal soul during infancy. One of animancy's early efforts to cure the Legacy, if not a successful one."
+
+He removes his spectacles and wipes his brow. "They show signs of developmental abnormalities throughout their childhood, but when they reach adolescence, they become aggressive. Feral. But... still victims in need of care."
+[ZH] “在婴儿时期被植了野兽的灵魂的空婴。铸魂学早期的一项研究，意在治愈遗祸，也许并不成功。”
+
+他摘下了眼镜，擦了下额头。“在他们的整个儿童时期，他们就显示出了一些发育上的异常，但是当他们到了青春期之后，他们变得攻击性很强。非常凶猛。但是……始终还是需要治疗的受害人。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>120</ID>
+      <DefaultText>[EN] "Good." He looks eager to return to his work.
+[ZH] “很好。”他看上去非常渴望去继续他的工作。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>121</ID>
+      <DefaultText>[EN] He huffs. "What kind of question is that? Just think of all the families that could be healed, the lives that could be restored. What could be more important?" His face has reddened, and he turns away from you for a moment.
+
+He shakes his head. "Animancy has an answer here. I know it. It's simply a matter of working it out."
+[ZH] 他发火了。“那算什么问题？只是觉得破碎的家庭可以得到修复，痛苦的灵魂可以得到拯救。还有什么比这更重要？”他的脸红了，他转身离开了你一会儿。
+
+他摇摇头。“铸魂学能解决这个问题。我知道。这就是个值得解决的问题罢了。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>122</ID>
+      <DefaultText>[EN] "The Head Warden must be told what's going on down here!"
+[ZH] “院长必须知道这里发生了什么！”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>123</ID>
+      <DefaultText>[EN] "Has anything unusual been happening around here?"
+[ZH] “在这里有发生什么异常吗？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>124</ID>
+      <DefaultText>[EN] "You must be joking. This is the sanitarium - NOTHING is usual down here."
+[ZH] “你肯定是在开玩笑。这里是疗养院——在这里没什么是正常的。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>125</ID>
+      <DefaultText>[EN] He pauses. "Although, now that I think of it, the patients seem more agitated lately. But, they're Caedman Azo's responsibility, not mine."
+[ZH] 他停顿了一下。“不过，我现在想起来，最近病人们似乎很不安。但是，他们是凯德曼·亚佐的责任，不是我的。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>126</ID>
+      <DefaultText>[EN] "I'm looking for an expert on Awakenings."
+[ZH] “我正在寻找了解觉醒的专家。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>127</ID>
+      <DefaultText>[EN] "I hear that Vailian woman studies them. You should go talk to her instead."
+[ZH] “我听说那个瓦利亚女人在研究他们。这事你该去和她谈谈。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>128</ID>
+      <DefaultText>[EN] "Transplanting animal souls into children seems like an odd solution."
+[ZH] “把动物的灵魂移植到孩子身上听起来像是极其荒唐的办法。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>129</ID>
+      <DefaultText>[EN] "We... animancers were trying to do something about the crisis. Better than letting it swallow a generation of children."
+
+He stares at a fixed point on the far wall. "And despite the controversy, it only went so far because, at first, it seemed to work. People called it 'the Salvation.' Children that had never been responsive to any kind of stimuli suddenly seemed aware of their surroundings. Of their families."
+[ZH] “我们……铸魂师只是想解决这场危机。不想眼睁睁看着整整一代孩子就此消失。”
+
+他的眼神盯着远处墙壁上的某处。“尽管饱受争议，这计划一开始看起来是成功的，人们甚至称它为‘救赎’。那些从未对外界有任何反应的孩子，突然开始看着自己的父母，开始认得四周。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>130</ID>
+      <DefaultText>[EN] He takes a slow breath. "The complications don't begin until puberty. But that's when the incompatibilities between body and soul take shape. Children become violent. Ravenous.
+
+"But we paid dearly for our mistake, I promise you. Angry mobs hunted down animancers and burned down their homes - with them still inside, often as not."
+[ZH] 他慢慢吸了一口气。“问题从青春期才开始。那时，身体与灵魂的冲突才真正显现出来。孩子们变得暴力、饥渴，近乎野兽。
+
+“我们为这错误付出了沉重的代价。我向你保证——愤怒的民众开始猎杀铸魂师，放火烧毁他们的房子——半数时候，是连里面的人一起。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>131</ID>
+      <DefaultText>[EN] "People took to calling it 'the Cruel Salvation,' and many still loathe us for it. But we wanted to stop the Legacy as much as anyone. The public begged for our help, and we did the best we could. I still don't know if that absolves us."
+[ZH] “人们开始把它叫做‘残酷的救恩’。即使今日，仍有无数人憎恨我们。但我们想终结这场遗祸，和其他人一样迫切。是大众跪求我们出手，我们也尽了最大努力。我仍然不清楚，这是否就能赦免我们？我至今仍不敢肯定。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>132</ID>
+      <DefaultText>[EN] The Grieving Mother recoils. "A grotesque manipulation... a desperate solution for a desperate problem. And the parents were heartbroken, betrayed..." 
+
+She closes her eyes and seems to recede from you for a moment. "But it was important to try something, was it not? To bring hope, even for a little while..." She falls silent.
+[ZH] 哀悼之母退了一步。“这是种可怖的操弄……一种绝望的解法，只为了处理一个绝望的问题。而这些父母——他们心碎、他们感觉被背叛……”
+
+她闭上双眼，仿佛灵魂短暂脱离了你的存在。“但……这样的尝试不是必要的吗？哪怕只带来短暂的希望……”她沉默了。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>133</ID>
+      <DefaultText>[EN] The Grieving Mother reaches out, as if to put a hand on Moedred's cheek. "Such pain, Watcher... and such determination..."
+[ZH] 哀悼之母伸出了手，就像要伸手去摸莫德雷德的脸颊。“如此的痛苦，灵视者……还有，如此的决心……”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>135</ID>
+      <DefaultText>[EN] He sighs and runs a hand over his hair. "I can hardly be surprised that you figured this out. Yes, I killed him. I killed that beast because nobody else had the spine for it." 
+[ZH] 他叹了口气，用手抚摸着头发。“我对于你能解决此事一点都不觉得奇怪。是的，我杀了他。我把那畜生杀了，因为没有人有这个胆量这么做。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>137</ID>
+      <DefaultText>[EN] He sighs and runs a hand over his hair. "...Very well. Yes, I killed him. I killed that beast because nobody else had the spine for it." He looks at you more closely. "But doesn't your own order prize such ruthlessness?"
+[ZH] 他叹了口气，用手抚摸着头发。“……那好吧。是的，我杀了他。我把那畜生杀了，因为没有人有这个胆量这么做。”他更进一步，看着你。“但是难道不是你自己的教团在纵容这些残忍的行径吗？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+  </Entries>
+</StringTableFile>

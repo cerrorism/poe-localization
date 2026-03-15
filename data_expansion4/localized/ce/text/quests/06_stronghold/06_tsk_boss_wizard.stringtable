@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="utf-8"?>
+<StringTableFile xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <Name>quests\06_stronghold\06_tsk_boss_wizard</Name>
+  <EntryCount>7</EntryCount>
+  <Entries>
+    <Entry>
+      <ID>0</ID>
+      <DefaultText>[EN] Bounty: High Arcanist Ysly
+[ZH] 悬赏：高阶奥术师伊思莱</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>1</ID>
+      <DefaultText>[EN] Kill Ysly and take her head.
+[ZH] 杀了伊思莱，把她的头带回来。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>2</ID>
+      <DefaultText>[EN] Bring Ysly's head to Warden Fyrgen in Caed Nua.
+[ZH] 把伊思莱的头交给努亚堡的看守人费迩艮。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>10000</ID>
+      <DefaultText>[EN] There's a bounty out on the wizard Ysly. She and her allies have taken refuge in the Heritage Hill tower. 
+[ZH] 有一份赏金是关于法师伊思莱。她和她的盟友在古迹岭高塔避难。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>10001</ID>
+      <DefaultText>[EN] High Arcanist Ysly has apparently angered the wrong people, as there is a hefty bounty on her head. A bounty I can claim, if I kill her and bring her head back as proof of the deed.
+[ZH] 高阶奥术师伊思莱显然激怒了错误的人，因为她头上有一份高额赏金。如果我杀了她并把她的头作为证明，我就可以拿到赏金。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>10002</ID>
+      <DefaultText>[EN] Ysly is dead. I can return her head to Warden Fyrgen to receive my reward. 
+[ZH] 伊思莱已经死了。我只需要把她的头带给看守人费迩艮，以换取赏金。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>30000</ID>
+      <DefaultText>[EN] I claimed the bounty on Ysly.
+[ZH] 我领取了伊思莱的赏金。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+  </Entries>
+</StringTableFile>

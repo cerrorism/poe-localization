@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<StringTableFile xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <Name>conversations\11_hearthsong\11_cv_pensi</Name>
+  <EntryCount>5</EntryCount>
+  <Entries>
+    <Entry>
+      <ID>1</ID>
+      <DefaultText>[EN] The young elf blinks in surprise as you catch her attention away from her far-off thoughts. "Can I help you with something?"
+[ZH] ​这个年轻的精灵回过神来后看到你注视着她，惊讶地眨着眼睛。“有什么能帮你的吗？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>2</ID>
+      <DefaultText>[EN] "How are you doing?"
+[ZH] ​“你在做什么？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>3</ID>
+      <DefaultText>[EN] "Without you, I'd still be waiting for Nedlund's message. Now we can finally be together."
+[ZH] ​“你不在以后，我一直都在等内德伦德的消息。现在我们终于可以在一起了。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>5</ID>
+      <DefaultText>[EN] "I found a message addressed to Pensi from Nedlund."
+[ZH] ​“我找到一条内德伦德给彭西的消息。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>6</ID>
+      <DefaultText>[EN] "That's me!" She snatches the paper from your grasp and quickly scans in. Tears well up in her eyes. "I almost thought he forgot about me. Thank you so much for delivering this."
+[ZH] ​“是我！”她紧紧抢过来你手里的那张纸，迅速地浏览了一眼。眼角流下一行泪水。“我差点以为他已经完全忘了我了。非常感谢你能帮忙传信。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+  </Entries>
+</StringTableFile>

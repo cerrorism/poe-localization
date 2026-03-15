@@ -1,0 +1,175 @@
+<?xml version="1.0" encoding="utf-8"?>
+<StringTableFile xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <Name>conversations\03_defiance_bay_ondra_gift\03_si_derrin_soul</Name>
+  <EntryCount>24</EntryCount>
+  <Entries>
+    <Entry>
+      <ID>1</ID>
+      <DefaultText>[EN] A young boy's corpse lies at your feet, half-covered in dirt and seaweed. His hands have stiffened around a dagger. A soul lingers nearby, something confused and lost in the seaside fog.
+[ZH] 你脚下躺着一具小男孩的尸体，被泥土和海藻半掩着。他的手紧握着一柄匕首。一个灵魂疑惑地在附近徘徊，在海雾中迷失了方向。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>2</ID>
+      <DefaultText>[EN] [Reach toward the soul.]
+[ZH] [触碰灵魂]</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>3</ID>
+      <DefaultText>[EN] [Leave the body alone.]
+[ZH] [不管那尸体]</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>4</ID>
+      <DefaultText>[EN] As you reach for the soul, it lashes out. Glowing mist strikes at the air around you. The soul can't touch you, but you feel it burn with a feeble, uncontrolled rage.
+[ZH] 你靠近那灵魂时，它猛地冲过来。发光的迷雾冲击着你身边的空气。那灵魂无法触及你，但你能感受到它充满着一股微弱，却无法压抑的愤怒。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>7</ID>
+      <DefaultText>[EN] [Take the dagger.]
+[ZH] [取走匕首]</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>9</ID>
+      <DefaultText>[EN] The boy's small hands are rigid in death, but you pry the dagger free. It looks too large, and too expensive, to have belonged to him. The letter "B" is carved into the pommel.
+[ZH] 男孩的手僵硬得紧握着匕首，不过你还是把手掰开了。匕首看起来很大，很昂贵，应该不是这孩子的。匕首把柄上刻着一个“布”字。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>10</ID>
+      <DefaultText>[EN] The body lies in a slurry of mud and debris. Empty hands lay like claws against its frail chest.
+[ZH] 尸体躺在泥土和碎片之中。他那空空的双手，如爪子般放在瘦弱的胸口上。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>11</ID>
+      <DefaultText>[EN] "It's okay. I'm here to help you."
+[ZH] “别害怕。我是来帮你的。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>12</ID>
+      <DefaultText>[EN] "You'd better not try anything with me."
+[ZH] “你最好别耍花样。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>13</ID>
+      <DefaultText>[EN] "Calm down and show me what happened."
+[ZH] “冷静下，让我看下发生了什么。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>14</ID>
+      <DefaultText>[EN] The soul flickers. It ripples toward you, timidly at first. As it swirls around you, you experience wonder, fear, and the joy of running between the ships at noon. With a jolt, it pulls you into the streets around the Salty Mast.
+[ZH] 那灵魂颤动了下。起先，它胆怯得游向你。随后它在你身旁打转，你能感受到中午在船只间的奔跑时的疑惑、恐惧和欣喜。忽然，它将你拉至了咸桅杆附近的街道上。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>15</ID>
+      <DefaultText>[EN] Women with painted faces weave between men stumbling in and out of the lamplight. Father's gone in for a drink, just like always. He said he'd only be a few minutes, but it's been hours. The man guarding the door only laughed when you tried to explain this.
+[ZH] 化着浓妆的女人在人群中穿梭着，那些人正蹒跚地从灯火处走进走出。父亲同往常般又去喝酒了。他说就去几分钟，但都几个小时了。你向看门人解释，但他只是笑笑。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>16</ID>
+      <DefaultText>[EN] The soul retreats from you. It pulses with a question.
+[ZH] 那灵魂离开了你。他有着疑问。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>17</ID>
+      <DefaultText>[EN] "You died. You need to understand this to move on."
+[ZH] “你死了。你要明白这一点才能跨过这道坎。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>18</ID>
+      <DefaultText>[EN] "Life is unfair. I wouldn't expect the next one to be any different."
+[ZH] “生活本不公平。来生应该也是如此。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>19</ID>
+      <DefaultText>[EN] "You did a brave thing. The gods will reward you in the next life."
+[ZH] “你很勇敢。众神会在你来生奖励你的。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>20</ID>
+      <DefaultText>[EN] The soul blazes at your challenge and surges into you, transporting you to the streets around the brothel.
+[ZH] 那灵魂对你的挑战感到愤怒，涌入你体内，将你发送到妓院旁的街道上。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>21</ID>
+      <DefaultText>[EN] Derrin's soul absorbs this thought and ebbs in the ocean mists around the dock.
+[ZH] 戴林的灵魂理解了这想法，消散在码头附近的海雾中。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>25</ID>
+      <DefaultText>[EN] There's always a back door. In an alley, two men have cornered a woman. Her cheeks are streaked with tears. She's backed against the wall and looking away. They're inching closer.
+[ZH] 总有后门。在小巷里，两个男人把一个女人逼入角落。女人背靠墙壁，满脸泪水，不敢正视那两个男人。他们继续逼近。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>27</ID>
+      <DefaultText>[EN] You step forward. The men barely acknowledge you. But the woman looks at you, a plea in her eyes. You've seen that look in abused strays. In your Hollowborn sister, that time Father took her from her splintering cradle and to the filled washbasin. You were brave that day.
+[ZH] 你走上前。两个男人没在意你，但女人恳求地看着你。你看到她的眼神，想起了以前遇到过的受虐待的人，想起了你的空婴妹妹，以及父亲将她从裂开的摇篮里抱起，丢进盛满水的盆里的情形。那天你很勇敢。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>28</ID>
+      <DefaultText>[EN] A knife is in the thug's belt. It's in your hands. And now it's in his thigh. You're small and fast, but not fast enough. Fingers bite into your arm and a muddy boot sails toward your face. Then, everything is muffled by cold, brackish water. 
+[ZH] 暴徒腰带上的匕首到了你手中，你将其刺入了他的大腿。你瘦小、敏捷，但还不够快。他的手抓着你的肩膀，满是泥渍的靴子朝你脸踢来。随后，一切都冰冷的污水在中变得模糊不清。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>29</ID>
+      <DefaultText>[EN] [Relive Derrin's memory.]
+[ZH] [再体验戴林的回忆]</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>30</ID>
+      <DefaultText>[EN] The soul transports you once more to the streets outside the Salty Mast.
+[ZH] 灵魂再次将你发送到了咸桅杆外的街道上。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>32</ID>
+      <DefaultText>[EN] Trigger Conv Node 32
+[ZH] </DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+  </Entries>
+</StringTableFile>

@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="utf-8"?>
+<StringTableFile xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <Name>quests\10_od_nua\10_tsk_cannibal_ogres</Name>
+  <EntryCount>9</EntryCount>
+  <Entries>
+    <Entry>
+      <ID>0</ID>
+      <DefaultText>[EN] Desperate Measures
+[ZH] 绝望之举</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>1</ID>
+      <DefaultText>[EN] Kill Zolla the ogre chieftain and retrieve her ceremonial torc
+[ZH] 杀死巨魔酋长卓拉，取得她的仪式项圈</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>3</ID>
+      <DefaultText>[EN] Return the torc to Thulgar
+[ZH] 把项圈还给苏尔加</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>10000</ID>
+      <DefaultText>[EN] Trapped within a section of the Endless Paths of Od Nua, a clan of ogres has resorted to cannibalism to stay alive. 
+[ZH] 一群巨魔被困在奥德·努亚的无终古径的一角。为了生存，他们被迫自相残杀。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>10001</ID>
+      <DefaultText>[EN] One of the ogres I encountered proved willing to talk. Thulgar claims to be one of the only - if not the only - ogres to retain his sanity. The others have yielded to the commands of their chieftain, Zolla, who - driven to madness by starvation and peculiar nightmares both - has resorted to cannibalism to stay alive. Thulgar has asked me to do what he cannot: end Zolla's life, and in so doing bring about an end to this brutal existence. He has asked me to bring back her torc as proof.
+[ZH] 我遇过一个愿意交谈的巨魔，他叫瑟伽。据他说，他是仅存的几个（也许是唯一一个）保持理智的巨魔。其他巨魔都屈服于酋长卓拉的命令。这位酋长既饱受饥饿的折磨，也深陷匪夷所思的恶梦，最后堕落为靠吃掉族人来维持生命。瑟伽无法做到的事，他希望我来完成：结束卓拉的生命，给这段可怕的事件画上句号。他让我带回她的项圈作为证明。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>10003</ID>
+      <DefaultText>[EN] I have slain the ogre chieftain Zolla. All that remains is to tell Thulgar that the deed is done. 
+[ZH] 我杀死了巨魔酋长卓拉。就剩下告诉瑟伽了。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>30000</ID>
+      <DefaultText>[EN] I informed Thulgar that the grim task is done, and Zolla is dead. He seemed to find some measure of peace in this, though he was also much grieved . With luck he'll find a new place for himself far from here. 
+[ZH] 我向瑟伽告知了残酷的任务已经完成，卓拉已经死了。他看起来平静了一些，虽然还是很悲伤。如果运气好的话，他会找到一个远离这里的新居住地。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>30002</ID>
+      <DefaultText>[EN] I decided there was little point in helping a man-eating ogre, and put an end to his life. 
+[ZH] 我觉得没有必要帮助吃人的巨魔，于是结束了他的生命。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>30003</ID>
+      <DefaultText>[EN] I informed Thulgar that the grim task is done, and Zolla is dead. He seemed grieved by this, though relieved to find the matter settled, and resolved to follow her into the afterlife, in time. Even so, he thanked me for my assistance.
+[ZH] 我向瑟伽告知了残酷的任务已经完成，卓拉已经死了。他似乎很悲伤，但也很庆幸事情终于结束了，并决心在适当的时候追随她进入来世。即使如此，他还是感谢我的帮助。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+  </Entries>
+</StringTableFile>

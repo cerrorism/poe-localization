@@ -1,0 +1,580 @@
+<?xml version="1.0" encoding="utf-8"?>
+<StringTableFile xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <Name>conversations\px2_companions\px2_companion_cv_maneha_quest_3</Name>
+  <EntryCount>75</EntryCount>
+  <Entries>
+    <Entry>
+      <ID>1</ID>
+      <DefaultText>[EN] "A perfect memory for centuries. That's a long time to live with yourself."
+[ZH] “这活生生的记忆已经存在了几个世纪。对于孤身一人来说，这是一段很久的时间了。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>2</ID>
+      <DefaultText>[EN] "So you knew this Thaos character ages ago, that right?"
+[ZH] “那么，很久之前你就认识这个撒奥斯，对吧？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>3</ID>
+      <DefaultText>[EN] "Yes."
+[ZH] “是的。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>4</ID>
+      <DefaultText>[EN] "To some degree."
+[ZH] “多少有点认识吧。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>5</ID>
+      <DefaultText>[EN] "I think I was part of a missionary order he led."
+[ZH] “我想，我是他领导的传教修会的一员。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>8</ID>
+      <DefaultText>[EN] "What's that even like, remembering something from so long ago?"
+[ZH] “记起一件这么久以前的事情，那究竟是什么样的感觉啊？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>9</ID>
+      <DefaultText>[EN] "I still don't remember that much."
+[ZH] “我还记不起那么多。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>10</ID>
+      <DefaultText>[EN] "What bothers me is that Thaos remembers more about my own past than I do."
+[ZH] “困扰我的是撒奥斯比我更清楚我的过去。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>11</ID>
+      <DefaultText>[EN] "It was lifetimes ago. I still don't understand what it means for me now."
+[ZH] “那是上辈子的事情了。我还是不明白这对现在的我来说代表着什么。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>12</ID>
+      <DefaultText>[EN] "All it's left me with is more questions."
+[ZH] “留给我的只是更多的问题。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>14</ID>
+      <DefaultText>[EN] "That's what's got me thinking about Thaos. Those delemgan said he remembers everything."
+
+She looks back at you.
+[ZH] “那正是令我思考撒奥斯的问题。那些树妖说他记得所有事情。”
+
+她回头看着你。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>25</ID>
+      <DefaultText>[EN] "Torture. And from the gods he purportedly serves, no less." She shudders.
+[ZH] “折磨。还有从那些据说他所服侍的神，也差不多。”她颤栗着。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>26</ID>
+      <DefaultText>[EN] "Whatever his mission, he's had a long time to work at it." She nods soberly.
+[ZH] “不管他的任务是什么，他在这上面花了很长的时间。”她冷静地点了点头。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>27</ID>
+      <DefaultText>[EN] "I mean, can you imagine? Recalling centuries in perfect detail. Every lost love, every failed dream." She shakes her head.
+[ZH] “我是说，你能想像吗？几百年的事情都记得一清二楚。每个失去的爱，每个失败的梦。”她摇了摇头。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>28</ID>
+      <DefaultText>[EN] "You ever wonder how that's changed him? Whether Thaos would've chosen this path all those lifetimes ago if he'd known where it would lead?" 
+
+Maneha squints at you, her head cocked.
+[ZH] “你有没有想过这如何改变了他？如果撒奥斯知道会变成这样，几辈子以前他是否还会选择这条道路呢？”
+
+玛奈哈歪着头，斜视着你。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>29</ID>
+      <DefaultText>[EN] "Yes, and I pity him for it."
+[ZH] “想过，而且对此我很同情他。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>30</ID>
+      <DefaultText>[EN] "If he wanted, he could have chosen differently in this life."
+[ZH] “如果他想的话，他这辈子本可以作出不同的选择。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>31</ID>
+      <DefaultText>[EN] "Perhaps Thaos began with good intentions. A person might commit horrible acts in defense of noble ideals."
+[ZH] “或许撒奥斯一开始意图是好的。一个人可能会用可怕的行为来实现崇高的理想。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>32</ID>
+      <DefaultText>[EN] "I've never thought about it."
+[ZH] “我从没想过这个。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>33</ID>
+      <DefaultText>[EN] "Me, too."
+[ZH] “我也是。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>34</ID>
+      <DefaultText>[EN] "If he's in leagues with Woedica, I wouldn't be so sure."
+[ZH] “如果他和娥狄卡是一伙的，那么我不会那么确定的。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>35</ID>
+      <DefaultText>[EN] "Thaos' acts are proof of his inherent wickedness. A worthier person would never do what he's done."
+[ZH] “撒奥斯的行为证明了他与生俱来的邪恶。一个值得尊敬的人是不会做出他做出的那些事情的。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>36</ID>
+      <DefaultText>[EN] Maneha pauses, wincing. "Maybe he'd have been worthier under different circumstances. I-"
+
+She breaks off and shakes her head.
+[ZH] 玛奈哈顿了顿，畏缩着。“或许在不同的情况下，他会变得更加可敬。我——”
+
+她摇着头，话说了一半就停顿了一下。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>37</ID>
+      <DefaultText>[EN] "I shouldn't expect you to have much sympathy for the man, what with the trouble he's caused you and so many others."
+[ZH] “我不该指望你会同情这个男人的。他给你和其他那么多人造成了麻烦。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>38</ID>
+      <DefaultText>[EN] "There's usually a shady path that leads from one to the other, but I see your point."
+[ZH] “通常总有一条阴影中的道路从一个通往另一个，但是我明白你的意思。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>39</ID>
+      <DefaultText>[EN] "Though I'm surprised you have any sympathy for him. He's made this life - and who knows how many others - difficult for you."
+[ZH] “不过我很吃惊你居然对他有任何同情。他让你这辈子——天知道还有多少其它辈子——过得如此艰难。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>40</ID>
+      <DefaultText>[EN] "Hating him changes nothing."
+[ZH] “恨他也改变不了什么。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>41</ID>
+      <DefaultText>[EN] "It's like you said - time and trials can change a person greatly."
+[ZH] “正如你所说的——时间和考验可以让一个人发生天翻地覆的改变。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>42</ID>
+      <DefaultText>[EN] "I've done things I'm not proud of. I can only hope others would be as merciful with me."
+[ZH] “我做过令自己羞耻的事情。我只希望其他人也会对我同样这么仁慈。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>43</ID>
+      <DefaultText>[EN] "Anyone - even Thaos - can change for the better."
+[ZH] “任何人——甚至是撒奥斯——都能变成更好的人。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>44</ID>
+      <DefaultText>[EN] "An existence like Thaos' must be lonely. That would be punishment enough."
+[ZH] “撒奥斯这样活着，一定非常孤独。这对他来说已经是个不小的惩罚了。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>45</ID>
+      <DefaultText>[EN] "Whatever his arrangement with Woedica, it can't be an easy one to escape."
+[ZH] “不管他给娥狄卡安排了什么，想逃脱都不是那么简单的。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>46</ID>
+      <DefaultText>[EN] "He's behind my torment. I'll enjoy taking my revenge."
+[ZH] “他会被我的痛苦所笼罩。我会非常享受我的复仇的。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>47</ID>
+      <DefaultText>[EN] "Thaos is guilty of great evil. I hold him responsible for every life he's taken and every soul he's stolen."
+[ZH] “撒奥斯罪孽深重。他必须得为自己夺取的每条生命，偷取的每个灵魂你负责。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>48</ID>
+      <DefaultText>[EN] "I believe he's acted to serve his own power and petty interests, nothing more."
+[ZH] “我相信他只是为了满足自己的力量和无聊的利益，仅此而已。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>49</ID>
+      <DefaultText>[EN] "Whatever they were, his original reasons don't matter. He should have considered the consequences of his actions."
+[ZH] “不管他的初始理由是什么，都已经不重要了。他应该考虑下自己行为的后果。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>50</ID>
+      <DefaultText>[EN] She shrugs. "Wish I knew what his reasons are."
+[ZH] 她耸耸肩。“但愿我能知道他的理由。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>51</ID>
+      <DefaultText>[EN] "I'm not defending Thaos. But I know what it's like to carry a burden you can't put down."
+
+For just a moment, her whole frame sags. 
+
+But she straightens her shoulders and looks at you with sudden purpose and vigor.
+[ZH] “我不是在给撒奥斯说话。但是我知道背负着无法放下的包袱是什么感觉。”
+
+有那么一刻，她整个人都萎靡了。
+
+但是她挺了挺双肩，突然充满着活力地看着你，眼里满是突然的期许。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>52</ID>
+      <DefaultText>[EN] "Lesser crimes merit forgiveness. Thaos is beyond all grace."
+[ZH] “较轻的罪孽应该得到原谅。撒奥斯已经超出了任何恩典。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>53</ID>
+      <DefaultText>[EN] "Which makes me wonder why he's doing it."
+[ZH] “这让我很好奇他为什么这么做。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>56</ID>
+      <DefaultText>[EN] "The Leaden Key has become obsessed with animancy in recent decades. But their focus has always been protecting the secrets of the gods."
+[ZH] “灰钥社在过去的几十年里沉迷于铸魂学。但是他们的终点还是保护神的秘密。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>57</ID>
+      <DefaultText>[EN] "You had a question for Thaos once. Perhaps that is the very thing he - and the rest of the Leaden Key - has kept hidden from the world for so many generations."
+[ZH] “你曾经问过撒奥斯一个问题。或许那就是他——以及灰钥社其他人——一直隐藏起来，让其远离尘世这么多代的东西。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>59</ID>
+      <DefaultText>[EN] "I thought I'd seen it all. But you've shown me things - about myself, about the world - I never could've imagined."
+[ZH] “我以为我全都见过。但是你让我看到了一些事情——有关我自己，有关这个世界——一些我想都没想过的事情。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>60</ID>
+      <DefaultText>[EN] "I won't forget any of this." She lays a hand on your shoulder.
+[ZH] “我会永远铭记。”她把手放在你的肩膀上。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>61</ID>
+      <DefaultText>[EN] "And that was, what, a few hundred years ago? A thousand?"
+
+She sucks her teeth.
+[ZH] “而那差不多是，多少，几百年前？一千年前？”
+
+她咋舌。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>62</ID>
+      <DefaultText>[EN] "Until I know why he's done what he's done, I can't judge."
+[ZH] “在我了解他这么做的理由之前，我不能评判。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>63</ID>
+      <DefaultText>[EN] She laughs uneasily. "That may be a mercy."
+
+She sighs, and deep lines crease her blue and green brow.
+[ZH] 她不安地笑了。“那或许就是仁慈。”
+
+她叹了口气，蓝绿色的额头上皱起了深深的皱纹。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>64</ID>
+      <DefaultText>[EN] "Brace yourself for the day you find out."
+
+She sighs, and deep lines crease her blue and green brow.
+[ZH] “为你查处真相的那一天做好准备。”
+
+她叹了口气，蓝绿色的额头上皱起了深深的皱纹。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>65</ID>
+      <DefaultText>[EN] "Well, brace yourself for the day you remember more."
+
+She sighs, and deep lines crease her blue and green brow.
+[ZH] “好吧，为记得更多的那天做好准备。”
+
+她叹了口气，蓝绿色的额头上皱起了深深的皱纹。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>66</ID>
+      <DefaultText>[EN] "It's the answers you should fear."
+
+She sighs, and deep lines crease her blue and green brow.
+[ZH] “你应该害怕这个答案。”
+
+她叹了口气，蓝绿色的额头上皱起了深深的皱纹。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>67</ID>
+      <DefaultText>[EN] "Oh, I suspect you'll find your answers. Just brace yourself for when you do."
+
+She sighs, and deep lines crease her blue and green brow.
+[ZH] “哦，我怀疑你根本就找不到你要的答案。为去做的那一刻做好准备吧。”
+
+她叹了口气，蓝绿色的额头上皱起了深深的皱纹。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>68</ID>
+      <DefaultText>[EN] "Then maybe he'll pay yet, if you find a way to send him back to Berath's Wheel."
+[ZH] “如果你想到办法送他回贝拉斯之轮，那么，他或许会付出代价。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>69</ID>
+      <DefaultText>[EN] "Remind me never to get on your bad side." She gives you a small grin.
+[ZH] “提醒我永远不要给你留下坏印象。”她朝你露齿一笑。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>70</ID>
+      <DefaultText>[EN] "Then may the gods have mercy on the rest of us." She looks down and is quiet for a few seconds.
+[ZH] “那么，希望众神将仁慈降临于我们其余众人。”她低着头，安静了几秒。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>71</ID>
+      <DefaultText>[EN] "I'm not defending Thaos. But I remember what it was like to carry a burden you can't put down."
+
+She looks at her hand. There's a pale blue scar where the broken bottle cut her.
+[ZH] “我不是在给撒奥斯说话。但是我知道背负着无法放下的包袱是什么感觉。”
+
+她看了看她的手。在被瓶子割破的地方留下了一个浅蓝色的伤疤。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>72</ID>
+      <DefaultText>[EN] "Those delemgan mentioned a charge from the gods. Lady Webb told you he was allied with Woedica."
+[ZH] “那些树妖提到了一个来自神的指责。韦伯夫人告诉你他和娥狄卡结了盟。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>73</ID>
+      <DefaultText>[EN] "What sort of aid would a god ask of a mortal?"
+[ZH] “一个神会希望一个凡人帮助自己什么？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>74</ID>
+      <DefaultText>[EN] Aloth clears his throat. "If I may."
+[ZH] 亚洛斯清了清嗓子。“请容我说一句。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>75</ID>
+      <DefaultText>[EN] "Well, Ondra asked for my help to stop the Eyeless."
+[ZH] “唔，昂德拉就求过我帮她阻止无眼使徒。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>76</ID>
+      <DefaultText>[EN] "The gods aren't supposed to intervene in the world of mortals."
+[ZH] “神不应该介入到凡人的世界。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>78</ID>
+      <DefaultText>[EN] "So Thaos is doing Woedica's dirty work." She shrugs.
+[ZH] “那么，撒奥斯正在帮娥狄卡完成肮脏的工作。”她耸耸肩。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>79</ID>
+      <DefaultText>[EN] She laughs. "Fair point."
+[ZH] 她笑了。“有道理。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>81</ID>
+      <DefaultText>[EN] "Other gods told you that he means to strengthen Woedica. But to what end?"
+[ZH] “其他神告诉你他想要强化娥狄卡。但是目的是什么呢？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>82</ID>
+      <DefaultText>[EN] "All that matters is that we stop him."
+[ZH] “重要的是我们得阻止他。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>83</ID>
+      <DefaultText>[EN] "We'd better hurry if we mean to find out."
+[ZH] “如果我们想查明真相的话，必须得快。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>85</ID>
+      <DefaultText>[EN] "I suppose you're right."
+[ZH] “希望你是对的。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>86</ID>
+      <DefaultText>[EN] "I guess we'd better move on if we mean to find out."
+[ZH] “如果我们想要查明真相的话，我们最好行动起来。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>87</ID>
+      <DefaultText>[EN] "I wanted to ask you about something."
+[ZH] “我想问你点事情。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>88</ID>
+      <DefaultText>[EN] "Let's go."
+[ZH] “我们走。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>89</ID>
+      <DefaultText>[EN] Trigger Conv Node 89
+[ZH] </DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>90</ID>
+      <DefaultText>[EN] "I sure hope so."
+[ZH] “希望如此吧。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>91</ID>
+      <DefaultText>[EN] "I know the feeling."
+[ZH] “我知道那种感觉。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>92</ID>
+      <DefaultText>[EN] "She doesn't seem to let go of much, does she?"
+[ZH] “她看上去并没有完全放开，是吗？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>93</ID>
+      <DefaultText>[EN] "You're right about that."
+[ZH] “你说的没错。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>94</ID>
+      <DefaultText>[EN] "That's fair."
+[ZH] “没错。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+  </Entries>
+</StringTableFile>

@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="utf-8"?>
+<StringTableFile xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <Name>quests\06_stronghold\06_tsk_boss_menpwgra</Name>
+  <EntryCount>7</EntryCount>
+  <Entries>
+    <Entry>
+      <ID>0</ID>
+      <DefaultText>[EN] Bounty: Devŵen
+[ZH] 悬赏：戴芙温</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>1</ID>
+      <DefaultText>[EN] Kill the menpŵgra Devŵen and take her head.
+[ZH] 杀死腐叶戴芙温，把她的头带回来。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>2</ID>
+      <DefaultText>[EN] Bring Devŵen's head to Warden Fyrgen in Caed Nua.
+[ZH] 把戴芙温的头交给努亚堡的看守人费迩艮。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>10000</ID>
+      <DefaultText>[EN] A strange, murderous cult of druids has sprung up around the menpŵgra Devŵen. The group is using a cave in the Northweald as their base of operations. 
+[ZH] 一个奇怪而凶残的德鲁伊邪教围绕腐叶戴芙温而发展壮大。这个组织将一个北旷野的山洞作为其大本营。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>10001</ID>
+      <DefaultText>[EN] A druidic cult has formed up around a menpŵgra in the Northweald. I will need to find their cave, and there kill Devŵen, their leader. Her head will serve as proof of her demise. Without Devŵen, the cult should fall apart.
+
+
+The druidic cult of Devŵen is based in Northweald Cave. I need to kill Devŵen and take its head as proof that it's dead.
+[ZH] 一个德鲁伊邪教围绕着北旷野的一只腐叶而形成。我需要找到他们的山洞并杀死他们的领袖戴芙温。她的头将作为她的死亡证明。没了戴芙温，这个邪教应该就会分崩离析。
+
+戴芙温的德鲁伊邪教位于北旷野山洞。我需要杀死戴芙温，并拿它的头证明它死了。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>10002</ID>
+      <DefaultText>[EN] Devŵen has been slain, and I need but bring her head to Warden Fyrgen at the lodge in Caed Nua to receive my reward.
+[ZH] 戴芙温被杀掉了，我需要带她的头去找努亚堡的小屋里的看守人费迩艮，以拿到我的赏金。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>30000</ID>
+      <DefaultText>[EN] I claimed the bounty on the menpŵgra Devŵen.
+[ZH] 我领取了腐叶戴芙温的赏金。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+  </Entries>
+</StringTableFile>

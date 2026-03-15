@@ -1,0 +1,306 @@
+<?xml version="1.0" encoding="utf-8"?>
+<StringTableFile xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <Name>quests\01_defiance_bay_coppleane\01_qst_voice_past</Name>
+  <EntryCount>41</EntryCount>
+  <Entries>
+    <Entry>
+      <ID>0</ID>
+      <DefaultText>[EN] A Voice from the Past
+[ZH] 来自过去的声音</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>1</ID>
+      <DefaultText>[EN] Enter the catacombs.
+[ZH] 进入地下墓穴</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>2</ID>
+      <DefaultText>[EN] Search for Rowyna.
+[ZH] 寻找罗维娜</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>3</ID>
+      <DefaultText>[EN] Travel to Brackenbury Sanitarium.
+[ZH] 到蕨堡区疗养院</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>4</ID>
+      <DefaultText>[EN] Retrieve Helig's research from Moedred's laboratory.
+[ZH] 到莫德雷德的研究室取回赫里格的研究</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>5</ID>
+      <DefaultText>[EN] Return to Helig in the catacombs.
+[ZH] 返回地下墓穴，去见赫里格</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>6</ID>
+      <DefaultText>[EN] Return to Dalton in Copperlane.
+[ZH] 返回铜板巷，去见达尔顿</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>7</ID>
+      <DefaultText>[EN] Kill Helig of Thein.
+[ZH] 杀死塞恩的赫里格</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>9</ID>
+      <DefaultText>[EN] Return to Helig in the catacombs.
+[ZH] 返回地下墓穴，去见赫里格</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>10000</ID>
+      <DefaultText>[EN] Today I met Dalton, a retired adventurer in Copperlane. He's been hearing the voice of Rowyna, his lover and comrade who died at his side almost 60 years ago. 
+
+In his dreams, she wanders the catacombs beneath the city. He's asked me to venture down there to search for her.
+[ZH] 今天我在铜板巷遇到了一位退休冒险家，名叫达尔顿。他声称能听见罗维娜的声音，那是他六十年前死在他身边的爱人和战友。
+
+在他的梦里，她游荡于城市地下墓穴之中。他要我到那里去寻找她。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>10001</ID>
+      <DefaultText>[EN] Dalton told me of an entrance to the catacombs in the southwest corner of Copperlane. I'll need to find it if I'm to search for Rowyna.
+[ZH] 达尔顿告诉我，地下墓穴的入口位于铜板巷的西南角。如果想找到罗维娜，我得去寻找这个入口。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>10002</ID>
+      <DefaultText>[EN] I've made it into the catacombs. Unfortunately, Dalton couldn't give me more specific directions, but if Rowyna's been wandering around down here, there's bound to be some sign of her.
+[ZH] 我进入了地下墓穴。遗憾的是，达尔顿无法提供更详细的指引，但既然罗维娜曾经游荡于此，总该留下一些踪迹。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>10003</ID>
+      <DefaultText>[EN] I met Helig of Thein, the wizard who killed Rowyna all those years ago. He claims to know where she is, but he demanded a favor from me.
+
+Helig wants me to retrieve his grimoire to settle an old debt. He's confident that it's been locked away by Moedred, an animancer at Brackenbury Sanitarium and Helig's old rival.
+[ZH] 我遇见了塞恩的赫里格，他是在多年前杀死罗维娜的法师。他声称知道她的下落，但他提出了一个要求作为交换。
+
+赫里格要我取回他的魔典，以了结一段旧怨。他确信那本魔典被锁在蕨堡区疗养院的铸魂师莫德雷德手中，而莫德雷德正是赫里格的死对头。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>10004</ID>
+      <DefaultText>[EN] I've entered Brackenbury Sanitarium. According to Helig, Moedred keeps everything of value in a trunk in his laboratory. He's given me a key to open it.
+[ZH] 我进入了蕨堡区疗养院。据赫里格说，莫德雷德把所有值钱的东西都放在他实验室的箱子里。他给了我一个钥匙来打开它。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>10005</ID>
+      <DefaultText>[EN] When I opened Moedred's trunk, a wicht girl leapt out and tore him apart. I suspect Helig's revenge had nothing to do with his grimoire.
+
+No doubt Helig will be thrilled to hear all about it.
+[ZH] 当我打开莫德雷德的箱子时，一个鬼童女孩跳了出来，将他撕碎。我怀疑赫里格的复仇与他的魔典没什么关系。
+
+赫里格听到这个无疑会非常开心。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>10006</ID>
+      <DefaultText>[EN] I recovered an amulet containing Rowyna's soul. Giving this to Dalton would likely bring him comfort, albeit at Rowyna's expense; I doubt she's enjoyed being held prisoner in it for so many years.
+[ZH] 我找到了一个封着罗维娜灵魂的护身符。把这个交给达尔顿会让他感到安慰，但是会以罗维娜为代价；这么多年以来她不可能享受被囚禁在这里。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>10007</ID>
+      <DefaultText>[EN] Helig's even worse than I thought. Moedred told me about his former colleague's sinister experiments. I've resolved to finish Helig once and for all.
+[ZH] 赫里格比我想像的还要差劲。莫德雷德告诉过我他的前同事做过的危险实验。我已经决心要彻底解决赫里格。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>10009</ID>
+      <DefaultText>[EN] I slew Moedred. It's not what Helig wanted me to do, but what's done is done. I need to return to him and let him know what happened.
+[ZH] 我杀了莫德雷德。赫里格没要我这么做，但是事情已经这样了。我要回去找他，告诉他发生的事。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>20000</ID>
+      <DefaultText>[EN] I've spoken with Eorn, an orlan hiding in the catacombs. He hasn't seen Rowyna, but he mentioned hearing voices coming from the northwest side of the canal.
+[ZH] 我与爱欧恩谈过，他是一名藏在地下墓穴里的绒精。他没有见过罗维娜，但是他说他听到过声音从水道西北方传来。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>20001</ID>
+      <DefaultText>[EN] I slew the Helig, the wizard who killed Rowyna all those years ago. There's no sign of her, but perhaps I can find a clue in his chambers.
+[ZH] 我杀了赫里格，那个多年前杀死罗维娜的法师。没见到她的踪迹，但是我或许可以从他的房间里找到点线索。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>20007</ID>
+      <DefaultText>[EN] I found a glowing amulet on Helig's corpse. It may hold some significance for Dalton, if nothing else.
+[ZH] 我在赫里格的尸体上找到了一个发光的护身符。如果没有其它东西，这东西可能会对达尔顿意义重大。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>20008</ID>
+      <DefaultText>[EN] I have slain the undead wizard Helig - for good this time. There's no sign of Rowyna, but perhaps I can find a clue in his chambers.
+[ZH] 我把不死法师赫里格杀掉了——这次是真死了。没见到罗维娜的踪迹，但是我或许可以从他的房间里找到点线索。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>20009</ID>
+      <DefaultText>[EN] I found a glowing amulet on Helig's corpse. It may hold some significance for Dalton, if nothing else.
+[ZH] 我在赫里格的尸体上找到了一个发光的护身符。如果没有其它东西，这东西可能会对达尔顿意义重大。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>20011</ID>
+      <DefaultText>[EN] I slew Helig in the catacombs. There's no sign of Rowyna, but perhaps I can find a clue in his chambers.
+[ZH] 我在地下墓穴里杀了赫里格。没见到罗维娜的踪迹，但是我或许可以从他的房间里找到点线索。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>20012</ID>
+      <DefaultText>[EN] I found a glowing amulet on Helig's corpse. It may hold some significance for Dalton, if nothing else.
+[ZH] 我在赫里格的尸体上找到了一个发光的护身符。如果没有其它东西，这东西可能会对达尔顿意义重大。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>20013</ID>
+      <DefaultText>[EN] I have slain the undead wizard Helig - for good this time. There's no sign of Rowyna, but perhaps I can find a clue in his chambers.
+[ZH] 我把不死法师赫里格杀掉了——这次是真死了。没见到罗维娜的踪迹，但是我或许可以从他的房间里找到点线索。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>20014</ID>
+      <DefaultText>[EN] I found a glowing amulet on Helig's corpse. It may hold some significance for Dalton, if nothing else.
+[ZH] 我在赫里格的尸体上找到了一个发光的护身符。如果没有其它东西，这东西可能会对达尔顿意义重大。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>20015</ID>
+      <DefaultText>[EN] Upon further examination, I realized that Rowyna's soul was trapped in the bloodstone amulet.
+[ZH] 经过深入调查之后，我意识到罗维娜的灵魂被囚禁在血石护身符中。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>20016</ID>
+      <DefaultText>[EN] Upon further examination, I realized that Rowyna's soul was trapped in the bloodstone amulet.
+[ZH] 经过深入调查之后，我意识到罗维娜的灵魂被囚禁在血石护身符中。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>20017</ID>
+      <DefaultText>[EN] Upon further examination, I realized that Rowyna's soul was trapped in the bloodstone amulet.
+[ZH] 经过深入调查之后，我意识到罗维娜的灵魂被囚禁在血石护身符中。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>20018</ID>
+      <DefaultText>[EN] Upon further examination, I realized that Rowyna's soul was trapped in the bloodstone amulet.
+[ZH] 经过深入调查之后，我意识到罗维娜的灵魂被囚禁在血石护身符中。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>20019</ID>
+      <DefaultText>[EN] I killed Helig in the catacombs. I should search him in case he has anything to could lead me to Rowyna.
+[ZH] 我在地下墓穴杀了赫里格。我该在他身上找找，看看有没有什么可以帮我找到罗维娜的东西。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>20021</ID>
+      <DefaultText>[EN] Moedred confessed to killing Helig, but he also explained that Helig was a vile and dangerous man. I could continue helping Helig, or I could return to the catacombs and finish what Moedred started.
+[ZH] 莫德雷德承认他杀了赫里格，但他还说赫里格是个又卑鄙又危险的人。我可以继续帮助赫里格，或者回到地下墓穴，完成莫德雷德要做的事。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>30001</ID>
+      <DefaultText>[EN] Helig had imprisoned Rowyna's soul in a bloodstone amulet. I convinced Dalton to destroy it to set her free.
+[ZH] 赫里格把罗维娜的灵魂囚禁在一枚血石护身符中。我说服了达尔顿摧毁它以释放她。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>30002</ID>
+      <DefaultText>[EN] Helig had imprisoned Rowyna's soul in a bloodstone amulet. Her essence makes this a powerful talisman, which I've decided to keep.
+[ZH] 赫里格把罗维娜的灵魂囚禁在一枚血石护身符中。她的灵魂精粹造就了这个强大的护身符，我准备保留它。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>30003</ID>
+      <DefaultText>[EN] Helig had imprisoned Rowyna's soul in a bloodstone amulet. I gave it to Dalton, who was grateful to have his love with him again.
+[ZH] 赫里格把罗维娜的灵魂囚禁在一枚血石护身符中。我把它给了达尔顿，他很感激，他又能和爱人在一起了。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>30004</ID>
+      <DefaultText>[EN] I found an amulet belonging to Rowyna in the catacombs and returned it to Dalton. He was grateful to have this token of his love.
+[ZH] 我在地下墓穴里找到了一个属于罗维娜的护身符，并把它还给了达尔顿。他很感激得到了他的爱人的信物。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>30005</ID>
+      <DefaultText>[EN] I found an amulet belonging to Rowyna in the catacombs. It's quite powerful, so I decided to keep it.
+[ZH] 我在地下墓穴里找到了一个属于罗维娜的护身符。力量很强大，我决定保留它。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>30006</ID>
+      <DefaultText>[EN] I told Dalton that he was merely dreaming about Rowyna. He was disappointed, but he thanked me for my help.
+[ZH] 我告诉达尔顿他只能在梦里见到罗维娜了。他很失望，但是他很感激我的帮助。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>30007</ID>
+      <DefaultText>[EN] Dalton came to an unfortunate end.
+[ZH] 达尔顿的结局很不幸。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>30008</ID>
+      <DefaultText>[EN] Helig had imprisoned Rowyna's soul in a bloodstone amulet. I set her free, much to Dalton's dismay.
+[ZH] 赫里格把罗维娜的灵魂囚禁在一枚血石护身符中。我释放了她，这让达尔顿非常沮丧。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+  </Entries>
+</StringTableFile>

@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="utf-8"?>
+<StringTableFile xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <Name>conversations\03_defiance_bay_ondra_gift\03_cv_liena</Name>
+  <EntryCount>9</EntryCount>
+  <Entries>
+    <Entry>
+      <ID>1</ID>
+      <DefaultText>[EN] A young woman stands behind the counter, watching you with quick, intelligent eyes.
+
+"Welcome. This is your first visit to the Vailian Trading Company, is it not? Please, let me know how I can assist you." Her tone is both professional and inquisitive.
+[ZH] ​一位年轻女性站在柜台后面，一双敏锐智慧的眼睛望着你。
+
+“欢迎。这是你第一次访问瓦利亚商行，不是吗？请告知我有什么事情我可以协助你的。”她的语调既专业又带着好奇。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>2</ID>
+      <DefaultText>[EN] "You have more business to discuss?"
+[ZH] ​“你还有其他生意可以讨论的？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>3</ID>
+      <DefaultText>[EN] "What is this place?"
+[ZH] ​“这是什么地方？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>4</ID>
+      <DefaultText>[EN] "Who are you?"
+[ZH] ​“你是谁？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>5</ID>
+      <DefaultText>[EN] "Farewell."
+[ZH] ​“再会吧。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>6</ID>
+      <DefaultText>[EN] "The Vailian Trading Company is an association of merchants from the Vailian Republics. We oversee trade deals and negotiations on behalf of our merchants." 
+
+She gestures toward the door on her right. "This is our warehouse, where we store goods in transit."
+[ZH] ​“瓦利亚商行是瓦利亚共和国的商人协会。我们为我们的商人的利益进行监督与谈判。”
+
+她指了指她右边的门。“这个是我们的仓库，我们保存运输过来的货物。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>7</ID>
+      <DefaultText>[EN] "I'm the assistant manager of this warehouse. Currently, I help Verzano run things, but I'll take over when he retires. Or when the company bosses back home decide it's time for new management." She rolls her eyes.
+[ZH] ​“我是仓库的协助管理人。目前，我帮助弗扎诺经营一些东西，但是当他退休的时候我将会接管。或者当商行老板回家了决定是时候另外找个管理者了。”她转动眼珠子。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>8</ID>
+      <DefaultText>[EN] "Welcome to the Vailian Trading Company."
+[ZH] ​“欢迎来到瓦利亚商行。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>9</ID>
+      <DefaultText>[EN] "I'm the new warehouse manager. Verzano, my predecessor..." She rolls her eyes toward the door. "He was no longer up to the task."
+[ZH] ​“我是新一任仓库管理员。弗扎诺，是我的前任……”她朝着门转动着眼珠子。“他不能再做什么任务了。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+  </Entries>
+</StringTableFile>

@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<StringTableFile xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+	<Name>conversations\px1_02_durgans_battery\px1_02_si_minecart_shenanigans_return</Name>
+	<NextEntryID>1</NextEntryID>
+	<EntryCount>5</EntryCount>
+	<Entries>
+
+		<Entry>
+			<ID>1</ID>
+			<DefaultText>​另一辆矿车停留在地道口，你无法确定它通向哪里。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>2</ID>
+			<DefaultText>​[跳进去]</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>3</ID>
+			<DefaultText>​[暂时待在这里]</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>4</ID>
+			<DefaultText>​你爬进矿车，拉动边上的杠杆，矿车生锈的轮子开始向前滚动。转了几个弯之后，矿车靠近了一个熟悉的洞穴。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		
+		<Entry>
+			<ID>6</ID>
+			<DefaultText>​你和同伴们爬进矿车，拉动杠杆，矿车生锈的轮子开始向前滚动，发出一阵嘈杂声。转了几个弯之后，矿车靠近了一个熟悉的洞穴。</DefaultText>
+			<FemaleText/>
+		</Entry>
+	</Entries>
+</StringTableFile>

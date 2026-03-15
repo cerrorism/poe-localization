@@ -1,0 +1,230 @@
+<?xml version="1.0" encoding="utf-8"?>
+<StringTableFile xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <Name>conversations\px2_00_stalwart_village\px2_00_cv_mines_worker_2</Name>
+  <EntryCount>29</EntryCount>
+  <Entries>
+    <Entry>
+      <ID>1</ID>
+      <DefaultText>[EN] "Need something? We're trying to get this place cleared out." 
+
+He squints at you. "What are you doing in here, anyway?"
+[ZH] “需要什么吗？我们正在清理这个地方。”
+
+他瞥了你一眼。“总之，你在这里干嘛？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>2</ID>
+      <DefaultText>[EN] "Something I can do for you? I really should get back to work."
+[ZH] “有什么是我能为你做的吗？我真的应该回去工作了。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>3</ID>
+      <DefaultText>[EN] "I heard you were the one to find Gamel. I have some questions."
+[ZH] “我听说你是发现盖梅尔的人之一。我有些问题想问。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>4</ID>
+      <DefaultText>[EN] "I'm looking into the recent disappearances. Can I ask you a few questions?"
+[ZH] “我正在调查最近的失踪事件。我能问你几个问题吗？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>5</ID>
+      <DefaultText>[EN] "One of your workers was acting a little strangely."
+[ZH] “你有位矿工表现得有点怪。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>6</ID>
+      <DefaultText>[EN] "Huh. Glad someone's finally taking an interest in what's been going on around here. Sure, ask away."
+[ZH] “哈。很高兴终于有人对发生在这里的事情感兴趣了。当然了，尽管问吧。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>7</ID>
+      <DefaultText>[EN] "My guess? It's gas, bubbling up from underground. Coming out with the sulfur. Messing with people's heads."
+[ZH] “我猜啊，是地下冒出来的气体，跟硫磺一起冒出来，把人搞得神智不清。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>8</ID>
+      <DefaultText>[EN] "Looking around."
+[ZH] “随便转转。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>9</ID>
+      <DefaultText>[EN] "Where did you find Gamel?" 
+[ZH] “你是在哪里找到盖梅尔的？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>10</ID>
+      <DefaultText>[EN] "Has anyone from your crew gone missing?"
+[ZH] “你手下有没有员工消失呢？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>11</ID>
+      <DefaultText>[EN] "Sameth's hands had yellow stains on them."
+[ZH] “萨梅斯的手上有黄色的斑点。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>12</ID>
+      <DefaultText>[EN] [Leave] "That's all."
+[ZH] [离开]“就这样了。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>13</ID>
+      <DefaultText>[EN] "Uh, sure. Not the best view in town or anything. Unless you have a thing for rocks."
+[ZH] “啊，当然有。这并不是镇里最好的风景。除非你很喜欢石头。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>14</ID>
+      <DefaultText>[EN] "Not a one. Guess we've been lucky."
+[ZH] “一个都没有。我猜我们一直很幸运。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>15</ID>
+      <DefaultText>[EN] "Found him out to the east, hunched over Sameth's dead body. The state of him! Thought he'd gone feral or something."
+
+Teryc shakes his head.
+[ZH] “是在东边发现他的，弓着背趴在萨梅斯的尸体上。他的那副模样哪！以为他发狂了或是怎么了。”
+
+特瑞克摇了摇头。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>16</ID>
+      <DefaultText>[EN] "Sameth's a sulfur miner. Worked on the east side of the mines. Probably got it all over his hands. No big mystery there."
+
+He smiles crookedly.
+[ZH] “萨梅斯是个硫磺矿工。就在矿井的东边工作。或许沾了满手。不是什么大谜团。”
+
+他的嘴角弯起，笑了起来。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>17</ID>
+      <DefaultText>[EN] "Had a cave-in not long ago. We've been working to clear it out since. Progress has been slow, but it has to get done." 
+
+He wipes his forehead, possibly for effect.
+[ZH] “不久前这里发生了一场塌方。我们一直在努力清理，但进度很慢。不过这事总得完成。”
+
+他抹了抹额头，大概是做做样子。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>18</ID>
+      <DefaultText>[EN] "Not sure what you and Ismey did, but everyone's livened up in a hurry."
+[ZH] “我不确定你和艾斯梅做了什么，但是都忙碌地生活着。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>19</ID>
+      <DefaultText>[EN] [Read his soul.] 
+[ZH] [读取他的灵魂]</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>25</ID>
+      <DefaultText>[EN] "Noticed that, have you? I think it's something to do with the sulfur. After they're sent to fetch it back from the east mines, they all come back a little off."
+[ZH] “你也注意到了，是吧？我觉得跟硫磺有关。他们去东矿区取硫磺回来后，就有点怪怪的。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>26</ID>
+      <DefaultText>[EN] "Be careful if you head over there. Cillan uses constructs for digging, and they double as guards. Just give her a heads up you're on the way, maybe."
+[ZH] “如果去那里的话，一定要小心。希里安使用构装体进行挖掘，并且作为守卫也加倍了数量。或许，当你路过的时候，给她打个招呼就好。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>27</ID>
+      <DefaultText>[EN] "Come on, folks, get moving! Let's get this done!"
+[ZH] “加油，大家伙，继续前进！让我们完成这件事！”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>28</ID>
+      <DefaultText>[EN] "The eastern mines seem to be the site of a lot of trouble."
+[ZH] “东矿区似乎总是出问题。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>29</ID>
+      <DefaultText>[EN] "What's going on here?"
+[ZH] “这儿发生什么了？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>30</ID>
+      <DefaultText>[EN] "Caught some of them wandering in circles. Talking to themselves."
+
+He shrugs. "Didn't seem to last once they were outside the mines."
+[ZH] “有几个人被发现绕着圈走，还自言自语的。”
+
+他耸耸肩。“但一出了矿坑，看起来就没事了。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>31</ID>
+      <DefaultText>[EN] "Knew a guy, once, got a lungful. He decided to shuck off all his clothes and run hollering through the tunnels. We all got an eyeful, but at least he didn't hurt anybody."
+[ZH] “我以前认识一个人，吸了一大口那玩意儿，当场脱光衣服，在坑道里大叫着乱跑。我们是都看光了，但好歹没伤到谁。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>32</ID>
+      <DefaultText>[EN] "What's Cillan's job here?"
+[ZH] “希里安在这里是做什么的？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>33</ID>
+      <DefaultText>[EN] "I have her picking out some potential sites for new tunnels at the moment. Otherwise she wrangles the constructs, mostly, these days."
+[ZH] “我让她挑出几个目前适合建造新地道的潜在地点。不然，她大多数时候就在看管构装体。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>34</ID>
+      <DefaultText>[EN] "Her aim's to have the constructs do most of the dangerous work. You'd have to ask her how she's getting on with that. I never like those things, myself."
+[ZH] “他想要让构装体去做危险的工作。你最好问问她这事是怎么处理的。我自己从来就不喜欢这些事情。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+  </Entries>
+</StringTableFile>

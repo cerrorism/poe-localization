@@ -1,0 +1,797 @@
+<?xml version="1.0" encoding="utf-8"?>
+<StringTableFile xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <Name>conversations\px1_02_durgans_battery\px1_02_cv_forge</Name>
+  <EntryCount>102</EntryCount>
+  <Entries>
+    <Entry>
+      <ID>29</ID>
+      <DefaultText>[EN] "You used the White Forge to channel your souls into the Battery."
+[ZH] “你曾经使用白铸炉把你的那些灵魂注入到要塞中去。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>58</ID>
+      <DefaultText>[EN] [Release them from Durgan's Battery.] "You're free to roam again. Return to the Wheel and seek new lives."
+[ZH] [将它们从锻钢要塞中释放出来]“你们现在自由了。归于神轮之中，重获新生吧。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>59</ID>
+      <DefaultText>[EN] [Bind them to the cannons.] "Defend Abydon's forge and the fortress you built around it."
+[ZH] [将它们束缚在大炮上]“守卫亚拜登的锻炉以及你在周围创建的防御工事。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>61</ID>
+      <DefaultText>[EN] [Bind them to the White Forge.] "Tend to your legacy. Remain here and lend your skills to others."
+[ZH] [将它们束缚在白铸炉上]“照看好你的遗产。留在这里并用你的能力来协助他人。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>62</ID>
+      <DefaultText>[EN] You perceive the tenuous connections between the souls and the battery. As you sever them, the souls cry out, some in relief and others in rage. 
+
+Pressure builds in the ether, which swarms with essence and energy. You cover your ears and grit your teeth against the devastating hum that builds in the core of your soul.
+[ZH] 你观察到要塞和灵魂之间存在许多微弱的连接。在你破坏掉一些连接之后，灵魂们发出了呐喊，有些是出于解脱，其他的则是出于愤怒。
+
+大量灵魂形成的压力在以太中聚集，中间还参杂着很多灵魂精粹和能量。你摀住耳朵并咬紧牙关，努力抵抗着那在你灵魂深处形成的强烈嗡嗡声。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>63</ID>
+      <DefaultText>[EN] The souls flow up and through the bricks, moving away from the White Forge as if from a burning, beating heart. The walls groan and creak at the sudden rush of energy.
+
+At last you feel them distantly as they clot somewhere above you, around the exterior of the keep. They thrum with energy and purpose.
+[ZH] 灵魂通过砖缝离开白铸炉时的样子，就好像它们是从一颗燃烧并跳动着的心脏中流出一样。猛烈的能量流动使得墙体也吱嘎作响。
+
+最终，你感觉到它们逐渐远去并聚集在要塞外部的上方区域中。它们还散发出能量和意识。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>64</ID>
+      <DefaultText>[EN] You feel a plunging sensation as the energy of dozens of souls rushes toward the White Forge. It buffets you like a storm wind, and you brace yourself against it.
+
+Finally, the ether grows still again, and you feel new power radiating from the White Forge. It emanates a warmth that you feel in your soul, yet you know that you could draw close to it without fearing the heat of its fires.
+[ZH] 在大量灵魂涌入白铸炉时，你的精神上受到了强烈的触动。它就如同风暴一般，于是你摆出架势以抵抗它。
+
+最终，以太再次变得平静，然后你感觉到一股新的力量正从白铸炉中散发出来。它让你的灵魂感到一阵温暖，这种热量即使靠得很近也不会造成灼伤。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>67</ID>
+      <DefaultText>[EN] "Stop, marauder! Our bodies are dust already - must you profane holy ground with further violence?"
+
+Flames roar and whip from within the Forge. As they rise, their glow washes the room in a gory crimson light.
+[ZH] “住手，贼人！我们的躯体早已化为尘土——你还要用暴力亵渎这片神圣之地吗？”
+
+锻炉深处的火焰呼啸而出，火舌狂舞，将整个房间染上一层血红的光芒。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>68</ID>
+      <DefaultText>[EN] "Did the height of our walls offend you? Did we cross your borders? Sell you weak steel?"
+[ZH] “是我们高耸的城墙冒犯了你？还是我们越界侵犯？或是卖给了你劣质钢材？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>69</ID>
+      <DefaultText>[EN] "Tell us - why did you invade our fortress?"
+
+Behind the anger and through the roaring flames, you hear the voice of a tired old man.
+[ZH] “说吧——你为何侵入我们的要塞？”
+
+在愤怒而猛烈般的火焰之后，传来一位老者疲惫的声音。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>70</ID>
+      <DefaultText>[EN] "Durgan's Battery has been deserted for over two hundred years."
+[ZH] “锻钢要塞已经废弃了两百多年。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>71</ID>
+      <DefaultText>[EN] "'Invade'? There's nothing here but spirits and skeletons."
+[ZH] “‘入侵’？这里什么都没有，就只有灵体跟骷髅。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>72</ID>
+      <DefaultText>[EN] "Well, the front door was open."
+[ZH] “唔，前门是开着的。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>73</ID>
+      <DefaultText>[EN] "I think there's a misunderstanding. This place is abandoned."
+[ZH] “我想你们搞错了。这地方早就废弃了。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>74</ID>
+      <DefaultText>[EN] "Your halls are rubble and your people dust. Who would stop me?"
+[ZH] “你的大厅已经残破不堪，你的人也早已化为尘土。现在又有谁能阻止我呢？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>75</ID>
+      <DefaultText>[EN] "No, that cannot be. Abydon wouldn't allow it."
+
+The flames flicker and shudder, and the stones beneath your feet grow suddenly cold.
+[ZH] “不，那是不可能的。亚拜登不会允许这种事发生。”
+
+火光闪烁，脚下的石板突然冷得刺骨。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>76</ID>
+      <DefaultText>[EN] "Wake up, Exandru! This is why Abydon gave us the White Forge - that we might take up arms and deal with villains like this!"
+
+Heat surges once again from the forge, prickling your skin.
+[ZH] “醒醒吧，山德鲁！这正是亚拜登赐我们白铸炉的原因——让我们能举起兵器，对抗这类恶徒！”
+
+锻炉的热浪再度席卷而来，刺痛你的皮肤。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>77</ID>
+      <DefaultText>[EN] "This is Zoltun's fault! He's practically invited these outsiders to rob us of our finest steel."
+
+Heat surges once again from the forge, prickling your skin.
+[ZH] “这都是祖尔顿的错！就是他请来这些外来人来抢走我们最优质的钢铁。”
+
+锻炉的热浪再度席卷而来，刺痛你的皮肤。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>78</ID>
+      <DefaultText>[EN] "Nonsense. If we've got armed strangers at our door, it's because she's threatened to invade their homeland."
+[ZH] “胡说。如果我们的门前出现了全副武装的陌生人，那肯定是她威胁要入侵这些人的家园。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>79</ID>
+      <DefaultText>[EN] "Such a magnificent device, and she can only see it as a tool for war. She shames our grandparents, who wandered this continent-"
+[ZH] “这样一件伟大的造物，她却只看成战争工具。她羞辱了我们的祖先，那些曾在这片大陆上跋涉的人——”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>80</ID>
+      <DefaultText>[EN] "Quiet, both of you! Can't you feel it? This chill, this... silence."
+
+The fires crackle and snap.
+[ZH] “住口，你们两个都是！你们感受不到吗？这股寒意……这种……沉寂。”
+
+火焰在炉中喀啦作响。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>81</ID>
+      <DefaultText>[EN] "But you. You entered our keep and found it abandoned. Ruined.
+
+"What happened to us?"
+
+His question drifts from the mouth of the White Forge, wreathing you like a cloud of smoke.
+[ZH] “但你。你踏入我们的要塞，却发现它早已荒废。支离破碎。
+
+“我们到底发生了什么事？”
+
+他的问话如烟般从熔炉口飘出，缭绕在你身边。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>82</ID>
+      <DefaultText>[EN] "I was hoping you could tell me. What do you remember?"
+[ZH] “我还想让你告诉我呢。你还记的什么吗？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>83</ID>
+      <DefaultText>[EN] "Stories say that you fought amongst yourselves and destroyed one another."
+[ZH] “根据流传下来的故事的描述，你们的内部发生了争斗，结果无一幸存。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>84</ID>
+      <DefaultText>[EN] "The official history is that you destroyed yourselves, but it looks like someone - or something - invaded the battery."
+[ZH] “官方说法是你们自取灭亡，但看起来……是有人，或什么东西，入侵了这座要塞。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>85</ID>
+      <DefaultText>[EN] "We fought, yes, but only with words. Ideas.
+
+"Yet it was enough."
+[ZH] “我们的确有争执，但只是言语上的。观念上的冲突。
+
+“那已足够了。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>86</ID>
+      <DefaultText>[EN] "Our divisions left us unprepared for what came next."
+[ZH] “我们之间的分裂，让我们毫无准备地面对接下来的事。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>87</ID>
+      <DefaultText>[EN] "I'd never seen anything like them! Twice the size of any ogre, and positively fearless. They were-"
+[ZH] “我从未见过像他们那样的东西！体型是巨魔的两倍，且无所畏惧。他们是——”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>88</ID>
+      <DefaultText>[EN] "Eyeless. Yet no matter how hard we fought, or how deep we hid, they kept coming for us."
+[ZH] “无眼使徒。可不管我们怎么拼命抵抗，或是藏得有多深，他们总能找到我们。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>89</ID>
+      <DefaultText>[EN] "It was strange. They came so suddenly."
+[ZH] “很诡异。他们来得太突然了。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>90</ID>
+      <DefaultText>[EN] "What were they?"
+[ZH] “他们是什么？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>91</ID>
+      <DefaultText>[EN] "Why did they attack you?"
+[ZH] “他们为什么攻击你？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>92</ID>
+      <DefaultText>[EN] "Go on."
+[ZH] “继续。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>93</ID>
+      <DefaultText>[EN] "Some kind of maegfolc, but bigger than any we knew of. We who survived never got close."
+[ZH] “某种巨灵，但比我们所知的都还要庞大。我们这些活下来的人都没接近过它。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>94</ID>
+      <DefaultText>[EN] "They were relentless. Unnaturally so."
+[ZH] “他们毫不留情……不自然地执着。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>95</ID>
+      <DefaultText>[EN] "They didn't stop to explain themselves. Yet I wondered at what monstrous wilder might survive in a place like this."
+[ZH] “他们没有停下来解释。但我总在想，究竟是什么样的怪物能在这样的荒地中生存。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>96</ID>
+      <DefaultText>[EN] "What's to say they didn't come from the east? From the lands Marunn so coveted?"
+[ZH] “谁保证它们不是来自于东方那边？从妳马伦梦寐以求的地方？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>97</ID>
+      <DefaultText>[EN] "It was a punishment. For taking this gift of Abydon - the White Forge - and squandering it on our greed and vanity."
+
+The other voices say nothing, but you feel their doubt and dissent in the stifling heat of the forge.
+[ZH] “这是惩罚。惩罚我们亵渎了亚拜登的恩赐——白铸炉，我们将它耗费在贪婪与虚荣上。”
+
+其他声音沉默下来，却能感受到他们在熔炉炙热空气中无言的怀疑与抗拒。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>98</ID>
+      <DefaultText>[EN] "We should have taken our steel and pushed east."
+[ZH] “我们早该带着钢铁向东突围。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>99</ID>
+      <DefaultText>[EN] "We retreated until there was no place left to go. Until those of us who remained were here."
+[ZH] “我们节节败退，直至退无可退。直到剩下的人都聚集在这里。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>100</ID>
+      <DefaultText>[EN] "Here, with the salvation Abydon had left us."
+[ZH] “在这里，与亚拜登留给我们的救赎一同。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>101</ID>
+      <DefaultText>[EN] "What was this salvation?"
+[ZH] “什么救赎？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>102</ID>
+      <DefaultText>[EN] "The White Forge. With it, our smiths pulled the souls from our bodies and preserved them in the very stones of Durgan's Battery."
+[ZH] “白铸炉。靠它，我们的铁匠能将灵魂从肉体中抽离，封存进锻钢要塞的石头中。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>103</ID>
+      <DefaultText>[EN] "Yes. Using the same methods with which we had fashioned so much cold steel."
+[ZH] “没错。我们也曾用同样的方法，打造了许多冷钢。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>104</ID>
+      <DefaultText>[EN] "It was Abydon's grace. Now, we inhabit the monument our people built to the White Forge."
+[ZH] “这曾是亚拜登所的恩典。现在，我们寄居在族人为白铸炉所修建的的这个‘纪念碑’里面。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>105</ID>
+      <DefaultText>[EN] "It was agony. Feeling your soul ripped from your flesh, feeling every part of you torn asunder..."
+[ZH] “那是煎熬……感觉自己的灵魂被硬生生撕离，感觉整个人一寸寸裂开……”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>106</ID>
+      <DefaultText>[EN] "But it saved us."
+[ZH] “但这让我们得救了。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>107</ID>
+      <DefaultText>[EN] "Imprisoned us."
+[ZH] “囚禁了我们。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>108</ID>
+      <DefaultText>[EN] "What does this have to do with Abydon?"
+[ZH] “这到底和亚拜登有什么关系？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>109</ID>
+      <DefaultText>[EN] "How does the White Forge work?"
+[ZH] “白铸炉是怎么运作的？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>110</ID>
+      <DefaultText>[EN] "Its fires have been blessed by Abydon. They're fed by Eora's molten heartbeat and veined with adra that runs to the center of the world."
+[ZH] “它的火焰受到亚拜登祝福。火焰由艾欧拉的熔化的心跳来喂食，并还与延绵至世界中心的魂珀脉络相连。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>111</ID>
+      <DefaultText>[EN] "Which explains their conductive power. See, these adra veins allowed us to siphon essence into steel as we shaped it."
+[ZH] “这解释了其传导之力。你瞧，这些魂珀脉络能让我们在锻造时将灵魂精粹吸入钢铁。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>112</ID>
+      <DefaultText>[EN] "And that essence, the extraordinary heat of the forge, and our smiths' skill is what made Durgan steel so remarkable."
+[ZH] “有了这种灵魂精粹，加上锻炉中极高的热量，再配合以我们铁匠的精湛技艺，锻钢才会如此卓越不凡。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>113</ID>
+      <DefaultText>[EN] "The White Forge belongs to Abydon, of course. It is here that he built his own body."
+[ZH] “白铸炉当然是属于亚拜登的。他就是在这里打造了他自己的身体。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>114</ID>
+      <DefaultText>[EN] "And whether he found this place or created it, it's a truly remarkable smithy."
+[ZH] “无论是他创造了还是发现了这个地方，这里都是一个卓越的锻冶设施。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>115</ID>
+      <DefaultText>[EN] "We Pargrunen are wanderers by nature, but it was Abydon's call that led our forefathers here after generations spent along the Pearl Coast and Eir Glanfath."
+[ZH] “我们帕格伦本是四处漂泊的民族，但正是亚拜登的呼唤，把我们在珍珠岸和艾尔·格兰芬瑟游荡了数代的祖先们，引导到了这里。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>116</ID>
+      <DefaultText>[EN] "So the old stories say. Then again, I can't see any other reason our grandfathers would have stayed here when greener lands lay east."
+[ZH] “老故事是这么说的。倒也是啊，除此之外，我看不出，明明东方的土地更有生机，我们的祖先们却在这里定居下来，还能有啥别的理由。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>117</ID>
+      <DefaultText>[EN] "I see. And now you're here, in Durgan's Battery."
+[ZH] “我明白了。于是现在你们出现这里，锻钢要塞中。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>118</ID>
+      <DefaultText>[EN] "Had we thought longer on the fate that awaited us, we might have chosen a quick death to this slow agony."
+[ZH] “要是当初考虑得更周全一些，我们或许就会选择快速的死亡而不是这慢性的痛苦。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>119</ID>
+      <DefaultText>[EN] "Blasphemy! There's no greater honor than remaining here, watching over the White Forge."
+[ZH] “这是亵渎！没有什么能比留在这里照看白铸炉更高的荣誉了。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>120</ID>
+      <DefaultText>[EN] "Or do something. Anything. We were once among the greatest smiths in the known world! Tell me, do kith still speak of us?"
+[ZH] “做点什么吧。任何事都行。我们曾是世界上最杰出的铁匠！告诉我，现在还有人谈论起我们么？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>121</ID>
+      <DefaultText>[EN] "Yes."
+[ZH] “是的。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>122</ID>
+      <DefaultText>[EN] "Yes, and highly. You are still regarded as master smiths."
+[ZH] “是的，而且都是赞誉。你们现在都被尊为锻造大师。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>123</ID>
+      <DefaultText>[EN] "The world has moved on. You're barely a blot in the history books."
+[ZH] “世间在变迁。你们只不过是史书中的一个墨迹罢了。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>124</ID>
+      <DefaultText>[EN] "Would it matter now? Let go of this obsession with your reputation."
+[ZH] “现在说这个还有意义么？不要再纠结于你的名声了。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>125</ID>
+      <DefaultText>[EN] "That is good to know. It's only a shame that this legacy is nothing but a memory."
+
+The White Forge radiates gentle warmth.
+[ZH] “这我就放心了。要是这个遗产仅仅成为一个记忆，那就太可惜了。”
+
+白铸炉散发出温热。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>126</ID>
+      <DefaultText>[EN] "When I was an apprentice smith, my master spoke of little else."
+[ZH] “当我还是铁匠学徒时，我的师父很少谈论其它事情。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>127</ID>
+      <DefaultText>[EN] "A fellow artisan! A shame, then, that we can trade little but words."
+
+The White Forge radiates gentle warmth.
+[ZH] “你也是一名工匠啊！可惜我们只能进行言语上的交流了。”
+
+白铸炉散发出温热。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>128</ID>
+      <DefaultText>[EN] "A shame to think that the pride and work of so many lives is so quickly lost."
+
+A chilly draft blows through the chamber.
+[ZH] “这么多人的骄傲和杰作在这么短的时间内就消失了，真是让人扼腕叹息。”
+
+房间内吹过一阵冷风。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>129</ID>
+      <DefaultText>[EN] "It's more than our reputation, it's our legacy. What was the point of our work, our sacrifice, if it's so quickly lost?"
+[ZH] “这不仅仅是声望，这还是我们的遗产。如果它这么快就消失殆尽了，那我们的工作和牺牲的意义何在？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>130</ID>
+      <DefaultText>[EN] "Is this why you braved the restless souls of Durgan's Battery? To recover the process of Durgan steel?"
+[ZH] “这就是你敢于面对那些在锻钢要塞的不安宁的灵魂们的原因么？为了寻回锻钢的加工方式？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>131</ID>
+      <DefaultText>[EN] "Yet if our lives and labors are so easily forgotten, what was it that brought you here?"
+[ZH] “要是我们的生命和付出这么容易就被人所遗忘，那你来这里的目的又是什么呢？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>132</ID>
+      <DefaultText>[EN] "I wanted to learn how Durgan steel was made."
+[ZH] “我想要学习锻钢的制造方法。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>133</ID>
+      <DefaultText>[EN] "There's a village called Stalwart that's fallen on hard times. They asked me to find the White Forge."
+[ZH] “一个名叫坚忍村的村庄现在处于危急时刻。他们让我去寻找白铸炉。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>134</ID>
+      <DefaultText>[EN] "None had ventured inside Durgan's Battery for two hundred years. That was reason enough for me."
+[ZH] “锻钢要塞已经有两百年无人探访了。这理由对我来说已经足够了。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>135</ID>
+      <DefaultText>[EN] "I'm hunting a group called the Leaden Key, and they were seeking a way into the battery."
+[ZH] “我正在追击一个叫灰钥社的组织，他们正设法进入要塞。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>136</ID>
+      <DefaultText>[EN] "I heard there was a bounty in priceless weapons here."
+[ZH] “我听说有人会出高价收购这里的精良武器。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>137</ID>
+      <DefaultText>[EN] "I don't know."
+[ZH] “不知道。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>138</ID>
+      <DefaultText>[EN] At this admission, you feel a softening in the essence of the Pargrunen. 
+
+In one moment, each soul and fragment is distinct, and in the next, they form an indistinguishable host. You perceive them as a school of fish caught in a tide, a flurry of snowflakes on the wind, a pantry full of fragrant spices.
+[ZH] 在坦白了这点后，你感到帕格伦灵魂精粹的态度缓和了下来。
+
+有些时候，每个灵魂都是独立的，而下一秒内，他们又组成了一个完整的个体。你感觉到他们就像是潮流中的鱼、风中的雪花或是储物间中的各式香料。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>139</ID>
+      <DefaultText>[EN] "Then I hope you're satisfied with what you found here, [Player Race]."
+[ZH] “那样的话，我希望你在这里找到的东西能令你满意，[Player Race]。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>140</ID>
+      <DefaultText>[EN] "At least you get to leave this place."
+[ZH] “至少你能离开这个地方。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>141</ID>
+      <DefaultText>[EN] "But it was good to be remembered, however briefly."
+[ZH] “能被人记住真好，即使那很短暂。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>142</ID>
+      <DefaultText>[EN] As the souls of Durgan's Battery speak to you, their collective essence takes shape, much like Maerwald's did. There are scores of them, all torn by conflicting purposes and trapped in the memory of their lost battle.
+
+You taste the bitterness of their uncertain existence and feel the persistent ache of centuries.
+
+It is a slow, agonizing fate, but you find it in your power to grant them another.
+[ZH] 在锻钢要塞的灵魂们和你对话时，他们集体的灵魂精粹逐渐成形，很像是梅沃德做过的那样。数量上，他们约有好几十个，且都是被那场败仗的记忆所困扰。在想法相互冲突时，他们会散开。
+
+你能感觉到他们这种不定存在的痛苦以及延绵了数个世纪的苦难。
+
+这是一个缓慢且痛苦的命运，但你觉得你的力量可以让他们摆脱这一切。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>143</ID>
+      <DefaultText>[EN] "Stuck here, you mean. With all the others who sought to escape the Eyeless."
+[ZH] “你的意思是困在这里吧。和其他所有本想逃离无眼使徒的人一起。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>144</ID>
+      <DefaultText>[EN] "Is that a bad thing?"
+[ZH] “这是件坏事么？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>145</ID>
+      <DefaultText>[EN] "To observe the passage of centuries in peace and solitude. That would be perfection."
+[ZH] “如果你要是想安安静静、独自一人守望着这条信道几百年的话，这个结果倒是很完美。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>146</ID>
+      <DefaultText>[EN] "You're trapped here, never experiencing anything new? Sounds maddening."
+[ZH] “你被困在这里，并且完全与世隔绝？这真是会把人逼疯的。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>147</ID>
+      <DefaultText>[EN] "Staying in one place like this would never suit me."
+[ZH] “我就绝对受不了一直呆在这种地方。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>148</ID>
+      <DefaultText>[EN] "Reliving memories of a lost battle and feeling the gradual crumbling of these stones."
+[ZH] “不断体验那场败仗的记忆，还要看着这些石头一点点地瓦解。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>149</ID>
+      <DefaultText>[EN] "You think so?"
+[ZH] “你这么想吗？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>150</ID>
+      <DefaultText>[EN] "How dull!"
+[ZH] “太无聊了！”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>151</ID>
+      <DefaultText>[EN] "Easily entertained, huh?"
+[ZH] “你是那种很乐观的人么？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>152</ID>
+      <DefaultText>[EN] "I only wish we could protect this humble monument better."
+[ZH] “我只希望我们当初能更好地保护这块卑微的纪念碑。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>153</ID>
+      <DefaultText>[EN] "Not if I had to listen to your endless droning."
+[ZH] “要是我得一直听你那无尽的低语，我肯定做不到。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>154</ID>
+      <DefaultText>[EN] "I suppose that's one way to look at it."
+[ZH] “我想这也算是一种看法。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>155</ID>
+      <DefaultText>[EN] "That does sound appealing."
+[ZH] “那听上去确实很吸引人。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>156</ID>
+      <DefaultText>[EN] "I would gladly worship in the same way."
+[ZH] “我愿以同样的方式来展现我的信仰。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>157</ID>
+      <DefaultText>[EN] "I'd rather practice my faith in a more active manner."
+[ZH] “我宁愿以更务实的方式实践我的信仰。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>158</ID>
+      <DefaultText>[EN] "The long vigil is a quiet duty, but a noble one nonetheless."
+[ZH] “长久的守望是一项沉寂的使命，但也是光荣的。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>159</ID>
+      <DefaultText>[EN] Flames puff from the White Forge.
+[ZH] 火焰从白铸炉中喷出。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>160</ID>
+      <DefaultText>[EN] "So the dwarves never expired. Not truly."
+[ZH] “所以矮人从未消亡，至少没有完全地。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>161</ID>
+      <DefaultText>[EN] "So this is truly all that remains of the Pargrunen."
+[ZH] “所以这就是帕格伦所剩下的全部。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+  </Entries>
+</StringTableFile>

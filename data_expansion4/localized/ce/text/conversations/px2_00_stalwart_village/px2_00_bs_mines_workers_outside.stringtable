@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="utf-8"?>
+<StringTableFile xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <Name>conversations\px2_00_stalwart_village\px2_00_bs_mines_workers_outside</Name>
+  <EntryCount>9</EntryCount>
+  <Entries>
+    <Entry>
+      <ID>1</ID>
+      <DefaultText>[EN] "I swear there's something strange going on in the mines."
+[ZH] ​“我发誓矿里有一些奇怪的事情在发生。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>2</ID>
+      <DefaultText>[EN] "If you're looking for work, Ismey might have something for you."
+[ZH] ​“如果你在找工作的话，艾斯梅或许能给你点活干。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>3</ID>
+      <DefaultText>[EN] "People keep talking about hearing voices in the tunnels. Same superstitions we had about the Battery."
+[ZH] ​“人们一直在传听到坑道里有声音。跟我们在要塞那一样的迷信。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>4</ID>
+      <DefaultText>[EN] "Good work at the Battery. Guess we owe you our livelihoods."
+[ZH] ​“要塞那干得好。我想我们现在的生活都要感谢你。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>5</ID>
+      <DefaultText>[EN] "Can't believe Gamel's walking free."
+[ZH] ​“难以置信盖梅尔无罪释放了。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>6</ID>
+      <DefaultText>[EN] "Been having some tough times in the mines."
+[ZH] ​“在矿里的苦日子过够了。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>7</ID>
+      <DefaultText>[EN] "Nothing like the open air. Being in the tunnels too long can really take it out of you."
+[ZH] ​“一点不像在露天。在矿道里待太久真的太累人了。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>8</ID>
+      <DefaultText>[EN] "Don't want any trouble, sir. Just minding my own business."
+[ZH] ​“我不想惹任何麻烦，先生。只关心自己的工作。”</DefaultText>
+      <FemaleText>[EN] "Don't want any trouble, miss. Just minding my own business."
+[ZH] “我不想惹任何麻烦，女士。只关心自己的工作。”</FemaleText>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>9</ID>
+      <DefaultText>[EN] "You've got some nerve hanging around here."
+[ZH] ​“你敢在这周围晃荡挺有胆量的啊。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+  </Entries>
+</StringTableFile>

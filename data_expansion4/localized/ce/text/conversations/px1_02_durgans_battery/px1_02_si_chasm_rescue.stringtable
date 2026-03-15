@@ -1,0 +1,273 @@
+<?xml version="1.0" encoding="utf-8"?>
+<StringTableFile xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <Name>conversations\px1_02_durgans_battery\px1_02_si_chasm_rescue</Name>
+  <EntryCount>34</EntryCount>
+  <Entries>
+    <Entry>
+      <ID>1</ID>
+      <DefaultText>[EN] Peering over the edge of this icy chasm, you catch sight of a frightened face, some distance below. A man is standing on a narrow outcropping of ice. He waves his arms desperately.
+[ZH] ​你探身俯视这片冰封的深渊，远远望见一张惊恐的脸庞。一名男子正站在下方的一处狭窄冰缘上，疯狂挥舞着双臂。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>2</ID>
+      <DefaultText>[EN] "Help! Please, I'm down here!" 
+
+Standing on a narrow outcropping far below the edge of the chasm, a villager waves his arms frantically.
+[ZH] ​“救命啊！拜托，我在这下面！”
+
+一位村民站在悬崖边远处的一块冰石突起上，双臂剧烈挥舞。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>4</ID>
+      <DefaultText>[EN] "Please, help me! I'm trapped down here!" 
+
+He's too far down for you to reach directly. 
+[ZH] ​“拜托，救命啊！我困在这下面！”
+
+他离你太远，无法直接接触。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>6</ID>
+      <DefaultText>[EN] [Throw him a rope.]
+[ZH] [丢给他一条绳子]</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>9</ID>
+      <DefaultText>[EN] [Leave.] 
+[ZH] [离开]</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>11</ID>
+      <DefaultText>[EN] You anchor your grappling hook against a sturdy section of stone, and toss the rope down towards the villager. 
+
+It takes a few tries, but he manages to grab hold as the rope swings toward him. Gripping the rope tightly, he begins to climb.
+[ZH] ​你将你的抓钩勾住石头的一段，然后将绳子抛下给村民。
+
+经过数次努力，他终于抓住了绳子，然后开始攀爬。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>18</ID>
+      <DefaultText>[EN] [Do nothing.]
+[ZH] [什么都不做]</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>32</ID>
+      <DefaultText>[EN] Showing an impressive turn of speed, you launch yourself forward, and just manage to grip the man's arm before he drops out of reach.
+
+You pull him back over the side of the chasm, and to safety.
+[ZH] ​你以惊人的速度向前跃去，刚刚好赶在他掉下去前抓住了他的手。
+
+你将他拉回到冰坑的边缘，然后继续拉他上来。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>33</ID>
+      <DefaultText>[EN] You lunge forward, a moment too late. Your fingertips brush only his armor before the man drops out of reach. 
+[ZH] ​你向前跃去，但迟了一步。你的指尖擦过他的护甲，从此天涯陌路。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>34</ID>
+      <DefaultText>[EN] The man takes a few cautious steps away from the edge, shaken but unharmed. 
+[ZH] ​男子小心地退后几步远离了悬崖边，虽然瑟瑟发抖，但还好没有受伤。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>35</ID>
+      <DefaultText>[EN] The man's scream echoes up through the chasm, as he drops into the murky darkness below. 
+[ZH] ​男子的哭喊声惊天动地，但始终掉下黑暗难逃一死。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>39</ID>
+      <DefaultText>[EN] [Leap forward to help him.] 
+[ZH] ​[跃向前救他]</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>40</ID>
+      <DefaultText>[EN] [Cast Winter Wind.]
+[ZH] ​[施法冬之风]</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>67</ID>
+      <DefaultText>[EN] The villager makes steady progress up the rope, though he is clearly exhausted. 
+
+As he nears the edge, however, he suddenly loses his footing, and slips. The jarring impact tears the rope from his grip, and the man begins to fall.
+[ZH] ​村民慢慢地向上爬，看他很明显已经精疲力尽。
+
+当他终于攀登到边缘时，却突然摔了一跤，向下滑去。突如其来的冲击让绳子从他手中滑落，男子开始自由降落。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>73</ID>
+      <DefaultText>[EN] You quickly focus your energies, and feel a familiar chill around you as the spell is cast. 
+
+A sudden, powerful gust of wind rushes upward from the chasm, and for a moment the villager is held aloft. 
+[ZH] ​你快速地专注起能量，当法术被释放出来后，你感受到一阵熟悉的寒冷。
+
+一道突如其来的狂风从下方冲上来，短暂地将村民托在半空中。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>78</ID>
+      <DefaultText>[EN] [Instruct him to tie the rope off around his waist first.]
+[ZH] ​[指导他先将绳子绑在自己的腰围上]</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>79</ID>
+      <DefaultText>[EN] [Pull him up.]
+[ZH] ​[拉他上来]</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>80</ID>
+      <DefaultText>[EN] [Let him climb on his own.]
+[ZH] ​[让他自己爬上来]</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>81</ID>
+      <DefaultText>[EN] You and your companions take hold of the rope and haul. The villager is pulled up towards the top of the chasm at an impressive speed, and soon enough he is on solid footing once again. 
+[ZH] ​你跟同伴们齐心协力抓住绳子拔河。村民以惊人的速度往上飞。不到数秒，男子就安全回到了峡谷上。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>82</ID>
+      <DefaultText>[EN] You take a firm grip on the rope, and pull. Despite your straining and tugging, you aren't able to contribute much to the villager's climb. He does most of the work, pulling himself upward towards the edge of the chasm. 
+[ZH] ​你紧紧抓住绳子。虽然竭尽所能，但你无法帮助村民往上爬。男子依靠自己的力量，依靠绳子逐渐攀爬上来。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>83</ID>
+      <DefaultText>[EN] "Wait! Don't leave me here!"
+[ZH] ​“等等！不要丢弃我！”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>84</ID>
+      <DefaultText>[EN] Random Node 84
+[ZH] </DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>85</ID>
+      <DefaultText>[EN] "Help! Down here!"
+[ZH] ​“救命啊！我在下面啊！”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>86</ID>
+      <DefaultText>[EN] "H-hello? Please help me!"
+[ZH] ​“喂，有人吗？救人啊！”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>87</ID>
+      <DefaultText>[EN] "I'm so cold..." 
+[ZH] ​“我好冷……”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>88</ID>
+      <DefaultText>[EN] The man obliges, tying off the rope with a sturdy knot.
+
+Your precaution proves wise, for as he nears the lip of the chasm, the villager loses his footing and slips, dropping down a short distance before he is able to grip the rope again.
+[ZH] ​男子听话的把绳子紧紧绑了一个死结。
+
+你的预防是对的，男子一时脚滑差点掉了下去，多亏了绑在腰围上的绳子救了他一命。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>89</ID>
+      <DefaultText>[EN] [Cast Cleansing Wind.]
+[ZH] ​[施法净化之风]</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>90</ID>
+      <DefaultText>[EN] [Chant At the Sight of their Comrades, their Hearts Grew Bold.]
+[ZH] ​[诵唱短兵接前有袍泽，矢交坠兮士争先]</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>91</ID>
+      <DefaultText>[EN] You chant as the villager climbs, each word charged with magic. Initially weary, the man suddenly begins to climb with renewed power, and he makes swift progress up the side of the chasm. 
+[ZH] ​你一边诵唱，村民一边攀爬，语句中每个音节都蕴含着魔力。原本筋疲力尽的他忽然像是被某种力量注入活力，全身充满了力量眨眼间爬上了峡谷。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>92</ID>
+      <DefaultText>[EN] Your companions dart forward and grip the villager by the arms, pulling him back over the side of the chasm to safety. 
+[ZH] ​你的同伴冲向前拉住了村民的手臂，慢慢把他拉回上安全的地方。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>93</ID>
+      <DefaultText>[EN] He's held up just long enough that you are able to rush forward and grip his arm, pulling him back over the side of the chasm to safety.
+[ZH] ​他稍微坚持住，让你拥有足够的时间冲前来抓住他的手臂，然后慢慢拉回上安全的地方。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>94</ID>
+      <DefaultText>[EN] He resumes his climb, and before long he reaches the edge of the chasm. 
+[ZH] ​他继续攀爬，很快地就回到了峡谷上。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>95</ID>
+      <DefaultText>[EN] You take a firm grip of the top section of the rope and pull. You are able to raise the man towards the edge of the chasm, and he pulls himself over the side and onto solid ground.
+[ZH] ​你紧紧抓住绳子上端然后开始拉。你成功把男子拉上峡谷边，然后他自己攀了上来地面上。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>96</ID>
+      <DefaultText>[EN] "Help! Somebody help me!" 
+[ZH] ​“救命啊，有人吗？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+  </Entries>
+</StringTableFile>

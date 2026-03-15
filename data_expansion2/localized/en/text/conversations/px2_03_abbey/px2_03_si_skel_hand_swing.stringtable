@@ -1,0 +1,154 @@
+<?xml version="1.0" encoding="utf-8"?>
+<StringTableFile xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <Name>conversations\px2_03_abbey\px2_03_si_skel_hand_swing</Name>
+  <NextEntryID>1</NextEntryID>
+  <EntryCount>24</EntryCount>
+  <Entries>
+    <Entry>
+      <ID>1</ID>
+      <DefaultText>With only the ominous moaning of the crevasse to disturb your thinking, you consider your options.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>2</ID>
+      <DefaultText>[Inspect the area.]</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>3</ID>
+      <DefaultText>[Cast your Grappling Hook.]</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>4</ID>
+      <DefaultText>[Swing across the chasm.]</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>5</ID>
+      <DefaultText>[Leave.]</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>6</ID>
+      <DefaultText>Considering the span of the gap and the position of the skeletal hand, you believe a well-placed grappling hook would allow you to reach the other side. 
+
+Though positioning the hook may be tricky, the winds are not so strong that they would endanger attempts to cross.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>7</ID>
+      <DefaultText>The middle finger is a large target, but it sits in the midst of buffeting winds that threaten to blow the rope and grapple off-course. 
+
+Whoever casts the grappling hook will need nimble fingers to ensure a good throw.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>8</ID>
+      <DefaultText>As you ponder the difficulty of the throw, the wind momentarily abates, becoming little more than eerie murmurs whispering far below you.
+
+Who will cast the hook?</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>9</ID>
+      <DefaultText>You take a firm hold on the rope and swing across the crevasse. Despite high winds and an unsettling creaking from the enormous ice-encrusted finger, you safely reach the other side.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>10</ID>
+      <DefaultText>You stand at the edge of a crevasse you traversed with the help of a grappling hook and a conveniently-located giant skeletal hand.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>11</ID>
+      <DefaultText>[You will cast the Grappling Hook.]</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>12</ID>
+      <DefaultText>[Have [Slot 0] cast the Grappling Hook.]</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>13</ID>
+      <DefaultText>[Have [Slot 1] cast the Grappling Hook.]</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>14</ID>
+      <DefaultText>[Have [Slot 2] cast the Grappling Hook.]</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>15</ID>
+      <DefaultText>[Have [Slot 3] cast the Grappling Hook.]</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>16</ID>
+      <DefaultText>[Have [Slot 4] cast the Grappling Hook.]</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>17</ID>
+      <DefaultText>[Have [Slot 5] cast the Grappling Hook.]</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>18</ID>
+      <DefaultText>You time the throw perfectly between chaotic gusts whipping up from the crevasse. The grappling hook cuts an odd path through the expanse of violent air, the attached rope trailing behind in a bizarre spiral. 
+
+Despite its odd course, the grapple eventually sails over the middle finger, its rope winding securely around the frozen bone. 
+
+You give it two tugs and are confident it won't budge.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>19</ID>
+      <DefaultText>You dangle the grapple cautiously, waiting to release the rope during a lull in the gusting winds. During a quiet moment, you swing the grapple back and begin to rock the weight forward for a toss. 
+
+Just before you release, a blast of air erupts from the crevasse. You flinch, sending the grapple off course. It slams into the great skeletal ulna with a cracking sound that you can barely hear over the wind's howl. 
+
+You quickly spool the rope back up from the depths to recover the grapple.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>20</ID>
+      <DefaultText>[Specified 0] times the throw perfectly between chaotic gusts whipping up from the crevasse. 
+
+The grappling hook cuts an odd path through the expanse of violent air, the attached rope trailing behind in a bizarre spiral. Despite its odd course, the grapple eventually sails over the middle finger, its rope winding securely around the frozen bone. 
+
+[Slot 0] gives it two tugs and is confident it won't budge.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>21</ID>
+      <DefaultText>[Specified 0] dangles the grapple cautiously, waiting to release the rope during a lull in the gusting winds. 
+
+During a quiet moment, [Slot 0] swings the grapple back and begins to rock the weight forward for a toss. Just before the release, a blast of air erupts from the crevasse. [Slot 0] flinches, sending the grapple off course. It slams into the great skeletal ulna with a cracking sound that you can barely hear over the wind's howl. 
+
+[Slot 0] quickly spools the rope back up from the depths to recover the grapple.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>22</ID>
+      <DefaultText>You stand at the precipice of a fissure that time has torn into the mountain upon which the abbey stands. Whistling winds call out from the depths of the crevasse, mournful wails hinting at the great descent from the edge into the dark and lonely spaces below. 
+
+Encased in centuries of rime, a gargantuan skeletal hand hangs awkwardly above the gap. Its fingers are splayed in a pained pose, ice preserving the circumstances of the victim's death long after the flesh rotted away.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>23</ID>
+      <DefaultText>You return to the precipice of a fissure that reaches down into the mountainside. 
+
+Wind wails up to you from its depths and an enormous ice-encrusted skeletal hand still looms over the gap.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>25</ID>
+      <DefaultText>""</DefaultText>
+      <FemaleText />
+    </Entry>
+  </Entries>
+</StringTableFile>

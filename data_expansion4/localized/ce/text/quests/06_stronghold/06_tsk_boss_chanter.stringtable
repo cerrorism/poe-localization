@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="utf-8"?>
+<StringTableFile xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <Name>quests\06_stronghold\06_tsk_boss_chanter</Name>
+  <EntryCount>7</EntryCount>
+  <Entries>
+    <Entry>
+      <ID>0</ID>
+      <DefaultText>[EN] Bounty: Songsmith Roska
+[ZH] 悬赏：“谱曲家”洛丝卡</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>1</ID>
+      <DefaultText>[EN] Kill Songsmith Roska and take her head.
+[ZH] 杀了“谱曲家”洛丝卡，把她的头带回来。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>2</ID>
+      <DefaultText>[EN] Bring Roska's head to Warden Fyrgen at Caed Nua.
+[ZH] 把洛丝卡的头交给努亚堡的看守人费迩艮。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>10000</ID>
+      <DefaultText>[EN] The infamous Norwaech chanter, Songsmith Roska, is wanted for pillaging Engwithan ruins. She was last seen at Clîaban Rilag. 
+[ZH] 臭名昭著的北顾郡咏者，“谱曲家”洛丝卡，因为掠夺英格维仙遗迹而被通缉。她最后的出现地点是卡利班·里格。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>10001</ID>
+      <DefaultText>[EN] Songsmith Roska has a camp outside of Clîaban Rilag. If I'm to claim this bounty, I'll have to travel there, kill her, and bring her head back as proof of her death.
+[ZH] “谱曲家”洛丝卡在卡利班·里格之外有个营地。如果我想拿这份赏金，我就要去那里杀了她，并带回她的头作为她死亡的证明。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>10002</ID>
+      <DefaultText>[EN] Roska is dead - and in return for her head, Fyrgen will give me the bounty reward I was promised. 
+[ZH] 洛丝卡死了——作为回报，费迩艮会给我承诺的赏金。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>30000</ID>
+      <DefaultText>[EN] I claimed the bounty on Songsmith Roska.
+[ZH] 我领取了“谱曲家”洛丝卡的赏金。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+  </Entries>
+</StringTableFile>

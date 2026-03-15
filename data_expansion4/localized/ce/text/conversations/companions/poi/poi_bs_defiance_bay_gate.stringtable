@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<StringTableFile xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <Name>conversations\companions\poi\poi_bs_defiance_bay_gate</Name>
+  <EntryCount>6</EntryCount>
+  <Entries>
+    <Entry>
+      <ID>1</ID>
+      <DefaultText>[EN] Bank Node 1
+[ZH] </DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>2</ID>
+      <DefaultText>[EN] "Ah, Defiance Bay. I miss Aedyr already."
+[ZH] “啊，反抗湾。我已经开始想念聚鹿了。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>3</ID>
+      <DefaultText>[EN] "Those walls surround the whole city?"
+[ZH] “那些墙环绕着整座城市吗？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>4</ID>
+      <DefaultText>[EN] "The city of defiance... Crown jewel of the Dyrwood. If you ask the locals, anyway." 
+[ZH] “反抗之城……鹿林王冠上的一颗明珠。反正，如果你问当地人的话。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>5</ID>
+      <DefaultText>[EN] "Defiance Bay. If ever there were a dry field in need of a cleansing flame, you have found it.."
+[ZH] “反抗湾。如果真的有哪个‘旱地’需要净化的火焰，那么你已经发现它了……”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>6</ID>
+      <DefaultText>[EN] "Huh. It used to be... a lot less of a mess."
+[ZH] “哈。曾经……混乱少得多。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+  </Entries>
+</StringTableFile>

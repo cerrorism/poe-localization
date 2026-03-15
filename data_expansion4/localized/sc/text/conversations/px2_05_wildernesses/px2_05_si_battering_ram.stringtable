@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<StringTableFile xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+	<Name>conversations\px2_05_wildernesses\px2_05_si_battering_ram</Name>
+	<NextEntryID>1</NextEntryID>
+	<EntryCount>7</EntryCount>
+	<Entries>
+
+		<Entry>
+			<ID>1</ID>
+			<DefaultText>​这些采伐的原木像是刚砍下不久，从尺寸看就来自于渡口周围的古树林中。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>2</ID>
+			<DefaultText>​原木堆在这里，似乎是城堡的士兵在把它们拉回城堡时留在了这里。都是些巨大，坚固的木材，很适合建筑用。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>3</ID>
+			<DefaultText>​在你面前，城堡的大门紧紧关着。你窥见弓箭手们在沿着瞭望塔边走动，巡视着四周，冷风带来烧沥青的气息。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>4</ID>
+			<DefaultText>​[使用原木对城堡发起进攻]</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>5</ID>
+			<DefaultText>​[暂且不动它]</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>6</ID>
+			<DefaultText>​你满怀激情地大步迈向前，抱紧了离你最近的原木，用力拖着。原木却一动不动。你爬到另一个位置，想找好角度，结果差点被埋在原木堆。
+
+你决定再试试别的办法。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>7</ID>
+			<DefaultText>​每个人承担一段重量，这样你和你的伙伴们就能把原木拖出来了。
+
+匆忙排成一行抬着原木，你们冲向了前面的大门……</DefaultText>
+			<FemaleText/>
+		</Entry>
+	</Entries>
+</StringTableFile>

@@ -1,0 +1,91 @@
+<?xml version="1.0" encoding="utf-8"?>
+<StringTableFile xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <Name>conversations\00_dyrwood\00_si_cliaban_water_tunnel_02</Name>
+  <EntryCount>12</EntryCount>
+  <Entries>
+    <Entry>
+      <ID>1</ID>
+      <DefaultText>[EN] With very little to assist your travel up stream, you persevere forward. The force of the water pushing against you with all its might; you can finally see a faint glimpse of light.
+[ZH] ​逆流而上十分困难，但是你还是坚持向前游。水的阻力让你几乎耗尽了所有力量；即将力竭之时你终于看到了一抹光亮。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>2</ID>
+      <DefaultText>[EN] The cave's walls funnel into a small underground lake. You can spy a small aperture on the other end where a constant influx of water flows from.
+[ZH] ​这整个山洞墙壁实际上是在一个小地下湖下。你可以看到另一端有一个口，不断涌进来水。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>3</ID>
+      <DefaultText>[EN] [Inspect the waters.]
+[ZH] ​[仔细查看流水]</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>4</ID>
+      <DefaultText>[EN] [Leave.]
+[ZH] ​[离开]</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>5</ID>
+      <DefaultText>[EN] [Swim into the tunnel.]
+[ZH] ​[游进地道]</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>6</ID>
+      <DefaultText>[EN] The waters are clean and free of botanical build up due to the flowing water.
+[ZH] ​这水很干净，而且因为一直在流，所以外面没有长什么植物。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>7</ID>
+      <DefaultText>[EN] Your hand cuts into the open air and your head follows soon after. With the remnants of your strength, you pull yourself to shore. As you reach land, a gentle breeze glides across you and chills your drenched body.
+[ZH] ​你的手臂刚伸出水面没多久，身子就被水流冲走了。你用尽身上最后一丝力量，挪到了岸边。你终于爬上了岸，微风轻轻抚过你的身体，你湿透的身体打了个寒战。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>8</ID>
+      <DefaultText>[EN] You inhale one deep breath and submerge yourself into the stream. Your stroke starts out strong, but the current proves tiresome and you can feel your muscles tense.
+[ZH] ​你深呼吸了一口，把自己没进了水流中。你拚命地划动水流，但是急流让你精疲力竭，你感到肌肉都麻痹了。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>9</ID>
+      <DefaultText>[EN] After taking a short moment to rest, you stand up and survey your surroundings to see the familiar exterior of the Engwithan ruins.
+[ZH] ​你短暂地休息了一下，站起来环视了一下，看到了熟悉的英格维仙遗迹。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>10</ID>
+      <DefaultText>[EN] [Keep swimming forward.]
+[ZH] ​[继续往前游]</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>11</ID>
+      <DefaultText>[EN] [Flow back with the current.]
+[ZH] ​[顺流而返]</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>12</ID>
+      <DefaultText>[EN] [Keep swimming forward.]
+[ZH] ​[继续往前游]</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+  </Entries>
+</StringTableFile>

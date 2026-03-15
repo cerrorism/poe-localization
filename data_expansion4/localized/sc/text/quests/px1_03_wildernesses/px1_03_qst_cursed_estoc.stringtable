@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="utf-8"?>
+<StringTableFile xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+	<Name>quests\px1_03_wildernesses\px1_03_qst_cursed_estoc</Name>
+	<NextEntryID>1</NextEntryID>
+	<EntryCount>10</EntryCount>
+	<Entries>
+		<Entry>
+			<ID>0</ID>
+			<DefaultText>幽眠黯刃</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>1</ID>
+			<DefaultText>寻找“由铜、魂珀和石头制成的回旋之物”。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>2</ID>
+			<DefaultText>在下一首诗中提及的“阳光亲吻的丘陵、亡者安眠之所”上休息。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>3</ID>
+			<DefaultText>找到最后一首诗提到的“石柱”。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>10000</ID>
+			<DefaultText>我在远望瀑布附近的一个神秘的石头基座上发现一把穿甲剑。一拔出它，我意识到这个武器已被诅咒并且是灵魂绑定的——与使用者捆绑在一起。
+
+刀刃上有一首诗。开头是：
+
+“叛徒之命，乃沉眠而不得安息，
+恶行之知，深埋胸臆永不褪去；
+唯有真诚忏悔可抚哀痛之人，
+唯有正义行为能止行刑之刃。”
+
+其他诗篇上或许有移除诅咒的关键。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>10001</ID>
+			<DefaultText>拔剑后，剑身浮现出一段新诗句：
+
+“寻铜、魂珀与石构成之旋转之器，
+先觉醒你之精粹，方能赎清己咎。”
+
+我想这是解除诅咒的第一步。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>10002</ID>
+			<DefaultText>英格维仙的机器强化了武器，剑身也浮现出另一段诗句：
+
+“寻那晒日的丘陵，死者长眠之地，
+与他们腐朽之躯共憩，审你所收之梦。”
+
+这肯定是另一条线索。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>10003</ID>
+			<DefaultText>我依诗句所示前往墓地，而幽眠黯刃变得愈发强大。
+
+同时，剑身上又浮现出新的诗句：
+
+“世界之指，魂珀坚固而完整。
+俯伏于柱前，使尔灵魂归于秩序。”
+
+也许这就是破除诅咒的关键。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>30000</ID>
+			<DefaultText>我消除了幽眠黯刃身上的诅咒。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>30001</ID>
+			<DefaultText>此任务中的某个重要人物已死亡。</DefaultText>
+			<FemaleText/>
+		</Entry>
+	</Entries>
+</StringTableFile>

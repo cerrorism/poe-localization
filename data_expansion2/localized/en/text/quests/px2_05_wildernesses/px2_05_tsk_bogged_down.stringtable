@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="utf-8"?>
+<StringTableFile xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <Name>quests\px2_05_wildernesses\px2_05_tsk_bogged_down</Name>
+  <NextEntryID>1</NextEntryID>
+  <EntryCount>12</EntryCount>
+  <Entries>
+    <Entry>
+      <ID>0</ID>
+      <DefaultText>Bogged Down</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>1</ID>
+      <DefaultText>Find Benno.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>2</ID>
+      <DefaultText>Find a way to free Benno.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>10000</ID>
+      <DefaultText>A pair of traders was split up after their cart became mired in the bog. Their trip to Stalwart's on hold until the two are reunited.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>10001</ID>
+      <DefaultText>Herla's waiting on her partner, Benno, so they can get back to the business of taking her wares to Stalwart. It seems he's run off into the bog in a fit of temper. She'd like me to track him down.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>10002</ID>
+      <DefaultText>It looks like Benno's fallen awry of a magical trap of some kind. He seems to think it has something to do with the locals. I may be able to find more clues nearby.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>20000</ID>
+      <DefaultText>I found a letter referring to a ritual circle in the bog. It seems like this 'Badrwn' might know how it works.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>20001</ID>
+      <DefaultText>I've found a note on the corpse of a wizard describing some of the symbols around the ritual circle. Perhaps this will help me get Benno out of the trap.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>30000</ID>
+      <DefaultText>Someone critical to this quest has died.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>30001</ID>
+      <DefaultText>I was able to free Benno from the ritual circle, after dealing with some resentful spirits. Unaltered by their magic, Benno remains his usual charming self. </DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>30002</ID>
+      <DefaultText>Benno was freed from the ritual circle once a cadre of bound spirits had a go at 'improving' upon his personality. He seems more polite, at the very least. With luck he'll make the best of his new outlook on life.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>40001</ID>
+      <DefaultText>A wayward trader has gotten himself trapped inside some kind of magical barrier. He's rather desperate to be released.</DefaultText>
+      <FemaleText />
+    </Entry>
+  </Entries>
+</StringTableFile>

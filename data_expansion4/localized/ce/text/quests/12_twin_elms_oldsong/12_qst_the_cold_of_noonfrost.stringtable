@@ -1,0 +1,145 @@
+<?xml version="1.0" encoding="utf-8"?>
+<StringTableFile xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <Name>quests\12_twin_elms_oldsong\12_qst_the_cold_of_noonfrost</Name>
+  <EntryCount>18</EntryCount>
+  <Entries>
+    <Entry>
+      <ID>0</ID>
+      <DefaultText>[EN] Prison of Ice
+[ZH] 冰之狱</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>1</ID>
+      <DefaultText>[EN] Enter Noonfrost in Oldsong.
+[ZH] 进入午霜的遗颂区。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>2</ID>
+      <DefaultText>[EN] Find Alwah.
+[ZH] 找到阿尔瓦。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>3</ID>
+      <DefaultText>[EN] Free Alwah from Noonfrost.
+[ZH] 从午霜释放阿尔瓦。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>4</ID>
+      <DefaultText>[EN] Return to Larha in the Maw.
+[ZH] 返回兽喉，去见纳哈。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>5</ID>
+      <DefaultText>[EN] Return to Larha in the Maw.
+[ZH] 返回兽喉，去见纳哈。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>10000</ID>
+      <DefaultText>[EN] The lake in Oldsong has begun freezing over ever since the arrival of a group of pale elves. Larha, a member of the Fangs, sent her sister, Alwah, to investigate.
+
+Alwah went to the temple of Noonfrost looking for answers. She hasn't returned.
+[ZH] 在遗颂区的湖自从一群苍精灵的到来后便开始结冰。尖牙的一位成员纳哈发派她的妹妹阿尔瓦前往调查。
+
+阿尔瓦去午霜神殿寻找答案。而直到现在她还没回来。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>10001</ID>
+      <DefaultText>[EN] Alwah, a scout of the Fangs, went missing in Noonfrost, the temple on the lake. Larha had sent Alwah to investigate the cold spreading from the temple.
+
+Larha believes the pale elves who recently came to the temple may be the cause of this. Regardless, I may be able to find Alwah - or evidence of her disappearance - in Noonfrost.
+[ZH] 尖牙的一个斥候阿尔瓦在午霜的湖上的神殿中失踪了。纳哈曾派阿尔瓦去调查殿里的寒气。
+
+纳哈认为最近来到神殿的苍精灵可能是这个问题的原因。不管怎么说，我可能无法在午霜找到阿尔瓦——或她失踪的证据。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>10002</ID>
+      <DefaultText>[EN] I've found Noonfrost. The Glamfellen have clearly established a presence here. 
+
+If they're responsible for Alwah's disappearance, I doubt they'll admit as much. Still, I may be able to track her down on my own. 
+[ZH] 我找到了午霜。格兰费伦们在这里有明显的存在痕迹。
+
+如果他们对阿尔瓦的失踪负有责任，我怀疑他们是不会承认的。不过，我或许能够自己找到她的踪迹。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>10003</ID>
+      <DefaultText>[EN] I found Alwah locked in a room near the back of Noonfrost. She told me that the Glamfellen captured her when they caught her sneaking around. She wants me to help her escape.
+[ZH] 阿尔瓦被锁在午霜后部边上的一个房间里。她告诉我，格兰费伦在她试图溜走的时候抓住了他。她想让我帮助她逃跑。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>10004</ID>
+      <DefaultText>[EN] Alwah made it out of Noonfrost. Larha will be delighted to see her, but she'll also want to hear my report of what happened in the temple.
+[ZH] 阿尔瓦逃出了午霜。纳哈会高兴见到她的，但她也想要听到我对殿里发生的事的报告。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>10005</ID>
+      <DefaultText>[EN] Alwah died before she could escape from Noonfrost. I'll have to break the news to Larha.
+[ZH] 阿尔瓦死前依然没能从午霜逃脱。我必须把这个消息告诉纳哈。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>20000</ID>
+      <DefaultText>[EN] I told her it wasn't safe to leave yet. It won't be good for either of us if the pale elves catch her escaping, so I'll either have to clear a path or find some way to negotiate with their leader. However, it doesn't seem like they're inclined to let me see him.
+[ZH] 我告诉她还不到安全离开的时候。如果苍精灵在她逃走时抓住他的话可不是什么好事，所以要么得清理出一条路，要么得找到某种方式来与他们的领导人进行谈判。然而，他们好像并不想让我见到他。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>20001</ID>
+      <DefaultText>[EN] Glasvahl has given me permission to release Alwah.
+[ZH] 格拉斯法尔给了我释放阿尔瓦的许可。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>30000</ID>
+      <DefaultText>[EN] I cleared a path so that Alwah could escape from Noonfrost.
+[ZH] 我清理出一条路，使阿尔瓦能从午霜逃脱。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>30001</ID>
+      <DefaultText>[EN] Alwah died before she could escape from Noonfrost.
+[ZH] 阿尔瓦死了，没能从午霜逃脱。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>30002</ID>
+      <DefaultText>[EN] I made a deal with Glasvahl, the leader of the pale elves, to secure Alwah's release.
+[ZH] 我和苍精灵的首领格拉斯法尔做了个交易，以确保阿尔瓦被释放。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>30003</ID>
+      <DefaultText>[EN] Someone critically important to this quest has died.
+[ZH] 此任务中的某个重要人物已死亡。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+  </Entries>
+</StringTableFile>

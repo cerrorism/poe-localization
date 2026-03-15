@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="utf-8"?>
+<StringTableFile xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <Name>quests\06_stronghold\06_tsk_boss_vithrack</Name>
+  <EntryCount>7</EntryCount>
+  <Entries>
+    <Entry>
+      <ID>0</ID>
+      <DefaultText>[EN] Bounty: Sserkal
+[ZH] 悬赏：丝丝喀尔</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>1</ID>
+      <DefaultText>[EN] Kill Sserkal and take his head.
+[ZH] 杀死丝丝喀尔，取走他的头。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>2</ID>
+      <DefaultText>[EN] Bring Sserkal's head to Warden Fyrgen in Caed Nua.
+[ZH] 把丝丝喀尔的头交给努亚堡的看守人费迩艮。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>10000</ID>
+      <DefaultText>[EN] A vithrack exarch has been sighted in Pearlwood Bluff, and there is a bounty being offered to the man or woman who can slay him.
+[ZH] 一名蛛人督主出现在珍木崖，有一份赏金提供给能杀掉他的人。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>10001</ID>
+      <DefaultText>[EN] Sserkal is a powerful vithrack exarch, and he and his kin have been sighted in Pearlwood Bluff. Their presence is making the locals nervous, and they're offering a bounty if I can put an end to him. I'll have to bring back his head if I'm to claim my reward.
+[ZH] 丝丝喀尔是一个强大的蛛人督主，他和他的亲族出现在珍木崖。他们的存在让当地人感到紧张，他们提供赏金希望我能结果掉他。我要带回他的头来换取我的奖赏。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>10002</ID>
+      <DefaultText>[EN] Bring Sserkal's head to Warden Fyrgen at the lodge in Caed Nua and claim the bounty.
+[ZH] 把丝丝喀尔的头交给努亚堡小屋的看守人费迩艮并换取赏金。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>30000</ID>
+      <DefaultText>[EN] I claimed the bounty on the vithrack exarch lord Sserkal.
+[ZH] 我领取了蛛人督主丝丝喀尔的赏金。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+  </Entries>
+</StringTableFile>

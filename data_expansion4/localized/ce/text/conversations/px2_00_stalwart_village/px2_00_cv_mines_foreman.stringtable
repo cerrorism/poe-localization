@@ -1,0 +1,595 @@
+<?xml version="1.0" encoding="utf-8"?>
+<StringTableFile xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <Name>conversations\px2_00_stalwart_village\px2_00_cv_mines_foreman</Name>
+  <EntryCount>84</EntryCount>
+  <Entries>
+    <Entry>
+      <ID>1</ID>
+      <DefaultText>[EN] A stern-faced woman approaches you. Her already impressive frown is only emphasized by her slight underbite. She folds her arms.
+[ZH] 一名面容严峻的女子朝你走来。她本就锐利的眉眼在微微突出的下巴衬托下更显不苟言笑。她双臂交叉在胸前。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>2</ID>
+      <DefaultText>[EN] "No! Please, you've got the wrong man! I don't remember any of this!"
+[ZH] “不！拜托，你认错人了！我根本不记得这些事情！”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>3</ID>
+      <DefaultText>[EN] "Quiet! We'll get the truth out of you soon enough. Take him away!"
+[ZH] “安静！很快我们就会从你嘴里得到真相的。把他带走！”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>4</ID>
+      <DefaultText>[EN] "Now is not a good time to go poking around the mines."
+[ZH] “现在不是去矿井转悠的好时候。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>5</ID>
+      <DefaultText>[EN] "What do you know about the victim, Sameth?" 
+[ZH] “你有多了解受害者，萨梅斯？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>6</ID>
+      <DefaultText>[EN] "I appreciate the help. We certainly need it."
+[ZH] “我很感谢你的帮助。我们确实需要帮助。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>7</ID>
+      <DefaultText>[EN] "I'll look into it."
+[ZH] “我会调查的。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>8</ID>
+      <DefaultText>[EN] [Leave] "I don't have time for this."
+[ZH] “我没时间处理这个。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>9</ID>
+      <DefaultText>[EN] "Tell me about Gamel."
+[ZH] “跟我说说有关盖梅尔的事情。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>10</ID>
+      <DefaultText>[EN] "Looks like you just caught the person responsible."
+[ZH] “看上去你刚刚抓到了应该对此负责的人。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>12</ID>
+      <DefaultText>[EN] "Of course, you have experience with that sort of thing, I hear. Guess we have you to thank for opening the Battery."
+[ZH] “当然，我听说你对这种事很有一套。要塞能重启，还得多亏你。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>13</ID>
+      <DefaultText>[EN] "Don't know him so well. Certainly never pegged him for a killer. I'd say you're better off questioning him yourself. See if he'll tell you where he stashed the corpses."
+[ZH] “不是很了解他。从没识破他是个杀手。我得说，你最好亲自去问问他。看看他是否会告诉你他把尸体藏在哪里。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>14</ID>
+      <DefaultText>[EN] "Looks like it. We found Gamel by the body of another miner, Sameth. But that's not quite the end of it."
+[ZH] “看看这个。我们在另一个矿工盖梅尔的尸体旁边发现了萨梅斯。但事情还没结束。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>16</ID>
+      <DefaultText>[EN] "What's going on here?"
+[ZH] “这里发生了什么事？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>17</ID>
+      <DefaultText>[EN] "I need someone to look into it for me. I've got my hands full just trying to keep this place from falling apart. You find out what's happened to my miners, and I'll set aside a cut of our next payment for you."
+[ZH] “我需要有人帮我进行调查。我已经为了防止这个地方变得四分五裂已经忙得焦头烂额了。如果你查出我的矿工发生了什么，我会拨一些我们的款项给你。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>18</ID>
+      <DefaultText>[EN] "Still hanging around here? What can I do for you?"
+[ZH] “还在这里晃悠？我能为你做些什么？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>19</ID>
+      <DefaultText>[EN] "Always good to see you, [Player Name]. What can I do for you?"
+[ZH] “随时欢迎，[Player Name]。我能为你做些什么？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>20</ID>
+      <DefaultText>[EN] "Be careful where you wander. These mines are still crawling with all sorts of pests. We haven't been able to clear them out yet."
+[ZH] “小心别乱走。这矿场里还爬满了各种害兽。我们还没能完全清除干净。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>21</ID>
+      <DefaultText>[EN] "Nesta mentioned someone would be coming along."
+[ZH] “奈斯塔说过有人回来。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>22</ID>
+      <DefaultText>[EN] "I'm Ismey, the foreman. We've been keeping busy around here, since the Battery's fires were lit. A little busier than I'd like, sometimes."
+[ZH] “我是艾斯梅，这里的工头。自从要塞的火被点燃开始，我们这边就没闲过，有时候还忙得太过了。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>23</ID>
+      <DefaultText>[EN] "If you've got a point, get to it."
+[ZH] “如果你有啥要说的，就直说吧。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>24</ID>
+      <DefaultText>[EN] "Nice to see I've made a name for myself."
+[ZH] “很高兴能看到我自己声名远扬。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>25</ID>
+      <DefaultText>[EN] "We've lost quite a few miners recently. Most just vanished. Sameth's the first corpse to stick around. We may have caught Gamel, but we haven't been able to find the bodies."
+[ZH] “最近我们已经少了好几名矿工。大多是就这么消失不见了。萨梅斯是第一具留下的尸体。我们总算抓到了盖梅尔，但其他人的遗体到现在还没找到。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>27</ID>
+      <DefaultText>[EN] "Things are hard enough around here with the local wildlife. Last thing we needed to deal with was a murder, of all things."
+[ZH] “这里的情况本就因为当地害兽够棘手了，结果偏偏还要来处理一桩谋杀案，真是雪上加霜。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>28</ID>
+      <DefaultText>[EN] "Tell me about this murder."
+[ZH] “跟我说说凶手的事情。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>31</ID>
+      <DefaultText>[EN] "Not one for small talk, I see."
+[ZH] “说来话长了。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>32</ID>
+      <DefaultText>[EN] "You know, if anyone can help us put all this to rest, it's you. I'd like to be able to give these miners' families some answers. Even if it's bad news."
+[ZH] “你知道的，如果要说谁能摆平这些的话，那就是你了。我想要给这些矿工的家属一些交代。即使是坏消息。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>33</ID>
+      <DefaultText>[EN] "Poor Sameth. His body's up the tunnel to the east. Folks say you've got a knack for making sense of corpses. Like the Dunryd Row sorts, right?"
+[ZH] “可怜的萨梅斯。他的尸体就在通往东边的地道上。大家都说你很了解尸体。就像遁亚路那种，对吧？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>34</ID>
+      <DefaultText>[EN] "Sure thing. What do you want to know?"
+[ZH] “当然。你想知道什么？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>35</ID>
+      <DefaultText>[EN] "I have a few questions for you."
+[ZH] “我有几个问题想问你。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>36</ID>
+      <DefaultText>[EN] [Leave.]
+[ZH] [离开]</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>37</ID>
+      <DefaultText>[EN] "How are the mines holding up?"
+[ZH] “这些矿井维持得如何？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>38</ID>
+      <DefaultText>[EN] "About those missing miners..."
+[ZH] “至于那些失踪的矿工……”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>39</ID>
+      <DefaultText>[EN] "I think a vithrack was controlling Gamel."
+[ZH] “我认为蛛人在控制盖梅尔。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>40</ID>
+      <DefaultText>[EN] "Did you find out anything?"
+[ZH] “你发现什么了吗？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>41</ID>
+      <DefaultText>[EN] "We've lost quite a few miners recently. Most just vanished. Sameth's the first corpse to stick around. We may have caught Gamel, but we haven't been able to find the bodies."
+[ZH] “最近我们失去了不少矿工。大多数直接失踪了。萨梅斯的尸体是一开始出现的。我们可能抓到过盖梅尔，但是我们一直没能找到他的尸体。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>42</ID>
+      <DefaultText>[EN] "A lot better now that you've helped us along. We've reinforced some of the supports, in case the tremors get worse, but otherwise these mines are fully operational."
+[ZH] “有了你的帮助，好多了。我们增加了点支援，以防震动变大，但是另一方面，这些矿井都在全力运作。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>43</ID>
+      <DefaultText>[EN] "The beasts aren't going away anytime soon. Now that Gamel's gone and killed somebody, folks are probably starting to think we should just abandon these tunnels again."
+[ZH] “野兽短时间内是不会离开的。既然盖梅尔跑了并杀了某个人，大家或许会开始想，我们应该再次遗弃这些地道算了。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>44</ID>
+      <DefaultText>[EN] "A what? Are you serious?" Ismey gives you a bewildered stare. "Now we have to clear out a vithrack nest?"
+[ZH] “什么？你是认真的吗？”艾斯梅迷惑地盯着你。“现在，我们必须要清除掉蛛人的巢穴吗？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>45</ID>
+      <DefaultText>[EN] "I'm not sure it's that simple."
+[ZH] “我可不敢保证有那么简单。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>46</ID>
+      <DefaultText>[EN] "That seems likely."
+[ZH] “可能吧。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>47</ID>
+      <DefaultText>[EN] "Don't worry, I'll handle them."
+[ZH] “别担心，我会处理掉那些巢穴的。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>48</ID>
+      <DefaultText>[EN] "Turns out the Vithrack weren't entirely to blame. Some kind of fungus infected them, driving them to attack the miners. I took care of it."
+[ZH] “原来不完全是蛛人的错。某种霉菌感染了它们，驱使它们攻击矿工。我已经把这件事解决了。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>49</ID>
+      <DefaultText>[EN] "Seems like the miners are back to their senses. Almost like someone smacked them all in the back of the head. What'd you do out there?"
+[ZH] “似乎那些矿工恢复了知觉。就像有人在他们脑袋后拍了一下。你在外面做什么？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>50</ID>
+      <DefaultText>[EN] "Well, I'm sure you know what you're doing. Sort this out for me and I'll owe you one."
+[ZH] “唔，我敢肯定你知道自己在做什么。帮我解决这事，我就欠你个人情。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>51</ID>
+      <DefaultText>[EN] "I know it's not what you signed on for, but those Vithrack have to go. These mines are too important to Stalwart now."
+[ZH] “我知道你受雇不是做这些的，但是那些蛛人别虚必须离开。这些矿井对坚忍村来说非常重要。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>52</ID>
+      <DefaultText>[EN] "Glad to hear it. Let me know if you find out anything more."
+[ZH] “很高兴能听到这些。如果有什么发现的话，记得通知我。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>53</ID>
+      <DefaultText>[EN] "Why are these mines so important?"
+[ZH] “为什么这些矿井这么重要？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>54</ID>
+      <DefaultText>[EN] "The demand for ore's gone up since you opened up the Battery. Everyone wants their own shiny piece of Durgan Steel."
+[ZH] “自从你打开要塞之后，对于矿石的需求就一直在上升。每个人都想要一块属于自己的闪亮锻钢碎片。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>55</ID>
+      <DefaultText>[EN] "I found a Vithrack colony underneath the mines. A malicious fungus infected their people. The spore was behind all these attacks and disappearances."
+[ZH] “我发现蛛人的殖民地就在矿井之下。一种恶毒的霉菌感染了蛛人。这一切的幕后主使就是孢子，而它们都消失了。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>56</ID>
+      <DefaultText>[EN] "Your missing miners are all dead."
+[ZH] “你那些失踪的矿工都死了。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>57</ID>
+      <DefaultText>[EN] "And that's that? Well, I'm not going to try and pry it out of you." Ismey eyes you suspiciously.
+[ZH] “就这样？唔，我不会去刺探你的秘密。”艾斯梅怀疑地看着你。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>58</ID>
+      <DefaultText>[EN] "Which leaves me with the decision of what to do with Gamel."
+[ZH] “这也让我决定该怎么处理盖梅尔。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>59</ID>
+      <DefaultText>[EN] "Take this. A token of gratitude for all the hard work. It's the least I can offer."
+[ZH] “把这个拿去。对于你努力工作的一点心意。我至少还是要给些什么吧。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>60</ID>
+      <DefaultText>[EN] "Now, is there anything more I can do for you?"
+[ZH] “那么，有什么是我能够为你做的吗？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>61</ID>
+      <DefaultText>[EN] "Taena did most of the work of whipping this place into shape before I got here. But she's getting on in years."
+[ZH] “在我来之前，泰娜负责了绝大部分这里的管理工作。但是她年纪已经很大了。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>62</ID>
+      <DefaultText>[EN] "Well! Can't say I would have guessed that one. I'm just glad you've put an end to this mess."
+[ZH] “好吧！不能说我已经猜到这点了。我只是很高兴你给这场混乱画上了句号。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>63</ID>
+      <DefaultText>[EN] "I see. Sorry to hear it. Let me know if I can convince you otherwise."
+[ZH] “我明白了。很抱歉听到这种事。如果我能在其他方面说服你，请告诉我。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>64</ID>
+      <DefaultText>[EN] "You probably saw Gamel getting carted off. Found him by the body of another miner, Sameth."
+[ZH] “你大概看到盖梅尔被带走了。他是在另一名叫萨梅斯的矿工的尸体旁被人发现的。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>65</ID>
+      <DefaultText>[EN] "Murder tends to be inconvenient."
+[ZH] “凶手想要引起麻烦。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>66</ID>
+      <DefaultText>[EN] "Folks in Stalwart have their share of feuds and arguments, but this is something else." 
+[ZH] “坚忍村的人民都加入到憎恨与争论中，但是这是另外一码事。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>67</ID>
+      <DefaultText>[EN] "Tell me about Gamel."
+[ZH] “跟我说说有关盖梅尔的事情。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>68</ID>
+      <DefaultText>[EN] "What do you know about the victim, Sameth?" 
+[ZH] “你有多了解受害者，萨梅斯？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>69</ID>
+      <DefaultText>[EN] "You're having trouble with xaurips?"
+[ZH] “你和蜥人有过节？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>70</ID>
+      <DefaultText>[EN] "What's this about spiders?"
+[ZH] “蜘蛛怎么了？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>71</ID>
+      <DefaultText>[EN] "Don't know him so well. Certainly never pegged him for a killer. I'd say you're better off questioning him yourself. See if he'll tell you where he stashed the corpses."
+[ZH] “不是很了解他。从没识破他是个杀手。我得说，你最好亲自去问问他。看看他是否会告诉你他把尸体藏在哪里。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>72</ID>
+      <DefaultText>[EN] "Poor Sameth. His body's up the tunnel to the east. Folks say you've got a knack for making sense of corpses. Like the Dunryd Row sorts, right?"
+[ZH] “可怜的萨梅斯。他的尸体就在通往东边的地道上。大家都说你很了解尸体。就像遁亚路那种，对吧？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>73</ID>
+      <DefaultText>[EN] "They seem to have tunneled up into one of the mining shafts. Then they managed to get their hands on a troll. They've been running riot ever since, terrorizing the miners."
+[ZH] “它们似乎已经挖到其中一个矿井中了。然后它们成功掌控了巨怪。从那以后，它们就一直在制造混乱，恐吓矿工。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>74</ID>
+      <DefaultText>[EN] "We've posted guards at the eastern caves, but the spiders just keep on pouring out of there. Not sure we'll ever get the last of them."
+[ZH] “我们派了守卫去东边的山洞，但是蜘蛛还是一直从那里涌出。我不确定我们是否能够根除它们。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>75</ID>
+      <DefaultText>[EN] "Sameth's hands had yellow stains on them."
+[ZH] “萨梅斯的手上有黄色的斑点。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>76</ID>
+      <DefaultText>[EN] "Ah- Sameth worked in the sulfur mines. He would have picked up some traces when he was carrying the stuff."
+[ZH] “啊——因为萨梅斯在硫磺矿井中工作。他可能在搬东西的时候沾了一点在手上。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>77</ID>
+      <DefaultText>[EN] "Gamel wasn't in control of his actions. You shouldn't blame him."
+[ZH] “盖梅尔无法控制自己的行动。你不该怪他。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>78</ID>
+      <DefaultText>[EN] "Whatever the circumstances, he's still responsible for Sameth's death. Someone has to pay."
+[ZH] “不管情况是怎么样的，他还是得为萨梅斯的死负责。必须有人付出代价。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>79</ID>
+      <DefaultText>[EN] [Lie.] "The murder was entirely Gamel's doing. He deserves what's coming to him."
+[ZH] [说谎]“谋杀是盖梅尔一手完成的。这一切都是他自找的。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>81</ID>
+      <DefaultText>[EN] "I want to ask you about something else."
+[ZH] “我想问你一些别的事情。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>82</ID>
+      <DefaultText>[EN] "Guess you're right. We'll keep an eye on him for a little while, then see about setting him loose."
+[ZH] “我猜你是对的。我们会关注他一段时间，然后再考虑释放他的事情。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>84</ID>
+      <DefaultText>[EN] "Not my problem."
+[ZH] “不关我的事。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>85</ID>
+      <DefaultText>[EN] "We've got constructs to mine out the sulfur for us, since it's gas can be hazardous. We only use our workers to collect and bring it out for shipments."
+[ZH] “我们派构装体们去开采那些硫磺，因为气体是有害的。而我们的工人们只收集并运出去发货。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>86</ID>
+      <DefaultText>[EN] "In the end, she felt it was better to hand things off. She still drops by occasionally to make sure the workers are in order."
+[ZH] “最终，她觉得还是把事情交接掉比较好。她偶尔会来走一走，以确保工人们不出乱子。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>87</ID>
+      <DefaultText>[EN] "Makes sense. Sameth's family deserves some peace, at least. I'll think it over."
+[ZH] “有道理。至少，萨梅斯的家人应该得到一些安宁。我会思考一下的。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>88</ID>
+      <DefaultText>[EN] "I see. You always hope there's some bigger reason for people acting so vile. Guess it's not so simple. I'll see to it he answers for what he's done."
+[ZH] “我明白了。你总是希望在人们卑劣行径的背后有更大的原因。我猜没有那么简单。我会确保他交代自己的所做所为。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>89</ID>
+      <DefaultText>[EN] "Fair enough. You've done more than enough for us already."
+[ZH] “说的也是。你为我们做的已经够多了。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>90</ID>
+      <DefaultText>[EN] "Thing is, the Battery was hit pretty hard by the tremors. With the Battery mines collapsed, we're the only game in town."
+[ZH] “是这样的，震动给要塞造成了严重损坏。由于要塞矿井崩塌了，我们是镇子里唯一的选择。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>91</ID>
+      <DefaultText>[EN] "Well, if you're half as good as they say, we could definitely use your help."
+[ZH] “唔，如果你由他们说的一半那么厉害，我们肯定就会让你帮忙了。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+  </Entries>
+</StringTableFile>

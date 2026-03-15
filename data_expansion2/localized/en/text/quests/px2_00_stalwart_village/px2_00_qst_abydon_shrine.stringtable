@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="utf-8"?>
+<StringTableFile xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <Name>quests\px2_00_stalwart_village\px2_00_qst_abydon_shrine</Name>
+  <NextEntryID>1</NextEntryID>
+  <EntryCount>12</EntryCount>
+  <Entries>
+    <Entry>
+      <ID>0</ID>
+      <DefaultText>Iron and Flame</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>1</ID>
+      <DefaultText>Bless the hammer at the shrine of Abydon in Crucible Keep in First Fires.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>2</ID>
+      <DefaultText>Bless the hammer at the shrine of Magran at Magran's Fork.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>3</ID>
+      <DefaultText>Return to Masca at the Temple of Abydon in Stalwart Village.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>10000</ID>
+      <DefaultText>Masca, an acolyte at the Temple of Abydon in Stalwart Village, wants me to complete a ritual that will bless her forge hammer and boost her abilities as a smith. Her current skill level is quite poor, and she's afraid she'll be kicked out of the temple if she doesn't show improvement soon. She asked for my help with the ritual since she's unable to leave Stalwart.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>10001</ID>
+      <DefaultText>Travel to Crucible Keep in First Fires and bless the hammer at the shrine of Abydon in the keep.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>10002</ID>
+      <DefaultText>Travel to Magran's Fork and locate the shrine of Magran at the crossroads. Complete the second part of the ritual by blessing Masca's forge hammer at the shrine.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>10003</ID>
+      <DefaultText>I've completed the ritual for Masca and her forge hammer is now enchanted. I need to return it to her at the temple of Abydon in Stalwart.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>20000</ID>
+      <DefaultText>The shrine of Abydon can be found at the rear of the keep.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>30000</ID>
+      <DefaultText>Masca has learned her lesson, and Engrim is allowing her to stay at the Temple of Abydon. She'll advance her smithing skills by honest means from now on.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>30001</ID>
+      <DefaultText>For attempting to fake an improvement in her smithing skills through magical means, Engrim has banished Masca from the Temple of Abydon.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>30002</ID>
+      <DefaultText>I convinced Masca not to use the enchanted forge hammer to enhance her smithing abilities. She'll work to advance her smithing skills by honest means from now on.</DefaultText>
+      <FemaleText />
+    </Entry>
+  </Entries>
+</StringTableFile>

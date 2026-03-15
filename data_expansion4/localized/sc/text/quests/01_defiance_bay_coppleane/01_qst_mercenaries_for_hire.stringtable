@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="utf-8"?>
+<StringTableFile xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+	<Name>quests\01_defiance_bay_coppleane\01_qst_mercenaries_for_hire</Name>
+	<NextEntryID>1</NextEntryID>
+	<EntryCount>15</EntryCount>
+	<Entries>
+		<Entry>
+			<ID>0</ID>
+			<DefaultText>湖下的铜器</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>1</ID>
+			<DefaultText>到滞林平原与巨人杀手见面</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>2</ID>
+			<DefaultText>通过暴风壁峡谷进入遗迹</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>3</ID>
+			<DefaultText>找到瑞·阿·内门的武器</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>4</ID>
+			<DefaultText>到铜板巷的探险大厅把武器给威南</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>10000</ID>
+			<DefaultText>威南忧心于坩埚骑士的新计划，正积极寻找强大的武器来阻止他们。他委托我前往瑞·阿·内门的遗迹，寻找失落已久的英格维仙的强大武器。
+
+一支名为“拜恩的巨人杀手”的冒险队伍曾受命前往执行任务，但却无功而返。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>10001</ID>
+			<DefaultText>据威南所说，巨人杀手找不到进入遗迹的路。希望我能在滞林平原的营地里与他们会合，看看他们是否发现了这座位于东部的暴风壁峡谷的遗迹的任何有用信息。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>10002</ID>
+			<DefaultText>巨人杀手找到了一样他们认为是暴风壁峡谷遗迹的魂珀“钥匙”，就在滞林平原的东边，但是他们不知道怎么使用。既然我拿到了，我可以试试运气。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>10003</ID>
+			<DefaultText>如果威南是对的，瑞·阿·内门的遗迹藏着一批威力强大的武器。我确信到时候一眼就能认出来。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>10004</ID>
+			<DefaultText>我在瑞·阿·内门找到了威南在寻找的古代武器。
+
+但这些武器锈迹斑斑，无法修复，似乎还残留着某种灵魂能量的痕迹。我得回探险大厅好好向威南解释。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>20000</ID>
+			<DefaultText>巨人杀手说坩埚骑士在暴风壁峡谷巡逻得更加频繁了。我得小心行事。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>20001</ID>
+			<DefaultText>我找到了一柄状况完好的矛。虽然单凭一件武器也许无法引起威南的兴趣，但我或许能注入自己的灵魂精粹到其内，收为己用。似乎也有人曾在这座遗迹里做过类似的事。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>30000</ID>
+			<DefaultText>我已经得到了威南需要的英格维仙武器，但过程中也不得不杀死一支坩埚骑士巡逻队。至少我赢得了十二人众的信任。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>30001</ID>
+			<DefaultText>我已经得到了威南需要的英格维仙武器，但过程中也不得不杀死一支坩埚骑士巡逻队和巨人杀手。至少我赢得了十二人众的信任。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>30002</ID>
+			<DefaultText>威南死了。我不知道还有谁会对英格维仙的武器感兴趣。</DefaultText>
+			<FemaleText/>
+		</Entry>
+	</Entries>
+</StringTableFile>

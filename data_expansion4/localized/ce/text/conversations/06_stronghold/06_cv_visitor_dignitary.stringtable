@@ -1,0 +1,237 @@
+<?xml version="1.0" encoding="utf-8"?>
+<StringTableFile xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <Name>conversations\06_stronghold\06_cv_visitor_dignitary</Name>
+  <EntryCount>32</EntryCount>
+  <Entries>
+    <Entry>
+      <ID>1</ID>
+      <DefaultText>[EN] "Greetings, Lord [Player Name]. My name is Berolt. If you have the time, I have an urgent matter I'd like to discuss."
+[ZH] “你好，[Player Name]大人。我的名字叫贝洛特。如果不打扰的话，我有一份要紧事想要报告。”</DefaultText>
+      <FemaleText>[EN] "Greetings, Lady [Player Name]. My name is Berolt. If you have the time, I have an urgent matter I'd like to discuss."
+[ZH] “你好，[Player Name]夫人。我的名字叫贝洛特。如果不打扰的话，我有一份要紧事想要报告。”</FemaleText>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>2</ID>
+      <DefaultText>[EN] "It is much appreciated, all the same." Berolt eyes you expectantly.
+[ZH] “非常感谢你。”贝洛特满怀希望地看着你。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>3</ID>
+      <DefaultText>[EN] "Not that I have any doubt of your considerable resources, but... how, my Lord?"
+[ZH] “我不是怀疑你的能力，只是……你打算怎么去执行，大人？”</DefaultText>
+      <FemaleText>[EN] "Not that I have any doubt of your considerable resources, but... how, my Lady?"
+[ZH] “我不是怀疑你的能力，只是……你打算怎么去执行，夫人？”</FemaleText>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>4</ID>
+      <DefaultText>[EN] "Oh? With whom will I be traveling?"
+[ZH] “哦？那我是跟谁一同出发？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>5</ID>
+      <DefaultText>[EN] "Very well. Let's hear it."
+[ZH] “那好吧。说来听听吧。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>6</ID>
+      <DefaultText>[EN] [Leave] "Farewell."
+[ZH] [离开]“再会吧。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>7</ID>
+      <DefaultText>[EN] You call for your allies, and prepare to hear the petition.
+[ZH] 你聚集起你的队友们，然后要求请愿人走上前来。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>8</ID>
+      <DefaultText>[EN] "I have been tasked with meeting with representatives from the Fisher Crane tribe, near Thein Bog. It is my hope to come to peaceful terms."
+[ZH] “我受命到瑟因沼泽附近会见渔鹤部氏族的代表团，希望能双方能够和平达成共识。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>9</ID>
+      <DefaultText>[EN] "You yourself, I hear, have had some dealings with the Glanfathans. I would welcome any assistance or advice you may offer."
+[ZH] “听说你本人就跟格兰芬瑟人打过交道。我希望能聆听你的任何建议或劝告。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>10</ID>
+      <DefaultText>[EN] Script Node 10
+[ZH] </DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>11</ID>
+      <DefaultText>[EN] Trigger Conv Node 11
+[ZH] </DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>12</ID>
+      <DefaultText>[EN] "I can't spare any resources, but I do have some traveling advice."
+[ZH] “我无法提供任何实际帮助，但是我的确有一些劝告可以解囊。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>13</ID>
+      <DefaultText>[EN] "I'll see to it you have safe passage through Eir Glanfath."
+[ZH] “我会确保你安全通过艾尔·格兰芬瑟。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>14</ID>
+      <DefaultText>[EN] "I'll have someone escort you."
+[ZH] “我会派人护送你。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>15</ID>
+      <DefaultText>[EN] [Give 2000 cp.] "Coin, to purchase guides and bribes where necessary."
+[ZH] [给予2000铜币]“这些钱，是给你用来在必要时购买向导和过路费的。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>16</ID>
+      <DefaultText>[EN] "My name carries weight in Twin Elms. I'll see you're given a writ of passage."
+[ZH] “我在双榆城还是有些影响力的。我会给你写一份通行证。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>17</ID>
+      <DefaultText>[EN] "I'll insist that you're given a writ of passage. I doubt they'll argue."
+[ZH] “我坚持要给你一份通行证。我不觉得他们会反对。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>18</ID>
+      <DefaultText>[EN] "Hiravias is Glanfathan. His knowledge of the region should be helpful."
+[ZH] “席拉维亚斯是个格兰芬瑟人。他对那一带非常熟悉。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>19</ID>
+      <DefaultText>[EN] "Sagani. Her experience as a hunter and traveler should serve you both well."
+[ZH] “萨佳妮。她是位经验丰富的猎人和旅者，足以保证你的安全。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>21</ID>
+      <DefaultText>[EN] "Stick to the trade routes. Better to arrive quickly and openly."
+[ZH] “最好按照通商之路行走。能节省不少时间和麻烦。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>22</ID>
+      <DefaultText>[EN] "Best to stay out of Eir Glanfath as much as possible. I would suggest cutting through the Vailian Republics."
+[ZH] “最好不要靠近艾尔·格兰芬瑟。我建议取道瓦利亚共和国。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>24</ID>
+      <DefaultText>[EN] "Well, if you feel that's sufficient, then I will trust you in your judgmenet. Thank you. I will do as you suggest."
+[ZH] “既然你觉得这就足够了，那么我也相信你的判断。谢谢你，我会按照你的建议行事。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>26</ID>
+      <DefaultText>[EN] "It will be a very long detour... but I can see the wisdom in it. Better to arrive in one piece, after all. Thank you. I will do as you suggest."
+[ZH] “那将会绕道很长的距离……不过小心驶得万年船。迟到总好过不到。谢谢你。我会按照你的建议出发。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>27</ID>
+      <DefaultText>[EN] "That is very generous, my Lord! Thank you. I will put this to good use."
+[ZH] “你真是太慷慨了，大人！谢谢你。我会善加利用的。”</DefaultText>
+      <FemaleText>[EN] "That is very generous, my Lady! Thank you. I will put this to good use."
+[ZH] “你真是太慷慨了，大人！谢谢你。我会善加利用的。”</FemaleText>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>29</ID>
+      <DefaultText>[EN] "Thank you, My Lord! We'll set out right away."
+[ZH] “谢谢，大人！我们马上就出发。”</DefaultText>
+      <FemaleText>[EN] "Thank you, My Lady! We'll set out right away."
+[ZH] “谢谢，大人！我们马上就出发。”</FemaleText>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>31</ID>
+      <DefaultText>[EN] "My warden. He and a group of guides will help you avoid the major Glanfathan settlements."
+[ZH] “我的看守。他和他的向导团队会帮助你避开大型的格兰芬瑟人聚集地。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>32</ID>
+      <DefaultText>[EN] "I cannot help you with this at the moment."
+[ZH] “我当前无法帮助你。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>33</ID>
+      <DefaultText>[EN] Script Node 33
+[ZH] </DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>34</ID>
+      <DefaultText>[EN] "On second thought, perhaps not."
+[ZH] “仔细一想，还是算了。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>35</ID>
+      <DefaultText>[EN] "I see... Is there any assistance you can give, my Lord? My mission is of utmost importance."
+[ZH] “原来如此……那么大人你有什么帮助可以提供给我吗？我的任务是非常重要的。”</DefaultText>
+      <FemaleText>[EN] "I see... Is there any assistance you can give, my Lady? My mission is of utmost importance."
+[ZH] “原来如此……那么大人你有什么帮助可以提供给我吗？我的任务是非常重要的。”</FemaleText>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>36</ID>
+      <DefaultText>[EN] "Unfortunately, I haven't had much practice with the Glanfathan language, and the Fisher Crane are, by nature, very reclusive. I fear that the circumstances are ripe for a misunderstanding."
+[ZH] “可惜我不太精通格兰芬瑟语言，而且渔鹤部是个与世隔绝的团地。恐怕会引起误会。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>37</ID>
+      <DefaultText>[EN] "Greetings, Lord [Player Name]! Might we speak?"
+[ZH] “你好，[Player Name]大人！方便说句话吗？”</DefaultText>
+      <FemaleText>[EN] "Greetings, Lady [Player Name]! Might we speak?"
+[ZH] “你好，[Player Name]大人！方便说句话吗？”</FemaleText>
+      <GenderNeutralText/>
+    </Entry>
+  </Entries>
+</StringTableFile>

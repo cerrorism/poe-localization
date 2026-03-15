@@ -1,0 +1,203 @@
+<?xml version="1.0" encoding="utf-8"?>
+<StringTableFile xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <Name>quests\px2_00_stalwart_village\px2_00_qst_vithrack</Name>
+  <EntryCount>28</EntryCount>
+  <Entries>
+    <Entry>
+      <ID>0</ID>
+      <DefaultText>[EN] Whispers in the Dark
+[ZH] 黑暗中的低语者</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>1</ID>
+      <DefaultText>[EN] Search for the missing miners.
+[ZH] 寻找失踪的矿工</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>2</ID>
+      <DefaultText>[EN] Explore the East Mines
+[ZH] 探索东部采矿场</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>3</ID>
+      <DefaultText>[EN] Explore the vithrack encampment.
+[ZH] 探索蛛人营地</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>4</ID>
+      <DefaultText>[EN] Deal with the Radiant Spore
+[ZH] 解决掉发光菌怪</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>5</ID>
+      <DefaultText>[EN] Return to Foreman Ismey.
+[ZH] 回去见工头艾斯梅</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>10000</ID>
+      <DefaultText>[EN] Gamel, a worker in the Stalwart Mines, has been apprehended for murder. Foreman Ismey believes that Gamel may also be responsible for a recent string of disappearances.
+[ZH] 盖梅尔，一个坚忍村采矿场的工人，因为谋杀罪被抓了。工头艾斯梅认为盖梅尔也是一系列失踪案的凶手。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>10001</ID>
+      <DefaultText>[EN] Foreman Ismey asked me to look into the disappearance of several miners. She suggested I start by questioning Gamel, who is being held in the Foreman's quarters just left of the entrance to the mines.
+[ZH] 工头艾斯梅请求我调查失踪矿工事件。她建议我先审问盖梅尔，他被关在工头宿舍，就在采矿场入口左边。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>10002</ID>
+      <DefaultText>[EN] All of the information I've gained points towards the eastern mines. My search should continue there, just past the mining shaft.
+[ZH] 所有我获得的消息都指向东部采矿场。我应该继续搜查那里，穿过矿井。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>10003</ID>
+      <DefaultText>[EN] One of the spider tunnels bored into the walls of the mines has led me to a large Vithrack encampment. Perhaps this has something to do with the miners' disappearance.
+[ZH] 采矿场中一条矿道带我来到一个巨大的蛛人营地。可能这和矿工的失踪有关。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>10004</ID>
+      <DefaultText>[EN] A large, fungal organism called a Radiant Spore has burrowed into the vithrack common house. It is gradually taking over the minds of the settlement's vithrack, and influencing the miners through them in turn. I will have to deal with this creature if I want to free the Vithrack or the miners from its control.
+[ZH] 一个叫做发光菌怪的巨大真菌依附在蛛人平房附近。它在逐渐掌控蛛人的思想，然后通过他们再影响矿工。如果我想把蛛人或者矿工从它的控制下解放，我必须先解决它。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>10005</ID>
+      <DefaultText>[EN] I have dealt with the Radiant Spore, and the vithrack should no longer be a threat to the mines. Ismey will want to hear of my success.
+[ZH] 我解决了发光菌怪，蛛人应该对矿工造不成威胁了。艾斯梅肯定想听到我成功的消息。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>20000</ID>
+      <DefaultText>[EN] I came upon a sealed door with no visible means of entry. A glyph above the door hums a strange tone.
+[ZH] 我偶然发现一个封锁的门，看不到通过的方法。门上的一个符文响着奇怪的声音。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>20001</ID>
+      <DefaultText>[EN] I encountered a Vithrack named Terenat. He was being held captive for hiding the key to the common house from his fellow vithrack, seeking to prevent their infection from spreading further. He told me the key was hidden in the nests just south of here.
+[ZH] 我遇到一个叫做泰尔奈特的蛛人。他把活动室的钥匙藏了起来，不让同胞发现，以防止感染传播得更远，因此他被关了起来。他告诉我钥匙藏在这里南方的巢穴里。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>20002</ID>
+      <DefaultText>[EN] I found a crystal in the Vithrack nests. I may be able to use it to open the sealed door.
+[ZH] 我在蛛人巢穴里找到一个水晶。我或许能用它来打开封锁的门。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>20003</ID>
+      <DefaultText>[EN] Apparently Gamel is not the only miner to be exhibiting strange behavior. Teryc suspects the sulfur mine itself may be having some adverse effect on the workers. He suggests that I look for the missing miners to the east, where the bulk of the sulfur mining takes place.
+[ZH] 很明显盖梅尔不是唯一一个行为奇怪的矿工。特瑞克怀疑硫磺采矿场对工人有着不好的影响。他建议我去东边寻找失踪的矿工，在那有着大量的硫磺矿。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>20004</ID>
+      <DefaultText>[EN] Gamel said that he remembers being found by Teryc, a fellow worker, but has no recollection of the day's events prior to that. He mentioned that Teryc is currently dealing with a cave-in at the tunnel to the north.
+[ZH] 盖梅尔记得他是被工友特瑞克找到的，但是之前的事都不记得了。他说特瑞克正在处理矿道北边的塌方。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>20005</ID>
+      <DefaultText>[EN] 
+[ZH] </DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>20006</ID>
+      <DefaultText>[EN] Cillan, the overseer of the sulfur mining operation, ordered her constructs to attack me. I was forced to kill her.
+[ZH] 希里安，硫磺矿的监工，命令他的构装体攻击我。我不得不干掉她。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>20007</ID>
+      <DefaultText>[EN] I found Cillan, the overseer of the sulfur mining operation, in a strange daze. She ordered her constructs to attack me. Fortunately, I was able to spare her life.
+[ZH] 我找到了希里安，硫磺矿的监工，她处在一种奇怪的晕眩状态。她命令她的构装体攻击我。幸好，我成功地饶了她一命。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>20008</ID>
+      <DefaultText>[EN] Ismey mentioned that the body of one of the victims, Sameth, could be found in the tunnel to the east. 
+[ZH] 艾斯梅说一个叫萨梅斯的受害者的尸体能在矿道东边找到。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>20009</ID>
+      <DefaultText>[EN] Sameth's corpse bears the evidence of a savage attack. His throat was torn out, and scratches cover his face. His hands are, oddly enough, stained yellow.
+[ZH] 萨梅斯的尸体显示受到了猛烈攻击。他的喉咙被撕开，脸上都是抓痕。他的手很奇怪，有着黄色的污渍。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>20010</ID>
+      <DefaultText>[EN] I overheard one of the miners mumbling about a crystal of some kind. He seemed to be in some kind of stupor.
+[ZH] 我偷听到一个矿工喃喃的说着一种水晶。他似乎精神恍惚。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>20011</ID>
+      <DefaultText>[EN] I encountered a vithrack who appeared to be very determined to find a certain crystal.
+[ZH] 我遇到一只蛛人，他非常坚定地想找到某种水晶。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>30000</ID>
+      <DefaultText>[EN] Someone critical to this quest has died.
+[ZH] 这个任务的某个关键人物已经死了。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>30001</ID>
+      <DefaultText>[EN] While investigating the strange occurrences at the Stalwart Mines, I discovered that the culprit was a Radiant Spore - a fungal growth with the power to influence minds. It had taken control over a vithrack colony, and through them it was able to influence the miners in the tunnels above. I slew the Radiant Spore, putting an end to its control and securing the mines. 
+[ZH] 在调查坚忍村采矿场发生的奇怪事时，我发现元凶是发光菌怪——一个真菌，有着能影响心灵的能力。它掌控了蛛人群落，而且通过他们发光菌怪也能够影响矿井上面的矿工。我干掉了发光菌怪，让它不能再控制思想，让采矿场恢复了安全。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>30002</ID>
+      <DefaultText>[EN] While investigating the strange occurrences at the Stalwart Mines, I discovered that the culprit was a Radiant Spore - a fungal growth with the power to influence minds. It had taken control over a vithrack colony, and through them it was able to influence the miners in the tunnels above. I slew the Radiant Spore, putting an end to its control and securing the mines. 
+[ZH] 在调查坚忍村采矿场发生的奇怪事时，我发现元凶是发光菌怪——一个真菌，有着能影响心灵的能力。它掌控了蛛人群落，而且通过他们发光菌怪也能够影响矿井上面的矿工。我干掉了发光菌怪，让它不能再控制思想，让采矿场恢复了安全。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>30003</ID>
+      <DefaultText>[EN] While investigating the strange occurrences at the Stalwart Mines, I discovered that the culprit was a Radiant Spore - a fungal growth with the power to influence minds. It had taken control over a vithrack colony, and through them it was able to influence the miners in the tunnels above. I slew the Radiant Spore, putting an end to its control and securing the mines. Ismey was glad to hear that the situation has been resolved.
+[ZH] 在调查坚忍村采矿场发生的奇怪事时，我发现元凶是发光菌怪——一个真菌，有着能影响心灵的能力。它掌控了蛛人群落，而且通过他们发光菌怪也能够影响矿井上面的矿工。我干掉了发光菌怪，让它不能再控制思想，让采矿场恢复了安全。艾斯梅很高兴听到问题被解决了。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+  </Entries>
+</StringTableFile>

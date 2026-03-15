@@ -1,0 +1,1132 @@
+<?xml version="1.0" encoding="utf-8"?>
+<StringTableFile xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <Name>conversations\13_twin_elms_elms_reach\13_cv_simoc</Name>
+  <EntryCount>139</EntryCount>
+  <Entries>
+    <Entry>
+      <ID>1</ID>
+      <DefaultText>[EN] A grizzled old elf, his hair braided and dyed, stands at one end of the hall. His arms and chest are crosshatched with the pale seams of scars. 
+
+His crooked smile looks like another.
+
+"It's not many estramorwn who are permitted into our sacred city. Bethwl must be feeling especially soft today."
+[ZH] ​大厅的另一头站着一位头发花白的老精灵，他的发辫有染过的痕迹。他的胳膊和胸膛上横七竖八的都是缝过的伤疤的痕迹。
+
+他的狡黠的微笑似曾相识。
+
+“没有多少外族人被允许进入我们神圣的城市。贝瑟尔今天一定心情格外好。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>2</ID>
+      <DefaultText>[EN] Simoc crosses his arms over his scarred chest. "Something else?"
+[ZH] ​塞莫克把双臂环抱在满是疤痕的胸前。“有什么事？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>4</ID>
+      <DefaultText>[EN] He gives you a single nod. "[Player Name]. What do you seek today?"
+[ZH] ​他向你点了下头。“[Player Name]，你在寻找什么？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>6</ID>
+      <DefaultText>[EN] "You don't seem fond of us 'estramorwn.'"
+[ZH] ​“你似乎对我们‘外族人’没什么好感。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>7</ID>
+      <DefaultText>[EN] "What's Blood Sands?"
+[ZH] ​“‘血沙’是什么？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>8</ID>
+      <DefaultText>[EN] "Goodbye."
+[ZH] ​“再见。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>12</ID>
+      <DefaultText>[EN] [Give Simoc the essence potion.] "Here is the potion you asked for."
+[ZH] ​[把灵魂精粹药剂给塞莫克]“这就是你要找的药剂。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>13</ID>
+      <DefaultText>[EN] He reaches out with a hand gnarled by age and battle. He clutches the vial close to one faded blue eye.
+
+"To my tribe's salvation."
+
+He drains the vial in one long gulp. When he looks back at you, his eyes are bright with purpose. "And to your good fortune, traveler. May this be of use to you."
+[ZH] ​他伸出了一只因年龄和战斗的摧残而粗糙的手。他一把抓过药瓶，贴近他浑浊的蓝色眼睛。
+
+“为拯救我的部落。”
+
+他把药瓶的液体一口喝干。当他再看向你时，眼光因感激而发亮。“也祝你好运，旅行者。希望这个对你有用。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>14</ID>
+      <DefaultText>[EN] He reaches out with a hand gnarled by age and battle. He clutches the vial close to one faded blue eye.
+
+"To my tribe's salvation."
+
+He drains the vial in one long gulp. He swallows, and after sputtering for several seconds, he glares at you. His breaths sound ragged and wet. "You... you poisoned me." He begins to raise his hand to the warriors in the other room.
+[ZH] ​他伸出了一只因年龄和战斗的摧残而粗糙的手。他一把抓过药瓶，贴近他浑浊的蓝色眼睛。
+
+“为拯救我的部落。”
+
+他把药瓶的液体一口喝干。他咽下，接着唾沫四溢了几秒钟之后，他瞪着你。他的呼吸声嘶哑而潮湿。“你……你下了毒。”他向旁边房间里的武士们抬起手臂。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>16</ID>
+      <DefaultText>[EN] "Come to treat with the Three-Tusk Stelgaer?"
+[ZH] ​“你是来与三牙狮尾虎谈判的吗？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>17</ID>
+      <DefaultText>[EN] [Give Simoc the poison.] "Here is the potion you asked for."
+[ZH] ​[把毒药给塞莫克]“这就是你要找的药剂。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>19</ID>
+      <DefaultText>[EN] "Greetings, [Player Name]. I-" He doubles over with a sudden coughing fit. 
+
+As he straightens, his chest heaves with thick, bubbling breaths. "It seems the potion is still having... unintended side effects." The look of suspicion on his face vanishes as quickly as it appeared. "What do you need?"
+[ZH] ​“欢迎你，[Player Name]。我——”一阵突发的咳嗽使他弯下了身子。
+
+当他直起身子时，胸膛起伏，呼吸粗重，喉咙里发出水泡的声音。“看来这药剂有……意料不到的副作用。”一丝怀疑的表情出现在他的脸上，接着转瞬即逝。“你需要什么？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>21</ID>
+      <DefaultText>[EN] "I have questions about the task you asked of me."
+[ZH] ​“关于你要我做的那个任务，我有一些疑问。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>22</ID>
+      <DefaultText>[EN] "Come to hear your future at Teir Evron?" His smile widens, exposing a row of yellowed, crooked teeth. "Or to make your own at Blood Sands?"
+[ZH] ​“你来是听听你在泰尔埃弗隆里的未来吗？”他的嘴笑得更开了，露出满嘴又黄又歪的牙齿。“或者去血沙创造出你自己的未来？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>23</ID>
+      <DefaultText>[EN] "An ancient place of sacrifice." He laces his fingers together. "In a cave by the great elms themselves.
+
+"Rehstin and his druids have been an integral part of Glanfathan society for generations... no matter what some of the other tribes might say. Eir Glanfath has held its own against the estramorwn because some of us still understand the power of sacrifice."
+[ZH] ​“一个进行献祭的古老地方。”他双手合十。“在那些大榆树旁边的山洞里。
+
+“不管别的部落怎么说……莱斯汀和他的德鲁伊们一向是格兰芬瑟社群的不可分割的一部分。艾尔·格兰芬瑟之所以能靠自己对抗外族人，就是因为我们中仍然有些人理解献祭的力量。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>24</ID>
+      <DefaultText>[EN] He gives you an appraising eye. "You, on the other hand... you seem like someone who can appreciate cruel necessity."
+[ZH] ​他打量着你。“另一方面么，你……你似乎是能认同必要的残忍的那种人。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>25</ID>
+      <DefaultText>[EN] He gives you an appraising eye. "Does the thought make you uncomfortable? It should. It is what's kept our society alive for so long."
+[ZH] ​他打量着你。“这样说让你不舒服了？肯定是的。但正是这种做法让我们的社群存活了这么久。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>26</ID>
+      <DefaultText>[EN] He gives you an appraising eye. "But you and the Ethik Nôl are already well-acquainted."
+[ZH] ​他打量着你。“但你和无伦会彼此已经很熟悉了。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>27</ID>
+      <DefaultText>[EN] He gives you an appraising eye. "It is not something that your friends, the Ovates, have learned to appreciate."
+[ZH] ​他打量着你。“这可不是你那些榆贤者朋友们能习惯并接受的事。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>28</ID>
+      <DefaultText>[EN] "Tell me about the Three-Tusk Stelgaer."
+[ZH] ​“跟我讲讲三牙狮尾虎吧。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>29</ID>
+      <DefaultText>[EN] "The boldest and fiercest of the six great tribes of Eir Glanfath. It was we who first defended against the estramorwn who came to shore two hundred years ago."
+
+He raises his chin. "We have always been the border tribe. And it has always fallen to us to hold the line against outsiders and invaders."
+[ZH] ​“艾尔·格兰芬瑟的六个伟大部落中，最大胆且最凶猛的一个。二百年前是我们首先抵抗了来到湖滨的外来侵入者。”
+
+他扬起了脸。“我们一直驻守在边界。抵抗外来入侵者的重担总是落在我们的肩上。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>30</ID>
+      <DefaultText>[EN] "What do you do here?"
+[ZH] ​“你在这里干什么？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>31</ID>
+      <DefaultText>[EN] "As anamfath of Three-Tusk Stelgaer, I guide our tribe in all matters."
+
+He looks to the main room of the hut, where others have gathered. "I am in Twin Elms to confer with some of the other anamfatha about the onolfên - your Hollowborn. We only have such births here on occasion, but it has made us more vigilant about our neighbors."
+
+One stelgaer stretches, flexing its claws.
+[ZH] ​“作为三牙狮尾虎的安纳法沙，我在所有事务上领导我们的部落。”
+
+他看了看棚屋的主房间，其他人都聚集在那里。“我在双榆城与其他一些安纳法沙商讨关于空婴的事。虽然我们只是偶尔有空婴出生，但这让我们对我们的邻居更警惕了。”
+
+一只狮尾虎伸了个懒腰，活动活动爪子。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>33</ID>
+      <DefaultText>[EN] Simoc's eyes narrow. "There are some of us who believe your onolfên to be a punishment for the defilement of the Builders' sites. Others say it's a plague carried by the estramorwn."
+[ZH] ​塞莫克瞇起了眼睛。“我们中有些人认为空婴是对那些亵渎遗迹者的惩罚。也有一些人说它是外族人带来的某种瘟疫。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>35</ID>
+      <DefaultText>[EN] Hiravias leans in with a whispered voice. "The way they keep mentioning battles of old, you'd think they're the Three-Tusk Martyr tribe. They are indeed fierce and their history is rife with glorious deeds. I sometimes think they'd fight the other tribes if they didn't have trespassers to hunt."
+[ZH] ​席拉维亚斯探过身压低了声音。“从他们提到过去战斗的情况看，他们有可能是三牙殉道者部落。他们生性凶猛好战，有着战绩卓着的历史。我有时觉得，要不是有闯入者们供他们狩猎，他们就会和其他部落开打的。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>36</ID>
+      <DefaultText>[EN] Bank Node 36
+[ZH] </DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>37</ID>
+      <DefaultText>[EN] "People make it what they want it to be. And when it ends... if it ends... they'll make up reasons for that, too."
+[ZH] ​“人们总是把事情想像成他们认为的那样。而且当事情出结果时……如果有结果的话……他们总会找出理由自圆其说。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>38</ID>
+      <DefaultText>[EN] "A plague of the soul? An interesting concept, but it hasn't spread beyond the boundaries of the Dyrwood." 
+[ZH] ​“灵魂的瘟疫？新鲜的说法，但为什么它只在鹿林境内传播呢？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>39</ID>
+      <DefaultText>[EN] "All answers to fit their hatred. There's no reason to believe a word of it is true."
+[ZH] ​“所有这些回答的出发点都是仇恨。根本毫无可信度。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>40</ID>
+      <DefaultText>[EN] His hunched shoulders straighten. "I fought in the Broken Stone War and the War of Black Trees. I saw my brethren cut down defending the places of the Builders, and I shed blood alongside Galven Rêgd himself."
+[ZH] ​原本弯腰驼背的他挺直了肩膀。“我参加过碎石战争和焦木之战。我曾看到我的同胞们在保卫圣地时成批地倒下，而我则和‘燕雀’黎德本人一同浴血奋战。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>41</ID>
+      <DefaultText>[EN] He coughs. "Now, the estramorwn seem to think that they will find a cure for their empty children among our sacred sites. Or, worse, that they will find sanctuary in our lands."
+
+His gaze darkens. "And I've seen what happens when they set their sights on Glanfathan soil."
+[ZH] ​他咳了咳。“现在，外族人似乎认为在我们的圣地能找到治疗他们空婴的方法。或者更糟的是，他们希望把我们的圣地当成避难所。”
+
+他的目光暗淡下来。“而我经历过当他们觊觎格兰芬瑟的领土时所发生过的事。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>42</ID>
+      <DefaultText>[EN] "And this worries you?"
+[ZH] ​“你为此担心吗？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>43</ID>
+      <DefaultText>[EN] "Have pity. They're only trying to save their children."
+[ZH] ​“我同情他们。他们只是为了救自己的孩子。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>44</ID>
+      <DefaultText>[EN] "Then you must fight back. Give them reason to stay away."
+[ZH] ​“但你必须还击。让他们知道该离远一点。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>45</ID>
+      <DefaultText>[EN] "Isn't there room for you both?"
+[ZH] ​“你不能接纳他们吗？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>46</ID>
+      <DefaultText>[EN] "And when the estramorwn invade us in force and bring their plague here, what of our children?"
+[ZH] ​“如果外族人用暴力敲开我们的大门，必定会将瘟疫带到这里，我们的孩子怎么办？？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>47</ID>
+      <DefaultText>[EN] He snorts. "I've seen too many wars for this not to worry me."
+[ZH] ​他冷哼一声。“我可是身经百战了，不用担心我。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>48</ID>
+      <DefaultText>[EN] Simoc's gaze is steady and dangerous. "Be warned, estramor. I have little patience today after learning of the massacre at Blood Sands."
+[ZH] ​塞莫克的目光沉稳而危险。“注意，外族人。我今天没有多少耐心，我刚听说了血沙发生的屠杀。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>50</ID>
+      <DefaultText>[EN] "What's wrong?"
+[ZH] ​“怎么了？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>51</ID>
+      <DefaultText>[EN] The old man's hair is in disarray, his face twisted by old scars and fresh fury. "Murdered. Nearly every druid of the Ethik Nôl, slaughtered by their altars in Blood Sands. And none know who to blame."
+
+He shakes his head, snarling. "Those fools in the Guided Compass rejoice. They don't understand what we've lost."
+[ZH] ​老人蓬乱的头发下，满是旧疤的脸因愤怒而扭曲了。“谋杀。差不多所有无伦会的德鲁伊都被害了，就在他们位于血沙的祭坛旁。没人知道是谁干的。”
+
+他摇摇头，咆哮着。“引途部的那些傻瓜高兴死了。他们不明白我们失去了什么。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>52</ID>
+      <DefaultText>[EN] "It belonged to the druids of the Ethik Nôl. While many found their practices and sacrifices disturbing, they gave us war paints of great power."
+
+He shakes his head. "Losing this place with the estramorwn at our gates... it shall cost us."
+[ZH] ​“那属于无伦会的德鲁伊，当很多人认为他们的做法和献祭不合理时，这些德鲁伊给了我们强大的战彩。”
+
+他摇摇头。“失去那个地方再加上外族人就在门口……我们的日子不会好过。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>53</ID>
+      <DefaultText>[EN] He smiles slowly. "You understand me well. Maybe you were a Three-Tusk Stelgaer in another life.
+
+"Your ferocity is unusual among estramorwn. Perhaps you can appreciate my predicament."
+[ZH] ​他迟疑着露出一丝笑容。“你和我很谈得来。也许你的前生就是三牙狮尾虎的一员。
+
+“你要比其它那些外族人直爽，也许你能明白我的难处。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>54</ID>
+      <DefaultText>[EN] He snorts. "In two hundred years, Defiance Bay and New Heomar have outgrown their own crooked cobblestones. They rupture and reek like bloated corpses.
+
+"No. Inviting them into our lands would be the end of us."
+[ZH] ​他冷哼一声。“二百年来，反抗湾和新锡玛人口过于膨胀。那里到处污染严重，散发着臭气，就像膨大的腐尸。
+
+“让他们进入我们的土地无异于自杀。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>55</ID>
+      <DefaultText>[EN] He considers you. "There is a way you could help. Few have the stomach for it, but I think it would suit someone of your... inclinations."
+[ZH] ​他想到了你。“你可以通过某种方式帮上忙。一种没几个人乐意的方式，但我认为也许符合你的某种嗜好……”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>56</ID>
+      <DefaultText>[EN] He considers you. "There is a way you could help. Few have the stomach for it, but I think you have the perspective to see why certain unpleasantness may be necessary."
+[ZH] ​他想到了你。“你可以通过某种方式帮上忙。一种没几个人乐意的方式，但我认为你有智慧，知道有些时候某种不愉快的事是必须要做的。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>57</ID>
+      <DefaultText>[EN] He considers you. "Bethwl saw something in you when she opened our gates to you. And you've seen sacred ground here as few estramorwn have. 
+
+"I hope you understand my need to protect it."
+[ZH] ​他想到了你。“贝瑟尔在为你打开大门时就已经洞悉你的与众不同了。而你已经看到了我们这片圣地，很少有外族人像你这样。
+
+“我希望你能明白为什么我必须保护它。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>58</ID>
+      <DefaultText>[EN] "In my two hundred and fifty years, I've led my people through two wars. Our borders have remained intact, and largely through the reputation of Three-Tusk Stelgaer."
+
+His voice drops to a growl. "I've sired a dozen children, but none have been deemed fit to take my place. I care nothing for the legacies that obsess the estramorwn lords, but it is important that my successor continue this path."
+[ZH] ​“在我二百五十年的生命里，我领导我们的人经历过两次战争。我们的领土完整无缺，这在很大程度上要归功于三牙狮尾虎的威名。”
+
+他的声音慢慢变成了低吼。“我有十二个孩子，但没有一个我认为够格接替我的位子。那些外族人的领主们所痴迷的遗产，对我来说一文不值；对我来说最重要的是，我的继承者必须能继续这条道路。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>59</ID>
+      <DefaultText>[EN] "Is your role hereditary?"
+[ZH] ​“你的职位是世袭的吗？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>60</ID>
+      <DefaultText>[EN] "If your own children don't succeed you, what happens?"
+[ZH] ​“如果不是你亲生的子嗣继承你的位子的话，会发生什么事？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>61</ID>
+      <DefaultText>[EN] "Not entirely. We believe that the souls of our ancestors come back to us, that a strong soul may bear many more. But all souls must be tested by our elders.
+
+"The rîow looked first among my children for a successor, but their souls were weak. Ordinarily, they would turn to others in my tribe, to clan heads and their families."
+[ZH] ​“不完全是这样。我们相信祖先的灵魂会回到我们中间，强壮的灵魂甚至能这样转生许多次。但所有重生的灵魂必须得到我们长者的认可。
+
+“智者们首先在我的孩子中寻找继承者，但他们的灵魂都太孱弱了。按照常规，智者们会转而在其他人，氏族的头领及其家人，中寻找。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>62</ID>
+      <DefaultText>[EN] "Ordinarily, the rîow would turn to others in my tribe, to clan heads and their families."
+[ZH] ​“按照常规，智者们会转而在其他人，氏族的头领及其家人，中寻找。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>63</ID>
+      <DefaultText>[EN] "Ordinarily." He levels his gaze.
+
+"But we share a tradition of fostering the children of other tribes, and the anamfath of Fisher Crane has trusted his youngest to my care." 
+
+He grimaces. "And as none of my own blood are fit to take my place, the rîow will look next to this bog child, the kin of another anamfath and my foster daughter, to take my place."
+[ZH] ​“常规如此。”他目光平视。
+
+“但我们有个传统就是习惯抚养外族人的孩子，渔鹤部落的安纳法沙信任我，将他的幼女交由我抚养。”
+
+他脸色凝重。“我自己的子嗣没人能继承我的位子，智者们最后找到了这个泥沼的孩子，另一名的安纳法沙的血亲，也是我的养女，来继承我的位子。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>64</ID>
+      <DefaultText>[EN] "Couldn't you just send her back to her family?"
+[ZH] ​“你就不能把她送回她的家族吗？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>65</ID>
+      <DefaultText>[EN] "Bog child?"
+[ZH] ​“泥沼的孩子？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>66</ID>
+      <DefaultText>[EN] "I don't see the problem."
+[ZH] ​“我没发现有啥问题。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>67</ID>
+      <DefaultText>[EN] He shakes his head slowly. "That would be a grave insult to the Fisher Crane. The repercussions with the other anamfatha would be severe.
+
+"I have no doubt that she would make a fine leader, but not among Three-Tusk Stelgaer."
+[ZH] ​他缓缓摇了摇头。“那对于渔鹤部落会是极大的侮辱。其他安纳法沙的反应会很激烈。
+
+“我并不怀疑她会成长为一个良好的领袖，但在三牙狮尾虎不行。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>68</ID>
+      <DefaultText>[EN] "The orlans of Fisher Crane have lived in Thein Bog for a thousand years. They are cunning and furtive by nature, which serves them well when they have swamplands to hide their movements."
+
+He crosses his arms. "But this will not deter the estramorwn on open ground."
+[ZH] ​“渔鹤部落的绒精们已经在瑟因沼泽居住了一千多年了。他们天性阴险狡诈，因此泥沼地区让他们在隐藏行踪方面如鱼得水。”
+
+他抱起双臂。“但这无法阻止地面上的外族人。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>69</ID>
+      <DefaultText>[EN] He points at the warriors gathered near the fire. "Our savagery has deterred the estramorwn from further encroachment. They still tell of our deeds in the Broken Stone War. But if a child of Fisher Crane leads our tribe, we will lose that boldness, and the estramorwn will lose their fear of us.
+
+"The child will be influenced by the souls of her ancestors. In times of crisis, she will look to her kin in Thein Bog for guidance. No matter what I might try to teach her, it will not be enough."
+[ZH] ​他指指篝火旁集结的战士们。“这片原始之地阻止了外族人的进一步侵略。他们仍然传诵着关于碎石战争的故事。但如果一个渔鹤部落的孩子成为了领袖，我们就会失去这种胆魄，而外族人也将不再惧怕我们。
+
+“这孩子会为她先祖的灵魂所影响。在危急时刻，她会向她在瑟因沼泽的人寻求指引。我在对她的教导上下了很大功夫，但似乎仍然不够。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>70</ID>
+      <DefaultText>[EN] His shoulders stiffen. "I have nothing but respect for Fisher Crane. But their ways are not ours."
+[ZH] ​他的肩膀僵住了。“我对渔鹤部落十分崇敬。但毕竟我们的理念并不相同。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>71</ID>
+      <DefaultText>[EN] He considers you. "There is a way you could help. Especially since the Ethik Nôl already know and respect you."
+[ZH] ​他打量了一下你。“你应该能派上用场。特别是无伦会对你既了解又尊敬。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>72</ID>
+      <DefaultText>[EN] He considers you. "There is a way you could help. If you could steel your soft heart to do something difficult but... necessary."
+[ZH] ​他打量了一下你。“你应该能派上用场。只要你能让你那颗柔软的心坚硬起来，去做一些艰难……而必要的事。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>73</ID>
+      <DefaultText>[EN] "You helped the Fangs drive out the foreign expedition. You must understand what's at stake for us."
+[ZH] ​“你帮助尖牙摆脱了外来的探险队。你一定明白什么对我们是至关重要的。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>74</ID>
+      <DefaultText>[EN] "This orlan girl has the soul of a leader. If it were passed to one of my own offspring, our tribe would remain strong."
+
+A stelgaer at Simoc's side scratches its massive head on the anamfath's leg. He remains steady on his feet. "The druids of Blood Sands have a way to do this, and they understand the importance of a strong line of succession for Three-Tusk Stelgaer."
+[ZH] ​“那个绒精女孩有着领袖之魂。如果这要是我的后代，我们的部族仍然可以保持强盛。”
+
+塞莫克旁的一只狮尾虎在安纳法沙的腿上蹭了蹭它笨重的脑袋。他仍然站得很稳。“血沙的德鲁伊们有方法做到这个，他们也能理解对三牙狮尾虎来说强有力的接班人的重要性。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>75</ID>
+      <DefaultText>[EN] "Go on."
+[ZH] ​“继续。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>76</ID>
+      <DefaultText>[EN] [Say nothing.]
+[ZH] ​[什么也不说]</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>77</ID>
+      <DefaultText>[EN] "Get to the point."
+[ZH] ​“说重点。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>78</ID>
+      <DefaultText>[EN] He gives you a key. "There's a house in southeast Hearthsong, next to the river. The child will be asleep, and I've arranged for her to be... unattended for a time."
+
+His voice becomes a quiet rumble. "Take her and bring her to Keeper Wrdha in Blood Sands. She knows what must be done. When she presents you with the liquid essence, bring it back to me."
+[ZH] ​他给你一把钥匙。“在炉歌区的东南方，河的旁边有一所房子。那孩子现在应该正沉睡着，而我设法让她……暂时无人照看。”
+
+他的声音变得有些低沉。“把她带到血沙的淮萨看守那里去。她知道该做什么。当她交给你液体灵魂精粹之后，把它带回来交给我。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>79</ID>
+      <DefaultText>[EN] "Very well, I'll help you."
+[ZH] ​“那好吧，我会帮助你的。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>80</ID>
+      <DefaultText>[EN] "I won't do this."
+[ZH] ​“我不会这么做的。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>81</ID>
+      <DefaultText>[EN] "Are you crazy? There's no way I'm helping you murder a child."
+[ZH] ​“你疯了吗？我才不会帮助你谋杀一个孩子。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>82</ID>
+      <DefaultText>[EN] "What will Keeper Wrdha do with the child?"
+[ZH] ​“淮萨看守会对这个孩子做什么？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>83</ID>
+      <DefaultText>[EN] "I don't see why you need me to do this."
+[ZH] ​“我不明白为什么你需要我来做这个。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>84</ID>
+      <DefaultText>[EN] "How can you possibly expect to get away with this?"
+[ZH] ​“你真以为自己能逍遥法外吗？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>85</ID>
+      <DefaultText>[EN] His scarred face twists again. "Have you seen the rituals of Blood Sands? She will sacrifice her. It is the only way to distill her essence."
+[ZH] ​他满是伤疤的脸再次变得扭曲起来。“你见过血沙的仪式吗？她会成为祭品。只有这样才能提取出她的灵魂精粹。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>86</ID>
+      <DefaultText>[EN] "Because I cannot do it without attracting undue attention." He frowns. "I don't relish passing my own burdens onto another, but this will incite war between our tribes if I am caught."
+[ZH] ​“因为我做这件事的话会引起不必要的注意。”他皱起眉头。“我并不打算把我的负担转到其他人肩上，但如果我被发现将会在部落间引发战争。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>87</ID>
+      <DefaultText>[EN] "Tell me about the potion that you need from Wrdha."
+[ZH] ​“和我说说你需要从淮萨那里拿到的药剂。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>88</ID>
+      <DefaultText>[EN] "Essence, bound and distilled into a liquid. It will have little immediate effect on me, but it will weave a stronger soul in my future issue."
+[ZH] ​“灵魂精粹，被束缚并注入到液体中。它几乎不会对我造成直接的影响，但却会让我的后世在编织成为更强大的灵魂。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>89</ID>
+      <DefaultText>[EN] "Few know the girl is here, and one orlan babe will look much the same as the next." He shrugs.
+
+"But let me worry about this."
+[ZH] ​“很少人知道那个绒精女孩就在这里，而且一个绒精婴儿和下一个看起来差不多。”他耸耸肩。
+
+“不过这就留给我操心好了。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>90</ID>
+      <DefaultText>[EN] He nods. "You are a friend to the Glanfathan people. Act swiftly and quietly, estramor."
+[ZH] ​他点点头。“你是格兰芬瑟人民的朋友。行动要迅捷而安静，外族人。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>91</ID>
+      <DefaultText>[EN] "Remind me where I can find the child."
+[ZH] ​“提醒一下我该去哪找这孩子。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>92</ID>
+      <DefaultText>[EN] "She's staying in a house in Hearthsong. Follow paths to the southeast side of the district until you reach the river."
+[ZH] ​“她就在炉歌区的一栋房子里。沿着小路向东南方走，直到你抵达河边。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>93</ID>
+      <DefaultText>[EN] "That's all."
+[ZH] ​“就这样。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>94</ID>
+      <DefaultText>[EN] He nods. "This chore is regrettable. But it is also necessary."
+[ZH] ​他点点头。“这件事确实很令人遗憾。但并没有什么别的办法。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>95</ID>
+      <DefaultText>[EN] "I do not relish the deed. But two centuries of leadership have taught me that all things bear a cost."
+
+He nods once. "Consider it well, estramor. I am not above rewarding those who are of service."
+[ZH] ​“我并不喜欢做这件事。但两个世纪以来的领导教会了我，任何事情都需要付出代价。”
+
+他点了一下头。“好好想想吧，外族人。我会对慷慨相助者给予回报。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>96</ID>
+      <DefaultText>[EN] [Attack] "Your dynasty ends now."
+[ZH] ​[攻击]“你的朝代到此为止了。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>97</ID>
+      <DefaultText>[EN] "I should kill you for this."
+[ZH] ​“我应该为这件事杀了你。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>98</ID>
+      <DefaultText>[EN] The stelgaers at his side growl. "Surrounded by my best warriors? That would be unwise."
+[ZH] ​他身边的狮尾虎咆哮着。“在被我最好的战士们包围的时候？这可并不明智。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>99</ID>
+      <DefaultText>[EN] "The orlan child? Go on."
+[ZH] ​“绒精的孩子？继续说。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>101</ID>
+      <DefaultText>[EN] Edér pays no attention to the elf, and instead has locked eyes with the stelgaer in front of him. He whispers to you, "Do you think he'd mind if I pet his stelgaer?"
+[ZH] ​艾德尔并没有注意精灵，而是把目光锁定在他前面的狮尾虎身上。他向你耳语，“你说他会介意我宠一宠他的狮尾虎吗？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>102</ID>
+      <DefaultText>[EN] "So, uh - where I'm from... petting a stelgaer doesn't mean what you think it means..."
+[ZH] ​“那么，嗯——在我的家乡，‘宠’狮尾虎可能和你想得不太一样……”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>107</ID>
+      <DefaultText>[EN] Bank Node 36
+[ZH] </DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>108</ID>
+      <DefaultText>[EN] "From what we've seen, those sacred sites might actually have a cure. 
+
+"They protect those sites because someone told them to. You wish just once they'd have the courage to question it."
+[ZH] ​“根据我们所见到的，那些神圣场所中也许真的有解药。
+
+“他们保护这些地方，是因为有人要他们这么做。你会希望他们哪怕一次也好，能有勇气质疑一下。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>110</ID>
+      <DefaultText>[EN] "They're desperate. The best of them want to find a cure. The worst are looking for an excuse to plunder."
+[ZH] ​“他们很绝望。他们中间好的人希望找到解药。而坏的人则在寻找掠夺的借口。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>111</ID>
+      <DefaultText>[EN] "Well, he DOES have a point," Hiravias mutters under his breath. "You learn not to trust your neighbors when they defile your lands, habitually, for several generations."
+
+Hiravias folds his arms and shrugs. "He's got all the reason in Eora to worry."
+[ZH] ​“唔，他说的确实有几分道理。”席拉维亚斯悄悄自言自语道。“当你的邻居们几十年来玷污你的土地，都习以为常了，那么你也学会不再相信他们了。”
+
+席拉维亚斯抱起双臂耸耸肩。“他有十足的理由操心啊。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>112</ID>
+      <DefaultText>[EN] "You should be so lucky!" Hiravias chirps. "This young Fisher Crane lass is a great gift - you should be thankful!" Hiravias' voice becomes a low whisper. "Especially given your... familial feebleness."
+[ZH] ​“你真是幸运！”席拉维亚斯咂咂嘴。“这个渔鹤部落的年轻小姑娘是份大礼——你应该学会感恩！”席拉维亚斯的声音变成耳语。“特别是考虑到你的……家族性的低能。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>113</ID>
+      <DefaultText>[EN] Bank Node 107
+[ZH] </DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>114</ID>
+      <DefaultText>[EN] "My experience, soon as someone in power decides he wants something that doesn't belong to him, there's no deterring at all."
+[ZH] ​“根据我的经验，当一个有权势的人想要某件不属于他的东西时，总是有恃无恐。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>115</ID>
+      <DefaultText>[EN] "When the Republics were young, we sent explorers up through Thein Bog to find a faster way through to the dwarven kingdom of White March. Few returned."
+[ZH] ​“在共和国创建之初，我们曾派探索者们穿过瑟因沼泽寻找一条比白际山更快到达矮人王国的路。然而很少有人能回来。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>116</ID>
+      <DefaultText>[EN] Hiravias' eye widens at the remark. "Nobody belittles the Fisher Crane but me," he mutters under his breath as his fingers stretch into talons. "But yes, I will cede the point that my tribe is... wise enough... to eschew the mindless tactics of a fair fight."
+[ZH] ​听到这些话，席拉维亚斯的眼睛张大了。“除了我之外没有人能贬低渔鹤部落。”他喃喃自语道，紧握双拳。“但没错，我承认这个观点：我的部落……足够聪明……知道避免堂堂正正战斗的无用战略。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>117</ID>
+      <DefaultText>[EN] "That's an unkind summary, from what I've read. You have to look between the lines, at all the frustrated Aedyran commanders writing about the unseen enemy harrying their forces. A little sabotage and a few good ambushes can turn the tide of any conflict."
+[ZH] ​“从我所读过的东西来看，这总结可不厚道。你得通读全文，看看那些枯燥的聚鹿指挥官所写的关于他们的部队被无形敌人所侵扰的事情。小小的破坏和几场好的伏击战可以改变任何冲突的走向。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>118</ID>
+      <DefaultText>[EN] "I wouldn't be so sure. There's greater fear in the unseen enemy."
+[ZH] ​“是我的话，不会这样确定。看不见的敌人会带来更多的恐惧。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>119</ID>
+      <DefaultText>[EN] "I think you underestimate what a few stealthy archers can do."
+[ZH] ​“我想你太低估了几名隐匿的弓箭手所能做的事。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>120</ID>
+      <DefaultText>[EN] Bank Node 113
+[ZH] </DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>121</ID>
+      <DefaultText>[EN] Edér rubs the bridge of his nose. He rattles his head, as if to clear cobwebs. "So all we have to do is steal a baby's soul? What's the catch?"
+[ZH] ​艾德尔擦擦鼻梁。他使劲摇头，好像是想弄掉蜘蛛网。“所以说我们要做的就是偷走一个婴儿的灵魂？什么意思？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>122</ID>
+      <DefaultText>[EN] The irises of Pallegina's golden eyes grow wide. "This is brutal talk, even among Glanfathans."
+[ZH] ​帕蕾吉娜金色的眼睛张大了。“这在格兰芬瑟人中都是极为野蛮的说法。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>123</ID>
+      <DefaultText>[EN] Hiravias steps in close, whispering. "This isn't right... souls just aren't 'passed' to another without..." Hiravias falls silent, his fists clenching.
+[ZH] ​席拉维亚斯凑过来悄悄耳语。“这并不对……灵魂并不能‘传到’另一具躯壳中，除非有……”席拉维亚斯突然陷入沉默，握紧了拳头。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>124</ID>
+      <DefaultText>[EN] "That didn't go where I expected it to. He's not one for half-measures, is he?"
+[ZH] ​“这和我预想的不大一样。他可不是个会满足于权宜之计的人，对吧？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>125</ID>
+      <DefaultText>[EN] Aloth's eyes narrow to slits. "This sounds... problematic."
+[ZH] ​亚洛斯的眼睛瞇得只剩一条缝。“这听起来……很成问题。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>126</ID>
+      <DefaultText>[EN] Sagani scrapes around inside her ear with a pinky finger. "I'm just a simple hunter from the tundra, so you'll have to slow down. You want us to do what?"
+[ZH] ​萨佳妮用小指抠着耳朵。“我只是个冻原上的单纯猎人，所以你还是说慢一点吧。你想要我们做什么？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>127</ID>
+      <DefaultText>[EN] Bank Node 120
+[ZH] </DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>128</ID>
+      <DefaultText>[EN] Sagani looks Simoc up and down. "I could take him." 
+
+She looks to you. "Please. Let me take him."
+[ZH] ​萨佳妮上下打量了一下塞莫克。“我能干掉他。”
+
+她看向你。“拜托了，让我干掉他吧。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>129</ID>
+      <DefaultText>[EN] Aloth's eyes bulge. "Fye, I'd rather distill this auld bonebag into a right-fine paste."
+[ZH] ​亚洛斯的眼睛快胀出来了。“呸！我宁愿把这副老骨头拆个稀巴烂。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>130</ID>
+      <DefaultText>[EN] "Be easier to kill this fella and distill HIS essence."
+[ZH] ​“把这家伙干掉然后提取*他*的灵魂精粹要简单得多。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>131</ID>
+      <DefaultText>[EN] Pallegina's lip curls into a sneer. "How quick the old are to sacrifice the young for their purposes."
+[ZH] ​帕蕾吉娜露出一个冷笑。“老家伙总想为了他们的目的而乐于牺牲年轻人。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>132</ID>
+      <DefaultText>[EN] Hiravias stares at Simoc, wide-eyed. "What a loathsome wretch even by Three-Tusk standards! How about I pummel this unhinged old man until I'm picking bits of his bones, brain, and 'essence' and out of my fur?"
+[ZH] ​席拉维亚斯张大眼睛盯着塞莫克。“你在三牙豹狮这群混蛋之中都算是个极品了。我把这个疯老头狠狠教训一顿，拆他的骨放他的血，提取他的‘灵魂精粹’怎么样？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>133</ID>
+      <DefaultText>[EN] "Right. Of course it is." Kana lowers his voice. "[Player Name], this man is clearly not well." 
+[ZH] ​“没错。这是当然。”卡纳放低了声音。“[Player Name]，这人明显不是什么好人。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>134</ID>
+      <DefaultText>[EN] Sagani lowers her head. "Remember how well that worked out last time?"
+[ZH] ​萨佳妮低下头。“还记得上次的结果怎么样吗？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>135</ID>
+      <DefaultText>[EN] He looks from the vial in your hand back to you. "Something's wrong." 
+
+His eyes narrow. "What are you trying to give me?"
+[ZH] ​他看看你手中的小瓶又看看你。“有哪里不对。”
+
+他的眼睛瞇了起来。“你想给我的是什么？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>136</ID>
+      <DefaultText>[EN] "This is the essence potion you asked for. Send for Wrdha if you doubt it."
+[ZH] ​“你要的灵魂精粹药剂。不信你可以去问淮萨。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>137</ID>
+      <DefaultText>[EN] "You're being paranoid because you're nervous about the deed. It's natural."
+[ZH] ​“你对这事过于紧张而导致你现在的偏执。这很正常。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>138</ID>
+      <DefaultText>[EN] "This is distilled essence. Really."
+[ZH] ​“这就是提取出来的灵魂精粹。真的。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>139</ID>
+      <DefaultText>[EN] "It's poison."
+[ZH] ​“这是毒药。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>140</ID>
+      <DefaultText>[EN] "You just swallowed a mixture of concentrated essence and blood. How did you expect that to feel?"
+[ZH] ​“你刚刚吞下了一份灵魂精粹和鲜血的混合物。你还指望会感觉怎样？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>141</ID>
+      <DefaultText>[EN] "You drank that way too quickly."
+[ZH] ​“你喝得实在太快了。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>142</ID>
+      <DefaultText>[EN] "I didn't! I swear."
+[ZH] ​“我没有！我发誓。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>143</ID>
+      <DefaultText>[EN] "That was poison."
+[ZH] ​“那确实是毒药。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>144</ID>
+      <DefaultText>[EN] He rushes at you with a cry of rage.
+[ZH] ​他狂吼着向你冲来。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>145</ID>
+      <DefaultText>[EN] "I suppose you're right." He takes a couple of slow, deep breaths. 
+
+"And I suppose I should thank you for your service. Safe travels, estramor."
+[ZH] ​“我想你是对的。”他深深吸了几口气。
+
+“而且我想应该感谢你的服务。祝你好运，外族人。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>146</ID>
+      <DefaultText>[EN] His hair looks wilder than usual, and his eyes seem red. "Word has reached me that my son was cut down in the street. Do you know anything about this?"
+[ZH] ​他的头发比平时更狂野，而且双眼通红。“我听说我的儿子在街上被杀了。对此你知道什么吗？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>147</ID>
+      <DefaultText>[EN] [Lie] "No."
+[ZH] ​[说谎]“不知道。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>148</ID>
+      <DefaultText>[EN] "He accosted me after I took the baby. I had no choice."
+[ZH] ​“他在我带走婴儿时向我搭话。我别无选择。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>149</ID>
+      <DefaultText>[EN] "I see." He is quiet for several seconds, his eyes searching you. "Lliras always was a strong-willed lad, if not a strong-souled one."
+
+He clears his throat. "What do you need?"
+[ZH] ​“我明白了。”他沉默了几秒钟，目光在你身上游移。“莱纳斯就算灵魂不强大，也至少是个意志坚定的小伙子。”
+
+他清清嗓子。“你需要什么？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>150</ID>
+      <DefaultText>[EN] "I see." He is quiet for several seconds, his eyes searching the ground. "Lliras always was a strong-willed lad, if not a strong-souled one. I wish he would have..."
+
+He clears his throat. "Anyway. What do you need?"
+[ZH] ​“我明白了。”他沉默了几秒钟，目光在地面上游移。“就算莱纳斯灵魂不强大，但至少是个意志坚定的小伙子。我希望他可以……”
+
+他清清嗓子。“算了。你需要什么？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>151</ID>
+      <DefaultText>[EN] "So many empty children... empty families... and he would steal this child's essence for ambition?
+
+"Let his ways die... let his line end... if this is what it means."
+[ZH] ​“这么多空虚的孩子……空荡的家庭……他还要为了一己野心偷取这个孩子的灵魂精粹？
+
+“让他无路可走……让他血统断绝……如果理应如此的话。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>152</ID>
+      <DefaultText>[EN] "Have we journeyed so far to become tangled in matters of politics... pettiness...?"
+
+Her face is carved with stern, rigid lines. "We must not do this, Watcher... We have come to save the children... the future of the Dyrwood. I will not stand by you if you do this evil."
+[ZH] ​“我们旅行这么远，难道只是为了卷入政治的……龌蹉事儿……？”
+
+她的脸变得严厉冷酷而棱角分明。“我们决不能这么做，灵视者……我们要救助那个孩子……鹿林的未来。假如你做此恶行，我不会再和你并肩作战。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>153</ID>
+      <DefaultText>[EN] The Grieving Mother draws back in horror. "What evil is this? To murder a child over a matter of politics?" Her face twists into a mask of fury. "We cannot allow this corruption... this madness... to thrive."
+[ZH] ​哀悼之母在恐惧中后退。“这是怎样的一种邪恶？因为政治的缘故而谋杀一个孩子？”她的脸因为狂怒而扭曲。“我们决不能放任这种腐败……这种疯狂……发展下去。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>154</ID>
+      <DefaultText>[EN] "Lliras has asked me to kill you."
+[ZH] ​“莱纳斯要我杀了你。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>155</ID>
+      <DefaultText>[EN] The old anamfath laughs. "I almost wish you spoke true. Lliras doesn't have the ferocity to plot something like that." His expression grows sober. "If he did, I would not lack a proper heir now."
+[ZH] ​苍老的安纳法沙大笑起来。“我真希望你说的是实话。不过莱纳斯不是能设计这种阴谋的人。”他的表情变得严肃起来。“如果真是这样的话，我现在就不缺合适的继承人了。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>156</ID>
+      <DefaultText>[EN] Zahua's face is grim. "A broken line can be the death of a people. 
+
+"He asks the unspeakable, but only because he sees cause for it. And he may be right."
+[ZH] ​扎奥华的脸色变得很难看。“一条断掉的血统会导致一个族群的灭亡。
+
+“他要求无法说明之事，但仅仅是因为他能看到其原因。而他有可能是对的。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+  </Entries>
+</StringTableFile>

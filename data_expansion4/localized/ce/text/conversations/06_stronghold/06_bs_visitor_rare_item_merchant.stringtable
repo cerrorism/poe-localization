@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<StringTableFile xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <Name>conversations\06_stronghold\06_bs_visitor_rare_item_merchant</Name>
+  <EntryCount>4</EntryCount>
+  <Entries>
+    <Entry>
+      <ID>1</ID>
+      <DefaultText>[EN] "Have you considered my offer?" 
+[ZH] ​“你考虑过我的提议了吗？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>2</ID>
+      <DefaultText>[EN] "I am a good man to know, my friend." 
+[ZH] ​“我是个值得结交的好人，朋友。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>3</ID>
+      <DefaultText>[EN] "You will find no better offers elsewhere." 
+[ZH] ​“其它地方不会有比这个更好的提议。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>4</ID>
+      <DefaultText>[EN] "I await your decision, my lord." 
+[ZH] ​“我在等待你的决定，大人。”</DefaultText>
+      <FemaleText>[EN] "I await your decision, my lady." 
+[ZH] “我在等待你的决定，大人。”</FemaleText>
+      <GenderNeutralText/>
+    </Entry>
+  </Entries>
+</StringTableFile>

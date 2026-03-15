@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="utf-8"?>
+<StringTableFile xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <Name>quests\px2_bounties\px2_00_tsk_boss_terror</Name>
+  <EntryCount>7</EntryCount>
+  <Entries>
+    <Entry>
+      <ID>0</ID>
+      <DefaultText>[EN] Bounty: The Terror of Whitestone Hollow
+[ZH] 悬赏：白石湖的恐怖</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>1</ID>
+      <DefaultText>[EN] Destroy the Terror of Whitestone Hollow and recover the brooch within it.
+[ZH] 摧毁白石湖的恐怖并取回里面的胸针。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>2</ID>
+      <DefaultText>[EN] Return the brooch to Asca in Stalwart.
+[ZH] 将胸针带给坚忍村的阿丝卡。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>10000</ID>
+      <DefaultText>[EN] A recent avalanche killed dozens of travelers and tradesmen on the road to Whitestone Hollow. Their souls formed a blight that now haunts the countryside.
+[ZH] 最近的雪崩杀死了好几十个去往白石湖的旅行者和商贩。他们的灵魂变成了魂怪出没在乡野。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>10001</ID>
+      <DefaultText>[EN] Asca believes the caravan master's distinctive brooch is frozen inside the blight. After I kill the creature, I can retrieve this brooch to claim my reward.
+[ZH] 阿丝卡相信车队长的独特胸针被冻结在了魂怪内。在我杀了这个生物后，我可以回收胸针以换取我的奖赏。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>10002</ID>
+      <DefaultText>[EN] I've eradicated the Terror of Whitestone Hollow. Asca will give me a reward in exchange for the brooch.
+[ZH] 我已经消灭了白石湖的恐怖。作为对胸针的交换，阿丝卡会给我奖励。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>30000</ID>
+      <DefaultText>[EN] I've claimed the bounty on the Terror of Whitestone Hollow.
+[ZH] 我已经领取了白石湖的恐怖的悬赏。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+  </Entries>
+</StringTableFile>

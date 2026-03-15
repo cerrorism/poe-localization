@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<StringTableFile xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+	<Name>conversations\px2_companions\poi\px2_poi_bs_eyeless_2</Name>
+	<NextEntryID>1</NextEntryID>
+	<EntryCount>6</EntryCount>
+	<Entries>
+
+		
+		
+		<Entry>
+			<ID>3</ID>
+			<DefaultText>​“这些东西真是一个劲儿地跟我们过不去啊。”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		
+		
+		<Entry>
+			<ID>6</ID>
+			<DefaultText>​“这些东西对我们穷追不舍！”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>7</ID>
+			<DefaultText>​“更多的无眼使徒！没完没了！”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		
+		<Entry>
+			<ID>9</ID>
+			<DefaultText>​“我们不是已经干掉过这些东西了么？”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>10</ID>
+			<DefaultText>​“这一定是在逗我吧。”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>11</ID>
+			<DefaultText>​“有一个军队的这玩意在等着我们。我们必须了解他们的弱点。”</DefaultText>
+			<FemaleText/>
+		</Entry>
+	</Entries>
+</StringTableFile>

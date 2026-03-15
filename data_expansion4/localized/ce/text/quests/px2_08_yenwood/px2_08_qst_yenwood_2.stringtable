@@ -1,0 +1,112 @@
+<?xml version="1.0" encoding="utf-8"?>
+<StringTableFile xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <Name>quests\px2_08_yenwood\px2_08_qst_yenwood_2</Name>
+  <EntryCount>15</EntryCount>
+  <Entries>
+    <Entry>
+      <ID>0</ID>
+      <DefaultText>[EN] A Return to Court
+[ZH] 重返法庭</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>1</ID>
+      <DefaultText>[EN] Meet Chancellor Warrin at the Charred Barrel in Brackenbury.
+[ZH] 在蕨堡区的焦木桶酒馆会见瓦宁大臣</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>2</ID>
+      <DefaultText>[EN] Defeat Emery.
+[ZH] 打败艾梅莉</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>3</ID>
+      <DefaultText>[EN] Return to Caed Nua.
+[ZH] 返回努亚堡</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>4</ID>
+      <DefaultText>[EN] Speak to the mob in front of your Great Hall at Caed Nua.
+[ZH] 在努亚堡的主厅前和暴徒谈话</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>6</ID>
+      <DefaultText>[EN] Meet Marshal Forwyn at your Great Hall in Caed Nua.
+[ZH] 在努亚堡的主厅会见弗洛温元帅</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>7</ID>
+      <DefaultText>[EN] Speak to the palace messenger at Caed Nua.
+[ZH] 和努亚堡府里的信使谈话</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>10000</ID>
+      <DefaultText>[EN] Another messenger from the ducal palace has arrived in Caed Nua. Chancellor Warrin said he'd send another messenger if anything new regarding my disputed ownership of Caed Nua came up.
+[ZH] 又一名来自公爵宫的信使到达了努亚堡。瓦宁大臣说过，如果我在努亚堡所属权的遇到什么新的争议，他会派一名信使。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>10001</ID>
+      <DefaultText>[EN] Chancellor Warrin has requested another meeting with me. This time, he wants to speak with me at the Charred Barrel in the Brackenbury District of Defiance Bay.
+[ZH] 瓦宁大臣又要求和我见面。这次，他想在反抗湾区蕨堡区的焦木桶酒馆和我谈话。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>10002</ID>
+      <DefaultText>[EN] The meeting with Chancellor Warrin was a trap laid by Lord Gathbin. He sent a group of his men-at-arms, led by Captain Emery, to assassinate me. Obviously, that's not going to happen.
+[ZH] 和瓦宁大臣的会面其实是加斯宾领主设下的一个圈套。他派了艾梅莉队长带领的一群武装人员来刺杀我。很显然，他不会得逞。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>10003</ID>
+      <DefaultText>[EN] The false meeting with Chancellor Warrin and the attack by Captain Emery were both distractions to keep me away from Caed Nua for a time. I need to return there to find out what's been going on in my absence.
+[ZH] 和瓦宁大臣的伪造的见面以及艾梅莉队长的攻击，导致我不得不离开了努亚堡一段时间。我需要回去看看，当我不在的时候，那里怎么样了。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>10004</ID>
+      <DefaultText>[EN] A mob of common folk have gathered in front of the Great Hall of Caed Nua. They seem incredibly angry about something - Lord Gathbin's doing, no doubt.
+[ZH] 一些百姓组成的暴民聚集在了努亚堡的主厅前。他们似乎极其生气。不用说，肯定是加斯宾领主干了什么好事。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>10006</ID>
+      <DefaultText>[EN] Marshal Forwyn says he has news about Lord Gathbin's activities. He wishes to speak with me in my Great Hall at Caed Nua.
+[ZH] 弗洛温元帅说他有些关于加斯宾领主行动的消息。他希望在努亚堡的主厅和我谈话。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>10007</ID>
+      <DefaultText>[EN] Chancellor Warrin seems to have sent another messenger from the ducal palace in Defiance Bay. The messenger is awaiting me in the Great Hall.
+[ZH] 瓦宁大臣似乎又从反抗湾的公爵宫派了一名信使。信使正在主厅等我。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>30000</ID>
+      <DefaultText>[EN] Lord Gathbin hasn't given up on taking Caed Nua from me. He's tried to have me killed, stirred up trouble in the land around Caed Nua, and now he's raising an army against me. 
+[ZH] 加斯宾领主还没死心，想从我手里夺取努亚堡。他企图杀了我，又在努亚堡附近地方煽风点火，而现在他在起兵对抗我。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+  </Entries>
+</StringTableFile>

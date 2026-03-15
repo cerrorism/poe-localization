@@ -1,0 +1,1367 @@
+<?xml version="1.0" encoding="utf-8"?>
+<StringTableFile xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <Name>conversations\14_burial_isle\14_cv_iovara</Name>
+  <EntryCount>177</EntryCount>
+  <Entries>
+    <Entry>
+      <ID>2</ID>
+      <DefaultText>[EN] A column of adra rises above you, stoic and silent, its ridged layers a measuring stick for the passing of ages. It feels to you as a thick block of ice, and you perceive buried deep in its core a dim, flickering flame, all but extinguished, yet preserved against the ravages of the elements.
+
+At your approach, the flame seems to steady and draw strength, and the layers separating it from you melt away, and you are bathed in its glow, a bright beacon in the gloom.
+[ZH] ​一根魂珀柱在你上方升起，庄严而沉默，它的层层褶皱相当于测量时代变迁的量尺。它给你的感觉就像一大块冰块，然后你发觉深埋在它的内核之中的是风中残烛般的火焰，几乎快要熄灭了，但依旧抵抗着自然元素的侵袭。
+
+你一靠近，这股火焰似乎就变得更稳定并获得了力量，而把它与你分隔开的隔层也消融了，于是你沐浴在它的光辉之中，像是黑暗中的灯塔。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>3</ID>
+      <DefaultText>[EN] The glow seems to fade, as though you had adjusted to its intensity, and where it was, Iovara seeps into existence, an eidolic shade hovering above the moist prison floor.
+
+Though ageless, she appears somehow different to you now - a slight stoop to her carriage, perhaps, or a trace of sunkenness in her eyes. There is a broad scar across her face, fibrous and wormy where flames once lapped, unhealed even in death.
+[ZH] ​正当你就要适应这股光辉时，它却似乎要消散了，而在它所在之地，爱欧瓦拉缓缓现形，不详的幽影覆盖了整个监狱。
+
+虽然她是不老的，但是在你看来，她却和以前有些不一样了——也许是她举止中的一丝颓废，或许是她眼中的一丝下陷。她的脸上有一道宽阔的疤痕，原本闪耀着光辉的地方，如今却惨不忍睹，即使是死亡也无法治愈。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>4</ID>
+      <DefaultText>[EN] "Hello, Brother. It has truly been ages."
+[ZH] ​“你好啊，兄弟。真是过了好些岁月了。”</DefaultText>
+      <FemaleText>[EN] "Hello, Sister. It has truly been ages."
+[ZH] “你好啊，姐妹。真是过了好些岁月了。”</FemaleText>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>5</ID>
+      <DefaultText>[EN] "My old pupil. You are a welcome sight, but a worrying one as well. Do you still wander lost in the darkness after all these many years?"
+[ZH] ​“我的老徒弟啊。很高兴见到你，但是见到你又让我很担心。在这么多年之后，你还是依然漫步在黑暗之中吗？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>6</ID>
+      <DefaultText>[EN] "Hello, old friend. The ages have been kind to you, I hope."
+[ZH] ​“你好啊，老朋友。愿岁月对你仁慈。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>7</ID>
+      <DefaultText>[EN] "So my love returns to me at long last."
+[ZH] ​“这下子，我的爱人最后终于回到了我的身边。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>8</ID>
+      <DefaultText>[EN] "You've come back. I had thought to have set you on the right path ages ago."
+
+She shakes her head, troubled. "Or did I merely fail a second time?"
+[ZH] ​“你回来了。我还以为我那么多年前，让你走上了正确的道路。”
+
+她摇摇头，感觉非常困扰。“难道我当时只是又一次失败了吗？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>9</ID>
+      <DefaultText>[EN] She looks you over. "You are so different now from who you were then, yet much remains the same. Old troubles with a new face.
+
+"What is it that has brought you here?"
+[ZH] ​她来回打量着你。“你和你那时候大不一样了，不过很多地方还是没有变。一张新的脸上，却是老的麻烦。
+
+“是什么把你带到这儿来了？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>10</ID>
+      <DefaultText>[EN] "It would seem that I have unfinished business here."
+[ZH] ​“我似乎在这里的还有尚未了结的事情。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>11</ID>
+      <DefaultText>[EN] "I'm here to free you."
+[ZH] ​“我来这是为了解放你。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>12</ID>
+      <DefaultText>[EN] "I wanted to make sure you still suffer for your transgressions."
+[ZH] ​“我来确认你还在为你的罪行而受难。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>13</ID>
+      <DefaultText>[EN] "I go wherever fate takes me."
+[ZH] ​“我只是顺着命运的轨迹前行。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>14</ID>
+      <DefaultText>[EN] "I need answers, and you'd better give them to me, ghost, or I'll find you a fate far worse than this."
+[ZH] ​“我需要答案，而你最好把答案交出来，幽灵，不然我会给你比这更悲惨的命运。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>15</ID>
+      <DefaultText>[EN] "Only if my existence were painful would my sentence bring me suffering. My punisher's assumption says more of him than it does of me."
+[ZH] ​“除非我的存在就是痛苦的，不然对我的判刑无法给我带来苦难。我的惩罚者的猜想，没有能够看清我，反而暴露了他自己。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>16</ID>
+      <DefaultText>[EN] "I have had time to make my peace with all possible fates. There is little anyone could do to cause me distress now.
+
+"But your threats are unnecessary. I will help you now as I have before."
+[ZH] ​“我本来有时间来用所有可能的命运来给自己带来平静。”现在已经很少有人能让我感到悲痛。
+
+“但是你的威胁完全没有必要。就像以前一样，我现在也会帮助你。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>17</ID>
+      <DefaultText>[EN] Iovara smiles at this, as if in on some joke. "So the universe wills it, then. As likely a reason as any."
+[ZH] ​爱欧瓦拉对此付之一笑，就好像听到了什么笑话。“所以这是宇宙的意愿咯。真是个不错的理由。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>18</ID>
+      <DefaultText>[EN] "A gallant gesture if a bit misguided. And yet I suspect there is more to this than you have said."
+[ZH] ​“很勇敢，虽然有点被误导了。现在我怀疑事情远远不止你说的这么简单。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>19</ID>
+      <DefaultText>[EN] "I'd hoped after our last discussion you would find what you sought. Has it eluded you all this time?"
+[ZH] ​“我希望在我们最后的讨论之后，你会找到你想要的东西。你想要的东西这么久以来都没被你发现？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>20</ID>
+      <DefaultText>[EN] "I can only guess your presence here has something to do with Thaos. The energy of this place... changes when he is near. I don't know what he has done but I do know of the souls that pass through here now. They do not come by choice."
+[ZH] ​“我只能猜测，你在此出现，肯定和撒奥斯有关。这个地方的能量……在他靠近的时候就会变化。我不知道他做了什么，但是我知道灵魂们现在都来到这里。他们并不是自己选择前来的。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>21</ID>
+      <DefaultText>[EN] "Thaos diverted them from the cycle. He seeks to empower Woedica, and to blame animancy for the damage he's caused."
+[ZH] ​“撒奥斯把它们从轮回中偷偷转移过来。他想要赋予娥狄卡力量，并且把他所导致的破坏的责任推卸给铸魂学。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>26</ID>
+      <DefaultText>[EN] She shakes her head. "After all this time, he would still stand against the tide."
+[ZH] ​她摇了摇头。“即使是在这么长时间之后，他仍然在对抗时代趋势。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>30</ID>
+      <DefaultText>[EN] "I can see his influence, still hanging like a weight about your neck. So it always was. He had... inspired something in you. We spoke of him the last time you were here also."
+[ZH] ​“我看得出他的影响，仍然就像吊在你脖子上的一个重物。它一直都如此。他曾经……激发了你体内的什么东西。你上次来的时候，我们也谈到了他。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>32</ID>
+      <DefaultText>[EN] "It was just after the trial. You were... agitated, I think because you started to consider that what I was teaching may have been true."
+[ZH] ​“当时是在审判之后。你当时很……焦躁，我认为那是因为你开始考虑，我以前告诉你的可能是真的。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>33</ID>
+      <DefaultText>[EN] "And what was that?"
+[ZH] ​“那是什么？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>34</ID>
+      <DefaultText>[EN] "What I taught was that the gods whose faith we had been spreading were not gods at all, but something else entirely. Something created by people."
+[ZH] ​“我告诉你，我们帮助他们散播信仰的那些神，根本就不是神，而是某些完全不同的东西。某种被人所创造出来的东西。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>35</ID>
+      <DefaultText>[EN] "How did you discover this?"
+[ZH] ​“你是怎么发现的？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>36</ID>
+      <DefaultText>[EN] "Is it true, what you taught?"
+[ZH] ​“你告诉我的，是真的？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>37</ID>
+      <DefaultText>[EN] "This is why you started your own faith?"
+[ZH] ​“这就是你发展自己的信仰的原因？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>39</ID>
+      <DefaultText>[EN] "I never thought of it as a faith, but I think you are right to call it that.
+
+"Let the world see. Let them decide what to do. That was my faith."
+[ZH] ​“我从未将它当做信仰，但是我认为你把它称为信仰也没错。
+
+“让整个世界看清楚。让他们决定应该怎么做。那就是我的信仰。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>41</ID>
+      <DefaultText>[EN] "Who created these gods? And for what?"
+[ZH] ​“是谁创造了这些神？又是为了什么？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>42</ID>
+      <DefaultText>[EN] "They were conceived by Engwith, a society of high minds and broad concerns. Thaos' people. 
+
+"In their time, every people worshiped its own gods. Sometimes they warred over it. After a few wars of their own, the Engwithans sought an end to it. They devoted all their energy to finding the true Creators."
+[ZH] ​“他们被英格维仙人构想出来，那是一个思想思想高度发达、关注领域广泛的社会。撒奥斯的民族。
+
+“在他们的时代，每个族群都拥护着自己的一套众神。有的时候他们因此而开战。在他们征战过几次之后，英格维仙人寻求彻底结束它。他们全力地致力于寻找真的‘造物者’。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>43</ID>
+      <DefaultText>[EN] "It shook them, this finding. If they could discover this on their own, how long until others would? How long before war and chaos reigned over a world without consequence?
+
+"But they had mastered many things in their pursuit of these answers. And with their mastery they crafted their own gods to fill the void, and sent missionaries to the corners of the world to spread their faith."
+[ZH] ​“这一发现，震惊了他们。如果他们自己能够发现这个，那么离其他人发现又有多久？战争和混乱离不顾后果地称霸世界又有多久？
+
+“但是在他们追求答案的路上，他们已经掌握了许多东西。于是他们用自己的技艺打造了他们自己的众神以填补空缺，并且派传教士到世界的各个角落来散播他们的信仰。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>44</ID>
+      <DefaultText>[EN] "I became a missionary because the gods brought me hope that I wanted to bring to others. For a time, the truth sent me to a dark place. Then the day came when I realized nothing had changed. That I still had a purpose and the purpose was the same and it was worth living for.
+
+"I began questioning the other missionaries in public. Exposing their parlor tricks. In time their following became mine."
+[ZH] ​“我之所以成为传教士，是因为神给我带来了希望，我想把希望带给更多人。但是有一段时期，真相令我陷入了低谷。然后有一天我意识到，什么都没有改变；我依旧有一个目标，并且这个目标还是依旧那一个，而它值得为之奋斗。
+
+“我开始当众质问其他传教士。揭穿他们的魔术把戏。不多时，他们的追随者就变成了我的追随者。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>45</ID>
+      <DefaultText>[EN] "The Engwithan missionaries all knew it, but they never told the rest of us. They meant it to be a secret that died with them, and in the end they allowed their bloodlines to fade from memory.
+
+"I had been assigned to join a few of them at a temple. I found the door to their chambers closed, but the room was stone and the door thin. Their voices carried. I heard... enough. I investigated the things they spoke of, and everything was there, just as they said it'd be."
+[ZH] ​“英格维仙传教士们都知道，但是他们从来没告诉我们其他人。他们想让这些变成被带进棺材的秘密，而最后他们让自己的血脉从人们的记忆中消失。
+
+“我被指派去一个神殿加入他们。我找到了进入他们密室的门，但是房间是石头做的，门很薄。他们的声音传了出来。我听到了……足够多的内容。我调查了他们提到的东西，这一切都存在，就跟他们说的分毫不差。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>46</ID>
+      <DefaultText>[EN] "Later on after I left the order, a few Engwithans found my words persuasive and joined my cause. They revealed what I did not already know."
+[ZH] ​“在我离开教团以后，一些英格维仙人发现了我的话很有道理，就加入了我的事业。他们还给我透露了一些我所不知道的事情。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>47</ID>
+      <DefaultText>[EN] "You asked me this once before. Nothing I can say would be any proof, and it may be certainty your soul craves. Resolution. But if you are bound for the same place Thaos directs these souls, you will see for yourself, as you once did."
+[ZH] ​“你以前也曾问过我这个。我没什么可以当做证据的，而你灵魂所渴求的则是确定无疑。是坚决。但如果你注定要前往撒奥斯将那些灵魂导向的那同一个地方，你就会亲眼见识到，正如你以前曾经见识过。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>69</ID>
+      <DefaultText>[EN] "You and I both know there are some things that can't be undone. Do you really want to know this?"
+[ZH] ​“你和我都知道有的事物，是不会被摧毁的。你真的想要知道吗？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>70</ID>
+      <DefaultText>[EN] "How could that be? If there's no gods, how is any of this possible?"
+[ZH] ​“怎么会那样？如果没有神，这一切怎么会发生？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>71</ID>
+      <DefaultText>[EN] "The woman lies. She is merely a fanatic of another kind. She may question scripture and doctrine and things open to interpretation, but there is no denying the truth of the flame."
+[ZH] ​“那女人说谎。她不过是另一种狂信者。她可能对圣典和教义有质疑，但是火焰的真相是无可否认的。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>72</ID>
+      <DefaultText>[EN] The question hangs in the Grieving Mother's mind, a dim and uncertain thing. "We are all as children... orphaned and alone. Where, then, do we turn for guidance? For protection?"
+[ZH] ​问题在哀悼之母的心头盘旋，一个模糊而无从确认的问题。“我们都是孩子……孤苦伶仃。那么，我们应该从哪里寻求指引呢？去哪里寻求保护呢？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>73</ID>
+      <DefaultText>[EN] "If she's right, and the gods aren't real..." Hiravias drifts off mid-sentence, a pained look in his face. "What have we been worshiping all this time?"
+
+His face turns smug and he spits a wad of phlegm on the ground. "She's right about one thing: there's never a better substitute than seeing something with your own eyes."
+[ZH] ​“如果她是对的，那些神不是真的……”席拉维亚斯的话被中途打断，他的脸上深情悲伤。“我们一直以来都是在拥护着什么？”
+
+他表情不屑，吐了一口痰在地上。“她对于一件事情说对了：没有什么比亲眼所见更真实的了。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>74</ID>
+      <DefaultText>[EN] "...So even the gods are an Engwithan lie. Was Engwith peopled entirely by tricksters and liars?" 
+[ZH] ​“……所以即使诸神是英格维仙人的谎言。难道英格维仙人就全都是诈骗犯，谎言家吗？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>75</ID>
+      <DefaultText>[EN] "Imposters all along then, ne? Forgive me if I don't respond with the appropriate level of shock."
+[ZH] ​“一直都是一场骗局，是吧？如果我没有表现出震惊，请原谅我。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>76</ID>
+      <DefaultText>[EN] "Even so, faith in the gods has shaped lives and civilizations for ages. Does that not make the gods real in their own way?"
+[ZH] ​“即使如此，对神的信仰这么多年来，对于生命与文明的影响都是无与伦比的。这样的事实，难道没有在某种意义上，把神变成真实吗？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>78</ID>
+      <DefaultText>[EN] Bank Node 78
+[ZH] </DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>79</ID>
+      <DefaultText>[EN] "Everyone faces this truth at one time or another. Few confront it. Few have the stomach to ask 'what if?' And in avoiding the question, they deny themselves an identity of their own."
+[ZH] ​“每个人有时候都要面对这样的真相。很少人会去直面它。很少人会有胃口去问一问‘如果呢？’而为了回避这个问题，他们甚至宁愿否认自己的身份。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>80</ID>
+      <DefaultText>[EN] She looks to Edér. "What if all the tragedy, all the persecution, came in defense of an impostor?"
+[ZH] ​她看向艾德尔。“如果所有的策略，所有的迫害，都是一个骗局的自我防护呢？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>81</ID>
+      <DefaultText>[EN] Iovara scans her audience in silence, her eyes thoughtful, lingering on each member of your company in turn, finding interest in things unseen.
+[ZH] ​爱欧瓦拉静静扫了一眼她的听众，她的眼神若有所思，一个一个瞥过你队伍里的成员，发现了一些看不见的东西。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>82</ID>
+      <DefaultText>[EN] "That's not- that can't be right. Eothas, he- he's done miracles for people."
+[ZH] ​“那不——那不可能是真的。俄撒斯，他——他为人民展现了奇迹。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>83</ID>
+      <DefaultText>[EN] She turns her attention to Durance. "What if it were forbidden knowledge rather than fault that earned your doom? What of your guilt?"
+[ZH] ​她把注意力转向了杜兰斯。“如果导致你的厄运的，是被禁的知识，而不是失误，又如何？还有你的罪恶感呢？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>84</ID>
+      <DefaultText>[EN] Durance's mouth puckers, his face livid. "Magran set a path for me. She is fickle and cruel, but that is how she teaches. You know nothing of the fires that have shaped me."
+[ZH] ​杜兰斯嘴巴紧闭，脸色铁青。“玛珈岚给我设置了一条道路。她善变又残忍，但是那就是她教育的方式。你对于塑造我的火焰，一无所知。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>89</ID>
+      <DefaultText>[EN] Her eyes settle on Aloth. "What if you had always been alone, without guidance?"
+[ZH] ​她的眼睛停留在亚洛斯身上。“如果你一直都是一个人，没有指引呢？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>90</ID>
+      <DefaultText>[EN] Aloth folds his hands behind his back, furrowing his brow. "Well, as poorly as I've chosen my guides, I suppose it would be a comfort to know that I'm free of them."
+[ZH] ​亚洛斯把双手放在背后，皱着眉。“唔，既然我选择我的指导者选得很糟糕，我觉得如果我知道我摆脱了他们，一定会如释重负。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>91</ID>
+      <DefaultText>[EN] She looks up at Kana Rua. "If all our common threads are spun from a lie, what's left to bind us together?"
+[ZH] ​她抬头看着卡纳·露瓦。“如果我们所有的共同想法都是由谎言编制而成，还有什么能把我们连接在一起呢？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>92</ID>
+      <DefaultText>[EN] Kana frowns. "For thousands of years, the Engwithan lie clouded our sight. How can we claim there is no other way, when we never had the opportunity to discover one? There are answers out there still, in places we've never thought to look." 
+[ZH] ​卡纳微微皱眉。“几千年以来，英格维仙的谎言遮挡住我们的视线。如果我们从来没有机会去发现，我们怎么能说就没有别的方法了呢？始终还是有办法的，就在我们从来没有想到过的地方。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>93</ID>
+      <DefaultText>[EN] Her gaze shifts to Sagani. "What if our burdens come to us not because they are meant to be, but because they happen to be?"
+[ZH] ​她的视线转向了萨佳妮。“如果我们身上的负担之所以落在我们身上，并不是因为有意如此，而只是因为恰巧呢？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>94</ID>
+      <DefaultText>[EN] Sagani shrugs. "They shape us all the same. It doesn't matter how I drew the small tooth or even that Persoq had become a deer. The task fell to me, and I completed it."
+[ZH] ​萨佳妮耸耸肩。“它们照样会塑造我们。我是怎么拔掉那颗小牙的，或者佩索克甚至变成了一只鹿，都无关紧要。任务落在我身上，而我完成了它。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>95</ID>
+      <DefaultText>[EN] She considers Pallegina. "What if even mastery over all things cannot answer the most basic of questions?"
+[ZH] ​她考虑着帕蕾吉娜。“如果即使是掌握了一切东西也无法回答最基础的问题呢？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>96</ID>
+      <DefaultText>[EN] "I stopped asking those questions long ago. It is enough to care for those we love with the time we have in this life."
+[ZH] ​“我很久以前就不再问那些问题了。在我们生命有限的时间内关心那些我们爱的人，就足够了。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>97</ID>
+      <DefaultText>[EN] She faces the Grieving Mother directly, seeming to see her as she does everyone else. "What if the cycle of birth and death is nothing more than a tool of endless preoccupation?"
+[ZH] ​她直直地面朝哀悼之母，就和她看着其他每个人一样地看着她。“如果生死的轮回只不过是无穷无尽的关注的一种工具呢？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>98</ID>
+      <DefaultText>[EN] The Grieving Mother returns Iovara's gaze, nodding her head almost imperceptibly. For a moment, all is silent.
+[ZH] ​哀悼之母与爱欧瓦拉的对视，几乎难以察觉地点了点头。有那么一瞬间，万籁俱寂。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>99</ID>
+      <DefaultText>[EN] Iovara nods back, seemingly moved by some unspoken understanding.
+[ZH] ​爱欧瓦拉点头回应，似乎被某种不言而喻的共识所打动了。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>100</ID>
+      <DefaultText>[EN] She regards Hiravias, and his ears twitch as her eyes fall upon him. "What if neither guide knew the way? How then would you choose a course?"
+[ZH] ​她大量着席拉维亚斯，而当她投来目光的时候，席拉维亚斯的耳朵抽动了一下。“如果连向导都不认识路呢？那你该如何选择道路？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>101</ID>
+      <DefaultText>[EN] "Well..." Hiravias folds his arms and tucks his hand under his chin.
+
+"I suppose...," Hiravias replies a moment later with a smile, "I would always choose that which makes me stronger... but instead of doing it because Galawain wishes it, I'd do it merely because I wish it for my own life."
+
+Hiravias beams a broad smile and suddenly blushes. Quickly bowing his head, you hear him mutter softly: "Oh Galawain, know that your humble servant was speaking rhetorically."
+[ZH] ​“唔……”席拉维亚斯双手叠在胸前，把一只手撑起下巴。
+
+“我觉得……”片刻之后，席拉维亚斯微笑着回应道，“我始终会选择让我更强大的那个……但是我并不是根据伽拉温的意愿行事，而是根据自己想要的行事。”
+
+席拉维亚斯露出笑容，突然脸又红了。他快速低下了头，你听见他轻声低语：“噢，伽拉温，请明察，您卑微的仆人是在用修辞手法说话。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>102</ID>
+      <DefaultText>[EN] "The power of the gods is undeniable. The truth of the story they weave is not."
+[ZH] ​“神的力量是无法被否认的。但是他们编造的故事却可以被否认。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>103</ID>
+      <DefaultText>[EN] "And what if the fires themselves were lies? Lies you told yourself to bridge the gap between experience and truth?"
+
+Beads of sweat coalesce on Durance's forehead and trickle down the sides of his face in streaming rivulets, as though he were a block of ice standing before a great pyre.
+[ZH] ​“但是如果火焰本身就是谎言呢？是你用来自欺欺人地跨过经验与事实之间缺口的谎言？”
+
+杜兰斯的前额冒汗，汗珠像是小溪一般往他的脸两边滑落，他整个人就像是立在火堆前的一个大冰块。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>105</ID>
+      <DefaultText>[EN] "The freedom has always been. It was the guidance that was the illusion."
+[ZH] ​“自由一直都是。而指引才是一种错觉。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>111</ID>
+      <DefaultText>[EN] You feel the weight of Iovara's translucent eyes upon your soul. "What if we can be assured of nothing?"
+[ZH] ​你的灵魂感受到爱欧瓦拉那半透明的眼睛的重量。“如果我们无法确信任何事呢？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>112</ID>
+      <DefaultText>[EN] "Then the only value is in the things we create ourselves."
+[ZH] ​“那么唯一的价值就在我们自己所创造的事物之中。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>113</ID>
+      <DefaultText>[EN] "Then we had best build our own strength so we can bear it."
+[ZH] ​“那么我们最好使自己强大起来，以便我们能够忍受。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>114</ID>
+      <DefaultText>[EN] "Then only when we cease to exist as beings can peace be found."
+[ZH] ​“那么除非我们完全消失，才能找到平静了。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>115</ID>
+      <DefaultText>[EN] "Then it is the questions that have always posed more value than their answers."
+[ZH] ​“所以说，问题所展现出来的价值要远高于答案。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>116</ID>
+      <DefaultText>[EN] "Then the fewer people who realize that, the better."
+[ZH] ​“那么意识到这一点的人，越少越好。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>117</ID>
+      <DefaultText>[EN] "Then all we can do is endure."
+[ZH] ​“那么我们所能做的，就只有忍耐。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>118</ID>
+      <DefaultText>[EN] Pallegina nods in approval. "Verus. We find purpose in ourselves and in the people in our lives."
+[ZH] ​帕蕾吉娜点头表示同意。“确实。我们从我们自身和我们生命中的那些人之中找到了目的。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>119</ID>
+      <DefaultText>[EN] "Spoken like a true hunter, my friend." Hiravias slaps your side and gives you a toothy grin.
+
+"Galawain's lesson is that we are each responsible for our own strength. And if the gods aren't real, then it is doubly true that we can depend only on ourselves."
+[ZH] ​“说起话来就像一个真正的猎人一样，我的朋友。”席拉维亚斯拍拍你的肩膀，对你咧嘴一笑。
+
+“伽拉温交给我们的就是，我们不仅对我们自身的力量有责任。而且如果诸神不是真实存在的，那么我们就真的只能靠我们自己了。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>121</ID>
+      <DefaultText>[EN] "Well said," Hiravias says with a nod.
+
+"Just think of this whole conversation we're having... whether or not the gods are real, simply asking the question forces us to look closely at what we know. Even if we can't answer with certainty if they are real or not, the exploration is what makes us grow."
+[ZH] ​“说的好，”席拉维亚斯点点头说。
+
+“想一想我们这次的整个对话……不管诸神是不是真实存在的，我们都应该知道，要对我们所知道的东西多思考。即使是我们无法肯定地回答它们是不是真的存在，探索的过程会让我们成长。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>122</ID>
+      <DefaultText>[EN] "Yes, I'm afraid you're right." Aloth's voice is quiet.
+[ZH] ​“是啊，恐怕你是对的。”亚洛斯的声音很平静。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>123</ID>
+      <DefaultText>[EN] Kana looks away. "Perhaps. If I could believe, again, all that I believed when I left Rauatai..." 
+[ZH] ​卡纳把目光挪开。“也许。如果我能够再一次相信我在离开努瓦泰的时候相信的那些……”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>124</ID>
+      <DefaultText>[EN] "And enjoy what we have in this life."
+[ZH] ​“并且享受我们所拥有的一切。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>125</ID>
+      <DefaultText>[EN] "And in the lives we create. Is this not the essence of motherhood? To create... cherish... nurture... To give of yourself for the sake of another."
+[ZH] ​“在我们所创造的生活中。这不就是母性的本质吗？去创造……去珍惜……去养育……去为了另一个目的而献出自己。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>126</ID>
+      <DefaultText>[EN] Aloth raises his hands. "Isn't that what's brought us here? Seeking the man who's haunted you for lifetimes, who I've unwittingly followed for years?"
+[ZH] ​亚洛斯举起他的手。“不正是那些让我们来到这里的吗？寻找那个困扰了你一生的人，那个我不知情地追随了数年的人？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>127</ID>
+      <DefaultText>[EN] "Doesn't seem like they give us much choice in the matter."
+[ZH] ​“在这件事上，我们也没什么选择可言。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>128</ID>
+      <DefaultText>[EN] "Permitting others to live in darkness is as much your weakness as it is theirs, Watcher."
+[ZH] ​“允许他人生活在黑暗之中，不仅仅是因为他们软弱，也是因为你的软弱，灵视者。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>129</ID>
+      <DefaultText>[EN] "It's the trials, Watcher, that make us what we are. Have I not always said so?"
+[ZH] ​“灵视者，正是审判，塑造了现在的我们。我不是一直都是这么说的吗？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>130</ID>
+      <DefaultText>[EN] Bank Node 130
+[ZH] </DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>131</ID>
+      <DefaultText>[EN] Bank Node 131
+[ZH] </DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>133</ID>
+      <DefaultText>[EN] Bank Node 133
+[ZH] </DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>134</ID>
+      <DefaultText>[EN] Bank Node 134
+[ZH] </DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>135</ID>
+      <DefaultText>[EN] Bank Node 135
+[ZH] </DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>136</ID>
+      <DefaultText>[EN] "There is bliss to be found in the things we create, but sorrow as well. Every creation bears the imperfections of its creator, and its creator's creator. 
+
+"Art and song are creations but so are weapons and lies. We must be careful that our creations do not consume us."
+[ZH] ​“在我们所创造的东西中我们能找到快乐，也会找到悲伤。所有被创造物都要忍受它的创造者的缺陷，以及它创造者的创造者。
+
+“艺术和歌谣是被创造出来的，武器和谎言也是被创造出来的。我们必须要当心，不要被自己的创造物所毁灭。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>138</ID>
+      <DefaultText>[EN] "I don't know."
+[ZH] ​“不知道。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>139</ID>
+      <DefaultText>[EN] "You don't need to. Everything you choose to do in light of it will be your answer."
+[ZH] ​“你不需要那样。你选择去做的一切，自然会给你答案。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>142</ID>
+      <DefaultText>[EN] "Yet strength is not given, but earned, and always in proportion to its cost. What will you sacrifice for yours, and who will pay the toll?"
+[ZH] ​“但是力量不是被给予的，而是自己争取的，而且还需要付出代价。你愿意为之牺牲什么，谁会给你买单？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>143</ID>
+      <DefaultText>[EN] "It may be that our greatest barrier to peace is our selves. That as long as there is an 'I' there will be needs and conflict and suffering. But for that reason the peace you speak of is one that no man will ever feel. Is that peace, or is it emptiness?"
+[ZH] ​“也许，我们获得平静的最大资本，就是我们自己。只要‘我’这个概念存在，就会有需要，有纷争，有苦难。但是如果是因为那个原因，你所说的平静，就没有人能够感受到。那是平静，还是空虚？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>144</ID>
+      <DefaultText>[EN] "A question is a journey and a journey is what makes us who we are, it's true. But when one journey leads only to the next, then where may one find rest?"
+[ZH] ​“一个问题就是一个旅程，而正是旅程令我们成为了自己，这倒是真的。但是，当一段旅程仅仅把我们领到了另一段旅程的时候，那么一个人要怎么才能得到休息？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>149</ID>
+      <DefaultText>[EN] "We both know at least one other who would agree that none should know the truth. He condemned heretics by the thousands, yet it was only he who was truly faithless.
+
+"I pity him the burden he bears. He carries it alone needlessly. I wish he would allow himself the relief of sharing it. But he underestimates everyone."
+[ZH] ​“我们都知道至少会有一个人，希望没有人知道真相。他把成百上千的异教者定罪，然而他才是真正缺乏信仰的那个。
+
+“我为他所承担的东西感到同情。他完全没有必要这么做，却独自承担着这份重担。我希望他能够让自己解脱，把这份重担分享出去。但是他低估了所有人。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>150</ID>
+      <DefaultText>[EN] "The Wheel would seem to grant us little choice in the matter. Yet surely we are capable of more than mere endurance. Surely when the truth is laid bare to all, this suffering can truly be overcome."
+[ZH] ​“神轮似乎让我们所有人都无从选择。尽管我们能做到的定然不仅仅只有忍耐。当真相昭示给所有人之后，这种苦难定然就能够被克服。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>152</ID>
+      <DefaultText>[EN] She sighs. "That the gods aren't real."
+[ZH] ​她叹息着。“众神并不是真的。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>154</ID>
+      <DefaultText>[EN] Bank Node 154
+[ZH] </DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>156</ID>
+      <DefaultText>[EN] "That can't be." He looks back to you for confirmation. "We've been following them for thousands of years. If that's true..."
+[ZH] ​“不可能是这样的。”他又看向你，希望从你这得到证实。“我们追随了他们数千年。如果那是真的话……”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>157</ID>
+      <DefaultText>[EN] "She's not serious."
+[ZH] ​“她不是在说真的。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>158</ID>
+      <DefaultText>[EN] "Hah! Perhaps not to her. Many are those whom the gods have scorned. This is petty retribution."
+[ZH] ​“哈！也许对她来说不是。世界上有许多不被神重视的人。这可真是无聊的报复。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>159</ID>
+      <DefaultText>[EN] Kana laughs quietly, though there is a troubled expression on his face. "There's a theory puts my boldest to shame. ...But we ourselves have seen the gods' influence." 
+[ZH] ​卡纳轻声笑了，不过他脸上有困惑的神情。“这下子有一种理论比我最大胆的还要厉害得多了。……但是我们亲自见识过了众神的影响。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>160</ID>
+      <DefaultText>[EN] "Nonsense!" Hiravias yelps, his face turning red just as soon as the exclamation escapes him.
+
+"Clearly she has not been on the receiving end of a god's ire... she'd know how real the gods can be..."
+[ZH] ​“胡说八道！”席拉维亚斯尖叫着，这句感叹从他的口中说出的瞬间，他的脸变红了。
+
+“显然她没有承受过神罚的可怕……到时候她就知道神有多真实了……”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>161</ID>
+      <DefaultText>[EN] Pallegina throws her head back and laughs gleefully. "Ha ha ha ha! Of course not! It all makes sense now!"
+[ZH] ​帕蕾吉娜猛地回过头，愉快地笑起来。“哈哈哈哈！当然不！这一切现在都说得通了！”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>162</ID>
+      <DefaultText>[EN] Sagani narrows her eyes. "That doesn't seem possible."
+[ZH] ​萨佳妮瞇起眼睛。“那似乎不可能吧。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>167</ID>
+      <DefaultText>[EN] [Background: Nihilist] "I KNEW IT!"
+[ZH] ​[Background:Nihilist]“我就知道！”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>171</ID>
+      <DefaultText>[EN] "You knew me when Thaos did. There's something I need to know about that time."
+[ZH] ​“撒奥斯认识我的时候，你也认识我。关于那个时候，我有些问题想要了解。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>172</ID>
+      <DefaultText>[EN] Iovara nods. "I will tell you what I remember."
+[ZH] ​爱欧瓦拉点点头。“我会告诉你我所记得的。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>179</ID>
+      <DefaultText>[EN] "There's something about that lifetime my soul can't let go of. I need to know what it is, and I'm running out of time. I see moments from that life. Of you, of the Inquisition, of Thaos."
+[ZH] ​“在那一辈子，有些东西我的灵魂无法忘怀。我想知道那是什么，然而我快没时间了。我看到了那一世的一些片段。关于你，关于宗教法庭，关于撒奥斯。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>274</ID>
+      <DefaultText>[EN] "Generation after generation, they prodded and worked the stitching of the world and unlocked its secrets. One day they found an answer - except the answer was no answer at all. There were no gods to be found. Or if there ever were, they were gone."
+[ZH] ​“他们一代接一代地戳着这个世界的缝合处并解开它的秘密。有一天，他们发现了一个答案——不过这个答案就是根本没有答案。没有神可以被找到。或者即便曾经有，他们也早就不见了。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>320</ID>
+      <DefaultText>[EN] Trigger Conv Node 320
+[ZH] </DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>321</ID>
+      <DefaultText>[EN] Trigger Conv Node 320
+[ZH] </DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>322</ID>
+      <DefaultText>[EN] Trigger Conv Node 320
+[ZH] </DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>323</ID>
+      <DefaultText>[EN] Trigger Conv Node 320
+[ZH] </DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>324</ID>
+      <DefaultText>[EN] Trigger Conv Node 320
+[ZH] </DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>325</ID>
+      <DefaultText>[EN] Trigger Conv Node 320
+[ZH] </DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>326</ID>
+      <DefaultText>[EN] Trigger Conv Node 320
+[ZH] </DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>327</ID>
+      <DefaultText>[EN] "Wael teaches us that the gods cannot give you lasting wisdom - they can only inspire you to find wisdom in your own time." Hiravias looks at her, his smile rising as he scratches his chin.
+[ZH] ​“如果没有人知道方法呢？”席拉维亚斯看着她，她挠着下巴，笑了起来。“沃艾珥的任何学生都知道你的问题无关痛痒。不管他们是否拥有智慧，诸神也无法给予你永恒的智慧——他们只能启发你去寻找智慧。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>328</ID>
+      <DefaultText>[EN] Aloth shakes his head. "How can you say that? You'd enslave people to a lie."
+[ZH] ​亚洛斯摇摇头。“你怎么能那么说？你会让人们成为谎言的努力。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>329</ID>
+      <DefaultText>[EN] Aloth gives a bitter, dry laugh. "I'd dreaded the idea from the moment the delemgan suggested it. And yet it almost feels like a relief..."
+[ZH] ​亚洛斯展现出一个苦涩、干枯的笑容。“在树妖暗示了这个观点的那一刻，我就害怕了。而现在，我几乎感觉如释重负……”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>330</ID>
+      <DefaultText>[EN] "Then we'll rid ourselves of this nonsense once and for all. Good."
+[ZH] ​“那么我们就会一劳永逸地拜托这一切胡闹的破事。很好。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>331</ID>
+      <DefaultText>[EN] Aloth swallows, his jaw clenched. "Then it's because I've managed to find my own direction."
+
+He scowls. "But how many can find purpose and satisfaction in the reality you offer? Would it comfort the grieving families to know that their children were Hollowborn over a war of ideas? Would it quell the riots in Defiance Bay?"
+
+He shakes his head. "However the gods were created, they exist now. That's what matters."
+[ZH] ​亚洛斯吞咽着，他的下巴紧闭。“那么那就是因为我已经想办法找到了自己的方向。”
+
+他皱了皱眉。“但是有多少人能够在你提供的现实中找到目标和满足呢？这能够让那些在一场思想的战争过后得知他们的孩子是空婴的家庭感到欣慰吗？这能够镇压在反抗湾发生的暴乱吗？”
+
+他摇摇头。“但是诸神是被创造出来的，他们现在存在了。那才是重要之处。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>332</ID>
+      <DefaultText>[EN] Sagani looks at you, the concern clear in her eyes. "If this is what you've journeyed so far to find... I'm sorry."
+[ZH] ​萨佳妮看着你，忧虑在她的眉眼之间浮现。“如果你千辛万苦寻找的就是这个……我很遗憾。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>334</ID>
+      <DefaultText>[EN] "All the more reason to cast them off. We have no guarantees beyond this life. Better to enjoy our days while we can."
+[ZH] ​“那就更有理由丢弃它们了。超过这辈子的事情，我们无法保证。最好趁我们还能享受的时候好好享受。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>335</ID>
+      <DefaultText>[EN] Sagani's face is rigid and sober. "We fulfill them anyway. Because they still matter to the people around us, even if we know better."
+[ZH] ​萨佳妮的脸冰冷而平静。“不管怎么样，我们都实现了。因为那些事对我们身边的所有人都仍然重要，即使我们要更加了解。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>336</ID>
+      <DefaultText>[EN] Sagani frowns. "As much as I hate to say it, there are things I wish I didn't know. I was certainly happier when I believed that these five years might serve a purpose."
+[ZH] ​萨佳妮皱了皱眉。“我虽然很讨厌这样说，有的东西我我希望我不知道。在我还相信五年的时间可能会改变一些事情的时候，我还更开心一点。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>337</ID>
+      <DefaultText>[EN] The smear of paint across Sagani's face warps with a scowl. "It can't be that grim. The challenges we endure, the choices we make in the face of hardship - those things shape us."
+[ZH] ​萨佳妮整张脸上的油彩都因为她的愁容而扭曲。“不可能那么糟糕。我们所忍受的这些挑战，我们在困难面前做出的选择——那些事情塑造了我们。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>338</ID>
+      <DefaultText>[EN] The smear of paint across Sagani's face warps with a grim frown. "I'm afraid you're right."
+[ZH] ​萨佳妮整张脸上的油彩都因为她的愁容而扭曲。“恐怕你是对的。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>339</ID>
+      <DefaultText>[EN] "All that has come since... If the gods were not real then, perhaps they are now. Real enough to inspire." 
+[ZH] ​“自从那之后……如果诸神不是真的存在，也许他们现在真的存在。真实得足够起到鼓舞的作用。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>340</ID>
+      <DefaultText>[EN] Kana gazes at Iovara, expression unreadable. "But that's not... Is that the truth we've come for? That even the gods are false?" 
+[ZH] ​卡纳表情难以捉摸地看着爱欧瓦拉。“但是那不……那就是我们寻求的事实？连众神也是虚假的？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>341</ID>
+      <DefaultText>[EN] "You cannot mean that. Think what truths we have uncovered. All the answers we sought. It was hard, at times, but it was honest." 
+[ZH] ​“你不会是这个意思吧。想一想我们所发现的事实。我们找到的一切答案。有时很艰难，但起码那些都是真实的。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>342</ID>
+      <DefaultText>[EN] "The things we have seen, the stories we will tell... If there is truly nothing real in this world but that, I am still content." 
+[ZH] ​“我们已见之物，我们将讲之故事……如果除了那些以外，这个世界就没有真实的东西了，我依旧很满足。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>343</ID>
+      <DefaultText>[EN] "...Ha. She speaks as if it were a cruel truth, but think on it, my friend. All this time, all that power - Engwith did that. Kith did that. Conjured gods from nothing!" 
+[ZH] ​“……哈。她说得好像这是个残忍的事实，但是仔细想想，我的朋友。这么久的时间，那么大的力量——英格维仙干成的。人类干成的。凭空捏造出了神！”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>344</ID>
+      <DefaultText>[EN] Kana bows his head in thought. 
+
+"All of us, across Eora, are trying to survive. To make sense of the world. What could better bind us together than that struggle?" 
+[ZH] ​卡纳若有所思地点了点头。
+
+“我们所有人，艾欧拉各地的人，都在努力生存。想要让这个世界有意义。除了这份奋斗之外，还有什么能够更好地把我们连接在一起呢？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>345</ID>
+      <DefaultText>[EN] Kana Rua thinks a moment. And then his face splits in a toothy grin. "You have it wrong. The best stories are often lies. But they teach us something all the same."
+[ZH] ​卡纳·露瓦思考了一会。然后他的脸上露出了灿烂的笑容。“你理解错了。最好的故事往往都是谎言。但是它们仍然能教我们一些道理。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>346</ID>
+      <DefaultText>[EN] "Let aspirations and dreams bind us, rather than fear. Already we have built upon that thread, and made a tapestry. Would you unravel it?" 
+[ZH] ​“让愿望和梦想把我们连接在一起，而不是恐惧。我们已经把那种联接制造了出来，成功地团结了人们。你要把它拆开吗？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>347</ID>
+      <DefaultText>[EN] Kana shakes his head. "Don't look to me. Perhaps nothing binds us. Rauatai tears itself in two, clutching after truth." 
+
+"And I... I wish I could have sated my hunger for truth in the halls of the lore college." 
+[ZH] ​卡纳摇了摇头。“别看着我。也许并没有什么把我们连接在一起。努瓦泰把它自己一分为二，紧紧追逐着真相。
+
+“而我……我希望我在博学院的大厅能够满足我对真相的欲望。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>348</ID>
+      <DefaultText>[EN] "I... I don't know. I never found the answers I sought." 
+
+"But across every nation, the same gods hold sway. Something in the lie spoke to all of us. There is power in that, whatever else divides us." 
+[ZH] ​“我……我不知道。我从来没有找到过我寻找的答案。
+
+“但是穿过每一个过度，都是同样的诸神在统治。一种存在于谎言之中的东西。其中有一种力量，不管是什么把我们分开的。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>349</ID>
+      <DefaultText>[EN] "I... I don't know. I never found the answers I sought." 
+
+"But after all we have seen... I think the gods are not enough. Perhaps the threads are unraveling. The lie is too old." 
+[ZH] ​“我……我不知道。我从来没有找到过我寻找的答案。
+
+“但是我们毕竟找到了……我认为诸神还不够。也许这种连接正在被拆散。这个谎言实在太老了。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>350</ID>
+      <DefaultText>[EN] "I think maybe we are all meant to be divided. Every effort, every search for a single truth will end in failure - because there is no single truth." 
+
+Kana looks away. "We seek simple answers where there are none." 
+[ZH] ​“我认为也许我们都注定被分开。为了寻求真相所付出的所有努力和寻找都会付诸东流——因为根本就没有真相。”
+
+卡纳把目光挪开。“我们在没有答案的地方寻找答案。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>351</ID>
+      <DefaultText>[EN] "And perhaps we just need new stories, in these new times. Some new lie, to bring us all together again." 
+[ZH] ​“而且也许我们只是需要新的故事，在这新的时代。一些新的谎言，能够重新把我们团结起来。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>352</ID>
+      <DefaultText>[EN] "We'll find our own truths. Make them, if we must. We don't need an ancient lie to bolster us. United, the Engwithans created gods. Mortal men and women, coming together to do the impossible. Let us surpass them." 
+[ZH] ​“我们会找到我们自己的真相。如果有必要的话，我们就制造真相。我们不需要一个古老的谎言来支撑我们。英格维仙人团结了起来，于是创造出了神明。凡人们齐心协力，创造了奇迹。让我们超越他们吧。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>353</ID>
+      <DefaultText>[EN] "I don't need to see Beyond to find answers. Service to my family and their approval are all I need."
+[ZH] ​“我不需要去更高的地方寻求答案。我需要的只是服务我的家族，获得他们的认可。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>355</ID>
+      <DefaultText>[EN] "I have seen with my own eyes the deceptions of my goddess. The Watcher has shown me as much.
+
+"But it was not until now that I understood how truly desperate she was. The depths of her deception."
+[ZH] ​“我曾经亲眼看到过我的女神的骗局。灵视者也给我展示了那么多。
+
+“但是直到现在我才明白她是真的很绝望。明白了她的骗局的深层内幕。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>356</ID>
+      <DefaultText>[EN] "You speak of her deceptions, but what of your own? Was it her words that led you down your path, or was it the absence of her words, a gap that you filled with your own broken thoughts?"
+
+Beads of sweat coalesce on Durance's forehead and trickle down the sides of his face in streaming rivulets, as though he were a block of ice standing before a great pyre.
+[ZH] ​“你说起了她的骗局，那么你自己的呢？是她的话让你走上了你自己的道路，还是因为没有她的话，才让你自己的破碎的思绪填补了你的缺口？”
+
+杜兰斯的前额冒汗，汗珠像是小溪一般往他的脸两边滑落，他整个人就像是立在火堆前的一大块冰块。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>357</ID>
+      <DefaultText>[EN] "It is no offer of mine, this reality. It exists whether you accept it or not.
+
+"And these things you speak of, these ills in need of a cure. Ask yourself, if the gods had no influence, would these things exist at all? Or would the world be better off?"
+[ZH] ​“这是事实，而不是我的提议。不管你接不接受，它都存在。
+
+“还有你说的这些东西，这些急需治疗的疾病。问问你自己，如果神明没有造成影响，这些东西还会存在吗？或者说，这个世界就会变得更好吗？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>358</ID>
+      <DefaultText>[EN] "Threads spun from falsehoods tend to unravel on their own, my friend, for it is in our natures to seek truth."
+[ZH] ​“由谎言编织出来的团结，终究会自行毁灭，我的朋友，因为我们的天性就是寻求真相。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>360</ID>
+      <DefaultText>[EN] Iovara's mouth tightens and her brow furrows, a look of pity. Her eyes shift back and forth between each of yours, as if looking for something that would help her decide whether to speak.
+[ZH] ​爱欧瓦拉嘴唇紧闭、眉头紧皱，一幅怜悯的表情。她的视线在你的双眼之间来回移动，好像在寻找什么能够让她决定自己是否要发言的东西。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>361</ID>
+      <DefaultText>[EN] She looks at the Devil of Caroc, whose eyes gleam coldly in the pale glow.
+[ZH] ​她看着卡洛克恶魔，魔鬼的眼睛闪烁着冰冷的光芒。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>362</ID>
+      <DefaultText>[EN] She turns to Zahua, who regards her with the rapt attention of an altered mind.
+[ZH] ​她转向了扎奥华，他以一种改变了心灵对她全神贯注。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>363</ID>
+      <DefaultText>[EN] "What if your body is destined to outlive your purpose?"
+[ZH] ​“如果你存在的意义已经没了，而你的身体却还活着呢？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>364</ID>
+      <DefaultText>[EN] "What if some things can never be recovered, and no greater good comes from their loss?"
+[ZH] ​“如果有些东西失去了就无法再挽回，而且失去它们并不能产生更大的好处呢？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>365</ID>
+      <DefaultText>[EN] "And keep me caged up? Like you? I ain't gonna let my soul go to rot in this thing."
+[ZH] ​“一直把我关起来吗？就像你这样？我不会让我的灵魂在这样的东西里腐烂。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>366</ID>
+      <DefaultText>[EN] "You may have little choice in the matter. But as to your purpose, that choice is yours."
+[ZH] ​“在这个问题上，你几乎没什么选择。至于存在的目的，那由你来决定。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>367</ID>
+      <DefaultText>[EN] "We are not meant to hold onto things in this world. The sooner they pass, the sooner we may be free of them."
+[ZH] ​“我们不应该对这个世界上的东西太执着。它们逝去地越快，我们就越早得到自由。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>368</ID>
+      <DefaultText>[EN] "And yet you may never know a world other than this one."
+[ZH] ​“不过，你只能看到这个世界。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>369</ID>
+      <DefaultText>[EN] "Free yourself from all of it, and there may be nothing left for you."
+[ZH] ​“如果让自己彻底不在乎所有的事物，那你便什么都没有了。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>370</ID>
+      <DefaultText>[EN] "Nothing is truly lost when its influence remains."
+[ZH] ​“如果一个事物的影响还存在，那它本身就没有真正地消亡。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>371</ID>
+      <DefaultText>[EN] "All things pass in time, even influence. What of their purpose then?"
+[ZH] ​“所有的事物随着时间的流逝都会消亡，包括影响。那么他们的目的呢？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>372</ID>
+      <DefaultText>[EN] "Their existence can be forgotten, but never denied, even when their time has passed."
+[ZH] ​“他们的存在可能被遗忘，但却不能被否认，即便他们的时代可能已经过去了。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>373</ID>
+      <DefaultText>[EN] "They are no less valuable, their suffering no less beautiful."
+[ZH] ​“他们的价值并不会因此而减少，他们的苦难并不会因此而丧失色彩。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>374</ID>
+      <DefaultText>[EN] "The world marches forward without so much as a backward glance. Will you be able to do the same?"
+[ZH] ​“世界总是不断向前，很少有人会注意身后的事情。而你也能做到这些吗？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>375</ID>
+      <DefaultText>[EN] "Then it is for those who remain to carry their memory forward."
+[ZH] ​“那么，剩下的人们便只能带着记忆而继续前进。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>376</ID>
+      <DefaultText>[EN] "All things pass in time, even memory. What of their purpose then?"
+[ZH] ​“所有的事物，哪怕记忆，都早晚会逝去。那么它们的目的又如何呢？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>377</ID>
+      <DefaultText>[EN] She locks eyes with Maneha.
+[ZH] ​她眼睛锁定在玛奈哈身上。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>378</ID>
+      <DefaultText>[EN] "What if no god had the authority to relieve our burdens, or absolve our sins?"
+[ZH] ​“如果没有神能解除我们的负担，或是化解我们的罪恶呢？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>379</ID>
+      <DefaultText>[EN] "Are the gods any less important because we created them?" Maneha angles her head and screws up her expression.
+[ZH] ​“难道因为我们创造了这些神，它们的重要性就会减少吗？”玛奈哈抬起头来，表情十分复杂。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>380</ID>
+      <DefaultText>[EN] "Then I guess we'd have to seek those things from people." She crosses her arms, angling her head.
+[ZH] ​“我们只能从人们那里找到这个问题的答案。”她交叉双手，抬起头。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>381</ID>
+      <DefaultText>[EN] She shakes her head. "I spent a long time looking for a miraculous solution. 
+
+"But you can't undo the past any more than you can unspill a glass of wine. All you can do is move forward and try for better."
+[ZH] ​她摇了摇头。“我花费了很长时间，希望找到一种完美的解决方案。
+
+“但覆水难收，谁都不能改变过去。我们能做的，只有继续向前，并希望未来会更好。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>382</ID>
+      <DefaultText>[EN] "Many are the names of those who have died in despair, waiting for the help of the gods."
+[ZH] ​“他们中的很多人都死在绝望中，期待着神的帮助。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>383</ID>
+      <DefaultText>[EN] "And that's the hard part, isn't it? It's easy to close your eyes and pray to a god. Harder to open them and look into the face of someone you've hurt. Or someone who's hurt you."
+[ZH] ​“这才是最难的，不是吗？闭上眼睛向神祈祷很容易做到。但睁开眼睛看着那个你伤害的人，却是很难的。当然，那个人也可能伤害了你。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>384</ID>
+      <DefaultText>[EN] "If what you're saying is true, people made the gods because they needed forgiveness, guidance, grace. Things we're not so good at offering one another."
+[ZH] ​“如果你说的是真的，人们创造了神，因为他们需要原谅、指引、恩典。而这些东西，是我们没有办法互相提供的。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>386</ID>
+      <DefaultText>[EN] She thumps her chest. "For the first time in decades, I feel whole. And it was the power of a god that made me so."
+[ZH] ​她拍了拍胸脯。“几十年里头一次，我觉得自己完整了。而这是神的力量赐予我的。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>387</ID>
+      <DefaultText>[EN] Maneha nods. "Easier to endure when you at least know what you're up against."
+[ZH] ​玛奈哈点点头。“如果你能知道自己面对的是什么，那么忍受苦难就会容易一些。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>388</ID>
+      <DefaultText>[EN] "Power it may have been. But not the power of a god."
+[ZH] ​“它或许是一种力量。但并不是神的力量。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+  </Entries>
+</StringTableFile>

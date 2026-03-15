@@ -1,0 +1,203 @@
+<?xml version="1.0" encoding="utf-8"?>
+<StringTableFile xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <Name>quests\07_gilded_vale\07_qst_lords_of_a_barren_land</Name>
+  <EntryCount>28</EntryCount>
+  <Entries>
+    <Entry>
+      <ID>0</ID>
+      <DefaultText>[EN] Lord of a Barren Land
+[ZH] 不毛之地的领主</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>1</ID>
+      <DefaultText>[EN] Travel to Raedric's Hold.
+[ZH] 前往瑞德利克堡。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>2</ID>
+      <DefaultText>[EN] Confront Lord Raedric the VII inside Raedric's Keep.
+[ZH] 在瑞德利克堡中，对质瑞德利克七世。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>3</ID>
+      <DefaultText>[EN] Travel to Kolsc's hidden encampment.
+[ZH] 前往寇沙的隐藏营地。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>4</ID>
+      <DefaultText>[EN] Confront Kolsc.
+[ZH] 对质寇沙。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>5</ID>
+      <DefaultText>[EN] Return to Raedric's Hold.
+[ZH] 返回瑞德利克堡。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>10000</ID>
+      <DefaultText>[EN] Gilded Vale is ruled by Lord Raedric, who resides in the keep beyond the Esternwood. With the Dyrwood in the grip of the curse known as Waidwen's Legacy, he has resorted to harsh measures in order to root out the cause. It has made him enemies, many of whom would see him removed from power.
+[ZH] 饰金谷由瑞德利克领主统治，他的要塞位于东林地之外。因为鹿林已经染上了名为维德温的遗祸的诅咒，他采取了严厉的措施来根除起因。他的很多敌人都希望看到他失去权力。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>10001</ID>
+      <DefaultText>[EN] I was approached by a man who spoke against Lord Raedric's cruelty. He asked that I join him in his cause, and put an end to Raedric's rule. The keep lies east of the Esternwood, and will be heavily defended. It will be a considerable challenge to get inside.
+[ZH] 有个人接近我，表示反对瑞德利克领主这种暴行。他要求我加入他，并结束瑞德利克的统治。要塞位于东林地以东，防守森严。这将是一个相当大的挑战。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>10002</ID>
+      <DefaultText>[EN] I have reached Raedric's Hold. Lord Raedric waits somewhere within, but making my way inside will not be a simple task.
+[ZH] 我已经到达了瑞德利克堡。瑞德利克领主正等在某个地方，但杀进去不会是一个简单任务。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>10003</ID>
+      <DefaultText>[EN] I spoke to Lord Raedric, who had a different tale to tell. He has asked me to confront Kolsc about his plans to usurp the throne and leadership over Gilded Vale and its surrounding lands. Raedric says that Kolsc can be found within the wilds known as Magran's Fork. 
+[ZH] 我和瑞德利克领主谈话了，他讲述了一个不同的故事。他要我去找寇沙，对质他篡夺王座和领导饰金谷及其周围土地的计划。瑞德利克说可以在被称为玛珈岚岔路的野外找到寇沙。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>10004</ID>
+      <DefaultText>[EN] I have found the place where Kolsc and his allies meet. Kolsc waits within. It falls to me to decide his fate.
+[ZH] 我发现寇沙和他的盟友们见面的地方。寇沙等在里面。现在我要决定他的命运。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>10005</ID>
+      <DefaultText>[EN] I have slain Kolsc, and thereby eliminated the primary threat to Lord Raedric's rule. Raedric has promised a reward upon my successful return.
+[ZH] 我杀了寇沙，从而消除了瑞德利克领主统治的主要威胁。瑞德利克承诺在我凯旋后给我奖励。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>20000</ID>
+      <DefaultText>[EN] I've spoken with Nedmar, the high priest. He promised to grant me safe access to Raedric's throne room if I manage to free his former acolyte, Giacco, from the keep's prisons in the lower dungeons.
+[ZH] 我和大祭司耐德玛谈话了。他答应让我安全进入瑞德利克的王座大殿，只要我能去要塞地牢中释放他的前助祭贾克。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>20001</ID>
+      <DefaultText>[EN] I've spoken with Osrya, an animancer in the keep's dungeons. She has promised to open a secret passage to Raedric's quarters if I manage to dispose of Nedmar, the high priest of Berath. He resides within the upper floors of the keep.
+[ZH] 我和要塞地牢中的一位铸魂师奥瑟亚谈话了。她承诺将打开一条通向瑞德利克住处的秘密信道，只要我能处理掉贝拉斯的大祭司耐德玛。他就住在要塞的上层。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>20002</ID>
+      <DefaultText>[EN] 
+[ZH] </DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>20003</ID>
+      <DefaultText>[EN] Kolsc believes that a frontal assault upon the keep would be impossible. He suggested I attempt to find a way in through the sewers, at the eastern edge of the moat. Otherwise, perhaps I can find some way to access the upper floor of the castle where Nedmar, Kolsc's contact, resides.
+[ZH] 寇沙认为正面攻击要塞是不可能的。他建议我试图找到一种方法通过护城河东部边缘的下水道。或者也许我可以想办法进入城堡的楼上，寇沙的联系人耐德玛所在处。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>20004</ID>
+      <DefaultText>[EN] Kolsc believes that a frontal assault upon the keep would be impossible. He suggested I attempt to find a way in through the sewers, at the eastern edge of the moat. Alternately, I may be able to find some way to access the upper floor of the castle where Nedmar, Kolsc's contact, resides.
+[ZH] 寇沙认为正面攻击要塞是不可能的。他建议我试图找到一种方法通过护城河东部边缘的下水道。或者也许我可以想办法进入城堡的楼上，寇沙的联系人耐德玛所在处。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>20005</ID>
+      <DefaultText>[EN] I saved Giacco, Nedmar's young acolyte, and informed Nedmar of my success. The priest gave me a key with which I can open the door to the scriveners' quarters, and through it reach the chapel directly beside Raedric's throne room.
+[ZH] 我救了耐德玛年轻的助祭贾克，并通知了耐德玛我的成功。高阶牧师给了我一把钥匙使我能进入书记员的宿舍，通过它可以直接到达瑞德利克王座大殿旁边的教堂。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>20006</ID>
+      <DefaultText>[EN] I slew Nedmar, as promised, and informed Osrya of the deed. Osrya was grateful for my assistance, and opened a secret passage that leads directly into Raedric's chambers, which should provide easier access to his throne room.
+[ZH] 我如所承诺的杀了耐德玛并通知了奥瑟亚。奥瑟亚非常感激我的帮助并打开了一条秘密信道，可以直接进入瑞德利克的房间，这应该很容易到达他的王座大殿。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>20007</ID>
+      <DefaultText>[EN] I've found some Berathian robes. They may help me blend in with the priests on this floor.
+[ZH] 我找到些贝拉斯教徒的长袍，可以用来帮我混入这层楼的牧师中。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>20008</ID>
+      <DefaultText>[EN] Giacco has been slain. 
+[ZH] 贾克被杀了。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>20009</ID>
+      <DefaultText>[EN] I've killed Osrya, which makes it unlikely that she'll assist me in reaching Raedric.
+[ZH] 我杀死了奥瑟亚，因此她不可能会帮我找到瑞德利克了。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>20010</ID>
+      <DefaultText>[EN] I killed Nedmar, which has ended our bargain.
+[ZH] 我杀了耐德玛，也就终结了我们的交易。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>20011</ID>
+      <DefaultText>[EN] I have released Giacco from his cell.
+[ZH] 我已经从牢房放出了贾克。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>20012</ID>
+      <DefaultText>[EN] I have dealt with Nedmar. Osrya may appreciate the news.
+[ZH] 我解决掉了耐德玛。对这个消息，奥瑟亚应该会很开心。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>30000</ID>
+      <DefaultText>[EN] Lord Raedric VII is dead. Kolsc is now free to claim Raedric's Hold and its surrounding lands, including Gilded Vale.
+[ZH] 瑞德利克七世已经死了。寇沙现在获得了对瑞德利克堡及其周边土地的控制，包括饰金谷。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>30001</ID>
+      <DefaultText>[EN] I dealt with Kolsc, and informed Lord Raedric that he is free to rule the lands of Gilded Vale without further opposition from the usurper.
+[ZH] 我解决了寇沙，并通知瑞德利克领主他可以自由统治饰金谷的土地，不会有其他篡位者反对了。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>30002</ID>
+      <DefaultText>[EN] All the living heirs to the Raedric holdings have been slain by my hand. Gilded Vale will have to carry on without its 'saviors'.
+[ZH] 所有活着的瑞德利克继承人都被我亲手杀了。饰金谷的未来将没有“救世主”。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+  </Entries>
+</StringTableFile>

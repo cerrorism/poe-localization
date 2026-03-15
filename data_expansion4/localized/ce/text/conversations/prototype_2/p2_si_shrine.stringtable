@@ -1,0 +1,312 @@
+<?xml version="1.0" encoding="utf-8"?>
+<StringTableFile xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <Name>conversations\prototype_2\p2_si_shrine</Name>
+  <EntryCount>43</EntryCount>
+  <Entries>
+    <Entry>
+      <ID>1</ID>
+      <DefaultText>[EN] You stand within what looks to be a ruined shrine. The moss-covered remnant of an ancient statue lies before you.
+[ZH] ​你站在圣坛的废墟中。你面前是苔藓覆盖的古代雕像的残骸。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>2</ID>
+      <DefaultText>[EN] [Examine the statue.]
+[ZH] ​[检查雕像]</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>3</ID>
+      <DefaultText>[EN] [Leave.]
+[ZH] ​[离开]</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>7</ID>
+      <DefaultText>[EN] Only the broken legs and feet of the sculpture remain. Long grooves alongside it suggest that it could be moved. 
+
+Near the base of the statue, you discover a skull carved into the stone.
+[ZH] ​雕像只剩下断腿了。旁边的凹槽表明，它可以移动。
+
+在雕像基座附近，你发现了石头里雕刻着一个头骨。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>11</ID>
+      <DefaultText>[EN] [Examine the skull.]
+[ZH] ​[检查头骨]</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>14</ID>
+      <DefaultText>[EN] After several attempts, you realize the rusted lock is beyond your skill to bypass.
+[ZH] ​几次尝试后，你意识到自己对这把生锈的锁无能为力。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>15</ID>
+      <DefaultText>[EN] [Push the statue.]
+[ZH] ​[推动雕像]</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>17</ID>
+      <DefaultText>[EN] A skull is carved into the stone in intricate relief, its mouth agape. Peering closely, you notice a rusty keyhole between its jaws.
+[ZH] ​骷髅雕刻在石头上的样子很奇特，嘴巴大张着。仔细观察后，你发现下腭中央有个钥匙孔。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>19</ID>
+      <DefaultText>[EN] [Try the skull-handled key.]
+[ZH] ​[用骷髅把手的钥匙]</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>20</ID>
+      <DefaultText>[EN] [Pick the lock.]
+[ZH] ​[撬锁]</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>21</ID>
+      <DefaultText>[EN] [SkillCheck 0] pushes several tumblers into position with a series of rusty clicks and squeals. Suddenly, the ruined statue begins to move.
+[ZH] ​[SkillCheck 0]插入几个撬锁工具，锁里传来一系列生锈的滴答声。突然，雕像残骸开始移动。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>24</ID>
+      <DefaultText>[EN] After several attempts, you realize the rusted lock is beyond the skill of both you and your companions.
+[ZH] ​几次尝试后，你意识到自己和同伴对这把生锈的锁无能为力。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>25</ID>
+      <DefaultText>[EN] The displaced pedestal reveals a dark passage descending into the earth.
+[ZH] ​底座移动后出现了一条通向地下的黑暗信道。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>26</ID>
+      <DefaultText>[EN] The key slides easily into the socket. You turn it, and the ruined statue begins to move.
+[ZH] ​钥匙一下子就插入孔中。你转动钥匙，雕像开始移动。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>27</ID>
+      <DefaultText>[EN] The pedestal appears to be several hundred pounds of solid stone. You consider who would be best to push it.
+[ZH] ​底座似乎是几百磅重的石头。你考虑让谁去推。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>28</ID>
+      <DefaultText>[EN] [Ask [Slot 0] to push it.]
+[ZH] ​[叫[Slot 0]推]</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>29</ID>
+      <DefaultText>[EN] [Ask [Slot 1] to push it.]
+[ZH] ​[叫[Slot 1]推]</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>30</ID>
+      <DefaultText>[EN] [Ask [Slot 2] to push it.]
+[ZH] ​[叫[Slot 2]推]</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>31</ID>
+      <DefaultText>[EN] [Ask [Slot 3] to push it.]
+[ZH] ​[叫[Slot 3]推]</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>32</ID>
+      <DefaultText>[EN] [Ask [Slot 4] to push it.]
+[ZH] ​[叫[Slot 4]推]</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>33</ID>
+      <DefaultText>[EN] [Ask [Slot 5] to push it.]
+[ZH] ​[叫[Slot 5]推]</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>34</ID>
+      <DefaultText>[EN] [Slot 0] leans into the statue and pushes it. With a mighty groan, the chunk of stone slowly begins to slide along the grooves.
+[ZH] ​[Slot 0]倚身推雕像。石头发出隆隆巨响，开始沿着凹槽移动。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>35</ID>
+      <DefaultText>[EN] [Slot 0] pushes the statue, arms shaking and feet scrabbling for leverage. It doesn't budge.
+[ZH] ​[Slot 0]用尽全身力气推雕像。雕像一动不动。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>36</ID>
+      <DefaultText>[EN] [Slot 1] leans into the statue and pushes it. With a mighty groan, the chunk of stone slowly begins to slide along the grooves.
+[ZH] ​[Slot 1]倚身推雕像。石头发出隆隆巨响，开始沿着凹槽移动。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>37</ID>
+      <DefaultText>[EN] [Slot 1] pushes the statue, arms shaking and feet scrabbling for leverage. It doesn't budge.
+[ZH] ​[Slot 1]用尽全身力气推雕像。雕像一动不动。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>38</ID>
+      <DefaultText>[EN] [Slot 2] leans into the statue and pushes it. With a mighty groan, the chunk of stone slowly begins to slide along the grooves.
+[ZH] ​[Slot 2]倚身推雕像。石头发出隆隆巨响，开始沿着凹槽移动。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>39</ID>
+      <DefaultText>[EN] [Slot 2] pushes the statue, arms shaking and feet scrabbling for leverage. It doesn't budge.
+[ZH] ​[Slot 2]用尽全身力气推雕像。雕像一动不动。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>40</ID>
+      <DefaultText>[EN] [Slot 3] leans into the statue and pushes it. With a mighty groan, the chunk of stone slowly begins to slide along the grooves.
+[ZH] ​[Slot 3]倚身推雕像。石头发出隆隆巨响，开始沿着凹槽移动。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>41</ID>
+      <DefaultText>[EN] [Slot 3] pushes the statue, arms shaking and feet scrabbling for leverage. It doesn't budge.
+[ZH] ​[Slot 3]用尽全身力气推雕像。雕像一动不动。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>42</ID>
+      <DefaultText>[EN] [Slot 4] leans into the statue and pushes it. With a mighty groan, the chunk of stone slowly begins to slide along the grooves.
+[ZH] ​[Slot 4]倚身推雕像。石头发出隆隆巨响，开始沿着凹槽移动。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>43</ID>
+      <DefaultText>[EN] [Slot 4] pushes the statue, arms shaking and feet scrabbling for leverage. It doesn't budge.
+[ZH] ​[Slot 4]用尽全身力气推雕像。雕像一动不动。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>44</ID>
+      <DefaultText>[EN] [Slot 5] leans into the statue and pushes it. With a mighty groan, the chunk of stone slowly begins to slide along the grooves.
+[ZH] ​[Slot 5]倚身推雕像。石头发出隆隆巨响，开始沿着凹槽移动。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>45</ID>
+      <DefaultText>[EN] [Slot 5] pushes the statue, arms shaking and feet scrabbling for leverage. It doesn't budge.
+[ZH] ​[Slot 5]用尽全身力气推雕像。雕像一动不动。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>46</ID>
+      <DefaultText>[EN] [Don't attempt to push the pedestal.]
+[ZH] ​[不推雕像]</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>47</ID>
+      <DefaultText>[EN] You step back and take another look at the statue.
+[ZH] ​你退后，又观察了一下雕像。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>48</ID>
+      <DefaultText>[EN] [Use a hammer and chisel to gouge a hole near the statue.]
+[ZH] ​[用锤子和凿子在雕像旁边凿个洞]</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>49</ID>
+      <DefaultText>[EN] You chip away at the base of the statue. By the time your arms are numb from the ringing hammer blows, you've scratched out a hole just wide enough to fit three fingers. Air whistles through the gap, but whatever's on the other side, you won't be able to dig your way through it.
+[ZH] ​你凿开了雕像底座。无数次锤击后，你手臂发麻，凿出了个3个手指宽的洞。风从缝隙中呼啸着吹过，不管另一边是什么，你都没法挖通。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>50</ID>
+      <DefaultText>[EN] [Wedge a prybar under the statue to move it.]
+[ZH] ​[用撬棍撬动雕像]</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>51</ID>
+      <DefaultText>[EN] You place the prybar into the hole you chiseled. Leaning onto it with all your weight, you feel the statue slide and grind along the grooves.
+[ZH] ​你把撬棍插入刚刚凿出的孔中。你用全身重量压上去，感觉到雕像沿着凹槽移动了。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>52</ID>
+      <DefaultText>[EN] [Push it yourself.]
+[ZH] ​[自己推]</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>53</ID>
+      <DefaultText>[EN] You lean into the statue and push it. With a mighty groan, the chunk of stone slowly begins to slide along the grooves.
+[ZH] ​你倚身推雕像。石头发出隆隆巨响，开始沿着凹槽移动。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>54</ID>
+      <DefaultText>[EN] You push the statue, arms shaking and feet scrabbling for leverage. It doesn't budge.
+[ZH] ​你用尽全身力气推雕像。雕像一动不动。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>55</ID>
+      <DefaultText>[EN] Trigger Conv Node 55
+[ZH] </DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+  </Entries>
+</StringTableFile>

@@ -1,0 +1,173 @@
+<?xml version="1.0" encoding="utf-8"?>
+<StringTableFile xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <Name>quests\critical_path\act_1\cp_qst_gilded_vale</Name>
+  <EntryCount>22</EntryCount>
+  <Entries>
+    <Entry>
+      <ID>0</ID>
+      <DefaultText>[EN] The Gilded Vale
+[ZH] 饰金谷</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>1</ID>
+      <DefaultText>[EN] Journey to Gilded Vale.
+[ZH] 前往饰金谷</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>5</ID>
+      <DefaultText>[EN] Cross the Valewood.
+[ZH] 穿过谷林地</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>6</ID>
+      <DefaultText>[EN] Investigate the corpse of Caldara de Berranzi.
+[ZH] 调查卡塔尔菈·德·贝兰茨的尸体</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>7</ID>
+      <DefaultText>[EN] Get some rest.
+[ZH] 休息一下</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>8</ID>
+      <DefaultText>[EN] Speak with Magistrate Urgeat.
+[ZH] 与治安官厄吉特交谈</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>10000</ID>
+      <DefaultText>[EN] Gilded Vale is said to be one of the most prosperous villages in the Dyrwood, full of opportunities for work and wealth. I was told they're offering land to new settlers.
+[ZH] 据说饰金谷是鹿林最繁荣的村镇之一，那里有许多的就业机会和发财门路。听说他们正在向新移民提供土地。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>10001</ID>
+      <DefaultText>[EN] The road to Gilded Vale has been a long one, and it's not over yet. Thankfully, traveling by caravan has insulated me from some of the dangers of the Dyrwood.
+[ZH] 去饰金谷的路很长，而且还没走完。幸好，随车队旅行让我避免了鹿林的一些危险。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>10005</ID>
+      <DefaultText>[EN] I've reached the Valewood. The village of Gilded Vale lies just beyond.
+[ZH] 我终于抵达了谷林地，饰金谷村子就在不远处。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>10006</ID>
+      <DefaultText>[EN] Gilded Vale is nothing like the descriptions. I'm not sure what kind of work I'll find here, if any. Worse still, the strange visions haven't stopped.
+
+The local magistrate suggested that I seek the aid of an animancer. Unfortunately, the only one in Gilded Vale is hanging from a tree in the middle of town. I suppose it couldn't hurt to search the corpse.
+[ZH] 饰金谷跟描述的完全不一样。我甚至不确定自己能找到什么样子的工作，甚至找不到也说不定。更糟的是，奇怪的幻景也没有停止。
+
+当地的治安官建议我去找个铸魂师帮忙。不幸的是，饰金谷唯一的铸魂师，正吊死在镇中心的一棵树上。我想，搜一搜那具尸体或许也无妨。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>10007</ID>
+      <DefaultText>[EN] Magistrate Urgeat suggested that I have a rest at the inn while he looks into the matter of finding me a place to stay. Everything is at a standstill while he awaits word of the fate of Lord Raedric's baby. 
+
+Seems I've little choice but to wait and see what comes of it.
+[ZH] 治安官厄吉特建议在他帮我找到栖身之所前，我先住旅店休息休息。他在等待瑞德利克领主的孩子的命运的消息，而这期间，一切都陷入了停顿。
+
+似乎除了等待结果外没有别的选择。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>10008</ID>
+      <DefaultText>[EN] My rest was troubled by strange dreams... but perhaps Magistrate Urgeat will have resolved matters by now. It may be worth speaking with him once again.
+[ZH] 那些奇怪的梦还是扰得我睡不成……也许现在治安官厄吉特已经帮我解决问题了吧。有必要再去找他谈一谈。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>20000</ID>
+      <DefaultText>[EN] Traveling by caravan served my purposes for a time, but Odema and the others outlived their use. I'll make it to Gilded Vale on my own.
+[ZH] 乘车队的车只是我暂时的选择，而奥德玛和其他人已经没用处了。我将自己一个人去饰金谷。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>20001</ID>
+      <DefaultText>[EN] I was forced to flee into the ruins. The way back is blocked, so I'll have to hope there's another way out.
+[ZH] 我被迫逃进了遗迹。回去的路被堵住了，我只能希望还有另一条出路。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>20002</ID>
+      <DefaultText>[EN] I'm finally out of the ruins, but I'm not alone. Some strange, robed figures have gathered up ahead.
+[ZH] 我终于走出遗迹，但我不孤单。前方聚集了一些奇怪的穿着长袍的人影。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>20003</ID>
+      <DefaultText>[EN] The mysterious figures seem to have activated a strange machine. Something must have gone awry, for there was a sudden, blinding burst of energy. The robed strangers have been killed... and I have had strange visions I cannot explain. Hopefully I can find answers in Gilded Vale. 
+[ZH] 那些神秘人物似乎启动了一台奇怪的机器。一定是出了什么差错，因为突然爆发出一股耀眼的光芒。穿着长袍的陌生人被杀死了……我还看到了无法解释的奇怪幻象。但愿我在饰金谷能找到答案。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>20004</ID>
+      <DefaultText>[EN] I've finally reached Gilded Vale. It's not quite what I was expecting...
+[ZH] 我终于抵达了饰金谷。这里跟我想像的不太一样……</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>20005</ID>
+      <DefaultText>[EN] I am no longer welcome at the inn. I'll have to camp out until the magistrate hears back.
+[ZH] 我不再受旅店欢迎。我不得不露营，直到治安官给我回应。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>30000</ID>
+      <DefaultText>[EN] The situation has changed in Gilded Vale. After some problem with the birth of his child, Lord Raedric no longer offers land to travelers, and the magistrate has advised me that I am not welcome to settle here.
+[ZH] 饰金谷的情况发生了变化。瑞德利克领主的孩子出生后出现了一些问题，不再向旅行者提供土地。治安官也告诫我，我不受欢迎来这里定居。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>30001</ID>
+      <DefaultText>[EN] With the magistrate dead, there is little chance of finding a permanent dwelling in Gilded Vale. The only shelter I'll find there is at the inn.
+
+Fatigue has set in from my journey and the whispers seem only to get worse. Perhaps a night's rest will do my ailment some good.
+[ZH] 治安官死掉之后，几乎不可能在饰金谷找到一个永久的住所。唯一能庇护我的只有旅店。
+
+我的旅程留下了疲惫，而低语似乎只会变得更糟。也许晚上的休息会让我的疾病好起来吧。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>30002</ID>
+      <DefaultText>[EN] Now that I am deep underground in an Engwithan city with no obvious way back to the surface, it is unlikely I will be returning to Gilded Vale in the near future to discuss lodgings with the Magistrate.
+[ZH] 如今我身处英格维仙城市的深处，眼前没有明显的回地面路线，看来我短期内是无法回到饰金谷与治安官讨论住宿了。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>30003</ID>
+      <DefaultText>[EN] Magistrate Urgeat suggested that I have a rest at the inn while he looks into the matter of finding me a place to stay. Everything is at a standstill while he awaits word of the fate of Lord Raedric's Baby. Seems I've little choice but to wait and see what comes of it.
+[ZH] 治安官厄吉特建议，当他帮我去找可住的地方的期间，我先在旅店休息。但在他等待瑞德利克领主孩子的消息时，一切都停摆了。看来我别无选择，只能等待结果。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+  </Entries>
+</StringTableFile>

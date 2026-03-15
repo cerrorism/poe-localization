@@ -1,0 +1,176 @@
+<?xml version="1.0" encoding="utf-8"?>
+<StringTableFile xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <Name>quests\companions\companion_qst_sagani</Name>
+  <EntryCount>23</EntryCount>
+  <Entries>
+    <Entry>
+      <ID>0</ID>
+      <DefaultText>[EN] The Long Hunt
+[ZH] 漫长的狩猎</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>1</ID>
+      <DefaultText>[EN] Travel to the cliffs you saw in the vision.
+[ZH] 前往你在幻景中看到的那个悬崖</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>2</ID>
+      <DefaultText>[EN] Find the adra arch in the woods.
+[ZH] 在林中找到魂珀拱门</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>3</ID>
+      <DefaultText>[EN] Locate the forest from the latest vision.
+[ZH] 找到最新幻景中的那座森林</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>10000</ID>
+      <DefaultText>[EN] Sagani, a dwarf from the southern island of Naasitaq, has come to the Dyrwood searching for the reincarnation of Persoq, an elder from her village. She's been journeying for five years now.
+
+The other villagers gave her Persoq's adra figurine, which contains a piece of his soul. She's been using it to track him, but it's gotten harder to pinpoint his location as she's gotten closer. When she learned that I'm a Watcher, she asked for my help.
+
+When Sagani is traveling with me, my unique sensitivities will allow me to see traces of where Persoq - or whoever he is now - has been.
+[ZH] 来自南方纳斯塔寇岛屿的矮人萨佳妮，为了寻找村中长者佩索克的转世灵魂，远赴鹿林，一走就是五年。j
+
+村民交给她一尊内藏佩索克灵魂碎片的魂珀雕像。她一路依靠雕像追踪他的行踪，但随着距离越来越近，她却越难准确定位他的所在。当她得知我是位灵视者时，便请求我帮忙。
+
+当萨佳妮与我同行时，我的观魂能力能让我看见佩索克——无论他如今是谁——所留下的灵魂痕迹。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>10001</ID>
+      <DefaultText>[EN] When I examined the bear statuette, I felt as though I were standing atop cliffs overlooking the water. Persoq - whoever he is now - must be here.
+[ZH] 当我凝视那尊熊形雕像时，脑中浮现出自己站在悬崖上俯瞰海岸的景象。佩索克——转世后的他——肯定曾经在那里出现。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>10002</ID>
+      <DefaultText>[EN] Persoq had already left by the time we reached Pearlwood Bluff. But I saw another vision, and this time, he was deep in the woods, running toward an adra arch.
+[ZH] 但当我们抵达珍木崖时，佩索克已经离开。不过我又看到一幕幻象——他正深入树林间，朝一座魂珀拱门奔去。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>10003</ID>
+      <DefaultText>[EN] We found the adra arch at Elmshore, and I saw another vision. This time, Persoq was standing in a forest surrounded by blackened trees and crumbling ruins. He was with a group of Glanfathan hunters. 
+[ZH] 我们在榆树滨找到了那座魂珀拱门，又见到新一幕幻象：这次他身处一片焦黑森林与颓圮遗迹之间，身旁还有一群格兰芬瑟猎人。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>20000</ID>
+      <DefaultText>[EN] Pallegina recognized the place based on my description. She said she saw bluffs like these on the coast, just south of Defiance Bay, on her voyage to the Dyrwood.
+[ZH] 我向帕蕾吉娜描述了我的幻象。她回忆起在她去鹿林的路上，她曾在海岸边见过那些断崖，就在反抗湾的南部。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>20001</ID>
+      <DefaultText>[EN] The breeze smelled salty. These cliffs are near the ocean.
+[ZH] 海风带着咸咸的气息徐徐吹来。这些峭壁紧邻着大海。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>20002</ID>
+      <DefaultText>[EN] The deep ruts in the road suggested heavy wagon traffic. This place can't be far from a big city.
+[ZH] 路上的深深的马车车辙表明，它是条交通要道。这个地方一定离大城市不远。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>20003</ID>
+      <DefaultText>[EN] Edér had seen the arch before. He said it's on the shores of Bael Lake, on the opposite side as Twin Elms.
+[ZH] 艾德尔以前曾见过那座拱门。他说它就在橘湖的边上，和双榆城一样在对面那一边。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>20004</ID>
+      <DefaultText>[EN] I've heard of this arch. There are several adra pillars near it.
+[ZH] 我曾听说过这座拱门。它周围有几根魂珀柱子。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>20005</ID>
+      <DefaultText>[EN] Based on the moist soil and the river reed in the area, I'm guessing the arch is close to a large body of fresh water.
+[ZH] 从湿土和芦苇来看，这座拱门附近一定是大面积的淡水水域。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>20006</ID>
+      <DefaultText>[EN] Hiravias knew the forest I described. He said it's north of Twin Elms.
+[ZH] 席拉维亚斯认出了我描述的森林。他说那片林地位在双榆城的北方。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>20007</ID>
+      <DefaultText>[EN] The War of Black Trees had obviously touched this place. Many of the fiercest battles took place just outside Glanfathan cities and villages.
+[ZH] 那里显然曾受焦木之战波及——当年战事最激烈的几场战斗，正是在格兰芬瑟城镇与村落的外围打响。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>20008</ID>
+      <DefaultText>[EN] I think this forest is on the slope of a mountain somewhere. The ground was rocky, the trees were mostly evergreens, and the air was cool and thin.
+[ZH] 我判断那片森林应该位在某座山坡上。地势岩石嶙峋，林木以常绿树为主，空气冷冽稀薄。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>20009</ID>
+      <DefaultText>[EN] I overheard that the floodwaters have receded. We may stand a better chance of finding Persoq now.
+[ZH] 我听说洪水退了，我们现在或许更有机会找到佩索克。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>20010</ID>
+      <DefaultText>[EN] I have come to Pearlwood Bluff, which reminds me of the vision I had of Persoq. I will have to keep my eyes out for signs of him here.
+[ZH] 我来到珍木崖，这里与我曾见过关于佩索克的幻象极为相似。我得留意任何有关他留下的痕迹。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>30000</ID>
+      <DefaultText>[EN] We finally found Persoq. He was a stag, and he'd been wounded by hunters. Nevertheless, Sagani told him about the changes Massuk has been through and how the villagers have remembered him. I think the trial reaffirmed her sense of purpose.
+[ZH] 我们终于找到了佩索克。他如今成了一头牡鹿，且已被猎人射伤。即便如此，萨佳妮还是向他诉说了马苏克这些年来的变化，以及村民如何一直记得他。我想这次经历让她对自己的使命有了更深的确认。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>30001</ID>
+      <DefaultText>[EN] We finally found Persoq. He was a stag, and he'd been wounded by hunters. Nevertheless, Sagani told him about his family. I think the ordeal reminded her of how she misses her husband and children.
+[ZH] 我们终于找到了佩索克。他如今成了一头牡鹿，且已被猎人射伤。尽管如此，萨佳妮还是告诉了他，他的家人的情况。我想这份磨难使她更想念自己的丈夫和孩子们了。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>30002</ID>
+      <DefaultText>[EN] We finally found Persoq. He was a stag, and he'd been wounded by hunters. Sagani seemed to realize that this was merely a ritual for the comfort of her people back in Massuk. She recited the names of her fellow villagers, but I think she found the entire act rather meaningless.
+[ZH] 我们终于找到了佩索克。他如今成了一头牡鹿，且已被猎人射伤。萨佳妮似乎意识到这样做仅仅是为了满足马苏克人们愿望而举行的仪式而已。她一一叙述出那些村民的名字，但我想她自己也发现那样是毫无意义的。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>30003</ID>
+      <DefaultText>[EN] We never found Persoq's reincarnation.
+[ZH] 我们从未找到佩索克的化身。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+  </Entries>
+</StringTableFile>

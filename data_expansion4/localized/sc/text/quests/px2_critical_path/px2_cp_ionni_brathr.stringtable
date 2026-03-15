@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="utf-8"?>
+<StringTableFile xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+	<Name>quests\px2_critical_path\px2_cp_ionni_brathr</Name>
+	<NextEntryID>1</NextEntryID>
+	<EntryCount>15</EntryCount>
+	<Entries>
+		<Entry>
+			<ID>0</ID>
+			<DefaultText>无眼使徒的巢穴</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>1</ID>
+			<DefaultText>重造亚拜登之锤。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>2</ID>
+			<DefaultText>前往星痕谷。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>3</ID>
+			<DefaultText>设法到达伊奥尼·布拉瑟的碎片。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>4</ID>
+			<DefaultText>获得伊奥尼·布拉瑟底部的水晶。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>5</ID>
+			<DefaultText>击败海妖。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>6</ID>
+			<DefaultText>用亚拜登之锤击打伊奥尼·布拉瑟的水晶。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>10000</ID>
+			<DefaultText>昂德拉说，无眼使徒聚集在位于星痕谷的、伊奥尼·布拉瑟的一个碎块中，而如果我能到达这个地方，也许有办法阻止他们。
+
+但是，昂德拉建议我先去重造亚拜登之锤，以便能够召唤他们来走向自己的死亡。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>10001</ID>
+			<DefaultText>用我从修道院取得的亚拜登之锤的碎片，我有足够的金属来制造与原版相似的一个人类尺寸的版本。
+
+昂德拉相信这足以影响无眼使徒的行动。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>10002</ID>
+			<DefaultText>在星痕谷有伊奥尼·布拉瑟的巨大碎片。我必须去那摧毁无眼使徒的军队。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>10003</ID>
+			<DefaultText>位于星痕谷里的冻湖的中央附近，就是陨月“伊奥尼·布拉瑟”的碎片。在它里面有终结无眼使徒的办法。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>10004</ID>
+			<DefaultText>这里有大型的水晶贯穿着伊奥尼·布拉瑟的内核。我需要到那去并使用亚拜登之锤攻击它，而它应该可以让整个洞穴倒塌。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>10005</ID>
+			<DefaultText>昂德拉很久以前在星痕谷留下了一只海妖，以保护她的无眼使徒所休眠的这个地方。而现在，它挡在了我和我需要敲击的水晶之间。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>10006</ID>
+			<DefaultText>我必须使用亚拜登之锤，敲击在伊奥尼·布拉瑟中央的水晶，使洞穴倒塌并且彻底终结无眼使徒的威胁。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>30000</ID>
+			<DefaultText>我到达了伊奥尼·布拉瑟碎片底部的水晶处，然后使用亚拜登之锤敲打了它。</DefaultText>
+			<FemaleText/>
+		</Entry>
+	</Entries>
+</StringTableFile>

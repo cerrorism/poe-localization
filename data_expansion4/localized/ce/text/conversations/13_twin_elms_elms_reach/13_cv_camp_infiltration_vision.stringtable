@@ -1,0 +1,398 @@
+<?xml version="1.0" encoding="utf-8"?>
+<StringTableFile xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <Name>conversations\13_twin_elms_elms_reach\13_cv_camp_infiltration_vision</Name>
+  <EntryCount>46</EntryCount>
+  <Entries>
+    <Entry>
+      <ID>1</ID>
+      <DefaultText>[EN] "Stop right there."
+[ZH] “别动。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>2</ID>
+      <DefaultText>[EN] The phantom soldier raises his short sword to your chest. "You're in the wrong city... Inquisitor."
+[ZH] 幽魂士兵把短剑指向了你的胸口。“你出现在了一个错误的城市……审判官。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>3</ID>
+      <DefaultText>[EN] Trigger Conv Node 3
+[ZH] </DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>4</ID>
+      <DefaultText>[EN] "Did you think you wouldn't be recognized here, in your old home? I have seen your trials with my own eyes. I have seen you light pyres with good people tied to them. People I'd known many a year."
+
+He seizes you by the throat, and your airway tightens, whether real or imagined you cannot tell. "They deserve your confession." He raises the point of his sword, holding it a hair's breadth from your eye.
+[ZH] “难道你以为在这里，在你的老家，你不会被认出来吗？我亲眼看过你的审判。我见过你点燃火堆，上面绑着的都是好人。都是我认识多年的朋友。”
+
+他掐住你的喉咙，你的气管收紧，不论是真实还是幻觉，你都无法分辨。“他们值得你忏悔。”他举起剑尖，离你的眼睛仅一线之隔。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>5</ID>
+      <DefaultText>[EN] "Suros, what are you DOING?"
+
+Startled, the soldier releases you immediately and turns to face the speaker, a woman in a plain wool tunic, fully a head shorter than he but somehow seeming to tower over him. You have seen this woman's face before, but from afar, bloodied and burned as she lay stretched across an iron wheel. At the moment, it is marked only with concern.
+[ZH] “苏洛斯，你在做什么？”
+
+士兵吓了一跳，立刻放开你，转身面对说话的人。一个穿着朴素羊毛束腰外衣的女人，她比苏洛斯矮了一整个头，但其气势却压倒了他。你之前见过这女人的脸，但都是远远地看，当时她血肉模糊、被烧焦，躺在一架铁轮上。此刻，她的脸上只剩下担忧。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>6</ID>
+      <DefaultText>[EN] "If he is so poor an assassin as to approach an armed guard in daylight, I should have nothing to fear. I would hear what this man has to say."
+
+She stares him down until he can no longer face her. He turns away, sour-faced, watching you through sidelong glances, his knuckles white around the pommel of his sword.
+[ZH] “如果他是个刺客却蠢到在白天靠近士兵的话，那我还有什么好怕的呢？我想听听这个人要说什么。”
+
+她盯着他看，直到他无法再面对她。他转过身去，一脸不悦，用余光监视着你，握着剑柄的指关节泛白。</DefaultText>
+      <FemaleText>[EN] "If she is so poor an assassin as to approach an armed guard in daylight, I should have little to fear. I would hear what this woman has to say."
+
+She stares him down until he can no longer face her. He turns away, sour-faced, and pretends to be suddenly distracted by something far off.
+[ZH] “如果她是个刺客却蠢到在白天靠近士兵的话，那我还有什么好怕的呢？我想听听这个人要说什么。”
+
+她盯着他看，直到他无法再面对她。他转过身去，一脸不悦，用余光监视着你，握着剑柄的指关节泛白。</FemaleText>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>7</ID>
+      <DefaultText>[EN] "Why are you here, Inquisitor?"
+[ZH] “你为什么会在这里，审判官？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>8</ID>
+      <DefaultText>[EN] "Do I... know you?"
+[ZH] “我……认识你吗？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>9</ID>
+      <DefaultText>[EN] Iovara's eyes widen as she sees your face for the first time. "My own brother, returned home! I never dreamed this day would come."
+[ZH] 爱欧瓦拉看到你第一眼的时候，眼睛睁得很大。“我的亲哥哥，回家来了！我从来没有想像过这一天的到来。”</DefaultText>
+      <FemaleText>[EN] Iovara's eyes widen as she sees your face for the first time. "My own sister, returned home! I never dreamed this day would come."
+[ZH] 伊奥瓦拉看到你第一眼的时候，眼睛睁得很大。“我的亲姐姐，回家来了！我从来没有想像过这一天的到来。”</FemaleText>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>10</ID>
+      <DefaultText>[EN] Iovara's eyes widen as she sees your face for the first time. "Surely this is some trick of my mind. I did not expect to see you again."
+[ZH] 爱欧瓦拉的眼睛在第一次看清你的脸时睁大了。“这一定是我的幻觉。我没想到还能再见到你。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>11</ID>
+      <DefaultText>[EN] "I had no right to expect it. Not the way we left things."
+[ZH] “我没资格期待，尤其是在我们上次那样不欢而散之后。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>12</ID>
+      <DefaultText>[EN] [Lie] "I just wanted to see you again."
+[ZH] [说谎]“我只不过是想再看看你。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>13</ID>
+      <DefaultText>[EN] [Lie] "I've come to help you in any way I can."
+[ZH] [说谎]“我来是想尽我所能帮助你。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>14</ID>
+      <DefaultText>[EN] [Lie] "I've come to believe your teachings to be true."
+[ZH] [说谎]“我醒悟了，相信你所教导的是真的。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>15</ID>
+      <DefaultText>[EN] [Lie] "The evils I've done in the name of the Inquisition are too great for me to bear. I want to help you to end it."
+[ZH] [说谎]“我以宗教法庭所犯下的罪恶沉重得让我无法接受。我希望帮你结束它。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>16</ID>
+      <DefaultText>[EN] "Grand Inquisitor Thaos ix Arkannon dispatched me here to spy on you."
+[ZH] “大审判官撒奥斯·伊克斯·阿卡农派我来这里监视你。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>17</ID>
+      <DefaultText>[EN] [Lie] "I hoped we might have a fresh start."
+[ZH] [说谎]“我希望我们能够重新开始。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>18</ID>
+      <DefaultText>[EN] "A helpful inquisitor. A charming notion. If only all of you were so helpful."
+[ZH] “一位乐于助人的审判官。真是有意思。要是你们所有人都这么乐于助人就好了。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>19</ID>
+      <DefaultText>[EN] "I... hoped there might be another reason. But you are here and that is good enough on its own."
+[ZH] “我……本希望能是别的理由。但是你来了，而这本身已经很不错了。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>20</ID>
+      <DefaultText>[EN] "I realize there may be more to it than that for you, but I can't fault anyone for following their heart."
+[ZH] “我意识到那对于你的意义并不只是那些，但是我无法责怪一个跟从自己意愿的人。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>21</ID>
+      <DefaultText>[EN] "You do realize that when your grand inquisitor told you to convert, he meant for you to convert other people?
+
+"Any confusion aside, it is gratifying to see just how much sway the truth can hold."
+[ZH] “你应该意识到了吗，当你的大审判官让你皈依的时候，他的意思是让你去教导别人皈依？
+
+“撇开困惑不谈，看到真相能够经受住多少动摇，是令人高兴的事。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>22</ID>
+      <DefaultText>[EN] "It is... special to have an old pupil return to me. I must have done something right, even after having taught so much that was wrong."
+[ZH] “老学生回来找我……这感觉实在是太特别了。我在传授了那么多错误的知识之后，看来还是做过了一些好事吧。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>23</ID>
+      <DefaultText>[EN] "I made many mistakes in what I taught you in the past. I hope you will give me the chance to show you I've changed since then."
+[ZH] “我在过去传授给你的知识中犯了很多错误。我希望你能给我一个展示自己改过自新的机会。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>24</ID>
+      <DefaultText>[EN] "It's good to have an old friend back, all the same. It's lonelier than you might expect, changing your friends for followers."
+[ZH] “不管怎样，老朋友能回来总是好的。这比你想像得要更孤单，把你的朋友变成跟随者。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>25</ID>
+      <DefaultText>[EN] Iovara looks at you curiously. "This is a welcome surprise. It's been long since I've seen any of my old friends. And you, of all of them... I never would've expected."
+[ZH] 爱欧瓦拉好奇地看着你。“这真是个惊喜。我好久没有见到老朋友了。尤其是你……我从来没想到过。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>26</ID>
+      <DefaultText>[EN] "Whatever your reasons, I've missed you over all these years. Having you here now, at a time when I'm surrounded by strangers, is a wonderful gift."
+[ZH] “不管你为了什么理由，这么多年来我都一直想念着你。在我身边都是陌生人的时刻，现在你来这儿了，这真是一个美妙的礼物。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>27</ID>
+      <DefaultText>[EN] "But there are few things stronger than the bonds of family. I should never have doubted we'd be reunited one day."
+[ZH] “不过毕竟血浓于水，很少有比亲情更强的关系了。所以我坚信我们终有一天会团聚的。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>28</ID>
+      <DefaultText>[EN] "I thought for sure you were lost to me forever when I learned Thaos had declared an inquisition. It's a great relief to see that our family was not so easily torn apart."
+[ZH] “在听到撒奥斯宣布了一场宗教审判时，我本以为我可能会永远失去你了。能看到我们的家人没有那么轻易地被分开，真是个巨大的安慰。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>29</ID>
+      <DefaultText>[EN] "If only there were a simple way to do that, short of converting the grand inquisitor himself. But maybe your coming here suggests we are not as far off as I'd thought."
+[ZH] “除非有什么简单的办法能做到，而大审判官连让他自己皈依都做不到。但是你来到这里，也许意味着，我们之间没有我本以为的那么遥远。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>30</ID>
+      <DefaultText>[EN] "So much has happened since then. The Inquisition..."
+
+She looks downward, lost in thought. 
+
+"I suppose none of that matters now. You're here, after all."
+[ZH] “在那之后发生了好多事情。宗教法庭……”
+
+她失神地垂下头，恍惚了很久。
+
+“我觉得现在那都不重要了。毕竟，你来了。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>31</ID>
+      <DefaultText>[EN] "You've put yourself in great danger to do this for my sake. I'd never have asked it of anyone, especially one whose safety means so much to me."
+[ZH] “为了我，你冒了极大的风险。我本来绝不会让任何人为了我这么做的，尤其是这个人的安危对我来说如此重要。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>32</ID>
+      <DefaultText>[EN] "I am... surprised you would go to such lengths for me. You know I'd never have asked it of you."
+[ZH] “看到你为我想的这么周全，我很……惊讶。你知道的，我从没这么期望过你。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>33</ID>
+      <DefaultText>[EN] "Where are you from, Inquisitor?"
+[ZH] “你是从哪儿来的，审判官？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>34</ID>
+      <DefaultText>[EN] "Around here, actually."
+[ZH] “实际上就在这附近吧。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>35</ID>
+      <DefaultText>[EN] "Is that so? I meet so few these days. Many of my followers journey from other cities and kingdoms. And most of these soldiers were conscripted from the surrounding countryside.
+
+"I welcome the thought of having someone around who knew Creitum in better days."
+[ZH] “是这样吗？我这几天见过不少了。我的大批追随者从别的城市和王国涌来。这群士兵们大多是从别的村庄召集过来的。
+
+“我很欢迎那些在平和时期十分了解卡瑞图的人加入我们。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>36</ID>
+      <DefaultText>[EN] She looks harder at you. "I DO remember you. It was years ago, when I was a missionary. Before all this." She shakes her head.
+
+"Hard to imagine those days now, isn't it? What I wouldn't give."
+[ZH] 她更用力地看着你。“我*的确*记得你。那是几年前了，当时我还是一名传教士。在这一切发生之前。”她摇了摇头。
+
+“现在想想那段日子，真是不堪回首，对吧？What I wouldn't give.”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>37</ID>
+      <DefaultText>[EN] "Few of my followers are actually from these parts. And the soldiers were mostly conscripted from the countryside. It's a welcome thought to have someone around who knew Creitum in better days."
+[ZH] “我很少一部分追随者是来自这些地方的。士兵们大多数是从乡下应招来的。能有十分了解卡瑞图的成员，是件好事情。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>38</ID>
+      <DefaultText>[EN] "I would like for you to stay here in our camp as my guest."
+[ZH] “我很欢迎在我们营地里留下，作为我的客人。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>39</ID>
+      <DefaultText>[EN] No longer able to remain quiet, the soldier approaches Iovara and puts his hand on her shoulder, turning her aside. His voice is hushed but by no means private.
+
+"My Lady Iovara, I beg of you. This is an INQUISITOR! This is a desperate attempt on your life. The only way it can succeed is if you allow it to."
+[ZH] 士兵再也无法保持沉默，他走上前，手搭在爱欧瓦拉的肩上，将她拉到一旁。他的声音压得很低，但绝非私密。
+
+“爱欧瓦拉女士，我恳求您。这是一个审判官！这是要取你性命的一次铤而走险。它唯一能够成功的方式，就是你允许它成功啊。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>40</ID>
+      <DefaultText>[EN] She brushes his hand away with the calm grace of the resolute. "This is a missionary, same as I was. Taught the wrong things, as I was.
+
+"If I can't have faith in one man's ability to reason once he knows the truth, what hope do we have?"
+[ZH] 她以坚定而从容的优雅拨开他的手。“这是一位传教士，就如同我曾经一样。被教导了错误的事情，就如同我曾经一样。
+
+“如果我不能相信一个人一旦得知真相后，他能理性的能力，那我们还有什么希望呢？”</DefaultText>
+      <FemaleText>[EN] She brushes his hand away with the calm grace of the resolute. "This is a missionary, same as I was. Taught the wrong things, as I was.
+
+"If I can't have faith in one woman's ability to reason once she knows the truth, what hope do we have?"
+[ZH] 她以坚定而从容的优雅拨开他的手。“这是一位传教士，就如同我曾经一样。被教导了错误的事情，就如同我曾经一样。
+
+“如果我不能相信一个人一旦得知真相后，他能理性的能力，那我们还有什么希望呢？”</FemaleText>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>41</ID>
+      <DefaultText>[EN] "We have many former missionaries here. They are our most loyal, our most helpful. Many have died for us. These are not people we should be turning away.
+
+"And if the Inquisition wants my life they can have it. But they know as well as I do that my cause will not die with me."
+[ZH] “我们这里有很多前任传教士。他们对我们十分忠诚、给我们很大帮助。很多人肯为我们赴死。对他们这群人，我们不应拒之门外。
+
+“而如果宗教法庭想要我的命的话，尽管来拿吧。但是他们和我一样清楚，我的事业不会因为我的死亡就随之毁灭。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>42</ID>
+      <DefaultText>[EN] Iovara doesn't blink. "Are things as desperate as that over there? I'd never have known.
+
+"I hope your next assignment is more stimulating. Listening to my lectures is dull work for a spy."
+[ZH] 爱欧瓦拉眨也不眨眼。“那边就这么孤注一掷吗？我真是一无所知。
+
+“希望你下一个任务能更有趣些。对一个间谍来说，听我的传道授业可是件无聊差事。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>43</ID>
+      <DefaultText>[EN] Iovara beckons you somewhere behind her. "Come. We have much to talk about."
+[ZH] 爱欧瓦拉示意你跟随她到身后某处。“来吧。我们有很多话要谈。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>44</ID>
+      <DefaultText>[EN] "An assassin sent by the Inquisition, My Lady. Daring to approach our camp."
+[ZH] “这是宗教法庭派来的刺客，夫人。正胆大妄为地侵入我们的营地。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>45</ID>
+      <DefaultText>[EN] "My Lady, he ADMITS being a spy!"
+[ZH] “夫人，他本人都承认自己是间谍了！”</DefaultText>
+      <FemaleText>[EN] "My Lady, she ADMITS being a spy!"
+[ZH] “夫人，她本人都承认自己是间谍了！”</FemaleText>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>46</ID>
+      <DefaultText>[EN] "That should make him less of a threat, wouldn't you agree?
+
+"I have nothing to hide. All I see here is an opportunity to persuade someone who could help us."
+[ZH] “那他就构不成什么威胁了，你觉得呢？
+
+“我没什么可隐瞒的。我只看到了一个机会，一个劝说某人来帮助我们的机会。”</DefaultText>
+      <FemaleText>[EN] "That should make her less of a threat, wouldn't you agree?
+
+"I have nothing to hide. All I see here is an opportunity to persuade someone who could help us."
+[ZH] “那她就构不成什么威胁了，你觉得呢？
+
+“我没什么可隐瞒的。我只看到了一个机会，一个劝说某人来帮助我们的机会。”</FemaleText>
+      <GenderNeutralText/>
+    </Entry>
+  </Entries>
+</StringTableFile>

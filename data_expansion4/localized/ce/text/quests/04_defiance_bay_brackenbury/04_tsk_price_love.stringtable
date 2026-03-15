@@ -1,0 +1,172 @@
+<?xml version="1.0" encoding="utf-8"?>
+<StringTableFile xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <Name>quests\04_defiance_bay_brackenbury\04_tsk_price_love</Name>
+  <EntryCount>23</EntryCount>
+  <Entries>
+    <Entry>
+      <ID>0</ID>
+      <DefaultText>[EN] Far from Home
+[ZH] 离家路远</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>1</ID>
+      <DefaultText>[EN] Talk to Serel at the Salty Mast in Ondra's Gift.
+[ZH] 跟位于昂德拉福地的咸桅杆里的瑟蕊儿说话</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>2</ID>
+      <DefaultText>[EN] Return to Thristwn in Brackenbury.
+[ZH] 返回蕨堡区，去见瑟斯廷</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>3</ID>
+      <DefaultText>[EN] Return to Serel in Ondra's Gift.
+[ZH] 返回昂德拉福地，去见瑟蕊儿</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>4</ID>
+      <DefaultText>[EN] Return to Serel in Ondra's Gift.
+[ZH] 返回昂德拉福地，去见瑟蕊儿</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>10000</ID>
+      <DefaultText>[EN] I met a young Glanfathan named Thristwn at the Brackenbury inn. He and a prostitute named Serel worked together fleecing wealthy nobles until she came into possession of an Engwithan medallion. Now, she wants to sell it, but he wants to bring it home to his broken clan.
+[ZH] 在蕨堡区旅店我遇见一个叫瑟斯廷的年轻格兰芬瑟人，他和一个名叫瑟蕊儿曾一起合作敲诈富有的贵族，直到她得到一个英格维仙挂坠。现在，她想卖掉它，但是他想把这个挂坠带回家给他没落的氏族。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>10001</ID>
+      <DefaultText>[EN] Serel has the Engwithan medallion, but she won't give it up easily.
+
+She is a prostitute at the Salty Mast, a brothel in Ondra's Gift.
+[ZH] 瑟蕊儿拥有英格维仙挂坠，但她不会轻易地放手。
+
+她是昂德拉福地的妓院“咸桅杆”的一名妓女。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>10002</ID>
+      <DefaultText>[EN] I have the medallion. Thristwn is waiting for me at the inn.
+[ZH] 挂坠到手了。瑟斯廷正在旅店里等着我。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>10003</ID>
+      <DefaultText>[EN] I got rid of Thristwn. Serel will want to know that he won't interfere any more. She's waiting at the Salty Mast.
+[ZH] 我干掉了瑟斯廷。瑟蕊儿需要得知，他不会再干涉她的生活了。她在咸桅杆等待着。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>10004</ID>
+      <DefaultText>[EN] I got rid of Thristwn. Serel will want to know that he won't interfere any more. She's waiting at the Salty Mast.
+[ZH] 我干掉了瑟斯廷。瑟蕊儿需要得知，他不会再干涉她的生活了。她在咸桅杆等待着。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>20000</ID>
+      <DefaultText>[EN] The guards in the brothel told me to talk to Maea if I want to see Serel.
+[ZH] 妓院的警卫告诉我，如果我想看到瑟蕊儿就要去和梅娅谈话。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>20001</ID>
+      <DefaultText>[EN] Maea told me that Serel would cost one thousand pands for the night.
+[ZH] 梅娅告诉我，跟瑟蕊儿过夜将花费一千个铜板。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>20002</ID>
+      <DefaultText>[EN] Serel believes that she has more of a right to the medallion than Thristwn.
+[ZH] 瑟蕊儿认为她比瑟斯廷更应该获得挂坠。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>20003</ID>
+      <DefaultText>[EN] Thristwn suggested that I pay Maea if I want to speak with Serel.
+[ZH] 瑟斯廷说如果我想与瑟蕊儿说话就要向梅娅付钱。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>20004</ID>
+      <DefaultText>[EN] I sold the medallion to an animancer named Nans. Thristwn is going to be disappointed.
+[ZH] 我把挂坠卖给了一个名叫楠丝的铸魂师。瑟斯廷会失望的。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>30000</ID>
+      <DefaultText>[EN] I got the medallion for Thristwn. He thanked me and left to find his clan.
+[ZH] 我得到了瑟斯廷要的挂坠。他感谢我并离开去寻找他的氏族了。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>30001</ID>
+      <DefaultText>[EN] I convinced Thristwn to give up on the medallion. Serel is pleased to start afresh.
+[ZH] 我说服瑟斯廷放弃了挂坠。瑟蕊儿很高兴能重新开始。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>30002</ID>
+      <DefaultText>[EN] It wasn't easy, but I got the medallion for Thristwn. He was upset about the bloodshed, but he left to rejoin his clan.
+[ZH] 这并不容易，但我得到了瑟斯廷要的挂坠。他对流血事件很沮丧，但他离开去重新加入他的氏族了。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>30004</ID>
+      <DefaultText>[EN] I told Thristwn that I wouldn't get involved.
+[ZH] 我告诉瑟斯廷我不想掺和。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>30005</ID>
+      <DefaultText>[EN] I had to kill Thristwn so he would leave Serel alone. Serel was saddened by the news but decided to start afresh.
+[ZH] 我不得不杀死了瑟斯廷，这样瑟蕊儿才能彻底摆脱他。瑟蕊儿对这消息很难过，但还是决定重新开始。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>30006</ID>
+      <DefaultText>[EN] I decided to keep the medallion for myself rather than give it to Thristwn.
+[ZH] 我决定把挂坠留给自己而不是瑟斯廷。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>30007</ID>
+      <DefaultText>[EN] I lost the medallion before I returned to Thristwn. He was sad that it was gone and left to find his clan.
+[ZH] 我回去找瑟斯廷前失去了挂坠。他对此很伤心，并离开去找他的氏族了。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>30008</ID>
+      <DefaultText>[EN] I killed Thristwn and will not be able to collect a reward.
+[ZH] 我杀了瑟斯廷，无法获得奖励。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+  </Entries>
+</StringTableFile>

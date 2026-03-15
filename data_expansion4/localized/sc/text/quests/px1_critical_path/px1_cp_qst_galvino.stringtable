@@ -1,0 +1,131 @@
+<?xml version="1.0" encoding="utf-8"?>
+<StringTableFile xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+	<Name>quests\px1_critical_path\px1_cp_qst_galvino</Name>
+	<NextEntryID>1</NextEntryID>
+	<EntryCount>17</EntryCount>
+	<Entries>
+		<Entry>
+			<ID>0</ID>
+			<DefaultText>白际山的隐居者</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>1</ID>
+			<DefaultText>在锻钢要塞旁找到加尔维诺的房子。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>3</ID>
+			<DefaultText>在坚忍村找出一个村民，其灵魂祖先是锻钢要塞的矮人。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>4</ID>
+			<DefaultText>从锻钢要塞唤醒矮人灵魂。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>10000</ID>
+			<DefaultText>加尔维诺生活在锻钢要塞的阴影中。他可能知道关于城堡的一些消息。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>10001</ID>
+			<DefaultText>睿娜吉德说我可以找加尔维诺，这个人是个古怪的铁匠和铸魂师，住在锻钢要塞东边。欧德利克相信他可能可以告诉我一些关于城堡的有用消息。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>10003</ID>
+			<DefaultText>根据加尔维诺所说，如果我要进入锻钢要塞，那就需要它的颂词——在要塞还活跃时矮人用的一首诗歌。不幸的是，知道这首颂词的所有人都死了。
+
+然而，加尔维诺说坚忍村可能有那些矮人的灵魂后代——以我的能力，找到他们并不难。我可以通过唤醒那些灵魂之一来得知颂词。而那可能会使某人也遭受我……或者梅沃德一样的厄运。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>10004</ID>
+			<DefaultText>我已经找到了一个锻钢要塞的某人的直系灵魂后代。我现在就可以唤醒这个人，或者再在坚忍村寻找另外一个候选者。
+
+无论如何，我都要唤醒一个能告诉我锻钢要塞颂词的人。我应该可以通过直接跟这样一个古老的灵魂对话就唤醒它。
+
+够简单的，但是这样可能会对那个灵魂所寄居的村民造成不可预知的结果。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>20000</ID>
+			<DefaultText>加尔维诺给了我一个可能有用的东西。如果我对村民使用，它应该可以指示出灵魂血统有几百年的人。这不完美，但是可以缩小范围。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>20002</ID>
+			<DefaultText>奥雯娜，在总督居的女仆，她与一个名叫格瑞戈的矮人分享灵魂。他既腐败又虚伪，所以唤醒他可能会对那名害羞的女仆产生……有趣的后果。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>20003</ID>
+			<DefaultText>泰娜，矿山的老监工，她是名叫芝诺薇的坏脾气女人的灵魂后裔。鉴于芝诺薇的最终记忆非常暴力，唤醒她可能会有风险。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>20004</ID>
+			<DefaultText>或许镇上还有其他人可以唤醒。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>20005</ID>
+			<DefaultText>我已经找到加尔维诺的小屋，但是他不在那儿。或许值得四处查看一番。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>30000</ID>
+			<DefaultText>我从格瑞戈那里得知了颂词，他现在是一个在奥雯娜身上的灵魂，曾经是锻钢要塞作风不正的一个守卫队长。显然唤醒已经在给她产生着改变。
+
+颂词的诗句为：
+
+“锻钢之锤，轰然作响！铁砧之音，回荡深长。
+
+“砲台之墙，护我等造作，免于掠人与野者之害。
+
+“信仰亚拜登者，操铸于熔炉与烁火之间。”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>30001</ID>
+			<DefaultText>我从芝诺薇那里得知了颂词，她是一个在锻钢要塞生活了一辈子的矮人。我成功地在不伤害泰娜的情况下控制住了芝诺薇的强度。事实上，这位矿山老监工显然找到了一个新的能量源。
+
+颂词的诗句为：
+
+“锻钢之锤，轰然作响！铁砧之音，回荡深长。
+
+“砲台之墙，护我等造作，免于掠人与野者之害。
+
+“信仰亚拜登者，操铸于熔炉与烁火之间。”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>30002</ID>
+			<DefaultText>我从芝诺薇那里得知了颂词，她是一个在锻钢要塞生活了一辈子的矮人。不幸的是，芝诺薇占据了泰娜的身体并攻击我，我迫不得已杀了她。
+
+颂词的诗句为：
+
+“锻钢之锤，轰然作响！铁砧之音，回荡深长。
+
+“砲台之墙，护我等造作，免于掠人与野者之害。
+
+“信仰亚拜登者，操铸于熔炉与烁火之间。”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>30003</ID>
+			<DefaultText>我要找的女人已经死了，但是我成功地从她还未消散的灵魂中获悉颂词的消息。
+
+颂词的诗句为：
+
+“锻钢之锤，轰然作响！铁砧之音，回荡深长。
+
+“砲台之墙，护我等造作，免于掠人与野者之害。
+
+“信仰亚拜登者，操铸于熔炉与烁火之间。”</DefaultText>
+			<FemaleText/>
+		</Entry>
+	</Entries>
+</StringTableFile>

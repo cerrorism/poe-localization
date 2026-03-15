@@ -1,0 +1,138 @@
+<?xml version="1.0" encoding="utf-8"?>
+<StringTableFile xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <Name>conversations\px2_00_stalwart_village\px2_00_cv_renengild_redux</Name>
+  <EntryCount>17</EntryCount>
+  <Entries>
+    <Entry>
+      <ID>1</ID>
+      <DefaultText>[EN] "If it isn't the Hero of the White Forge." Renengild nods in greeting. She looks more relaxed than you've ever seen her.
+
+"You come back to check on your handiwork? Or are you just here to wish me a happy retirement?"
+[ZH] ​“这不是白铸炉的英雄么。”睿娜吉德点头示意。你从没见过她如此放松。
+
+“你是来查看自己的创造结果的吗？还是说只是来祝我退休愉快？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>2</ID>
+      <DefaultText>[EN] "Why did you retire?"
+[ZH] ​“你为什么退休了？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>3</ID>
+      <DefaultText>[EN] ""
+[ZH] ​“”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>4</ID>
+      <DefaultText>[EN] "What's on your mind?"
+[ZH] ​“你想要什么呢？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>5</ID>
+      <DefaultText>[EN] [Give her the svef shipment.] "I have proof that Feara, a woman at the Gréf's Rest, is a svef smuggler."
+[ZH] ​[将幻叶果货物交给她]“我有证据证明总督居中的那个女人费阿是个幻叶果走私犯。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>6</ID>
+      <DefaultText>[EN] "What can you tell me about Feara's expedition?"
+[ZH] ​“能像我讲讲菲娅菈的探险队吗？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>7</ID>
+      <DefaultText>[EN] "We've had smuggling problems out here for decades. Legitimate business dies out, and criminal rackets seize the roads like brambles."
+
+She takes the package and holds it up like a trophy kill.
+[ZH] ​“我们从数十年前就开始面对走私问题。所有正当生意都被挤死了，只剩下犯罪团体占据了所有的道路。”
+
+她结果包裹，把它高高举起犹如战利品一样。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>8</ID>
+      <DefaultText>[EN] "Isn't easy to separate the crooks from the genuine merchants. Or travelers. Or adventurers." She gives you a half-smile.
+[ZH] ​“有时候很难分辨谁是真正的商人，谁是骗子团伙。或者旅者和冒险者。”她对着你微微一笑。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>9</ID>
+      <DefaultText>[EN] "But you've done good work, and I thank you for it. Take this."
+[ZH] ​“但你做得很好。我必须酬谢你。给你。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>10</ID>
+      <DefaultText>[EN] "Don't mean this 'Feara' weren't part of an expedition, though. We get groups passing by sometimes, looking to try their luck."
+[ZH] ​“但不代表这位‘费阿’就没来过。我们这里经常有队伍经过，指望碰碰运气。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>11</ID>
+      <DefaultText>[EN] "Who? Sorry, I don't recall the name."
+
+Her brow furrows.
+[ZH] ​“谁？抱歉，我对这个名字没有印象。”
+
+她皱起眉头。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>12</ID>
+      <DefaultText>[EN] "And remember, I'm retired now." She winks.
+[ZH] ​“记住，我现在退出了。”她眨眼。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>13</ID>
+      <DefaultText>[EN] [Leave] "Farewell."
+[ZH] ​[离开]“再会吧。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>15</ID>
+      <DefaultText>[EN] "First ogres, then Readcerans, now this? I keep thinking we're due for a real break."
+[ZH] ​“首先是巨魔，然后是瑞德赛拉斯人，现在又是这个？我一直在想，我们早该有次真正的休息了。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>16</ID>
+      <DefaultText>[EN] "You've done it again. Hopefully we can enjoy some real peace now."
+[ZH] ​“你又做到了。但愿现在我们可以享受一丝真正的平静。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>17</ID>
+      <DefaultText>[EN] She stretches. "I've had enough of politics and town quarrels for this lifetime. So when Tarfos told me he was tired of the mines, I asked if he was ready to really get his hands dirty."
+[ZH] ​她伸展开来。“我这一生已经受够了政治和城镇的争吵。所以当塔佛斯告诉我，他厌倦了采矿场，我就问他，是否准备好了要真的弄脏他的手。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>18</ID>
+      <DefaultText>[EN] She smiles. "Almost feel sorry for the guy."
+[ZH] ​她笑了。“我几乎为这家伙感到可怜。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+  </Entries>
+</StringTableFile>

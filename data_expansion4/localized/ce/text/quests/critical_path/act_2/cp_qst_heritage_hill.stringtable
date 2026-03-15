@@ -1,0 +1,181 @@
+<?xml version="1.0" encoding="utf-8"?>
+<StringTableFile xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <Name>quests\critical_path\act_2\cp_qst_heritage_hill</Name>
+  <EntryCount>22</EntryCount>
+  <Entries>
+    <Entry>
+      <ID>0</ID>
+      <DefaultText>[EN] Undying Heritage
+[ZH] 不灭古迹</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>1</ID>
+      <DefaultText>[EN] Enter the tower in Heritage Hill.
+[ZH] 进入古迹岭的高塔</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>2</ID>
+      <DefaultText>[EN] Get to the top of the tower in Heritage Hill.
+[ZH] 前往古迹岭高塔的顶部</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>3</ID>
+      <DefaultText>[EN] Find out how the Engwithan machine in Heritage Hill works.
+[ZH] 查明古迹岭上的英格维仙机器是如何运转的</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>4</ID>
+      <DefaultText>[EN] Find Icantha.
+[ZH] 找到凯珊</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>6</ID>
+      <DefaultText>[EN] Deal with the Engwithan machine.
+[ZH] 解决英格维仙机器</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>7</ID>
+      <DefaultText>[EN] Find the tower.
+[ZH] 找到高塔</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>10000</ID>
+      <DefaultText>[EN] The Acolyte showed me a vision of an ancient tower in a derelict district of Defiance Bay. There was a strange man in the tower working on some kind of machine. I also saw a woman with a scar over her heart. I don't know where she is, but I suspect that she holds the key to whatever happened there.
+
+The Leaden Key was interested in this tower for a reason. I need to understand what it does if I'm to figure out their plans.
+[ZH] 侍祭向我展示了一个幻象，反抗湾一个废弃的地区有一座古老的高塔。塔里有个奇怪的男人正在摆弄某种机器。我还看到一个女人，胸口有一道伤疤。我不知道她在哪里，但我怀疑她掌握着那里发生的一切关键。
+
+灰钥社会对这座高塔感兴趣肯定是有原因的。如果我想弄清楚他们的计划，就需要了解这座高塔的作用。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>10001</ID>
+      <DefaultText>[EN] The tower I saw looms above the walls surrounding Heritage Hill. I hope to find the next piece of the puzzle there.
+[ZH] 我看到的高塔就在古迹岭四周的围墙后若隐若现。我希望能在那里找到拼图的下一块。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>10002</ID>
+      <DefaultText>[EN] The Acolyte's vision didn't prepare me for what I've found here. The whole district is crawling with reanimated corpses. Fighting my way to the top of the tower - and whatever awaits me there - won't be easy.
+[ZH] 眼前的景象远远超出了侍祭的幻景。整个街区都充斥着活死人的身影。要想杀出一条血路，登上那座高耸的塔楼，并面对那里的一切未知，绝非易事。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>10003</ID>
+      <DefaultText>[EN] I've found an ancient machine at the top of the tower. And, just as the Acolyte showed me, there's someone else up here.
+
+He may be able to tell me more about what happened here.
+[ZH] 我在塔顶找到一座古老的机器。正如侍祭所指引，这里还有其他人。
+
+他或许能够解答这里究竟发生了什么。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>10004</ID>
+      <DefaultText>[EN] I need to speak with Icantha in Heritage Hill. She apparently knows something important about the tower, which may be my key to understanding the Leaden Key's objectives. 
+
+That would explain why the Acolyte was worried about this woman.
+[ZH] 我得前往古迹岭找凯珊。她好像知道关于塔的重要信息，这可能是解开灰钥社目的关键。
+
+这也解释了为什么侍祭会担心这个女人。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>10006</ID>
+      <DefaultText>[EN] Now that I can understand the Engwithan language, I can return to machine at the top of Teir Nowneth and do something about the curse affecting Heritage Hill.
+[ZH] 如今我已掌握了英格维仙语，我终于可以重返高风之殿上面的机器，着手解除笼罩古迹岭的诅咒。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>10007</ID>
+      <DefaultText>[EN] The Leaden Key acolyte showed me an ancient tower near a cemetery in a neighborhood filled with run-down estates.
+
+Following this lead will require locating the tower. Asking around would be a place to start, perhaps among the patrolling justiciars who would know the city well.
+[ZH] 灰钥社助祭告诉我有一个古老的塔坐落在一个墓地旁边，而墓地位于一片破败的街区。
+
+寻找这些线索需要知道塔的位置。应该先问问周围的人，或许那些很了解这城市的判官会知道。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>20000</ID>
+      <DefaultText>[EN] The guard at the gate to Heritage Hill said I'd need special permission from Wyla at the keep in First Fires to enter.
+
+Of course, a hefty application of coin or violence might also convince him to let me in.
+[ZH] 驻守古迹岭大门的守卫说，我需要在火源区的怀娜的特殊许可，我才能被放行。
+
+当然，破费一大笔钱或着使用些武力，大概也会说服他让我进去。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>20001</ID>
+      <DefaultText>[EN] I've killed the gul that I saw at the top of the tower in the Acolyte's vision. I think he was trying to figure out how to operate the Engwithan machine. He obviously hadn't cracked it yet, but he may have something that can give me a chance.
+[ZH] 我杀死了那个在侍祭的幻象中出现在塔顶的尸鬼。我猜他正在试图弄清楚如何操作那个英格维仙机器。显然他尚未成功，但或许从他身上能找到一丝破局的契机。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>20004</ID>
+      <DefaultText>[EN] Aldhelm, the devolving animancer atop the tower, promised to show me a way to strengthen myself if I get the command words from Icantha and a source of sustenance for him.
+[ZH] 在高塔顶上，正在恶化的铸魂师亚亥姆许诺，只要我能取得凯珊的指令密语以及他所需的能量来源，他便会传授我增强自身实力的方法。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>20005</ID>
+      <DefaultText>[EN] Aldhelm has degenerated significantly - he looked ready to pounce on me when I tried to talk to him. If I want his help, I'll need to send a victim to him.
+[ZH] 亚亥姆已经严重恶化了——当我尝试与他说话时，他看起来好像准备要袭击我。如果我要他帮忙，我就得送给他一个受害者。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>20006</ID>
+      <DefaultText>[EN] I've found the pale woman from the acolyte's vision, but she is uninterested in helping me. Perhaps finding the man from the vision will give me better insight as to how to deal with her.
+[ZH] 我找到了那名在侍祭幻象中出现的苍白女子。然而，她对我的求助似乎毫无兴趣。也许，找到幻象中的那名男子，我才能获得应对她的线索。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>30000</ID>
+      <DefaultText>[EN] I learned that the Engwithan machines across the Dyrwood can be used to move souls. I also learned Engwithan, which means I can now operate them. I turned the machine atop Teir Nowneth off, which means that the souls in Heritage Hill can be returned to the cycle.
+[ZH] 我发现散落于鹿林里各处的英格维仙机器，竟能操控灵魂。我还学会了英格维仙语，得以操纵这些机械。我关闭了高风之殿上的机器，这意味着古迹岭的灵魂终于能回归轮回。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>30001</ID>
+      <DefaultText>[EN] I learned that the Engwithan machines across the Dyrwood can be used to move souls. I also learned Engwithan, which means I can now operate them. To prevent the machine from ever being used again, I sacrificed the trapped souls of Heritage Hill to destroy the machine.
+[ZH] 我发现散落于鹿林里各处的英格维仙机器，竟能操控灵魂。我还学会了英格维仙语，得以操纵这些机械。为了避免机器被别人使用，我用那些被困在古迹岭的灵魂毁灭了机器。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>30002</ID>
+      <DefaultText>[EN] I learned that the Engwithan machines across the Dyrwood can be used to move souls. I also learned Engwithan, which means I can now operate them. I used this machine to absorb the power of the souls stuck in Heritage Hill.
+[ZH] 我发现散落于鹿林里各处的英格维仙机器，竟能操控灵魂。我还学会了英格维仙语，得以操纵这些机械。我用这机器吸收了古迹岭里那些灵魂的力量。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+  </Entries>
+</StringTableFile>

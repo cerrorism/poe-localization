@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<StringTableFile xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <Name>conversations\01_defiance_bay_copperlane\01_bs_ilfa</Name>
+  <EntryCount>3</EntryCount>
+  <Entries>
+    <Entry>
+      <ID>1</ID>
+      <DefaultText>[EN] Ilfa nods at you, a pint in one hand and a mace slung over her shoulder.
+[ZH] ​纳法对你点点头，一手拿着啤酒，硬头锤挂在她的肩上。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>2</ID>
+      <DefaultText>[EN] "We just got back from the Black Meadow."
+[ZH] ​“我们刚从黑草甸回来。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>3</ID>
+      <DefaultText>[EN] "The drinks are better over at the Salty Mast, but Hurdy here doesn't care for crowds."
+[ZH] ​“这酒比咸桅杆的更好，但是赫迪不喜欢人群拥挤。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+  </Entries>
+</StringTableFile>

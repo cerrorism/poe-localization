@@ -1,0 +1,149 @@
+<?xml version="1.0" encoding="utf-8"?>
+<StringTableFile xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+	<Name>conversations\px2_03_abbey\px2_03_si_skel_hand_swing</Name>
+	<NextEntryID>1</NextEntryID>
+	<EntryCount>24</EntryCount>
+	<Entries>
+		<Entry>
+			<ID>1</ID>
+			<DefaultText>​除了裂谷中阴森的哀号打扰你的思绪外，周围一片寂静，你开始衡量自己的选择。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>2</ID>
+			<DefaultText>[检查周遭]</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>3</ID>
+			<DefaultText>[扔出抓钩]</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>4</ID>
+			<DefaultText>[荡过裂谷]</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>5</ID>
+			<DefaultText>[离开]</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>6</ID>
+			<DefaultText>​根据裂口的宽度与骸骨手的位置判断，你认为只要将钩绳投得够准，就能借此到达对面。
+
+虽然挂钩的定位可能有些棘手，但风势并不至于危及跨越的尝试。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>7</ID>
+			<DefaultText>​中指是个相当大的目标，但它正处于乱流中心，狂风可能将绳索与钩头吹离航线。
+
+负责投掷挂钩的人必须手指灵巧，才能确保成功命中。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>8</ID>
+			<DefaultText>​当你衡量投掷的难度时，风势短暂地减弱，只剩下深渊底部传来诡异低语般的风声。
+
+谁来扔出钩子？</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>9</ID>
+			<DefaultText>​你紧握绳索，荡过深邃的裂谷。尽管狂风呼啸、那根覆满冰霜的巨大骸骨手指传来令人不安的嘎吱声响，你依然安全地抵达了另一边。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>10</ID>
+			<DefaultText>​你站在裂谷边缘，正是先前在抓钩与那只位置恰到好处的巨型骸骨手帮助下跨越的地方。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>11</ID>
+			<DefaultText>[你亲自扔抓钩]</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>12</ID>
+			<DefaultText>[让[Slot 0]扔抓钩]</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>13</ID>
+			<DefaultText>[让[Slot 1]扔抓钩]</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>14</ID>
+			<DefaultText>[让[Slot 2]扔抓钩]</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>15</ID>
+			<DefaultText>[让[Slot 3]扔抓钩]</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>16</ID>
+			<DefaultText>[让[Slot 4]扔抓钩]</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>17</ID>
+			<DefaultText>[让[Slot 5]扔抓钩]</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>18</ID>
+			<DefaultText>​你抓准混乱气流之间的空档出手。抓钩在暴烈气流中划出诡异的弧线，绳索在后方拖曳成不规则的螺旋。
+
+尽管路径奇异，抓钩最终还是越过了那根中指，绳索牢牢缠绕在冰封的骨骼上。
+
+你试着拉了两下，确定它纹丝不动。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>19</ID>
+			<DefaultText>​你小心地让抓钩悬在手中，等待狂风稍歇的空档出手。趁着一个短暂的平静，你将抓钩往后摆动，准备借力向前抛去。
+
+然而就在你放手前，一股强风自裂谷中猛然冲出。你反射性地一缩，抓钩因此偏离了轨道，猛然撞上那根巨大的骸骨尺骨，发出一声几乎被风声吞没的脆裂响。
+
+你赶紧将绳索从深渊中收回，取回抓钩。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>20</ID>
+			<DefaultText>​[Specified 0]抓准混乱气流之间的空档出手。抓钩在暴烈气流中划出诡异的弧线，绳索在后方拖曳成不规则的螺旋。
+
+尽管路径奇异，抓钩最终还是越过了那根中指，绳索牢牢缠绕在冰封的骨骼上。
+
+[Specified 0]试着拉了两下，确定它纹丝不动。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>21</ID>
+			<DefaultText>​[Specified 0]小心地让抓钩悬在手中，等待狂风稍歇的空档出手。趁着一个短暂的平静，[Specified 0]将抓钩往后摆动，准备借力向前抛去。
+
+然而就在[Specified 0]放手前，一股强风自裂谷中猛然冲出。[Specified 0]反射性地一缩，抓钩因此偏离了轨道，猛然撞上那根巨大的骸骨尺骨，发出一声几乎被风声吞没的脆裂响。
+
+[Specified 0]赶紧将绳索从深渊中收回，取回抓钩。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>22</ID>
+			<DefaultText>​你站在一道被岁月撕裂的山峦裂缝边缘，裂缝所在的山上正矗立着那座修道院。呼啸的狂风自深邃的裂谷中传来，哀鸣般的声音暗示着从这边缘坠入下方幽暗孤寂之地的万丈深渊。
+
+在经年累月的冰霜中，一只巨大的骸骨手笨拙地悬挂在裂口上方。它的手指摊开，姿态仿佛凝固在死亡时的痛苦之中；冰霜将这一刻封存了数个世纪，早已腐朽殆尽的血肉不复存在。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>23</ID>
+			<DefaultText>​你回到了这道直通山腹深处的裂缝边缘。
+
+狂风自深渊底部呼啸而上，那只覆满冰霜的巨大骸骨手依旧高悬在裂口之上。</DefaultText>
+			<FemaleText/>
+		</Entry>
+	</Entries>
+</StringTableFile>

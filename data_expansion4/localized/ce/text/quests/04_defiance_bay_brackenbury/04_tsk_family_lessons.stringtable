@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="utf-8"?>
+<StringTableFile xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <Name>quests\04_defiance_bay_brackenbury\04_tsk_family_lessons</Name>
+  <EntryCount>10</EntryCount>
+  <Entries>
+    <Entry>
+      <ID>0</ID>
+      <DefaultText>[EN] Hard Feelings
+[ZH] 记恨</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>1</ID>
+      <DefaultText>[EN] Confront Kolfecg in Ondra's Gift.
+[ZH] 在昂德拉福地对质柯菲哲。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>2</ID>
+      <DefaultText>[EN] Return to Bricanta.
+[ZH] 回去见布瑞坎达。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>10000</ID>
+      <DefaultText>[EN] Bricanta Doemenel asked me to make an example out of a man named Kolfecg as a favor.
+[ZH] 
+
+布瑞坎达·多伊门内想请我帮个忙，让我拿一个叫做柯菲哲的男人杀鸡儆猴。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>10001</ID>
+      <DefaultText>[EN] Bricanta said that Kolfecg lives somewhere in Ondra's Gift. She told me I can handle him however I'd like.
+[ZH] 布瑞坎达说柯菲哲住在昂德拉福地的某个地方。她告诉我，我可以随意处置这家伙。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>10002</ID>
+      <DefaultText>[EN] I've dealt with Kolfecg. Bricanta will want to know what happened.
+[ZH] 我已解决了柯菲哲。布瑞坎达需要得知发生了什么。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>30000</ID>
+      <DefaultText>[EN] I've killed Kolfecg. Bricanta was pleased with my work.
+[ZH] 我杀了柯菲哲。布瑞坎达很高兴。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>30001</ID>
+      <DefaultText>[EN] I injured Kolfecg and warned him against insulting the Doemenels. Bricanta was happy with how I handled her problem.
+[ZH] 我打伤了柯菲哲并警告他，不要再侮辱多伊门内。布瑞坎达对于我处理这件事很高兴。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>30002</ID>
+      <DefaultText>[EN] I convinced Kolfecg to leave town and convinced Bricanta that I'd killed him. She was happy that he had been dealt with.
+[ZH] 我确信柯菲哲离开了这个镇子，让布瑞坎达知道了这件事，她对于我处理这件事感到欣慰。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>30003</ID>
+      <DefaultText>[EN] Bricanta is dead. This hurt my reputation with the Doemenel family and I can't collect any kind of reward from her.
+[ZH] 布瑞坎达死了。这让我在多伊门内家族的声誉受损，而我也不能从她那里拿到奖赏了。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+  </Entries>
+</StringTableFile>

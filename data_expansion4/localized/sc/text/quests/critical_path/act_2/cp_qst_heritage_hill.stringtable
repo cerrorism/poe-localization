@@ -1,0 +1,128 @@
+<?xml version="1.0" encoding="utf-8"?>
+<StringTableFile xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+	<Name>quests\critical_path\act_2\cp_qst_heritage_hill</Name>
+	<NextEntryID>1</NextEntryID>
+	<EntryCount>22</EntryCount>
+	<Entries>
+		<Entry>
+			<ID>0</ID>
+			<DefaultText>不灭古迹</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>1</ID>
+			<DefaultText>进入古迹岭的高塔</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>2</ID>
+			<DefaultText>前往古迹岭高塔的顶部</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>3</ID>
+			<DefaultText>查明古迹岭上的英格维仙机器是如何运转的</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>4</ID>
+			<DefaultText>找到凯珊</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>6</ID>
+			<DefaultText>解决英格维仙机器</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>7</ID>
+			<DefaultText>找到高塔</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>10000</ID>
+			<DefaultText>侍祭向我展示了一个幻象，反抗湾一个废弃的地区有一座古老的高塔。塔里有个奇怪的男人正在摆弄某种机器。我还看到一个女人，胸口有一道伤疤。我不知道她在哪里，但我怀疑她掌握着那里发生的一切关键。
+
+灰钥社会对这座高塔感兴趣肯定是有原因的。如果我想弄清楚他们的计划，就需要了解这座高塔的作用。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>10001</ID>
+			<DefaultText>我看到的高塔就在古迹岭四周的围墙后若隐若现。我希望能在那里找到拼图的下一块。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>10002</ID>
+			<DefaultText>眼前的景象远远超出了侍祭的幻景。整个街区都充斥着活死人的身影。要想杀出一条血路，登上那座高耸的塔楼，并面对那里的一切未知，绝非易事。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>10003</ID>
+			<DefaultText>我在塔顶找到一座古老的机器。正如侍祭所指引，这里还有其他人。
+
+他或许能够解答这里究竟发生了什么。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>10004</ID>
+			<DefaultText>我得前往古迹岭找凯珊。她好像知道关于塔的重要信息，这可能是解开灰钥社目的关键。
+
+这也解释了为什么侍祭会担心这个女人。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>10006</ID>
+			<DefaultText>如今我已掌握了英格维仙语，我终于可以重返高风之殿上面的机器，着手解除笼罩古迹岭的诅咒。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>10007</ID>
+			<DefaultText>灰钥社助祭告诉我有一个古老的塔坐落在一个墓地旁边，而墓地位于一片破败的街区。
+
+寻找这些线索需要知道塔的位置。应该先问问周围的人，或许那些很了解这城市的判官会知道。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>20000</ID>
+			<DefaultText>驻守古迹岭大门的守卫说，我需要在火源区的怀娜的特殊许可，我才能被放行。
+
+当然，破费一大笔钱或着使用些武力，大概也会说服他让我进去。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>20001</ID>
+			<DefaultText>我杀死了那个在侍祭的幻象中出现在塔顶的尸鬼。我猜他正在试图弄清楚如何操作那个英格维仙机器。显然他尚未成功，但或许从他身上能找到一丝破局的契机。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>20004</ID>
+			<DefaultText>在高塔顶上，正在恶化的铸魂师亚亥姆许诺，只要我能取得凯珊的指令密语以及他所需的能量来源，他便会传授我增强自身实力的方法。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>20005</ID>
+			<DefaultText>亚亥姆已经严重恶化了——当我尝试与他说话时，他看起来好像准备要袭击我。如果我要他帮忙，我就得送给他一个受害者。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>20006</ID>
+			<DefaultText>我找到了那名在侍祭幻象中出现的苍白女子。然而，她对我的求助似乎毫无兴趣。也许，找到幻象中的那名男子，我才能获得应对她的线索。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>30000</ID>
+			<DefaultText>我发现散落于鹿林里各处的英格维仙机器，竟能操控灵魂。我还学会了英格维仙语，得以操纵这些机械。我关闭了高风之殿上的机器，这意味着古迹岭的灵魂终于能回归轮回。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>30001</ID>
+			<DefaultText>我发现散落于鹿林里各处的英格维仙机器，竟能操控灵魂。我还学会了英格维仙语，得以操纵这些机械。为了避免机器被别人使用，我用那些被困在古迹岭的灵魂毁灭了机器。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>30002</ID>
+			<DefaultText>我发现散落于鹿林里各处的英格维仙机器，竟能操控灵魂。我还学会了英格维仙语，得以操纵这些机械。我用这机器吸收了古迹岭里那些灵魂的力量。</DefaultText>
+			<FemaleText/>
+		</Entry>
+	</Entries>
+</StringTableFile>

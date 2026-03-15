@@ -1,0 +1,200 @@
+<?xml version="1.0" encoding="utf-8"?>
+<StringTableFile xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <Name>quests\px1_critical_path\px1_cp_qst_durgans_battery</Name>
+  <EntryCount>24</EntryCount>
+  <Entries>
+    <Entry>
+      <ID>0</ID>
+      <DefaultText>[EN] Durgan's Battery
+[ZH] 锻钢要塞</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>1</ID>
+      <DefaultText>[EN] Travel to Stalwart.
+[ZH] 前往坚忍村。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>2</ID>
+      <DefaultText>[EN] Kill Darzir in Stalwart Village.
+[ZH] 杀死在坚忍村的达泽尔。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>3</ID>
+      <DefaultText>[EN] Speak with Renengild in her house.
+[ZH] 与睿娜吉德在她的房子里交谈。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>4</ID>
+      <DefaultText>[EN] Find a way to unlock Durgan's Battery.
+[ZH] 找到打开锻钢要塞的方法。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>5</ID>
+      <DefaultText>[EN] Open Durgan's Battery.
+[ZH] 打开锻钢要塞。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>6</ID>
+      <DefaultText>[EN] Speak to the Steward.
+[ZH] 与总管交谈。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>10000</ID>
+      <DefaultText>[EN] A letter has arrived at Caed Nua, addressed to its new ruler. The Steward believes it may present an interesting opportunity.
+[ZH] 有封信已经抵达努亚堡，是写给它的新主人的。总管相信这也许会是一个不错的机会。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>10001</ID>
+      <DefaultText>[EN] The people of Stalwart have asked me to open up Durgan's Battery, a deserted dwarven fortress, and find the White Forge. Their mayor, Renengild, will probably have more information on the matter. 
+
+
+Stalwart lies in the White March, and the journey will take several days.
+[ZH] 坚忍村的人要求我打开一个废弃的锻钢要塞，并找到白铸炉。他们的村长，睿娜吉德，可能对这件事有更多的了解。
+
+坚忍村位于白际山，而路途会花费几天的时间。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>10002</ID>
+      <DefaultText>[EN] I've reached the village only to find it embroiled in a desperate battle with ogres. If I kill the ogre leading the raid, Darzir, it should break the ogres' morale and cause them to retreat.
+[ZH] 我已经到达村子，却发现了它正陷入对巨魔的绝望战斗。如果我杀掉领导这次突袭的巨魔达泽尔，这应该能打击兽人的士气并让它们撤退。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>10003</ID>
+      <DefaultText>[EN] Renengild, the mayor of Stalwart, has summoned me to her house. No doubt she has additional information about Durgan's Battery and what I'll need to do to breach the keep.
+[ZH] 睿娜吉德，坚忍村的村长，召唤我前往她的房子。毫无疑问，她有关于锻钢要塞的更多消息，以及我需要做什么才能进入那要塞。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>10004</ID>
+      <DefaultText>[EN] Renengild told me that Durgan's Battery has been sealed shut since its original owners vanished over two hundred years ago. Stalwart has called many other adventuring companies to the area, but none have breached the fortress.
+
+My task is more complicated than it initially seemed, but Renengild and her son gave me a couple of leads. They suggested that I speak with Galvino, an animancer and smith, and confront Matron Beregan, the leader of a local ogre clan.
+[ZH] 睿娜吉德告诉我，自从200年前锻钢要塞的原始主人消失后，它就一直被牢牢封锁了。坚忍村曾经召集过很多冒险旅团来到这片区域，但是没有人进入要塞。
+
+我的任务比最初看起来的要更复杂，但是雷南吉尔特和她的儿子给了我几个线索。他们建议我与加尔维诺，一个铸魂师兼工匠，谈一谈，还有去对质当地巨魔氏族的领袖，主母贝拉刚。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>10005</ID>
+      <DefaultText>[EN] I'm ready to enter Durgan's Battery. I have the relief fragment that the Leaden Key expedition found and the cantec that I learned in Stalwart:
+
+"Hammers of Durgan, ring loud! May the anvil's deep music resound.
+
+"Walls of the Battery safeguard our works from marauder and wilder alike.
+
+"Abydon's faithful travail by the Forge and the fires that brighten the ore."
+[ZH] 我准备好进入锻钢要塞了。我有了灰钥社探险队所找到的浮雕碎片以及从坚忍村那得知的颂词：
+
+“锻钢之锤，轰然作响！铁砧之音，回荡深长。
+
+“砲台之墙，护我等造作，免于掠人与野者之害。
+
+“信仰亚拜登者，操铸于熔炉与烁火之间。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>10006</ID>
+      <DefaultText>[EN] The steward has requested my presence at Caed Nua, as she has a matter of some importance to discuss.
+[ZH] 总管请求我屈尊现身努亚堡，因为她有相当重要的事情要讨论。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>20000</ID>
+      <DefaultText>[EN] In the middle of the fight, I saw visions of dwarves in battle alongside me. They had disappeared by the time we finished dealing with the ogres.
+[ZH] 在战斗的当中，我看到了幻景，矮人与我并肩战斗。在我们解决完巨魔后他们就消失了。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>20001</ID>
+      <DefaultText>[EN] Matron Beregan's clan has set up camp in ice caves near town. Renengild believes that Beregan killed the previous expedition - the Leaden Key group. If they found anything useful, Beregan would have it.
+[ZH] 主母贝拉刚的氏族在附近城镇的冰穴里创建了营地。睿娜吉德相信贝拉刚杀了之前的探险队——灰钥社的小队。如果他们找到了什么有用的东西的话，它可能在贝拉刚手里。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>20002</ID>
+      <DefaultText>[EN] Galvino lives near Durgan's Battery. Uldric believes he may know something useful... if I can convince him to help me.
+[ZH] 加尔维诺就住在锻钢要塞附近。欧德利克相信他也许知道一些有用的消息……如果我能说服他帮我的话。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>20003</ID>
+      <DefaultText>[EN] I retrieved an anvil-shaped tile from the remains of the Leaden Key expedition.
+[ZH] 我从灰钥社探险队残骸中取得了一块铁砧形的贴砖。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>20004</ID>
+      <DefaultText>[EN] I met Galvino, who believes that Durgan's Battery is alive with the souls of its previous owners. He explained that I'll need to learn the cantec of Durgan's Battery.
+[ZH] 我会见了加尔维诺，他相信锻钢要塞充溢着它的前任主人们的灵魂。他解释说，我需要得知锻钢要塞的颂词。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>20005</ID>
+      <DefaultText>[EN] Renengild has advised me to speak to the patrons at the Gréf's Rest. The innkeeper there can provide me with a hot meal and a place to rest.
+[ZH] 睿娜吉德建议我，在总督居跟顾客们谈谈。旅店老板可以为我提供一碗热汤和一个休息的地方。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>20006</ID>
+      <DefaultText>[EN] I met Taena, the elderly mine overseer. She's a bit senile, but her experience will be important if Stalwart is ever to establish itself as a mining town once more.
+[ZH] 我会见了泰娜，年长的矿井监工。她有点太老了，但是如果坚忍村想要再一次把自己创建成采矿城镇，她的经验将会很有用。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>20007</ID>
+      <DefaultText>[EN] I met Taena, the elderly mine overseer. She's a bit senile, but her experience will be important if Stalwart is ever to establish itself as a mining town once more.
+[ZH] 我会见了泰娜，年长的矿井监工。她有点太老了，但是如果坚忍村想要再一次把自己创建成采矿城镇，她的经验将会很有用。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>30000</ID>
+      <DefaultText>[EN] I opened the door to Durgan's Battery. I can finally search it for the White Forge - and any other mysteries within.
+[ZH] 我打开了锻钢要塞的大门。我终于可以在此搜索白铸炉——以及在里面的任何其它秘密。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>40001</ID>
+      <DefaultText>[EN] I've been called to the White March to find the White Forge, which is believed to be locked inside Durgan's Battery, a deserted dwarven fortress. 
+
+The White Forge was used to make legendary arms out of Durgan steel, and the villagers of Stalwart are hoping to rediscover this process. In addition, something in Durgan's Battery has seized the attention of the Leaden Key.
+[ZH] 我被召唤去白际山以找到白铸炉，并且据说就被锁在了锻钢要塞内，一个废弃的锻钢要塞。
+
+白铸炉曾用锻钢制造出传奇武器，而坚忍村的村民希望能重新找到并恢复这套加工工艺。此外，锻钢要塞的某些东西也深深吸引了灰钥社的注意。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+  </Entries>
+</StringTableFile>

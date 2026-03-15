@@ -1,0 +1,268 @@
+<?xml version="1.0" encoding="utf-8"?>
+<StringTableFile xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <Name>conversations\14_burial_isle\14_si_burial_isle_pit</Name>
+  <EntryCount>31</EntryCount>
+  <Entries>
+    <Entry>
+      <ID>1</ID>
+      <DefaultText>[EN] A great pit lies in the shadow of the statue of Woedica. No light from the surface reaches the bottom, but even so, you catch flickers of a ghostly glow in the depths. 
+
+A wind from the pit buffets you. It isn't cold, but it raises goose flesh along your arms. The wind carries a whisper, low and sibilant.
+[ZH] ​一个深坑隐藏在娥狄卡的雕塑的阴影中。表面上的光没能进入底部，但是尽管如此，你还是在深处看到一丝幽灵般的光芒。
+
+从深处吹来的一阵风惊动了你。这风并不冷，但是它让你全身起鸡皮疙瘩。这阵风带来了一阵低语，声音很低，丝丝作响。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>3</ID>
+      <DefaultText>[EN] [Leave.]
+[ZH] ​[离开]</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>4</ID>
+      <DefaultText>[EN] [Jump into the pit.]
+[ZH] ​[跳进坑里]</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>5</ID>
+      <DefaultText>[EN] As you look into the pit, souls gather around you. They encase you in a cloud of essence that swirls around your body while you consider your next move.
+[ZH] ​就当你往坑里看的时候，灵魂们在你的身边聚集起来。正当你在考虑下一步的行动时，它们把你重重围绕在一片灵魂精粹组成的云中，这片云绕着你的身体旋转。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>6</ID>
+      <DefaultText>[EN] [Jump into the pit.]
+[ZH] ​[跳进坑里]</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>7</ID>
+      <DefaultText>[EN] You jump, trusting in the power and benevolence of unseen forces to carry you safely down.
+[ZH] ​你跳了下去，相信这股看不见的力量会让你安全着陆。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>8</ID>
+      <DefaultText>[EN] You jump, trusting in the promises of the gods and the power of the souls to bear you safely down.
+[ZH] ​你跳了下去，相信了诸神的诺言，相信灵魂们的力量会让你安全着陆。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>9</ID>
+      <DefaultText>[EN] [Flip, directing yourself back to the center of the pit.]
+[ZH] ​[翻跟头，让你自己重新回到深坑的中心]</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>10</ID>
+      <DefaultText>[EN] [Take control of the souls to guide yourself to safety.]
+[ZH] ​[夺取灵魂的控制权，以引导你回到安全处]</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>11</ID>
+      <DefaultText>[EN] [Brace yourself.]
+[ZH] ​[调整姿态，准备迎接碰撞]</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>12</ID>
+      <DefaultText>[EN] You steer yourself to the safety of open space.
+[ZH] ​你把自己引导到一个开阔的安全地带。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>13</ID>
+      <DefaultText>[EN] Bank Node 13
+[ZH] </DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>14</ID>
+      <DefaultText>[EN] Pallegina falls with you for a moment, but seems oddly buoyant during her slow descent, feathers fluttering silently along her arms and the sides of her face. Suddenly, her golden eyes grow wide and she shouts out, "Look out, [Player Name], the wall!"
+[ZH] ​帕蕾吉娜和你一起往下掉了一会，但是奇怪的是在她缓缓降落的时候似乎有一种浮力，她手上和脸上的羽毛静静拍打着。突然，她金色的眼睛变宽了，她大声地叫道，“小心，[Player Name]，墙！”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>15</ID>
+      <DefaultText>[EN] "The wall, [Player Name]!"
+[ZH] ​“墙，[Player Name]！”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>16</ID>
+      <DefaultText>[EN] "Mind the wall, [Player Name]! That'd leave all kinds of marks."
+[ZH] ​“注意墙，[Player Name]！那会留下各种各样的痕迹。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>17</ID>
+      <DefaultText>[EN] Nearby, Kana drifts downward at a rapid pace, carried by another glowing stream of souls. 
+
+"Ahh-! Why did I ever agree to this?!" Kana flails outwards briefly, then steadies, holding his arms out for balance. "It is hard to keep - [Player Name]! Look out - the wall!" 
+[ZH] ​在附近，卡纳快速地向下飘荡，由另一股灵魂的洪流带动着。
+
+“啊——！我当时怎么会同意了呢？！”卡纳短暂地向外偏，然后稳了下来，张开手臂以保持平衡。“很难保持——[Player Name]！小心——墙！”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>18</ID>
+      <DefaultText>[EN] You tuck your arms and legs into your torso and prepare yourself for impact. You strike the hard surface, and pain lances through your shoulder.
+
+Fortunately, the impact knocks you back to the center of the pit, and the souls around your body adjust to keep you there.
+[ZH] ​你把手脚都收拢到躯干，准备好迎接撞击。你撞上了坚硬的表面，接着痛楚像长枪一样扎进你的肩膀。
+
+幸运的是，这次撞击把你弹回了深坑的中心，然后你身边的灵魂们调整以保持你留在那里。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>20</ID>
+      <DefaultText>[EN] You manage to spread your arms and legs into an 'X,' steadying your position and the rate of your descent. You start to feel more comfortable until you notice that [SkillCheck 0] is still falling too fast.
+
+[SkillCheck 0] plummets, flailing and out of control. You could attempt a rescue, but the ground is approaching fast. It will take a feat of speed and agility to avoid injury.
+[ZH] ​你把手腿伸展成一个“×”，稳定住你的位置和你的下降速率。你开始感觉更舒服了，但接着你注意到[SkillCheck 0]还在快速坠落。
+
+[SkillCheck 0]垂直落下，失去控制。你可以尝试救援，但是地面越来越近了。必须要合适的速度和敏捷度才能避免受伤。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>21</ID>
+      <DefaultText>[EN] [Reach for a companion.]
+[ZH] ​[伸手去够同伴]</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>23</ID>
+      <DefaultText>[EN] Concentrating, you focus on the essence around you and knit it together in your mind. What was a jumble of souls becomes a single entity, coordinated and purposeful. It steers you to safety at the center of the pit.
+[ZH] ​你集中精神，感受自己身边的灵魂精粹，在心中将它们编织起来。散乱的灵魂集中成了一个实体，十分协调，而且目的明确。它让你安全地回到了深坑中心安全的地方。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>24</ID>
+      <DefaultText>[EN] You reach out and feel a hand, strong and sure, wrap around your forearm. It tugs you away from the wall just as you feel your toe graze something.
+[ZH] ​你把手伸出去，感觉到了一只手，强壮而坚定，抓住了你的手臂。它把你从墙边拖走，这时候你感觉自己的脚尖碰到了什么东西。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>25</ID>
+      <DefaultText>[EN] You manage to spread your arms and legs into an 'X,' steadying your position and the rate of your descent. 
+
+You reach the Court of the Penitents, millennia-old stones safely under your feet.
+[ZH] ​你把手腿伸展成一个“×”，稳定住你的位置和你的下降速率。
+
+你到达了忏悔之庭，脚下踩着有着千年历史的石头，让你感到安心。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>26</ID>
+      <DefaultText>[EN] [Do nothing.]
+[ZH] ​[什么都不做]</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>27</ID>
+      <DefaultText>[EN] [Dive for your companion.]
+[ZH] ​[前往你的同伴身边]</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>28</ID>
+      <DefaultText>[EN] [Command the souls holding your companion.]
+[ZH] ​[命令灵魂抓住你的同伴]</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>29</ID>
+      <DefaultText>[EN] You are too close to the bottom now and can only look on as [SkillCheck 0] tumbles, fighting to regain balance. You hear a pop and a cry of pain below. When you safely reach the bottom, you see [SkillCheck 0] bent over a knee.
+[ZH] ​你现在离底部太近了，只能看着[SkillCheck 0]一直坠落，努力重新获得平衡。你听到下方砰的一声，还有一声惨叫。当你安全地到达底部的时候，你看到[SkillCheck 0]跪在地上。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>30</ID>
+      <DefaultText>[EN] The ground is rising fast, but you are faster. You snatch [SkillCheck 0] out of free fall and into the cushion of your guiding souls.
+
+You reach the Court of the Penitents, millennia-old stones safely under your feet.
+[ZH] ​地面在快速上升，但你更快。你抓住了[SkillCheck 0]，使其不再自由落体，而是进入你的引路灵魂们的护垫中。
+
+你到达了忏悔之庭，脚下安全地踩着有着千年历史的石头。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>31</ID>
+      <DefaultText>[EN] The ground is rising fast, and you're not quite fast enough. You snatch [SkillCheck 0] out of freefall, but you're unable to regain control over your own momentum in time. You take the brunt of the impact, landing hard against the millennia-old stones of the Court of the Penitents.
+[ZH] ​地面在快速上升，而你却不够快。你抓住了[SkillCheck 0]，使其不再自由落体，而你自己却无法重新获得平衡。你承受住了冲击力，结结实实地撞在了忏悔之庭的千年古石上。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>32</ID>
+      <DefaultText>[EN] Your soul reaches toward the turbulent essence surrounding [SkillCheck 0]. Through the incredible force of your will, you are able to organize and bolster the lost souls enough to slow your companion's fall. [SkillCheck 0] reaches the bottom with a gentle thump.
+
+You reach the Court of the Penitents, millennia-old stones safely under your feet.
+[ZH] ​你的灵魂伸向被不安的灵魂精粹重重包围的[SkillCheck 0]。通过你那不可思议的精神力，你能够组织并维持那些失落的灵魂们来减慢你同伴降落的速度。[SkillCheck 0]柔和地降落到了底部。
+
+你到达了忏悔之庭，脚下安全地踩着有着千年历史的石头。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>33</ID>
+      <DefaultText>[EN] You quickly descend into darkness. You reach terminal velocity in a matter of seconds, and the only way you know you are falling is by the wind rushing past your ears. Your salvation will come soon, you hope.
+
+Even as you wonder about the capriciousness of gods and lost souls, your arm smashes against something - the wall of the pit, it seems. The pain is incredible, but you're distracted from the sting by the sudden disorientation. You're spinning, and your insides roil inside of you. 
+
+Finally, you begin to see something in flashes. A faint light. A wide circle. Chiseled stone.
+
+You hit the bottom, and your final vision of a speck of sky goes suddenly dark.
+[ZH] ​你快速地坠落进了黑暗中。在几秒内你达到了最快的速度，你得知自己在下坠的唯一方式是通过耳边呼呼的风。很快就会有人来救你，你盼望着。
+
+正当你猜测着诸神和失落的灵魂的无常的时候，你的手臂碰到了什么——似乎是坑洞的边缘。非常痛苦，但是更让你痛苦的是对方向的迷失。你在不停旋转，你身体里的内脏也被搅乱得乱七八糟。
+
+终于，你在光芒中看到了什么。一束昏暗的光线。一个宽大的圈。轮廓分明的石。
+
+你撞到了底部，而你看到的最后一样东西是突然变暗的一小片天空。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>34</ID>
+      <DefaultText>[EN] The sudden drop takes your breath away, but the souls catch you, encasing you in a shining, thrumming aura. But while they slow your descent, you can still feel that you are falling faster than you should.
+
+The essence flowing around you is strong but chaotic. You find yourself drifting toward the wall. 
+[ZH] ​突然地坠落让你失去呼吸，但是灵魂们抓住了你，把你包围在一个光环之中。但是当你下降的速度变慢的时候，你还是可以感觉到你下坠的速度还是很快。
+
+环绕着你的灵魂精粹，虽然很强大，但是也很混乱。你发现你自己正在向着墙边漂移过去。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+  </Entries>
+</StringTableFile>

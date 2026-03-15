@@ -1,0 +1,256 @@
+<?xml version="1.0" encoding="utf-8"?>
+<StringTableFile xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <Name>conversations\px2_05_wildernesses\px2_05_cv_captain_ogne</Name>
+  <EntryCount>32</EntryCount>
+  <Entries>
+    <Entry>
+      <ID>1</ID>
+      <DefaultText>[EN] "You've got an uncanny sense of timing, Lord [Player Name]. This one here's been after you all day."
+[ZH] “你的时机感真是神准，[Player Name]大人。这家伙找了你一整天。”</DefaultText>
+      <FemaleText>[EN] "You've got an uncanny sense of timing, Lady [Player Name]. This one here's been after you all day."
+[ZH] “你的时机感真是神准，[Player Name]女士。这家伙找了你一整天。”</FemaleText>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>2</ID>
+      <DefaultText>[EN] "Excuse me?"
+[ZH] “什么事？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>3</ID>
+      <DefaultText>[EN] "That's me. Very popular with the dead."
+[ZH] “那就是我。非常受亡者的欢迎。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>4</ID>
+      <DefaultText>[EN] "How can you be sure?"
+[ZH] “你怎么能这么肯定？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>5</ID>
+      <DefaultText>[EN] "Call it a hunch." Ogne's mouth twitches with the urge to smile.
+[ZH] “就把它当作是个肉瘤吧。”奥格内的嘴角抽动着，极力想要摆出一副笑脸。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>6</ID>
+      <DefaultText>[EN] "Hate to break your heart here, but there aren't so many orlans of means in Stalwart. Not hard to keep track."
+[ZH] “这么说可能会让你有些失望，不过在坚忍村，有门道的绒精并不多。要查起来并不困难。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>7</ID>
+      <DefaultText>[EN] "The dark looks you're getting from some of the locals, for one. Hard to miss."
+[ZH] “那些当地人看到你时摆出的那副阴沉的表情，真是想不注意到都难。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>8</ID>
+      <DefaultText>[EN] "Well, whoever this specimen was, she had the description of you down pretty good. And half the town starts whispering the moment you walk past. That helps."
+[ZH] “无论这个实验体到底是谁，反正她有关于你的详细描述。当你经过这里的时候，半个镇子的人都已经开始议论纷纷了。这算是给她帮了大忙。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>9</ID>
+      <DefaultText>[EN] "This woman was going about town asking about your whereabouts. Not in a polite sort of way, either." 
+[ZH] “这女人在镇上四处打听你的下落，态度可一点也不客气。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>10</ID>
+      <DefaultText>[EN] "Right..." Ogne gives you a confused look, then shrugs. 
+
+"Not sure popular's the word- seems like she had it out for you."
+[ZH] “是啊……”奥格内迷惑地看了你一眼，然后耸了耸肩。
+
+“我不知道具体的传言到底是什么，不过看来她已经给你弄出了不小的动静。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>11</ID>
+      <DefaultText>[EN] "Seems like they're not the only ones you've managed to tick off."
+
+Ogne toes at the nearby corpse with a boot.
+[ZH] “看来他们并不是唯一你想甩掉的对象。”
+
+奥格内用靴子戳了戳旁边的尸体。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>12</ID>
+      <DefaultText>[EN] "She got nervous in a hurry when we happened by, nearly took Roylan's head off."
+[ZH] “我们经过时，她突然紧张起来，差点把罗伊兰的头给砍了。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>13</ID>
+      <DefaultText>[EN] "I've never seen her before."
+[ZH] “我从来都没有见过她。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>14</ID>
+      <DefaultText>[EN] "Assassins aren't exactly out of the ordinary for me."
+[ZH] “刺客对我来说可不稀奇。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>15</ID>
+      <DefaultText>[EN] "Huh."
+[ZH] “哈。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>16</ID>
+      <DefaultText>[EN] "Sorry for the trouble."
+[ZH] “抱歉给你带来了麻烦。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>17</ID>
+      <DefaultText>[EN] "Not my problem."
+[ZH] “不关我的事。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>18</ID>
+      <DefaultText>[EN] "Doubt you missed out on much there. I'd suggest having a look at what she was carrying. See if you recognize anything."
+[ZH] “我也不知道你到底知道多少。不过，我建议你看看她携带的东西，说不定你还能想起点什么。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>19</ID>
+      <DefaultText>[EN] "Ah, no trouble. Put a good scare into Roylan, is all."  Ogne gestures at the corpse.
+
+"I'd suggest having a look at what she was carrying. See if you recognize anything."
+[ZH] “啊，这没什么。只是把罗伊兰吓得够呛。”奥格内指了指尸体。
+
+“我建议你看看她携带的东西，说不定你还能想起点什么。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>20</ID>
+      <DefaultText>[EN] Ogne looks a little disappointed.
+
+"...Well, I'd suggest having a look at what she was carrying. See if you recognize anything."
+[ZH] 奥格内看上去有些失望。
+
+“……那，我建议你看看她携带的东西，说不定你还能想起点什么。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>21</ID>
+      <DefaultText>[EN] "Not anymore, you mean." Ogne shrugs.
+
+"Just thought you deserved a warning. Looks like someone out there has it in for you."
+[ZH] “没别的了么？”奥格内耸了耸肩。
+
+“我只是觉得应该给你提个醒。看来有什么人和你有过节。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>22</ID>
+      <DefaultText>[EN] "I'll bet. Well, I'd suggest having a look at what she was carrying. See if you recognize anything." 
+[ZH] “我猜也是。嗯，我建议你看看她身上带了什么东西，说不定能认出点什么。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>23</ID>
+      <DefaultText>[EN] "Everything all right? Still dodging assassins?"
+[ZH] “一切都还好吗？还在躲避刺客的追杀？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>24</ID>
+      <DefaultText>[EN] "Is there any bogland between here and Eir Glanfath? Somewhere with old ruins." 
+[ZH] “从这里到艾尔·格兰芬瑟之间有没有什么沼泽？有废墟的那种。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>25</ID>
+      <DefaultText>[EN] [Leave] "Farewell."
+[ZH] [离开]“再会吧。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>26</ID>
+      <DefaultText>[EN] Ogne blinks. "Hell of a question."
+
+"If you follow the river back towards Caed Nua, you'll come across a good stretch of swamp. Best I can do for you."
+[ZH] 奥格内眨了一下眼。“这我说不太清楚。
+
+“如果你沿着河朝努亚堡的方向走，你确实能经过一大片沼泽。除此之外，我就没什么情报了。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>27</ID>
+      <DefaultText>[EN] A few town guards stand arrayed around a sprawled corpse. One of them turns as you approach, giving you a nod.
+[ZH] 几名城镇守卫卫兵围绕着一具摊倒在地上的尸体站成一圈。其中一名卫兵在你走近时转过身，向你点了点头。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>28</ID>
+      <DefaultText>[EN] "That sounds familiar." Aloth slowly turns his head to regard you.
+[ZH] “听起来有点耳熟。”亚洛斯缓缓转过头，看着你。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>29</ID>
+      <DefaultText>[EN] Maneha raises an eyebrow. "You might've mentioned that before..."
+[ZH] 玛奈哈抬起了一条眉毛。“你应该早点说……”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>30</ID>
+      <DefaultText>[EN] Bank Node 30
+[ZH] </DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>31</ID>
+      <DefaultText>[EN] Sagani squints at the corpse. "Looks bigger than the last one."
+[ZH] 萨佳妮斜眼看了一眼尸体。“看上去要比上次的大。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>32</ID>
+      <DefaultText>[EN] "Amateur."
+[ZH] “太业余了。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+  </Entries>
+</StringTableFile>

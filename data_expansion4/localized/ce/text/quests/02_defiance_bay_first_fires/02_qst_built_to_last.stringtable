@@ -1,0 +1,119 @@
+<?xml version="1.0" encoding="utf-8"?>
+<StringTableFile xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <Name>quests\02_defiance_bay_first_fires\02_qst_built_to_last</Name>
+  <EntryCount>16</EntryCount>
+  <Entries>
+    <Entry>
+      <ID>0</ID>
+      <DefaultText>[EN] Built to Last
+[ZH] 锻造不朽</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>1</ID>
+      <DefaultText>[EN] Go to the scriveners' dormitory in Copperlane.
+[ZH] 去铜板巷的书记员宿舍</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>2</ID>
+      <DefaultText>[EN] Find Vianna.
+[ZH] 找到薇安娜</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>3</ID>
+      <DefaultText>[EN] Search for Vianna in Ondra's Gift.
+[ZH] 到昂德拉福地寻找薇安娜</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>4</ID>
+      <DefaultText>[EN] Recover Vianna's research from the Dozens.
+[ZH] 从十二人众手里追回薇安娜的研究</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>5</ID>
+      <DefaultText>[EN] Give Vianna's research to Dunstan.
+[ZH] 把薇安娜的研究交给邓斯坦</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>10000</ID>
+      <DefaultText>[EN] Commander Clyver of the Knights of the Crucible has a plan to address the shortage of trained soldiers. He's asked Forge Master Dunstan to construct forge knights - soldiers made from suits of armor. Dunstan has crafted the armor, and now he just needs the research from Vianna to complete the project. 
+[ZH] 坩埚骑士的正法长克莱维有一项解决训练士兵短缺的计划。他要铸师邓斯坦制造锻炉骑士——由盔甲制成的士兵。邓斯坦已经打造了盔甲，现在他只需要薇安娜的研究来完成这个项目。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>10001</ID>
+      <DefaultText>[EN] Clyver asked me to meet with Vianna, a student of animancy. She's compiled the research that should enable Dunstan to finish the forge knights. Clyver said that she lives in the dormitory with the other scriveners, but his novitiates haven't been able to find her lately.
+[ZH] 克莱维请我找到一位名叫薇安娜见面的铸魂学学生。据说她完成了可以让邓斯坦完成锻炉骑士计划的关键研究。克莱维说她和其他书记员住在宿舍里，但是他的见习骑士最近都找不到她。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>10002</ID>
+      <DefaultText>[EN] I've found the scriveners' dormitory. Based on what Clyver told me, Vianna - and her research - should be in here somewhere.
+[ZH] 我找到了书记员的宿舍。根据克莱维说的，薇安娜和她的研究应该就在这里。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>10003</ID>
+      <DefaultText>[EN] I learned that Vianna was going to meet a woman named Clessia in Ondra's Gift. They were planning to meet in an empty house on the northern end of the district.
+[ZH] 我打听到薇安娜要去昂德拉福地与一位名叫克莱希娅的女人见面。她们计划在该区北端的一座空房子里碰头。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>10004</ID>
+      <DefaultText>[EN] Vianna was tricked by members of the Dozens. Now, they're interrogating her about her research for the Crucible Knights. The ringleader must have confiscated her notes.
+[ZH] 薇安娜被十二人众骗了。现在他们正在审问她关于为坩埚骑士进行的研究。他们的首领肯定没收了她的研究笔记。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>10005</ID>
+      <DefaultText>[EN] I retrieved Vianna's notes. Dunstan is waiting for them back in Crucible Keep in First Fires.
+[ZH] 我拿到了薇安娜的笔记。邓斯坦正在等待它们回到火源区的坩埚堡。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>20000</ID>
+      <DefaultText>[EN] I asked Dunstan about the forge knights that he's working on. He seemed to harbor reservations about the project.
+[ZH] 我询问了邓斯坦他正在研究的锻炉骑士。关于此事他似乎对我有所保留。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>20002</ID>
+      <DefaultText>[EN] I overheard a couple of scriveners talking about Vianna's recent disappearance. It sounds like her room was the last one on the right.
+[ZH] 我偶然听到几个书记员在谈论薇安娜的消失。听上去她的房间就在右边最后一个。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>30000</ID>
+      <DefaultText>[EN] I delivered Vianna's research to Dunstan. He can now complete the forge knights.
+[ZH] 我把薇安娜的研究交给了邓斯坦。他现在可以完成锻炉骑士了。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>30001</ID>
+      <DefaultText>[EN] Dunstan is dead. He won't be able to complete the forge knights for the Crucible Knights.
+[ZH] 邓斯坦死了。他现在无法为坩埚骑士完成锻炉骑士了。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+  </Entries>
+</StringTableFile>

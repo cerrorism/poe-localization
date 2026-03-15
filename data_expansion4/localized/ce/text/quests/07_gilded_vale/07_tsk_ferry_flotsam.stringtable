@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="utf-8"?>
+<StringTableFile xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <Name>quests\07_gilded_vale\07_tsk_ferry_flotsam</Name>
+  <EntryCount>11</EntryCount>
+  <Entries>
+    <Entry>
+      <ID>0</ID>
+      <DefaultText>[EN] Ferry Flotsam
+[ZH] 渡船的残骸</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>1</ID>
+      <DefaultText>[EN] Find the wreckage.
+[ZH] 找到残骸。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>4</ID>
+      <DefaultText>[EN] Return to Peregund.
+[ZH] 回去见裴丽甘。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>10000</ID>
+      <DefaultText>[EN] I met a merchant named Peregund, she was located not far from the ruined Madhmr Bridge. She had a ferry to cross the river, but a storm smashed the ship to pieces.
+
+Peregund wishes my help in recover her goods from the ferry wreckage. Looters are trying to claim the cargo for themselves, and the unarmed Peregund cannot reclaim her supplies by herself.
+[ZH] 我遇到了一位名叫裴丽甘的商人，她位于离破损的梅德慕桥不远的地方。她曾有只渡船用来摆渡，但后来风暴把船打成了碎片。
+
+裴丽甘希望我能帮助她把货物从渡船的残骸里找回来。一些劫掠者正试图把货物捞出来据为己有，而手无寸铁的裴丽甘凭自己是没指望夺回货物的。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>10001</ID>
+      <DefaultText>[EN] I should investigate the area immediately downstream of the Madhmr Bridge and look for signs of the wrecked ferry.
+[ZH] 我应该立即到梅德慕桥的下游去寻找失事货物的踪迹。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>10004</ID>
+      <DefaultText>[EN] I should return to Peregund with news of her cargo.
+[ZH] 我应该返回裴丽甘那里告诉她货物的下落。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>20004</ID>
+      <DefaultText>[EN] The "looters" claiming Peregund's supplies turned out to be impoverished survivors of the storm. I said that I would lie, and claim I found nothing so that Hanwen may keep the cargo.
+[ZH] 想夺得裴丽甘货物的所谓“劫掠者”原来只是些不名一文的风暴中的幸存者。我告诉他们说我会撒谎没找到任何东西，这样韩汶就可以留下货物了。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>20005</ID>
+      <DefaultText>[EN] The looters have been eliminated and the cargo, what's left of it, at least, has been recovered.
+[ZH] 劫掠者们被消灭了，货物——至少是剩下的货物，被追回了。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>30000</ID>
+      <DefaultText>[EN] I returned Peregund's items, and she rewarded me with some coin for my trouble, as well as a promise of future deals at her store in Defiance Bay.
+[ZH] 我归还了裴丽甘的物品，她奖励我了一些钱币，还保证说以后我可以在她位于反抗湾的商店里做交易。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>30001</ID>
+      <DefaultText>[EN] To protect Hanwen and her friends, I lied to Peregund, saying all of her cargo washed away.
+[ZH] 为了保护韩汶和她的朋友们，我对裴丽甘撒了谎，说她的货物都被冲走了。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>30002</ID>
+      <DefaultText>[EN] Peregund is dead, making the matter of her cargo being returned largely irrelevant.
+[ZH] 裴丽甘死了，因为不用再考虑归还她的货物了。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+  </Entries>
+</StringTableFile>

@@ -1,0 +1,417 @@
+<?xml version="1.0" encoding="utf-8"?>
+<StringTableFile xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <Name>conversations\01_defiance_bay_copperlane\01_cv_lumdala</Name>
+  <EntryCount>58</EntryCount>
+  <Entries>
+    <Entry>
+      <ID>1</ID>
+      <DefaultText>[EN] The statuesque woman has a gaze that could cut stone. She turns her chiseled cheekbones to the sky and favors you with a look of acknowledgment. Her eyes shimmer under silvered eye shadow and a razor-precise line of kohl. Before you can speak, she throws her hand up in dramatic fashion. 
+[ZH] 这位身姿曼妙的女子，眼神锐利如刀，仿佛能将石头切开。她抬起棱角分明的脸庞，对你微微点头致意。银色的眼影和精致的黑色眼线让她的眼睛熠熠生辉。在你开口之前，她已戏剧性地举起手来。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>3</ID>
+      <DefaultText>[EN] "Farewell."
+[ZH] “再会吧。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>5</ID>
+      <DefaultText>[EN] "What is the Revel of Stars?"
+[ZH] “群星狂欢是什么？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>6</ID>
+      <DefaultText>[EN] "How long do you keep members?"
+[ZH] “你们会留成员多久？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>7</ID>
+      <DefaultText>[EN] "Does the Revel of Stars take in many new members?"
+[ZH] “群星狂欢会招收很多新成员吗？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>8</ID>
+      <DefaultText>[EN] "We'll take in the new and old, the tall and small, the experienced and inexperienced. Whoever is best suited to fulfill a role to the utmost."
+[ZH] “高矮胖瘦、有无经验的，我们都收。只要能赋予角色灵魂，我们都欢迎。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>9</ID>
+      <DefaultText>[EN] "We are the finest theater troupe in the city. We believe that the best art is immersive and true to life." She looks at the amphitheater with a rapturous expression. "We stage our performances right here in Copperlane for the edification of all."
+[ZH] “我们是城里最棒的戏剧团。我们相信最好的艺术应该是身临其境、栩栩如生的。”她看着露天剧场，眼神充满神往。“我们就在铜板巷这里演出，为了启迪所有人。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>10</ID>
+      <DefaultText>[EN] "But of course! Good drama is a balm to the soul, and we wish to offer a true theatrical experience to as many as possible."
+[ZH] “当然了！好的戏剧是心灵的慰藉，我们希望能将这真正的戏剧体验带给越多的人越好。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>11</ID>
+      <DefaultText>[EN] "I-I just don't think I can do this anymore."
+[ZH] “我、我觉得我再受不了。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>12</ID>
+      <DefaultText>[EN] "Kadal, keep your mouth shut. We can talk about this at my place... where we don't have an audience."
+[ZH] “卡塔尔尔，闭上你的嘴。我们可以去我的地方谈这事儿……在那儿没有其他人可以听见。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>13</ID>
+      <DefaultText>[EN] "But I really think-"
+[ZH] “但是我真的觉得——”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>14</ID>
+      <DefaultText>[EN] "Enough! I suggest you make your exit. Now."
+[ZH] “够了！你建议你马上离开。快走。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>17</ID>
+      <DefaultText>[EN] "I was wondering if a woman named Kora was part of your group."
+[ZH] “我想知道，是否有个叫科拉的女子曾是你们剧团的一员。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>18</ID>
+      <DefaultText>[EN] "You're connected to three recent disappearances that you claim to know nothing about."
+[ZH] “你们跟最近三个失踪的人都有关联，却声称什么都不知道。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>19</ID>
+      <DefaultText>[EN] "What kind of members do you take?"
+[ZH] “你们招收哪类成员？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>20</ID>
+      <DefaultText>[EN] "Oly said his friend Lendry was last seen with you."
+[ZH] “奥利说他最后一次见到他的朋友兰德利，是跟妳在一起。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>22</ID>
+      <DefaultText>[EN] "What do you do?"
+[ZH] “你是做什么的？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>26</ID>
+      <DefaultText>[EN] "That depends entirely on the demands of the role." She lays a slender hand on her chest. "I am the Pallid Knight, the Widow of the Wood, and the warrior queen Mocga, all at different times. To live a different life each day is a glorious thing indeed, my friend."
+[ZH] “这完全取决于角色的要求。”她纤细的手放在胸前。“我是‘苍白骑士’、林中寡妇、以及战士女王莫佳，在不同的时间扮演不同的角色。每天过着不同的人生，这真是太美妙了，我的朋友。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>29</ID>
+      <DefaultText>[EN] "Then what else do you expect me to say on the subject?" She sighs and turns her face to the sky. "If you'll excuse me, I have a performance to attend to."
+[ZH] “那你还希望我说什么？”她叹了口气，仰头望向天空。“若无其他事，请恕我失陪。我还有场表演要准备呢。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>32</ID>
+      <DefaultText>[EN] Lumdala lets out a big laugh. "That drunk in Ondra's Gift? Men flatter themselves when it comes to the attentions of a beautiful woman. The Pallid Knight herself could waltz into that bar and he'd believe she was there to sit on his lap and listen to bawdy stories."
+[ZH] 纳达拉大笑出声。“昂德拉福地的那个醉鬼？男人总是高估自己对美女的吸引力。就算苍白骑士本人走进那间酒馆，他也会以为她是来坐他腿上听他说黄段子的。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>33</ID>
+      <DefaultText>[EN] "I assure you, whatever impression I gave this 'Oly' character required no theatrics on my part. But let's talk of something else."
+[ZH] “我向你保证，不管是我给‘奥利’这个角色施加什么样的影响，都不需要我这部分的舞台效果。让我们说说其它事吧。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>34</ID>
+      <DefaultText>[EN] "I trust his word more than yours. He has nothing to gain by lying."
+[ZH] “我相信他，不信妳。他没必要撒谎。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>36</ID>
+      <DefaultText>[EN] "I'm just analyzing the facts."
+[ZH] “我只是就事论事。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>37</ID>
+      <DefaultText>[EN] "You have a point."
+[ZH] “妳说的也有道理。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>38</ID>
+      <DefaultText>[EN] "And the facts are that one of us stinks of cheap ale and desperation while the other has a long and illustrious career." She tilts her head toward you. "Consider well which is a more credible source."
+[ZH] “而事实就是，有人身上闻起来像劣酒与绝望，有人则有着长久而光彩的演艺生涯。”她微微歪着头看向你。“想清楚，谁的话更值得相信。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>39</ID>
+      <DefaultText>[EN] Her nose wrinkles. "Nothing to gain but a little tavern hall admiration. The men there compete with tales of conquests they can only dream of. But you clearly found his performance convincing enough."
+[ZH] 她皱起鼻子。“没必要？只为了在酒馆里赢得一点掌声而已。那里的男人都在吹嘘那些只存在梦里的艳遇。不过你显然是被他的表演打动了。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>40</ID>
+      <DefaultText>[EN] "I told you, I don't have time for your wild accusations."
+[ZH] “我告诉过你了，我没有时间听你胡说八道。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>41</ID>
+      <DefaultText>[EN] "I really should spend this time getting into character..."
+[ZH] “我真的应该好好利用这段时间进入角色……”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>42</ID>
+      <DefaultText>[EN] "I'd like to ask something else."
+[ZH] “我想问问其它事。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>43</ID>
+      <DefaultText>[EN] "Very well. If you happen to know any aspiring thespians, please send them my way." Her lips stretch into a hungry smile. "We always have a place for novices."
+[ZH] “很好。若你身边有哪位有志从艺的年轻人，请务必介绍给我。”她嘴角勾起一抹饥渴的笑容。“我们剧团永远有位置给新人。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>44</ID>
+      <DefaultText>[EN] "As long as they are able to satisfy the demands of their roles." She smooths a wayward strand of hair. "True acting can be a grueling process, so some last longer than others."
+[ZH] “只要他们能胜任角色的要求就行。”她理了理散落的发丝。“真正的表演是场严酷的磨练，有些人能撑得久一点，有些人嘛……”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>45</ID>
+      <DefaultText>[EN] "I can't say I recognize the name." She suddenly seems focused on the length of her fingernails.
+[ZH] “这名字我不认得。”她突然将注意力转向长长的指甲上。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>46</ID>
+      <DefaultText>[EN] "I'm looking for Kendal. Apparently he joined your group. No experience, terrible actor. Sound familiar?"
+[ZH] “我在找肯达尔。据说他也加入过你们，毫无经验、演技拙劣。你听起来有印象吗？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>47</ID>
+      <DefaultText>[EN] She narrows her silvered eyes. "I'm not sure who this 'Kendal' is or why you would malign our talent, but rest assured that we have a process for evoking a satisfying performance from even the most inexperienced players."
+[ZH] 她银白色的眼睛微微瞇起。“我不知道你说的‘肯达尔’是谁，也不明白你为什么要诋毁我们的才华。不过请放心，就算是最缺乏经验的演员，我们也有办法让他们演出令人满意的表现。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>48</ID>
+      <DefaultText>[EN] "That's odd, her sister said she was part of the Revel of Stars."
+[ZH] “真奇怪，她姐姐说她加入了群星狂欢。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>49</ID>
+      <DefaultText>[EN] "Maybe, but what should I know about it? My work requires great focus and attention." She flicks her fingertips in frustration. "I don't have time to coach every young amateur who joins our troupe for a week."
+[ZH] “也许吧，但我怎么会知道？我的工作需要高度的专注与投入。”她不耐烦地弹了下手指。“没空记得每一个来待个几天的小角色。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>50</ID>
+      <DefaultText>[EN] "You can remember lines from a play but not the name of a fellow actor?"
+[ZH] “你可以记住剧里的台词，但是却记不住演员同事的名字？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>52</ID>
+      <DefaultText>[EN] "Autographs after the performance, please. Great art requires great concentration, and greatness is expected from the Revel of Stars."
+[ZH] “签名要等表演结束后哦。伟大的艺术需要全神贯注，而群星狂欢当然追求卓越啦。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>53</ID>
+      <DefaultText>[EN] "I suppose I can spare a moment for a fan."
+[ZH] “我想我可以为一个粉丝腾出点时间。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>54</ID>
+      <DefaultText>[EN] "Alas, it does not. But I meet so many fans, and I must dedicate my precious memory to my lines."
+[ZH] “很抱歉，并不是这样的。但是我见过很多粉丝，而且我必须将我宝贵的记忆献给我的台词。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>55</ID>
+      <DefaultText>[EN] "Really? Oly seemed to think otherwise."
+[ZH] “真的？似乎奥利不这样想。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>56</ID>
+      <DefaultText>[EN] "If you say so."
+[ZH] “如果你这么说的话。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>57</ID>
+      <DefaultText>[EN] She nods. "I assume you mean to ask me about something else?"
+[ZH] 她点头道。“我假设这意味着你有其它事要跟我说？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>58</ID>
+      <DefaultText>[EN] "I'm investigating some disappearances and had questions for you."
+[ZH] “我正在调查一些失踪的人，我有些问题要问你。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>59</ID>
+      <DefaultText>[EN] She sighs theatrically. "I suppose I can spare a few moments for an adoring fan."
+[ZH] 她夸张地叹了口气。“我想我还是可以为一个粉丝腾出点时间。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>60</ID>
+      <DefaultText>[EN] "Do you know about the Revel of Stars?"
+[ZH] “你知道群星狂欢吗？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>61</ID>
+      <DefaultText>[EN] "Surely you jest! I am the troupe's leading lady on stage and behind the scenes. I ensure that all of our shows find the right venue, the right cast, and the right audience." The corners of her mouth curl into a grin.
+[ZH] “你定然是在说笑吧！我是这个剧团台前幕后的主要女性。我为我们的演出选择地点，演出的剧目，还有喜欢的观众。”她的嘴角微笑着上扬起来。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>62</ID>
+      <DefaultText>[EN] "I'll be going."
+[ZH] “我走了。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>63</ID>
+      <DefaultText>[EN] "Surely there's someone else you can ask about all this. I'm but a humble actor."
+[ZH] “这些事你不妨去问别人。我不过是个演员罢了。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>64</ID>
+      <DefaultText>[EN] Trigger Conv Node 64
+[ZH] </DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>65</ID>
+      <DefaultText>[EN] "Aye, I conne her sort. Nye to be trusted."
+[ZH] “是哦，我知道她这种人。不可信任。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>66</ID>
+      <DefaultText>[EN] Bank Node 66
+[ZH] </DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>67</ID>
+      <DefaultText>[EN] "Perhaps she'd enjoy a bawdy tale or two. It must get old, gathering the dead and dying."
+[ZH] “也许她更喜欢一些黄段子。总是收集死人和将死之人，应该已经变得重口味了吧。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>68</ID>
+      <DefaultText>[EN] "The Pallid Knight. I think I courted her once. She hated being called that."
+[ZH] “‘苍白骑士’。我跟她搭讪过一次。她讨厌别人那么叫她。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>70</ID>
+      <DefaultText>[EN] Sagani turns to you, her eyes wide with mischief. "That reminds me! Have you heard the one about the fisherwoman and the long-finned ice sucker?" She glances around. "Perhaps I should tell it another time."
+[ZH] 萨佳妮转过头来看你，眼中闪着调皮的光。“我想起来了！你听说过一个渔娘和长着长长的鳍的吸冰者的故事吗？”她扫视四周。“不过还是改天再说吧。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>71</ID>
+      <DefaultText>[EN] The Grieving Mother retreats from the actress. "Her mind deceives... her voice enchants... she seeks to become what you desire, to blind you to the truth.
+
+"Do not trust her, Watcher."
+[ZH] 哀悼之母远离女演员。“她的思想欺骗人……她的嗓音魅惑人……她力图变成你渴望的人，从而让你无视真相。
+
+“不要相信她，灵视者。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>72</ID>
+      <DefaultText>[EN] "My work requires great focus and attention." She flicks her fingertips in frustration. "I don't have time to memorize the name of every ingenue who joins our troupe for a week."
+[ZH] “我的工作需要极大的专注和注意力。”她挫败地弹了弹指尖。“我没有那么多时间记住每一个加入我们剧团只有一周的新手姑娘吧。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>73</ID>
+      <DefaultText>[EN] "Is that the best you can do with your ready wit?" She sighs and turns her face to the sky. "If you'll excuse me, I have a performance to attend to."
+[ZH] “这就是你的小聪明的极限了？”她叹了口气然后看向天空。“恕我冒昧，我有一个舞台剧要参加。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+  </Entries>
+</StringTableFile>

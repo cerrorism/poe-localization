@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="utf-8"?>
+<StringTableFile xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <Name>conversations\10_od_nua\1015_si_stairs</Name>
+  <EntryCount>11</EntryCount>
+  <Entries>
+    <Entry>
+      <ID>1</ID>
+      <DefaultText>[EN] The stairs ahead have crumbled away, leaving you at the edge of a dark pit. You'll have to proceed down carefully, and climbing back up may be difficult.
+[ZH] ​前方的楼梯已经坍塌，只留下一个漆黑的深坑。你必须小心向下，而且爬回去可能很困难。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>2</ID>
+      <DefaultText>[EN] [Climb carefully down the rocks.]
+[ZH] ​[谨慎地爬下岩石]</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>3</ID>
+      <DefaultText>[EN] [Stay put.]
+[ZH] ​[保持不动]</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>4</ID>
+      <DefaultText>[EN] The stairs leading up from here have fallen away, ending far above your head. The surrounding rocks, however, look sturdy enough. Given enough time, you should be able to climb up.
+[ZH] ​向上的台阶崩溃了，在你的前方没路了。但是周围的岩石看起来挺结实。时间充裕的话，你应该能爬上去。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>5</ID>
+      <DefaultText>[EN] [Climb up the rocks.]
+[ZH] ​[攀爬岩石]</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>6</ID>
+      <DefaultText>[EN] [Stay put.]
+[ZH] ​[保持不动]</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>7</ID>
+      <DefaultText>[EN] Your progress is slow, as the rocks shift precariously under your grip and footing, but you are able to maintain your handhold. 
+[ZH] ​你的进度很慢，因为岩石在你抓握和落脚的地方摇摇欲坠，但是你还是可以勉强不掉下去。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>8</ID>
+      <DefaultText>[EN] The shifting rocks and crumbling wall make progress slow and treacherous. In the last stretch before the bottom, [SkillCheck 0] steps on a loose stone, and rolls the rest of the way to the bottom.
+[ZH] ​松动的岩石和崩塌的墙壁使得进程缓慢而且危险。在即将到底的时候，[SkillCheck 0]踩上一块松动的石头，一路滚到底部。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>9</ID>
+      <DefaultText>[EN] You pick your way carefully down the craggy wall and piled stones, and eventually find yourself at the bottom. 
+[ZH] ​你小心翼翼地沿着崎岖的墙壁和堆积的石头往下走，最终到达了底部。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>10</ID>
+      <DefaultText>[EN] You climb slowly and steadily up the rocks, and up over the side.
+[ZH] ​你慢慢地攀爬岩石，爬到边上去。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>11</ID>
+      <DefaultText>[EN] You find yourself at the bottom of a wide basin, looking up at titanic boulders and adra formations. 
+[ZH] ​你发现自己身处一个宽阔的盆地。抬头望去，是巨大的岩石和魂珀的结构。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+  </Entries>
+</StringTableFile>

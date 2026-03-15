@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<StringTableFile xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <Name>conversations\px2_05_wildernesses\px2_05_si_bog_thorns_return</Name>
+  <EntryCount>4</EntryCount>
+  <Entries>
+    <Entry>
+      <ID>1</ID>
+      <DefaultText>[EN] Though tall and imposing, the vines appear to have lost their uncanny mobility. Gaps in the thorny brambles allow passage.
+[ZH] ​虽然又高又大，这些籐蔓似乎没有魔力，不会活动。可以从多刺荆棘之间的缺口穿过。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>2</ID>
+      <DefaultText>[EN] [Go on through.]
+[ZH] ​[继续穿过]</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>3</ID>
+      <DefaultText>[EN] [Stay here.]
+[ZH] ​[待在这里]</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>4</ID>
+      <DefaultText>[EN] Taking some care to avoid the thorns, you pass through the vines without incident.
+[ZH] ​你小心翼翼地避开尖刺，安然通过了这堵籐蔓组成的墙。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+  </Entries>
+</StringTableFile>

@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<StringTableFile xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <Name>conversations\px4\px4_cv_fulvano_blunderbuss</Name>
+  <EntryCount>5</EntryCount>
+  <Entries>
+    <Entry>
+      <ID>1</ID>
+      <DefaultText>[EN] You notice something out of place among the adra and copper, an object of wood and steel tucked behind the monument's ear.
+[ZH] ​你注意到在魂珀和铜之间有某个不一样的东西，在纪念像的耳朵后夹着一个木头和钢铁的物体。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>2</ID>
+      <DefaultText>[EN] [Grab the item.]
+[ZH] ​[拿走物品]</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>3</ID>
+      <DefaultText>[EN] [Leave it be.]
+[ZH] ​[不去动它]</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>4</ID>
+      <DefaultText>[EN] Standing upon the railing, you lean against the overlarge ear. You stretch your free hand towards the object until your fingers brush, then find purchase on, the wooden extremity. You pull it free and climb back down to the platform to examine your prize.
+[ZH] ​站在栏杆上，你向这个大得过头的耳朵探出身子。你向这个物体伸出可以活动的那只手，直到你的手指擦碰到木制的末端，接着在其上获得了着力点。你把它拔了出来，然后爬下并回到平台上，检查你的收获。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>5</ID>
+      <DefaultText>[EN] The weapon, a short funnel of steel anchored in a sturdy stock, seems a rather hard-used blunderbuss. The steel barrel boasts numerous scratches, while the treated hardwood of the grip bears chips and gouges. The firearm smells of smoke and the sea.
+[ZH] ​钢制的短漏斗固定在结实的柄上，这个武器似乎是一把磨损很厉害的火铳。钢铁枪管饱受大量刮痕，同时握把的硬木表面坑坑洼洼。这个火器闻起来有烟和海的味道。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+  </Entries>
+</StringTableFile>

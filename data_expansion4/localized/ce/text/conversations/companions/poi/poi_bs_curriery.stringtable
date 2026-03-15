@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="utf-8"?>
+<StringTableFile xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <Name>conversations\companions\poi\poi_bs_curriery</Name>
+  <EntryCount>7</EntryCount>
+  <Entries>
+    <Entry>
+      <ID>1</ID>
+      <DefaultText>[EN] Bank Node 1
+[ZH] </DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>2</ID>
+      <DefaultText>[EN] "That's... fragrant."
+[ZH] “这……真香。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>3</ID>
+      <DefaultText>[EN] "Smells like my old hunting leathers."
+[ZH] “闻起来像我的旧猎人装。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>4</ID>
+      <DefaultText>[EN] "Phew! There's an odor that could sear the memories from your skull."
+[ZH] “呃！这味道简直能让你的记忆枯萎。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>5</ID>
+      <DefaultText>[EN] "Can you smell the oily notes of brain fat in the air? Cured leather always make so hungry."
+[ZH] “你能闻到空中油腻的大脑脂肪味吗？腌制皮革总是让人这么饿。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>6</ID>
+      <DefaultText>[EN] "The smell around here reminds me of this stablehand Drutmund. Not real popular with the women, Drutmund."
+[ZH] “这里的味道让我想起那个马仔德拉特蒙德。现在他可不受女性欢迎了。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>12</ID>
+      <DefaultText>[EN] "The smell here is far fouler than the fishery. Perhaps I will camp here tonight."
+[ZH] “这里的味道比渔场还难闻。也许今晚我会在这里扎营。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+  </Entries>
+</StringTableFile>

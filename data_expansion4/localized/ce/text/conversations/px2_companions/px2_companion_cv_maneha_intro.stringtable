@@ -1,0 +1,379 @@
+<?xml version="1.0" encoding="utf-8"?>
+<StringTableFile xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <Name>conversations\px2_companions\px2_companion_cv_maneha_intro</Name>
+  <EntryCount>52</EntryCount>
+  <Entries>
+    <Entry>
+      <ID>1</ID>
+      <DefaultText>[EN] "Say, I don't suppose you've seen any mysterious old buildings in the mountains lately, have you?"
+
+The aumaua wears an assortment of bangles, bands, cuffs, and chains as thick as armor. She watches you with a raised eyebrow and eyes gleaming with mirth.
+[ZH] “我说，你最近在山上该不会见过一些神秘的古老建筑吧，是吗？”
+
+海裔戴着各种手镯、带子、护腕和护甲一样厚的链子。她扬起眉毛看着你，眼睛欢乐地闪闪发光。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>5</ID>
+      <DefaultText>[EN] "What are you talking about?"
+[ZH] “你在说些什么？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>23</ID>
+      <DefaultText>[EN] [Leave] "Good luck with that." 
+[ZH] [离开]“那就祝你好运吧。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>25</ID>
+      <DefaultText>[EN] [Leave] "I'll be on my way, then." 
+[ZH] [离开]“那么我要走了。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>28</ID>
+      <DefaultText>[EN] "Very well."
+[ZH] “那好吧。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>29</ID>
+      <DefaultText>[EN] [Leave] "Not right now."
+[ZH] [离开]“现在不行。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>30</ID>
+      <DefaultText>[EN] "You still going to the abbey, right? Why don't I come with you?"
+[ZH] “你还要去修道院是吧？我为什么不跟你一起去呢？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>31</ID>
+      <DefaultText>[EN] "This place doesn't smell like fish any more. Probably means I do, huh?"
+[ZH] “这个地方闻起来不再像鱼一样了。可能意味着是的，哈？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>32</ID>
+      <DefaultText>[EN] "You won't regret it. I've got a lovely singing voice."
+[ZH] “你不会后悔的。我有一副好歌喉。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>35</ID>
+      <DefaultText>[EN] [Leave] "Farewell."
+[ZH] [离开]“再会吧。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>37</ID>
+      <DefaultText>[EN] "Well, you throw some things into the sea, and maybe they wash up on shore one day."
+[ZH] “好吧，你丢了什么东西到海里，也许有一天它们会被冲上岸。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>38</ID>
+      <DefaultText>[EN] "But you want something really good and forgotten, you take it to the abbey." She nods.
+[ZH] “不过你想要什么东西被彻底遗忘，你得把它带到修道院。”她点点头。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>39</ID>
+      <DefaultText>[EN] "So what are you taking to the abbey now?"
+[ZH] “你现在带什么回修道院？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>40</ID>
+      <DefaultText>[EN] She gives you a sly grin. "The abbey's all about forgetting. Wouldn't be much forgetting if I told you about it, would there?"
+[ZH] 她给了你狡猾的一笑。“修道院就是关于遗忘的。如果我告诉了你，不就没有那么遗忘了，对吧？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>41</ID>
+      <DefaultText>[EN] Her smile falters briefly.
+[ZH] 她笑声短暂地有些支吾。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>42</ID>
+      <DefaultText>[EN] "Huh. That's what I get for asking directions in the middle of nowhere."
+[ZH] “哈。这就是我在这鬼地方问路的收获。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>54</ID>
+      <DefaultText>[EN] "And the company's welcome." She winks at Pallegina.
+[ZH] “欢迎同伴。”她对着帕蕾吉娜眨眼。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>74</ID>
+      <DefaultText>[EN] "Sounds like the Abbey of the Fallen Moon."
+[ZH] “听起来像陨月修道院。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>75</ID>
+      <DefaultText>[EN] "You mean Durgan's Battery?"
+[ZH] “你是说锻钢要塞？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>76</ID>
+      <DefaultText>[EN] "Afraid not."
+[ZH] “恐怕不是。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>78</ID>
+      <DefaultText>[EN] "Wait, aren't you the one who opened the gates? Much as folk here talk about it, you're probably good for a free drink at the inn."
+[ZH] “等等，不是你开的门吗？虽然很多人谈论它，但你很有机会能在旅店拿上一杯免费饮料。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>79</ID>
+      <DefaultText>[EN] "No, but I've heard that name a lot around here."
+[ZH] “不，但我在这听过那名字很多次了。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>80</ID>
+      <DefaultText>[EN] "I'm looking for the Abbey of the Fallen Moon. It's an obscure temple dedicated to Ondra."
+[ZH] “我在寻找陨月修道院。它是专属于昂德拉的隐匿者神殿。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>81</ID>
+      <DefaultText>[EN] "Engwithan ruins?"
+[ZH] “英格维仙遗迹？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>82</ID>
+      <DefaultText>[EN] "Oh, I figured. Mostly just wanted to hear your accent. I'm a sucker for accents."
+[ZH] “哦，我知道了。大多人只是想听听你的口音。我的口音的受害者。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>83</ID>
+      <DefaultText>[EN] "Actually, I know where the abbey is."
+[ZH] “实际上，我知道修道院在哪。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>84</ID>
+      <DefaultText>[EN] She laughs. "Yeah, and you'll point the way in exchange for a stack of gold. Nice try."
+[ZH] 她笑了。“是呀，你会指明道路以换取一堆钱币。干的不错。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>85</ID>
+      <DefaultText>[EN] "Why are you looking for the abbey?"
+[ZH] “你为什么要找修道院？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>86</ID>
+      <DefaultText>[EN] "I'm a Giftbearer. My job is to gather tokens of things people want forgotten and surrender them to the Lady of Lament."
+[ZH] “我是巡礼者。我的工作是收集人们想要忘记的东西的信物，然后交给悲痛女神。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>87</ID>
+      <DefaultText>[EN] "What kinds of tokens do you take?"
+[ZH] “你拿走什么类型的信物？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>88</ID>
+      <DefaultText>[EN] "Giftbearers usually dispose of tokens in the sea. Why are you going to the abbey?"
+[ZH] “巡礼者通常在海上处理掉信物。你为什么要去修道院？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>89</ID>
+      <DefaultText>[EN] "Anything that represents a moment or a memory someone wishes to leave behind."
+[ZH] “任何人们想抛弃的代表某一刻或某个记忆的东西。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>90</ID>
+      <DefaultText>[EN] "Love notes, awkward family heirlooms, bad poetry. The kinds of things you want to forget."
+[ZH] “爱的纸条、尴尬的传家宝、烂诗。各种你想要忘记的事物。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>91</ID>
+      <DefaultText>[EN] "Not exactly."
+[ZH] “不完全是。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>92</ID>
+      <DefaultText>[EN] "That's the one."
+[ZH] “那就是一个。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>93</ID>
+      <DefaultText>[EN] "Best place to do that is the Abbey of the Fallen Moon."
+[ZH] “做这事最好的地方就是陨月修道院。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>94</ID>
+      <DefaultText>[EN] "I see."
+[ZH] “我明白了。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>95</ID>
+      <DefaultText>[EN] "I might be here a while. Half the villagers have never heard of the abbey, and of the ones that have, no one knows where it is."
+[ZH] “我来这里有一段时间了。一半的村民从没听说过修道院，听说过的人里面，没人知道它在哪。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>96</ID>
+      <DefaultText>[EN] "So I'm trying to think of this as an extended holiday. In a remote mining village that smells like fish."
+[ZH] “所以我试着把这当作一次长假。在一个充满鱼腥味的偏远采矿村庄里。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>98</ID>
+      <DefaultText>[EN] "I've got business in the region. We could travel together."
+[ZH] “我在这片区域有事情要办。我们可以一起旅行。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>99</ID>
+      <DefaultText>[EN] [Leave] "Good luck with that." 
+[ZH] [离开]“那就祝你好运吧。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>100</ID>
+      <DefaultText>[EN] "Do 'Tidebringers' and militant monks sound familiar?"
+[ZH] “‘潮引使’和好战武僧听起来很像吗？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>101</ID>
+      <DefaultText>[EN] Her expression freezes.
+[ZH] 她的表情冻结了。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>102</ID>
+      <DefaultText>[EN] "Ondra's salty bed, you're serious." She licks her lips.
+[ZH] “昂德拉的咸床啊，你是认真的。”她舔着她的嘴唇。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>103</ID>
+      <DefaultText>[EN] "Why don't I come with you? I'm handy in a fight, and if you're going to Ondra's most secret temple, you could use a Giftbearer at your side."
+[ZH] “我为什么不跟你一起去呢？我对打架很在行，如果你要去昂德拉最神秘的神殿，你需要一个巡礼者在你身边。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>108</ID>
+      <DefaultText>[EN] Trigger Conv Node 108
+[ZH] </DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>109</ID>
+      <DefaultText>[EN] "I like her already."
+[ZH] “我已经开始喜欢她了。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>110</ID>
+      <DefaultText>[EN] Edér stares at Durance with a half-crazed look in his eyes, scratching his beard in contemplation.
+
+His smile broadens as he thinks.
+[ZH] 艾德尔用半疯的眼神盯着杜兰斯，挠着他的胡子沉思。
+
+他思考的时候笑容更大了。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>111</ID>
+      <DefaultText>[EN] "I've already been, but we can return together."
+[ZH] “我已经去过，但我们可以一起回来。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>112</ID>
+      <DefaultText>[EN] [Shrug.]
+[ZH] [耸肩]</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>113</ID>
+      <DefaultText>[EN] "You're just going to have to believe me."
+[ZH] “你只需要相信我。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>114</ID>
+      <DefaultText>[EN] Script Node 114
+[ZH] </DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+  </Entries>
+</StringTableFile>

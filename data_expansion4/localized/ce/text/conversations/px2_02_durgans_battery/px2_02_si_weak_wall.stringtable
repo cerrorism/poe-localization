@@ -1,0 +1,312 @@
+<?xml version="1.0" encoding="utf-8"?>
+<StringTableFile xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <Name>conversations\px2_02_durgans_battery\px2_02_si_weak_wall</Name>
+  <EntryCount>43</EntryCount>
+  <Entries>
+    <Entry>
+      <ID>1</ID>
+      <DefaultText>[EN] You peer through the hole and see a wide, sturdy parapet running along the wall.
+
+Several feet along the wall, you also see a broad crack. It appears to lead to another room.
+[ZH] ​你透过洞口往外瞧，看到一道宽阔结实的城垛沿着墙壁延伸。
+
+沿墙几步远的地方，有一道巨大的裂缝，似乎通向另一个房间。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>2</ID>
+      <DefaultText>[EN] [Send someone onto the ledge.]
+[ZH] ​[派人走上外墙边缘]</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>3</ID>
+      <DefaultText>[EN] [Leave.]
+[ZH] ​[离开]</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>4</ID>
+      <DefaultText>[EN] Who will go?
+[ZH] ​谁去？</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>5</ID>
+      <DefaultText>[EN] [You will.]
+[ZH] [你自己]</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>6</ID>
+      <DefaultText>[EN] [Send [Slot 0].]
+[ZH] [派遣[Slot 0]]</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>7</ID>
+      <DefaultText>[EN] [Send [Slot 1].]
+[ZH] [派遣[Slot 1]]</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>8</ID>
+      <DefaultText>[EN] [Send [Slot 2].]
+[ZH] [派遣[Slot 2]]</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>9</ID>
+      <DefaultText>[EN] [Send [Slot 3].]
+[ZH] [派遣[Slot 3]]</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>10</ID>
+      <DefaultText>[EN] [Send [Slot 4].]
+[ZH] [派遣[Slot 4]]</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>11</ID>
+      <DefaultText>[EN] [Send [Slot 5].]
+[ZH] [派遣[Slot 5]]</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>12</ID>
+      <DefaultText>[EN] [Look down.]
+[ZH] [向下看]</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>14</ID>
+      <DefaultText>[EN] Wind whistles by your ears. The peaks of the White March rise below you and continue into the distance. 
+[ZH] ​风呼啸掠过耳际。白际山山脉绵延在你脚下，远方群峰连绵不绝。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>15</ID>
+      <DefaultText>[EN] You sidle across the ledge.
+[ZH] ​你紧贴着墙边慢慢横移。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>16</ID>
+      <DefaultText>[EN] [Specified 0] sidles across the ledge.
+[ZH] ​[Specified 0]紧贴着墙边慢慢横移。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>17</ID>
+      <DefaultText>[EN] You reach the crack in the wall.  A noxious, eye-watering vapor seeps from within.
+[ZH] ​你来到墙上的裂缝处，一股刺鼻、呛人的蒸气从缝隙中渗出。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>18</ID>
+      <DefaultText>[EN] [Use a hammer and chisel to widen the crack.]
+[ZH] ​[使用锤凿扩大裂缝]</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>19</ID>
+      <DefaultText>[EN] [Bash through the wall.]
+[ZH] ​[猛力击打墙面]</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>20</ID>
+      <DefaultText>[EN] [Return.]
+[ZH] ​[返回]</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>21</ID>
+      <DefaultText>[EN] You slip through the gap and into the safety of the tower.
+[ZH] ​你从裂缝中钻了进去，来到塔内的安全之中。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>22</ID>
+      <DefaultText>[EN] It's slow, tedious work, and by the time you've finished, exhaustion has crept through your body.
+[ZH] ​这是一项缓慢而枯燥的工作。当你终于完成时，疲惫已渗透全身。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>23</ID>
+      <DefaultText>[EN] You pound on the wall. It's taxing work, and by the time the wall starts to give, your shoulder flares with pain.
+[ZH] ​你用力敲击墙体。这活吃力极了，等到墙终于开始松动时，你的肩膀已一阵剧痛。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>24</ID>
+      <DefaultText>[EN] The ancient masonry crumbles away, and a stinging vapor rushes through the breach.
+[ZH] ​老旧的石墙终于崩落，一股刺喉的蒸气猛然从缺口中涌出。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>25</ID>
+      <DefaultText>[EN] You hold your breath and close your eyes, clinging to the wall as the rest of the gas escapes.
+[ZH] ​你闭气闭眼，紧贴墙面，等剩余的气体散走。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>26</ID>
+      <DefaultText>[EN] You try to hold your breath, but you gasp a searing lungful of the gas as you cling to the ledge, fighting the strain of your muscles.
+[ZH] ​你试图屏住呼吸，但在肌肉紧绷的压力下，你吸入了满腔的灼热气体。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>27</ID>
+      <DefaultText>[EN] The air finally clears, and you edge back into the tower.
+[ZH] ​等空气终于恢复清新，你缓缓沿着墙边退回塔内。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>28</ID>
+      <DefaultText>[EN] [Specified 0] reaches the crack in the wall.  A noxious, eye-watering vapor seeps from within.
+[ZH] ​[Specified 0]来到墙上的裂缝处，一股刺鼻、呛人的蒸气从缝隙中渗出。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>29</ID>
+      <DefaultText>[EN] [Use a hammer and chisel to widen the crack.]
+[ZH] ​[使用锤凿扩大裂缝]</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>30</ID>
+      <DefaultText>[EN] [Bash through the wall.]
+[ZH] ​[猛力击打墙面]</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>31</ID>
+      <DefaultText>[EN] [Return.]
+[ZH] ​[返回]</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>32</ID>
+      <DefaultText>[EN] It's slow, tedious work, and by the time it's finished, exhaustion has crept through [Specified 0]'s body.
+[ZH] ​这是一项缓慢而枯燥的工作。当你终于完成时，疲惫已渗透[Specified 0]全身。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>33</ID>
+      <DefaultText>[EN] The ancient masonry crumbles away, and a stinging vapor rushes through the breach.
+[ZH] ​老旧的石墙终于崩落，一股刺喉的蒸气猛然从缺口中涌出。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>34</ID>
+      <DefaultText>[EN] [Specified 0] pounds on the wall. It's taxing work, and by the time the wall starts to give, [Specified 0]'s shoulder flares with pain.
+[ZH] ​[Specified 0]用力敲击墙体。这活吃力极了，等到墙终于开始松动时，[Specified 0]的肩膀已一阵剧痛。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>35</ID>
+      <DefaultText>[EN] [Specified 0] slips through the gap and into the safety of the tower.
+[ZH] ​[Specified 0]从裂缝中钻了进去，来到塔内的安全之中。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>36</ID>
+      <DefaultText>[EN] [Specified 0] holds a breath and clings to the wall as the rest of the gas escapes.
+[ZH] ​[Specified 0]闭气闭眼，紧贴墙面，等剩余的气体散走。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>37</ID>
+      <DefaultText>[EN] [Specified 0] tries to hold a breath but gasps a searing lungful of the gas while clinging to the ledge with fading strength.
+[ZH] ​[Specified 0]试图屏住呼吸，但在肌肉紧绷的压力下，吸入了满腔的灼热气体。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>38</ID>
+      <DefaultText>[EN] The air finally clears, and [Specified 0] edges back into the tower.
+[ZH] ​等空气终于恢复清新，[Specified 0]缓缓沿着墙边退回塔内。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>39</ID>
+      <DefaultText>[EN] [Enter the room through the widened crack.]
+[ZH] ​[通过扩大的裂缝进入房间]</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>41</ID>
+      <DefaultText>[EN] [Return.]
+[ZH] ​[返回]</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>42</ID>
+      <DefaultText>[EN] [Enter the room through the widened crack.]
+[ZH] ​[通过扩大的裂缝进入房间]</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>43</ID>
+      <DefaultText>[EN] [Return.]
+[ZH] ​[返回]</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>44</ID>
+      <DefaultText>[EN] You continue into the newly-cleared room.
+[ZH] ​你进入刚清理完的房间。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>45</ID>
+      <DefaultText>[EN] The party continues into the newly-cleared room.
+[ZH] ​队伍进入刚清理完的房间。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+  </Entries>
+</StringTableFile>

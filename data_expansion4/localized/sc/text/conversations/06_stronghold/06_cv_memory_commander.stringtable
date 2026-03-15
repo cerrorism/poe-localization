@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8"?>
+<StringTableFile xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+	<Name>conversations\06_stronghold\06_cv_memory_commander</Name>
+	<NextEntryID>1</NextEntryID>
+	<EntryCount>9</EntryCount>
+	<Entries>
+
+		<Entry>
+			<ID>1</ID>
+			<DefaultText>一个身披盔甲、披着军官斗篷的幽灵，正死死盯着手中的纸片。你可以透过那张纸，直接看到在他的胸甲上的公爵的和聚鹿的纹章。
+
+他好像把那张纸来回看了好几遍，然后才抬起头看你。他的表情难以捉摸。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>2</ID>
+			<DefaultText>“说说这命令吧。”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>3</ID>
+			<DefaultText>[倾听]</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>4</ID>
+			<DefaultText>[离开]</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>5</ID>
+			<DefaultText>“这命令是艾德玛斯·哈德莱特亲自下的，跟公爵亲自下也没啥区别了。”他把命令揉成细细的卷轴。
+
+“我们要把那些野人都烧出来。放火烧了鹿林，让他们无路可逃。到时候，他们要么出来被砍，要么被烧死在里面。”他嘴唇前凝聚成一团白雾，像是幽灵般的叹息。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>6</ID>
+			<DefaultText>“计划有变。带上你的小队南下，一路向河湾进发。
+
+“带支马车队和十几桶柏油。”他声音有点颤抖，摇了摇头，拿着纸的那只手垂了下去。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>7</ID>
+			<DefaultText>他披着铠甲的拳头捏紧了卷成一团的纸。“这肯定会比碎石战争还快结束，懂吗。”他看着你。“只能希望这能吓阻以后的冲突吧。”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>8</ID>
+			<DefaultText>他把手搭在你肩膀上，你毫无感觉。“我知道这事对你来说很敏感，对我们很多人来说也是。但你要明白，我们这样做是为了结束这场战争，而不是为了延续上一场战争。
+
+“记住，我们是把敌人赶出来，可不是为了好玩去烧村子。今晚贝拉斯可有得忙了。”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>9</ID>
+			<DefaultText>“新命令，中尉。准备好你的小队。”</DefaultText>
+			<FemaleText/>
+		</Entry>
+	</Entries>
+</StringTableFile>

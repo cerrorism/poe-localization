@@ -1,0 +1,461 @@
+<?xml version="1.0" encoding="utf-8"?>
+<StringTableFile xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <Name>conversations\companions\companion_cv_watcher_reaction</Name>
+  <EntryCount>60</EntryCount>
+  <Entries>
+    <Entry>
+      <ID>4</ID>
+      <DefaultText>[EN] Aloth looks at you through narrowed eyes. "Are you all right? You seemed... lost just now."
+[ZH] 亚洛斯瞇眼看着你。“你还好吗？你刚刚看起来有点……失神了。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>5</ID>
+      <DefaultText>[EN] "[Player Name]?" Kana peers at you with obvious concern. "Are you feeling unwell? You were behaving a little... oddly." 
+[ZH] “[Player Name]？”卡纳担心地看着你。“你感觉不舒服吗？你的举止看起来有点……奇怪。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>6</ID>
+      <DefaultText>[EN] Sagani draws up next to you. "You all right? Looked almost like you'd lost your footing for a minute."
+[ZH] 萨佳妮在你身边停了下来。“你还好吗？你有一会儿看起来快要倒下去了。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>8</ID>
+      <DefaultText>[EN] "So uh... [Player Name]... are you feeling okay? Did you catch alcoholism from the Dyrwoodans?" His smile turns nervous as he looks you over, examining you for signs of injury.
+
+"You were off in your own little dream for a moment... what's going on with you?"
+[ZH] “那个……[Player Name]……你还好吗？你是不是在鹿林人那里喝多了？”在审视着你，脸上的微笑变成了紧张，检查着你身上有没受伤的痕迹。
+
+“你有一会儿看起来像在做梦……有什么事吗？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>9</ID>
+      <DefaultText>[EN] As you regain awareness of what's happening around you, you realize that your head is in Pallegina's feathered hands. Her golden eyes are peering into your own, as though she is trying to catch a glimpse of activity lurking in the depths.
+
+As she sees your eyes respond, she wobbles your head a little and gives you a light slap.
+
+Letting go and stepping back, she regards you with concern. "Everything going all right in there?"
+[ZH] 当你恢复知觉时候，你发现自己的头被帕蕾吉娜捧在她长有羽毛的手里。她金色的眼睛直直盯着你，仿佛想要抓住你内心深处每一丝细微的想法。
+
+在观察你回应的时候，她摇晃你的头，轻轻拍了你一下。
+
+她放开手，后退了一步，关心地看着你。“感觉怎么样？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>10</ID>
+      <DefaultText>[EN] "I'm a Watcher."
+[ZH] “我是个灵视者。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>11</ID>
+      <DefaultText>[EN] "Yes, I'm fine."
+[ZH] “我没事，真的。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>12</ID>
+      <DefaultText>[EN] "This happens a lot. You'll have to get used to it."
+[ZH] “经常会有这样的事。你以后就习惯了。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>13</ID>
+      <DefaultText>[EN] He folds his arms. "That's good to know, but I don't suppose you could tell me what that was all about?"
+[ZH] 他抱起双臂。“这就好了。不过，你能不能告诉我那是怎么回事。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>14</ID>
+      <DefaultText>[EN] His arched eyebrows recede into his hood. "Well. That is interesting."
+[ZH] 他挑了挑眉毛，眉毛消失在兜帽里。“嗯，这可真有意思。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>15</ID>
+      <DefaultText>[EN] He gives you a sly grin. "And I expect that explains how you survived a bîaŵac, hm?"
+[ZH] 他冲你狡猾地笑了笑。“我希望这能解释你是怎么从别瓦寇中生还的，嗯？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>16</ID>
+      <DefaultText>[EN] He gives you a sly grin. "And I expect this has something to do with the hooded figures in the ruins, hm?"
+[ZH] 他冲你狡猾地笑了笑。“我猜这跟遗迹里的那些戴兜帽的人有关，对吧？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>17</ID>
+      <DefaultText>[EN] He gives you a sly grin. "And I expect that explains your earlier reticence about your experience in the ruins, hm?"
+[ZH] 他冲你狡猾地笑了笑。“我想这就是你原先绝口不提你在遗迹里经历的原因吧。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>18</ID>
+      <DefaultText>[EN] "I'm not really sure. It's just recently started happening."
+[ZH] “我不太确定。最近才开始的。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>19</ID>
+      <DefaultText>[EN] "In any case, I appreciate your honesty. Since we're traveling together, it's probably wise for us to share these things."
+[ZH] “不管怎样，我还是很欣赏你的坦白。既然我们要同行，那我们最好还是把这些事情都说开。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>20</ID>
+      <DefaultText>[EN] "Do you know anything about Watchers?"
+[ZH] “你知道关于灵视者的事吗？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>21</ID>
+      <DefaultText>[EN] "Let's continue on."
+[ZH] “我们继续吧。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>22</ID>
+      <DefaultText>[EN] "Only that they're rare and that they seem to have unique insights into certain... soul conditions." He coughs. "As you just demonstrated."
+[ZH] “我只知道他们很罕见，而且似乎对某种……灵魂状态有着独特的见解。”他咳了几下。“就像你刚刚展示的那样。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>23</ID>
+      <DefaultText>[EN] He raises an eyebrow. "Indeed? At the risk of sounding patronizing... you should probably have that examined."
+
+He scratches his cheek. "It's a shame that Lord Raedric's hanged half of Gilded Vale. The Vailian dwarf might have known something about your condition."
+[ZH] 他扬起一边眉毛。“真的？原谅我的直言……你大概应该找个人帮你检查一下。”
+
+他抓抓脸颊。“真可惜，瑞德利克领主把饰金谷一半人都吊死了。那个瓦利亚矮人可能对你的病情有所了解。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>24</ID>
+      <DefaultText>[EN] Bank Node 24
+[ZH] </DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>25</ID>
+      <DefaultText>[EN] "You seemed to go away for a moment, there. A peculiar affliction." 
+[ZH] “你刚刚好像恍神了。真是奇怪的毛病。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>26</ID>
+      <DefaultText>[EN] Pallegina's eyes narrow. "You seem to be recovering fine." Her expression belies harbored concern and dose of suspicion, but she eventually turns away with a shrug.
+[ZH] 帕蕾吉娜瞇起眼睛。“你看起来恢复得不错。”她的表情掩饰着内心的担忧和一丝怀疑，但她最终耸耸肩转脸离开。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>27</ID>
+      <DefaultText>[EN] "So that's how you've been tracking Persoq."
+[ZH] “这么说你就是那样追踪佩索克的。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>28</ID>
+      <DefaultText>[EN] Hiravias eyes you over, searching your face, neck, and ears for signs of illness that aren't there.
+
+"You don't LOOK like you're sick with brain fever... just try not to have any of those daydreaming episodes when we're waist-deep in a fight."
+[ZH] 席拉维亚斯审视着你，徒劳地在你的脸，脖子和耳朵上寻找生病的迹象。
+
+“你看起来也不像脑炎……只是在我们打得正激烈的时候，别再做那些白日梦了。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>30</ID>
+      <DefaultText>[EN] Bank Node 30
+[ZH] </DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>31</ID>
+      <DefaultText>[EN] "Once you've seen it a few times, the shock wears off."
+[ZH] “一旦你见得多了，就不会再震惊了。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>32</ID>
+      <DefaultText>[EN] "Oh, don't worry about him. He just likes doing that from time to time. Seems to cheer him up, so I just let him."
+[ZH] “哦。不用担心。他就是偶尔喜欢这样，好像这样做会让他心情好一点，所以我就由着他了。”</DefaultText>
+      <FemaleText>[EN] "Oh, don't worry about her. She just likes doing that from time to time. Seems to cheer her up, so I just let her."
+[ZH] “哦。不用担心。她就是偶尔喜欢这样，好像这样做会让她心情好一点，所以我就由着她了。”</FemaleText>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>33</ID>
+      <DefaultText>[EN] "Every time he goes a little strange in the face I try and see if I can hear anything..." Kana grins. "It hasn't worked so far. See if you can get him to tell you what the spirits said." 
+[ZH] “每当他脸色变得有点奇怪时，我都会试着听听看他是否在说什么……”卡纳咧嘴一笑。“至今也没听出什么来。你试试看能不能让他告诉你那些灵魂说了什么。”</DefaultText>
+      <FemaleText>[EN] "Every time she goes a little strange in the face I try and see if I can hear anything..." Kana grins. "It hasn't worked so far. See if you can get her to tell you what the spirits said." 
+[ZH] “每当她脸色变得有点奇怪时，我都会试着听听看她是否在说什么……”卡纳咧嘴一笑。“至今也没听出什么来。你试试看能不能让她告诉你那些灵魂说了什么。”</FemaleText>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>34</ID>
+      <DefaultText>[EN] Pallegina shakes her head with a smile and waves her hand dismissively. "Don't fret. You'll get used to it."
+[ZH] 帕蕾吉娜笑着摇摇头，不以为意地挥了挥手。“别多想，你会习惯的。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>38</ID>
+      <DefaultText>[EN] "It happens from time to time."
+[ZH] “这时不时就会发生。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>39</ID>
+      <DefaultText>[EN] She watches you quietly. "You really are a Watcher, aren't you? 
+
+"Once in a great many generations, one of my people is born with the ability to speak to souls. Usually, such individuals become elders... or a lone set of tracks in the snow."
+
+She cocks her head. "I would've thought my journey would be easier if I could see what you see. But looking at you, I'm not so sure." 
+[ZH] 她平静地看着你。“你真的是个灵视者，对吧？
+
+“在我族中，每隔很多代才会诞生一个能够与灵魂交谈的人。通常，这样的人会成为长老……或者在雪地上留下孤独的脚印。”
+
+她抬起头。“我原本以为，如果我能看到你看到的世界，我的旅程会更容易。但看着你，我就不太确定了。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>40</ID>
+      <DefaultText>[EN] "My abilities are a blessing."
+[ZH] “我的能力是一种祝福。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>41</ID>
+      <DefaultText>[EN] "This gift is a curse."
+[ZH] “这是个诅咒。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>42</ID>
+      <DefaultText>[EN] "Neither am I."
+[ZH] “我也这样觉得。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>43</ID>
+      <DefaultText>[EN] "You're rather nosy, aren't you?"
+[ZH] “你真爱管闲事。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>44</ID>
+      <DefaultText>[EN] "Now you have."
+[ZH] “现在你已经如此了。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>45</ID>
+      <DefaultText>[EN] She bows her head. "There are few secrets in Massuk. But I understand that some value their privacy more than we do. Forgive my curiosity."
+[ZH] 她低下头。“在马苏克人人都没有什么秘密。但是我能理解有人会比我们更加看重隐私。请原谅我的好奇。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>46</ID>
+      <DefaultText>[EN] "Believe it or not, I once would have rejoiced to know I'd be picked to travel far in search of something great. But even these gifts come with a cost, don't they?
+
+"Forgive me if I was a little... skeptical of your abilities before. I can't say I've met a real Watcher before."
+[ZH] “信不信由你，以前我做梦都想着有一天能被选中去远方寻找伟大的事物。但天下没有白吃的午餐，是吧？
+
+“原谅我先前有些……怀疑你的能力。我以前没遇到过真正的灵视者。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>47</ID>
+      <DefaultText>[EN] "I'm a Watcher." 
+[ZH] “我是个灵视者。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>48</ID>
+      <DefaultText>[EN] "Is that your tactful way of asking if I'm a lunatic?" 
+[ZH] “你是在变相地问我是不是疯子吗？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>49</ID>
+      <DefaultText>[EN] "I'm fine." 
+[ZH] “我没事。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>50</ID>
+      <DefaultText>[EN] "It's nothing." 
+[ZH] “没什么。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>51</ID>
+      <DefaultText>[EN] "You seemed to be in a trance of some kind. You went still, as if you'd been struck, and started speaking to the air... Is it an affliction? You needn't be embarrassed." 
+[ZH] “你看起来有点走神。一动不动地，像受到了什么打击，然后又开始对着空气说话……你生病了吗？用不着不好意思。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>52</ID>
+      <DefaultText>[EN] "Is that what that was? When you told me, I didn't really think about what it would look like... Did it hurt?" Kana frowns. "It seemed to take you over completely." 
+[ZH] “原来如此？你告诉我的时候，我想不出会是什么样子……那样疼吗？”卡纳皱起眉头。“看起来那样很耗费精神。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>53</ID>
+      <DefaultText>[EN] "A true speaker for the dead... I never thought I'd meet one in the flesh." 
+[ZH] “一个真正的死者代言人……我从未料到会是一个生者。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>54</ID>
+      <DefaultText>[EN] "Well, I've always assumed you're just as mad as the rest of us..." Kana grins crookedly. "I don't mean to pry. I was just worried. Your eyes rolled up in your head. It was very dramatic." 
+[ZH] “好吧，我一直以为你和我们其他人一样疯狂……”卡纳咧嘴笑道。“我不是好打听，我只是有些担心。你的眼睛都向上翻了。换谁都会吃惊。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>55</ID>
+      <DefaultText>[EN] "Do you know of any cure?" 
+[ZH] “你知道治疗方法吗？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>56</ID>
+      <DefaultText>[EN] "It just happens from time to time."
+[ZH] “时不时就会这样。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>57</ID>
+      <DefaultText>[EN] "It's not so bad, being able to talk to spirits."
+[ZH] “能和灵体交谈没那么糟。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>58</ID>
+      <DefaultText>[EN] "Mind your own business." 
+[ZH] “管好你自己的事。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>59</ID>
+      <DefaultText>[EN] "Whatever this is, I'm tired of it." 
+[ZH] “不管怎样，我都已经厌倦了。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>60</ID>
+      <DefaultText>[EN] "I'm sorry, but no. All the stories I've heard focus on the ability itself. Watchers are just as often regarded as... events, in some cultures."
+[ZH] “我很抱歉，但不是。所有有关故事重点都在于这种能力本身。灵视者通常只是被看作……事件，在某些文化里。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>61</ID>
+      <DefaultText>[EN] "You bear it well, but I wonder if it wouldn't be best to have someone take a look at you. There must be some way to diminish the effects." 
+[ZH] “虽然你能承受，但是我想让别人看到总是不太好。应该有办法避免。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>62</ID>
+      <DefaultText>[EN] "It did seem to hit you hard. Perhaps we might look into it. There must be some way to diminish the effects." 
+[ZH] “看起来对你损伤很大。我们或许可以找找办法，看看能不能减轻一些影响。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>63</ID>
+      <DefaultText>[EN] "Well, there's a gilded cover for a dark book..." Kana scratches his temple. "I suppose that's one way to learn from the past. Just ask the spirits outright."
+[ZH] “噢，华丽的封面下是黑暗的内容……”卡纳挠了挠太阳穴。“我想这也是一种从过去学习的方法吧？直接去问那些灵魂。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>64</ID>
+      <DefaultText>[EN] "Let's move on." 
+[ZH] “我们继续前进吧。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>65</ID>
+      <DefaultText>[EN] "My apologies. I'll keep well out of it. You just gave me a fright, is all." 
+[ZH] “不好意思，我吓了一跳。我会远远地待着，不打扰你。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>66</ID>
+      <DefaultText>[EN] "Feels that way when I see into the ether."
+[ZH] “和我仰望以太时一样的感觉。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>67</ID>
+      <DefaultText>[EN] "I'm fine."
+[ZH] “我没事。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>68</ID>
+      <DefaultText>[EN] "To be honest, I'm not feeling so well."
+[ZH] “说实话，我感觉不怎么好。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+  </Entries>
+</StringTableFile>

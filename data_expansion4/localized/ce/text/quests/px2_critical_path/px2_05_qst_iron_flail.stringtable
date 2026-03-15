@@ -1,0 +1,209 @@
+<?xml version="1.0" encoding="utf-8"?>
+<StringTableFile xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <Name>quests\px2_critical_path\px2_05_qst_iron_flail</Name>
+  <EntryCount>28</EntryCount>
+  <Entries>
+    <Entry>
+      <ID>0</ID>
+      <DefaultText>[EN] The Iron Flail
+[ZH] 铁枷团</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>1</ID>
+      <DefaultText>[EN] Reach the Readceran fort.
+[ZH] 到达瑞德赛拉斯的营寨。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>2</ID>
+      <DefaultText>[EN] Find the Iron Flail commander.
+[ZH] 找到铁枷团的指挥官。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>3</ID>
+      <DefaultText>[EN] Search the fort.
+[ZH] 搜索营寨。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>4</ID>
+      <DefaultText>[EN] Deal with Commander Adaryc.
+[ZH] 解决厄达克指挥官。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>5</ID>
+      <DefaultText>[EN] Free the prisoners.
+[ZH] 释放囚犯</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>6</ID>
+      <DefaultText>[EN] Survive the ambush.
+[ZH] 在埋伏中幸存。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>8</ID>
+      <DefaultText>[EN] Investigate the commotion.
+[ZH] 调查骚乱。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>9</ID>
+      <DefaultText>[EN] Investigate the fort.
+[ZH] 调查营寨。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>10000</ID>
+      <DefaultText>[EN] The villagers of Stalwart are concerned about a band of Readcerans, known as The Iron Flail, which has come to the mountain with the intention of claiming the Battery for themselves. A group of delegates was dispatched to negotiate, but they have not returned.
+[ZH] 坚忍村的村民担心瑞德赛拉斯的一支军队，称为“铁枷团”，他们来到这座山打算占据要塞。一群代表被派遣进行谈判，但是他们没能回来。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>10001</ID>
+      <DefaultText>[EN] The Iron Flail has erected a fort in the mountain pass to the northwest. Any answers as to the fate of the Stalwart delegates will lie there. Deryan asked me to deal with their Commander, Adaryc Cendamyr.
+[ZH] 铁枷团在山脉通往西北的道路上建起了营寨。有关坚忍村代表命运的答案都在那里。德瑞安要求我与他们的指挥官，厄达克·森达米尔进行协商。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>10002</ID>
+      <DefaultText>[EN] The Iron Flail isn't amenable to visitors, but I've managed to find a way inside the fort. Adaryc is probably somewhere nearby.
+[ZH] 铁枷团不接待访客，但是我设法找到了进入营寨的路。厄达克可能就在这附近。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>10003</ID>
+      <DefaultText>[EN] This Readceran band is organized and well-equipped. Perhaps I can find some clues as to their motivations within the fort- or else snuff this threat before it grows.
+[ZH] 瑞德赛拉斯的团队十分有组织且装备精良。也许我可以在营寨内找到一些他们动机的线索——或者将威胁扼杀在摇篮里。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>10004</ID>
+      <DefaultText>[EN] I have come face to face with the fort's commander. He has the Stalwart delegates in captivity- and it's unlikely he'll take my intrusion well.
+[ZH] 我已经和营寨的指挥官面对面了。他将坚忍村的代表们囚禁了——而且他不太可能友好对待我的入侵的。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>10005</ID>
+      <DefaultText>[EN] Adaryc imprisoned the Stalwart delegation in a cell built into the earth floor of his cabin. With the commander out of the way, they can be released.
+[ZH] 厄达克将坚忍村的代表囚禁在他小屋地板下面的牢房里。既然指挥官已经被解决，他们可以被释放了。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>10006</ID>
+      <DefaultText>[EN] Giant, towering creatures have attacked the Iron Flail fort, and all its inhabitants. That includes me.
+[ZH] 巨型、高耸的生物攻击了铁枷团的营寨以及里面所有的人。包括了我。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>10008</ID>
+      <DefaultText>[EN] It turns out that one of the delegates sabotaged the negotiations. She took her own life before she could be questioned in the usual way. From her memories, I have gleaned knowledge of the temple complex she was sent from. 
+Any further investigation will have to wait- I've been interrupted by the sounds of conflict just outside.
+[ZH] 据证明是其中一名代表破坏了谈判。在她可以用正常的方式质疑前她献上了自己的生命。根据她的回忆，我收集了一些关于她出生的庙宇的一些知识。
+
+任何进一步的调查都需要进行等待——我被外面冲突的声音打断了。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>10009</ID>
+      <DefaultText>[EN] A sizable fort has been erected at the base of the mountain pass that leads to Stalwart and the Battery. It may be worth investigating whether this is the army I saw in my vision. It could pose a serious threat to the White March and Dyrwood.
+[ZH] 一座巨型营寨建在了山底通往坚忍村和要塞之间的路上。对于它是不是我幻景中见到的军队，值得调查一番。它可能会是一个对白际山和鹿林的严重威胁。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>20000</ID>
+      <DefaultText>[EN] Though it appears that the delegates did arrive at the fort, I was met with hostility at the gate, and turned away. The doors look like they could withstand anything short of a battering ram. Perhaps I can find another way inside.
+[ZH] 尽管很明显代表曾经到达过营寨，但是在大门口我遭受了敌意对待，只能离开。他们的门看起来可以承受任何来自破城槌的攻击。也许我可以找到其它的路进去。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>20002</ID>
+      <DefaultText>[EN] The fort appears to be manned by Readcerans. I was met with hostility at the fort gates, and turned away. It seems I won't be welcomed inside.
+The doors look like they'd withstand anything short of a battering ram. Perhaps I can find another way inside.
+[ZH] 这座营寨看起来满是瑞德赛拉斯人的。我在城堡大门前遇到了敌意的接待，只能离开。看起来我不被欢迎进去。
+
+他们的门看起来可以承受任何来自破城槌的攻击。也许我可以找到其它的路进去。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>20003</ID>
+      <DefaultText>[EN] I ran into a pair of lovebirds outside the fort, one of them a Readceran soldier. He mentioned that the guard on duty at the side gate tends to doze during his watch.
+[ZH] 我在营寨外遇到了一对恋人，他们其中一人是瑞德赛拉斯的士兵。他提到在边门值班的守卫会在瞭望时打瞌睡。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>20004</ID>
+      <DefaultText>[EN] I ran into a pair of lovebirds outside the fort, one of them a Readceran soldier. He mentioned that the guard on duty at the side gate tends to doze during his watch.
+[ZH] 我在营寨外遇到了一对恋人，他们其中一人是瑞德赛拉斯的士兵。他提到在边门值班的守卫会在瞭望时打瞌睡。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>20005</ID>
+      <DefaultText>[EN] The guards posted outside the fort walls were forthcoming with their reasons for being here. Apparently their Commander was guided to the White March by some kind of vision.
+[ZH] 驻守在营寨高墙外的守卫们不加掩饰地说明了他们到来的原因。看似他们的指挥官是被某种幻景所指引来到白际山的。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>20006</ID>
+      <DefaultText>[EN] The guards posted outside the fort walls were forthcoming with their reasons for being here. Apparently their Commander was guided to the White March by some kind of vision.
+[ZH] 驻守在营寨高墙外的守卫们不加掩饰地说明了他们到来的原因。看似他们的指挥官是被某种幻景所指引来到白际山的。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>30000</ID>
+      <DefaultText>[EN] I was able to defuse the precarious situation with the Iron Flail, and gain a potential ally in the process: Commander Adaryc, a fellow Watcher. Stalwart is safe from the Readcerans for the time being, but the real threat has emerged: an army of towering creatures known as the Eyeless. 
+[ZH] 我成功地化解了铁枷团带来的危险处境，并在这一过程中获得潜在的盟友：厄达克指挥官，一个同类，一名灵视者。坚忍村暂时脱离了瑞德赛拉斯人带来的危险，但是真正的威胁已经出现了：被称为“无眼使徒”的魁梧生物的一支军队出现了。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>30001</ID>
+      <DefaultText>[EN] I confronted Commander Adaryc, leader of the Iron Flail and evidently a fellow Watcher. With his death, the Readceran threat to Stalwart has been eliminated. However, the true enemy has surfaced: an army of towering creatures known as the Eyeless.  
+[ZH] 我面对了铁枷团的领导者，显然是一名灵视者的厄达克指挥官。随着他的死亡，瑞德赛拉斯人对坚忍村的威胁已经被消除了。但是，真正的敌人已经浮出水面：被称为“无眼使徒”的魁梧生物的一支军队出现了。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>30002</ID>
+      <DefaultText>[EN] 
+[ZH] </DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>40001</ID>
+      <DefaultText>[EN] While traveling northwest of Stalwart, I came upon a fort flying foreign banners. Whatever the intentions of those within, it seems that they have come in force.
+[ZH] 在向坚忍村西北的旅途中，我遇到了一座飘扬外国旗帜的营寨。不管他们的目的是什么，看起来他们是来作战的。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+  </Entries>
+</StringTableFile>

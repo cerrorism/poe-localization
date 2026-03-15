@@ -1,0 +1,245 @@
+<?xml version="1.0" encoding="utf-8"?>
+<StringTableFile xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <Name>conversations\px1_04_mercenary_camp\px1_04_cv_magic_mouth</Name>
+  <EntryCount>31</EntryCount>
+  <Entries>
+    <Entry>
+      <ID>1</ID>
+      <DefaultText>[EN] You see no keyhole in the door, yet a voice booms from the other side, almost as if the speaker were standing right in front of you.
+[ZH] 你在门上看不见钥匙孔，然而一道声音从门后轰然传来，仿佛说话者就站在你面前。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>4</ID>
+      <DefaultText>[EN] [Leave.]
+[ZH] [离开]</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>7</ID>
+      <DefaultText>[EN] "I am ready to see Concelhaut."
+[ZH] “我准备好见康赛豪了。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>8</ID>
+      <DefaultText>[EN] "Your master awaits a worthy pupil. Let the apprentice who has perfected a spell and gathered the lessons of his fellows speak his purpose."
+[ZH] “你的导师正等待一位值得一教的学生。让那位完全掌握了一个魔法、并领悟同侪教诲的学徒，说出他的来意。”</DefaultText>
+      <FemaleText>[EN] "Your master awaits a worthy pupil. Let the apprentice who has perfected a spell and gathered the lessons of her fellows speak her purpose."
+[ZH] “你的导师正等待一位值得一教的学生。让那位完全掌握了一个魔法、并领悟同侪教诲的学徒，说出她的来意。”</FemaleText>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>9</ID>
+      <DefaultText>[EN] "First, you shall prove your merit."
+[ZH] “首先，你需要证明你的价值。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>10</ID>
+      <DefaultText>[EN] "Strong armor."
+[ZH] “坚固的铠甲。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>11</ID>
+      <DefaultText>[EN] "Barrier spells."
+[ZH] “屏障魔法。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>12</ID>
+      <DefaultText>[EN] "A mighty staff."
+[ZH] “强大的法杖。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>13</ID>
+      <DefaultText>[EN] [Leave] "I'll return with the answer."
+[ZH] [离开]“我会带着答案回来的。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>14</ID>
+      <DefaultText>[EN] "Return to the lessons I have given you and your fellows before you speak again."
+
+The air grows colder. You feel the speaker's disappointment like a lash on your back.
+
+The presence in the door retreats.
+[ZH] “回去复习我曾给你与你同侪的课程，再来回答吧。”
+
+空气变得寒冷，你感受到声音中的失望，如同鞭痕抽在背上。
+
+那股存在，从门后退去。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>15</ID>
+      <DefaultText>[EN] "A warded mind."
+[ZH] “受结界保护的心智。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>16</ID>
+      <DefaultText>[EN] "But a wizard must also defend against his own deficiencies, lest he fall to them.
+
+"Which weakness is deadliest?"
+[ZH] “但法师也必须防范自身的缺陷，否则终将败于其下。
+
+“众多弱点之中，最致命的是哪一项？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>17</ID>
+      <DefaultText>[EN] "A wizard must protect himself from the arcane and the mundane, from spellcaster and soldier alike.
+
+"Of the many defenses available to the wizard, which comes first?"
+[ZH] “一名巫师必须防身于奥术与凡俗之害，既要防备术士，也须提防兵卒。
+
+“在法师所有可用的防御中，首要的是哪一项？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>18</ID>
+      <DefaultText>[EN] "Pride."
+[ZH] “傲慢。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>19</ID>
+      <DefaultText>[EN] "Ignorance."
+[ZH] “无知。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>20</ID>
+      <DefaultText>[EN] "Fear."
+[ZH] “恐惧。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>21</ID>
+      <DefaultText>[EN] "Carelessness."
+[ZH] “粗心。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>22</ID>
+      <DefaultText>[EN] "Yet for the wizard who understands the nature of magic, power is nearly limitless.
+
+"What quality of magic is most critical to powerful spellwork?"
+[ZH] “然而，对真正理解魔法本质的法师而言，力量几近无限。
+
+“那么，强大法术的关键特质，究竟是什么？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>23</ID>
+      <DefaultText>[EN] "Spectacle - it dazzles and impresses."
+[ZH] “奇观——能令人目眩神迷，博得敬畏。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>24</ID>
+      <DefaultText>[EN] "Mystery - few understand magic."
+[ZH] “神秘——因为鲜有人能真正理解魔法。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>25</ID>
+      <DefaultText>[EN] "Ubiquity - it can be found everywhere."
+[ZH] “无所不在——因为魔法可见于万物之中。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>26</ID>
+      <DefaultText>[EN] "Malleability - it can be shaped into any spell."
+[ZH] “可塑性——因为它可被塑造成任何法术。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>27</ID>
+      <DefaultText>[EN] "One test of your understanding remains. What is a wizard's true foe?"
+[ZH] “还有最后一项试炼，以验证你的真正理解。法师真正的敌人是什么？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>32</ID>
+      <DefaultText>[EN] "The ambition of rivals."
+[ZH] “野心勃勃的对手。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>33</ID>
+      <DefaultText>[EN] "A jealous master."
+[ZH] “嫉妒的导师。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>34</ID>
+      <DefaultText>[EN] "The scarcity of knowledge."
+[ZH] “知识的稀缺。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>35</ID>
+      <DefaultText>[EN] "Mortality."
+[ZH] “凡人的死亡性。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>36</ID>
+      <DefaultText>[EN] "You may proceed."
+[ZH] “你可以进来了。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>39</ID>
+      <DefaultText>[EN] "You have learned well."
+[ZH] “你学得很好。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>40</ID>
+      <DefaultText>[EN] "Many fall by overestimating their own power."
+[ZH] “许多人正是因高估自身之力而陨落。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>41</ID>
+      <DefaultText>[EN] "Yes, though few will ever grow skilled enough to wield it well."
+[ZH] “没错，虽然真正能娴熟掌握这一点者很少。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+  </Entries>
+</StringTableFile>

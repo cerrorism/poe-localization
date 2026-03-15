@@ -1,0 +1,337 @@
+<?xml version="1.0" encoding="utf-8"?>
+<StringTableFile xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <Name>conversations\px2_00_stalwart_village\px2_00_cv_new_mayor</Name>
+  <EntryCount>47</EntryCount>
+  <Entries>
+    <Entry>
+      <ID>1</ID>
+      <DefaultText>[EN] "Run for mayor, they said. It's an easy job, they said. I should've stayed in the mines." He notices you approach, and his eyes widen.
+[ZH] ​“他们说，竞选村长吧。他们说，这是件很简单的工作。我真应该继续待在矿井里的。”他注意到你的接近，并睁大了眼。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>2</ID>
+      <DefaultText>[EN] "Yes?" Tarfos looks as frazzled as ever.
+[ZH] ​“怎么了？”塔佛斯看上去就像以往一样疲惫。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>3</ID>
+      <DefaultText>[EN] "Farewell."
+[ZH] ​“再会吧。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>4</ID>
+      <DefaultText>[EN] "Renengild never said negotiating trade agreements was part of the job!"
+[ZH] ​“睿娜吉德从没说过协商贸易协议也是工作的一部分！”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>5</ID>
+      <DefaultText>[EN] "What was that about a negotiation?"
+[ZH] ​“协商怎么了？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>6</ID>
+      <DefaultText>[EN] "There's a group of merchants from Defiance Bay interested in a trade agreement with Stalwart. Their representative, Nesta, is staying at the Gref's Rest."
+[ZH] ​“有一批来自反抗湾的商人对坚忍村的进行贸易协议非常感兴趣。他们的代表，奈斯塔，就待在总督居。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>7</ID>
+      <DefaultText>[EN] "I've been avoiding her because I have zero experience with treaties and contracts and all that - I was a miner, not a diplomat."
+[ZH] ​“我一直在躲着她，因为我对贸易合约什么的一窍不通——我是个矿工，不是外交官。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>8</ID>
+      <DefaultText>[EN] "Maybe you could talk to her on my behalf?" He looks at you hopefully. "As mayor, I'll give you full authority to negotiate on Stalwart's behalf."
+[ZH] ​“或许你能代表我去和她谈谈？”他期待地看着你。“作为村长，我将授予你全权代表坚忍村去协商的权力。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>9</ID>
+      <DefaultText>[EN] "[Player Name]! Nesta presented me with the terms of the trade agreement."
+[ZH] ​“[Player Name]！奈斯塔向我提出了贸易协议的条款。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>10</ID>
+      <DefaultText>[EN] "[Player Name]! What brings you back to Stalwart? You're always welcome here." He beams at you.
+[ZH] ​“[Player Name]！是什么风把你吹回坚忍村的？随时欢迎你再来。”他对着你微笑。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>11</ID>
+      <DefaultText>[EN] "Ah, [Player Name]. Hopefully you're not going to cause any more trouble for us. After all, you did reclaim the White Forge for Stalwart." He laughs nervously.
+[ZH] ​“啊，[Player Name]。但愿你没有给我们造成任何麻烦。毕竟，你确实为坚忍村收回了白铸炉。”他不安地笑着。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>12</ID>
+      <DefaultText>[EN] "We, uh, still appreciate everything you've done for Stalwart. So what brings you back to town?" He looks down, avoiding looking you in the eye.
+[ZH] ​“我们，呃，依然感激你为坚忍村所做的一切。那么，是什么让你回到镇里的？”他眼神向下，避开了和你的眼神交流。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>13</ID>
+      <DefaultText>[EN] "So, you're back. Why?"
+[ZH] ​“噢，你回来了。为什么？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>14</ID>
+      <DefaultText>[EN] "How's Stalwart doing these days?"
+[ZH] ​“这些日子，坚忍村怎么样？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>15</ID>
+      <DefaultText>[EN] "We've rebuilt. The western palisade is fixed, and some fancy merchant set up shop where Keydy's house used to be." He gestures at the temple. "We've also got a proper temple to Abydon again - never understood why the Ondrites stuck around Stalwart in the first place."
+[ZH] ​“我们进行了重建。西边的木栅栏被修好了，某个神奇的商人在凯蒂家原来的地方建起了商店。”他指着神殿。“我们也为亚拜登重新弄回了一间合适的神殿——我一直不明白那些月神教信徒当初为什么要坚持留在坚忍村。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>16</ID>
+      <DefaultText>[EN] "I'm pretty busy, so unless there's something else..."
+[ZH] ​“我很忙，所以如果没什么事情的话……”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>17</ID>
+      <DefaultText>[EN] "Why isn't Renengild mayor any more?"
+[ZH] ​“为什么睿娜吉德不当村长了？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>18</ID>
+      <DefaultText>[EN] "That old fox stepped down not long after you activated the White Forge. I thought she was just tired of running the town, but now I'm pretty sure she just wanted to leave an untarnished legacy."
+[ZH] ​“在你启动白铸炉之后，那个老狐狸就辞职了。我以为她只是疲于运营这个镇子，但是现在我很确定她只是想留下一个毫无瑕疵的传奇。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>19</ID>
+      <DefaultText>[EN] "I've heard you're great at negotiations. Maybe you can show Nesta around, minimize the damage to the town?"
+[ZH] ​“我听说你很擅长协商。或许你能带奈斯塔四处看看，把对镇子的损伤降到最低？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>20</ID>
+      <DefaultText>[EN] "Talk to Nesta, show her around town. I'm not saying you should threaten her. Just, uh, be yourself. Maybe she'll go easy on Stalwart."
+[ZH] ​“和奈斯塔谈谈，带她到镇子里四处走走。我的意思不是让你威胁她。只要，呃，做你自己就行了。或许或许她会对坚忍村仁慈点。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>21</ID>
+      <DefaultText>[EN] "You're a practical sort. Surely you can convince Nesta that now isn't the time to burden Stalwart with this, especially when we're still rebuilding."
+[ZH] ​“你可真坦诚。你定然能够说服奈斯塔，现在不是让坚忍村承受这个重担的时候，尤其我们现在正在进行重建。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>22</ID>
+      <DefaultText>[EN] "Tax collectors are good at seeing through liars, but you might be able to fool him. Maybe convince him that the town isn't as valuable as it seems."
+[ZH] ​“收税人很擅长看穿谎言，但是你或许能够糊弄他。或许说服他这个镇子没有它看上去那么有价值。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>23</ID>
+      <DefaultText>[EN] "Help Stalwart out one more time, will you? Talk to Nesta, show her around, and convince her it's not the best time for Stalwart to deal with another financial burden."
+[ZH] ​“再帮坚忍村一次，好吗？与奈斯塔进行交谈，说服她现在不是让坚忍村处理另一项经济负担的最佳时机。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>24</ID>
+      <DefaultText>[EN] High Taxes: Tarfos is unhappy about having to raise taxes, but takes comfort in the idea that the town is valuable and will likely attract investors.
+[ZH] ​高额税收：塔佛斯对于税收的上升不怎么开心，但是对于这个镇子很有价值，将会吸引投资者这个说法感到欣慰。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>25</ID>
+      <DefaultText>[EN] Moderate Taxes: Tarfos is okay with this. Taxes will go up slightly, but the town is prospering and people will be mostly okay with that.
+[ZH] ​中等税收：塔福斯可以接受这样的税收。税收将会稍稍上升，但是镇子非常繁荣，人们都会同意的。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>26</ID>
+      <DefaultText>[EN] Low Taxes: Tarfos is thrilled, but a little worried that it could paint Stalwart in a bad light and drive away investors.
+[ZH] ​低额税收：塔佛斯非常激动，但是又担心这会让坚忍村失去光芒，赶走那些投资者。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>27</ID>
+      <DefaultText>[EN] "Are there any terms or conditions I should watch out for?"
+[ZH] ​“有什么条款或是条件是我要注意的吗？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>28</ID>
+      <DefaultText>[EN] "Well, I'll still need to be the one to sign the final agreement
+[ZH] ​“唔，我依然是那个签订最终协议的人”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>29</ID>
+      <DefaultText>[EN] "I'll go talk to Nesta, then."
+[ZH] ​“我会去跟奈斯塔谈谈的。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>30</ID>
+      <DefaultText>[EN] "What makes you think I'd do any better than you in a negotiation?"
+[ZH] ​“你为什么会认为我比你更擅长协商呢？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>31</ID>
+      <DefaultText>[EN] "You're the hero of Stalwart, the man who reclaimed the White Forge! Of course you'd do better than me."
+[ZH] ​“你是坚忍村的英雄，你是重新取得白铸炉的人！你当然比我厉害。”</DefaultText>
+      <FemaleText>[EN] "You're the hero of Stalwart, the woman who reclaimed the White Forge! Of course you'd do better than me."
+[ZH] “你是坚忍村的英雄，你是重新取得白铸炉的人！你当然比我厉害。”</FemaleText>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>32</ID>
+      <DefaultText>[EN] "How did Nesta manage to die under your watch? Do you realize how much that trade agreement could've done for Stalwart?"
+[ZH] ​“那么，奈斯塔为什么会在你的监管下死去呢？你有意识到这份贸易协议会给坚忍村带来多少益处吗？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>33</ID>
+      <DefaultText>[EN] "How did we end up with Crucible Knights guarding the mines? And this condition is non-negotiable, too! The militia's not going to stop grumbling about this."
+[ZH] ​“我们怎么会落到让坩埚骑士守卫矿井的地步？而且这条件是不可协商的！民兵会不停地抱怨的。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>34</ID>
+      <DefaultText>[EN] "The town's not going to be happy when the fishery is closed. Just between you and me, though, I agree with Nesta. Stalwart's future is in steel, not fish."
+[ZH] ​“当渔场关闭时，整个镇子都不会开心的。但私下说的话，我同意奈斯塔的观点。坚忍村的未来在于钢铁，而不是鱼。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>35</ID>
+      <DefaultText>[EN] "I guess we're going to have some Defiance Bay smiths taking over the White Forge. That's going to make a lot of people very unhappy. Local smiths aren't good enough, is that it?"
+[ZH] ​“我猜，我们得让一些反抗湾的铁匠来接管白铸炉了。那会让很多人不开心的。本地的铁匠不够优秀，对吧？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>36</ID>
+      <DefaultText>[EN] "As much as I hate the idea of Defiance Bay smiths butting into Forge operations, we could benefit from their expertise. Everyone will be happy just as long as they stay in their place."
+[ZH] ​“虽然我讨厌让反抗湾的铁匠插手铸炉的事，但他们的专业技术的确对我们有利。只要他们懂得安分点，大家就都能满意。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>37</ID>
+      <DefaultText>[EN] "Do you have a problem with me?"
+[ZH] ​“你对我有什么意见吗？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>38</ID>
+      <DefaultText>[EN] "Oh, no. Well... maybe a little. It's just that things are always so chaotic, and as mayor, everyone's always coming to me for everything." He clears his throat. "And now you're here, which probably means something terrible is about to happen to us."
+[ZH] ​“哦，不。呃……或许一点吧。只是事情总是那么混乱，作为村长，一切事情大家都来找我。”他清了清嗓子。“而现在你就在这里，这或许也意味着坏事将要发生在我们身上。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>39</ID>
+      <DefaultText>[EN] "'Stalwart was way better off when Renengild was mayor! She got the White Forge back! Not like Tarfos who couldn't fix anything! Booo!'" He clears his throat. "Okay, things are not that bad, but you get the idea."
+[ZH] ​“当睿娜吉德还是村长的时候，坚忍村的情况好多了！她夺回了白铸炉！不像那个什么都处理不了的塔佛斯！垃圾！”他清了清嗓子。“好吧，事情没那么糟糕，但是你明白我的意思了。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>40</ID>
+      <DefaultText>[EN] "Thank you! As I said earlier, you can find her in the Gref's Rest."
+[ZH] ​“谢谢你！正如我先前说的，你可以在总督居找到她。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>41</ID>
+      <DefaultText>[EN] "I guess we're keeping the fishery open, after all. Funny - Nesta had mentioned something earlier about the investors wanting to shut it down. Can't say I disagree with them, either."
+[ZH] ​“看来我们最后还是要让渔场继续营运啊。真有意思——奈斯塔之前还提过投资人想关掉这里。说实话，我也不能说不赞成他们的想法。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>42</ID>
+      <DefaultText>[EN] "Looks like she didn't have much else to say about the mines beyond what we'd already discussed. Good."
+[ZH] ​“她对矿场的意见看起来也没超出我们之前谈过的内容。这样也好。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>43</ID>
+      <DefaultText>[EN] "She didn't mention any changes to the White Forge portion. Strange - she'd been hinting that she didn't think our local smiths were all that skilled. I guess you convinced her otherwise, huh?"
+[ZH] ​“她没提到关于白铸炉的任何变更。奇怪——她之前还暗示过我们本地的铁匠技术不怎么样。看来你让她改观了，嗯？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>44</ID>
+      <DefaultText>[EN] "All things considered, the trade agreement is better than anything I could have negotiated. I'll sign this and have it set off to Defiance Bay first thing."
+[ZH] ​“整体来说，这份贸易协议比我自己能谈成的都还要好。我会签下来，然后马上送去反抗湾。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>45</ID>
+      <DefaultText>[EN] "Oh, Nesta left this for you - she said it had helped her in a previous line of work." He hands you a bundle of cloth.
+[ZH] ​“对了，奈斯塔留了这个给你——她说这曾在她以前的行当里帮了她不少。”他递给你一捆布包。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>46</ID>
+      <DefaultText>[EN] "Thanks again, [Player Name]."
+[ZH] ​“再次感谢你，[Player Name]。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>47</ID>
+      <DefaultText>[EN] "I think you've done enough. Go away."
+[ZH] ​“我想你做的已经够多了。滚开！”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+  </Entries>
+</StringTableFile>

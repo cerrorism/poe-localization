@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="utf-8"?>
+<StringTableFile xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <Name>conversations\companions\poi\poi_bs_ogre_bones</Name>
+  <EntryCount>8</EntryCount>
+  <Entries>
+    <Entry>
+      <ID>1</ID>
+      <DefaultText>[EN] Bank Node 1
+[ZH] </DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>2</ID>
+      <DefaultText>[EN] "It could be worse. There could be more bones."
+[ZH] “可能会更糟。可能还有更多的骨头。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>3</ID>
+      <DefaultText>[EN] "I'm going to guess that whatever lives here gets very, very hungry."
+[ZH] “我猜住在这里的人非常非常饿。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>4</ID>
+      <DefaultText>[EN] "Orlan, human... Oh, and some aumaua bones..." 
+[ZH] “绒精，人类……哦，还有一些海裔的骨头……”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>5</ID>
+      <DefaultText>[EN] "The sad thing is, these bone piles look like the sort of mess I leave whenever I camp in one place for too long.... I should probably eat more vegetables."
+[ZH] “可悲的是，这些骨头堆看起来像我在一个地方露营太久之后的混乱……我应该多吃蔬菜的。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>6</ID>
+      <DefaultText>[EN] "I can see this place through your eyes... we should take care."
+[ZH] “我可以通过你的眼睛看到这个地方……我们应该小心。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>7</ID>
+      <DefaultText>[EN] "Someone's a messy eater."
+[ZH] “有人把东西吃得一塌糊涂。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>8</ID>
+      <DefaultText>[EN] "I usually like surprises. I don't think I'm gonna like this one."
+[ZH] “我一般很喜欢惊喜。但我觉得我可能不会喜欢这个。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+  </Entries>
+</StringTableFile>

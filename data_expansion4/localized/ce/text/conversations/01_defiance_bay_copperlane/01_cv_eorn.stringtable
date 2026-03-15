@@ -1,0 +1,441 @@
+<?xml version="1.0" encoding="utf-8"?>
+<StringTableFile xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <Name>conversations\01_defiance_bay_copperlane\01_cv_eorn</Name>
+  <EntryCount>62</EntryCount>
+  <Entries>
+    <Entry>
+      <ID>1</ID>
+      <DefaultText>[EN] After a moment, however, he smiles weakly. "Hello, there. Wasn't expecting any visitors down in these parts." He glances around the dim room.
+[ZH] 然而，过了片刻，他虚弱地微微一笑。“嘿，你好。我没想到会有客人到这种地方来。”他扫了一眼昏暗的房间四周。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>3</ID>
+      <DefaultText>[EN] "What are you doing down here?"
+[ZH] “你在这做什么？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>4</ID>
+      <DefaultText>[EN] "Have you seen a woman named Rowyna?"
+[ZH] “你见到过一个叫罗维娜的女人吗？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>5</ID>
+      <DefaultText>[EN] [Leave] "Farewell."
+[ZH] [离开]“再会吧。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>6</ID>
+      <DefaultText>[EN] Eorn grimaces. "I've... been a little down on my luck, lately. Didn't have anywhere to stay, so... I thought I'd come down here. Nobody pokes around in the catacombs much... not until you, anyway."
+[ZH] 爱欧恩一脸苦相。“我……最近运气有点背。无处可去，所以……我来到这里了。反正没人会在墓穴里乱逛……除了你。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>7</ID>
+      <DefaultText>[EN] "There are less dangerous places to live as meager a life. You're hiding from something... or someone."
+[ZH] “即使对于贫乏的生活方式，总有不这么危险的地方可住吧。你是在躲着什么东西……或者，躲着什么人。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>8</ID>
+      <DefaultText>[EN] "A sad tale, but not the whole story, I think. What are you hiding?"
+[ZH] “一个悲伤的故事，但不是完整的故事，我猜。你在隐瞒什么？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>9</ID>
+      <DefaultText>[EN] "You'd be Eorn, then. The Crucible Knights have put a price on your head." 
+[ZH] “那么，你叫爱欧恩。坩埚骑士给你的人头下了悬赏。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>10</ID>
+      <DefaultText>[EN] Eorn sighs heavily. "Very well. It's true. I've been hiding from the Knights down here. But it isn't what you think." He ducks his head. "It was an accident." 
+[ZH] 爱欧恩深深地叹了口气。“那好吧。是真的。我藏在这里是为了躲避坩埚骑士。但不是你想像中的那样。”他摇了摇头。“那是个意外。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>11</ID>
+      <DefaultText>[EN] "The Crucible Knights won't care how it happened. They just want me gone - they won't let me live long enough to see the rope. Please." He looks at you with a pleading expression. "I just want to get out of this city. The second I can get money for passage, I won't trouble anyone again, I swear it. I'll live quietly. But you can't... please, you can't tell them I'm here." 
+[ZH] “坩埚骑士不在乎事情是怎么发生的。他们只想干掉我——他们不会让我活着上绞架的。求求你。”他用一种恳求的眼神看着你。“我只想离开这个城市。如果我能凑够上船的钱，我发誓，我就不会再给人惹麻烦了。我会低调地过日子。但是你不能……求求你，你不能告诉他们我在这儿。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>12</ID>
+      <DefaultText>[EN] Eorn shakes his head. "Sorry, but I don't know anyone by that name. I know I'm not the only one down here, however. I hear voices, now and then, from across the canal. Sounds like they're coming from the northwest."
+[ZH] 爱欧恩摇了摇头。“抱歉，我不认识叫这名字的人。不过，我知道我不是这里唯一的人。我时不时会听见水道对岸传来的声音。听起来好像似乎是西北方向。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>14</ID>
+      <DefaultText>[EN] "I'm looking for a safe place to rest." 
+[ZH] “我正找一个安静的地方休息。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>15</ID>
+      <DefaultText>[EN] "Your secret is safe with me, Eorn."
+[ZH] “我会保守你的秘密，爱欧恩。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>16</ID>
+      <DefaultText>[EN] [Attack] "Justice demands you pay for your misdeeds."
+[ZH] [攻击]“正义要你血债血偿。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>17</ID>
+      <DefaultText>[EN] "You're coming with me. You'll face the duc's justice on the matter."
+[ZH] “你跟我来。你会在此事上受到公爵的审判的。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>19</ID>
+      <DefaultText>[EN] [Give 300 cp.] "Here. This should be enough to buy your passage out of Defiance Bay."
+[ZH] [付300铜币]“拿着，这应该够你买离开反抗湾的船票了。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>20</ID>
+      <DefaultText>[EN] Eorn lets out a breath, obviously relieved. "Thank you," he says, with feeling. "Truly. I won't be here much longer, if I can help it. Just... just have to get the coin together." 
+[ZH] 爱欧恩深呼吸了一口气，很明显他安心了。“谢谢你，”他高兴地说道。“真的，如果这由得了我，我不会在这待太久的。只是……只是我得凑够钱才行。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>21</ID>
+      <DefaultText>[EN] Eorn's jaw sets, his expression determined. He shakes his head. "No. I'm not going to let them tell it their way. You want me dead, then you can do it with your own hands!"
+[ZH] 爱欧恩咬紧牙关，表情决绝。他摇了摇头。“不。我不会让他们编造我的罪名。你想让我死，那你用自己的手来杀我吧！”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>23</ID>
+      <DefaultText>[EN] Eorn nods in greeting. "Anything else I can do for you?" 
+[ZH] 爱欧恩点头招呼。“还有什么能为你做的吗？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>24</ID>
+      <DefaultText>[EN] Eorn's mouth falls open, and his eyes widen. After a few moments he turns away, his brows furrowed. "I thought they'd want to keep things quiet, at least. I didn't think they would..." 
+[ZH] 爱欧恩咧着嘴，眼睛张得大大的。过了一会儿后他撇过头，他的眉头紧锁。“我本以为，至少他们不会多做声张。我没想过他们会……”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>25</ID>
+      <DefaultText>[EN] The orlan looks away, clearly agitated. "I'm just trying to get by. There's nothing else to it. And if that isn't to your liking there's a whole lot of catacombs out there for you to have all to yourself."
+[ZH] 绒精把目光移开，很显然忐忑不安。“我只是在努力凑合活着而已。没什么别的想法。而且如果你不喜欢，那么外面还有许许多多的地下墓穴等着你搜刮呢。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>26</ID>
+      <DefaultText>[EN] "Answer my question while you still have teeth in that lying mouth."
+[ZH] “趁着你满是谎言的嘴巴里还有牙齿，回答我的问题。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>27</ID>
+      <DefaultText>[EN] "I'm not leaving until you speak the truth!"
+[ZH] “在你说出真相之前我是不会离开的！”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>28</ID>
+      <DefaultText>[EN] "Fine. Let's talk about something else."
+[ZH] “好吧。让我们说说其它事吧。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>32</ID>
+      <DefaultText>[EN] "And here I thought we could hole up in here together and share stories."
+[ZH] “而且我觉得我们可以一起躲在这然后一起分享故事。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>34</ID>
+      <DefaultText>[EN] Eorn cringes from you, his eyes wide. He raises his hands in a defensive gesture. "Alright! There's no need for that." 
+[ZH] 爱欧恩害怕地后退一步，眼睛大张。他举起双手作出自保的姿势。“好好好！没必要做到那地步。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>35</ID>
+      <DefaultText>[EN] Eorn opens his mouth to snap something, his hands balled into fists... but he thinks better of it. He shakes his head slowly, expression resigned. 
+[ZH] 爱欧恩张着嘴咬牙切齿说着什么，他的双手拧成拳头……但是他还是放弃了。他缓慢地晃动脑袋，一脸无助的样子。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>36</ID>
+      <DefaultText>[EN] "Well, feel free to stay here a while. I'll keep an eye out, if you like."
+[ZH] “好吧，想呆一会的话，随意。如果你需要，我会替你看着点外面的情况。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>37</ID>
+      <DefaultText>[EN] "What can you tell me about these catacombs?"
+[ZH] “关于地下墓穴你知道些什么？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>38</ID>
+      <DefaultText>[EN] Eorn smiles wryly. "Haven't explored too much of it, to be honest. Got lucky finding this little corner of it. But let me think..." 
+[ZH] 爱欧恩苦笑道。“老实说，我还没怎么探索呢。很幸运能找到这么个小角落。但是让我想想……”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>39</ID>
+      <DefaultText>[EN] "Why are you down here, again?" 
+[ZH] “再问一遍，你为什么要下来这里？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>40</ID>
+      <DefaultText>[EN] "Eorn, we need to talk about your past."
+[ZH] “爱欧恩，我们得聊聊你的过去。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>41</ID>
+      <DefaultText>[EN] This small orlan man appears to have pulled together some crates and scraps of cloth to make a rather sorry-looking little camp. The thick fur on his limbs is matted, and his clothing smeared with blackening grime. He looks startled as you enter, his eyes widening in alarm.
+[ZH] 这个小绒精似乎用一些木箱和布料拼凑了一个简陋的小营地。他四肢上的浓密毛发纠结成一团，衣服上也沾满了黑漆漆的污垢。你走进来时，他看起来吓了一跳，眼睛睁得大大的，一脸惊恐。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>43</ID>
+      <DefaultText>[EN] "Guess you'd be Eorn, then. The Crucible Knights have put a heavy price on your head."
+[ZH] “那么，我猜你就是爱欧恩了。坩埚骑士给你的脑袋下了一大笔赏金。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>44</ID>
+      <DefaultText>[EN] Eorn stares at you a moment, then snorts. "I'm sure you've plenty of stories to share... Better tales than mine."
+[ZH] 爱欧恩盯着你看了一会儿，然后冷哼一声。“我敢肯定你有很多故事想要分享哦……比我的故事还要棒。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>47</ID>
+      <DefaultText>[EN] "It's been hard for me, here in Defiance Bay. I suppose I thought if I got involved in city business, if I made the right friends, it would get easier in time. And it did, really. I made a name for myself, a place. People actually listen to me when I talk... Well, they used to."
+[ZH] “在反抗湾这里，我过得不容易。我猜我曾以为，如果我参与到城市事务里去，如果我交对了朋友，日子会好过很多。并且确实，是这样的。我让自己有了名头，有了地位。当我说话的时候，人们真的听我说……唔，他们曾经是这样的。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>48</ID>
+      <DefaultText>[EN] "People can get very passionate about these things. We were discussing... I think it was shipping agreements - of all the things to fight over! But this one night this man, he... got very angry. I think maybe he'd had a little too much at the inn." Eorn pauses. "And I guess he didn't like an orlan talking back at him."
+[ZH] “人们会因为这类事情而非常激动。我们当时在讨论……我觉得应该是货运协议——世上有那么多事可以争论的，这算得了什么啊！但是那一个晚上，那个男人……他变得非常生气。我猜他或许是在旅店喝得太多了一点吧。”爱欧恩停顿了一下。“而且我猜他不喜欢绒精跟他回嘴。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>49</ID>
+      <DefaultText>[EN] Eorn looks around the dingy chamber, and nods slowly, expression pained. "Yeah, I guess that's plain enough to see." 
+[ZH] 爱欧恩环顾昏暗的房间四周，然后慢慢地点头，表情痛苦。“是呀，我猜这是很显而易见的。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>50</ID>
+      <DefaultText>[EN] "Magran help me," Eorn says. "So be it." 
+[ZH] “玛珈岚保佑我，”爱欧恩说道。“那就这样吧。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>51</ID>
+      <DefaultText>[EN] Eorn's expression falls. "Yes? I've told you what happened... I only beg you not to tell anyone." 
+[ZH] 爱欧恩表情低落。“嗯？我已经告诉你发生什么事了……我只是求你不要告诉其他人。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>52</ID>
+      <DefaultText>[EN] "Well, the canal there - that's Grogan's Canal. Grogan was the dwarf that planned the whole thing. It runs up through to Ondra's Gift, spills out into the sea there." 
+[ZH] “好吧，那边的水渠——那是格罗甘水渠。格罗甘是个矮人，计划了整个工程。它一路穿过昂德拉福地，伸展到那边的大海。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>53</ID>
+      <DefaultText>[EN] "Otherwise it's just a lot of bones. There's the warrens, for people that couldn't afford better. But it's all flooded now. The fancier folks, they have their own resting places, down here. Drier places." 
+[ZH] “否则的话，这里只不过是很多骨头而已。那边是兔子窝，是给那些住不起更好地方的人们的。但是现在已经被淹没了。而更时髦的家伙们，他们有自己的休息的地方，就在这下面。更干燥的地方。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>54</ID>
+      <DefaultText>[EN] "The Ducs of the Dyrwood are down here, actually. If you want to pay your respects." 
+[ZH] “实际上，鹿林的公爵们就在这下面。如果你想过去对他们表示敬意的话。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>55</ID>
+      <DefaultText>[EN] Eorn stares at you in disbelief. "I... But this is... I cannot possibly..." His face twists as he struggles for words. "This would see me out of the city, and well away... this will save me." 
+[ZH] 爱欧恩盯着你，不敢相信发生了什么。“我……但这是……我不可能……”他拼凑着想说的话，脸都憋歪了。“这能让我离开这城市，远走高飞……这会救我的命。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>56</ID>
+      <DefaultText>[EN] "I'm not sure I could ever thank you enough. But here, take this. I hope it's some use to you on your journey." 
+[ZH] “我不知道我该怎么报答你。但是这个，你拿着。我希望这个对你的旅程有所帮助。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>57</ID>
+      <DefaultText>[EN] "You have my lasting gratitude, friend. I... I should get ready." 
+[ZH] “我会一直感激你的，朋友。我……我该准备上路了。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>58</ID>
+      <DefaultText>[EN] "Thank you again. Dyrford may be a quiet place, but I find that's growing on me."
+[ZH] “再一次感谢你。鹿滩是一个安静的地方，但是我发现我开始喜欢这个地方了。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>59</ID>
+      <DefaultText>[EN] "I struck him. He came towards me, and I hit him, and he went over like a tree. I guess he struck his head on the way down." Eorn lowers his gaze, and shrugs, helplessly. "Turns out he was a Knight." 
+[ZH] “我打了他。他朝我走来，然后我给了他一下子，然后他像树一样倒了下去。我猜他倒下去的时候一定是把头给撞了。”爱欧恩低下目光，无助地耸了耸肩。“没想到他原来是个骑士。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>60</ID>
+      <DefaultText>[EN] "Why, it's you! Thank you, friend. You've given me another chance, and I mean to make the most of it. I've been telling everyone around here about how you helped me."
+[ZH] “哎呀，是你！谢谢你，朋友。你给了我第二次机会，而我打算好好珍惜它。我跟这一带的每个人都说了你帮助过我的事情。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>61</ID>
+      <DefaultText>[EN] [Take prisoner.] "I won't let the Knights take you. But I can't just let you go free." 
+[ZH] [俘虏]“我不会让骑士把你带走的。但是我不能就这么放你走。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>62</ID>
+      <DefaultText>[EN] Eorn lowers his head. "I had hoped to be out of the city by now. I guess I can't outrun what I've done. At least you are leaving me with my life."
+[ZH] 爱欧恩低下了头。“我本希望在这时候我能出了这个城市。我猜，我是逃不脱我犯的罪了。至少你还留下了我的性命。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>63</ID>
+      <DefaultText>[EN] "This isn't so bad, compared to the catacombs. Far fewer trolls, for one."
+[ZH] “比起地下墓穴，这不是很糟糕。很少很少的巨怪，只有一只。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>64</ID>
+      <DefaultText>[EN] "O-oh, it's you. I've heard of you, I think. At least, the description matches." The orlan coughs. "Sorry. I wasn't expecting to see anyone else down here. I hear you've been turning up just about everywhere, of course." He grins weakly. 
+[ZH] “哦，是你。”我觉得，我听说过你。最起码，跟描述的匹配。“绒精咳嗽着。”抱歉。我没有预料到还有什么人在这下面。当然，我也听说你会出现在每个地方。“他微微笑道。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>65</ID>
+      <DefaultText>[EN] Eorn stares at you in disbelief. "But... but this is..." His face twists as he struggles for words. "They said you were a kind soul, but I wouldn't have imagined - this will see me out of the city, and well away." 
+[ZH] 爱欧恩怀疑地盯着你看。“但……但这……”他结结巴巴地组织着语言，脸都憋歪了。“他们说你有善良的灵魂，但是我没奢望过——这能让我得以离开这个城市，远走高飞。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>66</ID>
+      <DefaultText>[EN] Eorn lets out a breath, sagging with relief. "Thank you. Truly. I know you're an honest man. I only wish the Knights would hear you out. I'd rather just... explain things." 
+[ZH] 爱欧恩深呼吸了一口气，舒坦地垂着身子。“谢谢。真的，我知道你是个坦诚的人。我只希望坩埚骑士能听你把话说完。我更愿意只是……解释一些事情。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>67</ID>
+      <DefaultText>[EN] "The Crucible Knights have put a heavy price on your head." 
+[ZH] “坩埚骑士给你的脑袋下了一大笔赏金。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>68</ID>
+      <DefaultText>[EN] "That reward's worth more than your sorry life." 
+[ZH] “奖金的价值远高于你的不幸人生。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>69</ID>
+      <DefaultText>[EN] "If you tell me, perhaps I can help." 
+[ZH] “如果你告诉我，也许我能帮助你。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>70</ID>
+      <DefaultText>[EN] "You make a poor liar." 
+[ZH] “你是一个糟糕的说谎者。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>71</ID>
+      <DefaultText>[EN] "Really? Because the catacombs seem more like the place to go when you want to disappear."
+[ZH] “真的？因为当你说要消失的时候，地下墓穴是你更想去的地方。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>72</ID>
+      <DefaultText>[EN] "Let's talk about something else." 
+[ZH] “让我们说说其它事吧。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>73</ID>
+      <DefaultText>[EN] Eorn releases the breath he was holding. "Yes, let's." 
+[ZH] 爱欧恩长舒了一口憋了很久的气。“好，说吧。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+  </Entries>
+</StringTableFile>

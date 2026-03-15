@@ -1,0 +1,200 @@
+<?xml version="1.0" encoding="utf-8"?>
+<StringTableFile xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+	<Name>conversations\06_stronghold\06_cv_visitor_town_drunk</Name>
+	<NextEntryID>1</NextEntryID>
+	<EntryCount>34</EntryCount>
+	<Entries>
+
+		<Entry>
+			<ID>1</ID>
+			<DefaultText>“你好。呃，赞美你，[Player Name]大人。我有事想找你一下。我遇到麻烦了。”
+
+此男子满嘴酒气。</DefaultText>
+			<FemaleText>“你好。呃，赞美你，[Player Name]女士。我有事想找你一下。我遇到麻烦了。”
+
+此男子满嘴酒气。</FemaleText>
+		</Entry>
+		<Entry>
+			<ID>2</ID>
+			<DefaultText>“是这样的，我在鹿滩欠下了数笔债务。还有其他的一些地方也是。加起来挺多的。”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		
+		<Entry>
+			<ID>4</ID>
+			<DefaultText>“那好吧。说来听听吧。”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>5</ID>
+			<DefaultText>[离开]“再会吧。”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>6</ID>
+			<DefaultText>你聚集起你的队友们，然后示意请愿者走上前来。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>7</ID>
+			<DefaultText>“我在想……不知道你认不认识有谁需要雇佣人什么的。我想要工作！”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		
+		<Entry>
+			<ID>9</ID>
+			<DefaultText>“别担心。让我来处理。”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>10</ID>
+			<DefaultText>“我知道一个办法可以让你还清债务。”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>11</ID>
+			<DefaultText>“我有病啊？为什么要帮一位无业游民？别浪费我时间。”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>12</ID>
+			<DefaultText>“我、我不是那个意思，大人！我只是——我以为……对不起！”</DefaultText>
+			<FemaleText>“我、我不是那个意思，女士！我只是——我以为……对不起！”</FemaleText>
+		</Entry>
+		<Entry>
+			<ID>13</ID>
+			<DefaultText>“护卫，给我轰走这个垃圾。”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>14</ID>
+			<DefaultText>“来人啊，给我吊死这个废物。”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>15</ID>
+			<DefaultText>“谢谢你，大人。我还以为没人会帮我了。”</DefaultText>
+			<FemaleText>“谢谢你，女士。我还以为没人会帮我了。”</FemaleText>
+		</Entry>
+		<Entry>
+			<ID>16</ID>
+			<DefaultText>[给他1200铜币]“这应该足以还清你的债务。”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>17</ID>
+			<DefaultText>“物质商品、债务——这一切都不重要。扎奥华会解释给你听。”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>18</ID>
+			<DefaultText>“我会让十二人众不断地骚扰你，直到你前往港口。我会安排你一艘前往盎然之地的船只！”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>19</ID>
+			<DefaultText>“我这人没有一技之长。你有何想法？”
+
+加弗尔坐立不安。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>20</ID>
+			<DefaultText>“帕蕾吉娜可以为你联系上瓦利亚共和国的研究者。你可以去当他们的助理。”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>21</ID>
+			<DefaultText>“我会跟蕨堡区疗养院的贝拉瑟吉说说。你可以帮忙她的研究。”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>22</ID>
+			<DefaultText>“我当前无法帮助你。”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		
+		<Entry>
+			<ID>24</ID>
+			<DefaultText>加弗尔两眼放光。
+
+“太好了！愿主保佑你，大人！我马上出发到艾娜之息去偿还干净我的债务。他们一定惊讶死了！”</DefaultText>
+			<FemaleText>加弗尔两眼放光。
+
+“太好了！愿主保佑你，女士！我马上出发到艾娜之息去偿还干净我的债务。他们一定惊讶死了！”</FemaleText>
+		</Entry>
+		<Entry>
+			<ID>25</ID>
+			<DefaultText>“仔细一想，还是算了。”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>26</ID>
+			<DefaultText>“哦。那么……你有其他的主意吗？”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>27</ID>
+			<DefaultText>“这些都是羁绊着你的世俗之物。解决方法就是烧掉你所有的财物，然后以自残来偿还你的债主。”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>28</ID>
+			<DefaultText>“呃。你的意思是，成为实验对象？唔，至少薪水不会低，对吧？”
+
+他笨拙地躬了躬身。“谢谢你，我会尽快前往那里。”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>29</ID>
+			<DefaultText>“瓦利亚共和国？但是那是很遥远的……不过，有时候换换口味也挺不错的。”
+
+他笨拙地躬了躬身。“谢谢你！我会努力工作的，我发誓！”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>30</ID>
+			<DefaultText>“等等，我不是——！啊！”
+
+加弗尔蹲下避开了一位护卫的擒拿。他啜泣着跑出了大厅。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>31</ID>
+			<DefaultText>加弗尔惊恐地啜泣着跑出了大厅。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>32</ID>
+			<DefaultText>“不要，等等！别动手！我道歉！”
+
+护卫们抓住加弗尔，拖着他出了大厅。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>33</ID>
+			<DefaultText>“听起来呃，挺有趣的。谢谢你，[Player Name]大人！就知道你能帮忙！”</DefaultText>
+			<FemaleText>“听起来呃，挺有趣的。谢谢你，[Player Name]女士！就知道你能帮忙！”</FemaleText>
+		</Entry>
+		<Entry>
+			<ID>34</ID>
+			<DefaultText>“哦，那好吧。”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>35</ID>
+			<DefaultText>加弗尔不安地卑躬屈膝，眉头上满头大汗。他等待着你的发言。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>36</ID>
+			<DefaultText>“嘿！就只打扰你一下子……”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>37</ID>
+			<DefaultText>“我现在没那么多钱啊，大人。有钱的话我一定会还的！”</DefaultText>
+			<FemaleText>“我现在没那么多钱啊，女士。有钱的话我一定会还的！”</FemaleText>
+		</Entry>
+	</Entries>
+</StringTableFile>

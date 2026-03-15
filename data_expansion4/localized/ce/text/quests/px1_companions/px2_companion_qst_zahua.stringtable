@@ -1,0 +1,174 @@
+<?xml version="1.0" encoding="utf-8"?>
+<StringTableFile xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <Name>quests\px1_companions\px2_companion_qst_zahua</Name>
+  <EntryCount>21</EntryCount>
+  <Entries>
+    <Entry>
+      <ID>0</ID>
+      <DefaultText>[EN] Secrets of the Tacan
+[ZH] 塔詹的秘密</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>1</ID>
+      <DefaultText>[EN] Search for and pursue the spirit lion.
+[ZH] 寻找并追赶灵体狮子。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>3</ID>
+      <DefaultText>[EN] Retrieve the spirit's gem.
+[ZH] 取回灵体的宝石。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>4</ID>
+      <DefaultText>[EN] Draw sap to help protect the antelope.
+[ZH] 取出树液来保护羚羊。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>5</ID>
+      <DefaultText>[EN] Fill the waterskin with water from the waterfall.
+[ZH] 从瀑布灌满水袋。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>9</ID>
+      <DefaultText>[EN] Explore the island.
+[ZH] 探索岛屿。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>11</ID>
+      <DefaultText>[EN] Travel to Whitestone Hollow.
+[ZH] 前往白石湖。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>10000</ID>
+      <DefaultText>[EN] Zahua has requested that we consume some "special herbs" together in Whitestone Hollow so that we can pursue a spirit lion he believes may represent his dead master Ixepillo.
+
+The secret of becoming an enlightened Nalpazca warrior, the anitlei, died with Ixepillo. If Zahua can recover this knowledge, he may yet be able to free his people from slavery.
+[ZH] 扎奥华让我们一起在白石湖使用一些“特殊草药”，这样我们可以追寻代表他死去大师伊舍匹罗的灵体狮子。
+
+成为一名开悟的灵现武士，安提雷的秘密也随着伊舍匹罗的死去消失了。如果扎奥华找回这份知识，他或许能够把他的人民从奴役中解放出来。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>10001</ID>
+      <DefaultText>[EN] The lion seems to be leading us somewhere. We must catch up with it if we are to find answers.
+[ZH] 狮子似乎在带着我们前往哪里。如果我们想知道答案的话，我们就得跟上它。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>10003</ID>
+      <DefaultText>[EN] The lion led us to a spirit that is trying to retrieve a gem it left on a pedestal nearby. 
+
+The bodies around the pedestal, which would seem to all belong to the spirit, may indicate the retrieval is less simple than it appears.
+[ZH] 狮子带着我们找到一个灵体，它正在试着取回它留在附近台座的宝石。
+
+台座附近都是尸体，似乎都属于这个灵体，这也许暗示取回宝石不比看起来简单。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>10004</ID>
+      <DefaultText>[EN] We encountered a wounded antelope that would make an easy target for predators.
+
+There is a great tree to the north whose sap gives off a smell that supposedly keeps other animals at bay. 
+
+Coated with this sap, the antelope stands a better chance at surviving until its wounds heal.
+[ZH] 我们遇到了一只受伤的羚羊，对捕猎者来说它是个轻松的目标。
+
+在北边有一棵巨树，树液的味道会让其他动物不会靠近。
+
+如果抹上这种树液，那么羚羊有更大的机会活下来，直到它的伤口愈合。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>10005</ID>
+      <DefaultText>[EN] A man suffering from great thirst begged us to bring him water from a nearby waterfall, claiming that no other water will slake his thirst.
+[ZH] 一个口干舌燥的人哀求我们从附近的瀑布给他带点水来，他说只有瀑布的水才能止渴。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>10009</ID>
+      <DefaultText>[EN] The pond at the center of Whitestone Hollow drained, revealing a small island in its center. We should see what lies in store for Zahua there.
+[ZH] 在白石湖中心的池塘干了，其中央露出了一个小岛。我们应该看看那里为扎奥华准备了什么。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>10011</ID>
+      <DefaultText>[EN] Zahua mentioned a place called Whitestone Hollow east of Stalwart that he felt had some spiritual significance to him.
+
+He requested that we explore it.
+[ZH] 扎奥华提到在坚忍村东边有个叫白石湖的地方，他能感到对他而言有某种灵魂上的重要性。
+
+他请求我们前去探索。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>20000</ID>
+      <DefaultText>[EN] I have recovered the gem from the pedestal.
+[ZH] 我从台座上重新获得了宝石。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>20001</ID>
+      <DefaultText>[EN] I was able to draw the sap that the antelope requested.
+[ZH] 我成功地获取了羚羊需要的树液。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>20002</ID>
+      <DefaultText>[EN] The waterfall appeared to boil my flesh as I attempted to fill the waterskin, but later proved to be an illusion. I have the water the man asked me for.
+[ZH] 当我装水到水袋时，瀑布似乎要烫伤了我，但是后来发现那只是幻象。我取来了水，比他要的还要多。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>30000</ID>
+      <DefaultText>[EN] Zahua seems to have freed himself from the grips of a past he has denied for many years.
+[ZH] 扎奥华似乎已经释怀了他多年来否认的过去。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>30001</ID>
+      <DefaultText>[EN] Zahua has left the party in pursuit of his quest, and I can no longer help him.
+[ZH] 扎奥华离开了队伍，去继续他的征途，而我不能再帮助他了。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>30002</ID>
+      <DefaultText>[EN] Zahua has died with his journey unfulfilled.
+[ZH] 扎奥华没完成他的旅途就死了。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>40001</ID>
+      <DefaultText>[EN] Zahua has asked that we travel into the wilderness east of Stalwart, where he encountered a place that resonated with his soul. He hopes there might be answers there that might help him fulfill his vow to free his peopel from slavery.
+[ZH] 扎奥华请我们前去坚忍村东边的荒野，在那他遇到过一个与他灵魂共鸣的地方。他希望那里有答案能帮他完成誓言，把他的人民从奴役中解放出来。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+  </Entries>
+</StringTableFile>

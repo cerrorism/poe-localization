@@ -1,0 +1,187 @@
+<?xml version="1.0" encoding="utf-8"?>
+<StringTableFile xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <Name>quests\11_twin_elms_hearthsong\11_qst_downwind_dyrwood</Name>
+  <EntryCount>25</EntryCount>
+  <Entries>
+    <Entry>
+      <ID>0</ID>
+      <DefaultText>[EN] At the Mercy of the Tribes
+[ZH] 任由部族发落</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>1</ID>
+      <DefaultText>[EN] Intercept Cwineth's Dyrwoodan expedition in the Northweald wilderness.
+[ZH] 在北旷野中拦截席纹尼丝的鹿林探险队。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>2</ID>
+      <DefaultText>[EN] Find the Dyrwoodan expedition by the pilgrims' camp in the Northweald wilderness.
+[ZH] 在北旷野的朝圣者营地旁找到鹿林的探险队。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>3</ID>
+      <DefaultText>[EN] Track the Dyrwoodan expedition to the eastern edge of the Northweald wilderness.
+[ZH] 跟踪鹿林的探险队到北旷野的东部边界。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>4</ID>
+      <DefaultText>[EN] Resolve the stalemate between the Dyrwoodan expedition and the Fangs.
+[ZH] 化解鹿林探险队和尖牙之间的僵局。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>5</ID>
+      <DefaultText>[EN] Return to Cwineth in the Northweald.
+[ZH] 返回北旷野，去见席纹尼丝。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>6</ID>
+      <DefaultText>[EN] Return to the Fangs in the Northweald.
+[ZH] 返回北旷野，去见尖牙。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>7</ID>
+      <DefaultText>[EN] Report to Esmar in the Northweald.
+[ZH] 返回位于北旷野的艾斯玛那里</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>10000</ID>
+      <DefaultText>[EN] Cwineth, a Dyrwoodan scout, has come to Twin Elms to find help for her friends, who are on an expedition to recover lost artifacts. Though the group hasn't been directly confronted by the Glanfathans yet, Cwineth was on patrol and discovered that local sentries have already caught scent of her expedition. Cwineth asked me to warn her mercenary companions about the impending danger while she attempts to thwart the scouting efforts of the pursing Glanfathans.
+
+[ZH] 席纹尼丝是一名来自鹿林的斥候，来到双榆城是为了替她的探险队寻求协助。这支队伍的目的是搜索遗失的古代遗物。虽然他们尚未与格兰芬瑟人正面冲突，但席纹尼丝在巡逻时发现当地的哨兵已察觉到他们的行踪。席纹尼丝要我去警告她的佣兵同伴，而她则会设法扰乱追兵的侦查行动。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>10001</ID>
+      <DefaultText>[EN] Cwineth, a Dyrwoodan scout I met at the Celestial Sapling in Twin Elms, asked me to warn her expedition of an impending Glanfathan ambush. I'm to find the expedition at the Northweald, by the side of the path leading to Hylea's Temple.
+[ZH] 席纹尼丝，我在双榆城的神树幼苗遇到的一名鹿林斥候，请我帮忙警告她的探险队关于格兰芬瑟人的伏击。我要在北旷野的通向海丽娅神殿的道路旁，找到探险队。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>10002</ID>
+      <DefaultText>[EN] I've arrived to the Northweald Wilderness, where Cwineth's expedition should be making camp beside the pilgrim's trail leading to Hylea's Temple. I am to warn them that Glanfathan scouts are on their trail.
+[ZH] 我已抵达北旷野，席纹尼丝的探险队应该就在通往海丽娅神殿的朝圣者小径旁扎营。我要去警告他们格兰芬瑟斥候在追踪他们。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>10003</ID>
+      <DefaultText>[EN] I've found the ruins where Cwineth's expedition camped. There are signs of battle everywhere. Tracks on the ground run directly east, probably made by the expedition while retreating from the battle.
+[ZH] 我找到了席纹尼丝的探险队驻扎过的地方。到处都有战斗的痕迹。地面上的足迹笔直地延伸向东方，显然是探险队撤退时留下的。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>10004</ID>
+      <DefaultText>[EN] I've found the expedition in the eastern Northweald. They are entrenched by the remains of an old Engwithan tower, above the woods' narrow gorge.
+
+A score of Glanfathan Fangs have surrounded the Dyrwoodans, waiting for the right time to strike their prey down.
+[ZH] 我在北旷野东边找到了探险队，他们目前据守在一座古英格维仙遗迹塔楼的残骸内，该地坐落于森林峡谷的上方。
+
+一队格兰芬瑟尖牙包围了这些鹿林人，等待着合适的进攻时机。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>10005</ID>
+      <DefaultText>[EN] I've aided the Dyrwoodan expedition - they are safe from immediate harm. Cwineth waits on the southern edge of the Northweald to know of their fate. 
+[ZH] 我帮助了鹿林探险队——他们暂时安全了。席纹尼丝在北旷野的南部边界等候着消息。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>10006</ID>
+      <DefaultText>[EN] I've aided the Fangs. Esmar, leader of the expedition of Dyrwoodan mercenaries is no more. The Fangs await word of my success south of where I dealt with the mercenaries in the Northweald.
+[ZH] 我帮助了尖牙。艾斯玛，鹿林雇佣兵探险队的首领，死了。在北旷野、从我所对付的雇佣兵向北的地方，尖牙正等候着我的捷报。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>10007</ID>
+      <DefaultText>[EN] I've aided the Dyrwoodan expedition - they are safe from immediate harm. Esmar waits by the eastern ruins of the Northweald to know it's safe for his men to escape the forest.
+[ZH] 我帮助了鹿林探险队——他们暂时安全了。艾斯玛在北旷野的东部遗迹中，等候着他的人可以安全撤离森林的消息。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>20000</ID>
+      <DefaultText>[EN] I've met the expedition's captain, Esmar, who has sought refuge from the Glanfathans within the cover of old ruins. With the Fangs to the south and a pride of stelgaers to the north, the Dyrwoodans are trapped. Removing any of those obstacles would open a way for the expedition's escape.
+[ZH] 我遇到了探险队的队长艾斯玛，他为了躲避格兰芬瑟人躲藏到了古老遗迹里。尖牙在南边，狮尾虎在北边，鹿林人被包围了。移除这两个拦路虎中的任何一个，都将放探险队一条生路。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>20001</ID>
+      <DefaultText>[EN] I've met an elven woman, a huntress with the Fangs, leader of the Glanfathans who tracked Cwineth's expedition. She wants me to deal with the Dyrwoodans to prove that I'm a friend of Eir Glanfath and not another looter from Dyrwood.
+[ZH] 我遇到了和尖牙们在一起的一位女精灵猎手，她是追踪席纹尼丝探险队的格兰芬瑟人的首领。她要我对付鹿林人，以此来证明我是艾尔·格兰芬瑟人的朋友，而不是鹿林来的劫掠者。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>20002</ID>
+      <DefaultText>[EN] I've convinced the Fangs to let the expedition go, but not without severe terms. Esmar, leader of the Dyrwoodan mercenaries, must pay with his life or his freedom to earn his companions safe passage out of Glanfathan lands.
+[ZH] 我已经说服了尖牙放探险队离去，但有个苛刻的条件。艾斯玛，鹿林雇佣军的头领，必须以他的生命或者自由为代价，换取他的手下安全通过格兰芬瑟人的土地。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>20004</ID>
+      <DefaultText>[EN] With the path cleared, I can let Esmar know that it's safe for his men to escape the forest.
+[ZH] 道路安全了，我该告诉艾斯玛他的人现在可以安全撤离森林了。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>30000</ID>
+      <DefaultText>[EN] I returned to Cwineth with news of her company's fate. She was relieved to hear about their escape.
+[ZH] 回去找席纹尼丝，告诉她关于她同伴们的消息。听说他们逃走了，她松了一口气。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>30001</ID>
+      <DefaultText>[EN] I returned to the Fang's leader with news of the Dyrwoodan company's fate. Something tells me she would rather have dealt with the mercenaries herself, but my service earned me her favor nonetheless.
+[ZH] 回到尖牙首领那里，告知她关于鹿林人的命运。我隐隐觉得她更愿意亲自对付雇佣军，不过她对我做的还算满意。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>30002</ID>
+      <DefaultText>[EN] Someone critically important to this quest has died.
+[ZH] 此任务中的某个重要人物已死亡。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>30003</ID>
+      <DefaultText>[EN] I returned to Esmar to let him know that a way out of the Northweald was now open to him and his men.
+[ZH] 回到艾斯玛那里，告诉他，他和他的人都可以安全离开北旷野了。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>30004</ID>
+      <DefaultText>[EN] I returned to Cwineth with news of her company's fate. Though Esmar is to be held prisoner, his sacrifice means the rest of the expedition is free to return home.
+[ZH] 我回去找席纹尼丝，告诉了她关于她同伴们的命运。虽然艾斯玛被监禁了，但他的牺牲意味着探险队的其他人得以获救回家。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+  </Entries>
+</StringTableFile>

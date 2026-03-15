@@ -1,0 +1,481 @@
+<?xml version="1.0" encoding="utf-8"?>
+<StringTableFile xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <Name>conversations\px2_08_yenwood\px2_08_cv_marshal</Name>
+  <EntryCount>67</EntryCount>
+  <Entries>
+    <Entry>
+      <ID>1</ID>
+      <DefaultText>[EN] "Lord [Player Name]." 
+[ZH] “[Player Name]大人。”</DefaultText>
+      <FemaleText>[EN] "Lady [Player Name]." 
+[ZH] “[Player Name]夫人。”</FemaleText>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>2</ID>
+      <DefaultText>[EN] "Lord Gathbin's army grows, [Player Name]. Don't ignore his threat."
+[ZH] “加斯宾领主正在扩充军队，[Player Name]。不要小看他的威胁。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>3</ID>
+      <DefaultText>[EN] "It is time, Marshal. Assemble the army and march to Yenwood Field."
+[ZH] “是时候了，司令。集结军队向望林郡战场进军。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>4</ID>
+      <DefaultText>[EN] "What special allies do I have available?"
+[ZH] “我有哪些特别的盟友？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>5</ID>
+      <DefaultText>[EN] "The Knights of the Crucible will reinforce your infantry."
+[ZH] “坩埚骑士可以补充你的步兵。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>6</ID>
+      <DefaultText>[EN] "The Doemenels will send what I can only assume to be assassins to join your infantry."
+[ZH] “多伊门内可以派一些刺客加入你的步兵。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>7</ID>
+      <DefaultText>[EN] "A squad of arquebusiers from the Dozens will reinforce your archers."
+[ZH] “十二人众会派一些火绳枪兵来加入你的弓箭手部队。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>8</ID>
+      <DefaultText>[EN] "Several Crag Ogres from the Flames-That-Whisper clan will join with your infantry."
+[ZH] “细语之火氏族的碎岩巨魔派人来加入你的步兵。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>9</ID>
+      <DefaultText>[EN] "Elite Readceran Pathfinders will join your archers."
+[ZH] “菁英瑞德赛拉斯寻路者会派人来加入你的弓箭手部队。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>10</ID>
+      <DefaultText>[EN] "What's the status of my regular troops?"
+[ZH] “我的常备军情况如何？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>11</ID>
+      <DefaultText>[EN] The marshal shakes his head. "Too green, and too few. If you go up against Lord Gathbin now, losses will be heavy. However, victory is still possible."
+[ZH] 司令摇摇头。“没有经验且人数不够。如果你现在和加斯宾领主交战，会付出巨大代价。不过，胜利依然是有可能的。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>12</ID>
+      <DefaultText>[EN] "It's as good as it can be, given the circumstances. With your willingness to spend coin, we should attract some veteran warriors, as well - they'll be useful for their experience and will help with morale if the situation becomes dire."
+[ZH] “就当下的情况来看，已经非常不错了。既然你愿意花钱，我们还能招募很多老兵——他们的经验很重要，而且在情况不利时，老兵更能保持高昂的士气。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>13</ID>
+      <DefaultText>[EN] "Let's talk about my army."
+[ZH] “我们来谈谈我的军队。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>14</ID>
+      <DefaultText>[EN] The marshal nods.
+[ZH] 元帅点点头。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>15</ID>
+      <DefaultText>[EN] "Why won't the erl officially legitimize my claim?"
+[ZH] “那伯爵为何不正式承认我对这块土地的主张？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>16</ID>
+      <DefaultText>[EN] "The erl has sent me to aid you in forming your own force to counter this threat. I'm here in an advisory role only, of course - the erl won't officially take sides in this dispute."
+[ZH] “伯爵派我来协助你组建一支部队，对抗这场威胁。我只担任顾问角色——当然，伯爵不会在这场争端中正式表态支持任何一方。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>17</ID>
+      <DefaultText>[EN] "It is a delicate situation. Legally, Lord Gathbin's claim is just... and he knows it. Stripping land and title from a noble family is quite dangerous - perhaps more so than killing the man outright."
+[ZH] “情势微妙。就法理而言，加斯宾大人的继承权是正当的……他自己也非常清楚。要从一个贵族家族手中剥夺封地与头衔，是件极危险的事——有时甚至比杀了那人还麻烦。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>18</ID>
+      <DefaultText>[EN] "How much time do I have?"
+[ZH] “我有多少时间？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>19</ID>
+      <DefaultText>[EN] "Enough. It's rumored Lord Gathbin will suffer a series of unfortunate and completely unforeseeable setbacks before his army is complete." He grins and winks. "Still, I'd not tarry long."
+[ZH] “足够了。据说加斯宾大人最近会遇上一连串‘不幸’且完全‘出乎意料’的挫折，暂时无法完成他的军队。”他露出一个坏笑，还眨了下眼。“不过，我也劝你别拖太久。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>20</ID>
+      <DefaultText>[EN] "If there's anything else you wish to know, please ask."
+[ZH] “如果你还有什么想要知道的事情，可以随时问我。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>21</ID>
+      <DefaultText>[EN] "Farewell."
+[ZH] “再会吧。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>22</ID>
+      <DefaultText>[EN] "Are you certain? Once our forces are committed, you won't be able to bolster them with additional troops or allies."
+[ZH] “你确定吗？一旦军队确定下来，你就不能再用额外的士兵或盟友对其进行补充。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>23</ID>
+      <DefaultText>[EN] "Yes, I'm sure. Give the order."
+[ZH] “是的，我确定。发布命令吧。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>24</ID>
+      <DefaultText>[EN] "On second thought, let's hold off for now."
+[ZH] “我又考虑了一下，暂时还是等等吧。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>25</ID>
+      <DefaultText>[EN] "Where am I getting my troops?"
+[ZH] “我能从哪里征得军队？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>26</ID>
+      <DefaultText>[EN] "I've sent out a call for volunteers from the lands around Caed Nua. Hopefully, people will realize that being under your rule is preferable to that of Lord Gathbin's."
+
+"Any hirelings stationed at Caed Nua will also accompany you to the battle, so I suggest you acquire as many of them as possible."
+[ZH] “我已经向努亚堡附近的领地发出征召，希望当地人能意识到在你麾下过日子，总比落到加斯宾大人手里强。
+
+“凡是驻扎在努亚堡的佣兵，也都会随你一同出征。所以我建议你尽可能多招募些人手。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>27</ID>
+      <DefaultText>[EN] "However, most of these men and women have no military experience. Hopefully you can gain additional allies. The Knights of the Crucible perhaps, or the Dozens."
+[ZH] “但得提醒你，这些人当中大多没什么作战经验。你最好设法争取些真正的盟友，比如坩埚骑士，或是十二人众。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>28</ID>
+      <DefaultText>[EN] "Caed Nua lacks the prestige to attract more volunteers. There aren't many who see the value in fighting for this place yet. "
+[ZH] “努亚堡的名气还不足以吸引更多的支援者。很少有人愿意站出来为这个地方而战。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>29</ID>
+      <DefaultText>[EN] "I received a missive from the Knights of the Crucible - they've heard about the situation and will send a squad of their finest knights when the time for battle comes."
+[ZH] “我收到了坩埚骑士的来信，他们已经了解了当前的情况，并表示愿意派遣一队菁英骑士来帮助我们作战。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>30</ID>
+      <DefaultText>[EN] "I received a missive from the Dozens - they've heard about the situation and will send a squad of their finest arquebusiers when the time for battle comes."
+[ZH] “我收到了十二人众的来信，他们已经了解了当前的情况，并表示愿意派遣一队菁英火绳枪兵来帮助我们作战。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>31</ID>
+      <DefaultText>[EN] "I received a missive from the Doemenels." He frowns slightly. "They've heard about the situation and will send a squad of men when the time for battle comes. They were unclear about what kind of men they'll send, only that they're very good with their blades."
+[ZH] “我收到了多伊门内的来信。”他轻轻皱了皱眉。“他们了解了当前的情况，并愿意派一队人来帮助我们作战。他们没有说明会派什么样的人前来，只说他们很擅长使用自己的武器。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>32</ID>
+      <DefaultText>[EN] "Believe it or not, but your friends in the Flames-That-Whisper clan have heard about your trouble with Lord Gathbin. Matron Beregan said something about a vision? In any case, a messenger from Stalwart said that Beregan is sending some of her clan to your aid."
+[ZH] “无论你信不信，你在细语之火氏族的盟友听说了你和加斯宾领主之间的恩怨。主母贝拉刚提到了一个幻景？无论如何，坚忍村的信使表示贝拉刚会派一些人前来帮助我们。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>33</ID>
+      <DefaultText>[EN] "You've made some Readceran friends, I see. I've been told to expect a unit of pathfinders, courtesy of Adaryc."
+[ZH] “看来，你交到了一些瑞德赛拉斯朋友。他们说会派一个单位的寻路者前来帮助我们，承蒙厄达克的好意。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>34</ID>
+      <DefaultText>[EN] He shakes his head. "No one has offered their help, I'm afraid. It may be possible to find an ally in Defiance Bay among the Knights of the Crucible, the Dozens, or if you're truly desperate, House Doemenel."
+[ZH] 他摇摇头。“恐怕没人愿意前来帮忙。在反抗湾附近可以找坩埚骑士或十二人众试试看，如果你真的没办法了，也可以找多伊门内家族问问。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>35</ID>
+      <DefaultText>[EN] He shakes his head. "Had you not made enemies all the major factions in Defiance Bay, you could've called upon one of them for help. A pity."
+[ZH] 他摇摇头。“如果你没有把反抗湾所有的派系都变成了敌人的话，也许你能向他们寻求帮助。太可惜了。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>36</ID>
+      <DefaultText>[EN] "As you command. I'll march the army to Yenwood Field. Will you be accompanying us?"
+[ZH] “按照你的命令。我会派军队进入望林郡战场。你要和我们一起去吗？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>37</ID>
+      <DefaultText>[EN] "That's all for now."
+[ZH] “就这样吧。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>38</ID>
+      <DefaultText>[EN] "Ah, angry mobs. The inevitable thorn in every ruler's side, eh, [Player Name]?"
+[ZH] “啊，愤怒的暴徒。每个统治者都无法避免遇到他们，不是吧，[Player Name]？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>39</ID>
+      <DefaultText>[EN] "What brings you to Caed Nua?"
+[ZH] “你来努亚堡有什么事？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>40</ID>
+      <DefaultText>[EN] "They're good people. Can't blame them for reacting that way."
+[ZH] “他们是好人。他们的反应是正常的。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>41</ID>
+      <DefaultText>[EN] "I was merciful. This time."
+[ZH] “太仁慈了。就此次。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>42</ID>
+      <DefaultText>[EN] "I have news about Lord Gathbin. Let's discuss it in the Great Hall, away from curious ears."
+[ZH] “我有关于加斯宾领主的消息。我们到主厅里说吧，附近可能有他人耳目。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>43</ID>
+      <DefaultText>[EN] "Your subjects are fortunate to have a leader that understands the compassionate side of nobility. But for now, they will have to wait."
+[ZH] “你的臣民能拥有一位仁慈的统治者真是太幸运了。但现在，他们只能继续等待。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>44</ID>
+      <DefaultText>[EN] "I believe you have business with Chancellor Warrin."
+[ZH] “我想你和瓦宁大臣之间有一些交往。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>45</ID>
+      <DefaultText>[EN] "We need to recruit veteran troops."
+[ZH] “我们需要招募一些老兵。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>46</ID>
+      <DefaultText>[EN] His eyes widen. "It will be done."
+[ZH] 他瞪大眼睛。“这就交给我吧。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>47</ID>
+      <DefaultText>[EN] He shakes his head. "Had you not made enemies all the major factions in Defiance Bay, you could've called upon one of them for help. A pity."
+[ZH] 他摇摇头。“如果你没有把反抗湾所有的派系都变成了敌人的话，也许你能向他们寻求帮助。太可惜了。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>48</ID>
+      <DefaultText>[EN] "I've received word that Lord Gathbin is amassing an army of mercenaries near Yenwood Field. It appears a peaceful claim to Caed Nua is no longer possible."
+[ZH] “我听说加斯宾领主正在望林郡战场附近集结雇佣兵。想要和平统治努亚堡看来是不可能了。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>49</ID>
+      <DefaultText>[EN] "With Gathbin dead, the erl only need worry about blood vengeance from family members that actually cared for Lord Gathbin. Those, if court gossip is to be believed, are few and far between."
+[ZH] “如果加斯宾死了，伯爵就只需要担心那些真正在乎加斯宾的的血亲的报复行为。这些人，如果宫廷那些流言蜚语可信的话，数量少之又少。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>50</ID>
+      <DefaultText>[EN] "Losing a family claim to land and title though? Such disputes incite hatred from the entire clan and their political allies, not to mention the unease it causes amongst the other nobles. Wars are started for less."
+[ZH] “而失去家族对土地的统治和头衔呢？这种情况往往会激起整个家族极其政治盟友的仇恨，更不要提其他贵族也会为此感到不安。这种情况下，战争是在所难免的。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>51</ID>
+      <DefaultText>[EN] "No. If Gathbin is to be denied, it will be you who must prove your legitimacy to the erl and all others who would dispute your claims. This is what is means to be noble in the Dyrwood."
+[ZH] “不。如果想要加斯宾出局，你必须靠自己来向伯爵证明自己统治的合法性。而其他人必须对此表示不赞同。这就是在鹿林贵族中的生存之道。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>54</ID>
+      <DefaultText>[EN] "That seems wise. A prudent victory far outweighs a glorious defeat."
+[ZH] “听上去很明智。一个稳健的胜利远远比激昂的失败要好得多。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>56</ID>
+      <DefaultText>[EN] "Excellent! Morale is high and the troops are eager to follow you to glory. Are you certain you wish to march?"
+[ZH] “好极了。士兵们士气高昂，都愿意追随你为荣耀而战。你确定要进军吗？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>57</ID>
+      <DefaultText>[EN] "If we march now, we will assuredly be outmatched. Once our forces are committed, you won't be able to bolster them with additional troops or allies. Victory will greatly depend on you, [Player Name]. Are you certain you wish to march?"
+[ZH] “如果我们现在进军，就会出现敌众我寡的情况。一旦你下定决心，我们就不能再用士兵或盟友来补充兵员。胜利将很大程度上取决于你，[Player Name]。你确定要进军吗？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>59</ID>
+      <DefaultText>[EN] "I've no doubt that before long, these peasants shall fear the name [Player Name]. For now, the peasants will have to wait."
+[ZH] “我想，用不了多久，这些农民就会对[Player Name]这个名字感到恐惧。现在，这些农民只能耐心等待了。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>60</ID>
+      <DefaultText>[EN] "Yes. Let's march."
+[ZH] “是的。开始进军。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>61</ID>
+      <DefaultText>[EN] "No. I'll meet you there."
+[ZH] “不。我在那边和你会面。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>63</ID>
+      <DefaultText>[EN] "Very well, we'll await for your arrival. Safe travels."
+[ZH] “那好吧，我们会等着你的到来。一路平安。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>64</ID>
+      <DefaultText>[EN] "Very well."
+[ZH] “那好吧。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>65</ID>
+      <DefaultText>[EN] "I know a company or two of veterans that would be willing to join us for a bit of coin. I'd say 10,000 coppers should cover the expenses."
+[ZH] “我知道有一两支老兵佣兵团，只要花点钱就能请动。大约一万铜币应该能搞定。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>66</ID>
+      <DefaultText>[EN] [Give 10,000 cp.] "This should do."
+[ZH] [付10,000铜币]“这笔钱应该够了。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>67</ID>
+      <DefaultText>[EN] "I don't have that much at the moment."
+[ZH] “我现在没那么多钱。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>68</ID>
+      <DefaultText>[EN] "I've also heard rumors of a force of Readcerans currently in the White March. If you find your way that far north, perhaps you can sway some of them to join our cause."
+[ZH] “我还听说白际山那边有一支来自瑞德赛拉斯的部队。如果你能一路北上，或许能说服他们加入我们的阵营。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>69</ID>
+      <DefaultText>[EN] "Let me think about it."
+[ZH] “我考虑一下。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>70</ID>
+      <DefaultText>[EN] "I have a fortress with strong walls - why not let Gathbin's army come to me?"
+[ZH] “我有一座坚固的堡垒，为何不让加斯宾的军队主动来攻？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>71</ID>
+      <DefaultText>[EN] "Lord Gathbin isn't fool enough to risk tearing down Caed Nua just to kill you, and if you shield yourself behind these walls, he'll have free rein to torment your subjects in the countryside."
+[ZH] “加斯宾可没那么蠢，不会傻到为了杀你就把努亚堡砸成废墟。而你若是龟缩在堡内不出，他便可肆意在乡间骚扰你的领民。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>72</ID>
+      <DefaultText>[EN] "Erl Bademar will see your inaction against Lord Gathbin as a sign that you're unwilling to perform your duties as lord of Caed Nua. Losing his support will have dire consequences. Taking the fight to Lord Gathbin is your only option."
+[ZH] “巴德马伯爵会把你的静观其变视为懦弱，不愿履行努亚堡领主的职责。若失去他的支持，后果将不堪设想。主动出击，是你唯一的选择。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+  </Entries>
+</StringTableFile>

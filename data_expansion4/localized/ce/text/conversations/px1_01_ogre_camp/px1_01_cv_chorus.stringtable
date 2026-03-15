@@ -1,0 +1,657 @@
+<?xml version="1.0" encoding="utf-8"?>
+<StringTableFile xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <Name>conversations\px1_01_ogre_camp\px1_01_cv_chorus</Name>
+  <EntryCount>75</EntryCount>
+  <Entries>
+    <Entry>
+      <ID>1</ID>
+      <DefaultText>[EN] The world around you blurs and fades to black. When your vision returns, you find yourself in a small wooden hut, its interior dimly lit by the embers in a nearby firepit.
+ 
+You're wearing mail armor several sizes too large for you, and clutched in your hands is the ivory horn of some sea creature, one end sharpened to a point.
+[ZH] 眼前的世界模糊崩解，坠入黑暗。视线恢复时，你身处一座昏暗的木屋内，屋中火坑中仅余余烬闪烁。
+
+你身上穿着一副尺寸过大的锁甲，双手紧握着一根象牙色的海兽之角——一端经过削尖。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>2</ID>
+      <DefaultText>[EN] The world fades and your vision blurs. When it returns, you find yourself in the icy waters of a bay, your body numb from the cold and your lungs burning from exertion.
+
+Nearby are Ardhel and Badrwn. Both of them are swimming madly in an effort to pass you.
+[ZH] 眼前的世界模糊崩解，你的视野也模糊起来。视野恢复时，你看到自己在海湾的冰水中，身体僵冷，身体因努力呼吸而疼痛。
+
+附近是阿尔德海姆和巴德温。他们为了超过你，疯狂地游水。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>3</ID>
+      <DefaultText>[EN] "Give up, Garodh!" Ardhel passes you, and despite your best efforts, you can't quite catch up.
+
+You look around to see where Badrwn is, and it's by sheer chance that you catch sight of the sea serpent's head surging towards your group.
+[ZH] “放弃吧，加洛德！”阿尔德海姆超过了你，尽管你已竭尽全力，却还是追不上。
+
+你环顾四周寻找巴德温的身影，却恰巧看到那海蛇的头正朝着你们一群人汹涌扑来。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>4</ID>
+      <DefaultText>[EN] "A helm... yes. My helm. I remember it. But who was I? Why haven't I returned to the Wheel?"
+[ZH] “头盔……对，我记得，是我的头盔。但我是谁？我为什么无法回到神轮去？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>5</ID>
+      <DefaultText>[EN] On the distant shore await the other members of your tribe, and with them, Olarra, daughter of the chieftain. It is for her hand that the three of you are competing today.
+[ZH] 部落其他成员正在远方的岸上等候着，酋长的女儿欧乐拉也在其中。正是为了争夺她的芳心，你们三人今日在此竞争。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>6</ID>
+      <DefaultText>[EN] You grit your teeth against the sudden pain and wrap your arms around the serpent's neck before it can turn around. It thrashes and rolls wildly, trying to throw you off. 
+
+You hang on for dear life, weaker with every breath as your blood drains.
+[ZH] 你为了忍住突然的痛苦而咬紧牙关，用手臂抱住蛇的脖颈，免得它扭过身子。它疯狂地扭动，试图挣脱你。
+
+你为了求生而坚持着，因血液流失，呼吸不断减弱。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>7</ID>
+      <DefaultText>[EN] "The race. How could I have forgotten the events of that day?"
+
+Garodh looks at his hands. "I remember it now, but I feel no different yet. Please, you must find the last part of my helm!"
+[ZH] “比赛。我怎么会忘记那一天的事呢？”
+
+加洛德看着他的手。“现在我想起来了，可是还没有感觉到不同。拜托了，你必须找到我头盔的最后一部分！”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>8</ID>
+      <DefaultText>[EN] You remain standing, sheer willpower keeping you up, until you're certain that you are the undisputed winner of the combat. It's not until the last of the enemy warriors have left your village that you allow yourself to collapse.
+
+The last thing you ever remember is the hands of your people reaching out to catch you.
+[ZH] 你靠意志力站着，直到你肯定自己是这场战斗无可争议的胜利者。直到最后的敌军离开村庄，你才肯让自己倒下。
+
+你所记得的最后景象，就是族人伸手来扶你。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>13</ID>
+      <DefaultText>[EN] He sighs. "The Wheel has no patience, it seems.
+
+"I entrust my helm to your care."
+[ZH] 他叹了口气。“看来神轮没什么耐心。
+
+“我把头盔交由你保管。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>14</ID>
+      <DefaultText>[EN] You sense the presence of one of the other pieces of Garodh's helm nearby.
+[ZH] 你感知到，加洛德的头盔碎片就在附近。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>15</ID>
+      <DefaultText>[EN] You sense the presence of one of the other pieces of Garodh's helm nearby.
+[ZH] 你感知到，加洛德的头盔碎片就在附近。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>16</ID>
+      <DefaultText>[EN] [Unbar the door and fling it open wide.]
+[ZH] [打开门，推开]</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>17</ID>
+      <DefaultText>[EN] [Wait.]
+[ZH] [等等]</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>18</ID>
+      <DefaultText>[EN] No sooner does your mind touch on the possibility than the world lurches back into motion and a thunderous impact strikes the door.
+
+The door crashes inward as the young girl screams. A large creature, resembling a bear and taller than any man in your tribe, steps into the hut with a triumphant roar.
+[ZH] 你心念刚动，时间便再度流动，一声震耳欲聋的巨响猛烈地撞击着门。
+
+门扉猛然炸开，凯莎惊声尖叫。一只形似巨熊、比你部落中任何男子都高壮的怪物踏进屋内，咆哮着宣布它的胜利。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>19</ID>
+      <DefaultText>[EN] [Beckon the creature to attack you.]
+[ZH] [引诱它攻击你]</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>20</ID>
+      <DefaultText>[EN] [Stab the creature.]
+[ZH] [捅它]</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>21</ID>
+      <DefaultText>[EN] No sooner does your mind touch on the possibility than the world lurches back into motion.
+
+A large creature, resembling a bear and taller than any man in your tribe, stands just outside the door. Its coal-black eyes widen slightly in confusion when it sees you.
+[ZH] 你心念刚动，时间便再度流动。
+
+一只形似巨熊、比你部落中任何男子都高壮的怪物站在门外。它煤炭般漆黑的眼睛看见你时，略微因困惑而睁大了。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>22</ID>
+      <DefaultText>[EN] You charge and plunge the horn deep into the creature's chest. It roars in agony and reels back, but quickly retaliates, swatting you across the hut with one massive paw.
+
+Caitha dodges past the creature and escapes the hut.
+[ZH] 你把尖角插入它的胸膛。它痛苦地后退，很快开始反击，用一只爪子攻击你。
+
+凯莎躲了出去。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>45</ID>
+      <DefaultText>[EN] As it has twice before, your vision blurs and fades to black. When it returns, you find yourself on your knees, a shattered sword in your hand and a broken, battered helm in front of you. Your helm.
+[ZH] 你的视野再次模糊，逐渐变黑。视野恢复时，你发现自己跪着，手里握着一柄破损的剑，前面是一个破烂的头盔。你的头盔。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>48</ID>
+      <DefaultText>[EN] You can feel blood pouring down one side of your face, and you know for certain that you will never see out of your left eye again.
+
+Arrayed around you in a circle are other warriors, some from your tribe, the rest from an enemy tribe. They watch the combat in silence.
+[ZH] 你感到鲜血从脸的一侧躺了下来，深知左眼再也无法看东西了。
+
+你周围站了一圈战士，有些是你的部落的，其余的是敌人部落的。他们静静地看这场打斗。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>51</ID>
+      <DefaultText>[EN] [Take him down with you.]
+[ZH] [跟他同归于尽]</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>52</ID>
+      <DefaultText>[EN] You sense the presence of one of the other pieces of Garodh's helm nearby.
+[ZH] 你感知到，加洛德的头盔碎片就在附近。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>54</ID>
+      <DefaultText>[EN] You do the only thing you think of and jam your fist straight through the serpent's eye, burying your arm as far it can go. 
+
+The serpent whips around in agony, and your grip slips. You tumble through the air as your consciousness fades.
+[ZH] 你做了你所想到的第一件事，把拳头打进海蛇的眼中，尽可能地伸进去。
+
+海蛇痛苦地抽打着，你渐渐握不住了。你掉了下去，渐渐失去了意识。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>69</ID>
+      <DefaultText>[EN] [Attack the serpent.]
+[ZH] [攻击海蛇]</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>70</ID>
+      <DefaultText>[EN] Your fatigue falls away as you turn to face the serpent. It charges you, its jaws wide, its foot-long teeth flashing in the sunlight.
+
+At the last moment, you dodge to the side as its jaws snap shut. You're a hair too slow, and one of the serpent's horns tears open your forearm to the bone.
+[ZH] 你一面对海蛇，疲惫便消失了。它张着大嘴向你攻击，长牙在阳光下发着光。
+
+在最后一刻，你趁它嘴巴咬合之前，闪到一边。你动作太慢了，前臂被海蛇的牙咬得露出了骨头。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>71</ID>
+      <DefaultText>[EN] You force yourself to your feet and toss away your broken blade. Summoning the last reserves of your energy, you charge your opponent.
+
+
+[ZH] 你奋力站起来，抽出破剑。你拼尽最后一份力气，向敌人冲去。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>73</ID>
+      <DefaultText>[EN] [Dodge past the creature and escape.]
+[ZH] [躲开，逃跑]</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>75</ID>
+      <DefaultText>[EN] You dash past the creature before it can react and sprint away from the hut. The creature doesn't pursue and turns its attentions to Caitha.
+
+Your sister's cries of agony and the creature's growls fade...
+[ZH] 你趁它反攻以前冲了出去。那怪物没有追你，而是转向了凯莎。
+
+你妹妹痛苦的喊声和那怪物的低吼消失了……</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>79</ID>
+      <DefaultText>[EN] "What are we going to do, Garodh?" 
+
+Your sister, Caitha, huddles near you, her wide eyes fixated on the hut's door, which has been barred shut. The door shudders and splinters beneath heavy blows coming from the other side. Enraged growling can be heard just beyond the door.
+[ZH] “我们该怎么办，加洛德？”
+
+你妹妹凯莎蜷缩在你的一旁，惊恐的目光死死盯着用木条封死的门。门板因剧烈撞击而震动、破裂，门外传来凶猛的咆哮声。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>80</ID>
+      <DefaultText>[EN] [Take cover beside the door.]
+[ZH] [躲到门边]</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>81</ID>
+      <DefaultText>[EN] No sooner does your mind touch on the possibility than the world lurches back into motion and a thunderous impact strikes the door.
+
+The door crashes inward as the young girl screams. A large creature, resembling a bear and taller than any man in your tribe, steps into the hut with a triumphant roar.
+
+It doesn't notice you crouched beside the door.
+[ZH] 你心念刚动，时间便再度流动，一声震耳欲聋的巨响猛烈地撞击着门。
+
+门扉猛然炸开，凯莎惊声尖叫。一只形似巨熊、比你部落中任何男子都高壮的怪物踏进屋内，咆哮着宣布它的胜利。
+
+那家伙没有察觉你蹲伏在门边的阴影中。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>82</ID>
+      <DefaultText>[EN] Enraged by your audacity, the creature charges, easily swatting you across the hut with one massive paw. As it does so, Caitha dodges past the creature and escapes the hut.
+[ZH] 被你的挑衅激怒，怪物怒吼扑来，用它那巨大的爪掌将你扫飞至屋子另一端。趁此机会，凯莎从怪物身侧窜出，逃离了木屋。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>83</ID>
+      <DefaultText>[EN] [Stab the creature from behind.]
+[ZH] [从怪物背后刺它]</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>84</ID>
+      <DefaultText>[EN] You plunge the horn deep into the creature's back, and it howls and thrashes in agony. Caitha dodges past the creature and flees the hut, and you're not far behind.
+
+The roars of the creature fade...
+[ZH] 你将那个角深深地刺进它的后背，它痛苦地嗥叫，剧烈扭动。凯莎躲过这个怪物，并逃了出去，而你紧随其后。
+
+怪物的吼声渐渐消失……</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>85</ID>
+      <DefaultText>[EN] [Attack the creature.]
+[ZH] [攻击那怪物]</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>86</ID>
+      <DefaultText>[EN] The creature chortles and counters your attack with its massive paw, swatting you across the hut. Caitha dodges past the creatures and escapes the hut.
+[ZH] 那怪物咯咯笑着，接住你的攻击，用它那巨大的爪掌将你扫飞至屋子另一端。凯莎从怪物身侧窜出，逃离了木屋。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>88</ID>
+      <DefaultText>[EN] Each breath is agony, but you clutch the horn defiantly as the creature advances.
+
+The snarling of the creature and your own belabored breathing fades.
+[ZH] 每次呼吸都痛苦至极，但你仍旧紧握着动物角，等怪物过来。
+
+怪物的吼声还有你痛苦的呼吸声消失了。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>89</ID>
+      <DefaultText>[EN] "Is that how it happened? It's been so long. Hard to remember."
+[ZH] “是这样吗？真的发生过这些事吗？太久远了……我都快记不起来了。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>92</ID>
+      <DefaultText>[EN] [Pretend to pass out.]
+[ZH] [假装昏倒]</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>95</ID>
+      <DefaultText>[EN] You keel over, surreptitiously grabbing one of the broken horns of your helm as you do. You lie there, eyes closed, listening for your opponent's approach, trusting in his arrogance to come within striking distance.
+
+[ZH] 你瘫倒在地，同时偷偷抓了头盔上的破角，闭眼躺在那里，听着敌人靠近的声音，相信他一定会因傲慢而进入你的攻击范围。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>104</ID>
+      <DefaultText>[EN] "Pathetic." You hear the crunch of the other warrior's feet near your head, and in a flash you strike, driving the horn upwards into your foe's unarmored groin.
+
+He howls in agony, but you keep striking again and again until he's silent.
+
+
+[ZH] “可悲。”你听见敌人的脚步声就在头部附近，然后你瞬间反攻，将动物角往上刺入敌人的腹股沟。
+
+他痛苦地嗥叫着，但你继续一遍遍地捅他，直到他不再出声。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>105</ID>
+      <DefaultText>[EN] [Say nothing and hide beneath the waves.]
+[ZH] [什么也不说，躲到海浪之下]</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>106</ID>
+      <DefaultText>[EN] You take a deep breath, dive, and remain perfectly still, avoiding the serpent's notice. 
+
+In moments, the deep blue water around you turns red and cloudy. You wait until you see the shadowy form of the serpent silently gliding away before you surface with a gasp.
+[ZH] 你深呼吸以后潜入水中，保持静止，避免海蛇注意到你。
+
+不久，你周围的蓝色海水被鲜血染红。你一直等着，知道看到海蛇的影子悄悄游过，然后你浮上水面吸了口气。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>107</ID>
+      <DefaultText>[EN] There's no sign of your companions, and you make your way to shore. 
+
+Your tribe's initial cheers at your arrival fade once you relate your story about the encounter with the sea serpent, claiming that you only survived by sheer luck.
+[ZH] 伙伴不在附近，你自己游回了岸边。
+
+当你告诉部落首领你与海蛇的遭遇以后，他的喝彩停止了，说你逃过一劫，纯属侥幸。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>108</ID>
+      <DefaultText>[EN] "Galawain was watching out for you today, Garodh." The chieftain places his hand on your shoulder.
+[ZH] “加洛德，今天伽拉温一直在保护你。”酋长把手放在你肩膀。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>109</ID>
+      <DefaultText>[EN] "A pity that such luck wasn't also with your sister on that terrible day, Garodh." The chieftain places his hand on your shoulder.
+[ZH] “加洛德，可惜那天你妹妹没有这么幸运。”酋长把手放在你肩膀。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>112</ID>
+      <DefaultText>[EN] "You're going to die, old man." Your opponent is brash, but young and strong. "You still think single combat was a good idea?"
+
+You do. Last winter's famine took a heavy toll on your tribe, and your warriors were in no shape to fend off an all-out attack from its enemies. Single combat was your tribe's only hope.
+
+But not if you lose.
+[ZH] “老头，你就要死了。”你的敌人盛气凌人，可是很年轻而且强壮。“你仍然认为单挑是个不错的主意吗？”
+
+你确实这么认为。去年冬天的饥荒沉重打击了你的部落，你的战士们瘦得不像样子，根本无法抗击敌人。单挑是部落唯一取胜的机会。
+
+但是，如果你输了，机会就没了。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>113</ID>
+      <DefaultText>[EN] He's ready for you. His blade bites deep into your side - a mortal blow. He laughs, but the last laugh is yours.
+
+You are older and you are slower, but you're still strong. You seize the young warrior's head and with a roar of triumph, snap his neck and drop his corpse into the mud.
+[ZH] 他早有准备。他的剑狠狠地砍入了你的侧面——致命的一击。他笑了，但笑到最后的是你。
+
+你虽然比他老、比他慢，但你依然很壮。你握住年轻战士的头，随着一声胜利之吼，扭断了他的脖子，然后把尸体丢到地上。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>114</ID>
+      <DefaultText>[EN] The enemy warriors snarl and shout when they see their champion fall, but soon leave your village peacefully, bound by the combat's results.
+[ZH] 敌军见他们的冠军倒下了，厉声咆哮着，但受制于战斗结果，他们只能和平地离开你的村庄。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>115</ID>
+      <DefaultText>[EN] "Thank you, my friend."
+[ZH] “朋友，谢谢你。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>117</ID>
+      <DefaultText>[EN] "I'll track down the other parts of your helm."
+[ZH] “我会找到你头盔的其他部分的。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>118</ID>
+      <DefaultText>[EN] "I had the vision when I picked up a horn. Part of a helm, apparently."
+[ZH] “我捡起一支角后就见到这个幻景了。看起来是头盔的一部分。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>119</ID>
+      <DefaultText>[EN] "I had the vision when I picked up this battered helm. It's missing the horns."
+[ZH] “我捡起这个陈旧的头盔后就见到幻景了。它缺了角。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>120</ID>
+      <DefaultText>[EN] "Maybe if you knew who you were, you would know whether it was time to move on."
+[ZH] “或许当你想起自己是谁，就能知道是否该放手前尘。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>121</ID>
+      <DefaultText>[EN] "That helm is all that remains of my old life. If you have found some of me within one piece, perhaps my memories are scattered with the rest of it."
+[ZH] “那顶头盔是我过去人生仅存的遗物。如果你能在其中一块中找到我部分的记忆，或许其余碎片中也藏着我的故事。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>122</ID>
+      <DefaultText>[EN] "The race. How could I have forgotten the events of that day?"
+
+Garodh looks at his hands. "I remember it now, but I feel no different yet. Please, you must find the last part of my helm!"
+[ZH] “比赛。我怎么会忘记那一天的事呢？”
+
+加洛德看着他的手。“现在我想起来了，可是还没有感觉到不同。拜托了，你必须找到我头盔的最后一部分！”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>123</ID>
+      <DefaultText>[EN] "The race. How could I have forgotten the events of that day?"
+
+Garodh looks at his hands. "I remember it now, but I feel no different yet. Please, you must find the last part of my helm!"
+[ZH] “比赛。我怎么会忘记那一天的事呢？”
+
+加洛德看着他的手。“现在我想起来了，可是还没有感觉到不同。拜托了，你必须找到我头盔的最后一部分！”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>124</ID>
+      <DefaultText>[EN] "Thank you, my friend."
+[ZH] “朋友，谢谢你。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>125</ID>
+      <DefaultText>[EN] "Thank you, my friend."
+[ZH] “朋友，谢谢你。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>127</ID>
+      <DefaultText>[EN] "Yes... yes it's all coming back! My sister, my reign, the end."
+[ZH] “是的……是的！我都记起来了！我的妹妹，我的统治，和终结。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>129</ID>
+      <DefaultText>[EN] You find Garodh's helm in your hands, whole and unbroken.
+[ZH] 你找到了加洛德的头盔，完好无损。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>130</ID>
+      <DefaultText>[EN] "Farewell, Garodh."
+[ZH] “永别了，加洛德。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>132</ID>
+      <DefaultText>[EN] "So am I going to get anything out this, or... ?"
+[ZH] “所以我能从中得到点什么吗？又或者……？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>133</ID>
+      <DefaultText>[EN] You find Garodh's helm in your hands, whole and unbroken.
+[ZH] 你找到了加洛德的头盔，完好无损。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>134</ID>
+      <DefaultText>[EN] "Farewell, my friend."
+[ZH] “永别了，我的朋友。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>135</ID>
+      <DefaultText>[EN] "Farewell, my friend."
+[ZH] “永别了，我的朋友。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>136</ID>
+      <DefaultText>[EN] "Farewell, my friend."
+[ZH] “永别了，我的朋友。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>137</ID>
+      <DefaultText>[EN] As before, the world stops, the memory's trail lost without your guidance.
+[ZH] 依旧，世界停止了，记忆的轨迹在失去了你的引导之后消失了。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>138</ID>
+      <DefaultText>[EN] All at once, the world halts around you. The pounding stops. 
+
+Wooden splinters from the door hang suspended in the air. Caitha no longer trembles, no longer breathes, her eyes fixed in place like a doll's.
+[ZH] 就在这时，世界停摆了——撞击声戛然而止。
+
+破碎的木屑悬停在空中。凯莎也不再颤抖、不再呼吸，双眼空洞凝视，像个被遗忘的玩偶。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>139</ID>
+      <DefaultText>[EN] Once again, the world stops, the memory's trail awaiting your guidance.
+[ZH] 又一次，世界停止了，记忆的轨迹等待着你的引导。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>140</ID>
+      <DefaultText>[EN] "Perhaps there is peace to be found in its reassembly."
+[ZH] “也许能在重组后找到平静。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>141</ID>
+      <DefaultText>[EN] The wisp of essence you had followed to this point in the memory has dwindled to little more than a faint trail. 
+
+However, you find by concentrating on what might have happened next, you are able to sense whether it truly did.
+[ZH] 你在记忆中追寻至此的那缕灵魂精粹已经逐渐变成模糊的轨迹了。
+
+不管怎样，你应专心于发觉将来可能发生的事，你能够感知出这是否真的发生过。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>142</ID>
+      <DefaultText>[EN] "Oh!" Garodh looks at his own spectral form with a sad surprise in his eyes, watching it begin to fade. 
+
+"But I've only just seen it! There's been so little time to know what to make of it all."
+[ZH] “噢！”加洛德用悲伤又惊奇的眼神看着自己的幽鬼形态，注视着它逐渐消逝。
+
+“但是我才刚刚见到它！想要知道该怎么看待这一切，但剩下的时间太短了。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>143</ID>
+      <DefaultText>[EN] Script Node 143
+[ZH] </DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>144</ID>
+      <DefaultText>[EN] Script Node 144
+[ZH] </DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+  </Entries>
+</StringTableFile>

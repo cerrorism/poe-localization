@@ -1,0 +1,1423 @@
+<?xml version="1.0" encoding="utf-8"?>
+<StringTableFile xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <Name>conversations\companions\companion_cv_sagani_clues</Name>
+  <EntryCount>184</EntryCount>
+  <Entries>
+    <Entry>
+      <ID>1</ID>
+      <DefaultText>[EN] As you reach the edge of the bluff, you recognize the exact location from your vision of Persoq. He was here not long ago.
+
+Sagani stands alert, the adra statuette in one hand while she scans the cliff.
+
+You close your eyes, feeling the ether for some trace of Persoq's presence. The darkness behind your eyelids takes shape.
+[ZH] 当你抵达悬崖边时，你认出这正是你在幻景中见过的佩索克所在之地。他离开这里不久。
+
+萨佳妮警觉地伫立，一手握着魂珀雕像，目光扫视着悬崖边缘。
+
+你闭上双眼，试图在以太中寻找佩索克留下的痕迹。眼皮后方的黑暗逐渐转化为具象。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>2</ID>
+      <DefaultText>[EN] You feel Persoq running through the forest this time, hurtling and dashing around rocks and trees. The scenery whizzes by too fast - you can't make out the details between the blurred greenery.
+
+Something looms out of the trees ahead of you. Persoq finally stops in front of an adra arch.
+[ZH] 这一次你感觉到佩索克正奔跑于森林之中，跃过岩石、穿梭树林。他所见的景致飞快掠过，你无法分辨那些模糊的绿意。
+
+一个庞然的轮廓从树林间显现。最终佩索克终于停下脚步，站在一道魂珀拱门前。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>3</ID>
+      <DefaultText>[EN] "Do these look like the cliffs from your vision?"
+[ZH] “你在幻景中看到的悬崖是这里吗？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>4</ID>
+      <DefaultText>[EN] Sagani nods slowly. "Then I'll follow." She shoulders her bow. "In these visions, I don't suppose you're getting a sense for who Persoq is now..."
+[ZH] 萨佳妮缓缓点头。“那我跟着你就是了。”她将弓背上。“只凭这些幻景，有没有比较能看出佩索克是个什么样的人……”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>5</ID>
+      <DefaultText>[EN] "I know where to look next for Persoq."
+[ZH] “我知道接下来要去哪里找佩索克。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>6</ID>
+      <DefaultText>[EN] "Do you recognize a natural arch made of adra?"
+[ZH] “你知道哪里有天然形成的魂珀拱门吗？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>7</ID>
+      <DefaultText>[EN] [Inspect the arch.]
+[ZH] [仔细查看拱门]</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>8</ID>
+      <DefaultText>[EN] "They got something like that out in Eir Glanfath, across the water from Twin Elms."
+[ZH] “艾尔·格兰芬瑟，双榆城的对岸。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>9</ID>
+      <DefaultText>[EN] You get no response.
+[ZH] 你没有回应。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>10</ID>
+      <DefaultText>[EN] You remember hearing about this place. Supposedly, there's a row of adra pillars nearby.
+[ZH] 你听过这个地方。据说附近还有一排魂珀柱。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>11</ID>
+      <DefaultText>[EN] [Examine your surroundings.]
+[ZH] [察看周围环境]</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>12</ID>
+      <DefaultText>[EN] The soil is soft and moist, and river reed grows around you. You must be close to a body of fresh water.
+[ZH] 泥土湿润松软，周围长满了河苇。附近肯定有处水源。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>13</ID>
+      <DefaultText>[EN] "No."
+[ZH] “嗯。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>14</ID>
+      <DefaultText>[EN] "Someone who appreciates the scenery."
+[ZH] “很会欣赏风景的人。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>15</ID>
+      <DefaultText>[EN] [Lie] "I get the sense of someone who's bold, adventurous, and still a leader of kith."
+[ZH] [说谎]“我感觉他转生之后勇猛而有探险精神，或许还是某个族群的领袖。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>16</ID>
+      <DefaultText>[EN] Sagani chuckles. "Nothing against these stuffy forests, but you haven't seen the southern lights over Naasitaq."
+[ZH] 萨佳妮轻笑一声。“这片闷热的森林我没什么好抱怨的，但你要是看过纳斯塔寇上空的极光，就知道什么才叫风景 。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>17</ID>
+      <DefaultText>[EN] She shrugs. "At least we're getting closer. Seems like we've made more progress together than I've made in a year."
+[ZH] 她耸耸肩。“至少我们越来越接近了。说起来，我跟你一起走的这段，比我自己花了一年追寻的都还有进展。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>18</ID>
+      <DefaultText>[EN] She laughs. "I should have known better than to ask a notorious fibber. You weave prettier tales than the storytellers in my village."
+[ZH] 她笑了。“我就知道不该去问一个大话精。你说得比村子里说书的还好听。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>19</ID>
+      <DefaultText>[EN] "Would certainly be a comfort to my village to know that."
+[ZH] “不过村子知道这个会舒服许多。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>20</ID>
+      <DefaultText>[EN] She gives you a half-smirk. "You don't have to tell me what I want to hear. They come back as all sorts."
+[ZH] 她向你微微一笑。“你不用拣我爱听的说。他们转生时会转生成各种各样的生物。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>21</ID>
+      <DefaultText>[EN] "What was he like?"
+[ZH] “他生前是个怎样的人？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>22</ID>
+      <DefaultText>[EN] "I thought you knew Persoq."
+[ZH] “我以为你知道佩索克。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>23</ID>
+      <DefaultText>[EN] "What are you hoping for?"
+[ZH] “你希望他转生成什么？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>24</ID>
+      <DefaultText>[EN] "I was just a child when he died. I remember fleeting images, but that doesn't mean much now."
+[ZH] “在我还是个孩子时他就去世了。我对他没多少印象，不过也没多大用处。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>25</ID>
+      <DefaultText>[EN] "That depends on who you ask." She kicks a pebble over the cliff and watches it plummet.
+
+"I talked to everyone in Massuk before I left. I heard he was a strong leader, a dependable builder, a caring grandfather, a wise elder, a generous neighbor, a cunning negotiator..." She shrugs.
+[ZH] “这你要看问谁了。”她将一块鹅卵石踢下悬崖，看着它直线下降。
+
+“在离开马苏克之前我跟村子里的人都有谈过。有说他是一个强有力的领导者、可靠的建设者、充满爱心的祖父、睿智的长者、慷慨的邻居、狡猾的谈判家……”她耸耸肩。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>26</ID>
+      <DefaultText>[EN] "Someone who'll give us soft beds and a hot meal when this is over."
+[ZH] “一个能在找到他后，给我们一顿热饭和舒适睡床的人。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>27</ID>
+      <DefaultText>[EN] "He was probably all of those things at different times."
+[ZH] “他可能在不同时期分别符合所有这些描述吧。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>28</ID>
+      <DefaultText>[EN] "People remember the things about him that matter most to them."
+[ZH] “人们会记得佩索克给他们留下的最深刻的印象。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>29</ID>
+      <DefaultText>[EN] "The odd thing is, many in Massuk weren't much older than me when Persoq passed. And yet everyone wanted to make sure he heard about something in particular - our trade with the aumaua, our successful hunts, peace with neighboring villages."
+
+She kicks another pebble over the edge. Itumaak follows its arc, his ears forward.
+[ZH] “奇怪的是，马苏克里许多人在佩索克去世时并不比我大多少。但每个人都想让我转达给他的事情都不同——与海裔的贸易，满载而归的狩猎，与邻村的友好关系。”
+
+她又将一颗石子踢下悬崖。伊图马克盯着它在空中划出的弧线，两只耳朵向前竖起。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>30</ID>
+      <DefaultText>[EN] "Persoq accomplished a lot that affected all of Massuk."
+[ZH] “佩索克为马苏克村做了很多，也深深地影响了村子。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>31</ID>
+      <DefaultText>[EN] "He was obviously important to your people."
+[ZH] “显然他对你们的族人非常重要。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>32</ID>
+      <DefaultText>[EN] "No offense, but shouldn't Massuk have sent someone who knew him personally?"
+[ZH] “无意冒犯，但马苏克村不能让一个更了解他的人来找他吗？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>33</ID>
+      <DefaultText>[EN] "I've wondered about that. Most of his daughters and nieces are too old for a journey like this. And as busy as he was, his grandchildren didn't know him all that well.
+
+"Besides, that's never been the purpose of these journeys. Whoever he is now, he probably won't remember his family back in Naasitaq. This is about the legacy he left the village."
+[ZH] “我也想过这个问题。但他的女儿和侄女们都年事已高，吃不消这样的行程。而像他这样事务繁忙的人和孙辈们也不太亲近。
+
+“况且认亲也不是这场旅行的目的。不管他现在转生成了什么，估计都不会记得他在纳斯塔寇的家人了。我们找他是为了纪念他留在村内的传统。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>34</ID>
+      <DefaultText>[EN] "I see."
+[ZH] “我明白了。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>35</ID>
+      <DefaultText>[EN] "It seems like the legacy he left his family would be more important."
+[ZH] “我倒是觉得他与他的家族的传承更加重要。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>36</ID>
+      <DefaultText>[EN] "He changed your village. That's worth remembering."
+[ZH] “他造福了你们的村庄。这值得被铭记。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>37</ID>
+      <DefaultText>[EN] Her brow creases, but the black paint obscures the look in her eyes. "Perhaps you're right."
+[ZH] 她的额头皱起，但双眼周围的黑色战漆掩盖了她的神情。“也许你是对的。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>38</ID>
+      <DefaultText>[EN] "It just seems odd that so few of us remember him beyond the things he did for the village. 
+
+"Most of his family members - the ones who knew him - are in their twilight years now. And Persoq was too busy to spend much time with his younger relatives."
+
+Itumaak yawns and impatiently nuzzles her hand.
+[ZH] “这很奇怪，除了他为村里做的事情外，很少有人记得他。
+
+“大部分了解他的家人都已年逾古稀。而佩索克也忙得没多少时间去关心他的晚辈。”
+
+伊图马克不耐烦地打了个哈欠，用头轻轻地拱着萨佳妮的手。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>40</ID>
+      <DefaultText>[EN] "Perhaps this is less about him and more about helping your village move on."
+[ZH] “也许这旅行并非是为了佩索克而是为了你们的村落的发展。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>41</ID>
+      <DefaultText>[EN] "Let's go."
+[ZH] “我们走。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>42</ID>
+      <DefaultText>[EN] The adra arch looms in front of you, just as you saw it through Persoq's eyes. Sagani turns, watching the trees for movement.
+
+As the arch's shadow falls over you, the wooded shore fades into a different scene.
+[ZH] 魂珀拱门耸立在你面前，和你通过佩索克的眼睛看到的一样。萨佳妮转过身，观察着树丛内的动静。
+
+当拱门的阴影落在你身上时，眼前树木繁茂的海岸线又幻化成了别的光景。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>43</ID>
+      <DefaultText>[EN] "Adra arch. Dead ahead."
+[ZH] “魂珀拱门。就在正前方。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>44</ID>
+      <DefaultText>[EN] You're standing in another forest. Blackened, bare trunks claw their way out of the soil and keep a solemn vigil over the young trees and tender shrubs. 
+
+You move slowly through the woods and the ruins scattered throughout them. Stone pillars and broken arches show the bones of some destroyed building.
+
+Between and amidst it all are elves and orlans, their faces painted and their bows drawn.
+[ZH] 你正身处于另一片森林之中。焦黑、光秃的树干挣扎着从土壤中伸出，庄严地守护着幼小的树木和娇嫩的灌木丛。
+
+你缓缓穿行于树林和散落在其中的遗迹之间。石柱和断裂的拱门，展示着某座被毁建筑的骨架。
+
+在这一切之中，以及其间，皆是脸上涂着彩绘、弓已上弦的精灵和绒精。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>45</ID>
+      <DefaultText>[EN] "I've seen the next location."
+[ZH] “我看到下个地点了。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>46</ID>
+      <DefaultText>[EN] "Burnt trees, crumbling ruins... where is this?"
+[ZH] “烧焦的树群，坍塌的遗迹……这会是哪里？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>47</ID>
+      <DefaultText>[EN] [Examine the trees.]
+[ZH] [检查树]</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>48</ID>
+      <DefaultText>[EN] [Study the terrain.]
+[ZH] [研究地形]</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>49</ID>
+      <DefaultText>[EN] "I'm glad you don't recognize it... that suggests you haven't been lurking around ruins where you don't belong!" Hiravias eyes you intently with a wagging finger of feigned lecturing.
+
+"Sounds like you're describing the desolate stretch in the mountain slopes north of Twin Elms - site of an old battle from the War of Black Trees."
+[ZH] “很高兴你不认得它……这表示你没有在你管不着的遗迹里鬼鬼祟祟！”席拉维亚斯目不转睛地盯着你，摇摇手指假装是在教训你。
+
+“听起来你说的是双榆城以北山坡上那片荒凉的地方——那是焦木之战的古战场。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>50</ID>
+      <DefaultText>[EN] No one seems to recognize it.
+[ZH] 似乎没人对这个地点有印象。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>51</ID>
+      <DefaultText>[EN] The stunted, charred trunks look like the aftermath of the War of Black Trees. Battles were fought all over the Dyrwood and Eir Glanfath, and many of the deadliest fronts developed along the borders and behind major Glanfathan settlements.
+[ZH] 畸形焦黑的树干，仿佛是焦木之战的余殃。这场战争殃及整个鹿林和艾尔·格兰芬瑟，而其中伤亡最惨重的前线战线都沿着边界和格兰芬瑟主要聚落后方蔓延。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>52</ID>
+      <DefaultText>[EN] The rocky landscape, cool air, and evergreen growth suggest that you're at a fairly high altitude. This is probably somewhere on the slope of a mountain.
+[ZH] 崎岖的岩石地貌、凉爽的空气和常绿植物，都表明你身处相当高的海拔。这里很可能是在某座山坡上。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>53</ID>
+      <DefaultText>[EN] "I'll follow you." She counts the arrows in her quiver before adjusting the weight on her shoulders. 
+[ZH] “我跟着你就是了。”她数了数箭袋中的箭数，调整了下肩上的行囊。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>54</ID>
+      <DefaultText>[EN] "What will you do after this is over?"
+[ZH] “这事结束后你想做什么？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>55</ID>
+      <DefaultText>[EN] "Good question." She runs her hand over the smooth, chiseled surface of the arch.
+[ZH] “问得好。”她的手轻抚过表面光滑而轮廓分明的拱门。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>56</ID>
+      <DefaultText>[EN] "It's been hard to see a purpose behind the last five years. But lately I've started to realize just how much Persoq shaped our village. How his efforts and sacrifices added up, made us stronger.
+
+"Bringing his blessing back to Massuk will strengthen us and draw us even closer together. And I'm proud to know that I'll be the one returning with it."
+[ZH] “过去五年，我一直很难找到意义所在。但最近我开始意识到佩索克对我们村庄的影响有多深。他的努力和牺牲累积起来，让我们变得更强大。
+
+“将他的祝福带回马苏克将会使我们更加坚韧，也让我们更加紧密地团结在一起。我很自豪能成为那个将祝福带回来的人。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>57</ID>
+      <DefaultText>[EN] "It's funny what you recall after being away for so long. I remember the shape of my hunting trails more clearly than the faces of Kallu and our children. 
+
+"I thought that was just what it meant to take care of them - spending nights camped on the caribou routes instead of at our hearth. But thinking about Persoq and how he lived, I'm not so sure. And perhaps that's why the gods gave me the little tooth - to help me see it."
+[ZH] “离开这么久以后，记忆真是件有趣的事。我记得我的狩猎路线，比卡鲁和我们孩子的脸还要清楚。
+
+“我原以为这就是照顾他们的意义——在驯鹿路径上扎营过夜，而不是待在我们的炉边。但想想佩索克和他的生活方式，我就不那么确定了。或许这就是诸神赐予我那颗小牙齿的原因——为了帮助我看清这一点。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>58</ID>
+      <DefaultText>[EN] "After five years, I'm not sure what the point of this is. Persoq has moved on. And while I'm out here, everyone in Massuk is carrying on as normal.
+
+"And that'll be the case whether I come back having found Persoq or die out here. To be honest, I'm not sure what that means for me."
+[ZH] “五年过去了，我还是不确定这样做的意义是什么。佩索克已经离开了。而我还在这里，马苏克的所有人都照常生活着。
+
+“无论我是否找到佩索克回来，情况都会如此。说实话，我不知道这对我来说意味着什么。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>59</ID>
+      <DefaultText>[EN] She thumps the adra wall with the heel of her hand. "But I'm getting ahead of myself. First, we've got to find Persoq. As well as your quarry, [Player Name].
+
+"Should give me time to figure out what I'll say to him."
+[ZH] 她用手掌根重重击打着魂珀墙。“现在说这些还为时尚早，但我已经给自己找好了目标，[Player Name]。首先，我们必须找到佩索克。以及你要找的东西。
+
+“我得好好花时间想想，见到他该说些什么。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>60</ID>
+      <DefaultText>[EN] "What do you think you'll tell Persoq?"
+[ZH] “你觉得你会想对佩索克说什么？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>64</ID>
+      <DefaultText>[EN] You come upon a clearing and see a group of Glanfathans standing in a circle. Sagani glances from the adra statuette to the hunters, looking for a connection.
+
+Meanwhile, the hunters turn and notice you. Their bows are drawn.
+[ZH] 你来到一片林中空地，看到一群格兰芬瑟人围成一圈。萨佳妮的目光从魂珀小雕像转向那些猎人，试图找出其中的关联。
+
+与此同时，猎人们转过身，也注意到了你。他们已拉开了弓。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>65</ID>
+      <DefaultText>[EN] "The figurine! It's glowing!"
+[ZH] “小雕像！它在发光！”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>69</ID>
+      <DefaultText>[EN] She quickly looks at the grass at the base of the arch. "Must be lonely, not knowing a thing like that. I guess I've taken that much for granted."
+[ZH] 她迅速看了看拱门底部的草地。“不知道这种事一定而孤独。我想我已经受的够多了。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>70</ID>
+      <DefaultText>[EN] "I hadn't thought of it that way." She adjusts her pack with a quick shrug.
+
+"Who knows? When we find Thaos, maybe you'll get your wish."
+[ZH] “我没这么想过。”她迅速耸了耸肩，调整了一下背包。
+
+“谁知道呢？等我们找到撒奥斯的时候，也许你的愿望就会实现。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>71</ID>
+      <DefaultText>[EN] "Onward."
+[ZH] “往前走吧。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>72</ID>
+      <DefaultText>[EN] Itumaak licks her hand. "If none of this matters, then what's the point of me even finding him? Or of you finding Thaos, for that matter?"
+[ZH] 伊图马克舔舔她的手。“如果一切都无所谓，那么我找到他的意义是什么？你找撒奥斯又是为了什么？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>73</ID>
+      <DefaultText>[EN] "What are you doing here?"
+[ZH] “你在这做什么？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>74</ID>
+      <DefaultText>[EN] "Does the name 'Persoq' sound familiar to any of you?"
+[ZH] “你们有人熟悉‘佩索克’这个名字吗？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>75</ID>
+      <DefaultText>[EN] "Take it easy. We're just looking for someone."
+[ZH] “放轻松。我们只是想找个人。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>76</ID>
+      <DefaultText>[EN] "You mock us? Even the Keepers of the Stone will honor us after this hunt."
+[ZH] “你在嘲笑我们？甚至守石部也会在这场狩猎后尊敬我们。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>77</ID>
+      <DefaultText>[EN] "What kind of estramor foolishness is this?"
+[ZH] “这是何等的外来者一般的愚蠢？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>78</ID>
+      <DefaultText>[EN] "What business does an estramor have with the Fangs?"
+[ZH] “外来者和尖牙会有什么关系？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>79</ID>
+      <DefaultText>[EN] They step aside and turn to you, and as they do, you see something on the ground behind them.
+
+Lying amidst the ferns is a white stag. Dark blood mars its brilliant coat, and its sides tremble with quick, shallow breaths.
+
+You feel a presence in the beast, something ancient and familiar. Before you can speak...
+[ZH] 他们侧身转向你，就在这时，你看到他们身后地面上的景象。
+
+一头白色的牡鹿倒卧在蕨类植物之中。它洁白的毛皮被深色的血液玷污，身体因急促而浅薄的呼吸而颤抖着。
+
+你感觉到这野兽体内有一股古老而熟悉的气息。还没等你开口……</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>80</ID>
+      <DefaultText>[EN] "Aurochs' shadow." Sagani draws up beside you, her wide eyes fixed on the dying stag.
+[ZH] “原牛之影啊。”萨佳妮走到你身旁，她睁大的双眼紧盯着垂死的牡鹿。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>81</ID>
+      <DefaultText>[EN] Bank Node 81
+[ZH] </DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>82</ID>
+      <DefaultText>[EN] Edér realizes what he's seeing and he covers his mouth.
+
+"Sorry, Sagani."
+[ZH] 艾德尔意识到他看到了什么，他捂住嘴巴。
+
+“很抱歉，萨佳妮。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>83</ID>
+      <DefaultText>[EN] Pallegina gasps. "Ac! It must be..."
+[ZH] 帕蕾吉娜倒吸一口气。“啊！这一定是……”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>84</ID>
+      <DefaultText>[EN] "Her mind, full of pain... to have journeyed so long and found this..."
+[ZH] “她的思绪，充满了痛苦………跋涉如此之久却只找到这个……”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>85</ID>
+      <DefaultText>[EN] "The figurine... All that time, and it's led us here just a moment too late."
+[ZH] “小雕像……它一直在指引我们到这，只是晚了一点。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>86</ID>
+      <DefaultText>[EN] Durance opens his mouth as if to rant on wasted time or perhaps the animal's weakness. But something about the look on Sagani's face steals the air from his lungs, and he falls silent.
+[ZH] 杜兰斯张开嘴，好像是想大骂浪费的时间或者这只动物的脆弱。但萨佳妮脸上的表情让他话语梗在喉中，最终归于沉默。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>87</ID>
+      <DefaultText>[EN] Hiravias sniffs at the air, and a look of bewilderment spreads over his face. "That white stag! A man's soul stirs within the poor creature..."
+[ZH] 席拉维亚斯嗅了嗅空气，脸上露出困惑的神情。“那头白色的牡鹿！人的灵魂在这可怜的生物体内骚动着……”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>88</ID>
+      <DefaultText>[EN] Aloth's face pales. "Berath's Wheel. Is that-?"
+[ZH] 亚洛斯的脸色变得煞白。“贝拉斯之轮啊。那是——？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>89</ID>
+      <DefaultText>[EN] One of the hunters takes a step forward, and Sagani raises her bow, an arrow nocked. 
+[ZH] 一个猎人向前走了一步，萨佳妮举起她的弓，一根箭已经上弦。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>90</ID>
+      <DefaultText>[EN] As the hunters back away, she lowers her bow. "I never thought..." She watches the great beast's labored breathing for several seconds. 
+
+"I'd prepared myself to meet a stranger. To share the honor and history of my village with someone who had no knowledge of us. Even someone who'd scorn our way of life."
+[ZH] 猎人后退了，她又放下了弓。“我从来没想过……”她用几秒钟看着这头巨大野兽艰难地呼吸。
+
+“我本来准备好了可能会见到一个陌生人。向一个对我们一无所知，甚至鄙视我们生活方式的人分享我们村庄的荣誉和历史。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>91</ID>
+      <DefaultText>[EN] "If you're going to do this, you've got to hurry."
+[ZH] “如果你要做，就得赶快了。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>92</ID>
+      <DefaultText>[EN] "Finish this before it's too late!"
+[ZH] “抓紧时间，别等到为时已晚！”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>93</ID>
+      <DefaultText>[EN] [Say nothing.]
+[ZH] [什么也不说]</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>94</ID>
+      <DefaultText>[EN] "So you're just going to watch him die?"
+[ZH] “所以你要看着他死吗？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>95</ID>
+      <DefaultText>[EN] "I was going to tell him about the years of abundance in Massuk. How his granddaughters have hunted caribou and his grandsons made our walls strong.
+
+"But he'll be gone in minutes."
+[ZH] “我要告诉他关于马苏克丰富的历史。他的孙女们如何捕杀驯鹿，他的孙子们又如何加固我们的墙壁。
+
+“但在几分钟内他会就消逝。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>96</ID>
+      <DefaultText>[EN] "It doesn't matter what you say. He's dying, and you're doing this for your village."
+[ZH] “不管你说什么，他要死了，你这样做是为了你的村庄。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>97</ID>
+      <DefaultText>[EN] "Remind him of his impact on Massuk."
+[ZH] “提醒他对马苏克的影响。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>98</ID>
+      <DefaultText>[EN] "Tell him about his family."
+[ZH] “告诉他关于他的家庭。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>99</ID>
+      <DefaultText>[EN] "Trust your instincts."
+[ZH] “相信你的直觉。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>100</ID>
+      <DefaultText>[EN] Her face grows still. She kneels by the fallen stag. Placing her hand on its head, she begins speaking.
+[ZH] 她的脸变得平静。她跪在垂死的牡鹿面前，把她的手放在它的头上，她开始说话。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>101</ID>
+      <DefaultText>[EN] The stag takes a final shuddering breath and falls still.
+[ZH] 牡鹿战栗着呼出了最后一口气，慢慢停止了动作。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>102</ID>
+      <DefaultText>[EN] As Sagani rises, one of the hunters turns to her. "If you've finished your chanting, we need to get to work before the meat spoils."
+[ZH] 随着萨佳妮站起来，其中一个猎人转向她。“如果你念完你的经了，我们就要在肉腐烂前开始干活了。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>103</ID>
+      <DefaultText>[EN] She looks up, and for a moment, horror and anger flash through her eyes. 
+
+But as she looks at the dead deer, she shrugs and turns, leaving the lusterless adra figurine in the dirt. 
+[ZH] 她抬起头，有那么一会，恐惧和愤怒闪过她的眼睛。
+
+但是她看了看死去的鹿，然后耸耸肩转身离开，将失去光泽的魂珀小雕像留在了地上。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>104</ID>
+      <DefaultText>[EN] [Leave.]
+[ZH] [离开]</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>105</ID>
+      <DefaultText>[EN] She kneels by the fallen stag. Placing her hand on its head, she begins speaking.
+[ZH] 她跪在垂死的牡鹿面前，把她的手放在它的头上，她开始说话。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>106</ID>
+      <DefaultText>[EN] She looks up, horror and anger bright in her eyes. "Have you no respect? A great soul inhabited this body."
+
+She takes the lusterless adra figurine.
+[ZH] 她抬起头，惊恐和愤怒在她的眼睛里闪烁。“你不懂得尊重吗？一个伟大的灵魂居住在这身体之中。”
+
+她拿起了失去光泽的魂珀小雕像。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>107</ID>
+      <DefaultText>[EN] "And it's gone now. What's left is our kill."
+[ZH] “现在它死了。剩下的轮到我们来杀生了。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>108</ID>
+      <DefaultText>[EN] She draws her hunting knife. "Coming from people who revere stones and long-dead adra."
+[ZH] 她掏出了猎刀。“来自敬畏石头和灭绝很久的魂珀的人们。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>109</ID>
+      <DefaultText>[EN] "Sagani, this isn't worth bloodshed."
+[ZH] “萨佳妮，这不值得流血。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>110</ID>
+      <DefaultText>[EN] "Let's all stay calm. There's no need to argue."
+[ZH] “让我们都保持冷静。没有必要争论。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>111</ID>
+      <DefaultText>[EN] [Intimidate] "You'll leave us alone if you know what's good for you."
+[ZH] [威胁]“如果你识时务的话就别管我们。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>112</ID>
+      <DefaultText>[EN] "She slanders the Builders!"
+[ZH] “她在诽谤筑者！”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>113</ID>
+      <DefaultText>[EN] "Are you so quick to forget all I've done for the Fangs?"
+[ZH] “你这么快就忘记我对尖牙所做的了？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>114</ID>
+      <DefaultText>[EN] "Fool! All of Twin Elms knows this one."
+[ZH] “傻瓜！双榆城都知道这个。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>115</ID>
+      <DefaultText>[EN] The Glanfathans raise their weapons. "You estramorwn are full of useless talk."
+[ZH] 格兰芬瑟人举起他们的武器。“你们这些外来者真能说废话。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>116</ID>
+      <DefaultText>[EN] The hunter gives you a grudging nod. "Very well. We leave you in peace, then."
+[ZH] 猎人向你勉强点点头。“那好吧。我们会放过你们。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>117</ID>
+      <DefaultText>[EN] "You've performed your ritual, Sagani. Let them have theirs."
+[ZH] “你已经执行了你的仪式，萨佳妮。也让他们来吧。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>118</ID>
+      <DefaultText>[EN] She looks at each of the hunters in turn. Finally, she sheathes her knife. "I see your point, [Player Name]."
+[ZH] 她看着每一个猎人。最后，她收刀入鞘。“我明白你的意思了，[Player Name]。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>119</ID>
+      <DefaultText>[EN] "Did your elders teach you even a mouse dropping's worth of decency?" Hiravias yells at the hunter. "There will be other kills to dress and eat, but there will only be this one chance for Sagani to say her due respects."
+[ZH] “你们的长老教过你哪怕一丁点儿像样的礼数吗？”席拉维亚斯对着猎人吼道。“猎物以后还能再抓来吃，但萨佳妮表达敬意，就只有这一次机会。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>120</ID>
+      <DefaultText>[EN] "It's not just worshiping stones you fool," Hiravias roars, his eyebrows cocked with offense, "it's about respect for what was built by those who came before you."
+
+Hiravias points a finger at Sagani, stabbing at the air for emphasis. "Persoq means to you what those 'long-dead adra' mean to us!"
+[ZH] “这不光是拜块石头你懂不懂，”席拉维亚斯咆哮着，眉毛气得扬起，“这关乎着对前人所建之物的尊重。”
+
+席拉维亚斯伸出一根手指指向萨佳妮，在空中戳了几下以示强调。“佩索克对你而言，就像那些‘早已逝去的魂珀’对我们一样重要！”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>121</ID>
+      <DefaultText>[EN] "And insult my people, my family? No."
+[ZH] “侮辱我的人民和家人？没门。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>122</ID>
+      <DefaultText>[EN] "This is about my people. Our way of life. If that's not worth blood, I don't know what is."
+[ZH] “这关于我的人民。我们的生活方式。如果这还不值得流血奋战，我不知道还有什么值得。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>123</ID>
+      <DefaultText>[EN] She kneels by the fallen stag. Placing her hand on its head, she begins speaking.
+[ZH] 她跪在垂死的牡鹿面前，把她的手放在它的头上，她开始说话。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>124</ID>
+      <DefaultText>[EN] She tells Persoq of the families his own children have raised, of his sons and daughters who have become respected elders in their own right. She describes the hunts his granddaughters have led, the homes his grandsons have built, and the dozen great-grandchildren between the lot of them.
+[ZH] 她告诉佩索克他孙辈的家庭，他的儿子和女儿自身都已经成为受人尊敬的长老。她描述了他孙女们领导的捕猎，孙子们建造的房屋，还有很多曾孙辈的事。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>125</ID>
+      <DefaultText>[EN] She tells Persoq of prosperous decades, of the grain trade that has sustained them through long winters. She recites the stories told about him and speaks of the new elders who have followed in his footsteps. 
+[ZH] 她告诉佩索克这繁荣的几十年，他们通过粮食贸易度过漫长的冬季。她背诵讲述他和追随他脚步的新长老的故事。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>126</ID>
+      <DefaultText>[EN] Her voice is steady and measured, and her words are guttural and unfamiliar. At first, you think she's reciting a poem in her native language. After a moment, you realize that she's listing the names of every person in her village.
+
+At last, you hear her speak her own name.
+[ZH] 她的声音稳定而慎重，发出的喉音十分陌生。一开始你觉得她用母语背诵一首诗。过了一会儿，你意识到她在念出她村庄每个人的名字。
+
+最后，你听到她说她自己的名字。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>127</ID>
+      <DefaultText>[EN] She takes a deep breath. "He should hear about his family."
+
+She kneels by the fallen stag. Placing her hand on its head, she begins speaking.
+[ZH] 她做了一个深呼吸。“他应该听到关于他的家庭。”
+
+她跪在垂死的牡鹿面前，把手放在它的头上。她开始说话。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>128</ID>
+      <DefaultText>[EN] She takes a deep breath. "He must know that Massuk remembers him."
+
+She kneels by the fallen stag. Placing her hand on its head, she begins speaking.
+[ZH] 她做了一个深呼吸。“他必须知道马苏克人还记得他。”
+
+她跪在垂死的牡鹿面前，把手放在它的头上。她开始说话。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>129</ID>
+      <DefaultText>[EN] She takes a deep breath. "There's no point to any of this, is there?"
+
+She kneels by the fallen stag. Placing her hand on its head, she begins speaking.
+[ZH] 她做了一个深呼吸。“这没有什么意义，对吧？”
+
+她跪在垂死的牡鹿面前，把手放在它的头上。她开始说话。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>130</ID>
+      <DefaultText>[EN] Sagani nods slowly. "Then I'll follow." She shoulders her bow. "I don't understand the arcane stuff the way you do, but I don't suppose you're getting a sense for who Persoq is now..."
+[ZH] 萨佳妮慢慢点了点头。“那么我会跟着你。”她背上她的弓。“我不懂你做事的方式，但你该不会感觉出了佩索克现在是谁了吧……”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>131</ID>
+      <DefaultText>[EN] Sagani chuckles. "Nothing against these stuffy forests, but they don't compare to southern lights over the tundra, do they?"
+[ZH] 萨佳妮笑着说。“这些闷热的森林是不错，但还是比不上苔原的南极光，对吧？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>132</ID>
+      <DefaultText>[EN] "You did say you were hoping for a hot meal at the end of this..."
+[ZH] “你是说你希望之后能吃一顿热饭的……”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>133</ID>
+      <DefaultText>[EN] She kicks a pebble over the cliff and watches it plummet. "I talked to everyone in Massuk before I left. I heard that he was a strong leader, a dependable builder, a caring grandfather, a wise elder, a generous neighbor, a cunning negotiator..." She shrugs.
+[ZH] 她将一块卵石踢下悬崖，看着它直线下降。“我在离开之前跟每个马苏克人都说过话了。我听说他是一个强有力的领导者，可靠的建设者，充满爱心的祖父，睿智的长老，慷慨的邻居，狡猾的谈判代表……”她耸耸肩。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>134</ID>
+      <DefaultText>[EN] "Might as well be one of those impossibly perfect heroes from the Aedyre epics."
+[ZH] “就像是个聚鹿史诗中无所不能的英雄。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>135</ID>
+      <DefaultText>[EN] "Enough chatter from me. Or Persoq'll find himself a new body before we even get to this one."
+[ZH] “可没时间闲聊了。不然我们找到佩索克之前他可能又转生到别处了。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>136</ID>
+      <DefaultText>[EN] "Wait, I need to discuss something else first."
+[ZH] “等等，我想问些别的事情。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>137</ID>
+      <DefaultText>[EN] Trigger Conv Node 137
+[ZH] </DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>138</ID>
+      <DefaultText>[EN] "I always get a strange feeling near the end of a hunt. Like an itch on the end of my nose." She hesitates. "I feel like we're close."
+[ZH] “临近打猎结束时我似乎总会有种鼻尖轻痒的奇怪感觉。”她犹豫了一下。“我觉得我们很接近了。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>139</ID>
+      <DefaultText>[EN] "Do you ever get a strange feeling near the end of a hunt? I get an itch on the end of my nose." She hesitates. "I feel like we're close."
+[ZH] “你在临近狩猎结束时会不会有些奇怪的感觉？我似乎总会感觉鼻尖轻痒。”她犹豫着。“感觉我们就快到了。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>140</ID>
+      <DefaultText>[EN] "Then let's press on."
+[ZH] “那我们就快往前走吧。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>141</ID>
+      <DefaultText>[EN] "I'm sure you'll know what to do."
+[ZH] “我相信你知道该做什么。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>143</ID>
+      <DefaultText>[EN] "Of course. I've just got to figure out what I'll tell him."
+[ZH] “当然。我只是得弄清楚要告诉他的话。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>144</ID>
+      <DefaultText>[EN] "I guess that depends on who he is now. I'd like to think that traveling for five years entitles me to give him a solid earful about all of it.
+
+"But what really matters to someone in Persoq's position? The village he left behind? The family he likely won't remember?"
+[ZH] “我猜这取决于他是谁了。我想五年的旅行让我对他有不少怨言了。
+
+“但对佩索克来说什么才是真正重要的？他留下的村庄？他可能已经不记得的家庭？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>145</ID>
+      <DefaultText>[EN] She smirks. "You sound like my mother on my wedding night."
+[ZH] 她笑了起来。“你听起来我新婚之夜的母亲。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>149</ID>
+      <DefaultText>[EN] "Let's talk about something else."
+[ZH] “让我们说说其它事吧。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>150</ID>
+      <DefaultText>[EN] "Well. I feel better already."
+[ZH] “嗯。我感觉好多了。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>151</ID>
+      <DefaultText>[EN] "Moving on with our present lives."
+[ZH] “我们现在的生活扔在继续。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>152</ID>
+      <DefaultText>[EN] "Now that we've gotten that cheerful thought out of the way, I'm ready for some new scenery. Or a drink."
+[ZH] “现在我们把那些怪念头抛开了，我准备好看看新的风景。或喝上一杯。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>153</ID>
+      <DefaultText>[EN] "I don't know."
+[ZH] “不知道。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>154</ID>
+      <DefaultText>[EN] "There is no point. Circumstances have forced us into these roles."
+[ZH] “这没有意义。环境迫使我们扮演这些角色。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>157</ID>
+      <DefaultText>[EN] "Anyway, here's to finding our men soon."
+[ZH] “不管怎样，很快就能找到我们要找的人。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>158</ID>
+      <DefaultText>[EN] Kana winces, and turns toward Sagani. "I'm sorry. This is not the end I wished for your long journey." 
+[ZH] 卡纳畏畏缩缩地转向萨佳妮。“我很抱歉。这不是我希望你旅行结束的方式。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>159</ID>
+      <DefaultText>[EN] Bank Node 159
+[ZH] </DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>160</ID>
+      <DefaultText>[EN] Pallegina twists her head in your direction, a sneer twisting her face. "Bazzo nisco."
+[ZH] 帕蕾吉娜把头转向你，脸上有冷笑在扭曲。“混蛋家伙。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>161</ID>
+      <DefaultText>[EN] Edér frowns at you. "Even I know better than that."
+[ZH] 艾德尔皱眉。“就连我都不信这鬼话。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>162</ID>
+      <DefaultText>[EN] Hiravias starts to chuckle but covers his mouth and his good eye in his hand. His laugh suppressed, he looks up at you and shakes his head.
+
+"And I thought I was the inappropriate one..."
+[ZH] 席拉维亚斯开始笑，用手摀住了嘴和双眼。他的笑声戛然而止，他抬头看了看你，然后摇了摇头。
+
+“我以为我并不合适……”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>163</ID>
+      <DefaultText>[EN] A frown curdles Aloth's thin lips. "Now that was uncalled for."
+[ZH] 亚洛斯薄薄的嘴唇凝固了。“现在这没必要了。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>165</ID>
+      <DefaultText>[EN] "Why torment her mind further, Watcher? She stands before a terrible truth... is it not torment enough?"
+[ZH] “为什么还要折磨她的心，灵视者？她正面对着一个可怕的真相……这折磨还不够吗？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>166</ID>
+      <DefaultText>[EN] Her eyes flash at you, bright against the dark smear of paint.
+[ZH] 她的眼睛望向你，照亮了脸上黑暗的油彩。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>167</ID>
+      <DefaultText>[EN] [Watch in silence.]
+[ZH] [沉默地看着]</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>168</ID>
+      <DefaultText>[EN] "They're not worth our time, Sagani."
+[ZH] “他们不值得我们浪费时间，萨佳妮。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>169</ID>
+      <DefaultText>[EN] "You owe Sagani an apology."
+[ZH] “你欠萨佳妮一句道歉。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>170</ID>
+      <DefaultText>[EN] "Another comment like that, and we'll fell you next to him."
+[ZH] “你再这么说，我们就把你埋在他身边。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>171</ID>
+      <DefaultText>[EN] "I want nothing from the tongues of these carrion-eaters."
+[ZH] “我不需要这些食腐者说三道四。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>172</ID>
+      <DefaultText>[EN] "How can you show so little regard?"
+[ZH] “你怎么一点都不懂得尊重？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>173</ID>
+      <DefaultText>[EN] "I won't take long."
+[ZH] “我不会花很长时间。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>174</ID>
+      <DefaultText>[EN] "Anyway, what about this Thaos character you're searching for? Seems like he was someone important to you. What do you remember about him?"
+[ZH] “总之你要找的这个撒奥斯是个什么人？似乎他对你很重要。你对他还有什么印象吗？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>175</ID>
+      <DefaultText>[EN] "Very little."
+[ZH] “非常少。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>176</ID>
+      <DefaultText>[EN] "I think he was an authority figure of some kind."
+[ZH] “他似乎是一个很有权势的人物。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>177</ID>
+      <DefaultText>[EN] "He was someone I trusted."
+[ZH] “我曾经十分信赖他。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>178</ID>
+      <DefaultText>[EN] "Not a lot to go on, eh? Hopefully you can pick up a few more clues about him while we're running around."
+[ZH] “没多少，是吧？但愿我们乱转的时候你能想起更多线索。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>179</ID>
+      <DefaultText>[EN] "He had an impressive beard."
+[ZH] “他有一副令人印象深刻的胡子。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>180</ID>
+      <DefaultText>[EN] "You sound surprised."
+[ZH] “你似乎很惊讶。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>181</ID>
+      <DefaultText>[EN] "Are you disappointed?"
+[ZH] “你很失望吗？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>182</ID>
+      <DefaultText>[EN] "I am." Her hand lingers over a bone-tipped arrow. "After all this time... A part of me had already accepted that I'd never find him. That I'd be stuck wandering like this forever."
+[ZH] “没错。”她的手停留在一支骨头箭矢上。“过了这么久……我内心的一部分早就接受了可能永远找不到他的事实。接受了自己会这样不停地流浪下去。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>183</ID>
+      <DefaultText>[EN] She looks at you out of the corners of her eyes. "I'll admit, I didn't believe you at first. Still didn't until now."
+[ZH] 她斜着眼看着你。“我得承认，起初我并不相信你。直到现在才相信了。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>184</ID>
+      <DefaultText>[EN] "What changed?"
+[ZH] “是什么使你改变主意的？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>185</ID>
+      <DefaultText>[EN] "I haven't spent this much time around anyone since the long hunts in Naasitaq. But I've gotten to know you. Seen how you deal with kith. Whatever else you turn out to be when we find Thaos, you're honest. I know you wouldn't lead me astray in this."
+[ZH] “自从在纳斯塔寇的长猎以来，我还没和谁这么长时间相处过。但我已经了解你了，看到你怎么对待基斯。无论我们找到撒奥斯后你会怎样，你是坦诚的。我知道你不会在这件事上误导我。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>186</ID>
+      <DefaultText>[EN] "I haven't spent this much time around anyone since the long hunts in Naasitaq. But I've gotten to know you. Seen how you deal with kith. Whatever else you turn out to be when we find Thaos, you're kind. I know you wouldn't lead me astray in this."
+[ZH] “自从在纳斯塔寇的长猎以来，我还没和谁这么长时间相处过。但我已经了解你了，看到你怎么对待基斯。无论我们发现撒奥斯后你会怎样，你是善良的。我知道你不会在这件事上误导我。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>187</ID>
+      <DefaultText>[EN] "I haven't spent this much time around anyone since the long hunts in Naasitaq. But I've gotten to know you. Seen how you deal with trouble. Whatever else you turn out to be when we find Thaos, you're zealous. Driven. You haven't given up searching for Thaos or Persoq."
+[ZH] “自从在纳斯塔寇的长猎以来，我还没和谁这么长时间相处过。但我已经了解你了，看到你怎么对待麻烦。无论我们发现撒奥斯后你会怎样，你是热诚的。动力十足。你一直没有放弃寻找撒奥斯或佩索克。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>188</ID>
+      <DefaultText>[EN] "I haven't spent this much time around anyone since the long hunts in Naasitaq. But I've gotten to know you. Seen how you deal with trouble. Whatever else you turn out to be when we find Thaos, you're sensible. Logical. If anyone can find Persoq, it's you."
+[ZH] “自从在纳斯塔寇的长猎以来，我还没和谁这么长时间相处过。但我已经了解你了，看到你怎么对待麻烦。无论我们发现撒奥斯后你会怎样，你是理智的。富有逻辑。如果有谁能找到佩索克的话，那只能是你。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>189</ID>
+      <DefaultText>[EN] "Not at all." Her hand lingers over a bone-tipped arrow. "After all this time... A part of me had already accepted that I'd never find him. That I'd be stuck wandering like this forever."
+[ZH] “并不是。”她的手停留在一支骨头箭矢上。“过了这么久……我内心的一部分早就接受了可能永远找不到他的事实。接受了自己会这样不停地流浪下去。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>190</ID>
+      <DefaultText>[EN] "What I mean is, thanks. No one's done this much for me in a very long time. Feels almost like I'm part of a village again."
+[ZH] “我的意思是，谢谢你了。很久没有人为我这么努力。感觉我似乎又成为了某个村子的一员了。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>191</ID>
+      <DefaultText>[EN] "I haven't spent this much time around anyone since the long hunts in Naasitaq. But I've gotten to know you. Seen how you've hunted for Thaos. Wherever Persoq is, I know you won't give up until we've found him."
+[ZH] “自从在纳斯塔寇的长猎以来，我还没和谁这么长时间相处过。但我已经了解你了。看到你如何寻找撒奥斯。无论佩索克在哪，我知道你不会放弃寻找他的。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>192</ID>
+      <DefaultText>[EN] "If I'd accomplished as much as Persoq, I'd want to hear about it."
+[ZH] “如果我和佩索克一样伟大，我也会想听的。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>193</ID>
+      <DefaultText>[EN] "I wish my fractured memories told me more about the people closest to me."
+[ZH] “我希望我支离破碎的记忆告诉我更多关于我身边的人。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>194</ID>
+      <DefaultText>[EN] "He's a new person now. I'm not sure any of it really matters."
+[ZH] “他获得了新生。我不确定这些是否真的还重要。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>195</ID>
+      <DefaultText>[EN] "We're doing this for others. For Massuk and for the Dyrwood."
+[ZH] “我们为别人这样做。马苏克人和鹿林人。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>196</ID>
+      <DefaultText>[EN] ...Something thumps to the ground. You look down and see the adra bear, its bright glow flickering. 
+[ZH] ……什么东西重重摔在地上。你往下看，看到了魂珀熊，它明亮的辉光在闪烁。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>197</ID>
+      <DefaultText>[EN] "Any closer and you'll bleed out next to him." Her voice is low and tremulous.
+[ZH] “再靠近一步，你就会跟他一样血流尽而死。”她的声音低沉而颤抖。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>198</ID>
+      <DefaultText>[EN] "I've finished what I came to do. Let's go."
+[ZH] “我已经完成了前来的目的。我们走吧。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+  </Entries>
+</StringTableFile>

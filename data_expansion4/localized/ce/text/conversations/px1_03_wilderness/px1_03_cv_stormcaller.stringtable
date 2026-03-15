@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<StringTableFile xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <Name>conversations\px1_03_wilderness\px1_03_cv_stormcaller</Name>
+  <EntryCount>3</EntryCount>
+  <Entries>
+    <Entry>
+      <ID>1</ID>
+      <DefaultText>[EN] As you grab the bow, it vibrates with a strange and familiar energy. Searching your pack, you find the silver arrow that you found lodged in an injured winter wolf.
+[ZH] 当你抓起那把弓时，它随即震动起来，散发出一种既陌生又熟悉的能量。你在背包里翻找，找到了那根你曾从一只受伤冬狼身上拔出的银箭。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>2</ID>
+      <DefaultText>[EN] As you hold the bow and arrow together, the arrow suddenly snaps into place. You hear a crackling hum, and a pale ribbon of light begins to form between the ends of the bow.
+
+When you pull the arrow back, you feel a very solid resistance. 
+[ZH] 当你将弓与箭一同握在手中时，那支箭忽然“啪”地一声嵌入弓身。你听见一阵哔哔作响的低鸣，一道淡淡的光带在弓的两端之间缓缓成形。
+
+当你拉开弓弦时，感觉到一股十分坚实的张力。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>3</ID>
+      <DefaultText>[EN] As you hold the arrow in your hand, it vibrates with a strange and familiar energy.  Searching your pack, you find the bow that you came upon at the top of the tower near Durgan's Battery.
+[ZH] 你拿着箭的时候，它随即震动起来，散发出一种既陌生又熟悉的能量。你在背包里翻找，找到了你在锻钢要塞附近的塔楼中发现的弓。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+  </Entries>
+</StringTableFile>

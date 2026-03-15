@@ -1,0 +1,204 @@
+<?xml version="1.0" encoding="utf-8"?>
+<StringTableFile xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <Name>quests\prot2_harond</Name>
+  <EntryCount>27</EntryCount>
+  <Entries>
+    <Entry>
+      <ID>0</ID>
+      <DefaultText>[EN] Blood Legacy
+[ZH] 血之遗祸</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>2</ID>
+      <DefaultText>[EN] Search Dyrford for information about Aelys' disappearance.
+[ZH] 搜索鹿滩，找到关于伊莱丝失踪的消息。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>12</ID>
+      <DefaultText>[EN] Return to Lord Harond at the Dracogen Inn.
+[ZH] 返回龙酿酒馆，去见哈伦德领主。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>17</ID>
+      <DefaultText>[EN] Speak with Lord Harond at the Dracogen Inn.
+[ZH] 与龙酿酒馆的哈伦德领主对话。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>10000</ID>
+      <DefaultText>[EN] Lady Aelys Harond has disappeared in the quiet town of Dyrford. Lord Harond is sick with worry for her and fears that the townsfolk are intentionally keeping something from him. 
+[ZH] 伊莱丝·哈伦德小姐的安静的镇子中，已失踪好几天了。哈伦德领主很担心她，而且疑心村民们故意对他隐瞒实情。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>10002</ID>
+      <DefaultText>[EN] Lord Harond has not seen Lady Aelys in days now, and it seems the villagers of Dyrford have not been much help. Still, I may be able to learn something useful by asking around.
+[ZH] 哈伦德领主好几天没有见过伊莱丝小姐了，似乎鹿滩的村民都没有帮多大忙。不过，我可以四处询问得到一些有用的消息。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>10012</ID>
+      <DefaultText>[EN] Wymund, an animancer and devotee of Skaen, told me some surprising details about Aelys... and her pregnancy by her uncle, Lord Harond.
+
+Now that I've dealt with Wymund, it's time to deal with Harond.
+[ZH] 怀蒙德，一名铸魂师和司坎的虔信者，告诉了我关于伊莱丝的一些令人吃惊的隐情……她怀上了她的叔叔哈伦德领主的孩子。
+
+现在，我已经处理掉了怀蒙德，是时候来对付哈伦德了。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>10017</ID>
+      <DefaultText>[EN] A guard on the bridge to Dyrford told me that Lord Harond's daughter is missing. He and the rest of House Harond's retainers have been combing the village for her, but to no avail.
+
+Lord Harond is waiting at the inn. He would know more about the disappearance.
+[ZH] 在鹿滩的桥上的一名守卫告诉我，哈伦德领主的女儿不见了。哈伦德和他的其余手下正倾尽全力在村中寻找他，但无济于事。
+
+哈伦德领主在旅店等着。他会知道更多关于失踪的消息。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>20000</ID>
+      <DefaultText>[EN] Dengler explained that Aelys had become acquainted with Trygil, the local currier. His shop is the one in the broken tower.
+[ZH] 邓格勒解释说，伊莱丝和当地的制革匠，提吉尔，走得很近。他的店就在一个破旧的塔楼里面。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>20001</ID>
+      <DefaultText>[EN] Trygil claims that an ogre took Aelys somewhere near the Bael River, east of Dyrford.
+[ZH] 提吉尔说，一个巨魔把伊莱丝带到了在鹿滩的东部的木橘河附近某处。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>20002</ID>
+      <DefaultText>[EN] I found the ogre, but there was no trace of Aelys in the cave.
+[ZH] 我找到了巨魔，但在山洞里没有伊莱丝的踪迹。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>20003</ID>
+      <DefaultText>[EN] Korgrak the ogre denied that he'd eaten Aelys. I don't suppose he has anything to hide, but perhaps Trygil does.
+[ZH] 巨魔寇格拉克否认他吃掉了伊莱丝。我不认为他有什么好隐瞒的，但也许提吉尔有。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>20004</ID>
+      <DefaultText>[EN] While exploring a cave just east of the Bael River, I found a corpse carrying a note and a skull-handled key. The note mentioned a secret temple of some sort with an entrance near the river and another in a tower behind a shop. The note was stained with splotches of some kind of pigment and signed "T."
+[ZH] 在探索木橘河东边的一个山洞时，我发现了一具尸体，上面有一张纸条和一个头骨钥匙。纸条上提到了某种秘密神殿，其中一个入口在附近的小河处，另一个在商店后面的塔楼里。该纸条沾上了某种颜料斑点，并写着“T”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>20005</ID>
+      <DefaultText>[EN] Trygil attacked me when he realized I'd learned too much. Of course, I still don't know exactly what he was hiding...
+[ZH] 当提吉尔意识到我知道的太多以后，他开始攻击我。当然，我还是不知道他到底在隐藏什么……</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>20006</ID>
+      <DefaultText>[EN] I found a ruin of some kind underneath Dyrford. It's not clear what it used to be, but symbols of Skaen have been painted on the walls and carved into the tunnels.
+[ZH] 我发现鹿滩下面有某种废墟。目前还不清楚它是什么的遗址，但司坎的标记被涂在墙壁上和刻在地道里。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>20007</ID>
+      <DefaultText>[EN] It seems that an animancer devoted to Skaen has kidnapped Aelys for some kind of ritual. He must be somewhere in these ruins.
+[ZH] 看来，忠于司坎的一个铸魂师因为某种仪式而绑架了伊莱丝。他一定在这座废墟的某个地方。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>20008</ID>
+      <DefaultText>[EN] Trygil claims that an ogre took Aelys somewhere near the Bael River, east of Dyrford. While I had a hard time believing she snuck away with him, there may still be some clues in the wilderness.
+[ZH] 提吉尔说，一个巨魔把伊莱丝带到了在鹿滩的东部的木橘河附近某处。虽然我很难相信她居然与他私会，但在那野外可能仍然有一些线索。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>20009</ID>
+      <DefaultText>[EN] Hendyna mentioned that Aelys was pregnant.
+[ZH] 亨黛娜提到伊莱丝怀孕了。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>20010</ID>
+      <DefaultText>[EN] Wymund urged me to act natural. As long as I say nothing about Aelys' condition when I return to Harond, the Skaenites' plan will succeed.
+[ZH] 怀蒙德叮嘱我要表现得自然。当我回去找哈伦德时，只要我说我对伊莱丝的情况一无所知，司坎教派的计划就会成功。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>20011</ID>
+      <DefaultText>[EN] Hendyna told me she saw Aelys talking with Trygil. His shop is in the broken tower near her cart.
+[ZH] 亨黛娜告诉我，她看到伊莱丝与提吉尔谈话。他的商店就在她的马车附近的破塔楼里。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>30000</ID>
+      <DefaultText>[EN] Lord Harond was horrified at Aelys' death and even more horrified that I knew his secret.
+[ZH] 哈伦德领主对伊莱丝的死很惊恐，而对我知道他的秘密则更加惊恐。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>30001</ID>
+      <DefaultText>[EN] DEFUNCT
+[ZH] DEFUNCT</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>30002</ID>
+      <DefaultText>[EN] I sent Aelys back to Lord Harond, knowing that she'll murder him once her tainted mind completes its metamorphosis.
+[ZH] 我送伊莱丝回到了哈伦德领主那里。一旦她被污化的心灵完成变形，她就会杀了他。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>30003</ID>
+      <DefaultText>[EN] Wiping Aelys' mind of the Skaenite influence also wiped her memories of Lord Harond and what he'd done to her. I sent her to start a new life far from her uncle.
+[ZH] 消除司坎教派对伊莱丝思想的控制也会消除她对哈伦德领主的记忆，以及自己的不幸经历。我把她送到离她的叔叔很远的地方开始新的生活。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>30004</ID>
+      <DefaultText>[EN] Aelys returned to Lord Harond, but I explained that the Skaenites had tainted her mind. Harond will have her committed to the Brackenbury Sanitarium, where I can only hope she'll be better off.
+[ZH] 伊莱丝回到了哈伦德领主身边，但我解释说，司坎教派已经侵蚀了她的思想。哈伦德会把她交给蕨堡区疗养院，我希望她在那里会过得更好。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>30005</ID>
+      <DefaultText>[EN] Someone critically important to this quest has died.
+[ZH] 此任务中的某个重要人物已死亡。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>30006</ID>
+      <DefaultText>[EN] I killed Lord Harond and left his body on the upper floor of that stinking inn. It was no less than he deserved.
+[ZH] 我杀了哈伦德领主，把他的尸体留在了那个恶臭的旅店的楼上。这是他罪有应得。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+  </Entries>
+</StringTableFile>

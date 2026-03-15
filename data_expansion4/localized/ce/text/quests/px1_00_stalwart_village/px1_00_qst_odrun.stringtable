@@ -1,0 +1,348 @@
+<?xml version="1.0" encoding="utf-8"?>
+<StringTableFile xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <Name>quests\px1_00_stalwart_village\px1_00_qst_odrun</Name>
+  <EntryCount>47</EntryCount>
+  <Entries>
+    <Entry>
+      <ID>0</ID>
+      <DefaultText>[EN] Regrets Worth Trading
+[ZH] 值得交换的悔恨</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>1</ID>
+      <DefaultText>[EN] Speak with Lafda, the priestess of Ondra in Stalwart.
+[ZH] 和位于坚忍村的昂德拉的女牧师拉芙达交谈。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>2</ID>
+      <DefaultText>[EN] Find the Giftbearer.
+[ZH] 找到巡礼者。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>3</ID>
+      <DefaultText>[EN] Search the waters in the Russetwood.
+[ZH] 搜索褐叶林的水域。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>4</ID>
+      <DefaultText>[EN] Retrieve Okrun's medallion.
+[ZH] 取回欧库仑的挂坠。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>5</ID>
+      <DefaultText>[EN] Return to Stalwart.
+[ZH] 返回坚忍村。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>9</ID>
+      <DefaultText>[EN] Find the Giftbearer.
+[ZH] 找到巡礼者。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>10</ID>
+      <DefaultText>[EN] Find the Giftbearer or search the waters of the Russetwood.
+[ZH] 找到巡礼者或搜索褐叶林的水域。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>11</ID>
+      <DefaultText>[EN] Retrieve Okrun's medallion.
+[ZH] 取回欧库仑的挂坠。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>12</ID>
+      <DefaultText>[EN] Return to Stalwart.
+[ZH] 返回坚忍村。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>13</ID>
+      <DefaultText>[EN] Return the medallion to Okrun.
+[ZH] 将挂坠还给欧库仑。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>14</ID>
+      <DefaultText>[EN] Return the medallion to Okrun.
+[ZH] 将挂坠还给欧库仑。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>15</ID>
+      <DefaultText>[EN] Search the White March for Okrun's medallion.
+[ZH] 在白际山寻找欧库仑的挂坠。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>10000</ID>
+      <DefaultText>[EN] Okrun has lost everything during the attacks against Stalwart. Before leaving the village behind, the dwarf wants to recover a medallion he gave to Lafda, priestess of the temple of Ondra, to be cast away in secret - a decision he now regrets.
+[ZH] 欧库仑的所有东西都在对坚忍村的袭击中丢失了。这名矮人想在离开村庄前，取回他的挂坠。之前，他把挂坠送给昂德拉神殿的女牧师拉芙达，以秘密地扔掉——现在他对这个决定后悔了。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>10001</ID>
+      <DefaultText>[EN] Okrun gave his medallion to the priestess in the Temple of Ondra. She should know where the Giftbearers drop their offerings to the Lady of Lament.
+[ZH] 欧库仑把挂坠给了昂德拉神殿的女牧师。她应该知道巡礼者会把给悲痛女神的供品丢在哪里。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>10002</ID>
+      <DefaultText>[EN] Lafda claimed that only Ixtli, a Giftbearer, knows the location of Okrun's medallion. Unfortunately, he's still on a journey near Durgan's Battery.
+[ZH] 拉芙达说只有巡礼者伊什特利知道欧库仑的挂坠在哪里。不幸的是，他还在锻钢要塞附近旅行。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>10003</ID>
+      <DefaultText>[EN] I found a group of bandits near Durgan's Battery. They had stolen the possessions of a Giftbearer named Ixtli. In his notebook there's a map that describes an important body of water in the Russetwood.
+[ZH] 我在锻钢要塞附近发现了一群强盗。他们偷走了巡礼者伊什特利的物品。在他的笔记本中画着一副地图，上面标记了一片位于褐叶林的重要水域。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>10004</ID>
+      <DefaultText>[EN] Upon arriving at the pond in the Russetwood, I spotted Qexetl, an acolyte of Ondra's temple, hurriedly dropping a large object into its waters. If this is the spot where offerings are cast away, Okrun's heirlooms should lie at the bottom.
+[ZH] 我到达了褐叶林的池塘边，发现昂德拉神殿的助祭凯谢图正把一个很大的东西扔到水里。如果这就是遗弃供品的地点，那欧库仑的传家宝应该就在池底。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>10005</ID>
+      <DefaultText>[EN] I recovered several empty chests that bear Ondra's symbol. The medallion I seek wasn't inside any of them - they were filled only with rocks. It looks like Lafda, the priestess of Ondra, has much to answer for.
+[ZH] 我找到了几个刻有昂德拉标志的空箱子。我要找的挂坠不在里面——这些箱子里只有石头。似乎这事和昂德拉的女牧师拉芙达之间有某种关联。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>10009</ID>
+      <DefaultText>[EN] I listened to a private conversation between Lafda and her acolytes. It looks like a Giftbearer, Ixtli, left on a journey that took him near Durgan's Battery. Perhaps this Giftbearer knows where Okrun's heirlooms were cast away.
+[ZH] 我偷听到了拉芙达和助祭之间的谈话。似乎某个叫伊什特利的巡礼者正在锻钢要塞附近旅行。或许那个巡礼者知道欧库仑的传家宝在哪里。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>10010</ID>
+      <DefaultText>[EN] I listened to a private conversation between Lafda and her acolytes. Apparently, they worry for the safety of their Giftbearer, Ixtli, during his journey near Durgan's Battery. The priests also spoke of something important to them that's hidden in the Russetwood.
+[ZH] 我偷听到了拉芙达和助祭之间的谈话。他们为自己的巡礼者伊什特利的安全担忧，他正在锻钢要塞附近旅行。牧师同样提到了褐叶林内有某样对他们很重要的东西。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>10011</ID>
+      <DefaultText>[EN] Upon arriving at the pond in the Russetwood, I found a hole carved on the ice. If this is the spot where offerings are cast away then Okrun's heirlooms should lie at the bottom.
+[ZH] 我到达了褐叶林的池塘边，发现冰面上有个洞。如果这就是遗弃供品的地点，那欧库仑的传家宝应该就在池底。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>10012</ID>
+      <DefaultText>[EN] I recovered an empty chest that bears Ondra's symbol. The medallion I seek wasn't inside. I should let Okrun know.
+[ZH] 我找到了一个刻有昂德拉标志的空箱子。我要找的挂坠不在里面。我应该通知欧库仑。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>10013</ID>
+      <DefaultText>[EN] I found Okrun's heirlooms in the Temple of Ondra. It turns out that Lafda and her crew pretended to be priests of the goddess. They preyed on the desperation of the village, taking their offerings to Ondra for their own gain. Okrun will be happy to recover his sister's medallion.
+[ZH] 我在昂德拉神殿找到了欧库仑的传家宝。结果发现，拉芙达和她的手下把自己伪装成了女神的牧师。她们利用村民的绝望来谋利，把他们献给昂德拉的供品据为己有。欧库仑收回自己姐姐的挂坠会很开心的。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>10014</ID>
+      <DefaultText>[EN] I found Okrun's heirlooms inside a chest I recovered from the icy waters of a small lake in the Russetwood. The dwarf will be happy to recover his medallion and finally be able to leave Stalwart.
+[ZH] 我在褐叶林的某个小池塘的冰面下找到了一个箱子，欧库仑的传家宝就在里面。矮人应该会很开心自己的挂坠被取回，自己也终于可以离开坚忍村了。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>10015</ID>
+      <DefaultText>[EN] Lafda and the priests of Ondra have left Stalwart. Without them, the opportunity to find the location of Okrun's medallion has also vanished. My only option is to search the White March for places where their Giftbearer could have cast it away.
+[ZH] 拉芙达和昂德拉牧师离开了坚忍村。没有了他们，寻找欧库仑挂坠的机会也没了。我现在唯一的选择是在白际山寻找巡礼者可以把它扔掉的地方。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>20000</ID>
+      <DefaultText>[EN] Okrun confirmed that taking offerings once they are given to Ondra isn't a common practice. He found little cooperation from Ondra's followers.
+[ZH] 欧库仑说把献给昂德拉的供品取回来是违反常理的。他发现昂德拉的信徒都不愿配合。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>20001</ID>
+      <DefaultText>[EN] I overheard a commotion inside the temple of Ondra after I spoke with Lafda. Perhaps there's something else to be learned from the conversation between the priestess and her acolytes.
+[ZH] 在我和拉芙达谈完话之后，我偷听到了昂德拉神殿内的一场骚乱。或许女牧师和助祭的对话之中还隐藏着别的含义。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>20002</ID>
+      <DefaultText>[EN] Ixtli's notebook contains underlined notes. They read:
+
+"Notoc Tlocotl,  formalities first, of course, and she'll come up."
+
+"Cualla Micha, she's a good girl and likes to hear it before she swims down."
+
+"Xitlac Cualla, just make sure she likes the fish for a job well done."
+[ZH] 伊什特利的笔记中有一些做了标记的地方，内容是：
+
+“Notoc Tlocotl，当然，礼节第一。这样她就会上来。
+
+“Cualla Micha，她是个好姑娘，喜欢在游下去之前先听这句。
+
+“Xitlac Cualla，记得确保她喜欢这些作为出色工作的奖励的鱼。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>20003</ID>
+      <DefaultText>[EN] On the icy pond, a young Lagufaeth appeared to wait for something. It seems used to the presence of kith, and tried to communicate with me.
+[ZH] 一个年幼的鱼人出现在冰水池塘中，似乎在等待什么。它似乎早就习惯了见到人类，并试图与你交流。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>20004</ID>
+      <DefaultText>[EN] It looks like Lafda and her acolytes may actually be a group of thieves. If they stole Okrun's heirlooms then I expect the dwarf will want revenge, not a peaceful resolution.
+[ZH] 拉芙达和她的助祭看来实际上是一伙小偷。如果是她们偷走了欧库仑的传家宝，那我估计矮人想要的应该是复仇，而不是和平解决。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>20005</ID>
+      <DefaultText>[EN] Lafda refused to reveal the location of Okrun's heirlooms. I may convince her still but, until then, perhaps answers lie elsewhere.
+[ZH] 拉芙达拒绝透露欧库仑的传家宝在哪里。我仍然可以继续说服她，但是在此之前，答案也许在别的什么地方。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>20006</ID>
+      <DefaultText>[EN] I overheard a commotion inside the temple of Ondra after I spoke with Lafda. Perhaps there's something else to be learned from the conversation between the priestess and her acolytes.
+[ZH] 在我和拉芙达谈完话之后，我偷听到了昂德拉神殿内的一场骚乱。或许女牧师和助祭的对话之中还隐藏着别的含义。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>20007</ID>
+      <DefaultText>[EN] Lafda offered a deal. If I keep their secret then she'll compensate me with a cut of the earnings made from the goods stolen from the villagers of Stalwart. Lafda suggested that perhaps I can even convince a few of them to "unburden" themselves and increase my earnings.
+[ZH] 拉芙达提出一项交易。如果我们保守他们的秘密，她就会将因偷取坚忍村村民的物品而得到的利益，分一些给我。拉芙达暗示也许我甚至能说服村民们为自己“减负”而增加我的收入。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>20008</ID>
+      <DefaultText>[EN] Lafda confessed that her group posed as followers of Ondra to steal from the villagers of Stalwart. I've let the thieves go and, in exchange, Lafda left Okrun's heirlooms behind. The dwarf will be happy to recover them.
+[ZH] 拉芙达坦白她的团体自居为昂德拉的追随者，而偷取坚忍村村民的东西。我放走了这些小偷，而作为交换，拉芙达留下了欧库仑的传家宝。矮人收回它们会很开心的。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>20009</ID>
+      <DefaultText>[EN] On the icy pond, a young Lagufaeth appeared to wait for something. It seems used to the presence of kith, and tried to communicate with me.
+[ZH] 一个年幼的鱼人出现在冰水池塘中，似乎在等待什么。它似乎早就习惯了见到人类，并试图与你交流。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>20010</ID>
+      <DefaultText>[EN] His sister's medallion wasn't all that the priests took to be cast away and forgotten. Okrun also gave them his old armor, though he seems interested in recovering only the medallion.
+[ZH] 他妹妹的挂坠不是唯一一样被牧师拿走以便抛弃并遗忘的东西。欧库仑还把他的旧护甲给了他们，不过似乎他只对拿回挂坠感兴趣。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>20011</ID>
+      <DefaultText>[EN] I asked Lafda about Ixtli. The priestess confirmed that the Giftbearer should be near Durgan's Battery and that he was the last person to have possession of Okrun's heirlooms.
+[ZH] 我问了拉芙达关于伊什特利的事。女牧师确认巡礼者应该在锻钢要塞附近，而且他是最后拥有欧库仑的传家宝的人。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>20012</ID>
+      <DefaultText>[EN] I returned to the frozen pond in the Russetwood and spotted one of Lafda's acolytes, Qexetl, dropping a large object into the water.
+[ZH] 我回到了褐叶林的冰冻池塘，发现了拉芙达的助祭之一，凯谢图，正把一个很大的东西扔进水里。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>30000</ID>
+      <DefaultText>[EN] I confronted Lafda about the empty chests I found in the Russetwood. With their racket exposed, Lafda and her thieves tried to kill me to get away. I told Okrun that the heirlooms were gone.
+[ZH] 我和拉芙达当面对质关于褐叶林里找到的空箱子的事。他们的罪行败露之后，拉芙达和小偷们想杀了我逃跑。我告诉欧库仑传家宝不见了。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>30001</ID>
+      <DefaultText>[EN] I confronted Lafda about the empty chests I found in the Russetwood. With their racket exposed, I let them leave Stalwart Village without further harm. I told Okrun that the heirlooms were gone.
+[ZH] 我和拉芙达当面对质关于褐叶林里找到的空箱子的事。他们的罪行败露之后，我就这样让他们离开了坚忍村。我告诉欧库仑传家宝不见了。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>30002</ID>
+      <DefaultText>[EN] After finding Okrun's heirlooms in the Russetwood's pond, I returned them to the dwarf. He left me his old, but exceptional, set of armor as reward for finding his sister's medallion. 
+[ZH] 在褐叶林找到欧库仑的传家宝之后，我把它们还给了矮人。作为找到他妹妹的挂坠的回报，他给了我一套破旧但优异的护甲。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>30003</ID>
+      <DefaultText>[EN] Lafda and her "priests" were actually thieves. I discovered their plot and scared them out of Stalwart Village. Okrun was relieved to recover his heirloom.
+[ZH] 拉芙达和她的“牧师”事实上是小偷。我发现了他们的阴谋，把他们吓出了坚忍村。欧库仑很欣慰得以收回传家宝。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>30004</ID>
+      <DefaultText>[EN] Lafda and her "priests" were actually thieves. After discovering their plot, the situation came to blows. Okrun was relieved to recover his heirloom.
+[ZH] 拉芙达和她的“牧师”事实上是小偷。发现了他们的阴谋之后，我们打了起来。欧库仑很欣慰得以收回传家宝。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>30005</ID>
+      <DefaultText>[EN] Lafda and her "priests" were actually thieves. After discovering their plot, I agreed to keep it secret in exchange for a cut of their earnings.
+[ZH] 拉芙达和她的“牧师”事实上是小偷。发现了他们的阴谋之后，我同意保守秘密，但是作为交换我要获得分成。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>30006</ID>
+      <DefaultText>[EN] Someone critically important to this quest has died.
+[ZH] 此任务中的某个重要人物已死亡。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>30007</ID>
+      <DefaultText>[EN] Okrun and I confronted the false priests of Ondra. Unfortunately, Okrun fell during the battle that ensued.
+[ZH] 欧库仑和我一起与昂德拉的假牧师对峙。不幸的是，欧库仑在随后的战斗中倒下了。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+  </Entries>
+</StringTableFile>

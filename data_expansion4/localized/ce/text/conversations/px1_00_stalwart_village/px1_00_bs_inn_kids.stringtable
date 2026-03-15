@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<StringTableFile xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <Name>conversations\px1_00_stalwart_village\px1_00_bs_inn_kids</Name>
+  <EntryCount>5</EntryCount>
+  <Entries>
+    <Entry>
+      <ID>1</ID>
+      <DefaultText>[EN] "Bet you can't hop over the coals!"
+[ZH] ​“打赌你连煤炭都跳不过去！”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>2</ID>
+      <DefaultText>[EN] "Toma's house got all burnt up by the big folk."
+[ZH] ​“Toma的房子被那个大家伙给烧了。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>3</ID>
+      <DefaultText>[EN] "Buy us some wine, mister?"
+[ZH] ​“先生，给我们买点酒喝行吗？”</DefaultText>
+      <FemaleText>[EN] "Buy us some wine, missus?"
+[ZH] “小姐，给我们买点酒喝行吗？”</FemaleText>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>4</ID>
+      <DefaultText>[EN] "Owynna said she'd give us real swords to play with!"
+[ZH] ​“奥雯娜说，她会给我们真的宝剑！”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>5</ID>
+      <DefaultText>[EN] "Are the giants going to eat us?"
+[ZH] ​“那些巨人会吃掉我们吗？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+  </Entries>
+</StringTableFile>

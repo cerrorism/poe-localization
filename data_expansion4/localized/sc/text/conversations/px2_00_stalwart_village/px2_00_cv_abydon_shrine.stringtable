@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<StringTableFile xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+	<Name>conversations\px2_00_stalwart_village\px2_00_cv_abydon_shrine</Name>
+	<NextEntryID>1</NextEntryID>
+	<EntryCount>4</EntryCount>
+	<Entries>
+
+		<Entry>
+			<ID>1</ID>
+			<DefaultText>​亚拜登的圣坛就在你们前面，闻起来有金属与油的气息。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>2</ID>
+			<DefaultText>​[祝福玛斯卡的锻锤]</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>3</ID>
+			<DefaultText>​[离开]</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>4</ID>
+			<DefaultText>​你把玛斯卡的锻锤放在圣坛的基座上。起初的片刻，什么也没有发生，然后你听到远处锤子敲击铁砧的回响——数十，成百，然后上千，齐声回响。
+
+玛斯卡的锻锤突然闪耀出光芒，然后锤打声的合奏渐渐消散。你拿回了锤子，而尽管它的外表没有发生改变，但不知怎么地，它感觉上变重了。</DefaultText>
+			<FemaleText/>
+		</Entry>
+	</Entries>
+</StringTableFile>

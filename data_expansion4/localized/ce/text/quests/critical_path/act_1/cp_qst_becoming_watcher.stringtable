@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="utf-8"?>
+<StringTableFile xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <Name>quests\critical_path\act_1\cp_qst_becoming_watcher</Name>
+  <EntryCount>9</EntryCount>
+  <Entries>
+    <Entry>
+      <ID>0</ID>
+      <DefaultText>[EN] Visions and Whispers
+[ZH] 幻景与低语</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>1</ID>
+      <DefaultText>[EN] Find the dwarf woman from the dream.
+[ZH] 找到梦中的矮人女性。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>2</ID>
+      <DefaultText>[EN] Seek help for your condition.
+[ZH] 寻求帮助。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>10000</ID>
+      <DefaultText>[EN] After surviving an explosion outside of the ruins of Cilant Lîs, I experienced a vision. Since then, I have been hearing sounds with no source, and seeing things that aren't there.
+[ZH] 在锡兰尼斯遗迹外的爆炸中幸存下来后，我经历了一次幻景。从那之后，我经常听到不明来源的声音，看到实际并不存在的事物。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>10001</ID>
+      <DefaultText>[EN] In my dream, I heard a message from a woman - a dead woman, hanging from the tree that stands at the center of Gilded Vale. It may be nothing more than a dream, but there was a strange realism to it. I need to return there and see for myself whether there was anything to it. My condition has not lifted, and I am not sleeping well.
+[ZH] 在梦中，我听到一个女人对我说话——一个已经死去的女人，吊在饰金谷中央的一颗树上。这也许仅仅是一个梦而已，但我总觉得它有一种奇异的真实感。我需要回去亲自看看，那里是否真有什么东西。 我的状况没有好转，始终睡不好。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>10002</ID>
+      <DefaultText>[EN] This is not the illness that struck me at the wagon. This is something new - an affliction of the mind, perhaps. With luck, someone in Gilded Vale will know what to do.
+[ZH] 这并非我在车队时感受到的那病。这是某种新东西——也许是心灵上的折磨。幸运的话，饰金谷里可能有人知道该怎么办。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>20000</ID>
+      <DefaultText>[EN] The magistrate advised me to get some rest while I wait for permanent accommodations. That may be the best thing to put an end to this illness as well.
+[ZH] 治安官建议我在等待永久住所的同时好好休息。这样或许也是让这个病症自然结束的最好办法。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>30000</ID>
+      <DefaultText>[EN] I have a word, now, for what I have become: a Watcher. It seems that if I am to learn more about this affliction, I must seek out a man called Maerwald, in the old keep of Caed Nua.
+[ZH] 现在，我明白了自己变成了什么：灵视者。看来如果我想更多地了解这种折磨，就必须找到一个叫梅沃德的人，他在努亚堡的老旧城堡里。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>30001</ID>
+      <DefaultText>[EN] 
+[ZH] </DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+  </Entries>
+</StringTableFile>

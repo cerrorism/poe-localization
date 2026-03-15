@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<StringTableFile xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <Name>conversations\prototype_2\p2_cv_villager_female_02</Name>
+  <EntryCount>3</EntryCount>
+  <Entries>
+    <Entry>
+      <ID>1</ID>
+      <DefaultText>[EN] "It's going to get hot. We're lucky to have The Bael so close to us."
+[ZH] ​“天要慢慢热起来了。幸好巴尔离我们如此之近。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>2</ID>
+      <DefaultText>[EN] "The frontier stops at this river, all the way South from Madsdam to the Northern mountains."
+[ZH] ​“边境交界于这条河，一路从马斯达姆南面直通北面的群山。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>3</ID>
+      <DefaultText>[EN] The woman wipes the sweat from her forehead and exhales a long breath.
+[ZH] ​女子擦了擦额头上的汗，然后呼出长长一口气。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+  </Entries>
+</StringTableFile>

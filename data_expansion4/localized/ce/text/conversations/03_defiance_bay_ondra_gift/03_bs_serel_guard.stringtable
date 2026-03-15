@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="utf-8"?>
+<StringTableFile xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <Name>conversations\03_defiance_bay_ondra_gift\03_bs_serel_guard</Name>
+  <EntryCount>9</EntryCount>
+  <Entries>
+    <Entry>
+      <ID>1</ID>
+      <DefaultText>[EN] "If you want to meet Serel, talk to Maea."
+[ZH] ​“如果你想见瑟蕊儿，和梅娅谈谈。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>2</ID>
+      <DefaultText>[EN] "I'm keeping an eye on you."
+[ZH] ​“我会看着你。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>3</ID>
+      <DefaultText>[EN] "You'd better not try anything."
+[ZH] ​“你最好别耍花样。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>7</ID>
+      <DefaultText>[EN] "You can go in, but mind your manners."
+[ZH] ​“你可以进去了，但是注意你的行为。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>8</ID>
+      <DefaultText>[EN] "Go pay Maea for a night with Serel or scram."
+[ZH] ​“想和瑟蕊儿共处一夜，付钱给梅娅，或者滚开。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>9</ID>
+      <DefaultText>[EN] "Looks like we're going to have to get rough."
+[ZH] ​“看起来我们必须要粗暴点了。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>10</ID>
+      <DefaultText>[EN] "Boss."
+[ZH] ​“老板。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>11</ID>
+      <DefaultText>[EN] "Don't worry, this one's paid his dues."
+[ZH] ​“别担心，这家伙已经付过钱了。”</DefaultText>
+      <FemaleText>[EN] "Don't worry, this one's paid her dues."
+[ZH] “别担心，这家伙已经付过钱了。”</FemaleText>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>12</ID>
+      <DefaultText>[EN] "Understood."
+[ZH] ​“明白了。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+  </Entries>
+</StringTableFile>

@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<StringTableFile xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <Name>conversations\03_defiance_bay_ondra_gift\03_cv_defiance_bay_ondras_gift_sailor_male_01</Name>
+  <EntryCount>4</EntryCount>
+  <Entries>
+    <Entry>
+      <ID>1</ID>
+      <DefaultText>[EN] "Our ship's been dry for months. I could use a drink stiff enough to wake a dead man."
+[ZH] ​“我们的船搁浅几个月了。我能干掉足以把死人也稿醒的烈酒。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>2</ID>
+      <DefaultText>[EN] "It's always bittersweet sailing from home, but seeing exotic locations is a decent enough trade-off."
+[ZH] ​“扬帆起航离开家乡，总是苦中带甜，不过能看到异国风情也算值得这场交易了。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>3</ID>
+      <DefaultText>[EN] The sailor gives you a once over, sizing you up.
+[ZH] ​水手上下打量着你。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>4</ID>
+      <DefaultText>[EN] "You there! Get your thieving mitts off those crates!"
+[ZH] ​“嘿说你呢！把你的贼手从这些板条箱上拿开！”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+  </Entries>
+</StringTableFile>

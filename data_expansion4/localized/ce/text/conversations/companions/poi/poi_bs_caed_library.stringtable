@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<StringTableFile xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <Name>conversations\companions\poi\poi_bs_caed_library</Name>
+  <EntryCount>6</EntryCount>
+  <Entries>
+    <Entry>
+      <ID>1</ID>
+      <DefaultText>[EN] Bank Node 1
+[ZH] </DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>3</ID>
+      <DefaultText>[EN] "Find a good epic and a flask of Aedyre brandy, and I could spend some time here."
+[ZH] “寻一本佳作，配上一瓶聚鹿白兰地，我就能在这待上一段时间。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>4</ID>
+      <DefaultText>[EN] "Look at all these books! I don't suppose we could stay here a while?" 
+[ZH] “瞧瞧这些书！我们能不能在这儿待久一点啊？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>5</ID>
+      <DefaultText>[EN] "No wonder Dyrwood is full of illiterate alcoholics - all the good books to read have been hiding in here!"
+[ZH] “难怪鹿林都是目不识丁的酒鬼，原来所有的好书都藏在这儿了！”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>16</ID>
+      <DefaultText>[EN] "Surprisingly well-stocked for a backwater fortress."
+[ZH] “没想到这偏僻堡垒的藏书居然这么丰富。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>17</ID>
+      <DefaultText>[EN] "Could sleep half of Massuk in here. Including our foxes."
+[ZH] “这里能睡下一半马苏克人。包括我们的狐狸。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+  </Entries>
+</StringTableFile>

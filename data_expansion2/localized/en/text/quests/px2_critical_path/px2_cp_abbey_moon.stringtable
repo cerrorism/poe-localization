@@ -1,0 +1,337 @@
+<?xml version="1.0" encoding="utf-8"?>
+<StringTableFile xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <Name>quests\px2_critical_path\px2_cp_abbey_moon</Name>
+  <NextEntryID>1</NextEntryID>
+  <EntryCount>63</EntryCount>
+  <Entries>
+    <Entry>
+      <ID>0</ID>
+      <DefaultText>The Rising Tide</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>1</ID>
+      <DefaultText>Travel to the Abbey of the Fallen Moon.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>2</ID>
+      <DefaultText>Infiltrate the Abbey of the Fallen Moon.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>3</ID>
+      <DefaultText>Find out how to reach the reliquary.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>4</ID>
+      <DefaultText>Enter the Halls of Silence</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>5</ID>
+      <DefaultText>Recover Ondra's Witness.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>6</ID>
+      <DefaultText>Use Ondra's Witness to enter the reliquary.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>7</ID>
+      <DefaultText>Examine the skull.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>8</ID>
+      <DefaultText>Complete the Recitation</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>9</ID>
+      <DefaultText>Complete the Recitation and Recover Ondra's Witness</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>10</ID>
+      <DefaultText>Recover Ondra's Witness.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>10000</ID>
+      <DefaultText>The Abbey of the Fallen Moon may hold the key to stopping the army I have seen in my dreams.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>10001</ID>
+      <DefaultText>One of Stalwart's delegates sent to parley with the Iron Flail was an Ondrite dispatched from an abbey to the north to try and dissuade the Readcerans from their course. 
+
+It seemed as though the leader of the abbey, a man named Kaoto, knew how to call off the monstrous army. He mentioned that would be done in "the reliquary."
+
+He also spoke of an expected visitor, a "Tidebringer," who would take his place.
+
+From the Ondrite's soul, I was able to absorb knowledge of the path to the abbey. I must travel there if I am to stop this threat.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>10002</ID>
+      <DefaultText>The abbey is well guarded by Ondrite monks. They will have to be dealt with, or slipped past.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>10003</ID>
+      <DefaultText>The abbey is vast. I must determine the location of the reliquary I saw in the Ondrite's memory, and see about getting inside to call off this army.
+
+Kaoto, the abbot who spoke to the Ondrite in the vision, appears to know how to enter.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>10004</ID>
+      <DefaultText>I won't be able to enter the reliquary without Ondra's Witness, an aspergillum kept in a device on the lower level of the abbey.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>10005</ID>
+      <DefaultText>There is an aspergillum called "Ondra's Witness" that functions as a key of sorts to a device that controls the flow of water through the lower floor of the abbey.
+
+It is possible to flood the Halls of Silence with this, but it may also be possible to open gates that would allow the Low Tide Ondrites to escape.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>10006</ID>
+      <DefaultText>I have Ondra's Witness in my possession. It may be what I need to access the reliquary.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>10007</ID>
+      <DefaultText>The reliquary appears to contain only a single relic - the skull of an immense being. 
+
+Somewhere in this enclosure is the means by which Kaoto meant to call off the Eyeless.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>10008</ID>
+      <DefaultText>If I want to continue impersonating this "Tidebringer" and gain access to the reliquary without opposition, the first step is to perform a ritual recitation before Kaoto.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>10009</ID>
+      <DefaultText>The high abbot explained that after completing the Rising - the same ritual that Farentis mentioned - I'll replace him as leader of the abbey and gain access to the reliquary. 
+
+The first step is to perform a ritual recitation before Kaoto. Then I'll be free to return to the Halls of Silence and claim the aspergillum Ondra's Witness for myself.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>10010</ID>
+      <DefaultText>I've learned how Kaoto performed the Rising. He used a secret sign in the Halls of Silence to reach the aspergillum I need to access the reliquary. While convenient, pretending to be the Tidebringer is no longer necessary.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>20001</ID>
+      <DefaultText>High Abbot Kaoto has spoken to his faithful about the arrival of the Tidebringer. With any luck, the real Tidebringer will not show up until after I've gone.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>20002</ID>
+      <DefaultText>I ran into the mercenary escort of a Giftbearer. He believes there are several ways inside the abbey. He said his mistress spoke with some guards beneath a broken archway, who let her through.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>20003</ID>
+      <DefaultText>High Abbot Kaoto has spoken to his faithful about the arrival of the Tidebringer. With any luck, the real Tidebringer will not show up until after I've gone.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>20004</ID>
+      <DefaultText>I found a book in the abbey library, "The Giftbearer's Pilgrimage" that tells of the burdens of being a Giftbearer. The lessons contained within may prove valuable.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>20005</ID>
+      <DefaultText>Outside the abbey there is a mural that depicts phases of the tide as they wash over an ocean shore. The mural is a quadriptych, and each section is labeled. There is Anthu: The End, Saman: The Flood, Disaman: The Ebb, and Dianthu: The Beginning.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>20006</ID>
+      <DefaultText>I glimpsed an important memory of the high abbot. It showed him performing a strange sign before four panels in an underground hallway, then retrieving a rod-like relic from a nearby device and using it to pass through a doorway of water into a walled enclosure somewhere outside the abbey.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>20007</ID>
+      <DefaultText>I found an account written by the high abbot about a recurring dream. In the dream, he performed a strange sign before four panels, then retrieved a rod-like relic from a nearby device and used it to pass through a doorway of water somewhere outside the abbey.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>20008</ID>
+      <DefaultText>Farentis wishes for the Low Tide to be set free. He said it requires a particular relic that lies in the Halls of Silence and suggested that the high abbot would know how to reach it.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>20009</ID>
+      <DefaultText>I glimpsed an important memory of the high abbot. It showed him performing a strange sign before four panels in an underground hallway, then retrieving a rod-like relic from a nearby device and using it to pass through a doorway of water into a walled enclosure somewhere outside the abbey.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>20010</ID>
+      <DefaultText>I found a book in the abbey library, "The Giftbearer's Pilgrimage" that tells of the burdens of being a Giftbearer. The lessons contained within may prove valuable.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>20011</ID>
+      <DefaultText>Outside the abbey there is a mural that depicts phases of the tide as they wash over an ocean shore. The mural is a quadriptych, and each section is labeled. There is Anthu: The End, Saman: The Flood, Disaman: The Ebb, and Dianthu: The Beginning.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>20012</ID>
+      <DefaultText>I found a record of a recurring dream of the high abbot. It showed him performing a strange sign before four panels, then retrieving a rod-like relic from a nearby device and using it to pass through a doorway of water into a walled enclosure somewhere outside the abbey.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>20013</ID>
+      <DefaultText>Kaoto has requested that I bring Ondra's Witness to him as part of the fulfillment of the Rising.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>20014</ID>
+      <DefaultText>I set the Low Tide free. The other Ondrites will almost certainly disapprove. I'll have to reach the reliquary and use Ondra's Witness to enter without Kaoto's help.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>20015</ID>
+      <DefaultText>I've learned that the high abbot, Kaoto, has been suffering strange nightmares recently and that his quarters lie on the eastern side of The Halls of Silence.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>20016</ID>
+      <DefaultText>I found a record of a recurring dream of the high abbot. It showed him performing a strange sign before four panels, then retrieving a rod-like relic from a nearby device and using it to pass through a doorway of water into a walled enclosure somewhere outside the abbey.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>20017</ID>
+      <DefaultText>I overheard an exchange between two Ondrites about the high abbot, who used something called "the Witness" to pass through some kind of doorway they called "the Veil of Tears."</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>20018</ID>
+      <DefaultText>I found a record of a recurring dream of the high abbot. It showed him performing a strange sign before four panels, then retrieving a rod-like relic from a nearby device and using it to pass through a doorway of water into a walled enclosure somewhere outside the abbey.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>20019</ID>
+      <DefaultText>I spoke to a Giftbearer who imparted to me that all things forgotten belong to Ondra, and that all things that belong to Ondra are forgotten.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>20020</ID>
+      <DefaultText>I spoke to a Giftbearer who imparted to me that all things forgotten belong to Ondra, and that all things that belong to Ondra are forgotten.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>20021</ID>
+      <DefaultText>I glimpsed an important memory of the high abbot. It showed him performing a strange sign before four panels in an underground hallway, then retrieving a rod-like relic from a nearby device and using it to pass through a doorway of water into a walled enclosure somewhere outside the abbey.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>20022</ID>
+      <DefaultText>Farentis wishes for the Low Tide to be set free. He said it requires a particular relic that lies in the Halls of Silence, the same that Kaoto has sent me to recover and use to flood the halls, Ondra's Witness.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>20023</ID>
+      <DefaultText>The monks of the abbey pointed be to the high abbot, Kaoto, who waits for the Tidebringer beyond a room called the Chamber of the Fallen Moon.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>20024</ID>
+      <DefaultText>I overheard an exchange between two Ondrites where they revealed that only the high abbot used something called the "Witness" to cross The Veil of Tears, and thus reach The Reliquary.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>20025</ID>
+      <DefaultText>I glimpsed into the scattered memories of a long dead Ondrite. He was locked alongside other faithful in the Halls of Silence. Their memories eroded over time, driving them to insanity and, strangely, to react violently to the slightest noise.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>20026</ID>
+      <DefaultText>The high abbot, believing me to be the Tidebringer, intends to show me the reliquary. But he requires that I complete a recitation first.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>20027</ID>
+      <DefaultText>I seem to have freed a group of maddened Ondrites. The other Ondrites will almost certainly disapprove.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>20028</ID>
+      <DefaultText>Kaoto advised me to examine the library as well as a mural outside, and to speak with Giftbearers to gain insight.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>20029</ID>
+      <DefaultText>Kaoto advised me to examine the library as well as a mural outside, and to speak with Giftbearers to gain insight.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>20030</ID>
+      <DefaultText>I found a book in the abbey library, "The Giftbearer's Pilgrimage" that tells of the burdens of being a Giftbearer. The lessons contained within may prove valuable.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>20031</ID>
+      <DefaultText>Outside the abbey there is a mural that depicts phases of the tide as they wash over an ocean shore. The mural is a quadriptych, and each section is labeled. There is Anthu: The End, Saman: The Flood, Disaman: The Ebb, and Dianthu: The Beginning.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>20032</ID>
+      <DefaultText>I spoke to a Giftbearer who imparted to me that all things forgotten belong to Ondra, and that all things that belong to Ondra are forgotten.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>20033</ID>
+      <DefaultText>I completed the recitation. Kaoto now expects me to find Ondra's Witness in the Halls of Silence and use the aspergillum to flood the area. Farentis believes I can instead use this device to save him and his Low Tide Ondrites.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>20034</ID>
+      <DefaultText>Kaoto is dead. I will have to enter the reliquary on my own.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>20035</ID>
+      <DefaultText>Kaoto advised me to examine the library as well as a mural outside, and to speak with Giftbearers to gain insight.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>20036</ID>
+      <DefaultText>I found a book in the abbey library, "The Giftbearer's Pilgrimage" that tells of the burdens of being a Giftbearer. The lessons contained within may prove valuable.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>20037</ID>
+      <DefaultText>Outside the abbey there is a mural that depicts phases of the tide as they wash over an ocean shore. The mural is a quadriptych, and each section is labeled. There is Anthu: The End, Saman: The Flood, Disaman: The Ebb, and Dianthu: The Beginning.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>20038</ID>
+      <DefaultText>I spoke to a Giftbearer who imparted to me that all things forgotten belong to Ondra, and that all things that belong to Ondra are forgotten.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>20039</ID>
+      <DefaultText>I've found a strange set of mechanical panels before a chasm in the Halls of Silence. Despite having arranged them in the proper order, it seems that there's something else I need in order to complete the sequence and trigger whatever mechanism it governs.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>20040</ID>
+      <DefaultText>I've found a strange set of mechanical panels before a chasm in the Halls of Silence. Despite having arranged them in the proper order, it seems that there's something else I need in order to complete the sequence and trigger whatever mechanism it governs.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>30000</ID>
+      <DefaultText>Atop the Abbey of the Fallen Moon, I found the reliquary and the answers I sought. The Eyeless are the army of my dreams. They will destroy me and thousands of others to protect Ondra's secrets.</DefaultText>
+      <FemaleText />
+    </Entry>
+  </Entries>
+</StringTableFile>

@@ -1,0 +1,271 @@
+<?xml version="1.0" encoding="utf-8"?>
+<StringTableFile xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+	<Name>conversations\06_stronghold\06_cv_visitor_wealthy_lord</Name>
+	<NextEntryID>1</NextEntryID>
+	<EntryCount>47</EntryCount>
+	<Entries>
+
+		<Entry>
+			<ID>1</ID>
+			<DefaultText>​“啊，你来了。我必须跟你谈一件事，大人。”</DefaultText>
+			<FemaleText>“啊，你来了。我必须跟你谈一件事，女士。”</FemaleText>
+		</Entry>
+		<Entry>
+			<ID>2</ID>
+			<DefaultText>​“你肯定很清楚，富有的人到处都是敌人。我的城堡被小偷骚扰！我几乎可以肯定是其他的贵族盯上了我的财富。这满满的都是嫉妒。”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		
+		
+		<Entry>
+			<ID>5</ID>
+			<DefaultText>​“那好吧。说来听听吧。”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>6</ID>
+			<DefaultText>​[离开]“现在不行。”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>7</ID>
+			<DefaultText>​你召唤你的队友们，然后坐上了自己的宝座。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>8</ID>
+			<DefaultText>​“所以我来找你了，大人。你能帮到我吗？”</DefaultText>
+			<FemaleText>“所以我来找你了，女士。你能帮到我吗？”</FemaleText>
+		</Entry>
+		<Entry>
+			<ID>9</ID>
+			<DefaultText>​“招兵买马。保卫你的城堡。”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>10</ID>
+			<DefaultText>​“我会处理这些嫉妒你的对手的。”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>11</ID>
+			<DefaultText>​“我需要先跟我的人商量商量。”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>12</ID>
+			<DefaultText>​“我当前无法帮助你。”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>13</ID>
+			<DefaultText>​“我、我没那么多资源啊，我的大人。我的部队分散在整个领地。我需要一支军队啊。”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>14</ID>
+			<DefaultText>​“太好了！我能否，呃，询问下你这样做的目的？”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>15</ID>
+			<DefaultText>​“当然。”
+
+席道克恭敬地后退出了听力所及范围。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>16</ID>
+			<DefaultText>​“我肯定多伊门内能够确保席道克的安全。连带他的金钱的安全。”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>17</ID>
+			<DefaultText>​“魔鬼，这是我们的好机会。让他以为安全了，然后清空他的宝库。”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>18</ID>
+			<DefaultText>​“他们要么听从我的话，要么等着被消灭。”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>19</ID>
+			<DefaultText>​“这不是人多就能解决的。我会指导你如何善用你的人马，以及安排他们在什么地方。”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>20</ID>
+			<DefaultText>​“你会获得坩埚骑士的支援。那应该绰绰有余应对那些盗贼了。”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>21</ID>
+			<DefaultText>​“我会对我的领地上的每一位贵族发送信函。”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>22</ID>
+			<DefaultText>​“亚洛斯会处理好他们。无声无息的。”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>23</ID>
+			<DefaultText>​“努亚堡领主本人的对策！您请说，我洗耳恭听。”
+
+说话算话，席道克全神贯注地倾听。</DefaultText>
+			<FemaleText>“努亚堡女主人本人的对策！您请说，我洗耳恭听。”
+
+说话算话，席道克全神贯注地倾听。</FemaleText>
+		</Entry>
+		<Entry>
+			<ID>24</ID>
+			<DefaultText>​“谢谢你，[Player Name]大人！这样肯定能够搞定。我等不及想看到这些地痞夹着尾巴逃走了！”
+
+席道克深深鞠躬。</DefaultText>
+			<FemaleText>“谢谢你，[Player Name]女士！这样肯定能够搞定。我等不及想看到这些地痞夹着尾巴逃走了！”
+
+席道克深深鞠躬。</FemaleText>
+		</Entry>
+		<Entry>
+			<ID>25</ID>
+			<DefaultText>​“信函，大人？你觉得这样能成吗？”</DefaultText>
+			<FemaleText>“信函，女士？你觉得这样能成吗？”</FemaleText>
+		</Entry>
+		<Entry>
+			<ID>26</ID>
+			<DefaultText>​“谢谢您，大人。能够放下我肩上的重任真是太好了。愿神明保佑您。”</DefaultText>
+			<FemaleText>“谢谢您，女士。能够放下我肩上的重任真是太好了。愿神明保佑您。”</FemaleText>
+		</Entry>
+		<Entry>
+			<ID>27</ID>
+			<DefaultText>​“哦，大人。你明白吧，抢劫你自己的臣民，会让你交不到朋友的。”
+
+总管轻声地叹息道。</DefaultText>
+			<FemaleText>“哦，女士。你明白吧，抢劫你自己的臣民，会让你交不到朋友的。”
+
+总管轻声地叹息道。</FemaleText>
+		</Entry>
+		<Entry>
+			<ID>28</ID>
+			<DefaultText>​“我们干嘛不现在就杀掉他？”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>29</ID>
+			<DefaultText>​“当然。请原谅我对你的怀疑！能有一个明智的人来统治努亚堡对我们来说是一件好事。”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>30</ID>
+			<DefaultText>​“仔细一想，还是算了。”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>31</ID>
+			<DefaultText>​“你能提供什么帮助？”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>32</ID>
+			<DefaultText>​“也许吧。”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>33</ID>
+			<DefaultText>​[点头]</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>34</ID>
+			<DefaultText>​“唔，当然，我非常感谢你提供的帮助。”
+
+尽管有些疑虑，席道克还是优雅地鞠了一躬，然后离开了。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>35</ID>
+			<DefaultText>​[示意你的客人回来]</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>36</ID>
+			<DefaultText>​“我想你们已经有过建设性的对话了？”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>37</ID>
+			<DefaultText>​[说谎]“我在多伊门内有一些联系人。谁比较适合保护你的财物呢？”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>38</ID>
+			<DefaultText>​[说谎]“卡洛克恶魔会保护你的城堡。”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>39</ID>
+			<DefaultText>​“谢谢你，大人！这样肯定能够搞定。我等不及想看到这些地痞夹着尾巴逃走了！”
+
+席道克深深鞠了一躬。</DefaultText>
+			<FemaleText>“谢谢你，女士！这样肯定能够搞定。我等不及想看到这些地痞夹着尾巴逃走了！”
+
+席道克深深鞠了一躬。</FemaleText>
+		</Entry>
+		<Entry>
+			<ID>40</ID>
+			<DefaultText>​“是的。我决定杀掉你然后拿走你的财物。”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>41</ID>
+			<DefaultText>​“什么？！你疯了吗！？如果这是玩笑，那就太不合适了！”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>42</ID>
+			<DefaultText>​[示意你的客人回来]</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>43</ID>
+			<DefaultText>​“守卫，把他绑了。”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>44</ID>
+			<DefaultText>​“你这个野兽！你不会有好下场的！”
+
+席道克想要逃跑，但你的守卫在他逃脱前控制住了他。守卫把他拖走了。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		
+		<Entry>
+			<ID>46</ID>
+			<DefaultText>​“我还需要好几周才能确保我财物的安全，但那时一切就都太晚了。而我……暂时没有办法使用雇佣兵。”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>47</ID>
+			<DefaultText>​“让我想想。”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>48</ID>
+			<DefaultText>​“当然……”
+
+席道克看上去有些疑惑。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>49</ID>
+			<DefaultText>​“拜托了，我有一件急事要商讨。”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>50</ID>
+			<DefaultText>​“我们不能用暴力解决问题。我相信这些贵族是能听懂道理的。”</DefaultText>
+			<FemaleText/>
+		</Entry>
+	</Entries>
+</StringTableFile>

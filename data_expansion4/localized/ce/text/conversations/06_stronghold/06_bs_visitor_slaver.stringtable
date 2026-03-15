@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<StringTableFile xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <Name>conversations\06_stronghold\06_bs_visitor_slaver</Name>
+  <EntryCount>3</EntryCount>
+  <Entries>
+    <Entry>
+      <ID>1</ID>
+      <DefaultText>[EN] "I look forward to doing business, my Lord..." 
+[ZH] ​“我期待与你有业务往来，大人……”</DefaultText>
+      <FemaleText>[EN] "I look forward to doing business, my Lady..." 
+[ZH] “我期待与你有业务往来，大人……”</FemaleText>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>2</ID>
+      <DefaultText>[EN] "If I might say so, you do surround yourselves with some fine specimens." 
+[ZH] ​“要我说的话，你周围确实有不错的样品。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>3</ID>
+      <DefaultText>[EN] "I don't suppose you'd be willing to part with... well, no, never mind. Heh. Let's not be greedy." 
+[ZH] ​“你该不会愿意离开……唔，不，算了。呵。我们也别太贪心。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+  </Entries>
+</StringTableFile>

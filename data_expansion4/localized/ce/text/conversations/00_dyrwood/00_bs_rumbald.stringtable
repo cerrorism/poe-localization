@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<StringTableFile xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <Name>conversations\00_dyrwood\00_bs_rumbald</Name>
+  <EntryCount>3</EntryCount>
+  <Entries>
+    <Entry>
+      <ID>1</ID>
+      <DefaultText>[EN] "I'll mount that beast's head on a pike, I will!"
+[ZH] ​“我会把那个野兽的头插在矛上面，我一定会的！”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>2</ID>
+      <DefaultText>[EN] "Damn Galawain for monsters like that, and damn the rest of the gods, too!"
+[ZH] ​“诅咒伽拉温，居然有这种怪物，还有诅咒其他那些神明！”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>3</ID>
+      <DefaultText>[EN] "...ruined my pen! Didn't even have the decency to open the gate..."
+[ZH] ​“……毁了我的笔！甚至都不肯劳其大驾地打开门……”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+  </Entries>
+</StringTableFile>

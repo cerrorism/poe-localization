@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<StringTableFile xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <Name>conversations\prototype_2\p2_cv_villager_female_04</Name>
+  <EntryCount>4</EntryCount>
+  <Entries>
+    <Entry>
+      <ID>1</ID>
+      <DefaultText>[EN] "I swear, I have less and less time each day."
+[ZH] ​“我发誓，每一天我的时间变得越来越少了。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>2</ID>
+      <DefaultText>[EN] "The people in this town can be so boisterous. It starts to get grating - trust me."
+[ZH] ​“这个村子的人有时很吵闹。渐渐开始有点刺耳了——相信我。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>3</ID>
+      <DefaultText>[EN] The villager gives you an angry glare for disturbing her.
+[ZH] ​因为打扰她，村民生气地扫了你一眼。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>5</ID>
+      <DefaultText>[EN] "That bloody rube at Osmaer's inn won't shut his trap about his missing daughter."
+[ZH] ​“在奥斯马尔旅店里的那个乡巴佬不停唠叨着失踪的女儿。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+  </Entries>
+</StringTableFile>

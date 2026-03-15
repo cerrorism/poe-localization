@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<StringTableFile xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <Name>conversations\px1_02_durgans_battery\px1_02_bs_ogre_party</Name>
+  <EntryCount>5</EntryCount>
+  <Entries>
+    <Entry>
+      <ID>1</ID>
+      <DefaultText>[EN] "The stench! Even worse when dead. Gut 'em and bri-"
+[ZH] ​“这臭味！死了之后更糟糕。把他们内脏掏出来然后——”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>2</ID>
+      <DefaultText>[EN] "Behind us!"
+[ZH] ​“后面！”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>3</ID>
+      <DefaultText>[EN] "Beregan spoke of this one. Let him be."
+[ZH] ​“贝拉刚说过这个人。别管他。”</DefaultText>
+      <FemaleText>[EN] "Beregan spoke of this one. Let her be."
+[ZH] “贝拉刚说过这个人。别管她。”</FemaleText>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>4</ID>
+      <DefaultText>[EN] "Crush him!"
+[ZH] ​“粉碎他！”</DefaultText>
+      <FemaleText>[EN] "Crush her!"
+[ZH] “粉碎她！”</FemaleText>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>5</ID>
+      <DefaultText>[EN] Script Node 5
+[ZH] </DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+  </Entries>
+</StringTableFile>

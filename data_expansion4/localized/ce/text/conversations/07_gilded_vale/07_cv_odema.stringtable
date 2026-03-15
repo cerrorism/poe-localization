@@ -1,0 +1,324 @@
+<?xml version="1.0" encoding="utf-8"?>
+<StringTableFile xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <Name>conversations\07_gilded_vale\07_cv_odema</Name>
+  <EntryCount>38</EntryCount>
+  <Entries>
+    <Entry>
+      <ID>1</ID>
+      <DefaultText>[EN] The caravan master finishes addressing the group, his bushy red mustache and sagging jowls quivering as if for emphasis.
+[ZH] 车队长说完话，他浓密的红胡子和松垮的腮帮子一抖一抖的，仿佛在强调着他的话语。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>2</ID>
+      <DefaultText>[EN] "Whole area's crawling with hut-dwelling types who'd be happy to stick an axe in you for trespassing. So mind that you don't track mud on their sacred blazing rocks."
+[ZH] “这一片到处都是那些深山野人，他们可乐意给擅闯的你用斧头好好招呼。所以记住，别把泥土弄脏他们那些神圣的发光石头。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>3</ID>
+      <DefaultText>[EN] "Tonight everybody stays put and in the morning we'll get the path cleared. Gilded Vale's less than a day out. Understood?"
+
+At last, the caravan master turns to you, frowning as he looks you over.
+[ZH] “今晚大伙就待在原地，然后明天早上我们把路清理出来。离饰金谷只有一天不到的距离了，都听明白了吗？”
+
+最后，车队长将目光转到了你身上，皱着眉头打量着你。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>4</ID>
+      <DefaultText>[EN] "Touch of the Rumbling Rot, could be. There's a stinging beetle 'round here, carries it. You'll be fine once it passes your innards. 'Less you don't drink water, course, which case you'll be dead in a day."
+[ZH] “大概是得了‘咕噜腐’吧。这附近有一种刺甲虫，会传染这种病。不过只要你把它排出来就会没事。当然，除非你一点水也没喝，那样你一天都撑不过。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>5</ID>
+      <DefaultText>[EN] "There's a berry grows in these parts, small and pink. Called a springberry. 'Bout the size of a fingernail. Give you cramps if you eat it, but the frontiersmen make a tea from it, calms the insides. Should get you through the night. You might check around, see if you can find some. Meanwhile I'll see if we can scare you up some water."
+[ZH] “这一带有一种浆果，小小的，是粉红的，叫作春莓，大概就手指甲那么大。虽然吃了会肚子痛，但是边境居民会用它泡茶，可以舒缓肠胃不适。应该能帮你撑过今晚。你去四周找找看能不能找到一些，而我这就去想办法弄点水给你。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>6</ID>
+      <DefaultText>[EN] Odema looks over his shoulder at his assistant, a lanky, intense man named Sparfel, who carries an old sun-bleached bow.
+
+"I know you wanna hunt before it gets much darker, but see about refilling our water first. Got a sick one here." He nods in your direction.
+
+Sparfel nods and slides the worn bow over his shoulder.
+[ZH] 奥德玛回头瞥了一眼他的助手斯帕伏。这个瘦高、神情专注的男人背着一把破旧的弓。
+
+“我知道你想在天色完全暗下来之前去打猎，不过先去取点水吧，这儿有个病人。”他朝你的方向点了点头。
+
+斯帕伏点了点头，将那把破旧的弓箭背到肩上。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>7</ID>
+      <DefaultText>[EN] "Hold on. Take someone with you. I know you're not some helpless tenderfoot - not like most of this lot. But you drop dead I don't wanna be looking for the body. Got a schedule to keep."
+
+He scans over the travelers, resting his eyes at length on a sturdy, armor-clad woman who has spent the journey's nights sleeping on uneven ground without blanket or pillow.
+[ZH] “等下，带个人一起去。我知道你不是那种没用的菜鸟——跟这里的大多数人不一样。但是你要是挂了，我可不想去给你收尸。我还有行程要赶呢。”
+
+他扫视这些旅人，目光最终落在一位身披坚固盔甲的强壮女性身上。这女人一路夜宿荒野，从未用过毯子或枕头。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>8</ID>
+      <DefaultText>[EN] "Calisca. Calisca!"
+
+The woman looks up on her own time.
+[ZH] “卡莉莎，卡莉莎！”
+
+那女人不紧不慢地抬起头。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>9</ID>
+      <DefaultText>[EN] "He needs to find some springberries. Watch that he doesn't drop dead."
+[ZH] “他需要找个人一起去找春莓。看着点，别让他挂了。”</DefaultText>
+      <FemaleText>[EN] "She needs to find some springberries. Watch that she doesn't drop dead."
+[ZH] “她需要找个人一起去找春莓。看着点，别让她挂了。”</FemaleText>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>10</ID>
+      <DefaultText>[EN] "No promises."
+[ZH] “不打包票。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>11</ID>
+      <DefaultText>[EN] "What kind of a guide says something like that?"
+[ZH] “啥样的向导能说出这种话啊？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>12</ID>
+      <DefaultText>[EN] "Kind you can afford."
+[ZH] “你雇得起的那种。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>13</ID>
+      <DefaultText>[EN] Odema chuckles and shakes his head. He looks at you. "Don't listen to her. You're in good hands."
+
+He casts a sidelong glance at her. "And I pay too well if anything."
+[ZH] 奥德玛轻笑着摇了摇头。然后他看向你说，“别听她瞎说。她是个好手，你大可放心。”
+
+他用余光瞥了她一样。“而且倒不如说，我付的已经太高了。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>14</ID>
+      <DefaultText>[EN] Odema's small grin recedes beneath his mustache, and he is stern once more.
+
+"Off with you. Heodan should have supplies. See that you're equipped before you head out. We're in harsh country. 
+
+"Get your berries and hurry back. And if you get so much as a tickle of wind, you drop everything and you run. Something in the air tonight. If it's a bîaŵac, we'll shelter in the ruins, hut-dwellers be damned."
+[ZH] 奥德玛浅浅一笑被他的胡子盖了过去，然后又恢复了严厉。
+
+“去吧。席欧丹应该有补给。出去之前务必先装备好。这附近可不太平。
+
+“弄到浆果就赶紧回来。如果碰到起风了，那就什么都别管赶紧跑。今晚空气中好像有着什么东西。如果是别瓦寇的话，我们就得躲到遗迹里面，管那些该死的野人。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>15</ID>
+      <DefaultText>[EN] "Where would I find these berries?"
+[ZH] “我要到哪去找这些浆果？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>16</ID>
+      <DefaultText>[EN] "What are those ruins?"
+[ZH] “这些是什么遗迹？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>17</ID>
+      <DefaultText>[EN] "Is it dangerous out here?"
+[ZH] “这里有危险吗？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>18</ID>
+      <DefaultText>[EN] [Leave] "I'll go see about those berries, then."
+[ZH] [离开]“那我这就去找找那些浆果。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>19</ID>
+      <DefaultText>[EN] "They grow on a bush that's common 'round here. Kinda funny looking. You'll know it when you see it. Doubt you'd have to go far off the road to find one."
+
+
+[ZH] “它们生长在灌木上，这附近到处都是。样子有点怪怪的。看到之后你就知道了。你应该用不着远离道路去找这玩意。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>20</ID>
+      <DefaultText>[EN] "Nothing you won't see on half the hills of Eir Glanfath. Money to be made selling their knickknacks in Defiance Bay, if you don't mind getting stuck with Glanfathan arrows now and again. They didn't build 'em but I'll be the Effigy if they don't watch 'em like a mother bear."
+[ZH] “在艾尔·格兰芬瑟的一半山丘上，不可能见不到这种东西。将他们的小玩意弄到反抗湾卖掉可以赚点钱，假如你不介意时不时地被格兰芬瑟人射上几箭的话。它们不是他们建的，不过我敢用生命打赌，他们会像熊妈妈一样守着它们。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>21</ID>
+      <DefaultText>[EN] "Course all the ones 'round here been ransacked ten times over, got nothing left worth half a pand."
+
+He adds, with a wink, "So I hear."
+[ZH] “当然，这附近全部已被洗劫了十几遍了，剩下的东西连半个铜板都不值。”
+
+他眨了眨眼，补充道，“我是这么听说的。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>22</ID>
+      <DefaultText>[EN] "Who DID build the ruins?"
+[ZH] “那这些遗迹*到底*是谁建造的？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>23</ID>
+      <DefaultText>[EN] Odema shrugs. "Got different names for 'em. Settlers call 'em Engwithans."
+
+"Nobody that liked them enough to stop them becoming ruins, tell you that much."
+[ZH] 奥德玛耸耸肩。“大家叫法不一样。定居者们称他们为英格维仙人。
+
+“要我说，也没谁喜欢他们喜欢到会出手保住这些东西，才会变成这副模样。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>24</ID>
+      <DefaultText>[EN] "Not if you hurry about your business."
+[ZH] “如果你赶紧把自己的事情解决掉的话，没什么危险。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>25</ID>
+      <DefaultText>[EN] "...And not if the weather holds up." There is concern in his tone, but he does not elaborate.
+[ZH] “……还有如果天气不变的话。”他语气中隐隐有些担忧，但是没有细说。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>26</ID>
+      <DefaultText>[EN] "What kind of weather do they get out here?"
+[ZH] “这里会出现什么天气？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>27</ID>
+      <DefaultText>[EN] "This time of year? Rain, mostly... and wind. But there's a different kind of wind out here, time to time. Locals call it a bîaŵac. Born outta the ether - the spirits' path. Never seen it myself, never care to."
+[ZH] “这个时间段的话？基本上是雨……还有风。不过这里时不时地有种不一样的风。当地人称它为别瓦寇。诞生于以太——灵体之路。我从来没见过，也不打算见识它。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>37</ID>
+      <DefaultText>[EN] "Go on, then, before it gets too dark." 
+[ZH] “那继续吧，不然天就暗下来了。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>39</ID>
+      <DefaultText>[EN] "Still waiting on Sparfel. Which means he's ignored me again." Odema shakes his head. "If I'd known he wanted to slow us down, I'd have just tied him to the back of the wagon and dragged him."
+[ZH] “斯帕伏还没回来。这么说他又把我的话当耳旁风了。”奥德玛摇了摇头。“要是早知道他会拖慢我们的速度的话，我就该把他绑在马车后面，拖着他走。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>40</ID>
+      <DefaultText>[EN] "What are these huge rocks coming up out of the ground?"
+[ZH] “这些从地上冒出来的大石头是什么东西？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>41</ID>
+      <DefaultText>[EN] Odema frowns. "They don't got adra where you come from?
+
+"Well, it just grows up outta the ground like this. Goes deep, like tree roots. Some of it all the way to the heart of the world, you believe the stories."
+[ZH] 奥德玛皱了皱眉。“在你们那边没见过魂珀吗？
+
+“它就是这样从地底长出来的。很深，就像树根一样。有些甚至一直延伸到了世界的中心，假如你相信这些故事。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>42</ID>
+      <DefaultText>[EN] "It's more like a shell than a proper rock. Easier to work, if you're a mason.
+
+"Got all kinds of strange properties. Seems to have some kind of life of its own. Dies if it gets dug up. Loses its luster. Folks think it probably grew at one point or another, but not these days."
+[ZH] “这东西与其说是岩石，不如说更像贝壳。对石匠来说，倒是更好加工。
+
+“这东西还有稀奇古怪的特性，好像有点生命似的。一旦挖出来就会死掉，失去光泽。人们觉得它可能是在某个时间点生长出来的，但不是如今的时代。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>44</ID>
+      <DefaultText>[EN] "The soul butchers in Defiance Bay use it for different things. I've heard tell it can hold a man's soul, but I don't care to see it. Got enough to worry about without seeing something like that."
+[ZH] “反抗湾的灵魂屠夫用它制作各种东西。我曾听说它能够容纳人的灵魂，不过我可没兴趣见识下。不用见到那种玩意儿，我要担心的事情就已经够多了。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>45</ID>
+      <DefaultText>[EN] "I'm sorry. You want your water, you better go find him. He's got all the skins."
+[ZH] “抱歉。如果你想要水的话，你最好去找到他。所有的皮囊都在他那里。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>46</ID>
+      <DefaultText>[EN] "Shit. Come on, let's go look for him."
+[ZH] “妈的。来吧，让我们去找到他。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>47</ID>
+      <DefaultText>[EN] "He's probably hunting. Check by the stream."
+[ZH] “他应该是在打猎。到小溪边去看下。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>48</ID>
+      <DefaultText>[EN] "Everybody stays close to the wagons, got it? Stay outta the woods, and Beasts take you if you were planning a stroll through those ruins up there." He nods toward a looming black mass on the hillside.
+[ZH] “所有的人都不能远离马车，明白吗？不要进树林，还有如果你打算去那边的遗迹闲逛的话，‘野兽们’会要你们的命。”他朝山坡上的隐约可见的一团巨大的黑影点了点头。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>49</ID>
+      <DefaultText>[EN] "And stay with Calisca, by the gods. I didn't send her with you for you to sneak out on your own."
+[ZH] “还有，众神在上啊，和卡莉莎呆在一起。我派她跟你一起，可不是为了让你自个儿偷溜出去。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+  </Entries>
+</StringTableFile>

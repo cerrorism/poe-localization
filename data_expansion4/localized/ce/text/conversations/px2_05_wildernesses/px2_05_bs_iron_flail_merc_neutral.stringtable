@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<StringTableFile xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <Name>conversations\px2_05_wildernesses\px2_05_bs_iron_flail_merc_neutral</Name>
+  <EntryCount>4</EntryCount>
+  <Entries>
+    <Entry>
+      <ID>1</ID>
+      <DefaultText>[EN] "These people have no sense of humor. They pay well, though!"
+[ZH] ​“那些家伙没有一点幽默感。不过他们的待遇可不错！”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>2</ID>
+      <DefaultText>[EN] "If the boss says you're all right, you're all right."
+[ZH] ​“要是老板说你没问题，那你就没问题了。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>3</ID>
+      <DefaultText>[EN] "First with Baelorin, now Adaryc. You gonna turn up at all my jobs?"
+[ZH] ​“先是橘欧林，现在又是厄达克。你要在我所有的工作中出现吗？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>4</ID>
+      <DefaultText>[EN] "Always knew that Adaryc wasn't all there. ...Don't tell anyone I said that."
+[ZH] ​“我一直都知道那个厄达克神不守舍的。……别告诉其他人是我说的。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+  </Entries>
+</StringTableFile>

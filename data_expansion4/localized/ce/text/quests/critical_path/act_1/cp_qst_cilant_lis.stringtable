@@ -1,0 +1,112 @@
+<?xml version="1.0" encoding="utf-8"?>
+<StringTableFile xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <Name>quests\critical_path\act_1\cp_qst_cilant_lis</Name>
+  <EntryCount>15</EntryCount>
+  <Entries>
+    <Entry>
+      <ID>0</ID>
+      <DefaultText>[EN] The Ruins of Cilant Lîs
+[ZH] 锡兰尼斯遗迹</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>1</ID>
+      <DefaultText>[EN] Escape the ruins.
+[ZH] 逃出遗迹</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>2</ID>
+      <DefaultText>[EN] Get to Gilded Vale.
+[ZH] 前往饰金谷</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>10000</ID>
+      <DefaultText>[EN] I have narrowly escaped the strange and deadly wind that tore through the valley. But now I am trapped in the ancient ruins that the caravan master told us to stay clear of.
+[ZH] 我侥幸躲过了席卷山谷的诡异致命狂风。如今，我却被困在这座古老的遗址中，而这正是车队长再三叮嘱我们要避开的地方。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>10001</ID>
+      <DefaultText>[EN] I will have to find my way through the ruins to get to safety. 
+[ZH] 我必须找穿越这遗迹，到安全的地方去。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>10002</ID>
+      <DefaultText>[EN] I've made it out of the ruins. Hopefully I can find the road - and the way to Gilded Vale - somewhere around here.
+[ZH] 我终于从遗迹逃了出来。但愿我能在这附近找到通往饰金谷的路。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>20000</ID>
+      <DefaultText>[EN] I may not be alone in here. Perhaps I can find a weapon of some kind...
+[ZH] 这里可能还有别人。也许我该找个什么当作武器……</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>20001</ID>
+      <DefaultText>[EN] Heodan needs rest. There may be a quieter corner of the ruin where we can set up camp.
+[ZH] 席欧丹需要休息。遗迹中或许有僻静的角落，可以让我们扎营。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>20002</ID>
+      <DefaultText>[EN] I came upon a strange group of robed figures, gathered around what appears to be some kind of machine. Another man was there, speaking ritual words - their leader? He has departed, but the others block the path.
+[ZH] 我碰到了一群穿长袍的怪人，围在像是某种机器的东西旁边。还有一个人在那里，说着仪式用语——也许是他们的首领？他离开了，但其他人还挡着路。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>20003</ID>
+      <DefaultText>[EN] Heodan needs rest. There may be a quiet corner of the ruin where we can set up camp. Calisca, however, thinks we should keep moving.
+[ZH] 席欧丹需要休息。遗迹中或许有僻静的角落，可以让我们扎营。然而，卡莉莎认为我们应该继续前进。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>20004</ID>
+      <DefaultText>[EN] Heodan didn't make it. Looks like Calisca and I will have to continue on our own.
+[ZH] 席欧丹没能活下来。看来卡莉莎和我不得不继续赶路。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>20005</ID>
+      <DefaultText>[EN] My companions from the caravan didn't make it. I will have to venture through the ruins on my own.
+[ZH] 我那些车队的伙伴没能活下来。我不得不继续赶路。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>20006</ID>
+      <DefaultText>[EN] Calisca didn't make it. Looks like Heodan and I will have to continue on our own. 
+[ZH] 卡莉莎没能活下来。看来席欧丹和我不得不继续赶路。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>20009</ID>
+      <DefaultText>[EN] I've come across a section of tiles marked with peculiar symbols. There may be a clue about their meaning nearby.
+[ZH] 我偶然发现一部分砖瓦上标有独特的符号。附近也许能找到与这些符号意义有关的线索。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>30000</ID>
+      <DefaultText>[EN] I have escaped the ruins. Hopefully I can find the road - and the way to Gilded Vale - somewhere around here.
+[ZH] 我已经逃出了遗迹。但愿我能在这附近找到通往饰金谷的路。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+  </Entries>
+</StringTableFile>

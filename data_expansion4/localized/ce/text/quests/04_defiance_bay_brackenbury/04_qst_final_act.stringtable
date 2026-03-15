@@ -1,0 +1,273 @@
+<?xml version="1.0" encoding="utf-8"?>
+<StringTableFile xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <Name>quests\04_defiance_bay_brackenbury\04_qst_final_act</Name>
+  <EntryCount>38</EntryCount>
+  <Entries>
+    <Entry>
+      <ID>0</ID>
+      <DefaultText>[EN] The Final Act
+[ZH] 终幕</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>1</ID>
+      <DefaultText>[EN] Speak with the three contacts.
+[ZH] 和三名联系人谈谈</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>2</ID>
+      <DefaultText>[EN] Question Lumdala in Copperlane.
+[ZH] 到铜板巷质问纳达拉</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>3</ID>
+      <DefaultText>[EN] Investigate the hidden theater.
+[ZH] 调查隐蔽剧院</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>4</ID>
+      <DefaultText>[EN] Return to Kurren at Hadret House in Brackenbury.
+[ZH] 返回位于蕨堡区的哈德莱特大宅，去见库伦</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>6</ID>
+      <DefaultText>[EN] Get the details from Kurren at Hadret House in Brackenbury.
+[ZH] 在蕨堡区的哈德莱特大宅中向库伦了解更多情况</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>8</ID>
+      <DefaultText>[EN] Return to Kurren in Brackenbury.
+[ZH] 返回蕨堡区，去见库伦</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>9</ID>
+      <DefaultText>[EN] Meet with Kadal.
+[ZH] 和卡塔尔尔见面</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>10000</ID>
+      <DefaultText>[EN] Kurren, a Dunryd Row cipher, asked me to look into some disappearances that he's too busy to investigate. Kurren suspects that animancers are behind it, and he wants me to resolve the matter by any means I can.
+[ZH] 库伦，一名遁亚路的译灵使，请我调查数起近期的失踪事件。他自顾不暇，但怀疑与铸魂师有关。他要求我用任何手段解决这件事。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>10001</ID>
+      <DefaultText>[EN] Kurren told me about three missing individuals and the individuals who reported the disappearances. Oly, Lora, and Elcga might be worth talking to.
+[ZH] 库伦提到三位失踪者，以及向他报案的三名相关人员。他建议我分别与奥利、劳拉和伊尔佳谈谈。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>10002</ID>
+      <DefaultText>[EN] The evidence points toward a woman named Lumdala and a theater group called the Revel of Stars. There's an amphitheater in Copperlane; perhaps I can find her there.
+[ZH] 目前线索集中指向一名叫纳达拉的女子，还有一个叫“群星狂欢”的剧团。铜板巷有个露天剧场，也许我能在那里找到她。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>10003</ID>
+      <DefaultText>[EN] I should be able to finally discover the fate of the missing people in the hidden theater accessible through Lumdala's house.
+[ZH] 纳达拉的住处中藏有一条密道，通往地下剧院。失踪者的命运，应该能在那里揭晓。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>10004</ID>
+      <DefaultText>[EN] I discovered that the missing people were murdered by Lumdala during special 'performances' held in a hidden theater in the catacombs beneath Brackenbury.
+[ZH] 我发现那些失踪者，原来是被纳达拉在地下剧场的“特殊演出”中当场杀害，供贵族观众观赏。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>10006</ID>
+      <DefaultText>[EN] I told Kurren I didn't have time to help him. He told me to speak with him if I changed my mind.
+[ZH] 我告诉库伦，我没有时间帮助他，他说如果我改变了主意，就跟他说。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>10008</ID>
+      <DefaultText>[EN] The clues I collected all pointed to Lumdala, troupe leader of the Revel of Stars. However, since she's dead, the investigation is at a dead end. I should return to Kurren at Hadret House in Brackenbury and let him know what I've found.
+[ZH] 我收集到的所有线索都指向纳达拉，群星狂欢的领队。然而，既然她已死，这项调查也就走到了死胡同。我得返回蕨堡区的哈德莱特大宅的库伦那里，把我的发现告诉他。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>10009</ID>
+      <DefaultText>[EN] Kadal, one of Lumdala's fellow actors, wanted to speak to me in private at Lumdala's house in Copperlane. He indicated that Lumdala is more involved with the disappearances than she let on.
+[ZH] 剧团成员卡塔尔尔表示想私下与我谈话，约我在铜板巷的纳达拉家的家见面。他暗示纳达拉牵涉更深。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>20000</ID>
+      <DefaultText>[EN] Oly told me that a woman named Lumdala left with Lendry the last time he saw him. They were going to her home in Copperlane, somewhere near the northern end of the district.
+[ZH] 奥利告诉我，他最后一次见到兰德利时，是和一名叫纳达拉的女子一同离开，说是要回她位于铜板巷北端的住处。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>20001</ID>
+      <DefaultText>[EN] Lora told me that her sister Kora joined an acting troupe called the Revel of Stars before she disappeared.
+[ZH] 劳拉说，她的妹妹科拉加入了一个名为“群星狂欢”的剧团，之后便音讯全无。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>20003</ID>
+      <DefaultText>[EN] Lumdala became unwilling to speak with me once I asked her about the missing people. Perhaps I should check her residence for clues. She lives by the north gate of Copperlane.
+[ZH] 当我问及失踪者时，纳达拉立刻变得闭口不言。也许她的住处能找到更多线索。据说她就住在铜板巷北门附近。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>20004</ID>
+      <DefaultText>[EN] Elcga said that Kendal was an aspiring actor.
+[ZH] 伊尔佳说肯达尔是一个有抱负的演员。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>20005</ID>
+      <DefaultText>[EN] Lumdala told me about her foremost patron, a Brackenbury noble named Lord Gaderman. Dunryd Row would no doubt be interested in him, but I could also confront him myself.
+[ZH] 纳达拉向我透露，她的主要金主是一名名叫盖德曼的蕨堡区贵族。遁亚路肯定会对他感兴趣，但我也可以选择亲自面对他。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>20006</ID>
+      <DefaultText>[EN] Lord Gaderman begged me to blame the murders on Linete Reymont. He gave me her signet ring as evidence.
+[ZH] 盖德曼大人求我把罪责推给莉涅·雷蒙特，甚至交出她的家徽戒指作为“证据”。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>20007</ID>
+      <DefaultText>[EN] I overheard a heated discussion between Lumdala and someone named Kadal. It seemed that he wanted out of something - I'm not sure what - and agreed to meet her at her house to discuss the issue later.
+[ZH] 我隐隐约约听到纳达拉和名叫卡塔尔尔的某个人发生激烈的争吵。似乎他打算退出某事——我不确定是什么，而他们同意稍后在她家里再讨论这件事。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>20008</ID>
+      <DefaultText>[EN] Elcga mentioned that Kendal had started hanging around a woman involved with an acting troupe. She couldn't tell me the woman's name.
+[ZH] 伊尔佳提到，肯达尔最近经常与一位剧团女子来往，但她说不出对方的名字。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>20009</ID>
+      <DefaultText>[EN] Oly frequents a brothel in Ondra's Gift.
+[ZH] 奥利经常光顾昂德拉福地的妓院。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>20010</ID>
+      <DefaultText>[EN] Lora is a merchant in Copperlane.
+[ZH] 劳拉是铜板巷的一名商人。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>20011</ID>
+      <DefaultText>[EN] Elcga spends her time in Brackenbury.
+[ZH] 伊尔佳在蕨堡区生活。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>20012</ID>
+      <DefaultText>[EN] I slew Lumdala. She won't be holding any more special performances for her clients.
+[ZH] 我解决了纳达拉，她再也无法为客户安排任何“演出”了。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>20013</ID>
+      <DefaultText>[EN] Lord Gaderman is dead. His patronage of the murderous performances in the catacombs is over.
+[ZH] 盖德曼领主死了，他在地下墓穴演出的赞助也随之结束了。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>20014</ID>
+      <DefaultText>[EN] After confronting Lord Gaderman, I decided to let him go free. I can still tell Kurren about him if I choose, however.
+[ZH] 在与盖德曼领主对质后，我决定放他离开。不过，我依然可以向库伦告发他，如果我选择这样做的话。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>30000</ID>
+      <DefaultText>[EN] I told Kurren that Lumdala was behind the deaths of the three missing people. He thanked me for my part in resolving the matter and offered a reward.
+[ZH] 我告诉库伦，纳达拉是那三个消失的人的幕后黑手。他感谢我解决此案，并给予奖赏。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>30001</ID>
+      <DefaultText>[EN] I framed Linete Reymont for the murders. Kurren thanked me for solving this case and offered me a reward.
+[ZH] 我把莉涅·雷蒙特陷害为了凶手。库伦感谢我解决此案，并给予奖赏。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>30002</ID>
+      <DefaultText>[EN] I killed Kurren and put an end to his investigation.
+[ZH] 我杀了库伦，并把他的调查研究做完。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>30003</ID>
+      <DefaultText>[EN] I turned in Lord Gaderman, Lumdala's most important patron. Kurren thanked me for solving this case and offered me a reward.
+[ZH] 我供出了盖德曼领主的罪行，揭露他是纳达拉背后的幕后金主。库伦感谢我解决此案，并给予奖赏。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>30004</ID>
+      <DefaultText>[EN] I turned in both Lord Gaderman and Lumdala. Kurren thanked me for solving this case and offered me a reward.
+[ZH] 我把盖德曼大人和纳达拉的罪行都供了出来。库伦感谢我解决此案，并给予奖赏。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>30005</ID>
+      <DefaultText>[EN] Someone critically important to this quest has died.
+[ZH] 此任务中的某个重要人物已死亡。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>30006</ID>
+      <DefaultText>[EN] Someone critically important to this quest has died.
+[ZH] 此任务中的某个重要人物已死亡。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>30007</ID>
+      <DefaultText>[EN] Someone critically important to this quest has died.
+[ZH] 此任务中的某个重要人物已死亡。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+  </Entries>
+</StringTableFile>

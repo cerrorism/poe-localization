@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<StringTableFile xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+	<Name>conversations\px2_05_wildernesses\px2_05_si_bog_thorns</Name>
+	<NextEntryID>1</NextEntryID>
+	<EntryCount>7</EntryCount>
+	<Entries>
+
+		<Entry>
+			<ID>1</ID>
+			<DefaultText>​一堵由浓密藤蔓组成的墙从沼泽的泥地中升起。它们以不自然的扭曲绳索状生长，满布尖刺。
+
+虽然藤蔓之间有些缝隙，但要穿过去需要小心谨慎——而且得花点时间。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>2</ID>
+			<DefaultText>​[继续穿过]</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>3</ID>
+			<DefaultText>​[待在这里]</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>4</ID>
+			<DefaultText>​当你靠近藤蔓时，它们颤抖着从你面前退开，形成一条清晰的信道让你通过。
+
+你安全地通过了——却听到身后传来沙沙声，藤蔓重新封锁了信道，卷曲成一团紧密的荆棘与植被。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>5</ID>
+			<DefaultText>​虽然藤蔓高大且气势逼人，但它们似乎已失去了那种诡异的移动能力。荆棘丛中的缝隙允许通行。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>6</ID>
+			<DefaultText>​[继续穿过]</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>7</ID>
+			<DefaultText>​小心避开尖刺，你安然地穿过了藤蔓。</DefaultText>
+			<FemaleText/>
+		</Entry>
+	</Entries>
+</StringTableFile>

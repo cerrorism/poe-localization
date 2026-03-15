@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="utf-8"?>
+<StringTableFile xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <Name>conversations\00_dyrwood\00_cv_bridge_guard</Name>
+  <EntryCount>10</EntryCount>
+  <Entries>
+    <Entry>
+      <ID>1</ID>
+      <DefaultText>[EN] The guard gives you an appraising eye. "You've recently come to Dyrford, I take it. I don't suppose you saw a young elven noblewoman on the road. I'm stuck in this wretched place with the rest of my unit until we find her."
+[ZH] 守卫上下打量了你一眼。“你是刚来到鹿滩镇吧。我猜你在路上没见过一位年轻的精灵贵族小姐？我现在只能在这个鬼地方枯等，等我其余的伙伴找到那个女人。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>2</ID>
+      <DefaultText>[EN] "I haven't seen anyone like that." 
+[ZH] “没见过。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>3</ID>
+      <DefaultText>[EN] "Who is she?" 
+[ZH] “她是谁？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>4</ID>
+      <DefaultText>[EN] "Get out of my way." 
+[ZH] “别挡路。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>5</ID>
+      <DefaultText>[EN] "Same as everyone else in this blazing village." He sighs. "Perhaps you could go speak with Lord Harond at the inn anyway. He'll be grateful for the assistance, and it could be the locals'll open up to you about his daughter's disappearance more than they have to us."
+[ZH] “跟这鬼村里所有人说的一样。”他叹了口气。“不过你也许可以去旅店找找哈伦德领主谈谈。他会感激任何愿意帮忙的人——说不定村民们对你这个外人反而更愿意开口，谈谈他女儿失踪的事。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>6</ID>
+      <DefaultText>[EN] "Lady Aelys." He bites his lip. "She's the daughter of Lord Nestor Harond, and she's gone missing." He sighs. "Perhaps you could go speak with Lord Harond at the inn. He'll be grateful for the assistance, and it could be the villagers'll open up to you more than they have to us."
+[ZH] “伊莱丝小姐。”他咬了咬嘴唇。“她失踪了。她是奈斯托·哈伦德领主的女儿。”他叹了口气。“不过你也许可以去旅店找找哈伦德领主谈谈。他会感激任何愿意帮忙的人——说不定村民们对你这个外人反而更愿意开口，谈谈他女儿失踪的事。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>7</ID>
+      <DefaultText>[EN] He shakes his head, laughing humorlessly. "You're every bit as helpful as that innkeeper, Dengler. Yes, you'll fit right in this charming little dump. Beasts take the whole sullen lot of you."
+[ZH] 他摇了摇头，无声地笑了笑，语气中毫无愉悦可言。“你跟那旅馆老板邓格勒一样。你肯定能融入这迷人的小垃圾堆。让野兽来终结你这烂命吧。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>8</ID>
+      <DefaultText>[EN] "If you find Lady Aelys, escort her to the Dracogen Inn with all haste." 
+[ZH] “如果你找到了伊莱丝小姐，就请立刻护送她回龙酿酒馆。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>9</ID>
+      <DefaultText>[EN] The guard sighs with relief as he looks at you. "What are the odds. Stuck in this backwater only to meet the famed champion of Defiance Bay. Berath's Wheel brings mercy today, indeed."
+
+His demeanor grows serious. "Perhaps you could help. I don't suppose you saw a young elven noblewoman on the road. I'm stuck in this wretched place with the rest of my unit until we find her."
+[ZH] 守卫上下打量了你一眼，叹了口气。“这倒是稀奇，在这鸟不生蛋的地方居然碰上了反抗湾的捍卫者。看来贝拉斯之轮今天带来了一点仁慈。”
+
+他的神情随即变得严肃。“也许你能帮上忙。我猜你在路上没见过一位年轻的精灵贵族小姐？我们全队人都被困在这鬼地方，直到她被找到为止。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>10</ID>
+      <DefaultText>[EN] The guard gives you an appraising eye. "What are the odds. Stuck in this backwater only to meet a Kind Wayfarer. Berath's Wheel brings mercy today, indeed."
+
+His demeanor grows serious. "Perhaps you could help. I don't suppose you saw a young elven noblewoman on the road. I'm stuck in this wretched place with the rest of my unit until we find her."
+[ZH] 守卫上下打量了你一眼。“这倒是稀奇，在这鸟不生蛋的地方居然碰上了善行旅者。看来贝拉斯之轮今天带来了一点仁慈。”
+
+他的神情随即变得严肃。“也许你能帮上忙。我猜你在路上没见过一位年轻的精灵贵族小姐？我们全队人都被困在这鬼地方，直到她被找到为止。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+  </Entries>
+</StringTableFile>

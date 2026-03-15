@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="utf-8"?>
+<StringTableFile xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+	<Name>quests\12_twin_elms_oldsong\12_tsk_songs_of_the_wild</Name>
+	<NextEntryID>1</NextEntryID>
+	<EntryCount>14</EntryCount>
+	<Entries>
+		<Entry>
+			<ID>0</ID>
+			<DefaultText>野性之歌</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>1</ID>
+			<DefaultText>找到并捕获三个罕见的鸣禽</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>2</ID>
+			<DefaultText>返回遗颂区，去见迪勒姆。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>10000</ID>
+			<DefaultText>遗颂区的一位咏者迪勒姆正在寻找罕见的鸣禽。他声称，通过吞食这些稀有的鸟，他可以吸收其音乐的天性。他希望这将使他能够谱写一首巧夺天工的歌，以抵消在遗颂区的寒风。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>10001</ID>
+			<DefaultText>作为遗颂区的绒精人，迪勒姆十分想念被午霜的寒意所驱赶走的人群，他们曾经在广场中又跳又唱，十分热闹。
+
+迪勒姆认为，如果他可以吞食三只罕见的鸣禽的血肉，它们会加强他的精神，而他将能够把人群吸引回来。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>10002</ID>
+			<DefaultText>我为迪勒姆收集了三个特殊的鸣禽。我应该在双榆城的遗颂区交给他。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>20000</ID>
+			<DefaultText>迪勒姆给了我一些关于他搜索的鸟的有用的消息。
+
+提亚姆鸟在格兰芬瑟广受喜爱，通常被关在笼子里，但尽管如此，它们也依旧不常见。
+
+晶翼鸣鸟是一种倾向于生活在草丛中的小鸟，通常情况下是在大型魂珀附近，它的绿松石色泽的羽毛和石头混为一体。
+
+最后，迪勒姆想要一只云咏鸣鸟，这种鸟极为罕见，它们的巢穴只出现在艾尔·格兰芬瑟最高的山峰上。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>20001</ID>
+			<DefaultText>我在双榆城外的野境中找到了一只晶翼鸣鸟。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>20002</ID>
+			<DefaultText>我在炉歌区的寓所内发现了一只提亚姆鸟。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>20003</ID>
+			<DefaultText>在山顶，我在海丽娅神殿边上抓住了美丽的云咏鸣鸟。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>30000</ID>
+			<DefaultText>我找到了迪勒姆需要的三种鸣禽。我的努力使他非常高兴。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>30001</ID>
+			<DefaultText>在与海丽娅的牧师一番谈话后，我终于说服了迪勒姆，让他明白了“吃什么长什么”的这种说法是错误的。他看上去有点失望。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>30002</ID>
+			<DefaultText>在与一只罕见鸣禽的主人勒恩斯谈过之后，我明白了迪勒姆的计划是基于野绒精的迷信的。我说服了他，让他知道这计划是错误的，他很不情愿地放弃了这一想法。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>30003</ID>
+			<DefaultText>任务失败</DefaultText>
+			<FemaleText/>
+		</Entry>
+	</Entries>
+</StringTableFile>

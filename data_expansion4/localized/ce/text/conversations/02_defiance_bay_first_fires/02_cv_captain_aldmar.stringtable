@@ -1,0 +1,462 @@
+<?xml version="1.0" encoding="utf-8"?>
+<StringTableFile xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <Name>conversations\02_defiance_bay_first_fires\02_cv_captain_aldmar</Name>
+  <EntryCount>65</EntryCount>
+  <Entries>
+    <Entry>
+      <ID>15</ID>
+      <DefaultText>[EN] "That's all." 
+[ZH] “就这样。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>16</ID>
+      <DefaultText>[EN] Aldmar gives you an appraising eye. Judging by the scars on his face, he's lucky to be able to do that much. "Every day we get more from the hinterlands pouring into Defiance Bay. Keeps us busy on the watch, it does. You look like you're recently arrived yourself."
+[ZH] 阿尔玛给你发来了表示称赞的眼色。根据他脸上的伤疤来判断，他很幸运还能够做出这种动作。“每天都有无数内陆人来到反抗湾。这使得我们这些守卫变得十分繁忙。你看上去最近才刚来。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>18</ID>
+      <DefaultText>[EN] "I have information about Eorn." 
+[ZH] “我有爱欧恩的相关消息。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>19</ID>
+      <DefaultText>[EN] He glances around cautiously, then leans in towards you. He lowers his voice. "Eorn, you said? Well, what became of him?" 
+[ZH] 他小心地扫视周围，然后靠向你。他压低声音。“你说到了爱欧恩？唔，他怎么样了？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>20</ID>
+      <DefaultText>[EN] "He's hiding down in the catacombs under Copperlane. He should still be there." 
+[ZH] “他躲在铜板巷的地下墓穴里。他应该还在那里。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>21</ID>
+      <DefaultText>[EN] "I found him in the catacombs under Copperlane, and killed him there." 
+[ZH] “我在铜板巷的地下墓穴里找到并杀死了他。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>22</ID>
+      <DefaultText>[EN] He smiles grimly. "I see. I'll send a unit down into the catacombs to see to him." 
+[ZH] 他狰狞地笑了。“我明白了。我会派一个小队去地下墓穴来招呼好他。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>23</ID>
+      <DefaultText>[EN] "Well! Nicely done, then. Eorn seen to, and already buried at that. You've saved us a good deal of work." 
+[ZH] “好嘛！干得漂亮。看来，爱欧恩被搞定，而且已经葬身在那地方了。你真是帮我们省了不少事啊。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>24</ID>
+      <DefaultText>[EN] "You've done the Crucible Knights a real service, and we won't forget that. Here. Something for your troubles." 
+[ZH] “你为坩埚骑士做了很大贡献，我们是不会忘记的。给，这是一点辛苦费。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>25</ID>
+      <DefaultText>[EN] "I had to dig through the catacombs to find him. Surely that's worth a little more?" 
+[ZH] “我挖穿了地下墓穴才找了他。肯定能值得多给上一点吧？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>27</ID>
+      <DefaultText>[EN] "Happy to help. Farewell." 
+[ZH] “乐意效劳。再会吧。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>28</ID>
+      <DefaultText>[EN] "Suppose you're right. Place is crawling with foul things. Here you are." He nods sharply. "Again, you have our thanks." 
+[ZH] “你说得没错。那地方确实满是污秽东西。给。”他迅速点了点头。“给，我们对此表示感激。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>29</ID>
+      <DefaultText>[EN] "What do you mean, 'see to him'?" 
+[ZH] “你说‘招呼好他’是什么意思？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>30</ID>
+      <DefaultText>[EN] "Anything to help." 
+[ZH] “乐意效劳。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>31</ID>
+      <DefaultText>[EN] "You've done the Crucible Knights a real service, tracking him down. Here. Something for your troubles." 
+[ZH] “你找到了他，帮了坩埚骑士大忙。给。你的报酬。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>32</ID>
+      <DefaultText>[EN] "You have our thanks, friend." He nods sharply. "We don't forget a favor." 
+[ZH] “朋友，我们对此表示感谢。”他迅速点了点头。“你对我们的帮助，我们是不会忘记的。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>33</ID>
+      <DefaultText>[EN] "Was that subtle? I suppose you're new, here. Eorn got his little orlan fingers in a few too many pies, if you ask me. A man of politics, and with plenty of loud friends. Better all around if this goes nice and quiet, and Eorn gets the end he deserves." 
+[ZH] “很难懂吗？我猜你是新来的，对吧。用我的话说，就是爱欧恩的绒精小爪子伸到太多人的碗里面了。一个爱搞政治的男人，并且有一大堆多嘴的朋友。如果这事儿能够漂亮和安静地了结，让爱欧恩得到他应有的下场，那对大家来说都是好事。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>34</ID>
+      <DefaultText>[EN] "What? But that's horrible!" 
+[ZH] “什么？但那太残忍了！”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>35</ID>
+      <DefaultText>[EN] "I see. Well, I'm be going." 
+[ZH] “我明白了。好吧，我这就去。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>36</ID>
+      <DefaultText>[EN] He eyes you calmly, and shrugs. "That's politics for you." 
+[ZH] 他镇定地看着你，耸了耸肩。“那就是你的政治问题了。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>48</ID>
+      <DefaultText>[EN] "Tell me about the Crucible Knights."
+[ZH] “说说你们坩埚骑士的事。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>49</ID>
+      <DefaultText>[EN] "We're the defenders of Defiance Bay. We're not exactly a formal knighthood, but don't tell Commander Clyver I said that." He grins. "We were the first organized militia to oppose Aedyran rule, and today, we're the largest force in the city. Our soldiers undergo years of combat training, and our officers are required to have their souls read by that critter out in Dunryd Row."
+[ZH] “我们是反抗湾的守护者。严格说起来，我们也不算正统的骑士团——但别跟正法长克莱维说我这么讲。”他笑了笑。“我们是最早组织起来反抗聚鹿帝国统治的民兵队，现在成了全城规模最大的军事力量。我们士兵得接受数年的战斗训练，而想当军官，还得接受遁亚路那什么鬼灵魂检查。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>51</ID>
+      <DefaultText>[EN] "Looking for something? Or just knocking the dirt off your boots?"
+[ZH] “在找什么吗？还只是随便逛逛而已？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>53</ID>
+      <DefaultText>[EN] "What's this about Dunryd Row?"
+[ZH] “这关遁亚路什么事？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>54</ID>
+      <DefaultText>[EN] "I see."
+[ZH] “我明白了。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>55</ID>
+      <DefaultText>[EN] "Just a requirement of the Crucible Knights. So the higher-ups know there's nothing messy built in your soul's past." Aldmar widens his stance. "Keeping the ranks pure is fine by me, I just wish they were more careful in hiring their ciphers."
+[ZH] “那是加入坩埚骑士成员的规定之一。上头的人要确保你灵魂的过去里没藏着什么肮脏玩意。”阿尔玛站得更挺了些。“我觉得这样保持纯净挺好，我只是不太喜欢他们雇用的那些译灵使。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>56</ID>
+      <DefaultText>[EN] "What's wrong with their ciphers?"
+[ZH] “他们的译灵使有什么问题？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>57</ID>
+      <DefaultText>[EN] "Spit it out."
+[ZH] “直说。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>58</ID>
+      <DefaultText>[EN] He shifts his weight and glances at the empty halls. "They're mostly orlans. I'm sure they're talented enough, but you just can't trust them. Hostility's in their nature, and they've learned to hide it over the years." He frowns and crosses his arms. "All I'm saying is they should at least be supervised by other folk. That's reasonable enough, isn't it?"
+[ZH] 他换了个姿势，看了看空荡荡的走廊。“大多是绒精。我不否认他们能力可能不错，但你就是不能信任他们。他们天生有敌意，这么多年下来学会怎么掩饰罢了。”他皱起眉头、双手抱胸。“我只是觉得，至少应该安排其他人监督他们。这应该也不算过分吧？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>59</ID>
+      <DefaultText>[EN] "That's a horrible thing to say!"
+[ZH] “你这话太过分了！”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>60</ID>
+      <DefaultText>[EN] "If people treated them better, you wouldn't have to worry about them being so hostile."
+[ZH] “如果人们能更好得对待他们，你根本不用担心他们对人有怀有敌意。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>61</ID>
+      <DefaultText>[EN] "Glad to see we're so well-regarded by the city's protectors." 
+[ZH] “很高兴看到城里的保护者尊敬着我们。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>62</ID>
+      <DefaultText>[EN] "You're wrong." 
+[ZH] “你是错的。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>63</ID>
+      <DefaultText>[EN] "Sounds fair enough."
+[ZH] “说的也是。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>64</ID>
+      <DefaultText>[EN] "Maybe they've got the right idea."
+[ZH] “也许他们这么做是对的。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>65</ID>
+      <DefaultText>[EN] "That seems like an extreme position to take."
+[ZH] “这种看法也太偏激了吧。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>66</ID>
+      <DefaultText>[EN] Aldmar shrugs. "I'm just speaking the truth. Nowadays, it seems that's the biggest crime of all."
+[ZH] 阿尔玛耸了耸肩。“我只是说实话。现在这世道，实话反倒成了最大的罪。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>67</ID>
+      <DefaultText>[EN] Aldmar shrugs. "I'm just speaking the truth. Nowadays, it seems that's the biggest crime of all."
+[ZH] 阿尔玛耸了耸肩。“我只是说实话。现在这世道，实话反倒成了最大的罪。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>68</ID>
+      <DefaultText>[EN] "Exactly. But it seems like you can hardly make a simple statement like that without someone wanting to draw steel over it."
+[ZH] “就是嘛。不过你没法直接那么说，直说的话，总有人会拔剑相向。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>69</ID>
+      <DefaultText>[EN] "Who are you?"
+[ZH] “你是谁？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>70</ID>
+      <DefaultText>[EN] "A soldier of the Crucible Knights, and proud of it. I help keep everything running at the Keep so that Commander Clyver can focus on more important matters."
+[ZH] “我是坩埚骑士的士兵，这我很自豪。我负责让要塞里的一切顺利运作，好让正法长克莱维能专心处理更重要的事务。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>71</ID>
+      <DefaultText>[EN] "What goes on in Crucible Keep?"
+[ZH] “坩埚堡怎么了？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>72</ID>
+      <DefaultText>[EN] "This is the headquarters of the Crucible Knights, so it's where we store arms and armor as well as where many of our soldiers bunk."
+[ZH] “这是坩埚骑士的总部。武器和护甲的储藏地，士兵休息睡觉的地方。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>73</ID>
+      <DefaultText>[EN] "Commander Clyver's in the back, making plans. As usual." He scratches a scarred cheek. "You'll find the forge at the west end of the building, along with our master smith, Dunstan. There's also a shrine to the Golem, if you're the praying type."
+[ZH] “正法长克莱维就在里面。像往常一样，制定着计划。”他抓了抓他那伤横累累的脸。“西侧是锻炉房，铸师邓斯坦也在那里。这里还有‘魔像神’的圣坛，如果你想祈祷的话。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>91</ID>
+      <DefaultText>[EN] "What business brings you to the Keep?"
+[ZH] “你来堡垒所为何事？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>92</ID>
+      <DefaultText>[EN] "I'm looking for information on Eorn."
+[ZH] “我来寻找有关爱欧恩的消息。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>93</ID>
+      <DefaultText>[EN] He crosses his arms and spits. "Filthy little flea-picker. What did you want to know?"
+[ZH] 他插着手臂，吐了下唾沫。“肮脏的小猢狲。你想知道啥？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>94</ID>
+      <DefaultText>[EN] "Do you know where he is?"
+[ZH] “你知道他在哪里吗？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>95</ID>
+      <DefaultText>[EN] "How did he manage to kill a Knight of the Crucible?"
+[ZH] “他怎么有能耐杀掉坩埚骑士？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>96</ID>
+      <DefaultText>[EN] "That's all I wanted to know." 
+[ZH] “这就是我想知道的一切。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>97</ID>
+      <DefaultText>[EN] "Rumors say he fled to the catacombs after he murdered the Knight. As much as I'd love to string him up, I don't have anyone I can spare to go crawling in that filth to check for him."
+[ZH] “有传言说，他在杀害骑士后，逃到地下墓穴那去了。虽然我很想绞死他，不过我腾不出人手去那污秽地下墓穴找他。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>98</ID>
+      <DefaultText>[EN] "Now there's a question. Witnesses say he was drunk and arguing with the man. If I had to guess, I'd say the sneaky bastard had a weapon on him and took the justiciar by surprise. The coward ran off before anyone knew what he'd done."
+[ZH] “那的确令人疑惑。目击者说他喝醉了，在他和死者争论。要我猜的话，那狡猾混蛋肯定带着武器，然后趁那个正法士不备，杀了他。人们还没弄清他做了什么就逃跑了。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>99</ID>
+      <DefaultText>[EN] He shakes his head. "Watch your step in there today. Every man and woman in there is mourning fallen comrades, and some of them are just looking for an excuse."
+[ZH] 他摇了摇头。“你今天在那边言行谨慎一点吧。这里的每个人都在悼念倒下的同志们，而其中有些人正想找个借口呢。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>100</ID>
+      <DefaultText>[EN] He crosses his arms. "That filthy little..." He clears his throat and looks away. "Uh, what did you want to know?"
+[ZH] 他叉着手。“那肮脏的小……”他清了清嗓子，扭头看向别处。“呃，你想知道些什么？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>101</ID>
+      <DefaultText>[EN] Aldmar regards you a moment, his expression souring. "I'll say it plain - orlans aren't suited for the work. Hostility's in their nature, and it's hard for them to overcome it."
+[ZH] 阿尔玛盯着你看了一会，脸色更臭了。“我就直说吧——绒精不适合这工作。他们天生就对人有敌意，而克服那天性对他们来说可不容易。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>102</ID>
+      <DefaultText>[EN] "You've done a good enough job of it, maybe, but that just means you put the effort in. Most don't." He crosses his arms. "All I'm saying is that these ciphers ought to be supervised by other kith. That's reasonable enough, isn't it?" 
+[ZH] “你这事儿干得还算不错。不过那只能证明你花了心思。大数人则不。”他叉着手。“我只想说，这帮译灵使就该由其它人来监督。相当合理，不是吗？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>103</ID>
+      <DefaultText>[EN] "You've done a good enough job of it, maybe, but that just means you put the effort in. Most don't." He crosses his arms. "All I'm saying is that these ciphers ought to be supervised by other kith. That's reasonable enough, isn't it?" 
+[ZH] “你这事儿干得还算不错。不过那只能证明你花了心思。大数人则不。”他叉着手。“我只想说，这帮译灵使就该由其它人来监督。相当合理，不是吗？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>104</ID>
+      <DefaultText>[EN] "You know that well enough, I think. You can't help what you are - and neither can they." He crosses his arms. "All I'm saying is that these ciphers ought to be supervised by other folk. That's reasonable enough, isn't it?" 
+[ZH] “我觉得，你应该很清楚。你无法改变你是谁——而他们也一样。”他叉着手。“我只想说，应该由其他人来监督这帮译灵使。相当合理，不是吗？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>105</ID>
+      <DefaultText>[EN] He crosses his arms. "All I'm saying is that these ciphers ought to be supervised by other folk. That's reasonable enough, isn't it?" 
+[ZH] 他叉着手。“我只想说，应该有其他人来监督这帮译灵使。相当合理，不是吗？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>106</ID>
+      <DefaultText>[EN] "Don't give me that. It'd be better for everyone in the long run. Fewer... incidents means kith get along better." Aldmar shrugs. "I'm just speaking the truth. Nowadays, seems like that's the worst crime of all." 
+[ZH] “少来这套。就长远来看，这对所有人都更好。更少的……事故，意味着人们相处得更好。”阿尔玛耸了耸肩。“我只是说出了事实。如今，貌似那已经变成最大的罪过了。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>107</ID>
+      <DefaultText>[EN] "No need to take offense. I'm just speaking the truth." Aldmar shrugs. "Nowadays, seems like that's the worst crime of all." 
+[ZH] “不要生气。我实话实说而已。”阿尔玛耸了耸肩。“现在，那可是最大的罪恶。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>108</ID>
+      <DefaultText>[EN] "There, see? I'd even wager some of the ciphers at Dunryd Row would agree, if someone sat them down to explain things. But it seems like you can't make a simple statement around here without someone wanting to draw steel over it." 
+[ZH] “明白不？如果有人能让遁亚路那些译灵使坐下，好好解释一番的话，我相信他们之中肯定有人会同意的。但是你没法直接那么说，总有人会拔剑相向。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>109</ID>
+      <DefaultText>[EN] "Right. What can I do for you?" 
+[ZH] “没错。有什么可以为你效劳的？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>110</ID>
+      <DefaultText>[EN] "Actually, never mind."
+[ZH] “其实没啥。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>111</ID>
+      <DefaultText>[EN] Aldmar scowls. "What do you want, then?" 
+[ZH] 阿尔玛怒视着。“你想要什么？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+  </Entries>
+</StringTableFile>

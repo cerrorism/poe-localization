@@ -1,0 +1,222 @@
+<?xml version="1.0" encoding="utf-8"?>
+<StringTableFile xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <Name>conversations\px2_08_yenwood\px2_08_cv_messenger</Name>
+  <EntryCount>30</EntryCount>
+  <Entries>
+    <Entry>
+      <ID>2</ID>
+      <DefaultText>[EN] "Greetings, milord. I bear an urgent message from Chancellor Warrin of Defiance Bay. He requests that you meet with him at your earliest convenience in the Ducal Palace."
+[ZH] “你好，我的大人。我从反抗湾的瓦宁大臣那里带来了紧急消息。他请求你抽空尽快去公爵宫中与他会面。”</DefaultText>
+      <FemaleText>[EN] "Greetings, milady. I bear an urgent message from Chancellor Warrin of Defiance Bay. He requests that you meet with him at your earliest convenience in the Ducal Palace."
+[ZH] “你好，我的大人。我从反抗湾的瓦宁大臣那里带来了紧急消息。他请求你抽空尽快去公爵宫中与他会面。”</FemaleText>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>3</ID>
+      <DefaultText>[EN] "Caed Nua is mine."
+[ZH] “努亚堡是我的。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>4</ID>
+      <DefaultText>[EN] "The Gathbin family disagrees. As your claim is not based on lineage, an official ruling is required to remedy this dispute."
+[ZH] “加斯宾家族不同意。由于你的统治权并非继承而来，因此必须要有一次公开的官方裁决才能平息这场纷争。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>5</ID>
+      <DefaultText>[EN] "I'll go meet him, then."
+[ZH] “那我就去见他。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>6</ID>
+      <DefaultText>[EN] "Who's Chancellor Warrin?"
+[ZH] “谁是瓦宁大臣？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>7</ID>
+      <DefaultText>[EN] "He's an arbiter of legal matters for Erl Bademar of the Grasp."
+[ZH] “他是攫取郡巴德马伯爵的法律仲裁者。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>8</ID>
+      <DefaultText>[EN] "The chancellor will await you in the records room of the ducal palace in First Fires." The messenger bows then strides away.
+[ZH] “大臣会在火源区的公爵宫的档案室等你。”信使鞠躬并退下了。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>9</ID>
+      <DefaultText>[EN] "Pardon the intrusion, milord. Chancellor Warrin urgently requests that you meet him at the Charred Barrel in Brackenbury."
+[ZH] “请原谅我的冒失，我的大人。瓦宁大臣急切地想要与您在蕨堡区的焦木桶酒馆会面。”</DefaultText>
+      <FemaleText>[EN] "Pardon the intrusion, milady. Chancellor Warrin urgently requests that you meet him at the Charred Barrel in Brackenbury."
+[ZH] “请原谅我的冒失，我的女士。瓦宁大臣急切地想要与您在蕨堡区的焦木桶酒馆会面。”</FemaleText>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>10</ID>
+      <DefaultText>[EN] "Is it about Caed Nua again?"
+[ZH] “又是关于努亚堡吗？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>11</ID>
+      <DefaultText>[EN] "I'll meet with the chancellor when I can."
+[ZH] “我会找机会去见大臣的。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>12</ID>
+      <DefaultText>[EN] "I don't know. My apologies, milord. I am merely a messenger."
+[ZH] “我不知道。抱歉，我的大人。我只是个信使。”</DefaultText>
+      <FemaleText>[EN] "I don't know. My apologies, milady. I am merely a messenger."
+[ZH] “我不知道。抱歉，我的女士。我只是个信使。”</FemaleText>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>13</ID>
+      <DefaultText>[EN] The messenger bows and leaves.
+[ZH] 信使鞠躬退下了。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>14</ID>
+      <DefaultText>[EN] "Why isn't the chancellor meeting me at the palace?"
+[ZH] “大臣为什么不和我在宫殿里见面呢？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>15</ID>
+      <DefaultText>[EN] "Perhaps the chancellor is meeting with you in an unofficial capacity. It happens from time to time."
+[ZH] “也许大臣想要以非官方的方式和你见一见，这种做法很常见。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>16</ID>
+      <DefaultText>[EN] "Your claim on Caed Nua has been called into question by the Gathbin family. Erl Bademar has issued a ruling on the matter, but both you and Lord Gathbin must be present."
+[ZH] “你对努亚堡的所有权主张引起了加斯宾家族的不满。巴德马伯爵已经对此事作出裁决，但你和加斯宾领主双方都必须出席。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>17</ID>
+      <DefaultText>[EN] "Tell me about this Lord Gathbin."
+[ZH] “给我说说加斯宾领主的事情。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>18</ID>
+      <DefaultText>[EN] "An old Aedyran lineage, I believe." He looks around the Great Hall. "The former lord of this stronghold, a distant relative of Lord Gathbin, allied himself with the losing side during the War of Defiance."
+[ZH] “一个显赫的聚鹿家族成员。”他看着周围的主厅。“这一要塞的前任统治者，加斯宾领主的远亲，他们曾在反抗之战中互为盟友。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>19</ID>
+      <DefaultText>[EN] "He's the legal arbiter for Erl Bademar, lord of the Grasp. I believe you've made his acquaintance at the Ducal Palace."
+[ZH] “他是攫取郡统治者巴德马伯爵的仲裁者。我想你应该已经在公爵宫里见过他了。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>20</ID>
+      <DefaultText>[EN] "Remind me who Chancellor Warrin is."
+[ZH] “给我说说哪位是瓦宁大臣。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>21</ID>
+      <DefaultText>[EN] "The Grasp?"
+[ZH] “攫取郡？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>22</ID>
+      <DefaultText>[EN] "Ah, right, you're a foreigner. My apologies."
+[ZH] “哦，对了，你是外来的。抱歉抱歉。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>23</ID>
+      <DefaultText>[EN] "The Grasp is the erldom this keep resides in, one of seven Dyrwoodan erldoms, to be precise. Erl Bademar is the reigning lord of the Grasp."
+[ZH] “攫取郡就是这个城堡的所在地，更确切地说，它是七大鹿林伯爵领中的一个。巴德马伯爵是攫取郡的统治者。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>25</ID>
+      <DefaultText>[EN] "Chancellor Warrin is much more knowledgeable about such things. I am certain he can shed more light on any questions you may have."
+[ZH] “瓦宁大臣对这些事情十分了解。我想他一定能解除你心中的疑惑。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>26</ID>
+      <DefaultText>[EN] You notice a bead of sweat trickle from the messenger's brow.
+[ZH] 在信使鞠躬时，你发现他的额头在流汗。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>27</ID>
+      <DefaultText>[EN] The messenger stares at the ground, avoiding eye contact.
+[ZH] 信使站在一旁，避免和你进行眼神交流。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>28</ID>
+      <DefaultText>[EN] The messenger bows stiffly. As he exits the chamber he gives an audible sigh of relief before the doors slam shut behind him.
+[ZH] 信使轻轻鞠了一躬。当他离开房间，身后房门关上的时候，他松了一口气。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>29</ID>
+      <DefaultText>[EN] "You look nervous."
+[ZH] “你看上去很紧张。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>30</ID>
+      <DefaultText>[EN] "Apologies, milord. I'm just a bit under the weather."
+[ZH] “大人恕罪，我身子有些不适。”</DefaultText>
+      <FemaleText>[EN] "Apologies, milady. I'm just a bit under the weather."
+[ZH] “夫人恕罪，我身子有些不适。”</FemaleText>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>31</ID>
+      <DefaultText>[EN] "The... decorations, hanging outside the castle are a bit unnerving, milord. My apologies."
+[ZH] “那些……挂在城堡外的装饰品，看得我心里发毛，大人。请见谅。”</DefaultText>
+      <FemaleText>[EN] "The... decorations, hanging outside the castle are a bit unnerving, milady. My apologies."
+[ZH] “那些……挂在城堡外的装饰品，看得我心里发毛，夫人。请见谅。”</FemaleText>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>32</ID>
+      <DefaultText>[EN] "I bear a message from the ducal palace."
+[ZH] “我从公爵宫给您带来一个消息。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+  </Entries>
+</StringTableFile>

@@ -1,0 +1,126 @@
+<?xml version="1.0" encoding="utf-8"?>
+<StringTableFile xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <Name>quests\px2_00_stalwart_village\px2_00_qst_tax_collector</Name>
+  <EntryCount>17</EntryCount>
+  <Entries>
+    <Entry>
+      <ID>0</ID>
+      <DefaultText>[EN] Risk Tolerance
+[ZH] 风险承受能力</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>1</ID>
+      <DefaultText>[EN] Meet Nesta in the Gref's Rest in Stalwart Village.
+[ZH] 在坚忍村的总督居与奈斯塔见面</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>2</ID>
+      <DefaultText>[EN] Meet Nesta outside the fishery in Stalwart Village.
+[ZH] 在坚忍村外的渔场与奈斯塔见面</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>3</ID>
+      <DefaultText>[EN] Meet Nesta in the Stalwart mines in Stalwart Village.
+[ZH] 在坚忍村的坚忍村采矿场与奈斯塔见面</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>4</ID>
+      <DefaultText>[EN] Meet Nesta at the White Forge in Durgan's Battery.
+[ZH] 在锻钢要塞的白铸炉与奈斯塔见面</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>5</ID>
+      <DefaultText>[EN] Rescue Nesta from the brigands outside Durgan's Battery.
+[ZH] 从锻钢要塞外的强盗手中救出奈斯塔</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>6</ID>
+      <DefaultText>[EN] Meet Nesta at the White Forge in Durgan's Battery.
+[ZH] 在锻钢要塞的白铸炉与奈斯塔见面</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>7</ID>
+      <DefaultText>[EN] Return to Tarfos.
+[ZH] 回去见塔佛斯</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>10000</ID>
+      <DefaultText>[EN] Mayor Tarfos wants me to escort Nesta around Stalwart and help hammer out the terms for a trade agreement with Defiance Bay. Tarfos has no confidence in his own negotiation abilities, so he wants me to handle it instead.
+[ZH] 塔佛斯村长希望我能护送奈斯塔在坚忍村转悠，并琢磨出和反抗湾的交易条款。塔佛斯对自己的谈判能力没有信心，所以他希望我能代替他。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>10001</ID>
+      <DefaultText>[EN] Nesta is waiting for me inside the Gref's Rest. I'll have to meet with her to start the trade negotiation.
+[ZH] 奈斯塔在总督居内等着我。我必须和她见面，以开始贸易谈判。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>10002</ID>
+      <DefaultText>[EN] Nesta wants to meet me outside the fishery in Stalwart Village. She said something about the fishery's operation being a liability to Stalwart's prosperity.
+[ZH] 奈斯塔想在坚忍村外的渔场和我见面。她说渔场的运作在拖坚忍村繁荣的后腿。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>10003</ID>
+      <DefaultText>[EN] Nesta has moved on to the Stalwart mines to assess the security of the mines. She'll be waiting for me near the foreman's office.
+[ZH] 奈斯塔前往坚忍村采矿场评估安全性。她会在工头办公室附近等我。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>10004</ID>
+      <DefaultText>[EN] Nesta wants to meet at the White Forge in Durgan's Battery. She has concerns about the skill of the smiths assigned to the Forge.
+[ZH] 奈斯塔想在锻钢要塞的白铸炉和我见面。她担心被分配到锻炉铁匠的能力。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>10005</ID>
+      <DefaultText>[EN] Nesta is being pursued by brigands outside Durgan's Battery. I doubt she can handle them on her own.
+[ZH] 奈斯塔被锻钢要塞外的强盗追着。我猜她独自不能对付那些强盗。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>10006</ID>
+      <DefaultText>[EN] Now that the incident with the brigands is over, Nesta has resumed her journey to the White Forge in Durgan's Battery. She says she'll meet me there.
+[ZH] 现在强盗的事情结束了，奈斯塔继续前往锻钢要塞的白铸炉。她说她会在那见我。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>10007</ID>
+      <DefaultText>[EN] I negotiated a rough draft of the trade agreement with Nesta. Tarfos will be eager to hear how things turned out. He should still be waiting near the mines in Stalwart.
+[ZH] 我和奈斯塔达成了一份交易条款草稿。塔佛斯肯定很想知道结果。应该还在坚忍村的采矿场等着。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>30000</ID>
+      <DefaultText>[EN] I successfully negotiated a trade agreement between Stalwart and Defiance Bay.
+[ZH] 我成功达成了坚忍村和反抗湾之间的交易协定。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+  </Entries>
+</StringTableFile>

@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<StringTableFile xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <Name>conversations\px4\px4_cv_sabre_of_the_seas</Name>
+  <EntryCount>4</EntryCount>
+  <Entries>
+    <Entry>
+      <ID>1</ID>
+      <DefaultText>What initially appears a stunted, twisted branch protrudes from among the gnarled roots of the massive tree. A cursory examination, however, reveals it to be the hilt of a weapon, its blade driven deep into the wood.</DefaultText>
+      <FemaleText />
+      <GenderNeutralText />
+    </Entry>
+    <Entry>
+      <ID>2</ID>
+      <DefaultText>[Take the weapon.]</DefaultText>
+      <FemaleText />
+      <GenderNeutralText />
+    </Entry>
+    <Entry>
+      <ID>3</ID>
+      <DefaultText>[Leave it be.]</DefaultText>
+      <FemaleText />
+      <GenderNeutralText />
+    </Entry>
+    <Entry>
+      <ID>4</ID>
+      <DefaultText>Wrapping your fingers around the grip, you heave upon the weapon, only to find it slide free with surprising ease. As you draw it, water runs from its tip like blood, dripping across the dirt at the tree's base. 
+
+The sabre glistens even in the gloom of Gilded Vale, its curved length beaded with moisture.</DefaultText>
+      <FemaleText />
+      <GenderNeutralText />
+    </Entry>
+  </Entries>
+</StringTableFile>

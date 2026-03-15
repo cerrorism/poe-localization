@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<StringTableFile xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <Name>conversations\01_defiance_bay_copperlane\01_bs_tavern_patron_female_04</Name>
+  <EntryCount>4</EntryCount>
+  <Entries>
+    <Entry>
+      <ID>1</ID>
+      <DefaultText>[EN] "It's a good place to unwind between jobs. Sometimes, I even find new ones."
+[ZH] ​“这是个在工作之间放松放松的好地方。有时候，甚至找到了新的工作。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>2</ID>
+      <DefaultText>[EN] "Sure, it's respectable. That just means kith settle their arguments outside."
+[ZH] ​“是啊，可敬。那只意味着人们去外面解决他们的争论。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>3</ID>
+      <DefaultText>[EN] "Rumor has it the original owner was on a ship that sank near Rauatai."
+[ZH] ​“传言说原来的主人在努瓦泰附近沉船遇难了。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>4</ID>
+      <DefaultText>[EN] "That's how that aumaua there got her job. Protects the loudest mouth here."
+[ZH] ​“这个海裔就是这么得到了她的工作的。保护这里最响亮的嘴巴。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+  </Entries>
+</StringTableFile>

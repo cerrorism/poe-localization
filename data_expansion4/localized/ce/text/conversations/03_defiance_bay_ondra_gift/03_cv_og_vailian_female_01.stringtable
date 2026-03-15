@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<StringTableFile xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <Name>conversations\03_defiance_bay_ondra_gift\03_cv_og_vailian_female_01</Name>
+  <EntryCount>3</EntryCount>
+  <Entries>
+    <Entry>
+      <ID>2</ID>
+      <DefaultText>[EN] "This place stinks of rotten fish, whatever these Dyrwoodans may think."
+[ZH] ​“这地方散发着烂鱼的腥臭味，不管这些鹿林人怎么想。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>3</ID>
+      <DefaultText>[EN] "A touch of sophistication would do much good around here."
+[ZH] ​“在这儿温文尔雅的性子会很有用。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>4</ID>
+      <DefaultText>[EN] The sailor sniffs the salty air and turns her head to the side in disdain.
+[ZH] ​水手嗅了嗅含盐的空气，然后轻蔑地把头转向一边。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+  </Entries>
+</StringTableFile>

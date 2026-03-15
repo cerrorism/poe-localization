@@ -1,0 +1,123 @@
+<?xml version="1.0" encoding="utf-8"?>
+<StringTableFile xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <Name>quests\px2_00_stalwart_village\px2_00_qst_lost_child</Name>
+  <NextEntryID>1</NextEntryID>
+  <EntryCount>23</EntryCount>
+  <Entries>
+    <Entry>
+      <ID>0</ID>
+      <DefaultText>Wild Mylla</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>1</ID>
+      <DefaultText>Find Mylla.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>2</ID>
+      <DefaultText>Return to Royse in Stalwart.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>10000</ID>
+      <DefaultText>Royse can't seem to find her daughter, Mylla.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>10001</ID>
+      <DefaultText>Mylla's been getting herself into trouble around Stalwart lately. Her mother, Royse, hasn't seen her but mentioned that she's been bothering Hamond, the new shopkeeper.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>10002</ID>
+      <DefaultText>I got Mylla safely out of the wicht cave. Royse will be waiting for her in Stalwart.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>20000</ID>
+      <DefaultText>Hamond hasn't seen Mylla, but he saw Asca scolding her the other day. Asca's usually by the yurt just south of Hamond's shop.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>20001</ID>
+      <DefaultText>Asca mentioned that Mylla doesn't seem to have a lot of guidance. Her father, Lödgar, works at Durgan's Battery and has had trouble keeping a job. Mylla got in trouble recently for visiting him, and she's been hanging around the village temple ever since.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>20002</ID>
+      <DefaultText>At the temple, Engrim said that Mylla likes to sit by the furnace and draw. He worries that she's lonely without any friends her own age.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>20003</ID>
+      <DefaultText>I found Whitestone Hollow. The cave Mylla drew must be nearby.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>20004</ID>
+      <DefaultText>The farmers of Whitestone Hollow haven't seen any children, though they warned that something's been killing a lot of deer lately.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>20005</ID>
+      <DefaultText>I told Lödgar about Mylla's disappearance. He ran off to look for her.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>20006</ID>
+      <DefaultText>I found one of Mylla's drawings at the temple. It depicts children playing near a cave. I should ask someone who knows Mylla well to see if they know more about this place.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>20007</ID>
+      <DefaultText>The place Mylla drew is somewhere in Whitestone Hollow.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>20008</ID>
+      <DefaultText>I told Lödgar about Mylla's disappearance, but I convinced him to stay at Durgan's Battery and let me look for her.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>20009</ID>
+      <DefaultText>Royse mentioned that her husband, Lödgar, is stationed at Durgan's Battery. She told me not to mention Mylla's disappearance to him.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>20010</ID>
+      <DefaultText>Hamond is dead and no longer of any use.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>20011</ID>
+      <DefaultText>Asca is dead and no longer of any use.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>20012</ID>
+      <DefaultText>Engrim is dead and no longer of any use.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>30000</ID>
+      <DefaultText>Mylla had befriended a group of wichts and was hanging around their cave. I returned her to Stalwart.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>30001</ID>
+      <DefaultText>Mylla had befriended a group of wichts. I returned her to Stalwart, but Lödgar lost his job when he went looking for her.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>30002</ID>
+      <DefaultText>Mylla had befriended a group of wichts. Unfortunately, they killed Lödgar when he went looking for her. I've returned the girl safely to Stalwart now.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>30003</ID>
+      <DefaultText>Mylla had befriended a group of wichts and was hanging around their cave. I returned her to Stalwart. Before I left, she told me about a "bubble hat" hidden in Whitestone Hollow by some large roots.</DefaultText>
+      <FemaleText />
+    </Entry>
+  </Entries>
+</StringTableFile>

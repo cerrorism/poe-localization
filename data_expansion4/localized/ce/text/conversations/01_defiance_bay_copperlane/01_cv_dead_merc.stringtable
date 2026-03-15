@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="utf-8"?>
+<StringTableFile xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <Name>conversations\01_defiance_bay_copperlane\01_cv_dead_merc</Name>
+  <EntryCount>6</EntryCount>
+  <Entries>
+    <Entry>
+      <ID>1</ID>
+      <DefaultText>[EN] As you approach the dead man, you can feel the faint traces of his soul lingering, a stunned uncertainty holding it in place.
+
+When you near, without warning, the soul hurries toward you, as though you were a solitary light in the dank gloam of this place come to usher it away. Its essence invades your consciousness.
+[ZH] ​当你靠近那具尸体，你能感受到他虚弱的灵魂在周围游荡，一种未知的恐惧占据着那地方。
+
+你离尸体更近了，毫无征兆下，那灵魂便朝你扑面而来，仿佛把你当成一道即将照亮这片阴暗潮湿之地的孤光。它的灵魂精粹入侵你的意识。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>9</ID>
+      <DefaultText>[EN] Ahead is another figure dressed like you, traveling in the same direction. You don't know his name, and that's how it's supposed to be.
+
+Out of the darkness, something monstrous grabs the other figure. You turn to flee but find yourself face-to-face with a troll. The panic pounding through your brain is interrupted by razor-edged teeth and claws.
+[ZH] ​前面有个人的穿着打扮和你神似，你们朝着同一方向走去。你不知道他的名字，而事实就是这样。
+
+黑夜之中，又有巨大的什么东西抓走了另一个人。你转身逃跑但是发现一头巨怪就站在你的对面。你被它那刀子锋利般的牙齿和利爪吓坏了，脑袋突然一片空白。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>10</ID>
+      <DefaultText>[EN] You snap yourself out of the dead man's memory. The corpse lies on the damp and grimy ground. His hood and mask are missing and his clothes are shredded.
+[ZH] ​你从那具尸体的记忆之中挣脱出来。尸体躺在潮湿肮脏的地面上。他的头巾和面具不见了，并且他的衣服也被切烂。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>12</ID>
+      <DefaultText>[EN] [Leave.]
+[ZH] ​[离开]</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>14</ID>
+      <DefaultText>[EN] You are in a different body now, walking deeper into the catacombs, cloaked in a dark robe with a mask pulled over your face. You're following a familiar path along the canal, heading to a room built around a statue of a figure wearing a robe much like yours. Others await, clothed in hoods and shadows.
+[ZH] ​你现在换了一个躯体，走进地下墓穴深处，身体藏在长袍内，面具遮住了整个脸。你正沿着水渠走过熟悉的小道，前往那间矗立在人物雕像附近的房子，那具雕像穿着一件和你相似的长袍。其他戴着头巾的人等候着你。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>15</ID>
+      <DefaultText>[EN] Trigger Conv Node 15
+[ZH] </DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+  </Entries>
+</StringTableFile>

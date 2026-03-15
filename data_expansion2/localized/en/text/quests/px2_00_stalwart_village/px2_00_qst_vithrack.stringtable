@@ -1,0 +1,148 @@
+<?xml version="1.0" encoding="utf-8"?>
+<StringTableFile xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <Name>quests\px2_00_stalwart_village\px2_00_qst_vithrack</Name>
+  <NextEntryID>1</NextEntryID>
+  <EntryCount>28</EntryCount>
+  <Entries>
+    <Entry>
+      <ID>0</ID>
+      <DefaultText>Whispers in the Dark</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>1</ID>
+      <DefaultText>Search for the missing miners.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>2</ID>
+      <DefaultText>Explore the East Mines</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>3</ID>
+      <DefaultText>Explore the vithrack encampment.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>4</ID>
+      <DefaultText>Deal with the Radiant Spore</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>5</ID>
+      <DefaultText>Return to Foreman Ismey.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>10000</ID>
+      <DefaultText>Gamel, a worker in the Stalwart Mines, has been apprehended for murder. Foreman Ismey believes that Gamel may also be responsible for a recent string of disappearances.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>10001</ID>
+      <DefaultText>Foreman Ismey asked me to look into the disappearance of several miners. She suggested I start by questioning Gamel, who is being held in the Foreman's quarters just left of the entrance to the mines.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>10002</ID>
+      <DefaultText>All of the information I've gained points towards the eastern mines. My search should continue there, just past the mining shaft.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>10003</ID>
+      <DefaultText>One of the spider tunnels bored into the walls of the mines has led me to a large Vithrack encampment. Perhaps this has something to do with the miners' disappearance.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>10004</ID>
+      <DefaultText>A large, fungal organism called a Radiant Spore has burrowed into the vithrack common house. It is gradually taking over the minds of the settlement's vithrack, and influencing the miners through them in turn. I will have to deal with this creature if I want to free the Vithrack or the miners from its control.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>10005</ID>
+      <DefaultText>I have dealt with the Radiant Spore, and the vithrack should no longer be a threat to the mines. Ismey will want to hear of my success.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>20000</ID>
+      <DefaultText>I came upon a sealed door with no visible means of entry. A glyph above the door hums a strange tone.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>20001</ID>
+      <DefaultText>I encountered a Vithrack named Terenat. He was being held captive for hiding the key to the common house from his fellow vithrack, seeking to prevent their infection from spreading further. He told me the key was hidden in the nests just south of here.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>20002</ID>
+      <DefaultText>I found a crystal in the Vithrack nests. I may be able to use it to open the sealed door.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>20003</ID>
+      <DefaultText>Apparently Gamel is not the only miner to be exhibiting strange behavior. Teryc suspects the sulfur mine itself may be having some adverse effect on the workers. He suggests that I look for the missing miners to the east, where the bulk of the sulfur mining takes place.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>20004</ID>
+      <DefaultText>Gamel said that he remembers being found by Teryc, a fellow worker, but has no recollection of the day's events prior to that. He mentioned that Teryc is currently dealing with a cave-in at the tunnel to the north.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>20005</ID>
+      <DefaultText />
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>20006</ID>
+      <DefaultText>Cillan, the overseer of the sulfur mining operation, ordered her constructs to attack me. I was forced to kill her.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>20007</ID>
+      <DefaultText>I found Cillan, the overseer of the sulfur mining operation, in a strange daze. She ordered her constructs to attack me. Fortunately, I was able to spare her life.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>20008</ID>
+      <DefaultText>Ismey mentioned that the body of one of the victims, Sameth, could be found in the tunnel to the east. </DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>20009</ID>
+      <DefaultText>Sameth's corpse bears the evidence of a savage attack. His throat was torn out, and scratches cover his face. His hands are, oddly enough, stained yellow.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>20010</ID>
+      <DefaultText>I overheard one of the miners mumbling about a crystal of some kind. He seemed to be in some kind of stupor.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>20011</ID>
+      <DefaultText>I encountered a vithrack who appeared to be very determined to find a certain crystal.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>30000</ID>
+      <DefaultText>Someone critical to this quest has died.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>30001</ID>
+      <DefaultText>While investigating the strange occurrences at the Stalwart Mines, I discovered that the culprit was a Radiant Spore - a fungal growth with the power to influence minds. It had taken control over a vithrack colony, and through them it was able to influence the miners in the tunnels above. I slew the Radiant Spore, putting an end to its control and securing the mines. </DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>30002</ID>
+      <DefaultText>While investigating the strange occurrences at the Stalwart Mines, I discovered that the culprit was a Radiant Spore - a fungal growth with the power to influence minds. It had taken control over a vithrack colony, and through them it was able to influence the miners in the tunnels above. I slew the Radiant Spore, putting an end to its control and securing the mines. </DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>30003</ID>
+      <DefaultText>While investigating the strange occurrences at the Stalwart Mines, I discovered that the culprit was a Radiant Spore - a fungal growth with the power to influence minds. It had taken control over a vithrack colony, and through them it was able to influence the miners in the tunnels above. I slew the Radiant Spore, putting an end to its control and securing the mines. Ismey was glad to hear that the situation has been resolved.</DefaultText>
+      <FemaleText />
+    </Entry>
+  </Entries>
+</StringTableFile>

@@ -1,0 +1,185 @@
+<?xml version="1.0" encoding="utf-8"?>
+<StringTableFile xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <Name>quests\01_defiance_bay_coppleane\01_qst_two_story</Name>
+  <EntryCount>22</EntryCount>
+  <Entries>
+    <Entry>
+      <ID>0</ID>
+      <DefaultText>[EN] A Two Story Job
+[ZH] 双重情节的任务</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>1</ID>
+      <DefaultText>[EN] Tell somebody about the plot.
+[ZH] 把计划告诉某个人。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>2</ID>
+      <DefaultText>[EN] Recover Abrecan Doemenel's note.
+[ZH] 取回阿博瑞肯·多伊门内的笔记。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>3</ID>
+      <DefaultText>[EN] Return the note to Abrecan.
+[ZH] 把笔记还给阿博瑞肯。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>4</ID>
+      <DefaultText>[EN] Steal the Heart of White March.
+[ZH] 偷取白际山之心。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>5</ID>
+      <DefaultText>[EN] Steal the Heart of White March.
+[ZH] 偷取白际山之心。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>6</ID>
+      <DefaultText>[EN] Give the Heart of White March to Abrecan.
+[ZH] 把白际山之心给阿博瑞肯。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>10000</ID>
+      <DefaultText>[EN] I've learned of a plot to rob a Brackenbury nobleman, Lord Reymont, and a letter that describes the plans in detail.
+[ZH] 我得知了一个偷窃蕨堡区的贵族雷蒙特领主的计划，还找到了一个详细描述该计划的信件。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>10001</ID>
+      <DefaultText>[EN] I unintentionally thwarted the would-be thieves when I stumbled upon their hideout. Their note lays out instructions for breaking into Lord Reymont's manor and stealing something called the Heart of the White March. 
+
+The letter would probably be of interest to both Lord Reymont and someone with the initials "AD."
+[ZH] 我无意中闯入了窃贼的藏身之处，彻底打乱了他们的计划。他们留下的笔记详细描述了闯入雷蒙特领主的府邸并窃取白际山之心的指示。
+
+这信件可能会让雷蒙特领主或那个名字前缀为“AD”的人的兴趣。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>10002</ID>
+      <DefaultText>[EN] Abrecan Doemenel hired a group of thieves to break into Lord Reymont's manor. Unfortunately, they have a letter that ties him to the crime.
+
+He told me they have a hideout in Copperlane.
+[ZH] 阿博瑞肯·多伊门内雇用了一群盗贼以闯入雷蒙特领主的府邸。不幸的是，他们有一封信件把这起犯罪与他联系起来。
+
+他告诉我，这群盗贼藏身于铜板巷。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>10003</ID>
+      <DefaultText>[EN] I retrieved Abrecan's note from the thieves. He's expecting me to bring it back to him. 
+
+Then again, if I inform Lord Reymont of the plot to steal the Heart of the White March, he might reward my honesty.
+[ZH] 我从小偷的手里得到了阿博瑞肯的笔记。他希望我把这个带给他。
+
+如果我告诉雷蒙特领主这个偷窃白际山之心的计划，他或许会奖赏我的坦诚。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>10004</ID>
+      <DefaultText>[EN] I returned the letter detailing the heist to Abrecan Doemenel. Now, he's tasked me with stealing the Heart of White March. Abrecan believes the gem will be somewhere on the second floor; there's an open window that I can sneak into from the street. He wants to avoid any bloodshed.
+
+The Heart of White March is expected to sell to either the Crucible Knights or the Dozens. Both groups want to use the gem to buy the friendship of the dwarves of White March. House Doemenel does not wish either faction to gain such powerful allies.
+[ZH] 我归还了那个记录阿博瑞肯·多伊门内抢劫计划的信件。现在，他派我去偷白际山之心。阿博瑞肯认为它可能藏在二楼某处；那里有一个可以直接从街上溜进去的敞开窗户。他想要避免所有的杀戮。
+
+据悉，白际山之心将卖给坩埚骑士或者十二人众。这两个组织都想用这颗宝石换取白际山矮人的友谊。而多伊门内家族则不希望任何一方获得如此强大的盟友。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>10005</ID>
+      <DefaultText>[EN] Abrecan Doemenel, heir to the Doemenel crime empire, was none too happy that I'd killed his men and thwarted his heist. He offered me an ultimatum: complete the heist and steal the Heart of White March or face the wrath of House Doemenel. 
+
+I agreed to steal the gem. Abrecan believes it will be somewhere on the second floor; there's an open window that I can sneak into from the street.
+
+The Heart of White March is expected to sell to either the Crucible Knights or the Dozens. Both groups want to use the gem to buy the friendship of the dwarves of White March. House Doemenel does not wish either faction to gain such powerful allies.
+[ZH] 多伊门内罪恶帝国的继承人阿博瑞肯·多伊门内，对我杀了他的手下并阻止了他的抢劫案非常不满。他给我下了最后通牒：完成抢劫，偷取白际山之心，否则将面对多伊门内家族的怒火。
+
+我同意去偷宝石。阿博瑞肯认为它可能藏在二楼某处；那里有一个可以直接从街上溜进去的敞开窗户。
+
+据悉，白际山之心将卖给坩埚骑士或者十二人众。这两个组织都想用这颗宝石换取白际山矮人的友谊。而多伊门内家族则不希望任何一方获得如此强大的盟友。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>10006</ID>
+      <DefaultText>[EN] I have stolen the Heart of White March from Lord Reymont. To fulfill my agreement with Abrecan, I must return the jewel to him in Brackenbury.
+[ZH] 我已经在雷蒙特领主那里偷来了白际山之心。为了兑现我与阿博瑞肯的承诺，我必须到蕨堡区把宝石给他。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>30000</ID>
+      <DefaultText>[EN] I have stolen the Heart of White March from Lord Reymont's Manor.
+[ZH] 我已经在雷蒙特领主的府邸那里偷来了白际山之心。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>30001</ID>
+      <DefaultText>[EN] I have informed Lord Reymont of the plot to steal his prized jewel, the Heart of White March, from his home. 
+[ZH] 我告诉了雷蒙特领主偷取他宝石——白际山之心的计划，就在他的家里。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>30002</ID>
+      <DefaultText>[EN] Abrecan Doemenel wasn't pleased when I tried to leave after delivering the letter to him. At least I put an end to the plot against Lord Reymont.
+[ZH] 在我把信件交给阿博瑞肯·多伊门内之后准备离开时，他不是很高兴。我至少把针对雷蒙特领主的计划完成了。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>30003</ID>
+      <DefaultText>[EN] I have given the Heart of White March to Abrecan Doemenel. In return, Abrecan has promised to put in a good word with his father, Gedmar Doemenel.
+[ZH] 我把白际山之心给了阿博瑞肯·多伊门内。作为回报，阿博瑞肯保证会向他的父亲——盖德玛·多伊门内替我美言几句。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>30004</ID>
+      <DefaultText>[EN] I gave the gem to the Crucible Knights so that they can ally with the dwarves of White March. Abrecan won't be too happy about this.
+[ZH] 我把宝石给了坩埚骑士，那样他们就可以和白际山的矮人结盟了。阿博瑞肯对此肯定很不开心。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>30005</ID>
+      <DefaultText>[EN] I gave the gem to the Dozens so that they can ally with the dwarves of White March. Abrecan won't be too happy about this.
+[ZH] 我把宝石给了十二人众，那样他们就可以和白际山的矮人结盟了。阿博瑞肯对此肯定很不开心。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>30006</ID>
+      <DefaultText>[EN] I killed Abrecan Doemenel. He won't be needing the Heart of the White March any more.
+[ZH] 我已经杀了阿博瑞肯·多伊门内。他不会再需要白际山之心了。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>30007</ID>
+      <DefaultText>[EN] With both Lord Reymont and Abrecan Doemenel dead, there's nobody left to care about the plot to steal from Lord Reymont.
+[ZH] 雷蒙特领主和阿博瑞肯·多伊门内都死了，就没有人会知道偷盗雷蒙特领主的计划了。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+  </Entries>
+</StringTableFile>

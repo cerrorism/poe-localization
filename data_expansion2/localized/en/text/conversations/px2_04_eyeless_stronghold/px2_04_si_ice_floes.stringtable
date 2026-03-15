@@ -1,0 +1,153 @@
+<?xml version="1.0" encoding="utf-8"?>
+<StringTableFile xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <Name>conversations\px2_04_eyeless_stronghold\px2_04_si_ice_floes</Name>
+  <NextEntryID>1</NextEntryID>
+  <EntryCount>27</EntryCount>
+  <Entries>
+    <Entry>
+      <ID>1</ID>
+      <DefaultText>A span of ice floes separates two larger sheets. The floes continuously roil the water and bump into each other with arrhythmic cracks. 
+
+Despite their unstable positions, the floes are packed tightly enough that it's possible you could leap across the span. 
+
+Still, anyone short on grace and balance stands a good chance of sliding off the ice and into the frigid water.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>2</ID>
+      <DefaultText>[Jump across the floes.]</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>3</ID>
+      <DefaultText>[Leave.]</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>4</ID>
+      <DefaultText>With careful deliberation and cautious movements, you reach the other side safely.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>5</ID>
+      <DefaultText>[Chant the phrase Rime and Frost Followed the Footfalls of Karth.]</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>6</ID>
+      <DefaultText>[Slot 0] makes it safely across two floes, but the third spins underfoot. The ice's turn is surprisingly swift and violent, sending [Slot 0] straight down into the lake.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>7</ID>
+      <DefaultText>[Slot 1] makes it safely across two floes, but the third spins underfoot. The ice's turn is surprisingly swift and violent, sending [Slot 1] straight down into the lake.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>8</ID>
+      <DefaultText>[Slot 2] makes it safely across two floes, but the third spins underfoot. The ice's turn is surprisingly swift and violent, sending [Slot 2] straight down into the lake.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>9</ID>
+      <DefaultText>[Cast the spell Winter Wind on the ice floes.]</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>10</ID>
+      <DefaultText>As you work your magic, the water between the floes crystallizes into a sturdy lattice of clear ice. 
+
+Given the size of the floes, it is unlikely to keep the whole span stable for long. In fact, you can already hear a few of the larger pieces creaking against their temporary moorings.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>12</ID>
+      <DefaultText>Your weight causes a number of floes to crack and shift dangerously as you cross, but the magic holds enough that you aren't launched into the water.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>13</ID>
+      <DefaultText>[Slot 3] makes it safely across two floes, but the third spins underfoot. The ice's turn is surprisingly swift and violent, sending [Slot 3] straight down into the lake.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>14</ID>
+      <DefaultText>The ice magic you used earlier to freeze the water between the floes has faded. The strait of shifting ice is now just as treacherous as when you arrived.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>17</ID>
+      <DefaultText>Bank Node 17</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>18</ID>
+      <DefaultText>[Slot 4] makes it safely across two floes, but the third spins underfoot. The ice's turn is surprisingly swift and violent, sending [Slot 4] straight down into the lake.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>19</ID>
+      <DefaultText>[Specified 0] paddles over to the edge of the ice sheet and emerges, wet and shivering, to rejoin the rest of the party.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>20</ID>
+      <DefaultText>You make it safely across two floes, but the third spins underfoot as soon as you commit your weight to it. 
+
+The ice's turn is surprisingly swift and violent, sending your leg straight down into the water. The rest of your body follows. 
+
+You narrowly avoid being crushed by another chunk of ice, but do so at the cost of being momentarily submerged in the lake.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>21</ID>
+      <DefaultText>Fingers immediately numb, you make your way over to the edge of the far ice sheet. Wet and shivering, you pull yourself out of the water.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>22</ID>
+      <DefaultText>[Slot 5] makes it safely across two floes, but the third spins underfoot. The ice's turn is surprisingly swift and violent, sending [Slot 5] straight down into the lake.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>23</ID>
+      <DefaultText>Despite the intense cold, you're tough enough to resist its numbing effects. You swiftly pull yourself over to the edge of the far ice sheet and climb out. Though the cold air bites at your wet skin, you shrug it off.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>24</ID>
+      <DefaultText>Despite the intense cold, [Specified 0] is tough enough to resist its numbing effects and swiftly swims to the edge of the far ice sheet to rejoin you.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>25</ID>
+      <DefaultText>Despite the intense cold, [Specified 0] is tough enough to resist its numbing effects and swiftly swims to the edge of the far ice sheet to rejoin you.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>26</ID>
+      <DefaultText>Despite the intense cold, you're tough enough to resist its numbing effects. You swiftly pull yourself over to the edge of the far ice sheet and climb out. Though the cold air bites at your wet skin, you shrug it off.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>27</ID>
+      <DefaultText>[Cast the spell Blast of Frost on the ice floes.]</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>28</ID>
+      <DefaultText>Despite the intense cold, you're tough enough to resist its numbing effects. You swiftly pull yourself over to the edge of the far ice sheet and climb out. Though the cold air bites at your wet skin, you shrug it off.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>29</ID>
+      <DefaultText>Despite the intense cold, you're tough enough to resist its numbing effects. You swiftly pull yourself over to the edge of the far ice sheet and climb out. Though the cold air bites at your wet skin, you shrug it off.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>30</ID>
+      <DefaultText>Despite the intense cold, [Specified 0] is tough enough to resist its numbing effects and swiftly swims to the edge of the far ice sheet to rejoin you.</DefaultText>
+      <FemaleText />
+    </Entry>
+  </Entries>
+</StringTableFile>

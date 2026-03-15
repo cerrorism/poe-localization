@@ -1,0 +1,447 @@
+<?xml version="1.0" encoding="utf-8"?>
+<StringTableFile xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <Name>conversations\02_defiance_bay_first_fires\02_cv_records_keeper</Name>
+  <EntryCount>53</EntryCount>
+  <Entries>
+    <Entry>
+      <ID>1</ID>
+      <DefaultText>[EN] A taciturn man with graying hair pores over a tome he's just withdrawn from one of the shelves. He glances up at you with baggy eyes.
+
+"Yes? Is there something I can pull for you?"
+[ZH] 一个沉默寡言的男人，头发花白，正仔细阅读他刚从书架上抽出一本厚厚的书。他抬起头，用浮肿的眼睛看着你。
+
+“怎么？有什么我可以帮你的吗？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>2</ID>
+      <DefaultText>[EN] This man busies his slender hands filing scored books and rolls of dusty parchment according to some obscure, yet deliberate scheme.
+[ZH] 那人有着纤细的双手。他正忙着摆放书籍和各类布满尘土的文稿；似乎在按某种模糊却又谨慎的方案摆放着。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>3</ID>
+      <DefaultText>[EN] The man continues his work without looking up. "Hmm?"
+[ZH] 那人继续做他的工作，没抬起头。“嗯？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>5</ID>
+      <DefaultText>[EN] "I'm looking for militia records from the time of the Saint's War. Trying to find out what happened to someone."
+[ZH] “我在找圣战时期的民兵记录。想知道某人发生了什么事。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>6</ID>
+      <DefaultText>[EN] "No, I was just having a look around."
+[ZH] “不需要。我只是随便转转。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>7</ID>
+      <DefaultText>[EN] Edér frowns at you and slaps his forehead, but says nothing.
+[ZH] 艾德尔对你皱眉，并拍了下额头，但没说什么。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>8</ID>
+      <DefaultText>[EN] For the first time, he turns his full attention toward you, and his eyes flicker in recognition. "Of course... that policy is for the general public. Exceptions can be made for those who have already proven their worth."
+[ZH] 他第一次注意到了你，眼神中有着些许认可。“当然……那政策是针对公众的。对于那些有才能的人，我们会破例。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>9</ID>
+      <DefaultText>[EN] The man clears his throat. "We've had a number of inquiries about such information. I'm afraid we've had to bar access to the public.
+
+"Seems there are still quite a number of folk in Dyrwood who bear ill will toward Readcerans. It would be irresponsible to surrender their names to just anyone - many came to settle here as refugees."
+[ZH] 那人清了清喉咙。“有许多人想知道那类消息。我们不得不禁止公众访问那类记录。
+
+“看起来鹿林仍然有很多人对瑞德赛拉斯人怀有敌意。随便透露他们的名字，就属于太不负责了——很多来这里的人都是难民。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>10</ID>
+      <DefaultText>[EN] "The Dyrwoodans' treatment of Readceran prisoners of war and refugees alike was deplorable."
+[ZH] “鹿林人对瑞德赛拉斯战犯和难民的态度太可悲了。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>11</ID>
+      <DefaultText>[EN] "I am a foreigner myself. I bear no grudges against Readceras."
+[ZH] “我自己也是外来人。我对瑞德赛拉斯不怀有任何恶意。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>12</ID>
+      <DefaultText>[EN] "I take what I want."
+[ZH] “我想要什么，就拿走什么。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>13</ID>
+      <DefaultText>[EN] "We've come a long way."
+[ZH] “我们远道而来。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>14</ID>
+      <DefaultText>[EN] There is something peculiar about the records keeper's inflection. The differences are subtle, but it does not sound like any native Dyrwoodan you've heard.
+
+[ZH] 那记录管理员的声调有点奇怪。区别比较细微，但听起来不像鹿林本地人。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>15</ID>
+      <DefaultText>[EN] As the records keeper gestures, you also notice faint scars on both his wrists where shackles once clasped. 
+[ZH] 记录管理员朝你打了下招呼，你注意到了他手腕上的细微伤疤，似乎是因为以前戴着枷锁而造成的。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>17</ID>
+      <DefaultText>[EN] The records keeper frowns. "In the duc's palace? I can assure you that you do not.
+
+"Besides, without my assistance, you'd be sifting through scrolls for years."
+[ZH] 记录管理员皱了皱眉。“在公爵宫？我向你保证，你肯定不会那样。
+
+“另外，没有我的帮助，你可能得花数年时间来仔细查阅这些宗卷。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>18</ID>
+      <DefaultText>[EN] "Perhaps if you were more established in Defiance Bay, things would be different. But I have no reason to suspect you to be any different from the others."
+[ZH] “如果你在反抗湾更享有声望，事情可能会有所不同。但我预计你就跟其他人一样。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>19</ID>
+      <DefaultText>[EN] "You must understand, I have heard many such stories. I'm afraid there is nothing I can do for you."
+[ZH] “你必须明白，我听过许多诸如此类的故事。恐怕没什么能帮上你的。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>20</ID>
+      <DefaultText>[EN] "I just need to find out about my brother. I don't even know what side he fought for."
+[ZH] “我只需要找到关于我哥哥的消息。我连他为哪阵营而战都不知道。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>21</ID>
+      <DefaultText>[EN] "Farewell."
+[ZH] “再会吧。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>22</ID>
+      <DefaultText>[EN] "Those scars on your wrists - you were a prisoner."
+[ZH] “你手腕上的伤疤——你以前是犯人，对不？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>23</ID>
+      <DefaultText>[EN] "Was once. Now am happily free to do my job. Which, for you, I'm afraid, means you will have to seek your information elsewhere."
+[ZH] “曾是。我现在能开心、自由得干着这份工作。那对你来说，意味着你得去其它地方找你所需要的相关消息。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>24</ID>
+      <DefaultText>[EN] "Just looking around."
+[ZH] “只是随便转转。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>25</ID>
+      <DefaultText>[EN] His face twitches, as wincing at the memory of pain. He looks at you with questioning eyes.
+
+He nods, looking away as he does so.
+
+"It was, yes." The records keeper breathes a heavy sigh.
+[ZH] 他的脸抽搐了下，似乎想起了昔日的苦痛。他疑惑着看着你。
+
+他边点着头，边看向别处。
+
+“是的。”记录管理员深深得叹了口气。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>26</ID>
+      <DefaultText>[EN] He looks up at a shelf and withdraws a thick volume, shifting a layer of dust aside with his hand.
+
+"The rosters are in the front, the inventories of the dead in back."
+
+He passes it into Edér's outstretched hands.
+[ZH] 他抬头看了看书架，然后取下一本厚厚的书卷，用手拭去上面的尘土。
+
+“人员名单在正面，死者详细目录在背面。”
+
+他把它交到了艾德尔伸出的双手中。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>27</ID>
+      <DefaultText>[EN] "I will not permit any copying from these pages, do I make myself understood?"
+[ZH] “决不能拷贝这些页面中的任何内容，明白了吗？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>28</ID>
+      <DefaultText>[EN] He looks you in the eyes, squinting as if to see you more clearly.
+
+"It is an unfortunate state of things when outsiders are easier to trust than one's own people."
+[ZH] 他瞇着眼，似乎想更仔细得看清你。
+
+“比起本地人，人们更信任外来人，这真是不幸。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>29</ID>
+      <DefaultText>[EN] "Doesn't that just say it all?"
+[ZH] “那不证明了这点吗？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>30</ID>
+      <DefaultText>[EN] Edér leafs through the book for some time anxiously, running his thick farmhand's fingers over page after page of names.
+
+At last, his hand stops, his fingers just below one name.
+[ZH] 艾德尔紧张得翻著书籍，他那因在农场干活而略显粗壮的手指，翻着一页又一页的名字。
+
+最后，他停住了，手指指着一个名字。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>31</ID>
+      <DefaultText>[EN] He stops short, his eyes bulging. They scan back and forth, over and over.
+
+"Readceras."
+[ZH] 他忽然停下，他的眼睛睁得老大。他们反复查看着。
+
+“瑞德赛拉斯。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>32</ID>
+      <DefaultText>[EN] "Woden Teylecg, Died 18 Majiverno, 2808. Third Battle of... Clee- Clee-ah- Clîaban Rilag. 
+
+"Blazing Glanfathan names, I swear-"
+[ZH] “沃登·泰莱杰，死于2808年正冬18。第三次战役于……卡里、卡利阿…卡利班·里格。
+
+“该死的格兰芬瑟名字，我发誓——”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>33</ID>
+      <DefaultText>[EN] "I'll be the Effigy. He fought for Readceras."
+
+He stares at the page, his jaw agape before suddenly looking up at you.
+
+"Why'd he fight for Readceras?"
+[ZH] “我真不甘心！他居然为瑞德赛拉斯而战。”
+
+他看着惊愕地看着那页面，忽然他抬头看着你。
+
+“他怎么为瑞德赛拉斯而战？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>34</ID>
+      <DefaultText>[EN] "I don't know."
+[ZH] “不知道。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>35</ID>
+      <DefaultText>[EN] "What's it matter? He was a traitor."
+[ZH] “这重要吗？他是叛徒。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>36</ID>
+      <DefaultText>[EN] "We may not be meant to find out."
+[ZH] “也许我们注定不会找出结果。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>37</ID>
+      <DefaultText>[EN] "I'm sure he had a good reason."
+[ZH] “我确定他有着正当理由。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>38</ID>
+      <DefaultText>[EN] "I am too." He stares at the page, his complexion drained.
+
+"I am too."
+[ZH] “我也是。”他看着那页面，表情略显憔悴。
+
+“我也是。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>39</ID>
+      <DefaultText>[EN] "No no, not this. There's an answer. He always had a reason."
+[ZH] “不应该这样。一定有答案。他做事一直都有理由的。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>40</ID>
+      <DefaultText>[EN] "But that's just it. Woden always knew the right thing to do. If he fought for Waidwen, he's not the traitor. I am."
+[ZH] “但只有这消息。沃登一直做着正确选择。如果他为维德温战斗，他就不是叛徒。我是。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>41</ID>
+      <DefaultText>[EN] "Either do I. But he had to have had a good reason. That's- That's just who he was."
+[ZH] “我也是。但他一定有着正当理由。他就是那样的人。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>42</ID>
+      <DefaultText>[EN] A strange look comes over Edér.
+
+"We gotta go there. That battlefield. Clee-uh- The one I said. I don't know how else I'm gonna make sense of all this. I gotta see what he saw."
+[ZH] 艾德尔忽然疑惑地看着你。
+
+“我们得去那里。那战场。我刚才说的，那个克里阿班什么的。我不知道该怎么弄清这事。我必须看到他所见到的一切。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>43</ID>
+      <DefaultText>[EN] "Who knows, maybe his spirit'll even be there and you can have one of your weird talks with him.
+
+"Worth trying, right?"
+[ZH] “谁知道呢，也许他的灵体甚至还在那里，而你也可以利用你的能力，跟他谈谈。
+
+“值得尝试，对不？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>44</ID>
+      <DefaultText>[EN] "We probably won't find anything."
+[ZH] “我们可能什么都发现不了。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>45</ID>
+      <DefaultText>[EN] "I'll help you any way I can."
+[ZH] “我会尽量帮助你。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>46</ID>
+      <DefaultText>[EN] "Don't waste my time with this nonsense."
+[ZH] “别扯这些胡话，来浪费我的时间。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>47</ID>
+      <DefaultText>[EN] He nods, his eyes cast down, his smile a thin line. "I know."
+[ZH] 他低头看着地面，点了点头，微笑了下。“我知道。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>48</ID>
+      <DefaultText>[EN] "I know what it is. You don't need to tell me."
+[ZH] “我知道这是什么。你不必告诉我。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>49</ID>
+      <DefaultText>[EN] "I'd... hoped to see things through with your problem. But this is something I gotta do. 
+
+"You sure you won't help me?"
+[ZH] “我希望能解答你的疑惑。但这是我必须做的事。
+
+“你确定不会帮我？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>50</ID>
+      <DefaultText>[EN] "You're on your own."
+[ZH] “你只能靠你自己。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>51</ID>
+      <DefaultText>[EN] "I didn't realize you felt so strongly. We'll go to the battlefield."
+[ZH] “没想到，你感触会那么强烈。我们这就去战场。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>52</ID>
+      <DefaultText>[EN] "That case, thank you for all you've done for me to this point. Good luck to you."
+[ZH] “那样的话，感谢你先前为我所做的一切。祝你好运。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>53</ID>
+      <DefaultText>[EN] "I appreciate that. Wish I could say you won't regret it, but you certainly might."
+[ZH] “我很感激。我很想说，你不会后悔的。但你可能会有所后悔。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>54</ID>
+      <DefaultText>[EN] "I'd say so."
+[ZH] “确实那样。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>55</ID>
+      <DefaultText>[EN] "The rioters will be upon us soon. Get out while you can."
+[ZH] “暴民很快就找到我们了。趁着还有机会，离开吧。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+  </Entries>
+</StringTableFile>

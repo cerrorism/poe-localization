@@ -1,0 +1,154 @@
+<?xml version="1.0" encoding="utf-8"?>
+<StringTableFile xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+	<Name>conversations\px1_00_stalwart_village\px1_00_cv_teanlecg_dice_game</Name>
+	<NextEntryID>1</NextEntryID>
+	<EntryCount>26</EntryCount>
+	<Entries>
+
+		<Entry>
+			<ID>1</ID>
+			<DefaultText>​“是的，这里。放下钱币。”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>2</ID>
+			<DefaultText>​[付50铜币]</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>3</ID>
+			<DefaultText>​[离开]“事实上，我改变主意了。”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>4</ID>
+			<DefaultText>​“谅你是新手，我让你先来。”汀利哲笑着说。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>5</ID>
+			<DefaultText>​[投骰子]</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>6</ID>
+			<DefaultText>​你投骰子……
+[DozensGame_LastPlayerRollNums]
+[DozensGame_LastPlayerRollDesc]</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>7</ID>
+			<DefaultText>​你投骰子……
+[DozensGame_LastPlayerRollNums]
+[DozensGame_LastPlayerRollDesc]！</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>8</ID>
+			<DefaultText>​“到你了。”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>9</ID>
+			<DefaultText>​汀利哲投骰子……
+[DozensGame_LastOpponentRollNums]
+[DozensGame_LastOpponentRollDesc]</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>10</ID>
+			<DefaultText>​汀利哲投骰子……
+[DozensGame_LastOpponentRollNums]
+[DozensGame_LastOpponentRollDesc]。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		
+		<Entry>
+			<ID>12</ID>
+			<DefaultText>​“该死！到你了。”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>13</ID>
+			<DefaultText>​“哈。我的[DozensGame_OpponentFinalDesc]战胜了你的[DozensGame_PlayerFinalDesc]。看上去我赢了。”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>14</ID>
+			<DefaultText>​“看来我们打平了。再来一遍。”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>15</ID>
+			<DefaultText>​“真的？”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>16</ID>
+			<DefaultText>​“就是这样，现在……你先来。”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>17</ID>
+			<DefaultText>​“即使这种情况……那么，继续吧。”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>18</ID>
+			<DefaultText>​汀利哲探出身子去拿骰子。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>19</ID>
+			<DefaultText>​[离开]“我弃权。”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>20</ID>
+			<DefaultText>​汀利哲耸耸肩，笑了笑。
+
+“真可惜。在外头觉得冷就回来吧。”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>21</ID>
+			<DefaultText>​“我的钱币都没了。”
+
+汀利哲拉长了脸。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>22</ID>
+			<DefaultText>​“我早该知道——你看上去就是个幸运的家伙。继续吧，到别处去赚钱。”</DefaultText>
+			<FemaleText>“我早该知道——你看上去就是个幸运的家伙。继续吧，到别处去赚钱。”</FemaleText>
+		</Entry>
+		<Entry>
+			<ID>23</ID>
+			<DefaultText>​汀利哲发着牢骚，拿起了自己的骰子。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>24</ID>
+			<DefaultText>​“这一局是我赢了！别太难过，朋友。你总是能再次尝试的。”
+
+汀利哲伸出手去拿走自己赢得的钱。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>25</ID>
+			<DefaultText>​“啊。唔，如果你回来了，我会在这里等你的。”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>26</ID>
+			<DefaultText>​“哈！干得不错。这一局是你赢了。奖励也是。给你。”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>27</ID>
+			<DefaultText>​“别太得意。我下次会打败你的。”</DefaultText>
+			<FemaleText/>
+		</Entry>
+	</Entries>
+</StringTableFile>

@@ -1,0 +1,374 @@
+<?xml version="1.0" encoding="utf-8"?>
+<StringTableFile xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <Name>conversations\px2_05_wildernesses\px2_05_si_frontal_assault</Name>
+  <NextEntryID>1</NextEntryID>
+  <EntryCount>66</EntryCount>
+  <Entries>
+    <Entry>
+      <ID>1</ID>
+      <DefaultText>A heavy wooden gate bars entry to the fort. Armored figures skulk the periphery of the flanking towers, bearing tall longbows.
+
+It would take considerable force to stage a frontal assault upon the fort.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>2</ID>
+      <DefaultText>[Inspect the gate.]</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>3</ID>
+      <DefaultText>[Leave.]</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>4</ID>
+      <DefaultText>[Call down a cannon strike from Durgan's Battery.]</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>5</ID>
+      <DefaultText>Though not a permanent structure, the fort appears remarkably sturdy. These walls could easily delay an intruding force long enough for the fort's inhabitants to rally a defense.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>6</ID>
+      <DefaultText>You hear a cacophony of alarmed shouts as you approach the bridge. Dark shapes run to and fro atop the towers and walkways.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>9</ID>
+      <DefaultText>A line of archers forms and quickly takes aim at your company, intent on halting your progress. A volley of arrows descends upon you.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>10</ID>
+      <DefaultText>[Use the log for cover.]</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>11</ID>
+      <DefaultText>[Fire upon the archers.]</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>12</ID>
+      <DefaultText>[Rush forward to the gate.]</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>13</ID>
+      <DefaultText>You pull away from the battering ram long enough to take aim up at the fort defenders. 
+
+You fell one, then two archers. The remainder take shelter behind the fence posts.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>14</ID>
+      <DefaultText>You take aim, but a hail of arrows sends you back under the log for shelter before you can strike.
+
+Emboldened, the archers concentrate their fire. You feel a lancing pain in your leg as an arrow strikes you, nearly sending you to your knees.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>15</ID>
+      <DefaultText>You raise the log overhead, placing it between you and the deadly barrage. Arrows pepper the trunk, narrowly missing your hands. </DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>16</ID>
+      <DefaultText>You raise the log, placing it between you and the deadly barrage. Arrows pepper the trunk, narrowly missing your hands.
+
+Under the barrage, [SkillCheck 0]'s strength flags, and for a moment the log slips. An arrow sinks into [SkillCheck 0]'s leg, hindering your progress.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>17</ID>
+      <DefaultText>Mustering your strength, you heft the log and rush forward to the gate. Arrows strike the dirt around your feet.
+
+The surprising turn of speed works in your favor. You bear the ram to the gates, and it strikes the doors with a loud crunch. </DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>18</ID>
+      <DefaultText>Mustering your strength, you heft the log and pick up your speed.
+
+But the weight takes its toll. [SkillCheck 0]'s energy flags, and an arrow finds its mark, hitting [SkillCheck 0] in the leg.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>19</ID>
+      <DefaultText>You draw the log back, and rush forward once more. You hear a sharp snapping sound as the posts begin to give.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>20</ID>
+      <DefaultText>A sudden flurry of movement above draws your gaze. Atop the leftmost tower, a group of men is hauling a cauldron into place.
+
+They tilt it forward, aiming to spill the cauldron's contents upon your company.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>21</ID>
+      <DefaultText>A sudden spatter of dark liquid upon the ground nearby is the only warning you get before a cascade of boiling pitch pours down from above.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>22</ID>
+      <DefaultText>You abandon the battering ram, leaping aside just in time to avoid a cascade of boiling pitch.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>24</ID>
+      <DefaultText>[Leap aside.]</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>25</ID>
+      <DefaultText>[Cast Bulwark Against the Elements.]</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>26</ID>
+      <DefaultText>[Cast Winter Wind.]</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>27</ID>
+      <DefaultText>You cast your spell just in time. A cascade of boiling pitch pours down from above, but you go unscathed.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>28</ID>
+      <DefaultText>You cast your spell just in time. A cascade of boiling pitch pours down from above, only to be halted midway by your spell. 
+
+It falls to the ground in black, frozen chunks, shattering on impact. </DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>29</ID>
+      <DefaultText>You abandon the battering ram, leaping aside just in time to avoid a cascade of boiling pitch.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>30</ID>
+      <DefaultText>You make your move an instant too late. A cascade of boiling pitch pours down, and a portion of it spatters your leading shoulder.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>31</ID>
+      <DefaultText>You pull back from the battered doors, preparing to strike the final blow. 
+
+The fort's defenders shout orders, and several riflemen join the archers at the walls.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>32</ID>
+      <DefaultText>Under a hail of arrows and gunfire, you make a final charge, and the gates give way with a great crash.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>33</ID>
+      <DefaultText>[Bring up your Arcane Veil.]</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>37</ID>
+      <DefaultText>Suddenly, there is a deafening crash, and the fort gates erupt in a cloud of splinters and mud.
+
+Under the dust and chaos, you hear shouts as the fort's defenders scramble to action.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>38</ID>
+      <DefaultText>Your signal given, you move away from the gates. 
+
+From the direction of the Battery comes a booming roar. Startled faces peer out from the fort towers. </DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>39</ID>
+      <DefaultText>At last, you come to the gate. Together, you heave the log forward, and it strikes the doors with a solid crunch.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>42</ID>
+      <DefaultText>You raise your veil, briefly distorting your view of the archers. The next hail of arrows glances harmlessly away from you. </DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>43</ID>
+      <DefaultText>Under a hail of arrows and gunfire, you make a final charge. [SkillCheck 0] cries out in pain as an arrow hits its mark.
+
+You heave the log forward, and the gates give way with a great crash.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>46</ID>
+      <DefaultText>Your companions press forward, rushing to take advantage of the lull in the defenses.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>47</ID>
+      <DefaultText>Your companions are all but pinned under the barrage. Several arrows find their mark, and blood mingles with the churned snow and mud, marking your slow progress.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>48</ID>
+      <DefaultText>[Cast Arkemyr's Dazzling Lights.] </DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>50</ID>
+      <DefaultText>Your companions duck behind the log for cover, beset by a flurry of arrows. Scrambling to avoid the barrage, [SkillCheck 0] missteps, nearly dropping the log, but recovers.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>51</ID>
+      <DefaultText>Your companions duck behind the log for cover, beset by a flurry of arrows. Scrambling to avoid the barrage, [SkillCheck 1] missteps, nearly dropping the log, but recovers.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>52</ID>
+      <DefaultText>A blinding burst of lights erupts along the fort walls, prompting startled cries. You hear a shrill scream as someone loses their footing atop the bastion.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>53</ID>
+      <DefaultText>Your companions are all but pinned under the barrage. Several arrows find their mark, and blood mingles with the churned snow and mud, marking your slow progress.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>54</ID>
+      <DefaultText>Your companions press forward, rushing to take advantage of the lull. In the chaos, [SkillCheck 0] missteps, wrenching a knee, but recovers.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>55</ID>
+      <DefaultText>Your companions press forward, rushing to take advantage of the lull. In the chaos, [SkillCheck 1] missteps, wrenching a knee, but recovers.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>56</ID>
+      <DefaultText>Mustering your strength, you heft the log and pick up your speed.
+
+But the weight takes its toll. [SkillCheck 1]'s energy flags, and an arrow finds its mark, hitting [SkillCheck 1] in the leg.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>57</ID>
+      <DefaultText>Your companions follow suit, scrambling to safety as the pitch lands in reeking, hissing pools around you. 
+
+Unharmed, you and your companions pick up the log once more. </DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>58</ID>
+      <DefaultText>Your companions follow suit, scrambling for safety as the pitch falls in reeking, hissing torrents around you. 
+
+Steps fouled by the bubbling tar, [SkillCheck 0] cries out in agony, struck in the shoulder by a final cascade.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>59</ID>
+      <DefaultText>Though the burns ache fiercely, you and your companions take up the log once more, preparing to strike the final blow.
+
+The fort's defenders shout orders, and several riflemen join the archers at the walls.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>60</ID>
+      <DefaultText>Your companions follow suit, scrambling for safety as the pitch falls in reeking, hissing torrents around you. 
+
+Steps fouled by the bubbling tar, [SkillCheck 1] cries out in agony, struck in the shoulder by a final cascade.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>61</ID>
+      <DefaultText>Your companions scramble for safety as more pitch lands in reeking, hissing pools around you.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>62</ID>
+      <DefaultText>Your companions scramble for cover, their steps fouled by bubbling tar. Screams split the air as the pouring pitch finds more targets.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>63</ID>
+      <DefaultText>[Rally your companions, and charge towards the gate]</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>64</ID>
+      <DefaultText>With a triumphant cry, you and your companions heft the battering ram and charge forward. The first wave of arrows strikes the dirt behind you.
+
+The surprising turn of speed works in your favor. You bear the ram to the gates, and it strikes the doors with a loud crunch.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>65</ID>
+      <DefaultText>[Cast Withdraw.]</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>66</ID>
+      <DefaultText>You cast your spell just in time. A cascade of boiling pitch pours down from above, but you go unscathed.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>67</ID>
+      <DefaultText>[Shove a companion out of harm's way.]</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>68</ID>
+      <DefaultText>You have a breath's worth of time in which to decide which of your companions to leap for...</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>69</ID>
+      <DefaultText>[Slot 0].</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>70</ID>
+      <DefaultText>[Slot 1].</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>71</ID>
+      <DefaultText>[Slot 2].</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>72</ID>
+      <DefaultText>[Slot 3].</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>73</ID>
+      <DefaultText>You leap forward, shoving [Specified 0] out of the line of fire. A cascade of boiling pitch pours down around you, and a portion of it spatters your leading shoulder. But [Specified 0] is unharmed.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>74</ID>
+      <DefaultText>Your remaining companions scramble for safety as more pitch lands in reeking, hissing pools around you.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>75</ID>
+      <DefaultText>Your remaining companions scramble for cover, their steps fouled by bubbling tar. Screams split the air as the pouring pitch finds more targets.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>76</ID>
+      <DefaultText>[Slot 4].</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>77</ID>
+      <DefaultText>[Slot 5].</DefaultText>
+      <FemaleText />
+    </Entry>
+  </Entries>
+</StringTableFile>

@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="utf-8"?>
+<StringTableFile xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <Name>conversations\00_dyrwood\00_harond_intro</Name>
+  <EntryCount>7</EntryCount>
+  <Entries>
+    <Entry>
+      <ID>1</ID>
+      <DefaultText>[EN] "I tire of your incessant fawning. Have you seen her or not?"
+[ZH] ​“马屁拍的够多了。你到底见过她没有？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>2</ID>
+      <DefaultText>[EN] "M'lord, I know nothing of Lady Aelys' whereabouts. If I did, I would-- "
+[ZH] ​“大人，我对伊莱丝小姐的下落一无所知。要是我知道，我一定会——”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>3</ID>
+      <DefaultText>[EN] "A simple no will suffice, hosteler."
+[ZH] ​“简单的‘没有’两字就够了，旅馆老板。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>4</ID>
+      <DefaultText>[EN] "Well then... no, uh... M'lord."
+[ZH] ​“那么……没有，呃……大人。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>5</ID>
+      <DefaultText>[EN] "Should you learn anything new, you will contact me directly."
+[ZH] ​“如果你有什么新消息，立刻通知我。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>7</ID>
+      <DefaultText>[EN] "Of course--"
+[ZH] ​“当然——”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>8</ID>
+      <DefaultText>[EN] "Be sure that you do. If I find you are withholding information from me, I'll have you quartered and fed to my hounds." 
+[ZH] ​“别耍花样。如果我发现你藏掖着什么，我就把你大卸八块喂狗。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+  </Entries>
+</StringTableFile>

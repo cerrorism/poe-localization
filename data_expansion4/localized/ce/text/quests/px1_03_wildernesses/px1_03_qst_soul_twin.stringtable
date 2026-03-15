@@ -1,0 +1,114 @@
+<?xml version="1.0" encoding="utf-8"?>
+<StringTableFile xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <Name>quests\px1_03_wildernesses\px1_03_qst_soul_twin</Name>
+  <EntryCount>13</EntryCount>
+  <Entries>
+    <Entry>
+      <ID>0</ID>
+      <DefaultText>[EN] His Better Half
+[ZH] 他更好的一半</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>2</ID>
+      <DefaultText>[EN] Discover how Ygadr died.
+[ZH] 发现伊伽德的死因。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>5</ID>
+      <DefaultText>[EN] Find the young man from the vision.
+[ZH] 找到你幻景中的那个青年。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>10000</ID>
+      <DefaultText>[EN] Ygadr came to the White March searching for his soul twin, but somebody killed him in the lonely mountain passes. I found the final wisps of his soul in the wilds east of Stalwart.
+[ZH] 伊伽德来到白际山寻找他的灵魂双胞胎，但有人在孤僻的山道中杀害了他。我在坚忍村西方的荒野中找到了他最后一缕灵魂。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>10002</ID>
+      <DefaultText>[EN] I came across the remains of a young Dyrwoodan who journeyed to the White March looking for his soul twin.
+
+Whoever killed him didn't leave much behind.
+[ZH] 我找到了一位前往白际山寻找他灵魂双胞胎的年轻鹿林人的尸体。
+
+杀死他的人没留下太多线索。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>10005</ID>
+      <DefaultText>[EN] When I killed the dragon, I saw a fleeting vision of a young man trekking through the mountains.
+
+If he's still here, he may be able to explain what this means.
+[ZH] 当我杀死这条龙时，我看见了转瞬即逝的幻景，一个青年在山间跋涉。
+
+如果他还在这的话，他也许能解释这意味着什么。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>20000</ID>
+      <DefaultText>[EN] I found Ygadr's journal by the lagufaeth nests near the hot springs. The creatures must have taken it, but I didn't see any other sign of Ygadr.
+
+The journal mentions a cave behind a waterfall. Perhaps I'll find answers there.
+[ZH] 我在温泉附近、鱼人巢穴中边找到伊伽德的日记。一定是那些生物拿走的，但我没有看到过其它关于伊伽德的痕迹。
+
+日记中提到一个瀑布后方的洞穴。也许我能在那里找到答案。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>20001</ID>
+      <DefaultText>[EN] I saw tracks leading north. I might find some trace of Ygadr - or his murderer - in that direction.
+[ZH] 我发现了通向北方的踪迹。我或许在那里——能够找伊伽德的踪迹——或是杀害他的人的线索。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>30000</ID>
+      <DefaultText>[EN] I discovered that Ygadr was killed by his soul twin, a dragon. I slew the dragon.
+[ZH] 我发现杀死伊伽德的，正是他自己的灵魂双生——一条龙。我杀了那条龙。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>30001</ID>
+      <DefaultText>[EN] I discovered that Ygadr was killed by his soul twin, a dragon. I severed the dragon's connection to its soul twins, and it agreed to leave me in peace.
+[ZH] 我发现杀死伊伽德的，正是他自己的灵魂双生——一条龙。我切断了龙与其灵魂双胞胎之间的联系，而它也同意让我安然无恙地离开。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>30002</ID>
+      <DefaultText>[EN] 
+[ZH] </DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>30003</ID>
+      <DefaultText>[EN] I discovered that Ygadr was killed by his soul twin, the alpine dragon I had confronted previously.
+[ZH] 我发现杀死伊伽德的，正是他自己的灵魂双生——那条我曾经对峙过的高山巨龙。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>40001</ID>
+      <DefaultText>[EN] I fought a dragon in a cave behind a waterfall. As the beast died, I felt an outpouring of essence. I'm not sure what it means, but perhaps there's more to the story.
+
+Maybe I'll uncover the rest as I explore the region.
+[ZH] 我在瀑布后面的山洞中与一条龙进行了激战。当那头野兽死去之后，我感受到了一股精粹迸发而出。我不清楚那到底代表着什么，但也许其中还包含着更多的秘密。
+
+或许在我探索这片区域之后能揭露剩余的秘密。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+  </Entries>
+</StringTableFile>

@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="utf-8"?>
+<StringTableFile xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+	<Name>quests\critical_path\act_1\cp_qst_the_old_watcher</Name>
+	<NextEntryID>1</NextEntryID>
+	<EntryCount>13</EntryCount>
+	<Entries>
+		<Entry>
+			<ID>0</ID>
+			<DefaultText>老灵视者</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>1</ID>
+			<DefaultText>前往努亚堡。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>2</ID>
+			<DefaultText>进入堡垒。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>3</ID>
+			<DefaultText>找到梅沃德。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>10000</ID>
+			<DefaultText>卡塔尔菈·德·贝兰茨是瑞德利克领主的众多被害者之一，她的灵体指引我前往努亚堡。据说在那儿能找到一名叫梅沃德的人。卡塔尔菈说我变成了一个所谓的“灵视者”，和这个梅沃德一样。也许他能解析我身上发生的一切。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>10001</ID>
+			<DefaultText>努亚堡位于饰金谷的东南方，穿过黑草甸就到。想要跟梅沃德谈话的话，我得去那里一趟。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>10002</ID>
+			<DefaultText>努亚堡的规模的确挺壮观，但除此之外就没什么了……整座堡垒破败不堪。但如果老梅沃德仍然是这个地方的领主，那应该就能在里面找到他。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>10003</ID>
+			<DefaultText>在要塞内部，我发现了一个埋葬在主厅王座上的灵体。她打开了通往要塞深处的路，希望我能在下面找到梅沃德。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>20000</ID>
+			<DefaultText>要塞似被遗弃了。这里有和饰金谷一样的灵体，还有怪物。看来如果我想找到答案还要进一步探索。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>30000</ID>
+			<DefaultText>梅沃德在谈话后心生敌意并突然攻击了我。我别无选择，只能杀了他。他让我有了很多东西要想。他说我的灵魂可能和他一样对前世人生“觉醒”了。他指引我前往“反抗之城”，那里可能会有灰钥社的成员——就是这个组织唤醒了我体内的这份折磨。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>30002</ID>
+			<DefaultText>梅沃德在谈话后心生敌意并突然攻击了我。我别无选择，只能杀了他。我将他的灵魂附在努亚堡的要塞之上，使其留下来成为了永久的守护者。
+
+他让我有了很多东西要想。他说我的灵魂可能和他一样对前世人生“觉醒”了。如果梅沃德可以作为一个示范的话，那么做一名灵魂觉醒的灵视者要付出沉重的代价。他指引我前往“反抗之城”，那里可能会有“灰钥社”的成员——就是这个组织唤醒了我体内的这份折磨。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>30003</ID>
+			<DefaultText>梅沃德在谈话后心生敌意并突然攻击了我。我别无选择，只能杀了他。我从他的灵体中尽力拾取了一些知识，而它向我展现了一个幻景：下面深处的某个地方——接近底层的一间密室，连接着一个带有太阳形状桌子的圆形房间。
+
+他让我有了很多东西要想。他说我的灵魂可能和他一样对前世人生“觉醒”了。如果梅沃德可以作为一个示范的话，那么做一名灵魂觉醒的灵视者要付出沉重的代价。他指引我前往“反抗之城”，那里可能会有“灰钥社”的成员——就是这个组织唤醒了我体内的这份折磨。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>30004</ID>
+			<DefaultText>梅沃德在谈话后心生敌意并突然攻击了我。我别无选择，只能杀了他。我释放了他的灵体，让他从自己的苦难中得以解脱。
+
+他让我有了很多东西要想。他说我的灵魂可能和他一样对前世人生“觉醒”了。如果梅沃德可以作为一个示范的话，那么做一名灵魂觉醒的灵视者要付出沉重的代价。他指引我前往“反抗之城”，那里可能会有“灰钥社”的成员——就是这个组织唤醒了我体内的这份折磨。</DefaultText>
+			<FemaleText/>
+		</Entry>
+	</Entries>
+</StringTableFile>

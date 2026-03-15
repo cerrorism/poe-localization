@@ -1,0 +1,134 @@
+<?xml version="1.0" encoding="utf-8"?>
+<StringTableFile xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <Name>quests\02_defiance_bay_first_fires\02_qst_fallen_fires</Name>
+  <EntryCount>17</EntryCount>
+  <Entries>
+    <Entry>
+      <ID>0</ID>
+      <DefaultText>[EN] Cinders of Faith
+[ZH] 信仰灰烬</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>1</ID>
+      <DefaultText>[EN] Travel to the cave from Fyrga's vision.
+[ZH] 去菲尔加的幻景中的那个山洞</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>6</ID>
+      <DefaultText>[EN] Find the token of Magran.
+[ZH] 找到玛珈岚的信物</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>7</ID>
+      <DefaultText>[EN] Bring the "spark" to Fyrga.
+[ZH] 把“火花”交给菲尔加</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>10000</ID>
+      <DefaultText>[EN] Fyrga, Tranquil Ardent of Magran, has had her faith shaken by the Hollowborn crisis in Defiance Bay. As a result, she's been unable to keep the city's sacred fires lit. They're a symbol of triumph and protection, and they're more important now than ever.
+[ZH] 菲尔加是玛珈岚的一名“静谧炽焰者”，自从反抗湾的空婴危机爆发以来，她的信仰一直动摇不定。结果，她无法维持城市圣火的点燃。圣火是胜利与守护的象征，如今比以往任何时候都更重要。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>10001</ID>
+      <DefaultText>[EN] Fyrga has had visions of a cave at a place with multicolored pools and a rising waterfall. She believes that something there would restore her faith, but she also believes that something else there would try to kill her. 
+
+If I were to find this item for her, she might be able to resume her duties and resurrect the sacred fires of Defiance Bay.
+[ZH] 菲尔加在幻景里看到一个山洞，那儿有五颜六色的水池，还有向上流的瀑布。她相信那里有某些东西可以让她重新燃起信仰，但也坚信还有某个别的东西会试图杀死她。
+
+如果我帮她找到这个物品，她或许就可以重新担起她的职责，重新燃起反抗湾的圣火。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>10006</ID>
+      <DefaultText>[EN] I found the cave behind the falls. It's sweltering in here, but Fyrga was certain I'd find a sign of her goddess here.
+
+She was also certain I'd find something incredibly dangerous. I should be cautious.
+[ZH] 我在瀑布后面发现了一个洞穴。那里酷热难耐，但是菲尔加确信我可以在那里找到她女神的印记。
+
+她还确信我将会遇到极度危险的东西。我应该谨慎行事。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>10007</ID>
+      <DefaultText>[EN] Fyrga was correct in both of her predictions - I found a strange, glowing stone and a massive drake guarding it. The beast seemed almost reverent of this "spark."
+[ZH] 菲尔加的预言竟然全都应验了——我发现了一个发光的、奇怪的石头，还有一头巨大的亚龙在看守它。这头凶兽似乎对这“火花”顶礼膜拜。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>20001</ID>
+      <DefaultText>[EN] Durance explained that the glowing stone is actually a fragment of the Godhammer bomb, a powerful weapon that was built with Magran's divine aid. I can see why Fyrga would find this meaningful.
+[ZH] 杜兰斯解释说，这颗发光的石头实际上是神锤炸弹的碎片，是个在玛珈岚神恩的帮助下完成的强大武器。我能明白这东西为什么对菲尔加意义重大。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>20002</ID>
+      <DefaultText>[EN] Fyrga didn't know where to find the place she saw in her vision, but someone at the expedition hall might know.
+[ZH] 菲尔加不知道在哪里可以找到她在幻景中看到的地方，但是探险大厅里的人也许知道。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>20003</ID>
+      <DefaultText>[EN] I found a map pinpointing the location of a place called Searing Falls. It's a long journey, but at least I know where it is now.
+[ZH] 我发现了一副指向陨星泉的地图。虽然将会是一个漫长的旅程，但至少我知道它在哪里。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>20004</ID>
+      <DefaultText>[EN] Wenan of the Dozens showed me where to find Searing Falls, the place Fyrga saw in her vision.
+[ZH] 十二人众的威南向我展示了哪里可以找到陨星泉，菲尔加在她的幻景里看到的那个地方。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>30000</ID>
+      <DefaultText>[EN] I reminded Fyrga that the Godhammer fragment itself was proof of Magran's power and wonder. Fyrga took heart from this and was able to rekindle the sacred fires.
+[ZH] 我提醒菲尔加神锤碎片本身就是玛珈岚威能和奇迹的证据。菲尔加听了我的话之后振作了起来，并且有能力重燃圣火了。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>30001</ID>
+      <DefaultText>[EN] I reminded Fyrga that Magran puts her followers through trials and that Waidwen's Legacy is one such trial. Fyrga took heart from this and was able to rekindle the sacred fires.
+[ZH] 我提醒菲尔加，玛珈岚一向对她的追随者进行考验，而维德温的遗祸正是这样的考验。菲尔加听了我的话之后振作了起来，并且有能力重燃圣火了。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>30002</ID>
+      <DefaultText>[EN] The Godhammer fragment was meaningless to Fyrga because she'd done nothing to seek it. Fyrga realized that, in giving her burden to me, she proved herself unworthy of Magran. She will eventually step down from her role as tranquil ardent.
+[ZH] 神锤碎片对菲尔加毫无意义，因为她根本就没有去寻找过它。菲尔加意识到她证明自己配不上玛珈岚的同时也把她的负担推给了我。她最终将会不再担任一个静谧炽焰者了。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>30003</ID>
+      <DefaultText>[EN] Even though Fyrga held a fragment of the Godhammer bomb, it did nothing to restore her faith. I had no answer for her. She will eventually step down from her role as tranquil ardent.
+[ZH] 尽管菲尔加有神锤炸弹的碎片，但它并没有恢复她的信仰。对她，我也束手无策。她最终将会不再担任一个静谧炽焰者了。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>30004</ID>
+      <DefaultText>[EN] Someone critically important to this quest has died.
+[ZH] 此任务中的某个重要人物已死亡。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+  </Entries>
+</StringTableFile>

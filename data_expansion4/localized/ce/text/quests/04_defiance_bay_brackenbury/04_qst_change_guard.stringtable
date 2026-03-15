@@ -1,0 +1,113 @@
+<?xml version="1.0" encoding="utf-8"?>
+<StringTableFile xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <Name>quests\04_defiance_bay_brackenbury\04_qst_change_guard</Name>
+  <EntryCount>14</EntryCount>
+  <Entries>
+    <Entry>
+      <ID>0</ID>
+      <DefaultText>[EN] The Changing of the Guard
+[ZH] 守卫的变动</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>1</ID>
+      <DefaultText>[EN] Assassinate Eldrid Wenfeld in the Crucible Keep in First Fires.
+[ZH] 在火源区的坩埚堡中暗杀艾德黎德·温菲徳</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>2</ID>
+      <DefaultText>[EN] Return to Gedmar Doemenel.
+[ZH] 回去见盖德玛·多伊门内</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>10000</ID>
+      <DefaultText>[EN] Marshal Wenfeld, one of the Crucible Knights, has made his personal crusade to disrupt and destroy Doemenel business activities in Defiance Bay. Gedmar would like him dead, and he'd like the Dozens blamed for the killing.
+[ZH] 坩埚骑士团的正法官温菲徳正发起个人圣战，誓要打击并摧毁多伊门内在反抗湾的生意。盖德玛想要他死，并希望将他的死栽赃给十二人众。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>10001</ID>
+      <DefaultText>[EN] Gedmar wants Marshal Wenfeld dead before the latter rallies the Crucible Knights against House Doemenel. Gedmar suggested that I could find my target alone in the chapel.
+
+Lord Doemenel wants the assassination blamed on the Dozens. He gave me a token from the Dozens to place on the altar in the chapel.
+[ZH] 盖德玛想要在正法官温菲徳号召坩埚骑士对抗多伊门内家族之前除掉他。盖德玛建议我可以在小教堂找到孤身一人的目标。
+
+多伊门内家主想把暗杀嫁祸给十二人众。他给了我一枚十二人众的徽记，要我把它放在教堂的祭坛上。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>10002</ID>
+      <DefaultText>[EN] Wenfeld is disposed of. Lord Doemenel will want to hear of my success, but he also asked me to plant the Dozens token on the altar in the keep's chapel.
+
+Abrecan, on the other hand, told me not to leave anything linking the assassination to the Dozens.
+[ZH] 温菲徳已经伏诛，多伊门内家主会乐意听到我的捷报，但他还要我把十二人众的徽记放在堡垒的教堂祭坛上。
+
+然而，阿博瑞肯却另有吩咐，令我不要留下任何将刺杀与十二人众关联的证据。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>20000</ID>
+      <DefaultText>[EN] Abrecan approached me and asked me not to blame the Dozens for the attack. He thinks his father has been too cautious, and he wants to return to the days when the Doemenel name was feared throughout the city. 
+[ZH] 阿博瑞肯走近我，跟我说不要把攻击的罪名算到十二人众的头上。他认为他的父亲过于谨慎，而他想让整个城市回到那个一听到多伊门内这个名字就恐惧的日子。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>20001</ID>
+      <DefaultText>[EN] I've placed the token on the altar as Gedmar Doemenel requested.
+[ZH] 我按盖德玛·多伊门内所说的把徽记放到祭坛上。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>30000</ID>
+      <DefaultText>[EN] Gedmar was impressed that I assassinated Eldrid without alerting anyone.
+[ZH] 盖德玛对我杀了艾德黎德却没惊动任何人，感到印象深刻。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>30001</ID>
+      <DefaultText>[EN] I assassinated Eldrid, but Gedmar was displeased at the collateral damage.
+[ZH] 我杀了艾德黎德，但有些连带损害，盖德玛对此不太高兴。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>30002</ID>
+      <DefaultText>[EN] I warned Eldrid of Gedmar Doemenel's assassination plot. He rewarded me for my actions.
+[ZH] 我将盖德玛·多伊门内的暗杀阴谋告知了艾德黎德。他奖赏了我。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>30003</ID>
+      <DefaultText>[EN] I assassinated Wenfeld and left evidence that points to the Dozens. This should escalate the conflict between the Dozens and the Crucible Knights, just as Gedmar Doemenel intended.
+[ZH] 我刺杀了温菲徳，并留下了指向十二人众的证据。这应该会像盖德玛·多伊门内预期的那样，加剧十二人众与坩埚骑士之间的冲突。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>30004</ID>
+      <DefaultText>[EN] I assassinated Wenfeld and didn't leave the token from the Dozens. The Crucible Knights will likely suspect House Doemenel for the murder, but this will also earn the clan infamy, just as Abrecan intended.
+[ZH] 我刺杀了温菲徳，没留下十二人众的徽记。坩埚骑士很可能会怀疑是多伊门内家族，但这也将给氏族赢得恶名，而这正是阿博瑞肯想要的结果。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>30005</ID>
+      <DefaultText>[EN] I assassinated Lord Doemenel and turned House Doemenel against me. Whatever's left of it, anyway.
+[ZH] 我刺杀了多伊门内家主，并将多伊门内家族树敌。至少是残存的那些人。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+  </Entries>
+</StringTableFile>

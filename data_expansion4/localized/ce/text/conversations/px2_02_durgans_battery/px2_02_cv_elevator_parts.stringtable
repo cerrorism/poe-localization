@@ -1,0 +1,198 @@
+<?xml version="1.0" encoding="utf-8"?>
+<StringTableFile xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <Name>conversations\px2_02_durgans_battery\px2_02_cv_elevator_parts</Name>
+  <EntryCount>25</EntryCount>
+  <Entries>
+    <Entry>
+      <ID>1</ID>
+      <DefaultText>[EN] This slot looks like it's missing a lever.
+[ZH] 这个插槽看起来好像丢失了控制杆。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>2</ID>
+      <DefaultText>[EN] The gearbox looks strangely empty, like it's missing a cog.
+[ZH] 变速箱看起来异常空荡，就像少了个齿轮。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>3</ID>
+      <DefaultText>[EN] The chain is so rusted, it barely moves.
+[ZH] 链条锈蚀得太严重，没办法移动。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>4</ID>
+      <DefaultText>[EN] [Pull the lever.]
+[ZH] [拉动杠杆]</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>5</ID>
+      <DefaultText>[EN] [Leave.]
+[ZH] [离开]</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>7</ID>
+      <DefaultText>[EN] [Apply the Pargrun Rust-Dissolver.]
+[ZH] [套用帕格伦锈渍溶解剂]</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>9</ID>
+      <DefaultText>[EN] [Insert the new cog.]
+[ZH] [安装新齿轮]</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>13</ID>
+      <DefaultText>[EN] You pour the contents of the vial onto the chain. The solvent hisses as it dribbles down, melting the rust into a slick, brown puddle.
+
+The heavy chain squeaks with movement.
+[ZH] 你将小瓶中的溶剂倒在链条上。溶剂嘶嘶作响地流淌而下，将铁锈熔化成一滩光滑的棕色水洼。
+
+沉重的链条嘎吱作响地动了起来。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>14</ID>
+      <DefaultText>[EN] The whole lift shudders. You hear a grinding noise from the winch on the north side of the lift.
+[ZH] 这个起重机都在震动。你听到了由起重机北面传来的刺耳的噪音。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>15</ID>
+      <DefaultText>[EN] The platform barely inches up before you hear a screeching noise from the chain on the west edge.
+[ZH] 在你听到由锁链西侧边缘传来的刺耳噪音前平台勉强上升了几英吋。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>16</ID>
+      <DefaultText>[EN] The lift at last shudders into motion, lifting you toward the clouds.
+[ZH] 起重机从颤抖进入运作，将你直送云层。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>17</ID>
+      <DefaultText>[EN] You slot the new cog into place. The mechanism looks ready to run now.
+[ZH] 你将新的齿轮安装到位。现在，这个设备看起来可以运作了。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>21</ID>
+      <DefaultText>[EN] [Fit a torch into the slot.]
+[ZH] [在空槽里插入火炬]</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>22</ID>
+      <DefaultText>[EN] [Fit a pickaxe into the slot.]
+[ZH] [在空槽里插入鹤嘴锄]</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>23</ID>
+      <DefaultText>[EN] [Fit a prybar into the slot.]
+[ZH] [在空槽里插入撬杆]</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>24</ID>
+      <DefaultText>[EN] [Fit the replacement lever into the slot.]
+[ZH] [在空槽里插入备用控制杆]</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>26</ID>
+      <DefaultText>[EN] With a little maneuvering, it clicks into place.
+[ZH] 随着小小的操作，它卡到了正确的位置。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>27</ID>
+      <DefaultText>[EN] You struggle to secure it in place, but your clumsy hands are ill-suited to the task. 
+
+You hear a crack as the shaft snaps in two.
+[ZH] 你拚命要确保它的位置正确，但是你笨拙的双手难以完成这项任务。
+
+你听到了碎裂声好像杆子断成了两截。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>28</ID>
+      <DefaultText>[EN] With a little maneuvering, it clicks into place.
+[ZH] 随着小小的操作，它卡到了正确的位置。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>29</ID>
+      <DefaultText>[EN] You struggle to secure it in place, but your clumsy hands are ill-suited to the task. 
+
+You hear a crack as the shaft snaps in two.
+[ZH] 你拚命要确保它的位置正确，但是你笨拙的双手难以完成这项任务。
+
+你听到了碎裂声好像杆子断成了两截。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>30</ID>
+      <DefaultText>[EN] You struggle to secure it in place, but your clumsy hands are ill-suited to the task. 
+
+You hear a crack as the shaft snaps in two.
+[ZH] 你拚命要确保它的位置正确，但是你笨拙的双手难以完成这项任务。
+
+你听到了碎裂声好像杆子断成了两截。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>31</ID>
+      <DefaultText>[EN] With a little maneuvering, it clicks into place.
+[ZH] 随着小小的操作，它卡到了正确的位置。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>32</ID>
+      <DefaultText>[EN] With a little maneuvering, it clicks into place.
+[ZH] 随着小小的操作，它卡到了正确的位置。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>34</ID>
+      <DefaultText>[EN] Upon closer inspection, you see a thin layer of yellow slime coating the gearbox.
+[ZH] 仔细检查后，你发现变速箱上覆盖着一层薄薄的黄色黏液。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>35</ID>
+      <DefaultText>[EN] Your new lever protrudes from the slot.
+[ZH] 新操作杆从空槽中伸出。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+  </Entries>
+</StringTableFile>

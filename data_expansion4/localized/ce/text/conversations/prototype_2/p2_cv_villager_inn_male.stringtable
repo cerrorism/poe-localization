@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<StringTableFile xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <Name>conversations\prototype_2\p2_cv_villager_inn_male</Name>
+  <EntryCount>3</EntryCount>
+  <Entries>
+    <Entry>
+      <ID>1</ID>
+      <DefaultText>[EN] "Drink's stiff enough for me. Meaning, you better be able to hold your liquor, traveler."
+[ZH] ​“这酒对我来说够烈了。意思是，你最好别醉倒了，旅行者。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>2</ID>
+      <DefaultText>[EN] "They tell me I drink too much. I think they just want our supplies to themselves!"
+[ZH] ​“他们说我酒瘾太大了。我觉得他们只是想独吞我们的补给品！”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>3</ID>
+      <DefaultText>[EN] This man holds his pint without ever letting it rest on a table.
+[ZH] ​这名男子拿着酒杯，一刻都不放在桌子上。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+  </Entries>
+</StringTableFile>

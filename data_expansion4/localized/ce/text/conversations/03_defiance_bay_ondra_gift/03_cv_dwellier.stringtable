@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8"?>
+<StringTableFile xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <Name>conversations\03_defiance_bay_ondra_gift\03_cv_dwellier</Name>
+  <EntryCount>6</EntryCount>
+  <Entries>
+    <Entry>
+      <ID>1</ID>
+      <DefaultText>[EN] The man looks down his nose at you. "So. You're a member, I see. Are you here for the exclusive Club equipment?"
+[ZH] ​男人藐视地看了你一眼。“所以。你也是成员里的，我看出来了。你来这里是为了仅有的俱乐部装备吗？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>2</ID>
+      <DefaultText>[EN] "Show me your stock."
+[ZH] ​“把你的存货给我瞧瞧。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>3</ID>
+      <DefaultText>[EN] "Tell me about this place."
+[ZH] ​“跟我谈谈这个地方。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>4</ID>
+      <DefaultText>[EN] He folds his arms. "Broadly speaking, you're in the Club for Refined and Prestigious Gentlemen, on the upper floor of the Salty Mast." He tilts his head. "More specifically, you're in the members-only lounge, which means you've been part of the Club for at least a year." He eyes you suspiciously.
+
+"Our rules are strict, but they keep the riffraff out. Mostly."
+[ZH] ​他叉着手说：“概括地讲，你是优雅高贵绅士俱乐部的一员，并混到了咸桅杆的上层。”他歪着头继续道：“更准确地说，你现在呆的休息厅只有我们的成员才能进出，这意味着在一年内你都是我们俱乐部的一部分。”他怀疑地看着你。
+
+“我们的规定很严，但是这能将乌合之众挡之门外。大多时候是这样。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>5</ID>
+      <DefaultText>[EN] "Goodbye."
+[ZH] ​“再见。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>6</ID>
+      <DefaultText>[EN] "I've been collecting the finest equipment for over a decade. I guarantee you won't find a superior collection."
+[ZH] ​“几十年来我一直在收集最好的装备。我保证你找不出比我们还好的装备了。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+  </Entries>
+</StringTableFile>

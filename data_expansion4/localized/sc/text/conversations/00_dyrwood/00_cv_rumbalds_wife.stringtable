@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<StringTableFile xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+	<Name>conversations\00_dyrwood\00_cv_rumbalds_wife</Name>
+	<NextEntryID>1</NextEntryID>
+	<EntryCount>4</EntryCount>
+	<Entries>
+
+		<Entry>
+			<ID>1</ID>
+			<DefaultText>​一个女人举起双手嚎啕大哭。一个穿着淡黄色衣服，头发浮夸，眼神迷离的女人。“我告诉过他！让那个暴躁的白痴忘记过去，并感谢神没让巨魔毁掉我们的房子！但他就是不听。”
+
+她双手交叉。很难说清她是否看到了你。“而他还在继续咒骂着其他人。果然，神派来了那只凶兽抓走了那个不懂感恩的男人。”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>2</ID>
+			<DefaultText>​“他几乎就没有管过这些可怜的猪！看看这些家畜。”她最后转身面对着你，手中抱着一头小乳猪。它粉红色的猪鼻微微拱动就好像在朝着你看。
+
+“我敢打赌你来照顾这些猪崽都比他好得多！”她把小猪塞到了你手臂上。你还来不及说话，她就转身向天空举起双手，继续着她的咆哮。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>3</ID>
+			<DefaultText>​“这是一次教训！要感谢神留给你的东西，无论大小。”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>4</ID>
+			<DefaultText>​“……朗博德，那个怨天尤人的傻瓜，他的暴躁给他带来了什么？成了巨魔的腹中之物！”</DefaultText>
+			<FemaleText/>
+		</Entry>
+	</Entries>
+</StringTableFile>

@@ -1,0 +1,324 @@
+<?xml version="1.0" encoding="utf-8"?>
+<StringTableFile xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <Name>quests\00_dyrford_ulterior_motives</Name>
+  <EntryCount>43</EntryCount>
+  <Entries>
+    <Entry>
+      <ID>0</ID>
+      <DefaultText>[EN] Cat and Mouse
+[ZH] 猫和老鼠</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>1</ID>
+      <DefaultText>[EN] Scout around Dyrford village for Nyfre.
+[ZH] 在鹿滩镇附近找到奈芙薇</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>2</ID>
+      <DefaultText>[EN] Find Nyfre and lure her out of Dyrford.
+[ZH] 找到奈芙薇，并引诱她离开鹿滩</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>3</ID>
+      <DefaultText>[EN] Find Nyfre and lure her out of Dyrford.
+[ZH] 找到奈芙薇，并引诱她离开鹿滩</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>4</ID>
+      <DefaultText>[EN] Return to Nyfre at the Dracogen Inn.
+[ZH] 返回龙酿酒馆，去见奈芙薇</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>5</ID>
+      <DefaultText>[EN] Return to Nyfre at the Dracogen Inn.
+[ZH] 返回龙酿酒馆，去见奈芙薇</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>6</ID>
+      <DefaultText>[EN] 
+[ZH] </DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>7</ID>
+      <DefaultText>[EN] Direct Medreth away from Nyfre.
+[ZH] 误导麦德雷斯，远离奈芙薇</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>8</ID>
+      <DefaultText>[EN] Return to Medreth on the west end of Dyrford.
+[ZH] 返回鹿滩西面，去见麦德雷斯</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>9</ID>
+      <DefaultText>[EN] Return to Nyfre at the Dracogen Inn.
+[ZH] 返回龙酿酒馆，去见奈芙薇</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>10</ID>
+      <DefaultText>[EN] Return to Medreth on the west end of Dyrford.
+[ZH] 返回鹿滩西面，去见麦德雷斯</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>10000</ID>
+      <DefaultText>[EN] A woman named Nyfre is on the run and hiding out in Dyrford.
+[ZH] 一个名叫奈芙薇的女人正在潜逃，并躲进了鹿滩</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>10001</ID>
+      <DefaultText>[EN] Nyfre told me that someone's looking for her. She asked me to check around town for any suspicious figures.
+[ZH] 奈芙薇告诉我，有人在找她。她让我搜查城镇周围的任何可疑人物。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>10002</ID>
+      <DefaultText>[EN] Medreth has asked me to find Nyfre, a thief who stole from our mutual friends in House Doemenel. 
+
+She's an orlan woman. If I find her, he wants me to convince her that it's safe to leave Dyrford.
+[ZH] 麦德雷斯委托我寻找奈芙薇，一个偷窃了我们共同的朋友多伊门内家族财物的贼人。
+
+她是一个女绒精。如果我找到了她，他要我说服她，可以放心离开鹿滩。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>10003</ID>
+      <DefaultText>[EN] Medreth told me that he's looking for Nyfre, a murderer from Defiance Bay who's killed dozens of children.
+
+She's an orlan woman. If I find her, he wants me to convince her that it's safe to leave Dyrford.
+[ZH] 麦德雷斯告诉我，他在寻找奈芙薇，一个来自反抗湾的杀人犯，她杀害了数十名儿童。
+
+她是一个女绒精。如果我找到了她，他要我说服她，可以放心离开鹿滩。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>10004</ID>
+      <DefaultText>[EN] I came across Nyfre's pursuer, Medreth, next to the river on the west end of town. He told me a very different story about Nyfre - that she's a child-killer on the run.
+
+He's waiting to ambush Nyfre. If I believe him, I can lure her into his trap. Otherwise, I should warn Nyfre to head east.
+[ZH] 在小镇西端河畔，我遇到了奈芙薇的追捕者麦德雷斯。他向我讲述了一个关于奈芙薇截然不同的故事——她是一个在逃的杀童犯。
+
+他正等待着伏击奈芙薇。如果我相信他，我可以引诱她到他的陷阱。否则，我应该提醒奈芙薇向东逃跑。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>10005</ID>
+      <DefaultText>[EN] I came across Nyfre's pursuer, Medreth, next to the river on the west end of town. He told me that she stole from the Doemenels, and now he's tracking her down.
+
+He's waiting to ambush Nyfre. If I want to assist him, which the Doemenels would no doubt appreciate, I can lure her into his trap. Otherwise, I can warn Nyfre to head east. The Doemenels won't be happy to hear about that, however.
+[ZH] 在小镇西端河畔，我遇到了奈芙薇的追捕者麦德雷斯。他告诉我，奈芙薇偷了多伊门内家族的东西，现在他正追踪她的下落。
+
+他正等待着伏击奈芙薇。如果我想帮助他，多伊门内家族无疑会很感激，我可以引诱她到他的陷阱。否则，我可以警告奈芙薇头向东逃。然而，多伊门内家族对此肯定不会感到高兴。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>10006</ID>
+      <DefaultText>[EN] 
+[ZH] </DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>10007</ID>
+      <DefaultText>[EN] I told Nyfre where Medreth was waiting, and she gave him the slip. As a final favor, she asked me to send him off in another direction to buy her more time.
+[ZH] 我将麦德雷斯的下落告诉了奈芙薇，她便悄悄溜走了。作为最后的请求，她请求我支开他，为她争取更多时间。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>10008</ID>
+      <DefaultText>[EN] I coaxed Nyfre out of hiding and sent her toward Medreth. If he's still waiting near that temple, he may have a reward for me.
+[ZH] 我诱使奈芙薇离开藏身处，朝着麦德雷斯的方向走去。如果他还在神庙附近等待，他可能会给我奖励。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>10009</ID>
+      <DefaultText>[EN] I found Nyfre's pursuer, Medreth, and killed him. Nyfre will want to know that she's free to leave Dyrford now.
+[ZH] 我发现奈芙薇的追捕者，麦德雷斯，并且杀了他。奈芙薇需要得知，她现在可以安全地离开鹿滩了。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>10010</ID>
+      <DefaultText>[EN] I killed Nyfre. Medreth will be glad to hear that I've done his work for him.
+[ZH] 我杀死了奈芙薇。麦德雷斯听到这个消息会很高兴的，我帮了他一个大忙。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>20001</ID>
+      <DefaultText>[EN] It seemed odd to me that someone like Medreth was sent after Nyfre. He doesn't exactly look official.
+[ZH] 这似乎有些奇怪，麦德雷斯这样的人会被派去追捕奈芙薇。他看起来不是官方的。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>20002</ID>
+      <DefaultText>[EN] Medreth had an interesting reaction when I asked about the Crucible Knights. I don't think he likes them at all.
+[ZH] 当我问到坩埚骑士时，麦德雷斯的反应很有意思。我不认为他喜欢他们。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>20003</ID>
+      <DefaultText>[EN] Nyfre wouldn't get into specifics, but she claimed she'd crossed some powerful criminals in Defiance Bay.
+[ZH] 奈芙薇不肯提及细节，但她声称她在反抗湾得罪了一些强大的罪犯。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>20004</ID>
+      <DefaultText>[EN] I've met Nyfre. She's upstairs at the Dracogen Inn, and she's trying to elude her pursuers. I haven't sent her to Medreth - or warned her away - yet.
+[ZH] 我见过奈芙薇。她在龙酿酒馆的楼上，她在试图躲避她的追捕。我还没有把她送去麦德雷斯，也没有警告她不要去。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>20005</ID>
+      <DefaultText>[EN] I met Nyfre upstairs at the Dracogen Inn. She admitted that she was on the run, but she didn't sound like the monster Medreth described. I haven't sent her to Medreth - or warned her away - yet.
+[ZH] 我在龙酿酒馆遇到了奈芙薇。她承认自己在逃，但她的言谈举止与麦德雷斯所描述的败类截然不同。我还没有把她送去麦德雷斯，也没有警告她不要去。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>20006</ID>
+      <DefaultText>[EN] I killed Medreth. Nyfre will be glad to hear that I've gotten rid of her pursuers.
+[ZH] 我杀了麦德雷斯。奈芙薇听到这个会很高兴，我已经帮她除掉了她的追捕者。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>20007</ID>
+      <DefaultText>[EN] I killed Medreth. Nyfre will be glad to hear that I've gotten rid of her pursuers.
+[ZH] 我杀了麦德雷斯。奈芙薇听到这个会很高兴，我已经帮她除掉了她的追捕者。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>20009</ID>
+      <DefaultText>[EN] I killed Nyfre, but I clearly wasn't the only person after her. If her pursuers made it to Dyrford, I may be able to get something out of them.
+[ZH] 我杀了奈芙薇，但我显然不是她的唯一追捕者。如果她的追捕者来到鹿滩，我也许能从他们手上捞到些东西。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>20010</ID>
+      <DefaultText>[EN] I killed Medreth. Nyfre will be glad to hear that I've gotten rid of her pursuers.
+[ZH] 我杀了麦德雷斯。奈芙薇听到这个会很高兴，我已经帮她除掉了她的追捕者。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>20011</ID>
+      <DefaultText>[EN] I killed Medreth. Nyfre will be glad to hear that I've gotten rid of her pursuers.
+[ZH] 我杀了麦德雷斯。奈芙薇听到这个会很高兴，我已经帮她除掉了她的追捕者。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>20012</ID>
+      <DefaultText>[EN] Hendyna told me that an orlan woman stopped at the Dracogen Inn not long ago.
+[ZH] 亨黛娜告诉我，一个绒精女人不久前来过龙酿酒馆。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>20013</ID>
+      <DefaultText>[EN] Hendyna told me that an orlan woman stopped at the Dracogen Inn not long ago.
+[ZH] 亨黛娜告诉我，一个绒精女人不久前来过龙酿酒馆。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>30000</ID>
+      <DefaultText>[EN] I killed Medreth and allowed Nyfre to flee. She was grateful for the second chance.
+[ZH] 我杀了麦德雷斯，并放走了奈芙薇。她对得到了第二次机会非常感激。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>30001</ID>
+      <DefaultText>[EN] I killed Nyfre. Medreth was surprised, but he didn't seem to mind that I'd done his dirty work for him. He suggested that I pay my respects to House Doemenel the next time I'm in Defiance Bay.
+[ZH] 我杀了奈芙薇。麦德雷斯很惊讶，但他似乎并不介意我为他做肮脏的工作。他建议我下一次在反抗湾时表达我对多伊门内家族的敬意。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>30002</ID>
+      <DefaultText>[EN] I put an end to the intrigues between Medreth and Nyfre by killing them both. Neither of them were up to any good.
+[ZH] 我结束了麦德雷斯和奈芙薇之间的尔虞我诈，因为我把他们都杀了。他们俩都不是什么好东西。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>30003</ID>
+      <DefaultText>[EN] I told Nyfre where Medreth was waiting so that she could slip away. Medreth wasn't too happy about it.
+[ZH] 我告诉奈芙薇麦德雷斯在哪里，好让她逃跑。麦德雷斯对此不是很高兴。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>30004</ID>
+      <DefaultText>[EN] I sent Nyfre straight into Medreth's trap. He was most appreciative and suggested that House Doemenel would be most appreciative, too.
+[ZH] 我把奈芙薇送到麦德雷斯的陷阱。他非常感谢，并认为多伊门内家族也会表示感谢。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>30005</ID>
+      <DefaultText>[EN] I sent Nyfre straight into Medreth's trap. He was most appreciative and suggested that House Doemenel would be most appreciative, too. He didn't seem to know that I'd already had a falling out with the Doemenels.
+[ZH] 我把奈芙薇送到麦德雷斯的陷阱。他非常感谢，并认为多伊门内家族也会表示感谢。但他不知道我和多伊门内家族已经闹翻了。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>30006</ID>
+      <DefaultText>[EN] I told Nyfre where Medreth was waiting so that she could slip away, and I sent Medreth off in the wrong direction looking for her.
+[ZH] 我告诉奈芙薇麦德雷斯在哪里，好让她逃跑，我误导麦德雷斯去错误的方向追捕她。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>30007</ID>
+      <DefaultText>[EN] 
+[ZH] </DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>30008</ID>
+      <DefaultText>[EN] Someone critically important to this quest has died.
+[ZH] 此任务中的某个重要人物已死亡。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+  </Entries>
+</StringTableFile>

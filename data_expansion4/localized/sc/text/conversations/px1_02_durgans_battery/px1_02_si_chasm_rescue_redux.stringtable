@@ -1,0 +1,922 @@
+<?xml version="1.0" encoding="utf-8"?>
+<StringTableFile xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+	<Name>conversations\px1_02_durgans_battery\px1_02_si_chasm_rescue_redux</Name>
+	<NextEntryID>1</NextEntryID>
+	<EntryCount>164</EntryCount>
+	<Entries>
+		<Entry>
+			<ID>1</ID>
+			<DefaultText>​“救命啊！拜托，我在这下面！”
+
+一位村民站在悬崖边远处的一块冰石突起上，双臂剧烈挥舞。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>2</ID>
+			<DefaultText>​村民的位置离你太远，凭手爬下不太可能成功 —— 峭壁表面不但崎岖，还极其湿滑。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>3</ID>
+			<DefaultText>[将绳索绑在自己腰间并固定好]</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>4</ID>
+			<DefaultText>[离开]</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>5</ID>
+			<DefaultText>​将绳索绑在[Slot 0]的腰间。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>6</ID>
+			<DefaultText>​将绳索绑在[Slot 1]的腰间。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>7</ID>
+			<DefaultText>​将绳索绑在[Slot 2]的腰间。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>8</ID>
+			<DefaultText>​将绳索绑在[Slot 3]的腰间。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>9</ID>
+			<DefaultText>​将绳索绑在[Slot 4]的腰间。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>10</ID>
+			<DefaultText>​将绳索绑在[Slot 5]的腰间。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>11</ID>
+			<DefaultText>​你将绳索绕在腰间，系上一个稳固的结。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>12</ID>
+			<DefaultText>​你将绳索绕在腰间，系上一个稳固的结，确信这结会撑得住。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>13</ID>
+			<DefaultText>​[SkillCheck 0]对绳结颇有心得，他走上前来，替你把绳子牢牢打好。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>17</ID>
+			<DefaultText>​你将绳索绕在腰间，尽你所能地把结打好。但你心里没把握，这结究竟能不能撑得住。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>20</ID>
+			<DefaultText>​往下一看，峡谷侧壁上还有一处小支撑点。它离你不远，或许可以一跃而至，但那块冰可能撑不住你的重量。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>21</ID>
+			<DefaultText>​那名受困男子紧贴着峡谷的冰壁。“快！拜托你了！这里的冰开始裂了！”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>22</ID>
+			<DefaultText>[跳到支撑点上]</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>23</ID>
+			<DefaultText>[往下爬]</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>24</ID>
+			<DefaultText>[往上爬]</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>25</ID>
+			<DefaultText>​你鼓起胆量，一跃而下。你重重落地，覆着雪的支撑点在你脚下危险地晃动，但最终还是稳住了。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>26</ID>
+			<DefaultText>​你鼓起胆量，一跃而下，落点准确无误，身形轻盈地降落在支撑点上。冰棚在你脚下发出低鸣，但最终还是稳住了。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>27</ID>
+			<DefaultText>​你来到支撑点上，稍稍有片刻可以观察周遭情况。那名村民几乎就在你正下方，满脸惊恐地仰头看着你。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>28</ID>
+			<DefaultText>​你鼓起胆量，一跃而下，但落地太重，湿滑的冰面令你失足。峡谷的冰壁在你眼前摇晃，你身体向后摔去。
+
+你后脑重重撞上冰层，发出一声闷响，剧痛袭来，令你一时昏眩。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>29</ID>
+			<DefaultText>​你牢牢抓住绳索，小心翼翼地爬下。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>30</ID>
+			<DefaultText>​你听见下方传来一声不祥的咯吱声，似乎是冰层移动的声音。
+
+受困的男子紧张地喊。“快点！”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>31</ID>
+			<DefaultText>​你站上支撑点，花点时间观察地形。峡壁下方有几处明显是由薄冰构成，宛如镶在峡谷侧壁上的玻璃。
+
+那些薄冰中布满气泡，若移动太快，可能会整片碎裂。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>32</ID>
+			<DefaultText>[检查你的周围]</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>33</ID>
+			<DefaultText>[用绳子滑下支撑点]</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>34</ID>
+			<DefaultText>[继续往下爬]</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>35</ID>
+			<DefaultText>​你停下脚步，仔细评估一下自己的位置。峡壁下方有几处明显是由薄冰构成，宛如镶在峡谷侧壁上的玻璃。
+
+那些薄冰中布满气泡，若移动太快，可能会整片碎裂。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>36</ID>
+			<DefaultText>​你紧抓住绳索，拉了几下确认绑得稳妥，然后从支撑点一跃而下。你进展良好，却突然发现自己正朝着一片薄冰摆动而去。
+
+你立刻调整抓握角度，转动身体，朝较稳固的岩石区域摆去，顺利避开了危险。
+
+你快速转动身躯，小心地落在那片脆冰上，幸运地没有踩破。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>37</ID>
+			<DefaultText>​你继续小心翼翼地往下移动。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>38</ID>
+			<DefaultText>​“这边的冰撑不了多久！”
+
+你听到冰面嘎啦一响，紧接着是一声尖叫。往下一看，那名男子已经滑倒，但他及时抓住了岩壁，才勉强稳住身形。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>39</ID>
+			<DefaultText>​你紧抓住绳索，拉了几下确认绑得稳妥，然后从支撑点一跃而下。你进展良好，却发现自己正朝着一片薄冰摆动而去。
+
+双脚穿破冰层，一大片碎冰如利刃般飞溅而下。你听见那名村民惊叫，急忙闪避那些坠落的冰块。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>40</ID>
+			<DefaultText>​随着你通过这片脆弱冰层，寒风呼啸而起。凛冽的风势撕扯着你身上的衣物，在耳边呼啸不止。
+
+你瞥见附近岩壁上有个狭窄的凹陷，或许可以暂时避风。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>41</ID>
+			<DefaultText>​[继续前进]</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>42</ID>
+			<DefaultText>​[躲进凹陷处]</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>43</ID>
+			<DefaultText>​你紧紧抓住绳子，重新打上几个结，然后继续往下滑。你进展顺利，忽然发现自己的脚底碰触到一层薄冰。
+
+你改变自己的方位，试图寻找坚固的石头，以避开冰层。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>44</ID>
+			<DefaultText>​村民紧张地喊道。“拜托，快救我！”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>45</ID>
+			<DefaultText>​你一边从冰壁中那道暂时的藏身处挤出身体，一边又感受到寒风再次卷起。凛冽的风势撕扯着你身上的衣物，在耳边呼啸不止。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>46</ID>
+			<DefaultText>​寒意刺骨，你的手指已开始麻木。但你咬紧牙关，无视风雪，继续稳步往下。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>47</ID>
+			<DefaultText>​你紧贴峭壁，但冷风让手指失去知觉。一阵特别强劲的狂风呼啸而来，将你整个人从冰壁扯开。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>48</ID>
+			<DefaultText>​绳索猛地一拉，勒得你几乎喘不过气。你终于停住，勉强在冰壁上找回支撑点，继续往下爬。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>49</ID>
+			<DefaultText>​绳索猛地一拉，勒得你几乎喘不过气。绳结突然松脱，你急忙伸手抓绳，结果扭伤了肩膀。
+
+你在冰壁上找回支撑点，继续往下爬。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>50</ID>
+			<DefaultText>​你缩进狭窄凹处，让双臂从绷紧与疲惫中缓一缓。数分钟过去，风势总算减弱。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>51</ID>
+			<DefaultText>​趁着这片刻的平静，你重新出发。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>52</ID>
+			<DefaultText>​终于，你来到与村民咫尺之距。他伸手朝你抓来。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>53</ID>
+			<DefaultText>​就在你即将抓住他的那一刻，他脚下的冰层突然剧烈颤抖、碎裂，他整个人失去支撑，开始往下坠落。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>54</ID>
+			<DefaultText>​你猛地伸手一把抓住他，将他拉起。他紧紧抱住你，双臂箍住你的背。脚下的冰缘则继续崩落，碎裂声不绝于耳。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>55</ID>
+			<DefaultText>​你放松绳索的抓握，顺势俯冲而下，赶在他坠入深渊前一把抓住他。绳子绷紧，猛然将你们双双吊住，剧烈的拉扯让你五脏六腑仿佛都要被撕裂。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>56</ID>
+			<DefaultText>​你放松绳索的抓握，顺势俯冲而下，赶在他坠入深渊前一把抓住他。绳子绷紧，猛然将你们双双吊住——但是绳结突然松开。
+
+千钧一发之际，你抓住了绳子，停止了下坠。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>57</ID>
+			<DefaultText>[俯冲向他]</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>58</ID>
+			<DefaultText>​[袖手旁观]</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>59</ID>
+			<DefaultText>​他跌入幽暗的下方，而好久之后你才听见他的惨叫。然后好一阵子里，恶心的摔碎声在峡谷回响着。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>60</ID>
+			<DefaultText>​你放开绳子，快速前冲恰恰抓住他的手。绑在你腰围上的绳子吊着你们不再往下坠——但是绳结终于脱落了。
+
+你用另一只手快速抓紧绳子，拒绝放开你另一只手抓住的村民。你感觉双臂在被撕裂，但依然坚持住。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>61</ID>
+			<DefaultText>​你爬回了峡谷上面，终于安全了。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>62</ID>
+			<DefaultText>​[施法元素壁障]</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>63</ID>
+			<DefaultText>​努力地专注着，你向自己释放了护身术。寒风吹过，你毫发无损，继续下滑。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>65</ID>
+			<DefaultText>​拖着旅行者，你开始上升。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>66</ID>
+			<DefaultText>​你受伤的手臂妨碍了攀爬。你的手臂越来越痛。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>67</ID>
+			<DefaultText>​随着时间的流逝，你背后的男子开始痛苦地呻吟。你感觉到他抱紧你的力量在松弛着。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>68</ID>
+			<DefaultText>​终于，你爬回了上来，回到安全的地方。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>69</ID>
+			<DefaultText>​[加快攀爬]</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>70</ID>
+			<DefaultText>​[向同伴们呼救]</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>71</ID>
+			<DefaultText>​[用一只手抓紧他]</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>72</ID>
+			<DefaultText>​[继续攀爬]</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>73</ID>
+			<DefaultText>​你听见下方的卡嚓声，往下一看原来村民的落脚处崩裂了。他拚命地想抓住冰壁，但是整块突出物却突然坠落。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>74</ID>
+			<DefaultText>​你加快了速度，往峡谷上方攀爬。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>75</ID>
+			<DefaultText>​你瞧见熟悉的脸孔在往下看，然后移开去拉绳子。
+
+你紧紧抓住绳子，轻松地被拉回上去。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>76</ID>
+			<DefaultText>​但你的惊人力量却让你以惊人的速度往上攀爬。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>77</ID>
+			<DefaultText>​你加快速度往上爬，试图赶在精疲力尽前达到安全。但你不小心滑了一跤，导致背后的男子下落。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>78</ID>
+			<DefaultText>​你稳定地攀爬上峡谷，村民紧紧抓住你身体。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>79</ID>
+			<DefaultText>​你瞧见熟悉的脸孔在往下看。然后开始抓住绳子拔河。
+
+但即使齐心协力，他们依然难以拉你上来。你的进展极度缓慢。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>80</ID>
+			<DefaultText>​你放松绳索的抓握，顺势俯冲而下，赶在他坠入深渊前一把抓住他。绳子绷紧，猛然将你们双双吊住，剧烈的拉扯让你五脏六腑仿佛都要被撕裂。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>81</ID>
+			<DefaultText>​你伸出手试图抓住他，但是你肩膀上的疼痛让你微微一缩。村民没有够到，落入了下方的黑暗中。他的尖叫声在峡谷墙壁间回响着。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>82</ID>
+			<DefaultText>​你加快速度，快速地往上爬。你肩膀上的疼痛妨碍了你，但是你依然不放弃。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>83</ID>
+			<DefaultText>​你放松绳索的抓握，顺势俯冲而下，赶在他坠入深渊前一把抓住他。绳子绷紧，猛然将你们双双吊住——但是绳结突然松开。
+
+你用另一只手快速抓紧绳子，拒绝放开你另一只手抓住的村民。你感觉双臂在被撕裂，但依然坚持住。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>84</ID>
+			<DefaultText>​你放松绳索的抓握，顺势俯冲而下，赶在他坠入深渊前一把抓住他。绳子绷紧，猛然将你们双双吊住——但是绳结突然松开。
+
+千钧一发之际，你抓住了绳子，停止了下坠。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>85</ID>
+			<DefaultText>​你将男子重新稳固在背后，然后往上爬到安全处。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>86</ID>
+			<DefaultText>​你将绳子绕着靴子缠了一圈，然后用单手抓着男子的肩膀。即使是单手攀爬，困难依然无法难倒你。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>87</ID>
+			<DefaultText>​你努力想抓住那人，但攀爬悬崖的速度慢如龟爬。随着越来越精疲力尽，你最终还是抵挡不住疲惫，放开了村民，专注于攀爬。
+
+那人的手劲持续减弱。就在你快要到达顶部时，他突然滑落，坠入下方的深渊。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>88</ID>
+			<DefaultText>​那人的手劲持续减弱。那人的手劲持续减弱。就在你快要到达顶部时，他突然滑落，坠入下方的深渊。
+
+他的哭喊声在峡谷中向上回响。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>89</ID>
+			<DefaultText>​你瞧见熟悉的脸孔在往下看。然后开始抓住绳子拔河。
+
+你紧紧抓住绳子，轻松地被拉回上去。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>90</ID>
+			<DefaultText>​你瞧见熟悉的脸孔在往下看。然后开始抓住绳子拔河。
+
+你紧紧抓住绳子，轻松地被拉回上去。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>91</ID>
+			<DefaultText>​你伸出手试图抓住他，但是你肩膀上的疼痛让你微微一缩。村民没有够到，落入了下方的黑暗中。他的尖叫声在峡谷墙壁间回响着。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>93</ID>
+			<DefaultText>​你对野外生活的熟稔也包括了对绳结的深刻理解。你上前一步，开始系绳。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>94</ID>
+			<DefaultText>​[SkillCheck 0]对绳结颇有心得，他走上前来，把绳子牢牢打好。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>95</ID>
+			<DefaultText>​你将绳索绕在[Specified 0]的腰间，尽你所能地把结打好。但你心里没把握，这结究竟能不能撑得住。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>96</ID>
+			<DefaultText>​那名受困男子紧贴着峡谷的冰壁。“快！拜托你了！这里的冰开始裂了！”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>97</ID>
+			<DefaultText>​往下一看，[Specified 0]发现峡谷侧壁上还有一处小支撑点。它离[Specified 0]不远，或许可以一跃而至，但那块冰可能撑不住重量。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>98</ID>
+			<DefaultText>​[跳下到最接近的突出物]</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>99</ID>
+			<DefaultText>​[往下爬]</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>100</ID>
+			<DefaultText>​[往上爬]</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>101</ID>
+			<DefaultText>​“等等！你要去哪里？！”你听见村民在下面呐喊，声音充满了绝望。“求求你，不要丢——”
+
+在他滑倒时你听见一声卡嚓声，然后冰块开始——随着一声尖锐的哭喊，男子坠入了黑暗中。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>102</ID>
+			<DefaultText>​“等等！你要去哪里？！”你听见村民在下面呐喊，声音充满了绝望。“求求你，不要丢——”
+
+在他滑倒时你听见一声卡嚓声，然后冰块开始——随着一声尖锐的哭喊，男子坠入了黑暗中。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>103</ID>
+			<DefaultText>​[Specified 0]爬回到峡谷上，回到了安全处。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>104</ID>
+			<DefaultText>​[Specified 0]紧紧抓住绳子，小心翼翼往支撑点爬下去。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>105</ID>
+			<DefaultText>​你听见下方传来一声不祥的咯吱声，似乎是冰层移动的声音。
+
+受困的男子紧张地喊。“快点！”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>106</ID>
+			<DefaultText>​[Specified 0]跃进峡谷里。[Specified 0]重重落地，覆着雪的突出冰层在其脚下危险地晃动，但最终还是稳住了。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>107</ID>
+			<DefaultText>​[Specified 0]跃进峡谷里。身形轻盈地降落在支撑点上。突出冰层在脚下发出低鸣，但最终还是稳住了。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>108</ID>
+			<DefaultText>​[Specified 0]跃进峡谷里。[Specified 0]重重落地，湿滑的冰面令[Specified 0]失足。[Specified 0]乱挥双臂，向后倒下。
+
+[Specified 0]后脑重重撞上冰层，剧烈的疼痛让[Specified 0]一时昏眩。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>109</ID>
+			<DefaultText>​来到支撑点上，[Specified 0]花点时间观察地形。峡壁下方有几处明显是由薄冰构成，宛如镶在峡谷侧壁上的玻璃。
+
+那些薄冰中布满气泡，若移动太快，可能会整片碎裂。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>110</ID>
+			<DefaultText>​来到支撑点上，[Specified 0]花点时间观察地形。那名村民几乎就在[Specified 0]正下方，满脸惊恐地仰头回望着。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>111</ID>
+			<DefaultText>​[用绳子滑下支撑点]</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>112</ID>
+			<DefaultText>​[继续往下爬]</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>113</ID>
+			<DefaultText>​[检查该区域]</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>114</ID>
+			<DefaultText>​[Specified 0]紧抓住绳索，拉了几下确认绑得稳妥，然后从支撑点一跃而下。[Specified 0]进展良好，却突然发现自己正朝着一片薄冰摆动而去。
+
+[Specified 0]调整抓握角度，朝较稳固的岩石区域摆去，顺利避开了冰块。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>115</ID>
+			<DefaultText>​[Specified 0]紧抓住绳索，拉了几下确认绑得稳妥，然后从支撑点一跃而下。[Specified 0]进展顺利，但很快发现自己碰到了一层薄冰。
+
+[Specified 0]快速转动身躯，小心地落在那片脆冰上，幸运地没有踩破。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>116</ID>
+			<DefaultText>​[Specified 0]紧抓住绳索，拉了几下确认绑得稳妥，然后从支撑点一跃而下。[Specified 0]进展顺利，忽然发现自己的脚底碰触到一层薄冰。
+
+[Specified 0]双脚穿破冰层，一大片碎冰如利刃般飞溅而下。那名村民惊叫，急忙闪避那些坠落的冰块。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>117</ID>
+			<DefaultText>​[Specified 0]停下脚步，仔细评估一下自己的位置。峡壁下方有几处明显是由薄冰构成，宛如镶在峡谷侧壁上的玻璃。
+
+那些薄冰中布满气泡，若移动太快，可能会整片碎裂。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>118</ID>
+			<DefaultText>​村民紧张地喊道。“拜托，快救我！”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>119</ID>
+			<DefaultText>​[Specified 0]继续小心翼翼地往下移动。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>120</ID>
+			<DefaultText>​“这边的冰撑不了多久！”
+
+[Specified 0]听到冰面嘎啦一响，紧接着是一声尖叫。往下一看，那名男子已经滑倒，但他及时抓住了岩壁，才勉强稳住身形。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>121</ID>
+			<DefaultText>​[Specified 0]一边从冰壁中那道暂时的藏身处挤出身体，一边又感受到寒风再次卷起。凛冽的风势撕扯着[Specified 0]身上的衣物，在耳边呼啸不止。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>122</ID>
+			<DefaultText>​随着[Specified 0]通过这片脆弱冰层，寒风呼啸而起。凛冽的风势撕扯着[Specified 0]身上的衣物，在耳边呼啸不止。
+
+近岩壁上有个狭窄的凹陷，或许可以暂时避风。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>123</ID>
+			<DefaultText>​[继续前进]</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>124</ID>
+			<DefaultText>​[施法元素壁障]</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>125</ID>
+			<DefaultText>​[躲进凹陷处]</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>126</ID>
+			<DefaultText>​[Specified 0]去裂缝避难，许久之后，风终于平静了下来。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>127</ID>
+			<DefaultText>​在平静的间隙时刻，[Specified 0]继续前进。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>128</ID>
+			<DefaultText>​突然听到砰的一声，[Specified 0]低头一看，发现村民失足了。他绝望地在冰面上挣扎，但整个着足点突然猛地一晃，崩塌了。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>129</ID>
+			<DefaultText>​[Specified 0]集中精神施展了一个保护法术，寒风呼啸而过，[Specified 0]继续下降。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>130</ID>
+			<DefaultText>​[Specified 0]没有受到寒风的影响，继续下降。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>131</ID>
+			<DefaultText>​[Specified 0]拚命爬向冰面，可是一阵强风吹过，把[Specified 0]和峡谷的墙壁一起吹落。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>132</ID>
+			<DefaultText>​绳索猛地一拉，勒得[Specified 0]几乎喘不过气，但至少停住了。
+
+风渐渐平息，[Specified 0]继续下落。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>133</ID>
+			<DefaultText>​绳索猛地一拉，勒得[Specified 0]几乎喘不过气，但至少停住了。绳结突然松脱，[Specified 0]急忙伸手抓绳，结果扭伤了肩膀。
+
+风渐渐平息，[Specified 0]继续下落。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>134</ID>
+			<DefaultText>​终于，[Specified 0]来到与村民咫尺之距。他伸出一只手。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>135</ID>
+			<DefaultText>​就在[Specified 0]即将抓住村民的那一刻，他脚下的冰层突然剧烈颤抖、碎裂，他整个人失去支撑，开始往下坠落。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>136</ID>
+			<DefaultText>​[Specified 0]猛地伸手一把抓住他，将他拉起。他紧紧抱住你，双臂箍住你的背。脚下的冰缘则继续崩落，碎裂声不绝于耳。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>137</ID>
+			<DefaultText>​拖着旅行者，[Specified 0]开始上升。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>138</ID>
+			<DefaultText>​[Specified 0]受伤的肩膀在上爬的过程中非常麻烦，每向上爬一步，疼痛就增加一分。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>139</ID>
+			<DefaultText>​向上爬的过程中，[Specified 0]背上的人一直在叫疼。[Specified 0]感觉他的手慢慢松了。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>140</ID>
+			<DefaultText>​[Specified 0]慢慢地稳步在峡谷边缘向上爬着，被营救的村民紧紧抓着他。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>141</ID>
+			<DefaultText>​你蹒跚地走着，步伐十分缓慢。村民大声叫了出来，你能感觉他的手慢慢松了。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>142</ID>
+			<DefaultText>​[俯冲向他]</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>143</ID>
+			<DefaultText>​[袖手旁观]</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>144</ID>
+			<DefaultText>​这个人的尖叫在远处也能听到，一会之后，峡谷仍回荡着回声。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>145</ID>
+			<DefaultText>​[Specified 0]抓住他，但是突然感觉一阵剧痛，[Specified 0]的手往回缩了下。
+
+村民没有够到，落入了下方的黑暗中。他的尖叫声在峡谷墙壁间回响着。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>146</ID>
+			<DefaultText>​[Specified 0]俯冲而下，赶在他坠入深渊前一把抓住他。腰间绳子绷紧，猛然将[Specified 0]与村民双双吊住，剧烈的拉扯让[Specified 0]五脏六腑仿佛都要被撕裂。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>147</ID>
+			<DefaultText>​[Specified 0]俯冲而下，赶在他坠入深渊前一把抓住他。腰间绳子绷紧，猛然将[Specified 0]与村民双双吊住。
+
+[Specified 0]迅速抓住绳子，另一只手紧紧抓住村民。[Specified 0]用力抓住两边，感觉自己的肩膀传来剧痛。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>148</ID>
+			<DefaultText>​[Specified 0]俯冲而下，赶在他坠入深渊前一把抓住他。腰间绳子绷紧，猛然将[Specified 0]与村民双双吊住——但是绳结突然松开。
+
+在非常恐慌的时刻，[Specified 0]的双手抓住了绳子。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>149</ID>
+			<DefaultText>​终于，[Specified 0]爬到了顶部，回到了安全的地方。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>150</ID>
+			<DefaultText>​[Specified 0]的力道很大，所以一直都非常平稳。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>151</ID>
+			<DefaultText>​[Specified 0]步履蹒跚，行动非常缓慢。村民很快叫出声来，[Specified 0]感觉他的手松了。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>152</ID>
+			<DefaultText>​[加快脚步]</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>153</ID>
+			<DefaultText>​[寻求帮助]</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>154</ID>
+			<DefaultText>​[用一只手抓住他]</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>155</ID>
+			<DefaultText>​[继续向上爬]</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>157</ID>
+			<DefaultText>​那个人的手慢慢松了，[Specified 0]靠近顶部的时候，他突然滑了下去，掉进了峡谷。
+
+他的尖叫在峡谷回响着。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>158</ID>
+			<DefaultText>​[Specified 0]加快步伐，迅速向峡谷上面前进。[Specified 0]受伤的肩膀非常碍事，可是[Specified 0]把疼痛抛在一边，继续上爬。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>159</ID>
+			<DefaultText>​[Specified 0]加快步伐，迅速向峡谷上面前进。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>160</ID>
+			<DefaultText>​[Specified 0]到达顶部，疲劳得快要虚脱。匆忙之间，[Specified 0]对落支撑点判断失误，从冰面滑倒了。突如其来的震动导致村民放松了双手，掉了下去。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>161</ID>
+			<DefaultText>​[Specified 0]来到他身边，但是肩膀传来剧痛，[Specified 0]的手缩了回去。
+
+村民没有够到，落入了下方的黑暗中。他的尖叫声在峡谷墙壁间回响着。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>162</ID>
+			<DefaultText>​[Specified 0]俯冲而下，赶在他坠入深渊前一把抓住他。腰间绳子绷紧，猛然将[Specified 0]与村民双双吊住，剧烈的拉扯让[Specified 0]五脏六腑仿佛都要被撕裂。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>163</ID>
+			<DefaultText>​[Specified 0]俯冲而下，赶在他坠入深渊前一把抓住他。腰间绳子绷紧，猛然将[Specified 0]与村民双双吊住——但是绳结突然松开。
+
+[Specified 0]迅速抓住绳子，另一只手紧紧抓住村民。[Specified 0]用力抓住两边，感觉自己的肩膀传来剧痛。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>164</ID>
+			<DefaultText>​[Specified 0]俯冲而下，赶在他坠入深渊前一把抓住他。腰间绳子绷紧，猛然将[Specified 0]与村民双双吊住——但是绳结突然松开。
+
+在非常恐慌的时刻，[Specified 0]的双手抓住了绳子。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>165</ID>
+			<DefaultText>​[Specified 0]松了松一只靴子的绳子，然后用一只手抓住那个人。就算只用一只手向上爬，[Specified 0]的步伐仍然非常稳健。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>166</ID>
+			<DefaultText>​[Specified 0]努力想抓住那人，但攀爬悬崖的速度慢如龟爬。随着[Specified 0]奋力向上爬，他最终还是抵挡不住疲惫，放开了村民，专注于攀爬。
+
+那人的手劲持续减弱。就在[Specified 0]快要到达顶部时，他突然从[Specified 0]的背上滑落，坠入下方的深渊。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>167</ID>
+			<DefaultText>​熟悉的脸盯着峡谷，然后走开去拉绳子。
+
+[Specified 0]紧紧抓着绳子，很容易就来到了安全的地方。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>168</ID>
+			<DefaultText>​熟悉的脸盯着峡谷，然后走开去拉绳子。
+
+[Specified 0]紧紧抓着绳子，很容易就来到了安全的地方。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>169</ID>
+			<DefaultText>​熟悉的脸盯着峡谷，然后走开去拉绳子。
+
+[Specified 0]紧紧抓着绳子，很容易就来到了安全的地方。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>170</ID>
+			<DefaultText>​熟悉的脸盯着峡谷，然后走开去拉绳子。
+
+尽管他们联合想把[Specified 0]拉上来，可是过程非常缓慢。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>171</ID>
+			<DefaultText>​[Specified 0]再次把那个人拉起来，回到了顶部安全的地方。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>325</ID>
+			<DefaultText>​村民紧张地喊道。“拜托，快救我！”</DefaultText>
+			<FemaleText/>
+		</Entry>
+	</Entries>
+</StringTableFile>

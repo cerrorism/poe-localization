@@ -1,0 +1,105 @@
+<?xml version="1.0" encoding="utf-8"?>
+<StringTableFile xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <Name>quests\px2_05_wildernesses\px2_05_qst_bog</Name>
+  <EntryCount>14</EntryCount>
+  <Entries>
+    <Entry>
+      <ID>0</ID>
+      <DefaultText>[EN] The Phylactery's Promise
+[ZH] 经匣的前景</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>1</ID>
+      <DefaultText>[EN] Examine the assassin.
+[ZH] 检查刺客。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>2</ID>
+      <DefaultText>[EN] Explore the wilds to the southwest of Stalwart.
+[ZH] 探索坚忍村西南的荒野。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>3</ID>
+      <DefaultText>[EN] Seek out your enemy.
+[ZH] 找出你的敌人。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>4</ID>
+      <DefaultText>[EN] Defeat Llengrath.
+[ZH] 打败郎歌世。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>10000</ID>
+      <DefaultText>[EN] In Stalwart, a violent scout was brought down by the town guards - but not before she was observed demanding information as to my whereabouts.
+[ZH] 在坚忍村，一个暴力的斥候被小镇守卫打死了——但是在这之前，她已经在四处用强以打听的有关我下落的消息。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>10001</ID>
+      <DefaultText>[EN] The assassin has been killed - but that's no deterrent to a Watcher. Perhaps I can find some clue as to why this person was sent after me.
+[ZH] 刺客已经被杀死——但那对灵视者来说算不上什么威慑。也许我可以找到一些线索弄清为什么这个人被派来追杀我。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>10002</ID>
+      <DefaultText>[EN] Prior to Stalwart, the scout traveled through a bog on the edge of Eir Glanfath, to the southwest of the White March. I expect I will find her employer thereabouts.
+[ZH] 在来到坚忍村之前，这名斥候穿越了在艾尔·格兰芬瑟边缘的一个泥沼地，来到了白际山的西南部。我想我会在那附近找到她的雇主的。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>10003</ID>
+      <DefaultText>[EN] I have reached a boggy expanse of wilderness that matches the area I saw in the scout's memory. It is a desolate place, and hardly seems like the site for an outpost.
+[ZH] 我已经到达了拥有一大片泥沼的荒野，跟我看到的斥候的记忆相匹配。这是一片荒凉的地区，而不太像是一个作为前哨的场所。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>10004</ID>
+      <DefaultText>[EN] Llengrath is set on taking my life. I must now contend with her and her draconic allies.
+[ZH] 郎歌世决意要夺取我的生命。现在我必须对抗她以及她的龙族友军。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>20000</ID>
+      <DefaultText>[EN] I have come across some kind of settlement in the bog. This must be the right place.
+[ZH] 我在泥沼地遇到了某种定居点。这一定是正确的地方。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>30000</ID>
+      <DefaultText>[EN] The architect of the siege on Concelhaut's tower was revealed to be an heir of the archmage Llengrath, inheritor of his name and title. Her death, and that of the two dragons she called allies, puts an end to her machinations- and secures my own legacy.
+[ZH] 对康赛豪之塔的围攻设计者，被揭露出是大法师郎歌世的继承者，继承了他的名字和头衔。随着她和那两只她被成为盟友的龙的死亡，她的阴谋诡计也就此终结了——我自己的遗产也被保住了。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>30001</ID>
+      <DefaultText>[EN] The architect of the siege on Concelhaut's tower was revealed to be an heir of the archmage Llengrath, inheritor of his name and title. After some deliberation, we came to terms rather than blows. Llengrath has shared with me some portion of her collected wisdom.
+[ZH] 对康赛豪之塔进行围攻的设计者，被揭露出是大法师郎歌世的继承者，继承了他的名字和头衔。在经过深思熟虑后，我们都做出了妥协而不是大打出手。郎歌世跟我分享了她集合式的智慧的一部分。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>40001</ID>
+      <DefaultText>[EN] In Stalwart, a violent would-be assassin was brought down by the guards before reaching her target- none other than the master of Caed Nua.
+[ZH] 在坚忍村，一个暴力的潜在刺客在接近她的目标——正是你，努亚堡的主人——之前，就被守卫打死了。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+  </Entries>
+</StringTableFile>

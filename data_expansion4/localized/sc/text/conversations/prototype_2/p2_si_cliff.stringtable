@@ -1,0 +1,398 @@
+<?xml version="1.0" encoding="utf-8"?>
+<StringTableFile xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+	<Name>conversations\prototype_2\p2_si_cliff</Name>
+	<NextEntryID>1</NextEntryID>
+	<EntryCount>78</EntryCount>
+	<Entries>
+		<Entry>
+			<ID>1</ID>
+			<DefaultText>​悬崖表面如蜡烛融化般焦黑扭曲。在高处有一块突出的岩台，上头似乎筑着个简陋的巢，看来攀上去并不容易。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>2</ID>
+			<DefaultText>[攀爬悬崖]</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>3</ID>
+			<DefaultText>[抛出绳钩勾住突岩]</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>5</ID>
+			<DefaultText>[离开]</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>6</ID>
+			<DefaultText>​你再看了一眼那面岩壁。上头恐怕只有一人能立足的空间。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>7</ID>
+			<DefaultText>​你将绳钩抛向岩台边缘，一手握住系着的绳索。钩子清脆地“当”地一声卡住，你拉了拉确认固定稳妥。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>8</ID>
+			<DefaultText>[攀绳而上]</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>23</ID>
+			<DefaultText>​[Slot 0]开始攀爬这面光滑的悬崖，但可用的着力点极少，很快就进展迟缓。差点踏空后，[Slot 0]只得退回崖底。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>24</ID>
+			<DefaultText>​[Slot 0]慢慢沿着悬崖往上爬，善用岩缝与突起的棱角，最终登上巢穴所在的位置。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>25</ID>
+			<DefaultText>​[Slot 2]慢慢沿着悬崖往上爬，善用岩缝与突起的棱角，最终登上巢穴所在的位置。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>26</ID>
+			<DefaultText>​有了绳索辅助，攀登变得轻而易举。[Slot 2]迅速爬上悬崖边的巢穴。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>27</ID>
+			<DefaultText>​[Slot 1]开始攀爬这面光滑的悬崖，但可用的着力点极少，很快就进展迟缓。差点踏空后，[Slot 1]只得退回崖底。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>28</ID>
+			<DefaultText>​有了绳索辅助，攀登变得轻而易举。[Slot 1]迅速爬上悬崖边的巢穴。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>29</ID>
+			<DefaultText>​[Slot 1]慢慢沿着悬崖往上爬，善用岩缝与突起的棱角，最终登上巢穴所在的位置。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>30</ID>
+			<DefaultText>​有了绳索辅助，攀登变得轻而易举。[Slot 0]迅速爬上悬崖边的巢穴。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>31</ID>
+			<DefaultText>​你回到悬崖底下，熔蚀焦黑的岩壁与巢穴平台再次映入眼帘。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>32</ID>
+			<DefaultText>​巢穴四周堆着炽红的余烬，杂乱地散落着树枝与骨头。巢中央有颗如小桶般巨大的蛋安稳地躺在巢材之中，模样沉重且不易携带。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>33</ID>
+			<DefaultText>[向下爬]</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>34</ID>
+			<DefaultText>[派遣[Slot 4]]</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>35</ID>
+			<DefaultText>[用绳索绑住龙蛋并将其放下]</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>36</ID>
+			<DefaultText>[派遣[Slot 0]]</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>37</ID>
+			<DefaultText>​[Slot 5]慢慢沿着悬崖往上爬，善用岩缝与突起的棱角，最终登上巢穴所在的位置。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>38</ID>
+			<DefaultText>​悬崖向下和向上都同样难爬。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>39</ID>
+			<DefaultText>​[Slot 4]慢慢沿着悬崖往上爬，善用岩缝与突起的棱角，最终登上巢穴所在的位置。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>41</ID>
+			<DefaultText>[抱着蛋爬下悬崖]</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>42</ID>
+			<DefaultText>​[Slot 5]将绳子牢牢绑在蛋上。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>43</ID>
+			<DefaultText>​[Slot 1]一点一点慢慢放绳，稳稳地将蛋降至地面。等龙蛋稳稳落在地上后，[Slot 1]也安全地从悬崖爬了下来。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>44</ID>
+			<DefaultText>​[Slot 0]将绳子牢牢绑在蛋上。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>45</ID>
+			<DefaultText>​[Slot 0]将蛋夹在腋下，展现出惊人的意志与技巧，稳稳地一路爬下悬崖。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>46</ID>
+			<DefaultText>​有了绳索辅助，攀登变得轻而易举。[Slot 4]迅速爬上悬崖边的巢穴。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>47</ID>
+			<DefaultText>[派遣[Slot 1]]</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>48</ID>
+			<DefaultText>[派遣[Slot 2]]</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>49</ID>
+			<DefaultText>​[Slot 4]开始攀爬这面光滑的悬崖，但可用的着力点极少，很快就进展迟缓。差点踏空后，[Slot 4]只得退回崖底。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>51</ID>
+			<DefaultText>​[派遣[Slot 3]]</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>52</ID>
+			<DefaultText>​[Slot 1]将绳子牢牢绑在蛋上。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>53</ID>
+			<DefaultText>​[Slot 2]将绳子牢牢绑在蛋上。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>57</ID>
+			<DefaultText>​[Slot 3]将绳子牢牢绑在蛋上。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>58</ID>
+			<DefaultText>​[Slot 5]开始攀爬这面光滑的悬崖，但可用的着力点极少，很快就进展迟缓。差点踏空后，[Slot 5]只得退回崖底。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>61</ID>
+			<DefaultText>​有了绳索辅助，攀登变得轻而易举。[Slot 3]迅速爬上悬崖边的巢穴。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>62</ID>
+			<DefaultText>​[Slot 3]慢慢沿着悬崖往上爬，善用岩缝与突起的棱角，最终登上巢穴所在的位置。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>63</ID>
+			<DefaultText>​[Slot 4]将绳子牢牢绑在蛋上。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>64</ID>
+			<DefaultText>​[Slot 2]开始攀爬这面光滑的悬崖，但可用的着力点极少，很快就进展迟缓。差点踏空后，[Slot 2]只得退回崖底。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>65</ID>
+			<DefaultText>​[Slot 0]一点一点慢慢放绳，稳稳地将蛋降至地面。等龙蛋稳稳落在地上后，[Slot 0]也安全地从悬崖爬了下来。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>66</ID>
+			<DefaultText>​[Slot 3]开始攀爬这面光滑的悬崖，但可用的着力点极少，很快就进展迟缓。差点踏空后，[Slot 3]只得退回崖底。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>67</ID>
+			<DefaultText>​[派遣[Slot 5]]</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>68</ID>
+			<DefaultText>​[Slot 0]将蛋夹在腋下，沿着绳子稳稳地爬下悬崖。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>69</ID>
+			<DefaultText>​才刚开始下攀，[Slot 0]就不慎手一滑。龙蛋从[Slot 0]怀中跌落，在[Slot 0]之前撞上地面，发出湿濡闷响的碎裂声。[Slot 0]也跟着坠下不远处，痛哼一声慢慢爬起来。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>70</ID>
+			<DefaultText>​有了绳索辅助，攀登变得轻而易举。[Slot 5]迅速爬上悬崖边的巢穴。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>71</ID>
+			<DefaultText>​[Slot 2]一点一点慢慢放绳，稳稳地将蛋降至地面。等龙蛋稳稳落在地上后，[Slot 2]也安全地从悬崖爬了下来。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>72</ID>
+			<DefaultText>​[Slot 3]一点一点慢慢放绳，稳稳地将蛋降至地面。等龙蛋稳稳落在地上后，[Slot 3]也安全地从悬崖爬了下来。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>73</ID>
+			<DefaultText>​[Slot 4]一点一点慢慢放绳，稳稳地将蛋降至地面。等龙蛋稳稳落在地上后，[Slot 4]也安全地从悬崖爬了下来。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>74</ID>
+			<DefaultText>​[Slot 5]一点一点慢慢放绳，稳稳地将蛋降至地面。等龙蛋稳稳落在地上后，[Slot 5]也安全地从悬崖爬了下来。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>75</ID>
+			<DefaultText>​[Slot 1]将蛋夹在腋下，展现出惊人的意志与技巧，稳稳地一路爬下悬崖。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>76</ID>
+			<DefaultText>​[Slot 1]将蛋夹在腋下，沿着绳子稳稳地爬下悬崖。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>77</ID>
+			<DefaultText>​才刚开始下攀，[Slot 1]就不慎手一滑。龙蛋从[Slot 1]怀中跌落，在[Slot 1]之前撞上地面，发出湿濡闷响的碎裂声。[Slot 1]也跟着坠下不远处，痛哼一声慢慢爬起来。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>78</ID>
+			<DefaultText>​[Slot 2]将蛋夹在腋下，展现出惊人的意志与技巧，稳稳地一路爬下悬崖。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>79</ID>
+			<DefaultText>​[Slot 2]将蛋夹在腋下，沿着绳子稳稳地爬下悬崖。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>80</ID>
+			<DefaultText>​才刚开始下攀，[Slot 2]就不慎手一滑。龙蛋从[Slot 2]怀中跌落，在[Slot 2]之前撞上地面，发出湿濡闷响的碎裂声。[Slot 2]也跟着坠下不远处，痛哼一声慢慢爬起来。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>81</ID>
+			<DefaultText>​[Slot 3]将蛋夹在腋下，展现出惊人的意志与技巧，稳稳地一路爬下悬崖。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>82</ID>
+			<DefaultText>​[Slot 3]将蛋夹在腋下，沿着绳子稳稳地爬下悬崖。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>83</ID>
+			<DefaultText>​才刚开始下攀，[Slot 3]就不慎手一滑。龙蛋从[Slot 3]怀中跌落，在[Slot 3]之前撞上地面，发出湿濡闷响的碎裂声。[Slot 3]也跟着坠下不远处，痛哼一声慢慢爬起来。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>84</ID>
+			<DefaultText>​[Slot 4]将蛋夹在腋下，展现出惊人的意志与技巧，稳稳地一路爬下悬崖。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>85</ID>
+			<DefaultText>​[Slot 4]将蛋夹在腋下，沿着绳子稳稳地爬下悬崖。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>86</ID>
+			<DefaultText>​才刚开始下攀，[Slot 4]就不慎手一滑。龙蛋从[Slot 4]怀中跌落，在[Slot 4]之前撞上地面，发出湿濡闷响的碎裂声。[Slot 4]也跟着坠下不远处，痛哼一声慢慢爬起来。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>87</ID>
+			<DefaultText>​[Slot 5]将蛋夹在腋下，展现出惊人的意志与技巧，稳稳地一路爬下悬崖。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>88</ID>
+			<DefaultText>​[Slot 5]将蛋夹在腋下，沿着绳子稳稳地爬下悬崖。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>89</ID>
+			<DefaultText>​才刚开始下攀，[Slot 5]就不慎手一滑。龙蛋从[Slot 5]怀中跌落，在[Slot 5]之前撞上地面，发出湿濡闷响的碎裂声。[Slot 5]也跟着坠下不远处，痛哼一声慢慢爬起来。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>90</ID>
+			<DefaultText>​[谁也不派]</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>91</ID>
+			<DefaultText>​你后退并重新评估计划。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>92</ID>
+			<DefaultText>​[自己攀爬]</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>93</ID>
+			<DefaultText>​有了绳索辅助，攀登变得轻而易举。你迅速爬上悬崖边的巢穴。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>94</ID>
+			<DefaultText>​你慢慢沿着悬崖往上爬，善用岩缝与突起的棱角，最终登上巢穴所在的位置。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>95</ID>
+			<DefaultText>​你开始攀爬这面光滑的悬崖，但可用的着力点极少，很快就进展迟缓。差点踏空后，你只得退回崖底。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>96</ID>
+			<DefaultText>​你将绳子牢牢绑在蛋上。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>97</ID>
+			<DefaultText>​你一点一点慢慢放绳，稳稳地将蛋降至地面。等龙蛋稳稳落在地上后，你也安全地从悬崖爬了下来。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>98</ID>
+			<DefaultText>​你将蛋夹在腋下，沿着绳子稳稳地爬下悬崖。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>99</ID>
+			<DefaultText>​你将蛋夹在腋下，展现出惊人的意志与技巧，稳稳地一路爬下悬崖。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>100</ID>
+			<DefaultText>​你才刚开始下攀，就不慎手一滑。龙蛋从你怀中跌落，在你之前撞上地面，发出湿濡闷响的碎裂声。你也跟着坠下不远处，痛哼一声慢慢爬起来。</DefaultText>
+			<FemaleText/>
+		</Entry>
+	</Entries>
+</StringTableFile>

@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<StringTableFile xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+	<Name>conversations\10_od_nua\1012_cv_guards</Name>
+	<NextEntryID>1</NextEntryID>
+	<EntryCount>3</EntryCount>
+	<Entries>
+		<Entry>
+			<ID>1</ID>
+			<DefaultText>当你靠近时，他们抬起头来。你感到一股奇异的瘙痒感在脑海中游走，仿佛有人用细长的手指拨弄你的思绪。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>2</ID>
+			<DefaultText>随之而来的是一股压抑的焦虑感，而其中一名长袍怪物发出尖锐的心灵警号，声音在脑中回荡。下一瞬间，这群身影齐齐转向你，扑了上来。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>3</ID>
+			<DefaultText>一群身披长袍的身影挡住了去路。他们的头部与盘踞在此洞穴中的蜘蛛惊人地相似，口器不停地咔嗒作响。昏暗的光线下，他们圆圆的黑眼发出宝石般的光泽。</DefaultText>
+			<FemaleText/>
+		</Entry>
+	</Entries>
+</StringTableFile>

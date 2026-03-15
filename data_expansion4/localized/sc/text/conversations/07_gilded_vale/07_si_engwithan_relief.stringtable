@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<StringTableFile xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+	<Name>conversations\07_gilded_vale\07_si_engwithan_relief</Name>
+	<NextEntryID>1</NextEntryID>
+	<EntryCount>7</EntryCount>
+	<Entries>
+		<Entry>
+			<ID>1</ID>
+			<DefaultText>​墙上，一幅男人脸部的浮雕正瞪视着你。阳光的照射使得它的某些地方有些斑驳脱落，但他的头部细节依旧栩栩如殊，从紧密卷曲的头发到尖锐耳朵的轮廓，无不展现着令人惊叹的技艺。一个眼窝空洞洞的，另一只则镶嵌着一颗宝石。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>2</ID>
+			<DefaultText>​墙上有一道黏稠的黑色液体缓缓流淌而下，像焦油一样。液体隐约能看到一些形状，似乎有什么东西藏在里面，但你无法辨识。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>3</ID>
+			<DefaultText>​用你的水袋清除黏液。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>4</ID>
+			<DefaultText>​离开。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>5</ID>
+			<DefaultText>​你冲洗掉那滩黏液，露出底下隐藏的人头浮雕。阳光的照射使得它的某些地方有些斑驳脱落，但他的头部细节依旧栩栩如殊，从紧密卷曲的头发到尖锐耳朵的轮廓，无不展现着令人惊叹的技艺。一个眼窝空洞洞的，另一只则镶嵌着一颗宝石。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>6</ID>
+			<DefaultText>​将宝石放入眼窝。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>7</ID>
+			<DefaultText>​房间里传来一阵轰隆隆的巨响，碎石在瓷砖地板上跳跃。最终，墙壁的一大块轰然倒塌。</DefaultText>
+			<FemaleText/>
+		</Entry>
+	</Entries>
+</StringTableFile>

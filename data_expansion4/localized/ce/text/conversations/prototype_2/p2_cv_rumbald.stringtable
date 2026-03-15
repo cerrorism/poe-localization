@@ -1,0 +1,503 @@
+<?xml version="1.0" encoding="utf-8"?>
+<StringTableFile xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <Name>conversations\prototype_2\p2_cv_rumbald</Name>
+  <EntryCount>64</EntryCount>
+  <Entries>
+    <Entry>
+      <ID>1</ID>
+      <DefaultText>[EN] A man paces angrily in front of a wrecked animal pen, his sun-weathered face twisted with ire. He's so wrapped up in his fury that he doesn't seem to notice you.
+
+"Galawain's slobbering beasts! Blazing, bloody Effigy! Thrice-damned Salty Wench and her soggy..."
+[ZH] 一名男子在一个毁坏的畜栏前暴躁地踱步，晒得黝黑的脸因怒火而扭曲。他气得发昏，连你靠近都没注意到。
+
+“伽拉温那群口水横飞的畜生！该死的、血腥的化神！要人老命的咸海少女，和她那泡水烂透的……”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>3</ID>
+      <DefaultText>[EN] "What's wrong?"
+[ZH] “出了什么事？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>4</ID>
+      <DefaultText>[EN] [Leave.]
+[ZH] [离开]</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>5</ID>
+      <DefaultText>[EN] "That monster stole my pigs! Traipsed into the village, tore down my pen, and made off with the whole damned herd! Just left a few little runts, and what am I supposed to do with them?"
+[ZH] “那怪物偷了我的猪！闯进村子，拆了我的畜栏，把整整一群猪都给拖走了！只留下几只小幼仔，你说我现在拿这些小家伙能干嘛？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>6</ID>
+      <DefaultText>[EN] "What are you talking about?"
+[ZH] “你在说些什么？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>9</ID>
+      <DefaultText>[EN] "What do you mean to do now?"
+[ZH] “你现在想怎么办？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>16</ID>
+      <DefaultText>[EN] "Need something else?"
+[ZH] “还需要什么吗？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>18</ID>
+      <DefaultText>[EN] "Calm down and tell me what happened."
+[ZH] “冷静点，告诉我到底发生了什么。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>19</ID>
+      <DefaultText>[EN] "I've had about enough of your tone, farmer."
+[ZH] “我受够你这种口气了，农民。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>20</ID>
+      <DefaultText>[EN] He bites his lip and closes his eyes. His nostrils flare with each quick, angry breath. "Wife's always telling me to mind my temper. Just breathe deep and count to ten..." He sighs.
+[ZH] 他咬住嘴唇，闭上双眼，鼻翼随着急促的怒气一张一缩。“我老婆老叫我脾气别那么差。要深呼吸，数到十……”他叹了口气。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>24</ID>
+      <DefaultText>[EN] "Stop that! Leave my pigs alone, you hear?"
+[ZH] “住手。别碰我的猪崽，听到没？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>26</ID>
+      <DefaultText>[EN] "An ogre moved into the area not long ago. Folk had been seeing glimpses and tracks out in the wood, but it seemed to be staying away from town. Or so we all thought until it made off with my pigs. Now, everyone's afraid it's going to develop a taste for kith. If it hasn't already."
+[ZH] “前阵子附近来了头巨魔。大家开始在林子里看到它的踪迹，还以为它会避开村子。结果呢，它直接闯进来，把我猪全抢了。现在大家都怕它下一步要吃的，是人了。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>33</ID>
+      <DefaultText>[EN] "Any sign of that ogre? Or... its head?"
+[ZH] “那头巨魔有没有消息？或者……它的脑袋？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>34</ID>
+      <DefaultText>[EN] "I convinced the monster to leave. You won't be seeing him again."
+[ZH] “我说服那头怪物离开这里了。你不会再见到它了。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>35</ID>
+      <DefaultText>[EN] [Leave] "Not yet."
+[ZH] [离开]“还没呢。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>45</ID>
+      <DefaultText>[EN] He balls his hands into two shaking fists. His face starts to redden. "But... that's... son of an orlan whore! That thing devoured my entire herd! I wanted it dead, and I wanted to mount its head on a pike!"
+[ZH] 他双手握拳，开始颤抖，脸色渐渐变红。“但……那该死的绒精婊娘养的！那怪物吞掉了我整整一群猪！我要它的命，还要把它的头挂在长矛上示众！”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>46</ID>
+      <DefaultText>[EN] "The ogre is no longer your problem, and that's what matters."
+[ZH] “巨魔已经不用你操心了，这才是最重要的。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>50</ID>
+      <DefaultText>[EN] [Hold up the ogre's head.] "Is this what you were looking for?"
+[ZH] [举起巨魔的头颅]“你要找的就是这个吧？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>53</ID>
+      <DefaultText>[EN] "That's disgusting."
+[ZH] “很恶心。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>67</ID>
+      <DefaultText>[EN] "I've got that ogre's head right where it belongs."
+[ZH] “巨魔的头颅已经身首异处了。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>68</ID>
+      <DefaultText>[EN] "Still no sign of that ogre. Looks like it really is gone for good."
+[ZH] “还是没看到那头巨魔。貌似真的是一走了之了。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>69</ID>
+      <DefaultText>[EN] "Mighty fine to see you again. Business is looking up, thanks to you."
+[ZH] “再见到你真高兴。多亏你，生意越来越好了。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>76</ID>
+      <DefaultText>[EN] He slaps his thigh and hoots. "Blazes! That thing's even uglier than I thought! And look at the size of it..." He squints, open-mouthed, into the ogre's dead eyes. 
+
+[ZH] 他拍拍大腿大声叫嚣道。“呼！这玩意比我想像中更丑！再看看它的尺寸……”他张大嘴，瞇着眼朝巨魔的眼睛瞄去。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>77</ID>
+      <DefaultText>[EN] "I told you, leave me and my pigs alone!"
+[ZH] “我告诉你了，离我和我的猪崽远点！”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>78</ID>
+      <DefaultText>[EN] "At least you're still in one piece. That's something to be thankful for."
+[ZH] “至少你没事，光是这样就值得感恩。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>79</ID>
+      <DefaultText>[EN] "But these pigs are my livelihood! What am I supposed to do now? I-"
+[ZH] “但这群猪是我的生计！我现在该如何是好？我——”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>80</ID>
+      <DefaultText>[EN] "And I seduced every women in Ondra's Gift and didn't get the pox." He shakes his head and holds up a dirt-streaked hand. "As much as I'd love to believe that monster's dead, I want proof. I won't part with old Lead Spitter for nothing."
+[ZH] “那我还搞过昂德拉福地每个女人并且没染上梅毒呢。”他摇摇头举起一只沾满泥土的手。“虽然我很想相信那怪物死了，但我需要证据。我可不想与老‘喷铅者’白白告别。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>81</ID>
+      <DefaultText>[EN] "I killed the ogre, I just don't have its head."
+[ZH] “我杀了巨魔，只是没割掉它的头颅。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>83</ID>
+      <DefaultText>[EN] "You should really mind your language."
+[ZH] “你真的该注意下你的措词。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>84</ID>
+      <DefaultText>[EN] "Watch where you're going, you raging fool!"
+[ZH] “走路看着点，你这暴躁的笨蛋！”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>85</ID>
+      <DefaultText>[EN] "That's probably not the best way to pray to the gods."
+[ZH] “你这样祈祷，神明大概不会领情。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>86</ID>
+      <DefaultText>[EN] "A fat lot of good they've done me so far! Just look at this mess - my pen ruined and all but a few measly runts gone!"
+[ZH] “他们到现在有半点屁用吗！你看看这烂摊子——我的畜栏全毁了，猪也被抢得差不多，就剩几头瘦得像骨头的小猪！！”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>87</ID>
+      <DefaultText>[EN] "Why? Will pretty words bring the rest of my pigs back? Mend my pen? Chase that beast from town?"
+[ZH] “咋了？不骂人，能让我的猪崽死而复生？修好我的畜栏？把那野兽赶出村子？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>88</ID>
+      <DefaultText>[EN] He spins to face you, his cheeks puffed up and red. "Why, I'll-"
+
+He takes a deep breath and lets it out slowly. "Not your fault. I'm sorry. Temper's getting the better of me again. But with all but a few of my runts gone, my pen destroyed..." The color rises in his face again. "What am I supposed to do?"
+[ZH] 他转过来看着你，脸颊肿起且变得通红。“咋了，我会——”
+
+他深呼一口气，然后慢慢吐出。“不是你的错。很抱歉。我又控制不住脾气了。但我的牲畜被偷走，畜栏被掀翻……”他的脸又红了起来。“我该怎么办？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>89</ID>
+      <DefaultText>[EN] "Your swine are long gone. It's best you move on."
+[ZH] “你的猪早已没了。你最好向前看。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>90</ID>
+      <DefaultText>[EN] "Did you see the ogre take your pigs?"
+[ZH] “你看到巨魔夺走你的猪了？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>91</ID>
+      <DefaultText>[EN] "Tell me how I can help."
+[ZH] “告诉我，我该怎么帮忙。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>92</ID>
+      <DefaultText>[EN] "What else would have destroyed my pen and made off with my herd? And at the same time the rest of the village is seeing a ten-foot monster in the forest."
+[ZH] “还会有什么东西能掀翻我的畜栏，夺走我的猪群？而且刚好村民们又在森林见过一头十呎高的怪物。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>93</ID>
+      <DefaultText>[EN] "I know it's too late to get my pigs back. But it'd set my mind at ease to see that thing's head shorn from its neck. In fact, you bring its ugly pate to me, and I'll trade you for something that's of less use to a farmer like me than to a... rowdy-looking sort like yourself."
+[ZH] “我知道现在去救猪群太晚了。但看到那头怪物的脑袋搬家的话，我会好过很多。实际上，你把它丑陋的头带给我，我会给你一样东西，对我这样的农民没什么用、却对你这种看起来……粗暴的人很有用的东西。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>94</ID>
+      <DefaultText>[EN] "What do you know about the ogre?"
+[ZH] “你对那头巨魔有何了解？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>95</ID>
+      <DefaultText>[EN] "I'll see what I can do. Farewell."
+[ZH] “我会尽力而为。再会吧。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>97</ID>
+      <DefaultText>[EN] "It's the same as any other, I'm sure. A big, ugly son of a bitch with a nasty temper and an appetite to match. Trygil could tell you more. He claims to have seen it in the wood. You can find him in his shop, right by the broken tower."
+[ZH] “跟其他同类差不多。脾气差，胃口大的丑陋怪物。提吉尔知道更多。他声称在森林里见过。你可以去他的店找他，就在那座破损的塔楼旁。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>100</ID>
+      <DefaultText>[EN] "Then you should have dealt with the problem yourself. Now, stop yelling and start paying or you'll have another problem on your hands."
+[ZH] “那你自己去解决它。现在别吵了，快付钱，不然你又要多个麻烦。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>101</ID>
+      <DefaultText>[EN] [Give 400 cp.] "Here, perhaps this will make up for the loss of your pigs."
+[ZH] [拿出400铜板]“拿去，这应该够补偿你猪群的损失了。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>102</ID>
+      <DefaultText>[EN] He takes another long, deep breath. "You're right. Here, take this for your troubles. I should look on the bright side. The ogre's gone, and I can start rebuilding my herd." He crosses his arms and looks at his piglets. "In another six months, these'll be grown and ready to breed. Although..."
+[ZH] 他深吸了一口气，又吐出来。“你说得对。来，这是你的报酬。我应该往好处想。巨魔走了，我也可以开始重建我的猪群了。”他叉起手臂，看着他那些小猪。“再过六个月，等这些小猪就长大了，就可以下崽了。不过……”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>103</ID>
+      <DefaultText>[EN] He takes one of the pigs and gives it a quick examination. "This runt's still looking too small. I don't expect to get any good litters out of it, and I'd just as soon not have it weaken the rest of my stock. Why don't you take it? Gives me one less mouth to feed, anyway."
+
+The piglet trots over to you, its pink snout wiggling.
+[ZH] 他抓起其中一头猪，快速检查了一下。“这头小家伙还是太瘦小了。我不指望它能生出什么好后代，它只会拖累整个猪群。不如你带走它？我也少一张要喂的嘴。”
+
+小猪朝你小步走来，粉红色的鼻子嗅个不停。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>104</ID>
+      <DefaultText>[EN] "Just like my wife! I-" He takes another long, deep breath. "I should look on the bright side. The ogre's gone, and I can start rebuilding my herd." He crosses his arms and looks at his piglets. "In another six months, these'll be grown and ready to breed. Although..."
+[ZH] “就像我妻子！我——”他深吸了一口气，又吐出来。“我应该往好处想。巨魔走了，我也可以开始重建我的猪群了。”他叉起双臂，看着他那些小猪。“再过六个月，等这些小猪就长大了，就可以下崽了。不过……”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>105</ID>
+      <DefaultText>[EN] His mouth falls open. "You... you'd do that for me? I don't know what to say." He snaps his fingers. "Wait right there."
+
+He darts into the house and returns with a blunderbuss in his hands. "I call it the Lead Spitter. It belonged to my father and served me in the Saint's War. It's old but sturdy, and it packs a real punch. Should be more useful to someone like yourself these days."
+[ZH] 他变得张口结舌。“你……真的给我吗？我不知道该说什么了。”他弹了下手指。“在这等等我。”
+
+他冲进屋子，然后拿着把火铳回来了。“我称之为‘喷铅者’。这是我父亲的枪，陪伴我度过了圣战。虽然枪很旧，但很结实，而且威力很棒。在如今的日子，对你这样的人来说应该更有用。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>106</ID>
+      <DefaultText>[EN] He crosses his arms and looks at his piglets. "And now, to get back to the business of rebuilding my herd. Only..."
+[ZH] 他交叉双臂并看了眼猪崽。“好了，回到重建我的畜群的事情上来。只是……”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>107</ID>
+      <DefaultText>[EN] He takes the head in both arms, heedless of the stinking drizzle of blood that fouls his clothes. "I've got big plans for this. You wait right here."
+
+He disappears into the house and returns with a blunderbuss in his hands. "I call it the Lead Spitter. It belonged to my father and served me in the Saint's War. It's old but sturdy, and it packs a real punch. Should be more useful to someone like yourself these days." He pulls a pouch from his pocket. "Oh, and six hundred coppers for your trouble."
+[ZH] 他用双手拿起头颅，不顾一滴滴恶臭的血液染红他的衣服。“我拿这个有大用处。你在这等着。”
+
+他冲进屋子，然后拿着把火铳回来了。“我称之为‘喷铅者’。这是我父亲的枪，陪伴我度过了圣战。虽然枪很旧，但很结实，而且威力很棒。在如今的日子，对你这样的人来说应该更有用。”他从口袋里拿出个金袋。“哦，还有感谢你帮忙的六百个铜钱。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>108</ID>
+      <DefaultText>[EN] "Thank you."
+[ZH] “谢谢。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>109</ID>
+      <DefaultText>[EN] "Keep the money. You could use it to rebuild your herd."
+[ZH] “钱你留下吧。你可以用来重建畜群。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>110</ID>
+      <DefaultText>[EN] He reddens again, this time with embarrassment. "That's mighty thoughtful of you. It'll be another six months before any of these can breed anyway." He crosses his arms and looks at the piglets. "Although..."
+[ZH] 他脸又涨红了，这次是觉得丢人。“你真体贴。这些猪崽起码还要六个月才能生育。”他交叉双臂并看了眼猪崽。“不过……”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>111</ID>
+      <DefaultText>[EN] "Enough about the ogre already. I'm looking for a young noblewoman named Aelys."
+[ZH] “别再提那头巨魔了。我在找一个叫伊莱丝的年轻女精灵。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>112</ID>
+      <DefaultText>[EN] His hands curl into knobby fists. "How many times do I have to repeat myself? I already told those snooping guards I haven't seen her, but that hasn't kept 'em from nosing around my property!"
+[ZH] 他的双拳捏得死死的。“我还要重复多少遍？我都告诉那些烦人的护卫们，我没见过她，但他们依旧还到我的住处来打探！”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>113</ID>
+      <DefaultText>[EN] "Seen any sign of Aelys Harond?"
+[ZH] “见过伊莱丝·哈伦德的踪迹吗？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>114</ID>
+      <DefaultText>[EN] "It's the same as any other, I'm sure. A big, ugly son of a bitch with a nasty temper and an appetite to match. Trygil could tell you more. He claims to have seen it in the wood. You can find him in his shop, right by the broken tower.
+
+"Regardless, I'm sure it's nothing a... big fellow like yourself couldn't handle."
+[ZH] “跟其他同类差不多吧，我敢肯定。脾气差、胃口大的丑陋大个子怪物。提吉尔知道更多。他声称在森林里见过。你可以去他的店找他，就在那座破损的塔楼旁。
+
+“不管怎样，我相信你这样的……大块头应该能搞定。”</DefaultText>
+      <FemaleText>[EN] "It's the same as any other, I'm sure. A big, ugly son of a bitch with a nasty temper and an appetite to match. Trygil could tell you more. He claims to have seen it in the wood. You can find him in his shop, right by the broken tower.
+
+"Regardless, I'm sure it's nothing a... big lady like yourself couldn't handle."
+[ZH] </FemaleText>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>115</ID>
+      <DefaultText>[EN] "I guess they don't have those where you come from, do they?
+
+"It's the same as any other, I'm sure. A big, ugly son of a bitch with a nasty temper and an appetite to match. Trygil could tell you more. He claims to have seen it in the wood. You can find him in his shop, right by the broken tower."
+[ZH] “看来在你出生的地方没有那些，对吧？
+
+“跟其他同类差不多吧，我敢肯定。脾气差、胃口大的丑陋大个子怪物。提吉尔知道更多。他声称在森林里见过。你可以去他的店找他，就在那座破损的塔楼旁。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>116</ID>
+      <DefaultText>[EN] "It's the same as any other, I'm sure. A big, ugly son of a bitch with a nasty temper and an appetite to match. Trygil could tell you more. He claims to have seen it in the wood. You can find him in his shop, right by the broken tower."
+
+He waves a hand. "But it's got to be tiny compared to the sorts of beasts you see up in the Living Lands."
+[ZH] “跟其他同类差不多吧，我敢肯定。脾气差、胃口大的丑陋大个子怪物。提吉尔知道更多。他声称在森林里见过。你可以去他的店找他，就在那座破损的塔楼旁。”
+
+他挥了挥手。“当然相比你在盎然之地见过的野兽，体型可小多了。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>118</ID>
+      <DefaultText>[EN] "I've been sent to find an orlan named Nyfre. Know where she is?"
+[ZH] “有人派我来找一位叫奈芙薇的绒精。知道她在哪吗？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>119</ID>
+      <DefaultText>[EN] "Never even heard of her."
+[ZH] “没听过她。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>120</ID>
+      <DefaultText>[EN] He gives you an appraising look. "You've kept busy 'round here. Mayhaps you could help me out.
+
+"I know it's too late to get my pigs back. But it'd set my mind at ease to see that thing's head shorn from its neck. In fact, you bring its ugly pate to me, and I'll trade you for something that's of less use to a farmer like me than to a... rowdy-looking sort like yourself."
+[ZH] 他审视着你。“你一直在这附近忙碌。也许你能帮帮我。
+
+“我知道现在去救猪群太晚了。但看到那头怪物的脑袋搬家的话，我会好过很多。实际上，你把它丑陋的头带给我，我会给你一样东西，对我这样的农民没什么用、却对你这种看起来……粗暴的人很有用的东西。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>121</ID>
+      <DefaultText>[EN] He gives you an appraising look. "I knew a few toughs like you during the Saint's War. 
+
+"I know it's too late to get my pigs back. But it'd set my mind at ease to see that thing's head shorn from its neck. In fact, you bring its ugly pate to me, and I'll trade you for something that's of less use to a farmer like me than to a... rowdy-looking sort like yourself."
+[ZH] 他审视着你。“我在圣战时认识了几个像你一样的恶棍。
+
+“我知道现在去救猪群太晚了。但看到那头怪物的脑袋搬家的话，我会好过很多。实际上，你把它丑陋的头带给我，我会给你一样东西，对我这样的农民没什么用、却对你这种看起来……粗暴的人很有用的东西。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>122</ID>
+      <DefaultText>[EN] He gives you an appraising look. "I knew a few toughs like you during the Saint's War. Which is it - blade for hire or raid for fun?
+
+"I know it's too late to get my pigs back. But it'd set my mind at ease to see that thing's head shorn from its neck. In fact, you bring its ugly pate to me, and I'll trade you for something that's of less use to a farmer like me than to a... rowdy-looking sort like yourself."
+[ZH] 他审视着你。“我在圣战里认识了几个像你一样的恶棍。雇佣杀人还是玩劫掠——是哪个？
+
+“我知道现在去救猪群太晚了。但看到那头怪物的脑袋搬家的话，我会好过很多。实际上，你把它丑陋的头带给我，我会给你一样东西，对我这样的农民没什么用、却对你这种看起来……粗暴的人很有用的东西。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+  </Entries>
+</StringTableFile>

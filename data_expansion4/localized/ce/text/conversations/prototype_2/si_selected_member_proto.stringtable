@@ -1,0 +1,343 @@
+<?xml version="1.0" encoding="utf-8"?>
+<StringTableFile xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <Name>conversations\prototype_2\si_selected_member_proto</Name>
+  <EntryCount>48</EntryCount>
+  <Entries>
+    <Entry>
+      <ID>1</ID>
+      <DefaultText>[EN] A crack runs along this wall from floor to ceiling. A light gust of air passes through it.
+[ZH] ​撞击声沿着墙壁从地板到天花板响了起来。一小阵狂风穿了过去。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>2</ID>
+      <DefaultText>[EN] [Push on the wall.]
+[ZH] ​[向前推墙]</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>3</ID>
+      <DefaultText>[EN] [Leave.]
+[ZH] ​[离开]</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>4</ID>
+      <DefaultText>[EN] You push with all your might, and the crack begins to spread. Finally, you feel the ancient masonry give way. The wall crashes down, revealing a dark, circular room ahead.
+[ZH] ​你用尽力气推动，裂纹开始蔓延。最终，你感觉古老的砖石开始坍塌。墙体崩溃，在前方露出黑暗圆形的房间。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>5</ID>
+      <DefaultText>[EN] You push the wall with all your might, but it does not give.
+[ZH] ​你用尽全力向前推墙，但是没有什么动静。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>6</ID>
+      <DefaultText>[EN] You spend several minutes chiseling away at the stone. After one final tap, the stone shifts, then tumbles loose, clearing a gap just wide enough to pass through.
+[ZH] ​你花几分钟凿掉石头。最后轻轻一拍，石头开始变化，然后跌落，清理出一条沟壑足以让我们穿过。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>7</ID>
+      <DefaultText>[EN] [Use the hammer and chisel to weaken the wall] 
+[ZH] ​[使用锤子和凿子弱化墙壁]</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>10</ID>
+      <DefaultText>[EN] Who will push the wall?
+[ZH] ​谁来推动墙壁？</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>11</ID>
+      <DefaultText>[EN] [Slot 0]
+[ZH] ​[Slot 0]</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>12</ID>
+      <DefaultText>[EN] [Slot 1]
+[ZH] ​[Slot 1]</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>13</ID>
+      <DefaultText>[EN] [Slot 2]
+[ZH] ​[Slot 2]</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>14</ID>
+      <DefaultText>[EN] [Slot 3]
+[ZH] ​[Slot 3]</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>15</ID>
+      <DefaultText>[EN] [Slot 4]
+[ZH] ​[Slot 4]</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>16</ID>
+      <DefaultText>[EN] [Slot 5]
+[ZH] ​[Slot 5]</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>17</ID>
+      <DefaultText>[EN] [Slot 1] {if Male &amp; Might &gt; 16} pushes with all his might, and the crack begins to spread. The wall crashes down, revealing a dark, circular room ahead.
+[ZH] ​[Slot 1]{if Male &amp; Might &gt; 16}使出他全身力气推开，裂纹开始蔓延。墙体倒塌，前方露出一个黑暗的，圆形的房间。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>18</ID>
+      <DefaultText>[EN] [Slot 1], {if Female &amp; Might &gt; 16} pushes with all her might, and the crack begins to spread. The wall crashes down, revealing a dark, circular room ahead.
+[ZH] ​[Slot 1]，{if Female &amp; Might &gt; 16}使出她全身力气推开，裂纹开始蔓延。墙体倒塌，前方露出一个黑暗的，圆形的房间。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>19</ID>
+      <DefaultText>[EN] [Slot 1] {if Male &amp; Might &lt; 16} pushes the wall with all his might, but it does not give.
+[ZH] ​[Slot 1]{if Male &amp; Might &lt; 16}使出他全身的力气，但是没有推动。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>20</ID>
+      <DefaultText>[EN] [Slot 1] {if Female &amp; Might &lt; 16} pushes the wall with all her might, but it does not give.
+[ZH] ​[Slot 1]{if Female &amp; Might &lt; 16}使出她全身的力气，但是没有推动。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>21</ID>
+      <DefaultText>[EN] [Slot 2] {if Male &amp; Might &gt; 16} pushes with all his might, and the crack begins to spread. The wall crashes down, revealing a dark, circular room ahead.
+[ZH] ​[Slot 2]{if Male &amp; Might &gt; 16}使出他全身力气推开，裂纹开始蔓延。墙体倒塌，前方露出一个黑暗的，圆形的房间。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>22</ID>
+      <DefaultText>[EN] [Slot 2], {if Female &amp; Might &gt; 16} pushes with all her might, and the crack begins to spread. The wall crashes down, revealing a dark, circular room ahead.
+[ZH] ​[Slot 2]，{if Female &amp; Might &gt; 16}使出她全身力气推开，裂纹开始蔓延。墙体倒塌，前方露出一个黑暗的，圆形的房间。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>23</ID>
+      <DefaultText>[EN] [Slot 2] {if Male &amp; Might &lt; 16} pushes the wall with all his might, but it does not give.
+[ZH] ​[Slot 2]{if Male &amp; Might &lt; 16}使出他全身的力气，但是没有推动。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>24</ID>
+      <DefaultText>[EN] [Slot 2] {if Female &amp; Might &lt; 16} pushes the wall with all her might, but it does not give.
+[ZH] ​[Slot 2]{if Female &amp; Might &lt; 16}使出她全身的力气，但是没有推动。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>25</ID>
+      <DefaultText>[EN] [Slot 3] {if Male &amp; Might &gt; 16} pushes with all his might, and the crack begins to spread. The wall crashes down, revealing a dark, circular room ahead.
+[ZH] ​[Slot 3]{if Male &amp; Might &gt; 16}使出他全身力气推开，裂纹开始蔓延。墙体倒塌，前方露出一个黑暗的，圆形的房间。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>26</ID>
+      <DefaultText>[EN] [Slot 3], {if Female &amp; Might &gt; 16} pushes with all her might, and the crack begins to spread. The wall crashes down, revealing a dark, circular room ahead.
+[ZH] ​[Slot 3]，{if Female &amp; Might &gt; 16}使出她全身力气推开，裂纹开始蔓延。墙体倒塌，前方露出一个黑暗的，圆形的房间。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>27</ID>
+      <DefaultText>[EN] [Slot 3] {if Male &amp; Might &lt; 16} pushes the wall with all his might, but it does not give.
+[ZH] ​[Slot 3]{if Male &amp; Might &lt; 16}使出他全身的力气，但是没有推动。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>28</ID>
+      <DefaultText>[EN] [Slot 3] {if Female &amp; Might &lt; 16} pushes the wall with all her might, but it does not give.
+[ZH] ​[Slot 3]{if Female &amp; Might &lt; 16}使出她全身的力气，但是没有推动。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>29</ID>
+      <DefaultText>[EN] [Slot 4] {if Male &amp; Might &gt; 16} pushes with all his might, and the crack begins to spread. The wall crashes down, revealing a dark, circular room ahead.
+[ZH] ​[Slot 4]{if Male &amp; Might &gt; 16}使出他全身力气推开，裂纹开始蔓延。墙体倒塌，前方露出一个黑暗的，圆形的房间。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>30</ID>
+      <DefaultText>[EN] [Slot 4], {if Female &amp; Might &gt; 16} pushes with all her might, and the crack begins to spread. The wall crashes down, revealing a dark, circular room ahead.
+[ZH] ​[Slot 4]，{if Female &amp; Might &gt; 16}使出她全身力气推开，裂纹开始蔓延。墙体倒塌，前方露出一个黑暗的，圆形的房间。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>31</ID>
+      <DefaultText>[EN] [Slot 4] {if Male &amp; Might &lt; 16} pushes the wall with all his might, but it does not give.
+[ZH] ​[Slot 4]{if Male &amp; Might &lt; 16}使出他全身的力气，但是没有推动。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>32</ID>
+      <DefaultText>[EN] [Slot 4] {if Female &amp; Might &lt; 16} pushes the wall with all her might, but it does not give.
+[ZH] ​[Slot 4]{if Female &amp; Might &lt; 16}使出她全身的力气，但是没有推动。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>33</ID>
+      <DefaultText>[EN] [Slot 5] {if Male &amp; Might &gt; 16} pushes with all his might, and the crack begins to spread. The wall crashes down, revealing a dark, circular room ahead.
+[ZH] ​[Slot 5]{if Male &amp; Might &gt; 16}使出他全身力气推开，裂纹开始蔓延。墙体倒塌，前方露出一个黑暗的，圆形的房间。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>34</ID>
+      <DefaultText>[EN] [Slot 5], {if Female &amp; Might &gt; 16} pushes with all her might, and the crack begins to spread. The wall crashes down, revealing a dark, circular room ahead.
+[ZH] ​[Slot 5]，{if Female &amp; Might &gt; 16}使出她全身力气推开，裂纹开始蔓延。墙体倒塌，前方露出一个黑暗的，圆形的房间。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>35</ID>
+      <DefaultText>[EN] [Slot 5] {if Male &amp; Might &lt; 16} pushes the wall with all his might, but it does not give.
+[ZH] ​[Slot 5]{if Male &amp; Might &lt; 16}使出他全身的力气，但是没有推动。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>36</ID>
+      <DefaultText>[EN] [Slot 5] {if Female &amp; Might &lt; 16} pushes the wall with all her might, but it does not give.
+[ZH] ​[Slot 5]{if Female &amp; Might &lt; 16}使出她全身的力气，但是没有推动。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>37</ID>
+      <DefaultText>[EN] [Slot 0] {if Male &amp; Might &gt; 16} pushes with all his might, and the crack begins to spread. The wall crashes down, revealing a dark, circular room ahead.
+[ZH] ​[Slot 0]{if Male &amp; Might &gt; 16}使出他全身力气推开，裂纹开始蔓延。墙体倒塌，前方露出一个黑暗的，圆形的房间。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>38</ID>
+      <DefaultText>[EN] [Slot 0], {if Female &amp; Might &gt; 16} pushes with all her might, and the crack begins to spread. The wall crashes down, revealing a dark, circular room ahead.
+[ZH] ​[Slot 0]，{if Female &amp; Might &gt; 16}使出她全身力气推开，裂纹开始蔓延。墙体倒塌，前方露出一个黑暗的，圆形的房间。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>39</ID>
+      <DefaultText>[EN] [Slot 0] {if Male &amp; Might &lt; 16} pushes the wall with all his might, but it does not give.
+[ZH] ​[Slot 0]{if Male &amp; Might &lt; 16}使出他全身的力气，但是没有推动。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>40</ID>
+      <DefaultText>[EN] [Slot 0] {if Female &amp; Might &lt; 16} pushes the wall with all her might, but it does not give.
+[ZH] ​[Slot 0]{if Female &amp; Might &lt; 16}使出她全身的力气，但是没有推动。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>41</ID>
+      <DefaultText>[EN] You push with all your might, and the crack begins to spread. Finally, you feel the ancient masonry give way. The wall crashes down, revealing a dark, circular room ahead.
+[ZH] ​你用尽力气推动，裂纹开始蔓延。最终，你感觉古老的砖石开始坍塌。墙体崩溃，在前方露出黑暗圆形的房间。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>42</ID>
+      <DefaultText>[EN] You push the wall with all your might, but it does not give.
+[ZH] ​你用尽全力向前推墙，但是没有什么动静。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>43</ID>
+      <DefaultText>[EN] You push with all your might, and the crack begins to spread. Finally, you feel the ancient masonry give way. The wall crashes down, revealing a dark, circular room ahead.
+[ZH] ​你用尽力气推动，裂纹开始蔓延。最终，你感觉古老的砖石开始坍塌。墙体崩溃，在前方露出黑暗圆形的房间。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>44</ID>
+      <DefaultText>[EN] You push the wall with all your might, but it does not give.
+[ZH] ​你用尽全力向前推墙，但是没有什么动静。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>45</ID>
+      <DefaultText>[EN] You push with all your might, and the crack begins to spread. Finally, you feel the ancient masonry give way. The wall crashes down, revealing a dark, circular room ahead.
+[ZH] ​你用尽力气推动，裂纹开始蔓延。最终，你感觉古老的砖石开始坍塌。墙体崩溃，在前方露出黑暗圆形的房间。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>46</ID>
+      <DefaultText>[EN] You push the wall with all your might, but it does not give.
+[ZH] ​你用尽全力向前推墙，但是没有什么动静。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>47</ID>
+      <DefaultText>[EN] You push with all your might, and the crack begins to spread. Finally, you feel the ancient masonry give way. The wall crashes down, revealing a dark, circular room ahead.
+[ZH] ​你用尽力气推动，裂纹开始蔓延。最终，你感觉古老的砖石开始坍塌。墙体崩溃，在前方露出黑暗圆形的房间。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>48</ID>
+      <DefaultText>[EN] You push the wall with all your might, but it does not give.
+[ZH] ​你用尽全力向前推墙，但是没有什么动静。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>49</ID>
+      <DefaultText>[EN] You push with all your might, and the crack begins to spread. Finally, you feel the ancient masonry give way. The wall crashes down, revealing a dark, circular room ahead.
+[ZH] ​你用尽力气推动，裂纹开始蔓延。最终，你感觉古老的砖石开始坍塌。墙体崩溃，在前方露出黑暗圆形的房间。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>50</ID>
+      <DefaultText>[EN] You push the wall with all your might, but it does not give.
+[ZH] ​你用尽全力向前推墙，但是没有什么动静。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+  </Entries>
+</StringTableFile>

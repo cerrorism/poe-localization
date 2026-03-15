@@ -1,0 +1,337 @@
+<?xml version="1.0" encoding="utf-8"?>
+<StringTableFile xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <Name>conversations\07_gilded_vale\07_cv_tuatanu</Name>
+  <EntryCount>47</EntryCount>
+  <Entries>
+    <Entry>
+      <ID>1</ID>
+      <DefaultText>[EN] He offers you a broad smile as you approach. "Welcome. You're the first new face I've seen in quite some time. What can I do for you?" 
+[ZH] 他看到你过来，露出了灿烂的笑容。“欢迎。好久没见到新面孔了。有什么可以为你效劳？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>2</ID>
+      <DefaultText>[EN] "Good to see you again. What can I do for you?" 
+[ZH] “很高兴再次见到你。有什么可以为你效劳？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>3</ID>
+      <DefaultText>[EN] "Good to see you again. Afraid we're still running low on goods, but you're welcome to look at what we have." 
+[ZH] “嘿！又见面！虽然货物还是有点缺，不过你随便看看吧。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>4</ID>
+      <DefaultText>[EN] "Ah, you're back. Anything I can help you with?" 
+[ZH] “你回来了。有什么可以为你效劳的？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>5</ID>
+      <DefaultText>[EN] Tuatanu gives you a broad smile. "Always good to see a friendly face. I hope the Vale is doing kindly by you." 
+[ZH] 图塔努满脸笑容地看着你。“见到友善面孔总是件好事。希望饰金谷因为有你而更好。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>6</ID>
+      <DefaultText>[EN] "What do you have here?" 
+[ZH] “你这卖什么东西？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>7</ID>
+      <DefaultText>[EN] [Leave] "Farewell." 
+[ZH] [离开]“再会吧。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>8</ID>
+      <DefaultText>[EN] "You come to us at a strange time, I'm afraid. The stock's not what it used to be. But we've fine weapons and armor to offer yet. All forged right here at the Black Hammer." 
+[ZH] “你来得可真不是时候。库存可不像以前那么充足了。不过我们这的黑锤出品的武器和盔甲依旧很棒，都是纯正的自产货。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>9</ID>
+      <DefaultText>[EN] "Show me what you have for sale."
+[ZH] “你这里有什么可以买的。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>10</ID>
+      <DefaultText>[EN] "What happened?" 
+[ZH] “发生什么事了？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>11</ID>
+      <DefaultText>[EN] "I had other questions." 
+[ZH] “我还有其它问题。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>12</ID>
+      <DefaultText>[EN] "We've made good use of those supplies you brought us. Some of my best work. You ever want to see our special stock, you just say the word." 
+[ZH] “你送来的那些资我们都用上了。我做出了几件得意之作。你要是有兴趣看看我们的特供商品，直说就是了。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>13</ID>
+      <DefaultText>[EN] "I'd like to see your wares, please." 
+[ZH] “我想看看你的货物。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>14</ID>
+      <DefaultText>[EN] [Leave] "Goodbye." 
+[ZH] [离开]“再见。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>15</ID>
+      <DefaultText>[EN] "We just don't have the supplies. Been expecting the next delivery for near on a week, now, and haven't seen a sign of it. Have to expect they were hit by bandits. The road out east is crawling with them. Or my workers ran off with the wagon themselves, maybe, to make some coin." Tuatanu snorts. "As if that lot would dare."
+[ZH] “缺货啊！下一批货都等了快一个星期了，一点消息都没有。八成是被山匪劫了，最近东边的路况可不太平。也说不定是我那帮工人自己把马车开跑了，想去黑点小钱。”图塔努冷哼一声。“量他们也不敢。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>16</ID>
+      <DefaultText>[EN] "As it is, most of our weapons go to His Grace, Lord Raedric..." Tuatanu glances at the nearby guard. "...And that's as it should be. But it doesn't leave much for outsiders. We just don't have the iron." 
+[ZH] “实话跟你说吧，我们的大部分武器都供给尊敬的瑞德利克大人了…”他朝不远处的卫兵瞥了一眼，压低声音说道，“…这也是应该的。不过这样一来剩下的货就没多少留给外地人。主要是铁料不够用啊。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>17</ID>
+      <DefaultText>[EN] "I'll find your supplies." 
+[ZH] “我会帮你找到供给。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>18</ID>
+      <DefaultText>[EN] "Where was the wagon traveling from?" 
+[ZH] “那货车是从哪里启程的？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>20</ID>
+      <DefaultText>[EN] "I had other questions." 
+[ZH] “我还有其它问题。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>21</ID>
+      <DefaultText>[EN] "Sure thing. What can I do for you?" 
+[ZH] “好的。有什么可以为你效劳的？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>22</ID>
+      <DefaultText>[EN] "You mentioned something about your stock being low?" 
+[ZH] “你说缺货了？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>23</ID>
+      <DefaultText>[EN] "I'd like to see your wares, please." 
+[ZH] “我想看看你的货。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>25</ID>
+      <DefaultText>[EN] "Of course. You won't find finer anywhere else." 
+[ZH] “当然。你在其它地方肯定找不到比这更精致的东西。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>26</ID>
+      <DefaultText>[EN] "Of course. I'm sure you'll find something to your liking." 
+[ZH] “当然。相信你会找到你所喜欢的东西。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>27</ID>
+      <DefaultText>[EN] [Hand over the crate.] "I found that shipment you were waiting on." 
+[ZH] [交予箱子]“我找到了你在等的那批货。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>28</ID>
+      <DefaultText>[EN] [Leave] "Goodbye." 
+[ZH] [离开]“再见。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>29</ID>
+      <DefaultText>[EN] "We send the wagon up to New Heomar with weapons, and it swings round through Loghome and the like to purchase supplies. Shortest route back is through the Black Meadow, and then north through the wilds." Tuatanu shakes his head. "Had a trader come through with word they'd made it to Loghome, but haven't heard a thing since." 
+[ZH] “我们会把马车装满武器送到新锡玛，然后绕到原木居那些地方采购物资。回来的最短路线是穿过黑草甸，然后向北穿过荒野。”图塔努摇了摇头。“有一个商人来过，说他们已经到了原木居，但从那以后就再也没有音讯了。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>30</ID>
+      <DefaultText>[EN] Tuatanu nods. "Then you have my thanks. You bring those supplies back and I'll have plenty more to offer you. A discount, to start. Oh - and if you find my workers, tell them to hurry it up or they can take up farming instead." 
+[ZH] 图塔努点点头。“那就谢谢你了。你把那些物资带回来，我就会给你提供更多东西。折扣肯定是少不了的。哦，还有，如果你找到我的工人，告诉他们麻利点，不然就给我改行种田。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>31</ID>
+      <DefaultText>[EN] Tuatanu reaches out to take the crate, raising it effortlessly onto the counter. His face splits in a broad smile. "Why, so you have! This is excellent news! We can finally get back to work - and show you real Black Hammer quality. None of these flimsy little swords." 
+[ZH] 图塔努伸手拿过箱子，毫不费力地将它放到了柜台上。他满脸笑容。“你办到了！这真是个好消息！我们终于能继续工作，让你见识下黑锤的真正手艺。绝不是这些蹩脚的小刀小剑。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>33</ID>
+      <DefaultText>[EN] "Is this your shop?"
+[ZH] “这是你的店吗？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>34</ID>
+      <DefaultText>[EN] "That it is. Been here near on twenty years, now. Seen all manner of things, over the years. Good luck and bad." Tuatanu glances at the guard standing watch along the wall. "But the Black Hammer Smithery remains." 
+[ZH] “是的，快有二十年了。这么多年来，什么稀奇古怪的事都见过。好的坏的都有。”图塔努看了一眼站在墙边警戒的守卫。“但黑锤铁铺依旧健在。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>35</ID>
+      <DefaultText>[EN] Tuatanu scratches his jaw, thinking. "If you happen to be headed that way, maybe you could keep an eye out for a supply wagon. Or my shipment, at least. They'd be cutting through the Black Meadow, I expect. Only good road for it." 
+[ZH] 图塔努抓了抓下巴，思索着。“如果你正好要去那边，或许可以帮我留意一下补给车队，或者至少是我的货物。我估计他们会穿过黑草甸，那里是唯一适合的路。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>36</ID>
+      <DefaultText>[EN] "I'll see them back safe and sound." 
+[ZH] “我会把货带回来。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>37</ID>
+      <DefaultText>[EN] "I'd appreciate your trying, anyhow. You bring back the supplies, at least, and I'll have much more to offer you. A discount to start. And if you do find my workers, you give them a good smack upside the head for me." 
+[ZH] “不管怎样，我都感谢你的帮忙。如果你至少能把物资带回来，我可以给你提供更多东西。折扣肯定是少不了的。如果你找到我的工人，你得代我好好警告他们一番。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>38</ID>
+      <DefaultText>[EN] "And here. Some coin for your troubles, too." His pleased expression dims. "...Did you find anyone with the wagon?" 
+[ZH] “给。这是你的辛苦费。”他喜悦的脸色暗了下来。“……你找到货车的人吗？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>39</ID>
+      <DefaultText>[EN] "Bandits overtook the wagon. I doubt your people survived." 
+[ZH] “强盗劫持了那货车。我估计你的那些人没活下来。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>40</ID>
+      <DefaultText>[EN] "I guess they didn't feel iron was worth dying over." 
+[ZH] “我想他们觉得不值得为铁材丧生。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>41</ID>
+      <DefaultText>[EN] Tuatanu nods solemnly. "Perhaps. I certainly hope so. Poor fools." He sighs. "I'll have to hire on more hands, either way. Don't suppose you want to settle in Gilded Vale, try some delivery work?" He winks. "You have my thanks for your assistance, friend. Give me some time to work the forge and you'll have your pick of the next run of weapons." 
+[ZH] 图塔努严肃地点了点头。“也许吧。希望如此。可怜的愚蠢家伙。”他叹了叹气。“总之，我得雇佣更多人手。你该不会想在饰金谷定居当送货员吧？”他眨了眨眼。“朋友，对于你的帮助，我表示感激。给我点时间来锻造，锻造好之后，你就能挑选你喜欢的武器。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>42</ID>
+      <DefaultText>[EN] Tuatanu shakes his head, running a hand over his bald pate. "Poor fools. Always told them they ought to hire some guards, instead of palming the extra coin." He sighs. "I'll have to hire on more hands. Don't suppose you want to settle in Gilded Vale, try some delivery work?" He smiles thinly.
+[ZH] 图塔努摸了摸他那秃脑袋，摇了摇头。“这些蠢货。我早就告诉他们该雇几个护卫，而不是把多余的钱揣进自己口袋里。”他叹了口气。“我得雇佣更多的人手。你该不会想在饰金谷定居当送货员吧？”他勉强笑了下。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>43</ID>
+      <DefaultText>[EN] "You have my thanks for your assistance, friend. Give me some time to work the forge, and you'll have your pick of the next run of weapons." 
+[ZH] “谢谢你的帮助，朋友。给我点时间打铁，下一批武器你可以挑选一件。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>46</ID>
+      <DefaultText>[EN] This aumaua man is of an impressive build, towering above the countertop. His skin is the dusky blue of the deeper oceans, and his thick arms boast corded muscle. Small ears frame a square-jawed face coated in smeared soot and arcing black tattoos alike. 
+[ZH] 这海裔身材魁梧，他笔直的站在柜台后面。他的皮肤像深海一样呈暗蓝色，粗壮的胳膊上肌肉隆起。小巧的耳朵衬托着一幅方正的脸庞，脸上涂抹着煤烟，还纹着黑色的弧形纹身。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>47</ID>
+      <DefaultText>[EN] [Hand over the crate.] "I think I already found your shipment." 
+[ZH] [交予箱子]“我想我找到你的货物了。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>48</ID>
+      <DefaultText>[EN] "Here, I'll give you a taste." He ducks behind the counter, and rises with a heavy wooden shield in hand. "Might not have had much in the way of materials to work with, but it's still Black Hammer craftsmanship. You go on and take that." 
+[ZH] “给，让你见识见识。”他走到柜台后，拿着一个沉重的木盾出来。“材料虽然不太够，但这可是黑锤的手艺。拿去试试看！”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>49</ID>
+      <DefaultText>[EN] [Hand over the crate.] "I think I already found your shipment." 
+[ZH] [交予箱子]“我想我找到你的货物了。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>50</ID>
+      <DefaultText>[EN] "As it is, most of our supply's been sent to Raedric's Hold, and I don't imagine I'll be getting it back anytime soon, even with him gone. It doesn't leave much for outsiders. We just don't have the iron anymore." 
+[ZH] “实话跟你说吧，大部分货都送了去瑞德利克堡，哪怕他已经死了，我估计也拿不回来。剩下的就更别提留给外地人了，现在铁料也紧得很。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>51</ID>
+      <DefaultText>[EN] He grins, revealing a row of pointed teeth. "Welcome! Good to see a new face. Is it armor you're wanting? Or a good blade?" 
+[ZH] 他咧嘴一笑，露出一排尖尖的牙齿。“欢迎光临！很高兴能有新面孔。你是在找件像样的盔甲？还是想来把顺手的好刀？”</DefaultText>
+      <FemaleText>[EN] He grins, revealing a row of pointed teeth. "Welcome! Good to see a lovely face. Is it armor you're wanting? Or a good blade?" 
+[ZH] 他咧嘴一笑，露出一排尖尖的牙齿。“欢迎光临！很高兴能有新面孔。你是在找件像样的盔甲？还是想来把顺手的好刀？”</FemaleText>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>53</ID>
+      <DefaultText>[EN] "He's right about the bandits. The dire situations in villages like this and the exodus to the cities has created far too many opportunities for unscrupulous sorts."
+[ZH] “他说得没错，强盗确实猖獗。像这样的村子都缺粮少物，大家都往城里跑，这可给了那些不择手段的人大好机会。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+  </Entries>
+</StringTableFile>

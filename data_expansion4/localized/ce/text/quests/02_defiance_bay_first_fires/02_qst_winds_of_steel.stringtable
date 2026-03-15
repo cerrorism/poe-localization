@@ -1,0 +1,144 @@
+<?xml version="1.0" encoding="utf-8"?>
+<StringTableFile xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <Name>quests\02_defiance_bay_first_fires\02_qst_winds_of_steel</Name>
+  <EntryCount>19</EntryCount>
+  <Entries>
+    <Entry>
+      <ID>0</ID>
+      <DefaultText>[EN] Winds of Steel
+[ZH] 钢铁之风</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>1</ID>
+      <DefaultText>[EN] Travel to Anslög's Compass.
+[ZH] 前往安斯罗格的罗经</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>2</ID>
+      <DefaultText>[EN] Meet Aranroed by the dock.
+[ZH] 在码头与阿岚罗伊碰面</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>3</ID>
+      <DefaultText>[EN] Return to Crucible Keep.
+[ZH] 返回坩埚堡</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>4</ID>
+      <DefaultText>[EN] Defeat the rogue forge knights.
+[ZH] 击败失控的锻炉骑士</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>5</ID>
+      <DefaultText>[EN] Return to Crucible Keep.
+[ZH] 返回坩埚堡</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>6</ID>
+      <DefaultText>[EN] Speak to Commander Clyver.
+[ZH] 与正法长克莱维谈话</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>10000</ID>
+      <DefaultText>[EN] Commander Clyver's forge knights seem to have been a success. In fact, the High Justice wants to expand by having his own forge masters build more forge knights at Fleetbreaker Castle. 
+
+Commander Clyver asked me to deliver the research to one of the High Justice's commanders at Anslög's Compass.
+[ZH] 正法长克莱维的锻炉骑士似乎取得了巨大的成功。事实上，高义爵想要让他自己的铸师在沉舟堡造出更多的锻炉骑士，以扩大自己的势力。
+
+正法长克莱维让我把研究成果送往安斯罗格的罗经的一位高义爵的正法长手中。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>10001</ID>
+      <DefaultText>[EN] Anslög's Compass is a lagoon just north of Defiance Bay. Commander Clyver told me that the High Justice's courier, a commander named Aranroed, will be waiting there. Sending a ship directly to Defiance Bay would likely attract the attention of the Dozens.
+[ZH] 安斯罗格的罗经是反抗湾北部的一个潟湖。正法长克莱维告诉我，高义爵的信差，一个名为阿岚罗伊的正法长会在那里等着我。将一艘船直接送到反抗湾可能会引起十二人众的注意。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>10002</ID>
+      <DefaultText>[EN] Aranroed will be waiting for the research by the dock. 
+[ZH] 阿岚罗伊会在码头等着接收我的研究。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>10003</ID>
+      <DefaultText>[EN] I've delivered the research to Aranroed, and she's on her way back to Fleetbreaker Castle. I should return to Crucible Keep in First Fires - Commander Clyver will want to know that the research was delivered successfully.
+[ZH] 我已经把研究交给了阿岚罗伊，她现在正在回沉舟堡的路上。我应该回到在火源区的坩埚堡——正法长克莱维需要得知研究已被成功递送了。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>10004</ID>
+      <DefaultText>[EN] I've returned to the Crucible Keep only to find that the forge knights have run amok. The Crucible Knights seem to be fighting a losing battle.
+[ZH] 我回到了坩埚堡，却发现锻炉骑士正在暴走。坩埚骑士似乎要输了。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>10005</ID>
+      <DefaultText>[EN] With Aranroed dead, the forge knight research will never reach Fleetbreaker Castle. In any case, I should return to Crucible Keep in First Fires and report back to Commander Clyver.
+[ZH] 阿岚罗伊死后，锻炉骑士的研究将永远不会到达沉舟堡。无论如何，我应该回到火源区的坩埚堡，向正法长克莱维报告。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>10006</ID>
+      <DefaultText>[EN] With the forge knight threat ended, I should speak to Commander Clyver and find out what happened here, as well as report what happened at Anslög's Compass.
+[ZH] 随着锻炉骑士的威胁结束，我应该和正法长克莱维谈谈，弄清这里发生了什么事，并报告在安斯罗格的罗经所发生的事。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>20000</ID>
+      <DefaultText>[EN] I've survived an ambush by the Dozens, who attempted to steal Vianna's research. They were intent on keeping it from reaching Fleetbreaker Castle. Aranroed is now on her way to deliver the research.
+[ZH] 我从十二人众为了窃取薇安娜的研究的伏击中逃了出来。他们似乎不想让它到达沉舟堡。阿岚罗伊现在正在交接研究的路上。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>20001</ID>
+      <DefaultText>[EN] I don't know what went wrong with the forge knights, but perhaps Commander Clyver can explain - if he survives the battle.
+[ZH] 我不知道锻炉骑士发生了什么差错，但也许正法长克莱维可以解释——如果他活下来了的话。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>20002</ID>
+      <DefaultText>[EN] Padebald, a member of the Dozens, ambushed the Crucible Knights and me during the exchange. The Dozens are bent on stopping the Crucible Knights from building an army of forge knights.
+[ZH] 在交接的过程中，十二人众的成员帕德巴尔德伏击了坩埚骑士和我。十二人众企图制止坩埚骑士创建一支锻炉骑士大军。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>30000</ID>
+      <DefaultText>[EN] I helped defend the Crucible Keep from the forge knights. Clyver's given me his thanks and his promise of support in the future.
+[ZH] 我在坩埚堡帮忙抵抗锻炉骑士。克莱维感谢了我，并承诺在未来他会支援我。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>30002</ID>
+      <DefaultText>[EN] Commander Clyver is dead. I won't be able to count on the support of the Crucible Knights now.
+[ZH] 正法长克莱维死了。我不能指望坩埚骑士会支援我了。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+  </Entries>
+</StringTableFile>

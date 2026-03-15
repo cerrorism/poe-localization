@@ -1,0 +1,614 @@
+<?xml version="1.0" encoding="utf-8"?>
+<StringTableFile xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <Name>conversations\px2_00_stalwart_village\px2_00_cv_tax_collector</Name>
+  <EntryCount>85</EntryCount>
+  <Entries>
+    <Entry>
+      <ID>1</ID>
+      <DefaultText>[EN] "Ugh. I thought I ordered ale. She might have brought me the dishwater by accident." She sighs. "Or maybe on purpose. You can never tell."
+[ZH] “呃。我明明点了麦酒。她可能是把洗碗水不小心端给我了。”她叹了口气。“或者，也可能是故意的。你永远猜不透。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>2</ID>
+      <DefaultText>[EN] "Please, sit." She looks around the tavern. "I could use the company."
+[ZH] “请坐。”她环顾酒馆四周。“我还真需要些伴。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>3</ID>
+      <DefaultText>[EN] "Farewell."
+[ZH] “再会吧。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>4</ID>
+      <DefaultText>[EN] "It's impressive how quickly Stalwart reopened the mine and got it operational." She looks around approvingly.
+[ZH] “坚忍村能这么快重启矿场并投入营运，真令人印象深刻。”她满意地环顾四周。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>5</ID>
+      <DefaultText>[EN] "Gods, it's freezing out here. Let's get this over with quickly. I'd go inside the fishery, but that smell - ugh."
+[ZH] “天啊，外面真是冷死了。我们快点搞定吧。我是打算到渔场里头，但那气味——呃。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>6</ID>
+      <DefaultText>[EN] "That was a close one." Nesta quivers with exhaustion. "I'm usually much more adept at avoiding brigand ambushes."
+[ZH] “真是好险啊。”奈斯塔累得发抖。“我通常是很擅长避开土匪伏击的啊。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>7</ID>
+      <DefaultText>[EN] "So this is the fabled White Forge. Very impressive. I know several smiths in Crucible Keep who would dearly love to be standing where I am right now."
+[ZH] “这就是传说中的白铸炉。了不起。我知道坩埚堡有几个铁匠非常想站在我现在的位置上。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>8</ID>
+      <DefaultText>[EN] "Tarfos sent me. I'm here to negotiate the trade treaty on Stalwart's behalf."
+[ZH] “塔佛斯派我来的。我是代表坚忍村来协商贸易条约。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>22</ID>
+      <DefaultText>[EN] "My first stop is Stalwart's fishery - my clients are concerned it's a liability to Stalwart's prosperity. I'll meet you outside its front door."
+[ZH] “我的第一站是坚忍村的渔场——我的客户们担心那会成为坚忍村繁荣的累赘。我们在渔场正门外碰面。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>24</ID>
+      <DefaultText>[EN] "I'm also regretting having the fish stew at the inn. One of the fishermen said they found a body in one of the barrels once."
+[ZH] “我也后悔在旅店吃了那炖鱼。有个渔夫说他们曾在桶里发现一具尸体。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>25</ID>
+      <DefaultText>[EN] "According to the town's records, the fishery doesn't export much these days. Why do they keep it open? It's an unnecessary drain on resources better spent on the White Forge and the mines.
+
+"Closing down the fishery could help convince the investors that Stalwart is serious about maintaining its prosperity."
+[ZH] “根据镇上的记录，渔场现在的出口量并不大。为什么还要让它开着呢？这是不必要的资源浪费，这些资源用在白铸炉和矿场会更好。
+
+“关闭渔场有助于说服投资者，坚忍村是认真维护其繁荣的。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>30</ID>
+      <DefaultText>[EN] Remain silent.
+[ZH] 保持沉默。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>32</ID>
+      <DefaultText>[EN] "I'm leaving that decision up to you."
+[ZH] “就交由你来做决定。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>33</ID>
+      <DefaultText>[EN] "Very well. The fishery will be shut down before any trade agreement will be signed."
+[ZH] “那好吧。渔场在贸易协议达成前会被关闭。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>34</ID>
+      <DefaultText>[EN] "I'll be heading over to the Stalwart Mines next. My clients are concerned about the security and safety of the mines. Meet me there when you're ready."
+[ZH] “我接着会去坚忍村采矿场。我的客户很担心矿井的安全。准备好后，就去那里找我。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>35</ID>
+      <DefaultText>[EN] "Help!"
+[ZH] “救命！”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>36</ID>
+      <DefaultText>[EN] "I was told that the souls of the Pargrunen were bound to the Forge. There's no precedent for such a thing, but I'm guessing that the value of the Forge was boosted by at least fifty percent."
+[ZH] “我听说帕格伦的灵魂被绑定在锻炉。这种事从来没有先例，但我估计那锻炉的价值至少提升了百分之五十。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>37</ID>
+      <DefaultText>[EN] "I was told you bound the souls of the Pargrunen to the cannons at the top of the Battery. It's wise to want to defend this place, I suppose."
+[ZH] “我听说你将帕格伦的灵魂绑定到要塞顶部的大炮上了。想到要守卫这地方，是个明智之举。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>38</ID>
+      <DefaultText>[EN] "How long were the souls of those Pargrunen bound here, anyway? Centuries? Releasing them back to the Wheel was probably for the best."
+[ZH] “话说，帕格伦的灵魂们被束缚在这里有多久了？数个世纪？将他们释放回神轮也许是最好的选择。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>39</ID>
+      <DefaultText>[EN] "All that's left to do is write up a draft of the trade agreement with the terms and conditions we've agreed upon and present a copy to Tarfos. It'll still be a few months before the final agreement can be signed, but we've made great progress here."
+
+She bows. "I appreciate the escort, [Player Name]. Farewell!"
+[ZH] “剩下的就是起草一份我们之前谈好的贸易协议，然后送份拷贝给塔佛斯。尽管还得等几个月才能签署协议，但至少有了不小的进展。”
+
+她鞠了一躬。“谢谢你的护送，[Player Name]。再会吧！”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>40</ID>
+      <DefaultText>[EN] "I'll see you at the White Forge, then."
+[ZH] “我们在白铸炉见。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>41</ID>
+      <DefaultText>[EN] "There's one more stop I must make - the White Forge. I'd like to assess the skills of the smiths assigned to the Forge. See you there."
+[ZH] “我还得去个地方——白铸炉。我希望评估一下指派给锻炉的铁匠们的技艺。在那儿碰头吧。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>42</ID>
+      <DefaultText>[EN] "You could've helped me fight them."
+[ZH] “你本可以帮我击败他们。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>43</ID>
+      <DefaultText>[EN] "Why were they after you?"
+[ZH] “他们为什么追赶你？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>44</ID>
+      <DefaultText>[EN] "Let's go."
+[ZH] “我们走。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>45</ID>
+      <DefaultText>[EN] She shakes her head. "I have much more practice at running, and besides, I'd just have gotten in your way. You had things under control."
+[ZH] 她摇了摇头。“我很会逃跑，而且，我可能会妨碍到你。你那时都控制住局势了。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>46</ID>
+      <DefaultText>[EN] "I'm occasionally mistaken for a tax collector. It's possibly that those brigands made that assumption."
+[ZH] “有时，我会被错认成收税员。那些强盗可能就是这么误会的。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>47</ID>
+      <DefaultText>[EN] "What brings you to Stalwart?"
+[ZH] “你为什么到坚忍村来？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>48</ID>
+      <DefaultText>[EN] "I represent a group of investors from Defiance Bay who are attempting to establish a trade agreement with Stalwart. Before they're willing to commit to any agreement, they want to have the town assessed, make sure it's as prosperous as people are claiming. That's where I come in."
+[ZH] “我代表反抗湾的一群投资者，他们打算同坚忍村创建贸易协议。在他们愿意做出任何承诺之前，他们想对村落进行评估，确保这里确实如人们所说的那样繁荣。这就是我来这里的原因。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>49</ID>
+      <DefaultText>[EN] She takes a long sip from her mug.
+[ZH] 她长长地呷了一口。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>51</ID>
+      <DefaultText>[EN] "What's your assessment of the town?"
+[ZH] “那你觉得这镇子怎样了？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>52</ID>
+      <DefaultText>[EN] "There's certainly a lot of coin changing hands, but whether this is simply a short-lived boom or something that will persist long-term remains to be seen."
+[ZH] “确实有很多钱在流通，但这究竟是短暂的繁荣，还是能长期持续，还有待观察。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>56</ID>
+      <DefaultText>[EN] "However, I'm concerned about the behavior of some of the miners. They seem erratic, confused. It won't look good in my report."
+[ZH] “但是，我担心某些矿工的行为。他们似乎异常而困惑。这在我的报告里可不会是好事。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>57</ID>
+      <DefaultText>[EN] "I'm a little concerned about this incident involving some of the miners, something that was causing erratic, sometimes violent behavior. They say you solved the issue - care to enlighten me?"
+[ZH] “我有点担心最近矿工们发生的一些事件，有些矿工出现了反常，甚至具攻击性的行为。他们说你解决了这个问题——能跟我说明一下吗？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>58</ID>
+      <DefaultText>[EN] "Any update on the troubles in the mine?"
+[ZH] “矿井里的乱子有进展了吗？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>59</ID>
+      <DefaultText>[EN] "Never mind. Let's just move on."
+[ZH] “算了。我们还是继续吧。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>60</ID>
+      <DefaultText>[EN] "Wait here. I'll look into it."
+[ZH] “在这等着。我去调查下。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>61</ID>
+      <DefaultText>[EN] "Just finish your assessment so we can move on."
+[ZH] “快点完成评估，我们好继续。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>62</ID>
+      <DefaultText>[EN] "Very well. As part of the trade agreement, Stalwart will be required to accept a squad of Crucible Knights to watch over the mines. The militia here might not like it, but they obviously can't be counted on to keep this mine free of threats."
+[ZH] “那好吧。作为贸易协议的一部分，坚忍村得接受一队坩埚骑士来监管矿井。这里的民兵可能会不高兴，但不能指望他们来保证矿井的安全。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>63</ID>
+      <DefaultText>[EN] "A giant spore in the vithrack caverns was mind-controlling the miners as well as the vithrack. The spore's dead now."
+[ZH] “蛛人洞穴的大型孢子控制着蛛人和矿工。那孢子现在已经死了。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>64</ID>
+      <DefaultText>[EN] "I'm still looking into it."
+[ZH] “我还在调查中。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>65</ID>
+      <DefaultText>[EN] "But the vithrack are not, correct?" She thinks a moment. "I'll have to make a note of their presence in my report. Defiance Bay will insist on having a squad of Crucible Knights protecting the mines as part of the trade agreement - no offense to Stalwart's militia intended, of course."
+[ZH] “但蛛人还没死，对吧？”她细想了片刻。“我得在报告中提及它们的存在。作为贸易协定的一部分，反抗湾会坚持派一队坩埚骑士来保护矿井——当然，无意冒犯坚忍村的民兵。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>66</ID>
+      <DefaultText>[EN] "The short version of events is that a giant spore in a nearby vithrack cavern was mind-controlling miners. The spore and the vithrack are dead."
+[ZH] “简单来说就是，蛛人洞穴附近的大型孢子控制了矿工们。那孢子和蛛人都已经死了。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>67</ID>
+      <DefaultText>[EN] "Excellent. Since you seem to have removed the major threat to the mines, I'll just note in my report that Stalwart has the security of the mines well in hand."
+[ZH] “好极了。你已经消灭了矿井内的主要威胁，我会在报告中说坚忍村已经确保矿井十分安全了。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>73</ID>
+      <DefaultText>[EN] "Finally! I was beginning to wonder if Tarfos had forgotten about me entirely."
+[ZH] “总算来了！我还以为塔佛斯完全把我给忘了呢。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>78</ID>
+      <DefaultText>[EN] "The fishery helps keep Stalwart self-reliant. Less expense in acquiring outside food."
+[ZH] “渔场有助于保持坚忍村的自给自足。减少从外部获取食物的开支。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>81</ID>
+      <DefaultText>[EN] "Hmm... that's a pragmatic answer. I'll see that the fishery remains open should any objections against it be raised."
+[ZH] “嗯……这倒是个务实的答案。如果有人对此提出异议，我会确保渔场继续营运。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>82</ID>
+      <DefaultText>[EN] "I agree."
+[ZH] “我同意。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>83</ID>
+      <DefaultText>[EN] "Keeping the fishery open will foster goodwill and cooperate with future representatives from Defiance Bay."
+[ZH] “保持渔场开放将有助于培养善意，并与未来反抗湾的代表合作。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>84</ID>
+      <DefaultText>[EN] "Yes, many of these people do strike me as the stubborn type. I suppose keeping the fishery open would be a concession the investors are willing to make if it keeps relations friendly."
+[ZH] “是的，这些人确实给我留下了固执的印象。我想，如果能保持友好关系，投资者们或许愿意让步，让渔场继续开放。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>86</ID>
+      <DefaultText>[EN] "He wanted to get away with murder - I wouldn't let him."
+[ZH] “他想要逍遥法外——我不会允许的。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>87</ID>
+      <DefaultText>[EN] "One last thing, totally unrelated to the trade agreement. I heard that you killed Grynde, the head fisherman. What happened?"
+[ZH] “最后，说件完全跟贸易协议无关的事。我听说你杀死了渔场负责人盖恩德。发生了什么？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>88</ID>
+      <DefaultText>[EN] "I spoke briefly with Grynde, the head fisherman. A rather shady fellow, wouldn't you say. Is he the type that should be in charge?"
+[ZH] “我跟渔场负责人盖恩德简单谈过几句。那家伙很可疑，不是吗？他这种人该当主管吗？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>89</ID>
+      <DefaultText>[EN] [Remain silent.]
+[ZH] [保持沉默]</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>90</ID>
+      <DefaultText>[EN] "You're beginning to waste my time..."
+[ZH] “你在浪费我的时间……”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>91</ID>
+      <DefaultText>[EN] "A matter of justice, then. That's good to know."
+[ZH] “那么是为了正义。很高兴能知道这事。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>92</ID>
+      <DefaultText>[EN] "I'm sorry. I didn't mean any offense." She bows.
+[ZH] “抱歉。我无意冒犯。”她鞠了一躬。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>93</ID>
+      <DefaultText>[EN] "I don't know anything about that."
+[ZH] “关于那事，我什么都不知道。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>94</ID>
+      <DefaultText>[EN] "Whatever he's done in the past, Grynde is an honest fisherman now."
+[ZH] “无论盖恩德他在过去做过什么。他现在是名坦诚的渔夫。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>95</ID>
+      <DefaultText>[EN] "I'd like to have spoken to the head fisherman, but it seems he was run out of town. Normally, that would be of great concern to the investors, but it seems that the fishery is prospering in his absence. Oh, well."
+[ZH] “我本来想和渔场负责人谈谈，但他似乎被赶出村了。通常这会让投资者非常担忧，但奇怪的是，渔场在他不在的情况下反而更繁荣了。喔，好吧。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>96</ID>
+      <DefaultText>[EN] "Let's just go."
+[ZH] “我们走。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>97</ID>
+      <DefaultText>[EN] "I strongly suggest you leave that part out of your report unless you want to fall into deep dark hole on the way out."
+[ZH] “除非你想在回去的时候，掉入无底深坑。我强烈建议你在报告中剔除那部分。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>98</ID>
+      <DefaultText>[EN] "There's not much prestige in guarding a mine. The Knights won't thank you for it."
+[ZH] “守卫矿井没什么声望可言。坩埚骑士不会感谢你的。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>99</ID>
+      <DefaultText>[EN] "Well, I guess I'll forget to mention the vithrack, then. Ahem." 
+[ZH] “唔，那么我会不提及蛛人的。唉。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>101</ID>
+      <DefaultText>[EN] "And I have few enough friends among the Knights as it is. Good point - I'll won't mention the vithrack in my report."
+[ZH] “而且我本来在骑士中朋友就不多。有道理——我的报告里就不提蛛人了。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>103</ID>
+      <DefaultText>[EN] "Very well. Where to next?"
+[ZH] “那好吧。接下来去哪里呢？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>104</ID>
+      <DefaultText>[EN] "These smiths working the Forge, though - what are their qualifications? Who trained them? Surely the Forge isn't being used as effectively as it could be.
+
+"I think it would be more profitable for everyone if Crucible Keep-trained smiths were brought in to run things here. Wouldn't you agree?"
+[ZH] “锻炉铁匠——他们的资历如何？是谁训练他们？锻炉现在并没有得到充分利用。
+
+“我想如果让坩埚堡内的铁匠来经营，所有人都会有更多的盈利。你不觉得吗？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>105</ID>
+      <DefaultText>[EN] "As long as the new smiths share their experience instead of taking over entirely, I'd say that's a good idea."
+[ZH] “只要新铁匠能分享他们的经验，而不是全盘接管的话，那就是个好主意。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>106</ID>
+      <DefaultText>[EN] "There will be nothing but conflict if that happens. The people of Stalwart don't like outsiders telling them what to do."
+[ZH] “如果发生了冲突，就什么都没了。坚忍村的居民不喜欢外人告诉他们该怎么做。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>107</ID>
+      <DefaultText>[EN] "The White Forge only works for descendants of dwarves from the Battery. You knew that, right?"
+[ZH] “只有要塞的矮人后裔才能用白铸炉。你知道这点吧？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>108</ID>
+      <DefaultText>[EN] "What? Really? I guess that does make sense. I'll make sure to pass that along."
+[ZH] “什么？真的？那就说得通了。我会传达这消息的。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>109</ID>
+      <DefaultText>[EN] "I agree. Stalwart will prosper even more with experienced smiths running operations here."
+[ZH] “同意。有经验丰富的铁匠的话，坚忍村会更加繁荣。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>110</ID>
+      <DefaultText>[EN] "Good, good! I'm pleased that we're of similar minds in this."
+[ZH] “很好。很高兴我们的意见基本一致。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>111</ID>
+      <DefaultText>[EN] "Perhaps I'll bring up the matter to Tarfos then."
+[ZH] “也许我会跟塔佛斯说说这事。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>112</ID>
+      <DefaultText>[EN] "A reasonable compromise. I'll make note of your recommendation."
+[ZH] “合理的妥协。我会记下你的推荐的。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>113</ID>
+      <DefaultText>[EN] "Clyver is a friend of mine. Tell him that Stalwart can handle its own security and doesn't need any of his Knights."
+[ZH] “克莱维是我的朋友。告诉他坚忍村会处理好安全问题，不需要任何坩埚骑士。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>114</ID>
+      <DefaultText>[EN] "Oh, I didn't know that you knew the commander of the Crucible Knights. I'll note your recommendation, then."
+[ZH] “我不知道你认识坩埚骑士的指挥官。我会记着你的建议。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>115</ID>
+      <DefaultText>[EN] "If you have a more uncomfortable place to nap I am willing to accept suggestions."
+[ZH] “如果你有个更不舒服的地方来休息，那么我很乐意接受建议。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>116</ID>
+      <DefaultText>[EN] "I see. Well, I'll trust in your judgment, then."
+[ZH] “我明白了。我相信你的判断。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>117</ID>
+      <DefaultText>[EN] She looks like she's about to repeat the question, but changes her mind.
+[ZH] 她似乎刚要重复那问题，但改变了主意。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>118</ID>
+      <DefaultText>[EN] "Is the mine always this quiet? Where's the foreman? Something's not right."
+[ZH] “这矿井总是这么安静吗？工头呢？有点不对劲。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>121</ID>
+      <DefaultText>[EN] "In order for the trade agreement to be finalized, Stalwart will need to accept a squad of Crucible Knights to guard the mines. The situation here is proof that the local militia isn't up to the task."
+[ZH] “为了贸易协定能够最终敲定。坚忍村需要接受一群坩埚骑士来保护采矿场。这里的现状说明当地民兵无法胜任这项任务。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>127</ID>
+      <DefaultText>[EN] [Go back to Stalwart.]
+[ZH] [返回坚忍村]</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>128</ID>
+      <DefaultText>[EN] [Stay here.]
+[ZH] [待在这里]</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>129</ID>
+      <DefaultText>[EN] "It doesn't matter. Where to next?"
+[ZH] “这无关紧要。接下来去哪里呢？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+  </Entries>
+</StringTableFile>

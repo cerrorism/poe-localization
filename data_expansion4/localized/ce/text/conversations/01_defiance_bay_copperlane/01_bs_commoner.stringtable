@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<StringTableFile xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <Name>conversations\01_defiance_bay_copperlane\01_bs_commoner</Name>
+  <EntryCount>6</EntryCount>
+  <Entries>
+    <Entry>
+      <ID>1</ID>
+      <DefaultText>[EN] "If you need an inn for the night, Goose and Fox has the softest beds and the best ale."
+[ZH] “如果你今晚需要找个落脚的地方，鹅与狐有最舒服的床和最好的麦芽酒。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>2</ID>
+      <DefaultText>[EN] "Have you been to the expedition hall yet? You might find your type of work there."
+[ZH] “你去过探险大厅了吗？你也许能在那找到适合你的工作。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>3</ID>
+      <DefaultText>[EN] "The Crucible Knights have been warning everyone to stay out of the catacombs - they're not safe anymore."
+[ZH] “坩埚骑士一直在警告大家不要靠近地下墓穴——那里已经不再安全了。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>4</ID>
+      <DefaultText>[EN] "If you're a scholar, you'll want to visit the Hall of Revealed Mysteries."
+[ZH] “如果你是个学者，那么你一定要去参观一下显秘堂。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>5</ID>
+      <DefaultText>[EN] "The Copperlane marketplace has everything you could ever want to buy."
+[ZH] “铜板巷市场有你想买的一切东西。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>6</ID>
+      <DefaultText>[EN] "Some of the plays they put on at the amphitheater are quite good."
+[ZH] “那个圆形剧场演的戏，有几出还不错。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+  </Entries>
+</StringTableFile>

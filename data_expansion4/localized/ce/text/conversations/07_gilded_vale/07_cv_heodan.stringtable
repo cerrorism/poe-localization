@@ -1,0 +1,269 @@
+<?xml version="1.0" encoding="utf-8"?>
+<StringTableFile xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <Name>conversations\07_gilded_vale\07_cv_heodan</Name>
+  <EntryCount>34</EntryCount>
+  <Entries>
+    <Entry>
+      <ID>1</ID>
+      <DefaultText>[EN] You see a man wearing simple but mostly neat clothes. He's transfixed, however, by a ragged tear in the seam of his tunic.
+[ZH] 你看到一名男子，衣着朴素但大体整洁。然而，他被自己长袍缝线上的破洞迷住了。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>2</ID>
+      <DefaultText>[EN] "Say, is there anything you need? I've got some basic traveling supplies for sale if you'd like to take a look."
+[ZH] “嘿，有什么需要的吗？我这有很多旅行必备用品，有需要的话随便看看。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>3</ID>
+      <DefaultText>[EN] "Who are you?"
+[ZH] “你是谁？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>4</ID>
+      <DefaultText>[EN] "Let's see what you've got."
+[ZH] “看看你有些什么东西。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>5</ID>
+      <DefaultText>[EN] "I'd better go."
+[ZH] “我得走了。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>6</ID>
+      <DefaultText>[EN] "Something else you need? Looks like we're settled for the night."
+[ZH] “还需要什么吗？看样子我们要在这过夜了。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>19</ID>
+      <DefaultText>[EN] "I'm a trader. Originally from the Aedyr Empire, but I've been trying to establish new business out here."
+
+He looks at his wagon and grins ruefully. "Life on the road has brought some unexpected challenges, to be sure. And I'm sure you've noticed how prickly the locals can be. But we're here to make the most of things, right?"
+[ZH] “我是个商人，老家在聚鹿帝国，不过最近一直在这儿试着拓展新业务。”
+
+他看了看自己的马车，苦笑着说。“在路上讨生活，果然还是会遇到不少意料之外的难关。还有，你应该也注意到，当地人都是些怎样的刺儿头。不过，我们既然来了，就该好好把握机会，不是吗？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>20</ID>
+      <DefaultText>[EN] "Tell me about the Aedyr Empire."
+[ZH] “跟我说说聚鹿帝国。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>21</ID>
+      <DefaultText>[EN] "Why'd you move all the way out here?"
+[ZH] “你为什么会不远迢迢来到这里？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>22</ID>
+      <DefaultText>[EN] "Because it seemed friendlier than Readceras?" He laughs. "My brothers took over the family mercantile business a few years ago, and there wasn't enough for me to do back home. I moved out to try and expand."
+[ZH] “因为觉得比瑞德赛拉斯友善一点？”他笑着说。“我的几个兄弟在几年前接手了家族的生意，于是家里也没我什么事了。所以我就出来试试拓展生意。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>23</ID>
+      <DefaultText>[EN] He shrugs. "Dyrwood is a former Aedyre colony, so it seemed like a good place to start. And as much as I admire the Readcerans' work ethic, they've always struck me as a little... fanatical."
+[ZH] 他耸耸肩。“鹿林以前是聚鹿帝国的殖民地，所以这里似乎是个不错的起点。虽然我敬佩瑞德赛拉斯人的工作热情，但他们总给我觉得有点……狂热。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>24</ID>
+      <DefaultText>[EN] He shrugs. "Dyrwood is a former Aedyre colony, so it seemed like a good place to start. And as much as I admire the Readcerans' work ethic, they've always struck me as a little... fanatical."
+
+He clears his throat. "No offense."
+[ZH] 他耸耸肩。“鹿林以前是聚鹿帝国的殖民地，所以这里似乎是个不错的起点。虽然我敬佩瑞德赛拉斯人的工作热情，但他们总给我觉得有点……狂热。”
+
+他清了清嗓子。“无意冒犯。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>25</ID>
+      <DefaultText>[EN] "It's not as big as it used to be, but it's still big. The mainland is a continent northwest of here, but the colonies used to include Readceras and the Dyrwood.
+
+"About one hundred fifty years ago, Dyrwood won its independence from the empire, a fact our companions are quick to remind me of." He gives you a lopsided grin and nods at the other scattered caravanners.
+[ZH] “没以前那么大了，但还是挺大的。帝国的主大陆在我们西北边，以前还包括括瑞德赛拉斯和鹿林这两个殖民地。
+
+“大约一百五十年前，鹿林赢得独立，脱离了聚鹿帝国，这点我们的同伴可没少跟我提。”他歪着嘴龇牙一笑，朝着那些分散的车队成员点了点头。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>26</ID>
+      <DefaultText>[EN] "We might as well try."
+[ZH] “反正试试看也无妨。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>27</ID>
+      <DefaultText>[EN] "With an outlook like that, I'm sure you'll do well."
+[ZH] “有这样的想法，我相信你一定会成功的。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>28</ID>
+      <DefaultText>[EN] "If you think these caravanners are prickly, watch out for those axe-wielders Odema mentioned."
+[ZH] “如果你觉得这些车队成员都算刺儿头的话，那可得小心奥德玛说的那些抡斧子的人咯。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>29</ID>
+      <DefaultText>[EN] "How incredibly naive. I'm surprised you've lasted this long."
+[ZH] “你也真是天真得可以。我真佩服你能活到现在。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>30</ID>
+      <DefaultText>[EN] "That's high-minded of you."
+[ZH] “你真是大度啊。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>31</ID>
+      <DefaultText>[EN] "Seems like you got the short end of the stick."
+[ZH] “看来你抽到了下下签。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>32</ID>
+      <DefaultText>[EN] "Sounds reasonable enough."
+[ZH] “听起来蛮有道理的。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>33</ID>
+      <DefaultText>[EN] "I don't see it that way." Heodan begins re-stacking the crates in his wagon. "My brothers and I are all working together for the sake of the family enterprise."
+[ZH] “我可不这么看。”席欧丹开始刷新货车上的箱子。“我的几位兄弟和我一样都是在为家族的生意而努力。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>34</ID>
+      <DefaultText>[EN] A blush rises from under his collar. "Not at all. Just doing my part."
+[ZH] 他的衣领下面浮现一片红晕。“这没什么，只是尽我本分而已。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>35</ID>
+      <DefaultText>[EN] He laughs. "That's excellent advice, indeed."
+[ZH] 他笑了笑，“这的确是个不错的建议。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>36</ID>
+      <DefaultText>[EN] "We'll see, I suppose. I'm just trying to do right by my family."
+[ZH] “我想我们会见证那一刻的。我只想尽量为家族出份力。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>37</ID>
+      <DefaultText>[EN] "My thoughts exactly."
+[ZH] “跟我想的一样。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>38</ID>
+      <DefaultText>[EN] He folds his arms and surveys the wagon. "Then I suppose I should be counting my blessings."
+[ZH] 他交叉双臂并检查货车。“那么我想我应当感恩知足。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>39</ID>
+      <DefaultText>[EN] "Out here, I'm just taking it one day at a time."
+[ZH] “出来以后，我只是一步一个脚印罢了。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>40</ID>
+      <DefaultText>[EN] "Anyone need supplies? I've got sundries for sale."
+[ZH] “有人需要补充物资吗？我有各类杂货出售。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>43</ID>
+      <DefaultText>[EN] "I'm a trader. Originally from the Aedyr Empire, but I've been trying to establish new business out here."
+
+He looks at his wagon and grins ruefully. "Life on the road has brought some unexpected challenges, to be sure. And I'm sure you've noticed how prickly the locals can be. But we're here to make the most of things, right?"
+[ZH] “我是个商人，老家在聚鹿帝国，不过最近一直在这儿试着拓展新业务。”
+
+他看了看自己的马车，苦笑着说。“在路上讨生活，果然还是会遇到不少意料之外的难关。还有，你应该也注意到，当地人都是些怎样的刺儿头。不过，我们既然来了，就该好好把握机会，不是吗？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>44</ID>
+      <DefaultText>[EN] He shrugs. "Dyrwood is a former Aedyre colony, so it seemed like a good place to start. And as much as I admire the Readcerans' work ethic, they've always struck me as a little... fanatical."
+[ZH] 他耸耸肩。“鹿林以前是聚鹿帝国的殖民地，所以这里似乎是个不错的起点。虽然我敬佩瑞德赛拉斯人的工作热情，但他们总给我觉得有点……狂热。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>45</ID>
+      <DefaultText>[EN] He shrugs. "Dyrwood is a former Aedyre colony, so it seemed like a good place to start. And as much as I admire the Readcerans' work ethic, they've always struck me as a little... fanatical."
+
+He clears his throat. "No offense."
+[ZH] 他耸耸肩。“鹿林以前是聚鹿帝国的殖民地，所以这里似乎是个不错的起点。虽然我敬佩瑞德赛拉斯人的工作热情，但他们总给我觉得有点……狂热。”
+
+他清了清嗓子。“无意冒犯。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>46</ID>
+      <DefaultText>[EN] "This trip could've gone better."
+[ZH] “这趟旅程本可以更好一点的。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>47</ID>
+      <DefaultText>[EN] "If we move quietly, we can sneak past."
+[ZH] “如果我们轻手轻脚，应该能悄悄溜过去。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>48</ID>
+      <DefaultText>[EN] He shakes his head and laughs when he notices you. "Brought a whole wagon full of goods to sell but not enough shirts for the road."
+
+He scratches one cheek with his knuckles. It's covered with uneven stubble, as if he hasn't quite gotten used to shaving on the road.
+[ZH] 他注意到你后，摇摇头笑了起来。“带了整整一车的货物来卖，却没有带够路上换的衣服。”
+
+他用指节挠了挠脸颊，脸上的胡茬参差不齐，看似他还没有习惯在路上刮胡子。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+  </Entries>
+</StringTableFile>

@@ -1,0 +1,1004 @@
+<?xml version="1.0" encoding="utf-8"?>
+<StringTableFile xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <Name>game\gui</Name>
+  <NextEntryID>1</NextEntryID>
+  <EntryCount>199</EntryCount>
+  <Entries>
+    <Entry>
+      <ID>1410</ID>
+      <DefaultText />
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>1411</ID>
+      <DefaultText />
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>1905</ID>
+      <DefaultText>Fishery</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>1940</ID>
+      <DefaultText>Russetwood</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>1956</ID>
+      <DefaultText>Frozen Storage Room</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>1957</ID>
+      <DefaultText>Guards' Quarters</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>1958</ID>
+      <DefaultText>War Room</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>1959</ID>
+      <DefaultText>Feasthall</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>1966</ID>
+      <DefaultText>Armory</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>1967</ID>
+      <DefaultText>Mine</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>1970</ID>
+      <DefaultText>Sleeping Quarters</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>1971</ID>
+      <DefaultText>Eating Room</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>2001</ID>
+      <DefaultText>Hall of Remembrance</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>2002</ID>
+      <DefaultText>Workshop</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>2003</ID>
+      <DefaultText>Mine Cart Tunnels</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>2004</ID>
+      <DefaultText>The Foundry</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>2005</ID>
+      <DefaultText>Great Hall</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>2006</ID>
+      <DefaultText>Battle Chamber</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>2007</ID>
+      <DefaultText>The Mines</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>2010</ID>
+      <DefaultText>Armory</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>2011</ID>
+      <DefaultText>White Forge</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>2013</ID>
+      <DefaultText>Battery Watchtower</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>2014</ID>
+      <DefaultText>The White March</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>2017</ID>
+      <DefaultText>Wolf Cave</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>2021</ID>
+      <DefaultText>Cavern</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>2022</ID>
+      <DefaultText>Durgan's Battery</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>2023</ID>
+      <DefaultText>Galvino's Cabin</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>2024</ID>
+      <DefaultText>Caravan</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>2026</ID>
+      <DefaultText>To Upper Cavern</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>2060</ID>
+      <DefaultText>Fighters</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>2061</ID>
+      <DefaultText>Rogues</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>2062</ID>
+      <DefaultText>Priests</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>2063</ID>
+      <DefaultText>Wizards</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>2064</ID>
+      <DefaultText>Barbarians</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>2065</ID>
+      <DefaultText>Rangers</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>2066</ID>
+      <DefaultText>Druids</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>2067</ID>
+      <DefaultText>Paladins</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>2068</ID>
+      <DefaultText>Monks</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>2069</ID>
+      <DefaultText>Ciphers</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>2070</ID>
+      <DefaultText>Chanters</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>2071</ID>
+      <DefaultText>Trolls</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>2072</ID>
+      <DefaultText>Ogres</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>2073</ID>
+      <DefaultText>Wolves</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>2074</ID>
+      <DefaultText>Spiders</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>2075</ID>
+      <DefaultText>Oozes</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>2079</ID>
+      <DefaultText>Swamp Lurkers</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>2080</ID>
+      <DefaultText>Eoten</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>2081</ID>
+      <DefaultText>Xaurips</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>2082</ID>
+      <DefaultText>Vithrack</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>2086</ID>
+      <DefaultText>Wurms</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>2087</ID>
+      <DefaultText>Skuldrs</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>2088</ID>
+      <DefaultText>Drakes</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>2089</ID>
+      <DefaultText>Sky Dragons</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>2090</ID>
+      <DefaultText>Adra Dragons</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>2091</ID>
+      <DefaultText>Blights</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>2094</ID>
+      <DefaultText>Shadows</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>2095</ID>
+      <DefaultText>Phantoms</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>2096</ID>
+      <DefaultText>Cean Gŵla</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>2098</ID>
+      <DefaultText>Revenants</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>2099</ID>
+      <DefaultText>Guls</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>2100</ID>
+      <DefaultText>Darguls</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>2101</ID>
+      <DefaultText>Fampyrs</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>2103</ID>
+      <DefaultText>Beetles</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>2105</ID>
+      <DefaultText>Weak Enemies</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>2106</ID>
+      <DefaultText>Heralds of Woedica</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>2107</ID>
+      <DefaultText>Priests of Woedica</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>2108</ID>
+      <DefaultText>Lagufaeth</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>2114</ID>
+      <DefaultText>The White March</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>2115</ID>
+      <DefaultText>The Steward of Caed Nua has received a letter for you.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>2123</ID>
+      <DefaultText />
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>2129</ID>
+      <DefaultText>Talkers</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>2130</ID>
+      <DefaultText>The Saint</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>2131</ID>
+      <DefaultText>Witnesses</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>2132</ID>
+      <DefaultText>Towers</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>2133</ID>
+      <DefaultText>Godhammers</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>2134</ID>
+      <DefaultText>The Dozen</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>2135</ID>
+      <DefaultText>nothing</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>2137</ID>
+      <DefaultText>the skin</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>2138</ID>
+      <DefaultText>the ear</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>2139</ID>
+      <DefaultText>the mouth</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>2140</ID>
+      <DefaultText>the eye</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>2141</ID>
+      <DefaultText>the nose</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>2142</ID>
+      <DefaultText>{0}, value {1}</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>2144</ID>
+      <DefaultText>Concelhaut's Chamber</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>2145</ID>
+      <DefaultText>Tanoss' Lab</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>2146</ID>
+      <DefaultText>Pelden's Lab</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>2155</ID>
+      <DefaultText>Uariki's Lab</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>2168</ID>
+      <DefaultText>Testing Ground</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>2169</ID>
+      <DefaultText>Galvino's Study</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>2170</ID>
+      <DefaultText>Stalwart Hot Springs</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>2172</ID>
+      <DefaultText>Cause the {1} affliction {0} times with {2}</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>2173</ID>
+      <DefaultText>Be revived during combat {0} times</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>2174</ID>
+      <DefaultText>Deal {0} {2} damage to {1} with {3}</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>2182</ID>
+      <DefaultText>Torn Pack</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>2183</ID>
+      <DefaultText>Hot Springs</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>2184</ID>
+      <DefaultText>Dwarven Ruins</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>2185</ID>
+      <DefaultText>Dwarven Watchtower</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>2186</ID>
+      <DefaultText>kith {0}</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>2189</ID>
+      <DefaultText />
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>2195</ID>
+      <DefaultText>Feasthall
+</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>2196</ID>
+      <DefaultText>Soulbound Weapon</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>2209</ID>
+      <DefaultText>Command Tent</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>2210</ID>
+      <DefaultText>Cave</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>2211</ID>
+      <DefaultText>Field Infirmary</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>2212</ID>
+      <DefaultText>Training Grounds</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>2213</ID>
+      <DefaultText>Testing Grounds</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>2214</ID>
+      <DefaultText>Laboratory</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>2215</ID>
+      <DefaultText>Workroom</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>2216</ID>
+      <DefaultText>Crägholdt</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>2220</ID>
+      <DefaultText>Longwatch Falls</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>2231</ID>
+      <DefaultText>Ladder</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>2232</ID>
+      <DefaultText />
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>2240</ID>
+      <DefaultText>Resonance</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>2265</ID>
+      <DefaultText>Cayron's Scar</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>2266</ID>
+      <DefaultText>Crystal</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>2271</ID>
+      <DefaultText>Cayron's Scar</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>2272</ID>
+      <DefaultText>White March</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>2275</ID>
+      <DefaultText>Ondrite Shrine</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>2276</ID>
+      <DefaultText>Ionni Brathr</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>2277</ID>
+      <DefaultText>Ondrite Fanatic Camp</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>2278</ID>
+      <DefaultText>Ice Floes</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>2282</ID>
+      <DefaultText>Pool</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>2292</ID>
+      <DefaultText>Stalwart Mines</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>2295</ID>
+      <DefaultText>Command Post</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>2296</ID>
+      <DefaultText>Kennels</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>2297</ID>
+      <DefaultText>Drill Yard</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>2299</ID>
+      <DefaultText>West Gate</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>2301</ID>
+      <DefaultText>Front Gate</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>2337</ID>
+      <DefaultText>Abbey of the Fallen Moon</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>2338</ID>
+      <DefaultText>Halls of Presence</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>2339</ID>
+      <DefaultText>Giant Skeleton's Hip</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>2340</ID>
+      <DefaultText>Pool of the Anointed</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>2341</ID>
+      <DefaultText>Chamber of Tears</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>2342</ID>
+      <DefaultText>The Rising Waterway</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>2343</ID>
+      <DefaultText>Halls of Silence</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>2344</ID>
+      <DefaultText>Chamber of the Fallen Moon</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>2345</ID>
+      <DefaultText>Hall of the Tidal Wave</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>2346</ID>
+      <DefaultText>The Abbot's Quarters</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>2347</ID>
+      <DefaultText>The Crested Quarters</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>2348</ID>
+      <DefaultText>The Crested Hall</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>2349</ID>
+      <DefaultText>The Library</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>2350</ID>
+      <DefaultText>The Vault of Forgotten Thoughts</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>2351</ID>
+      <DefaultText>The Veil of Tears</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>2352</ID>
+      <DefaultText>The Reliquary</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>2353</ID>
+      <DefaultText>Giant Skeleton's Ribcage</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>2354</ID>
+      <DefaultText>Giant Skeleton's Hand</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>2355</ID>
+      <DefaultText>Giant Skeleton's Leg</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>2356</ID>
+      <DefaultText>The Passages of Ondra</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>2357</ID>
+      <DefaultText>Whitestone Hollow</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>2358</ID>
+      <DefaultText>Sinking Ruin</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>2359</ID>
+      <DefaultText>Ancient Tower</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>2360</ID>
+      <DefaultText>Cultist Settlement</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>2363</ID>
+      <DefaultText>Ionni Brathr Fragment</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>2364</ID>
+      <DefaultText>Ionni Brathr Fragment</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>2365</ID>
+      <DefaultText>Frozen Eyeless</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>2374</ID>
+      <DefaultText>Foreman's Quarters</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>2375</ID>
+      <DefaultText>Sulfur Mines</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>2376</ID>
+      <DefaultText>Sameth's Body</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>2377</ID>
+      <DefaultText>Mining Shaft</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>2378</ID>
+      <DefaultText>Cave In</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>2379</ID>
+      <DefaultText>Whitestone Lake</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>2380</ID>
+      <DefaultText>Haddi's House</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>2381</ID>
+      <DefaultText>Scorched Barn</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>2382</ID>
+      <DefaultText>Avalanche Site</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>2383</ID>
+      <DefaultText>Isolated Pedestal</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>2384</ID>
+      <DefaultText>Cave</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>2385</ID>
+      <DefaultText>Looter Camp</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>2387</ID>
+      <DefaultText>Pile of Logs</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>2390</ID>
+      <DefaultText>Ionni Brathr Rubble</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>2393</ID>
+      <DefaultText>Clearing</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>2394</ID>
+      <DefaultText>Vithrack Common House</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>2395</ID>
+      <DefaultText>Brute Quarters</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>2396</ID>
+      <DefaultText>Vithrack Nests</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>2397</ID>
+      <DefaultText>Strange Mushrooms</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>2398</ID>
+      <DefaultText>Holding Chambers</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>2408</ID>
+      <DefaultText>Dwarven Archive</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>2409</ID>
+      <DefaultText>Roundshot Smithery</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>2410</ID>
+      <DefaultText>Artillery Lift</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>2411</ID>
+      <DefaultText>Patination Chamber</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>2412</ID>
+      <DefaultText>Potionmaster's Quarters</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>2413</ID>
+      <DefaultText>Maintenance Room</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>2414</ID>
+      <DefaultText>Iron Flail Fort</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>2421</ID>
+      <DefaultText>Raw</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>2422</ID>
+      <DefaultText>The White March: Part 2</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>2424</ID>
+      <DefaultText>Top of the Abbey</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>2425</ID>
+      <DefaultText>Ramparts of the Abbey</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>2426</ID>
+      <DefaultText />
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>2431</ID>
+      <DefaultText>Cliffs of the Abbey</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>2438</ID>
+      <DefaultText>You have installed Pillars of Eternity: The White March Part 2. It will be accessible to you once you have completed the main story of Part 1.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>2439</ID>
+      <DefaultText>You have completed Pillars of Eternity: The White March Part 1. To begin the next chapter of the story, rest in any location outside of the White March.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>2440</ID>
+      <DefaultText>Path North</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>2441</ID>
+      <DefaultText>Common Room</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>2442</ID>
+      <DefaultText>Stairs to Battery's Parapet</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>2445</ID>
+      <DefaultText>Ritual Circle</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>2446</ID>
+      <DefaultText>You may call upon the aid of crag ogres by using Beregan's Battle Horn in Cayron's Scar.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>2447</ID>
+      <DefaultText>You may call upon the cannons of Durgan's Battery by using the Heavy Cannon Blast ability in Cayron's Scar.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>2448</ID>
+      <DefaultText>You can call for the Readcerans' aid by using the Burning Pitch Trebuchet ability in Cayron's Scar.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>2449</ID>
+      <DefaultText>To West Tower</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>2450</ID>
+      <DefaultText>Engraved Boiler</DefaultText>
+      <FemaleText />
+    </Entry>
+  </Entries>
+</StringTableFile>

@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="utf-8"?>
+<StringTableFile xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <Name>quests\15_yenwood\15_qst_yenwood_1</Name>
+  <EntryCount>9</EntryCount>
+  <Entries>
+    <Entry>
+      <ID>0</ID>
+      <DefaultText>[EN] A Call to Court
+[ZH] 法庭的传唤</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>1</ID>
+      <DefaultText>[EN] Speak to the messenger in your Great Hall at Caed Nua.
+[ZH] 在努亚堡的主厅和信使谈话。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>2</ID>
+      <DefaultText>[EN] Travel to the ducal palace in the First Fires district of Defiance Bay.
+[ZH] 前往反抗湾火源区的公爵宫。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>3</ID>
+      <DefaultText>[EN] Speak with Chancellor Warrin at the hall of records inside the palace.
+[ZH] 和公爵宫的档案大厅里的瓦宁大臣谈话。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>10000</ID>
+      <DefaultText>[EN] A messenger from the ducal palace in Defiance Bay has arrived at Caed Nua.
+[ZH] 一位来自反抗湾公爵宫的信使抵达了努亚堡。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>10001</ID>
+      <DefaultText>[EN] A messenger from the ducal palace is waiting for you in your Great Hall at Caed Nua.
+[ZH] 一位来自公爵宫的信使在努亚堡的主厅等你。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>10002</ID>
+      <DefaultText>[EN] My ownership of Caed Nua is in doubt. I must meet with Chancellor Warrin at the ducal palace in First Fires to discuss the matter.
+[ZH] 我对努亚堡的所有权受到质疑。我必须前往火源区的公爵宫，与瓦宁大臣会面，商讨此事。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>10003</ID>
+      <DefaultText>[EN] Chancellor Warrin is awaiting me at the hall of records inside the ducal palace.
+[ZH] 瓦宁大臣正在公爵宫的档案大厅等候我。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>30000</ID>
+      <DefaultText>[EN] Lord Gathbin rejected the Erl of Yenwood's decree, and Caed Nua remains in my possession. Something tells me that Lord Gathbin isn't done with me yet - I should remain on my guard.
+[ZH] 加斯宾大人拒绝了望林郡伯爵的法令，努亚堡仍然归我所有。我隐隐觉得，加斯宾大人不会就此罢休——我必须保持警惕。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+  </Entries>
+</StringTableFile>

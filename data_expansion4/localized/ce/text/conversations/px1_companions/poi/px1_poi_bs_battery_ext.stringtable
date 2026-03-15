@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="utf-8"?>
+<StringTableFile xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <Name>conversations\px1_companions\poi\px1_poi_bs_battery_ext</Name>
+  <EntryCount>8</EntryCount>
+  <Entries>
+    <Entry>
+      <ID>1</ID>
+      <DefaultText>[EN] Random Node 1
+[ZH] </DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>2</ID>
+      <DefaultText>[EN] "Should we knock?"
+[ZH] ​“我们敲门？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>3</ID>
+      <DefaultText>[EN] "Folk 'round here say the Battery's swallowed more adventurers than the ogres. Thought you'd wanna know."
+[ZH] ​“住在周围的乡民说要塞葬送的冒险者比巨魔吃掉的还多。你也许会想知道这事。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>4</ID>
+      <DefaultText>[EN] "I feel the stirring of souls... the heat of their anger. We're not safe here."
+[ZH] ​“我感觉到灵魂的扰动……他们火热的愤怒。这里不安全。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>5</ID>
+      <DefaultText>[EN] "It definitely looks deserted."
+[ZH] ​“这确实看起来是被遗弃了。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>6</ID>
+      <DefaultText>[EN] "Maybe they had one really tall dwarf who needed a door this big."
+[ZH] ​“也许他们有个很高的矮人需要这么大的门。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>7</ID>
+      <DefaultText>[EN] "The dwarves sealed the door never to emerge again. If there are answers, they lie within."
+[ZH] ​“矮人封印了门，让其永远不再显现。如果哪里有答案的话，肯定就在这里面。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>8</ID>
+      <DefaultText>[EN] "The lesser the man, the greater the things he builds to compensate for it."
+[ZH] ​“人越小，他作为补偿造出来的东西就越巨大。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+  </Entries>
+</StringTableFile>

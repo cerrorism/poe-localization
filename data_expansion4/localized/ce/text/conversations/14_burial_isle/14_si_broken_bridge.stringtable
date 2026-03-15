@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<StringTableFile xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <Name>conversations\14_burial_isle\14_si_broken_bridge</Name>
+  <EntryCount>5</EntryCount>
+  <Entries>
+    <Entry>
+      <ID>1</ID>
+      <DefaultText>[EN] The edge of the bridge is dark against the glowing city below. A draft rises from the depths, cool against your skin.
+[ZH] ​桥梁的边缘与下方发光的城市对比，显得更加黑暗。一股气流从深处升起，使你肌肤发凉。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>2</ID>
+      <DefaultText>[EN] [Jump to the other side.]
+[ZH] ​[跳到另一边]</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>3</ID>
+      <DefaultText>[EN] [Leave.]
+[ZH] ​[离开]</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>4</ID>
+      <DefaultText>[EN] You hurl yourself over the gap, landing safely on the other side.
+[ZH] ​你跳过缺口，安全地在另一头着陆。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>5</ID>
+      <DefaultText>[EN] [SkillCheck 0] misjudges the distance and falls short. [SkillCheck 0] manages to grab the jutting lip of the bridge, legs dangling over empty space. With a painful gasp, [SkillCheck 0] climbs to safety.
+[ZH] ​[SkillCheck 0]误算距离，在近处掉下。[SkillCheck 0]设法抓住了桥梁凸出的边缘，双腿悬荡在空中。一段痛苦的挣扎后，[SkillCheck 0]爬到了安全处。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+  </Entries>
+</StringTableFile>

@@ -1,0 +1,108 @@
+<?xml version="1.0" encoding="utf-8"?>
+<StringTableFile xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <Name>game\backstory</Name>
+  <NextEntryID>1</NextEntryID>
+  <EntryCount>20</EntryCount>
+  <Entries>
+    <Entry>
+      <ID>406</ID>
+      <DefaultText>You reached Stalwart only to find it under attack and half-destroyed by a mob of ogres. You helped the townsfolk defeat them, but the damage was already severe.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>407</ID>
+      <DefaultText>Renengild, the mayor of Stalwart, told you about Durgan's Battery, an ancient dwarven fortress, and the town's attempts to reach a powerful forge within it.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>416</ID>
+      <DefaultText>While in Stalwart, you met Zahua, a monk from Ixamitl, and invited him to travel with you.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>420</ID>
+      <DefaultText>At the bottom of Durgan's Battery, you found the White Forge, which the Pargrunen dwarves used to bind themselves into the fortress.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>421</ID>
+      <DefaultText>After speaking with the Battery's komendants, you released the souls of the dwarves back to the Wheel, where they can rejoin the cycle of life and death.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>422</ID>
+      <DefaultText>After speaking with the Battery's komendants, you bound the souls of the dwarves to the White Forge so that their connection to it shall forever strengthen its yield.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>427</ID>
+      <DefaultText>After your adventures at Durgan's Battery, you dreamed of an army that descended from the mountains and hunted you to your keep. You realized that something in the White March would destroy you if left unchecked.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>428</ID>
+      <DefaultText>You learned of the Iron Flail, an armed band from Readceras that had built a fort near Durgan's Battery in hopes of seizing the White Forge.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>429</ID>
+      <DefaultText>At the Iron Flail's fort, you encountered a mysterious Ondrite. She killed herself before you could speak with her, but in her departing soul, you saw the Abbey of the Fallen Moon, the key to stopping the army of Eyeless.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>430</ID>
+      <DefaultText>You reached the Abbey of the Fallen Moon and discovered Abydon's ancient corpse. You learned that he had sacrificed himself to save Eora's civilizations from a fragment of the moon, which Ondra had pulled from the sky.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>431</ID>
+      <DefaultText>You reforged Abydon's Hammer with a fragment that you'd found among his remains. Thus armed, you were ready to face the Eyeless.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>432</ID>
+      <DefaultText>You tracked the Eyeless to a hollow piece of the moon buried at Cayron's Scar. You destroyed this fragment with the Eyeless inside, ending their threat once and for all.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>433</ID>
+      <DefaultText>In the essence of the Eyeless, you recognized pieces of Abydon, their original creator. You restored this essence to Abydon, giving him the memory of his death and his former purpose of preservation.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>434</ID>
+      <DefaultText>In the essence of the Eyeless, you recognized pieces of Abydon, their original creator. You restored this essence to Abydon, giving him the memory of his death but tempering his former purpose of preservation.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>435</ID>
+      <DefaultText>In the essence of the Eyeless, you recognized pieces of Abydon, their original creator. You dispersed this essence so that Abydon would not remember his death or his former purpose of preservation.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>436</ID>
+      <DefaultText>In Stalwart, you met Maneha, an Ondrite Giftbearer. She explained that she was searching for the Abbey of the Fallen Moon, where she was bound to deposit tokens of the faithful.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>437</ID>
+      <DefaultText>You learned that Maneha carried a terrible burden - a memory of her crimes in a past life. She confided that this was what she truly intended to leave behind at the abbey.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>438</ID>
+      <DefaultText>With your help, Maneha found the Salt Well at the Abbey of the Fallen Moon. There, she surrendered her painful memory to Ondra. She emerged with no recollection of the events that had haunted her.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>439</ID>
+      <DefaultText>With your help, Maneha found the Salt Well at the Abbey of the Fallen Moon. Yet you convinced her to hold onto this memory and live with her past.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>440</ID>
+      <DefaultText>Maneha died during your adventures together.</DefaultText>
+      <FemaleText />
+    </Entry>
+  </Entries>
+</StringTableFile>

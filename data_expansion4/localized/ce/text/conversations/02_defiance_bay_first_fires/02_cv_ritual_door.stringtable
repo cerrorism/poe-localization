@@ -1,0 +1,98 @@
+<?xml version="1.0" encoding="utf-8"?>
+<StringTableFile xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <Name>conversations\02_defiance_bay_first_fires\02_cv_ritual_door</Name>
+  <EntryCount>13</EntryCount>
+  <Entries>
+    <Entry>
+      <ID>1</ID>
+      <DefaultText>[EN] You hear murmurs and chants on the other side of the door. A ritual of some sort is already underway. 
+[ZH] ​你听到了门另一侧的细语。正在举行某种仪式。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>2</ID>
+      <DefaultText>[EN] [Don the hood and mask.]
+[ZH] ​[穿戴上兜帽和面具]</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>3</ID>
+      <DefaultText>[EN] [Beckon your party to follow you into the chamber.]
+[ZH] ​[示意队伍跟随你前往房间]</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>4</ID>
+      <DefaultText>[EN] [Continue into the chamber alone.]
+[ZH] ​[独自一人前往房间]</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>5</ID>
+      <DefaultText>[EN] [Retreat from the door.]
+[ZH] ​[撤离大门]</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>6</ID>
+      <DefaultText>[EN] You remove the hood and mask and turn back to the hall.
+[ZH] ​你脱下兜帽和面具，返回大厅。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>7</ID>
+      <DefaultText>[EN] You turn back to the hall.
+[ZH] ​你返回大厅。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>8</ID>
+      <DefaultText>[EN] You slip the hood and mask over your head. You can smell the fabric starting to burn, but you pat the material atop your head and manage to keep the flames at bay.
+[ZH] ​你套上兜帽和面具。你可以闻到织物开始灼烧的气味。你拍打着头上的材料，才没着火。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>9</ID>
+      <DefaultText>[EN] You pull the hood and mask over your head. They're uncomfortable, but they seem to hide your face.
+[ZH] ​你套上兜帽和面具。它们很不舒适，但能遮住你的脸。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>10</ID>
+      <DefaultText>[EN] You open the door and stride into the chamber, motioning for the rest of your party to accompany you.
+[ZH] ​你打开门，进入房间，示意你的队伍其他成员一并陪同。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>11</ID>
+      <DefaultText>[EN] You open the door and stride into the chamber.
+[ZH] ​你打开门，进入房间。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>12</ID>
+      <DefaultText>[EN] You pull the hood and mask over your head. They fit, but just barely.
+[ZH] ​你套上兜帽和面具。它们勉强合身。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>13</ID>
+      <DefaultText>[EN] You hear murmurs and chants on the other side of the door. A ritual of some sort is already underway. However, your only means of disguise is presently in use.
+[ZH] ​你听到了门另一侧的细语。正在举行某种仪式。但是，当下你唯一的伪装手段正被人使用着。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+  </Entries>
+</StringTableFile>

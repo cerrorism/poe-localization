@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<StringTableFile xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <Name>conversations\prototype_2\p2_cv_villager_inn_male_02</Name>
+  <EntryCount>4</EntryCount>
+  <Entries>
+    <Entry>
+      <ID>1</ID>
+      <DefaultText>[EN] "Keep yourself fed and happy. Never know when the good times will end."
+[ZH] ​“你该让自己保持吃饱快活的状态。永远不知道啥时候好日子就到头了。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>2</ID>
+      <DefaultText>[EN] "Danger ahead I tell you. If it's not the Glanfathans, it'll be some plague or a monster - or my wife, same thing."
+[ZH] ​“前方有危险。如果不是格兰芬瑟人，你将面临某种瘟疫或怪物——或我妻子，一回事。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>3</ID>
+      <DefaultText>[EN] The villager pays no heed to the conversations in the room and stares at his drink.
+[ZH] ​村民完全不搭理屋子里的对话，盯着自己的酒。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>7</ID>
+      <DefaultText>[EN] "You talk to that man over by the bar yet? He's been barking about his daughter all day."
+[ZH] ​“你找酒吧旁那家伙聊过了吗？他整天为他的女儿而乱囔囔。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+  </Entries>
+</StringTableFile>

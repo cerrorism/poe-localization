@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<StringTableFile xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <Name>conversations\06_stronghold\06_bs_supplicant</Name>
+  <EntryCount>4</EntryCount>
+  <Entries>
+    <Entry>
+      <ID>1</ID>
+      <DefaultText>[EN] "My lord, I have an important matter which requires your attention..." 
+[ZH] ​“大人，有件重要的事您得留意一下……”</DefaultText>
+      <FemaleText>[EN] "My lady, I have an important matter which requires your attention..." 
+[ZH] “大人，有件重要的事您得留意一下……”</FemaleText>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>2</ID>
+      <DefaultText>[EN] "I trust progress has been made, my lord?" 
+[ZH] ​“我相信已经有所进展了，大人？”</DefaultText>
+      <FemaleText>[EN] "I trust progress has been made, my lady?" 
+[ZH] “我相信已经有所进展了，女士？”</FemaleText>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>3</ID>
+      <DefaultText>[EN] "I do not mean to pressure you, my lord, but... time is of the essence." 
+[ZH] ​“我不是想给您压力，大人，但……时间不多了。”</DefaultText>
+      <FemaleText>[EN] "I do not mean to pressure you, my lady, but... time is of the essence." 
+[ZH] “我不是想给您压力，大人，但……时间不多了。”</FemaleText>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>4</ID>
+      <DefaultText>[EN] "Greetings, my lord. Is there any news as to the matter we discussed?" 
+[ZH] ​“您好，大人。我们之前讨论的事有什么进展吗？”</DefaultText>
+      <FemaleText>[EN] "Greetings, my lady. Is there any news as to the matter we discussed?" 
+[ZH] “您好，大人。我们之前讨论的事有什么进展吗？”</FemaleText>
+      <GenderNeutralText/>
+    </Entry>
+  </Entries>
+</StringTableFile>

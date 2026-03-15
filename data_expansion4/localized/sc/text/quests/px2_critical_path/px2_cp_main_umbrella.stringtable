@@ -1,0 +1,144 @@
+<?xml version="1.0" encoding="utf-8"?>
+<StringTableFile xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+	<Name>quests\px2_critical_path\px2_cp_main_umbrella</Name>
+	<NextEntryID>1</NextEntryID>
+	<EntryCount>24</EntryCount>
+	<Entries>
+		<Entry>
+			<ID>0</ID>
+			<DefaultText>被遗忘的军队</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>1</ID>
+			<DefaultText>寻求有关在坚忍村军队的消息。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>2</ID>
+			<DefaultText>调查城堡。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>3</ID>
+			<DefaultText>查明如何叫停那支军队。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>4</ID>
+			<DefaultText>重造亚拜登之锤。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>5</ID>
+			<DefaultText>到达星痕谷。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>6</ID>
+			<DefaultText>消灭无眼使徒。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>7</ID>
+			<DefaultText>在白际山边界外休息。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>10000</ID>
+			<DefaultText>多亏了你在白际山做出的努力，白铸炉已经被恢复了。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>10001</ID>
+			<DefaultText>在我的梦中，那支军队来自白际山，靠近坚忍村。也许当地居民会了解一些情况。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>10002</ID>
+			<DefaultText>在坚忍村的东边，有一座城寨被建造了起来。那也许就是我在寻找的军队。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>10003</ID>
+			<DefaultText>坚忍村的代表之一是昂德拉的狂热崇拜者。在她提供答案之前，她就自杀了。
+
+我从她的灵魂中了解到，她来自于“陨月修道院”，而那里的院长知道这支军队，并且能够从他叫做“圣物区”的地方叫停军队。
+
+如果我能进入这个房间，我也许可以在一场入侵开始之前就阻止它。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>10004</ID>
+			<DefaultText>我与昂德拉交流了一番，她告诉我无眼使徒不会罢休，除非拥有对白铸炉这一特定知识的每个人都死掉。而那包括很多很多人，也包括我。
+
+她相信，如果我能重新锻造出他们的创造者亚拜登的锤子，那么应该就可以使用它来消灭它们。
+
+白铸炉能够让我把原版的碎片重塑成它的一个相似品。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>10005</ID>
+			<DefaultText>昂德拉透露说，无眼使徒在不活跃时会保持隐蔽，而聚集在一个被叫做“星痕谷”的地方。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>10006</ID>
+			<DefaultText>我已经找到了无眼使徒聚集的地方。我必须在它们全力追杀我之前，找到办法消灭他们。
+
+昂德拉向我保证说，当时机成熟，她会告诉我，我必须要做什么。她说我必须前往它们的要塞的中心，以执行她的计划。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>10007</ID>
+			<DefaultText>我需要离开白际山并休息休息。用不了多久，坚忍村应该会开始恢复。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>20000</ID>
+			<DefaultText>瑞德赛拉斯人建造这营寨，意图占据锻钢要塞。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>20001</ID>
+			<DefaultText>坚忍村人从他们的居民中选出了一队代表，试图与瑞德赛拉斯人进行谈判，但是代表们再也没有返回。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>20002</ID>
+			<DefaultText>院长还提到了某个叫“潮引使”的人会来接替他。在潜入这个地方时，这个消息也许会发挥作用。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>20003</ID>
+			<DefaultText>昂德拉出现了并告知我，我可以使用亚拜登之锤，敲击在无眼使徒休眠的洞穴中央的水晶。
+
+她相信无眼使徒会被它们主人锤子的声音吸引，并击打相同的那个点，直到整个洞穴倒塌。它们将会被压死。
+
+然而，这也意味着，使用锤子的人可能要跟它们分享相同的命运。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>30000</ID>
+			<DefaultText>我逃出了无眼使徒的洞穴，而随着它们死亡，它们的灵魂离开了它们的身体。我成功地与它们进行了对话。它们都是亚拜登本人灵魂的碎片。我决定驱散这些灵魂，这样它们将永远无法到达他们的主人，而他将继续对他的过去以及他之前作为保存之神的角色一无所知。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>30001</ID>
+			<DefaultText>我逃出了无眼使徒的洞穴，而随着它们死亡，它们的灵魂离开了它们的身体。我成功地与它们进行了对话。它们都是亚拜登本人灵魂的碎片。我决定允许它们回到它们主人体内，这样他也许能想起他曾是保存之神的过去。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>30002</ID>
+			<DefaultText>我逃出了无眼使徒的洞穴，而随着它们死亡，它们的灵魂离开了它们的身体。我成功地与它们进行了对话。它们都是亚拜登本人灵魂的碎片。我们达成一致，如果我允许它们回归到它们的主人体内，而他可以再次成为保存之神，那么他必须在将来根据具体情况适当地收敛自己的行为，而允许一些东西消逝掉。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>40001</ID>
+			<DefaultText>我梦到一支军队漫过白际山并来摧毁我。无论我逃到哪儿，它都能找到我，并让我的堡垒变成废墟。那感觉不仅仅像是一场梦而已。
+
+我必须发现这支军队的真实身份，并在一切太迟之前，看看能够做什么以阻止它。</DefaultText>
+			<FemaleText/>
+		</Entry>
+	</Entries>
+</StringTableFile>

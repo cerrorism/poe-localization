@@ -1,0 +1,123 @@
+<?xml version="1.0" encoding="utf-8"?>
+<StringTableFile xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <Name>quests\12_twin_elms_oldsong\12_qst_the_streamstilled</Name>
+  <EntryCount>16</EntryCount>
+  <Entries>
+    <Entry>
+      <ID>0</ID>
+      <DefaultText>[EN] Into the White Void
+[ZH] 进入白茫虚空</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>1</ID>
+      <DefaultText>[EN] Find Noonfrost in Twin Elms.
+[ZH] 在双榆城找到午霜。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>2</ID>
+      <DefaultText>[EN] Locate the Frost-Hewn Breach in Noonfrost.
+[ZH] 在午霜中找到霜削裂隙。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>3</ID>
+      <DefaultText>[EN] Seal the Frost-Hewn Breach.
+[ZH] 封印霜削裂隙。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>4</ID>
+      <DefaultText>[EN] Return to Teir Evron in Elms' Reach.
+[ZH] 返回榆林地内的泰尔埃弗隆。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>5</ID>
+      <DefaultText>[EN] Return to Teir Evron in Elms' Reach.
+[ZH] 返回榆林地内的泰尔埃弗隆。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>10000</ID>
+      <DefaultText>[EN] Rymrgand showed me a vision of a gate - the Frost-Hewn Breach - and the pale elves trying to open it. In the vision, the elves crumbled into snow, and I sealed the gate with an ice crystal that I still had when the waking dream ended.
+[ZH] 睿姆冈向我展示了一道门——霜削裂隙——的幻景，而苍精灵正在试图打开它。在幻景中，精灵们碎成了雪，然后我用一块水晶将发送门封了起来，而当我醒来的时候依然拿着那水晶。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>10001</ID>
+      <DefaultText>[EN] The Frost-Hewn Breach appeared to be part of a temple called Noonfrost. If I can find Rymrgand's place of worship in Twin Elms, I may also find the meaning behind the vision.
+
+The locals must know something about this place.
+[ZH] 霜削裂隙似乎是午霜神殿的一部分。如果我能在双榆城找到崇拜睿姆冈的地方，我就可能发掘出幻景背后的含义。
+
+当地人一定知道关于这个地方的事情。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>10002</ID>
+      <DefaultText>[EN] I've found Noonfrost, Rymrgand's temple in Oldsong. The Frost-Hewn Breach must be here. When I find it, I can use the shard from the vision to close it according to Rymrgand's wishes.
+[ZH] 我发现了午霜，遗颂区中的睿姆冈神殿。霜削裂隙一定就在这儿。当我找到它时，根据睿姆冈的愿望，我可以使用来自幻景的碎片关闭它。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>10003</ID>
+      <DefaultText>[EN] Finally, I've found the Frost-Hewn Breach. Placing the shard in the frozen doorway will close it.
+[ZH] 我终于找到了霜削裂隙。把碎片放置在这个冰封的门庭，就会关闭它。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>10004</ID>
+      <DefaultText>[EN] I've completed the task Rymrgand gave me. Now, I can return to Teir Evron to ask for his blessing.
+[ZH] 我已经完成了睿姆冈给我的任务。现在，我可以回到泰尔埃弗隆，请求他的祝福。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>10005</ID>
+      <DefaultText>[EN] I gave Glasvahl the shard, which allowed him to pass into the White Void. With the shard gone and the Frost-Hewn Breach still open, there's nowhere to go but back to Rymrgand.
+[ZH] 我把碎片给了格拉斯法尔，使他能够进入白茫虚空。失去了碎片而霜削裂隙仍处于打开状态，我现在除了回到睿姆冈之外也没有什么可做了。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>20000</ID>
+      <DefaultText>[EN] Noonfrost lies in Oldsong. Apparently, it's frozen the lake there.
+[ZH] 午霜位于遗颂区。看起来，它冻结了那里的湖。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>30000</ID>
+      <DefaultText>[EN] I closed the Frost-Hewn Breach in Noonfrost and prevented Glasvahl and his clan from passing through it. Rymrgand, Ondra, and Skaen were pleased and have promised to help me descend the pit to Sun in Shadow.
+[ZH] 我关上了午霜的霜削裂隙以防格拉斯法尔和他的族群通过它。睿姆冈、昂德拉和司坎感到高兴，于是答应帮助我进入影中阳。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>30001</ID>
+      <DefaultText>[EN] I allowed Glasvahl and his clan to pass through the Frost-Hewn Breach, and I convinced Rymrgand that this also honors him. Rymrgand, Ondra, and Skaen vowed to help me descend the pit to Sun in Shadow.
+[ZH] 我允许了格拉斯法尔和他的族群通过霜削裂隙，并且说服了睿姆冈，让他相信这会给他荣耀。睿姆冈、昂德拉和司坎承诺会帮助我进入影中阳。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>30003</ID>
+      <DefaultText>[EN] I allowed Glasvahl and his clan to pass through the Frost-Hewn Breach. Rymrgand was displeased and has refused to aid me - I'll have to seek the help of another god.
+[ZH] 格拉斯法尔和他的族群通过了霜削裂隙。睿姆冈感到不悦并拒绝帮助我——我不得不寻求另一个神的帮助。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+  </Entries>
+</StringTableFile>

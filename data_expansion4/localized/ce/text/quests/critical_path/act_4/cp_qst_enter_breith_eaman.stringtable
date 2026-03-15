@@ -1,0 +1,99 @@
+<?xml version="1.0" encoding="utf-8"?>
+<StringTableFile xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <Name>quests\critical_path\act_4\cp_qst_enter_breith_eaman</Name>
+  <EntryCount>12</EntryCount>
+  <Entries>
+    <Entry>
+      <ID>0</ID>
+      <DefaultText>[EN] Court of the Penitents
+[ZH] 忏悔之庭</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>1</ID>
+      <DefaultText>[EN] Travel to the Burial Isle.
+[ZH] 到葬仪岛。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>2</ID>
+      <DefaultText>[EN] Find the Court of the Penitents.
+[ZH] 找到忏悔之庭。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>3</ID>
+      <DefaultText>[EN] Leap into the pit.
+[ZH] 到深坑里去。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>10000</ID>
+      <DefaultText>[EN] The Delemgan Sisters of Twin Elms know that Thaos has escaped into a subterranean path to an Engwithan location called Sun in Shadow, blocking access behind him. 
+
+The sisters revealed to me another way to reach him - perhaps even overtake him. The Burial Isle offers a path through the ruins of an ancient Engwithan prison, Breith Eaman. The route is perilous, but it may be the fastest way to Sun in Shadow, as it involves a long fall straight down.
+
+My hallucinated memories are becoming more frequent now, barely distinguishable from the waking world. I am running out of time. I need to know what Thaos remembers about the past that we share, so that whatever it is that plagues my soul can be put to rest.
+[ZH] 双榆城的树妖姐妹告诉我，撒奥斯逃进了通往叫作影中阳的英格维仙地点的一条地下道路，并阻断了他身后的入口。
+
+那对姐妹告诉了我另一条可以找到他的路——或许甚至会追上他。葬仪岛有一条穿过英格维仙古老监狱的路，布雷斯·伊曼。那条路很危险，但或许是去影中阳最快的路，因为有个深坑可以直接跳下去。
+
+我的幻觉记忆正变得越来越频繁，几乎混淆了真实世界。我没有时间了。我需要知道撒奥斯所记得的那些我们以前分享的往事，那样的话，无论是什么在污染我的灵魂，都可以让它平息。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>10001</ID>
+      <DefaultText>[EN] I've learned from Sîdha and Rîhenwn that the way into Sun in Shadow lies in the Burial Isle district. There is an ancient court there that can lead me to Thaos.
+[ZH] 我听玺撒和瑞茵说，那条通往影中阳的路，位于葬仪岛城区。那里有一个古老的法庭可以让我找到撒奥斯。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>10002</ID>
+      <DefaultText>[EN] I've reached the shores of the Burial Isle. Somewhere in the island, the Court of the Penitents offers a way into Breith Eaman, and to Sun in Shadow.
+[ZH] 我到达了葬仪岛的岸边。在岛的某处的忏悔之庭里，有一条路通往布雷斯·伊曼以及影中阳。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>10003</ID>
+      <DefaultText>[EN] At the center of the Court of the Penitents is a pit so deep that the bottom cannot be seen, nor does it make a noise when pebbles are knocked into it. The fall would surely kill anyone who jumped.
+[ZH] 在忏悔之庭的中心有一个大坑，深不见底，往里面扔一个石子也不会听到声响。任何人跳下去都必死无疑。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>20000</ID>
+      <DefaultText>[EN] Dorvhal, guard and bargeman of Oldsong, has told you that the Burial Isle is unlike any other district of Twin Elms. The island is a burial ground for the anamfaths of the Six Tribes, and a dangerous place.
+[ZH] 多瓦尔是遗颂区的守卫和船手。他告诉我葬仪岛不像双榆城的其它任何地方。这个小岛是六大部落的安纳法沙的埋葬地，也是个危险的地方。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>20003</ID>
+      <DefaultText>[EN] I have found a shortcut to the Court that appears to save me a dangerous journey.
+[ZH] 我找到了一条去法庭的近路，似乎可以让我避开危险的旅途。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>20004</ID>
+      <DefaultText>[EN] It would likely take some form of divine intervention to be able to safely reach the bottom of this pit.
+[ZH] 我需要利用某处形式的神之干预，来得以安全地到达这个深坑的底部。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>30000</ID>
+      <DefaultText>[EN] I've survived the fall to the bottom of the pit of the Court of the Penitents.
+[ZH] 我下落到了忏悔之庭的深坑底部并活了下来。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+  </Entries>
+</StringTableFile>

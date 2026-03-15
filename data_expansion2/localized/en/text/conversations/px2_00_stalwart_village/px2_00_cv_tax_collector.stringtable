@@ -1,0 +1,439 @@
+<?xml version="1.0" encoding="utf-8"?>
+<StringTableFile xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <Name>conversations\px2_00_stalwart_village\px2_00_cv_tax_collector</Name>
+  <NextEntryID>1</NextEntryID>
+  <EntryCount>85</EntryCount>
+  <Entries>
+    <Entry>
+      <ID>1</ID>
+      <DefaultText>"Ugh. I thought I ordered ale. She might have brought me the dishwater by accident." She sighs. "Or maybe on purpose. You can never tell."</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>2</ID>
+      <DefaultText>"Please, sit." She looks around the tavern. "I could use the company."</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>3</ID>
+      <DefaultText>"Farewell."</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>4</ID>
+      <DefaultText>"It's impressive how quickly Stalwart reopened the mine and got it operational." She looks around approvingly.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>5</ID>
+      <DefaultText>"Gods, it's freezing out here. Let's get this over with quickly. I'd go inside the fishery, but that smell - ugh."</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>6</ID>
+      <DefaultText>"That was a close one." Nesta quivers with exhaustion. "I'm usually much more adept at avoiding brigand ambushes."</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>7</ID>
+      <DefaultText>"So this is the fabled White Forge. Very impressive. I know several smiths in Crucible Keep who would dearly love to be standing where I am right now."</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>8</ID>
+      <DefaultText>"Tarfos sent me. I'm here to negotiate the trade treaty on Stalwart's behalf."</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>22</ID>
+      <DefaultText>"My first stop is Stalwart's fishery - my clients are concerned it's a liability to Stalwart's prosperity. I'll meet you outside its front door."</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>24</ID>
+      <DefaultText>"I'm also regretting having the fish stew at the inn. One of the fishermen said they found a body in one of the barrels once."</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>25</ID>
+      <DefaultText>"According to the town's records, the fishery doesn't export much these days. Why do they keep it open? It's an unnecessary drain on resources better spent on the White Forge and the mines.
+
+"Closing down the fishery could help convince the investors that Stalwart is serious about maintaining its prosperity."</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>30</ID>
+      <DefaultText>Remain silent.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>32</ID>
+      <DefaultText>"I'm leaving that decision up to you."</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>33</ID>
+      <DefaultText>"Very well. The fishery will be shut down before any trade agreement will be signed."</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>34</ID>
+      <DefaultText>"I'll be heading over to the Stalwart Mines next. My clients are concerned about the security and safety of the mines. Meet me there when you're ready."</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>35</ID>
+      <DefaultText>"Help!"</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>36</ID>
+      <DefaultText>"I was told that the souls of the Pargrunen were bound to the Forge. There's no precedent for such a thing, but I'm guessing that the value of the Forge was boosted by at least fifty percent."</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>37</ID>
+      <DefaultText>"I was told you bound the souls of the Pargrunen to the cannons at the top of the Battery. It's wise to want to defend this place, I suppose."</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>38</ID>
+      <DefaultText>"How long were the souls of those Pargrunen bound here, anyway? Centuries? Releasing them back to the Wheel was probably for the best."</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>39</ID>
+      <DefaultText>"All that's left to do is write up a draft of the trade agreement with the terms and conditions we've agreed upon and present a copy to Tarfos. It'll still be a few months before the final agreement can be signed, but we've made great progress here."
+
+She bows. "I appreciate the escort, [Player Name]. Farewell!"</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>40</ID>
+      <DefaultText>"I'll see you at the White Forge, then."</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>41</ID>
+      <DefaultText>"There's one more stop I must make - the White Forge. I'd like to assess the skills of the smiths assigned to the Forge. See you there."</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>42</ID>
+      <DefaultText>"You could've helped me fight them."</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>43</ID>
+      <DefaultText>"Why were they after you?"</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>44</ID>
+      <DefaultText>"Let's go."</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>45</ID>
+      <DefaultText>She shakes her head. "I have much more practice at running, and besides, I'd just have gotten in your way. You had things under control."</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>46</ID>
+      <DefaultText>"I'm occasionally mistaken for a tax collector. It's possibly that those brigands made that assumption."</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>47</ID>
+      <DefaultText>"What brings you to Stalwart?"</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>48</ID>
+      <DefaultText>"I represent a group of investors from Defiance Bay who are attempting to establish a trade agreement with Stalwart. Before they're willing to commit to any agreement, they want to have the town assessed, make sure it's as prosperous as people are claiming. That's where I come in."</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>49</ID>
+      <DefaultText>She takes a long sip from her mug.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>51</ID>
+      <DefaultText>"What's your assessment of the town?"</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>52</ID>
+      <DefaultText>"There's certainly a lot of coin changing hands, but whether this is simply a short-lived boom or something that will persist long-term remains to be seen."</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>56</ID>
+      <DefaultText>"However, I'm concerned about the behavior of some of the miners. They seem erratic, confused. It won't look good in my report."</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>57</ID>
+      <DefaultText>"I'm a little concerned about this incident involving some of the miners, something that was causing erratic, sometimes violent behavior. They say you solved the issue - care to enlighten me?"</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>58</ID>
+      <DefaultText>"Any update on the troubles in the mine?"</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>59</ID>
+      <DefaultText>"Never mind. Let's just move on."</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>60</ID>
+      <DefaultText>"Wait here. I'll look into it."</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>61</ID>
+      <DefaultText>"Just finish your assessment so we can move on."</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>62</ID>
+      <DefaultText>"Very well. As part of the trade agreement, Stalwart will be required to accept a squad of Crucible Knights to watch over the mines. The militia here might not like it, but they obviously can't be counted on to keep this mine free of threats."</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>63</ID>
+      <DefaultText>"A giant spore in the vithrack caverns was mind-controlling the miners as well as the vithrack. The spore's dead now."</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>64</ID>
+      <DefaultText>"I'm still looking into it."</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>65</ID>
+      <DefaultText>"But the vithrack are not, correct?" She thinks a moment. "I'll have to make a note of their presence in my report. Defiance Bay will insist on having a squad of Crucible Knights protecting the mines as part of the trade agreement - no offense to Stalwart's militia intended, of course."</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>66</ID>
+      <DefaultText>"The short version of events is that a giant spore in a nearby vithrack cavern was mind-controlling miners. The spore and the vithrack are dead."</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>67</ID>
+      <DefaultText>"Excellent. Since you seem to have removed the major threat to the mines, I'll just note in my report that Stalwart has the security of the mines well in hand."</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>73</ID>
+      <DefaultText>"Finally! I was beginning to wonder if Tarfos had forgotten about me entirely."</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>78</ID>
+      <DefaultText>"The fishery helps keep Stalwart self-reliant. Less expense in acquiring outside food."</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>81</ID>
+      <DefaultText>"Hmm... that's a pragmatic answer. I'll see that the fishery remains open should any objections against it be raised."</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>82</ID>
+      <DefaultText>"I agree."</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>83</ID>
+      <DefaultText>"Keeping the fishery open will foster goodwill and cooperate with future representatives from Defiance Bay."</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>84</ID>
+      <DefaultText>"Yes, many of these people do strike me as the stubborn type. I suppose keeping the fishery open would be a concession the investors are willing to make if it keeps relations friendly."</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>86</ID>
+      <DefaultText>"He wanted to get away with murder - I wouldn't let him."</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>87</ID>
+      <DefaultText>"One last thing, totally unrelated to the trade agreement. I heard that you killed Grynde, the head fisherman. What happened?"</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>88</ID>
+      <DefaultText>"I spoke briefly with Grynde, the head fisherman. A rather shady fellow, wouldn't you say. Is he the type that should be in charge?"</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>89</ID>
+      <DefaultText>[Remain silent.]</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>90</ID>
+      <DefaultText>"You're beginning to waste my time..."</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>91</ID>
+      <DefaultText>"A matter of justice, then. That's good to know."</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>92</ID>
+      <DefaultText>"I'm sorry. I didn't mean any offense." She bows.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>93</ID>
+      <DefaultText>"I don't know anything about that."</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>94</ID>
+      <DefaultText>"Whatever he's done in the past, Grynde is an honest fisherman now."</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>95</ID>
+      <DefaultText>"I'd like to have spoken to the head fisherman, but it seems he was run out of town. Normally, that would be of great concern to the investors, but it seems that the fishery is prospering in his absence. Oh, well."</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>96</ID>
+      <DefaultText>"Let's just go."</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>97</ID>
+      <DefaultText>"I strongly suggest you leave that part out of your report unless you want to fall into deep dark hole on the way out."</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>98</ID>
+      <DefaultText>"There's not much prestige in guarding a mine. The Knights won't thank you for it."</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>99</ID>
+      <DefaultText>"Well, I guess I'll forget to mention the vithrack, then. Ahem." </DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>101</ID>
+      <DefaultText>"And I have few enough friends among the Knights as it is. Good point - I'll won't mention the vithrack in my report."</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>103</ID>
+      <DefaultText>"Very well. Where to next?"</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>104</ID>
+      <DefaultText>"These smiths working the Forge, though - what are their qualifications? Who trained them? Surely the Forge isn't being used as effectively as it could be.
+
+"I think it would be more profitable for everyone if Crucible Keep-trained smiths were brought in to run things here. Wouldn't you agree?"</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>105</ID>
+      <DefaultText>"As long as the new smiths share their experience instead of taking over entirely, I'd say that's a good idea."</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>106</ID>
+      <DefaultText>"There will be nothing but conflict if that happens. The people of Stalwart don't like outsiders telling them what to do."</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>107</ID>
+      <DefaultText>"The White Forge only works for descendants of dwarves from the Battery. You knew that, right?"</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>108</ID>
+      <DefaultText>"What? Really? I guess that does make sense. I'll make sure to pass that along."</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>109</ID>
+      <DefaultText>"I agree. Stalwart will prosper even more with experienced smiths running operations here."</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>110</ID>
+      <DefaultText>"Good, good! I'm pleased that we're of similar minds in this."</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>111</ID>
+      <DefaultText>"Perhaps I'll bring up the matter to Tarfos then."</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>112</ID>
+      <DefaultText>"A reasonable compromise. I'll make note of your recommendation."</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>113</ID>
+      <DefaultText>"Clyver is a friend of mine. Tell him that Stalwart can handle its own security and doesn't need any of his Knights."</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>114</ID>
+      <DefaultText>"Oh, I didn't know that you knew the commander of the Crucible Knights. I'll note your recommendation, then."</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>115</ID>
+      <DefaultText>"If you have a more uncomfortable place to nap I am willing to accept suggestions."</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>116</ID>
+      <DefaultText>"I see. Well, I'll trust in your judgment, then."</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>117</ID>
+      <DefaultText>She looks like she's about to repeat the question, but changes her mind.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>118</ID>
+      <DefaultText>"Is the mine always this quiet? Where's the foreman? Something's not right."</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>121</ID>
+      <DefaultText>"In order for the trade agreement to be finalized, Stalwart will need to accept a squad of Crucible Knights to guard the mines. The situation here is proof that the local militia isn't up to the task."</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>127</ID>
+      <DefaultText>[Go back to Stalwart.]</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>128</ID>
+      <DefaultText>[Stay here.]</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>129</ID>
+      <DefaultText>"It doesn't matter. Where to next?"</DefaultText>
+      <FemaleText />
+    </Entry>
+  </Entries>
+</StringTableFile>

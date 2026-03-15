@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<StringTableFile xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+	<Name>conversations\06_stronghold\06_cv_memory_glanfathan_villager</Name>
+	<NextEntryID>1</NextEntryID>
+	<EntryCount>8</EntryCount>
+	<Entries>
+
+		<Entry>
+			<ID>1</ID>
+			<DefaultText>幽灵般的烟在你周围翻滚，一开始你什么都看不见，只能看到雾霭。但渐渐地，你看到了一个老精灵男人的身影，他佝偻着背，皱纹满面。他的脸和骨瘦如柴的手臂上沾满了颜料。
+
+“你不能这样做！”他摇着头，向你吐出这句话。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>2</ID>
+			<DefaultText>“做什么？”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>3</ID>
+			<DefaultText>[倾听]</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>4</ID>
+			<DefaultText>[离开]</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>5</ID>
+			<DefaultText>“这是我们的村庄。我们的家！九爪氏族几乎在这住了五十代了。”透过烟雾你无法分辨他是瞇着眼还是朝你皱着眉。“你们来这儿开战前我就在了。”
+
+他咳嗽着颤抖起来。“你不能就这么烧了一切。”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>6</ID>
+			<DefaultText>他顿了顿，往后退了一步，惊恐地看着你，似乎是在回应你实际上没有说过的话。但你的视线余光中，虚幻的火焰在闪烁。
+
+“士兵大人，饶命啊！我们的战士都已经……”他咳嗽道。“你不能因为他们就把我们都烧死啊。”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>7</ID>
+			<DefaultText>他向你伸出手，想要说些什么，但却只咳出一阵剧烈的咳嗽。他跪倒在地，被浓烟呛得喘不过气来。火焰吞噬了你的视线，你只能退后。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>8</ID>
+			<DefaultText>“离开我们的村子！我们没惹你！”</DefaultText>
+			<FemaleText/>
+		</Entry>
+	</Entries>
+</StringTableFile>

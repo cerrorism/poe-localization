@@ -1,0 +1,469 @@
+<?xml version="1.0" encoding="utf-8"?>
+<StringTableFile xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <Name>conversations\06_stronghold\06_cv_visitor_cruel_lord</Name>
+  <EntryCount>57</EntryCount>
+  <Entries>
+    <Entry>
+      <ID>1</ID>
+      <DefaultText>[EN] "I've heard a lot about you, Lord [Player Name]. You seem like a man who knows how to get results. I have a matter I'd like to discuss with you, if you'll hear me out."
+[ZH] ​“你的大名如雷贯耳啊，[Player Name]大人。听说你是个很有本事的人。我有个项目想跟你谈谈，如果你愿意听的话。”</DefaultText>
+      <FemaleText>[EN] "I've heard a lot about you, Lady [Player Name]. You seem like a woman who knows how to get results. I have a matter I'd like to discuss with you, if you'll hear me out."
+[ZH] “你的大名如雷贯耳啊，[Player Name]大人。听说你是个很有本事的人。我有个项目想跟你谈谈，如果你愿意听的话。”</FemaleText>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>2</ID>
+      <DefaultText>[EN] "As the ruler of Caed Nua, I'm sure you've seen your share of trouble-makers. People determined to tear you down so you can share in their misery."
+[ZH] ​“身为努亚堡的统治者，你一定是见识过不少麻烦。很多人乐于扳倒你以让你跟他们一样倒霉。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>3</ID>
+      <DefaultText>[EN] Trigger Conv Node 3
+[ZH] </DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>4</ID>
+      <DefaultText>[EN] "Very well. Let's hear it."
+[ZH] ​“那好吧。说来听听吧。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>5</ID>
+      <DefaultText>[EN] [Leave] "Farewell."
+[ZH] ​[离开]“再会吧。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>6</ID>
+      <DefaultText>[EN] You call your allies together, and motion for the petitioner to step forward.
+[ZH] ​你聚集起你的队友们，然后示意请愿者走上前来。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>7</ID>
+      <DefaultText>[EN] "Things may get a little... messy. I thought it best to consult you on the matter first."
+[ZH] ​“事情可能有点……复杂。我觉得还是得先问问你好。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>8</ID>
+      <DefaultText>[EN] "There is power in mercy, Lord Brynwigar. Treat the people fairly, and they'll be happy to work for you."
+[ZH] ​“布莱恩维格大人，仁者无敌。公正善良地对待人民，他们自然乐于为你服务。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>9</ID>
+      <DefaultText>[EN] "In these matters, it's best to find middle ground. Grant them a few freedoms, so long as they continue to work."
+[ZH] ​“这种事，最好就找个中间立场。赋予他们一些自由，以便让他们继续工作。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>10</ID>
+      <DefaultText>[EN] "I'd like a moment to discuss this with my people."
+[ZH] ​“我需要先跟我的人商量商量。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>11</ID>
+      <DefaultText>[EN] "Of course, of course."
+
+Brynwigar steps away, out of earshot.
+[ZH] ​“是的是的，你说的是。”
+
+布莱恩维格踏步离开，走出了听力所及范围。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>12</ID>
+      <DefaultText>[EN] "Devil, get rid of this guy. Quietly." 
+[ZH] ​“魔鬼，干掉这家伙。打枪的不要，悄悄的进村。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>13</ID>
+      <DefaultText>[EN] "You advocate mercy? Your own lands crawl with brigands and outlaws. Perhaps if you ruled with a sterner hand, you would not be troubled by such things."
+[ZH] ​“你推崇仁慈？你的领地布满了山贼和歹徒。要是你用铁血手段统治领地，也许就不会出现这种麻烦了。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>14</ID>
+      <DefaultText>[EN] "Oh, the usual." Brynwigar folds his arms. 
+
+"That they don't enjoy the benefits of their labor. That they are treated too harshly. They're lazy, my Lord, that's all."
+[ZH] ​“啊，跟以往一样。”布莱恩维格交叉双臂。
+
+“他们不满自己的福利。说付出和收获不成正比，还有受到残忍对待什么的。要我说啊，大人，这些贱骨头就是懒惰而已。”</DefaultText>
+      <FemaleText>[EN] "Oh, the usual." Brynwigar folds his arms. 
+
+"That they don't enjoy the benefits of their labor. That they are treated too harshly. They're lazy, my Lady, that's all."
+[ZH] “啊，跟以往一样。”布莱恩维格交叉双臂。
+
+“他们不满自己的福利。说付出和收获不成正比，还有受到残忍对待什么的。要我说啊，女士，这些贱骨头就是懒惰而已。”</FemaleText>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>15</ID>
+      <DefaultText>[EN] "My steward informed me you have quite the nasty reputation. That you're cruel and merciless." 
+[ZH] ​“我的总管告诉我你的名声很恶劣。据说你很残忍无情。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>16</ID>
+      <DefaultText>[EN] Brynwigar stiffens. 
+
+"I simply know the value of efficiency. These peasants should know their place!"
+[ZH] ​布莱恩维格脸色僵硬。
+
+“我只是知道效率的重要性。这些平民该认清自己的身份！”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>17</ID>
+      <DefaultText>[EN] "You're nothing but a petty, cruel man with more power than he deserves!"
+[ZH] ​“你只不过是一个小气而残暴男人，手握你所不配的权力！”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>18</ID>
+      <DefaultText>[EN] "You'll hang all the same, Brynwigar. Guards, seize him!"
+[ZH] ​“说什么也没用，布莱恩维格。照样吊死你。护卫，抓住他！”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>19</ID>
+      <DefaultText>[EN] [Give 700cp.] "A show of force will knock some sense into them. Here. Hire some mercenaries."
+[ZH] ​[给予700铜币]“给他们点颜色瞧瞧也许就会清醒点了。拿去。去雇佣些佣兵。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>20</ID>
+      <DefaultText>[EN] "You dare insult me? You, the jumped-up ruler of an old ruin? You'll regret this!" 
+
+Face red with anger, Brynwigar storms from the hall. 
+[ZH] ​“你竟敢嘲弄我？你这个穷乡僻壤的暴发户！你会后悔的！”
+
+脸红耳赤的布莱恩维格怒气冲冲地冲出了大厅。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>21</ID>
+      <DefaultText>[EN] "Generous indeed! I'll put the coin to good use. Thank you, Lord [Player Name]! I knew I could count upon your good sense."
+[ZH] ​“的确很慷慨！我会好好利用这笔金钱的。谢谢你，[Player Name]大人！我就知道你理智靠得住。”</DefaultText>
+      <FemaleText>[EN] "Generous indeed! I'll put the coin to good use. Thank you, Lady [Player Name]! I knew I could count upon your good sense."
+[ZH] “的确很慷慨！我会好好利用这笔金钱的。谢谢你，[Player Name]女士！我就知道你理智靠得住。”</FemaleText>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>22</ID>
+      <DefaultText>[EN] "Have you come to any decision?"
+[ZH] ​“你决定好了吗？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>23</ID>
+      <DefaultText>[EN] [Lie] "I don't approve of your brutal tactics. But I'll turn a blind eye on this one occasion. Now leave."
+[ZH] ​[说谎]“我不认同你的野蛮方式。但是这一次我会睁一眼闭一眼。你走吧。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>24</ID>
+      <DefaultText>[EN] [Lie] "You have my full support. Go back and beat these trouble-makers into the dirt."
+[ZH] ​[说谎]“我百分百支援你。去把这些祸事者都给我揍一遍。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>25</ID>
+      <DefaultText>[EN] "Yes. I plan to kill you. I'll give you two hours' headstart."
+[ZH] ​“是的。我打算杀了你。我给你两个小时逃跑时间。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>26</ID>
+      <DefaultText>[EN] "Hey, I gotta have a little fun." She clanks out of the hall.
+[ZH] ​“嘿，看来这次很好玩。”她跳出了大厅。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>27</ID>
+      <DefaultText>[EN] [Motion for your guest to return.]
+[ZH] ​[示意你的客人回来]</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>28</ID>
+      <DefaultText>[EN] Brynwigar stares, uncomprehending, until the guards step forward to grab him. He swears and struggles the full length of the hall as they drag him out.
+[ZH] ​布莱恩维格目瞪口呆，直到被护卫拉扯才反应过来。他被拖出大厅时不断挣扎咒骂。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>29</ID>
+      <DefaultText>[EN] "It seems a soft approach." Brynwigar's nose wrinkles. "They'll think themselves victorious."
+[ZH] ​“这样怀柔的策略。”布莱恩维格抽了抽鼻子。“他们会以为自己抗争胜利的。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>30</ID>
+      <DefaultText>[EN] "What exactly have these peasants been saying?" 
+[ZH] ​“这些平民到底说了些什么？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>31</ID>
+      <DefaultText>[EN] Script Node 31
+[ZH] </DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>32</ID>
+      <DefaultText>[EN] "I cannot help you with this at the moment."
+[ZH] ​“我当前无法帮助你。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>33</ID>
+      <DefaultText>[EN] Script Node 33
+[ZH] </DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>34</ID>
+      <DefaultText>[EN] "It's widely known that you have quite the talent for negotiation. It was never my strong suit." Brynwigar sighs.
+[ZH] ​“你的谈判能力家喻户晓。这不是我的强项。”布莱恩维格叹气。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>36</ID>
+      <DefaultText>[EN] "Without people, you've nothing to rule over but rocks and trees. Try showing at least a little respect."
+[ZH] ​“失去人民的话，你麾下统治的就只剩下石头和树木。重视点他们吧。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>37</ID>
+      <DefaultText>[EN] "If you're going to cast judgment on my keep, you can leave."
+[ZH] ​“你如果是想在我的城堡中指手画脚的话，那请离开。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>38</ID>
+      <DefaultText>[EN] "Consider it a test of your understanding. You'd do better to speak with your people than to react with violence."
+[ZH] ​“就当做是对你的包容之心的考验吧。跟人民沟通解决问题比以暴制暴有效得多。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>39</ID>
+      <DefaultText>[EN] Brynwigar opens his mouth to protest, but thinks better of it. He bows curtly, then turns to leave, shaking his head.
+[ZH] ​布莱恩维格开口想要反对，但明智地没有出声。他匆匆鞠躬，然后摇着头转身离开。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>40</ID>
+      <DefaultText>[EN] "I admit I was hoping for... resources, rather than permission. But I appreciate your support." 
+
+Brynwigar bows at the waist, evidently satisfied, and strides from the hall.
+[ZH] ​“我承认我是来寻求……资源而非批准的。但是我很感激你的支援。”
+
+布莱恩维格满满地鞠了一躬，满意地离开了大厅。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>41</ID>
+      <DefaultText>[EN] [Motion for your guest to return.]
+[ZH] ​[示意你的客人回来]</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>42</ID>
+      <DefaultText>[EN] "Aloth, I need you to travel to Brynwigar's keep. Warn the people."
+[ZH] ​“亚洛斯，你尽快前往布莱恩维格的城堡。通知人们。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>43</ID>
+      <DefaultText>[EN] "I shall act quickly." Aloth departs.
+[ZH] ​“我马上去。”亚洛斯随即出发。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>44</ID>
+      <DefaultText>[EN] "What?" Brynwigar takes a step back. "You.. you two-faced prick! You'll pay for this insult!" 
+
+He wastes no more time on words. Brynwigar turns and flees from the hall.
+[ZH] ​“什么？”布莱恩维格往后退了一步。“你……你这个两面派混蛋！你不得好死！”
+
+他二话不说转身逃离了大厅。</DefaultText>
+      <FemaleText>[EN] "What?" Brynwigar takes a step back. "You.. you two-faced she-wolf! You'll pay for this insult!" 
+
+He wastes no more time on words. Brynwigar turns and flees from the hall.
+[ZH] “什么？”布莱恩维格往后退了一步。“你……你这个两面派混蛋！你不得好死！”
+
+他二话不说转身逃离了大厅。</FemaleText>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>45</ID>
+      <DefaultText>[EN] "Well, that was quick. Have you come to a decision?"
+[ZH] ​“好快的速度。你决定好了吗？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>46</ID>
+      <DefaultText>[EN] "I have other questions." 
+[ZH] ​“我还有其它问题。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>47</ID>
+      <DefaultText>[EN] "Yes? Any advice at at all is welcome."
+[ZH] ​“嗯？我愿意聆听任何建议。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>48</ID>
+      <DefaultText>[EN] "If you insist. My Lord." 
+
+Brynwiger bows stiffly, and turns on his heel. 
+[ZH] ​“如你所愿，大人。”
+
+布莱恩维格微微一躬身，转身离开。</DefaultText>
+      <FemaleText>[EN] "If you insist. My Lady." 
+
+Brynwiger bows stiffly, and turns on his heel. 
+[ZH] “如你所愿，大人。”
+
+布莱恩维格微微一躬身，转身离开。</FemaleText>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>49</ID>
+      <DefaultText>[EN]  "Yes, well, I do appreciate the time you've taken to speak with me, my Lord. I shall return home to think upon the matter." 
+
+He bows, and turns to stride from the hall.
+[ZH] ​“是的，我的确很感激你呼出时间跟我会面，大人。我会回去好好考虑这件事。”
+
+他躬了躬身，转身离开大厅。</DefaultText>
+      <FemaleText>[EN]  "Yes, well, I do appreciate the time you've taken to speak with me, my Lady. I shall return home to think upon the matter." 
+
+He bows, and turns to stride from the hall.
+[ZH] “是的，我的确很感激你呼出时间跟我会面，大人。我会回去好好考虑这件事。”
+
+他躬了躬身，转身离开大厅。</FemaleText>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>50</ID>
+      <DefaultText>[EN] "I'll grant that there's some merit in what you say. Thank you, Lord [Player Name], for your time. I'll... consider your words while I journey home."
+[ZH] ​“不得不说你的话的确有几分道理。谢谢你的宝贵时间，[Player Name]大人。我会……在回程中考虑下你的建议。”</DefaultText>
+      <FemaleText>[EN] "I'll grant that there's some merit in what you say. Thank you, Lady [Player Name], for your time. I'll... consider your words while I journey home."
+[ZH] “不得不说你的话的确有几分道理。谢谢你的宝贵时间，[Player Name]女士。我会……在回程中考虑下你的建议。”</FemaleText>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>51</ID>
+      <DefaultText>[EN] "I've had a few incidents on my land. Rabble-rousing peasants, you see. Shameful as it is, they've gotten somewhat out of hand. Refusing to work, threatening my guards, spouting this... nonsense about unfair treatment." 
+[ZH] ​“我的领地上出了一些祸事。该死的暴民。他们完全失控了。拒绝工作、威胁我的护卫、还到处宣扬……什么狗屁的不公平对待。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>52</ID>
+      <DefaultText>[EN] "Hrm." Brynwigar sounds decidedly unconvinced.
+[ZH] ​“嗯。”布莱恩维格明显没被说服。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>53</ID>
+      <DefaultText>[EN] Brynwigar frowns, but there's a thoughtful look in his eye. 
+[ZH] ​布莱恩维格目瞪口呆，不过从他眼里可看得出一份若有所思的样子。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>54</ID>
+      <DefaultText>[EN] "All the more reason to value your counsel. It seems a reasonable solution. Thank you, milord."
+[ZH] ​“你的智慧果然名不虚传。这个解决方法听起来的确可行。谢谢你，大人。”</DefaultText>
+      <FemaleText>[EN] "All the more reason to value your counsel. It seems a reasonable solution. Thank you, milady."
+[ZH] “你的智慧果然名不虚传。这个解决方法听起来的确可行。谢谢你，大人。”</FemaleText>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>56</ID>
+      <DefaultText>[EN] "If I could have a moment of your time?" 
+[ZH] ​“我能否打扰下你的时间？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>57</ID>
+      <DefaultText>[EN] "It's not as if I don't pay them! In any case, I fear they won't back down. The situation will only get worse if I don't put an end to it."
+[ZH] ​“老子又不是没有付工资给他们！恐怕这些家伙不会那么容易妥协。我再不出手，情况可能会更恶劣。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>58</ID>
+      <DefaultText>[EN] "I would urge caution, my Lord. Lord Byrnwigar has gained a reputation as a man of brutal temperament. Some would call him cruel."
+
+You hear the Steward's soft-spoken words within your head.
+[ZH] ​“我建议还是三思为好，大人。比维加领主向来以臭脾气闻名。甚至已到了残暴的程度。”
+
+你脑中听到了总管的细语声。</DefaultText>
+      <FemaleText>[EN] "I would urge caution, my Lady. Lord Byrnwigar has gained a reputation as a man of brutal temperament. Some would call him cruel."
+[ZH] “我建议还是三思为好，大人。比维加领主向来以臭脾气闻名。甚至已到了残暴的程度。”
+
+你脑中听到了总管的细语声。</FemaleText>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>59</ID>
+      <DefaultText>[EN] Script Node 59
+[ZH] </DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+  </Entries>
+</StringTableFile>

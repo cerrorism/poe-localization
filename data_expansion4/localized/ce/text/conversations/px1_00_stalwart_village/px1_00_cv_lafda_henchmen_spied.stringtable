@@ -1,0 +1,369 @@
+<?xml version="1.0" encoding="utf-8"?>
+<StringTableFile xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <Name>conversations\px1_00_stalwart_village\px1_00_cv_lafda_henchmen_spied</Name>
+  <EntryCount>36</EntryCount>
+  <Entries>
+    <Entry>
+      <ID>1</ID>
+      <DefaultText>[EN] The wooden shutters of the temple's window, closed tight, muffle a set of voices coming from within the building. 
+
+You can't quite make sense of the murmur, but cracking a shutter open would likely help.
+[ZH] ​“神殿的木质百叶窗紧紧地关着，从房间内传来阵阵低音。”
+
+你没法从这些低声讲话中摸到头绪，但是撞开百叶窗能帮你听得更清楚。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>2</ID>
+      <DefaultText>[EN] A rusty iron latch holds the window shutters closed. With care, you should be able to unfasten it without being noticed.
+[ZH] ​一把锈铁窗栓关着窗户。你也许可以在不被留意的情况下小心翼翼地把它松下来。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>3</ID>
+      <DefaultText>[EN] [Unfasten the latch.]
+[ZH] ​[松开窗栓]</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>4</ID>
+      <DefaultText>[EN] [Listen with your ear against the shutters.]
+[ZH] ​[紧贴百叶窗偷听]</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>5</ID>
+      <DefaultText>[EN] [Leave.]
+[ZH] ​[离开]</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>6</ID>
+      <DefaultText>[EN] You carefully begin to lift the latch from its metal hook. Halfway there, the rusted iron resists with a screech. 
+
+You freeze, listening to the voices in hopes the priests didn't hear. Their conversation continues uninterrupted.
+[ZH] ​你小心翼翼地开始从金属挂钩拉起窗栓。正拉到一半，生锈的铁栓发出刺耳的声音，你停了下来。
+
+你吓坏了，侧耳倾听希望那女牧师没听见。他们的对话仍在继续。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>7</ID>
+      <DefaultText>[EN] [Push the latch open.]
+[ZH] ​[拉开窗栓]</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>8</ID>
+      <DefaultText>[EN] Who will attempt to silently unfasten the latch?
+[ZH] ​谁正打算悄悄拉开窗栓？</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>9</ID>
+      <DefaultText>[EN] [Pour some oil on the latch.]
+[ZH] ​[在窗栓上倒些油]</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>10</ID>
+      <DefaultText>[EN] [Do it yourself.]
+[ZH] ​[你自己做]</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>11</ID>
+      <DefaultText>[EN] [Slot 0].
+[ZH] ​[Slot 0]。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>12</ID>
+      <DefaultText>[EN] [Slot 1].
+[ZH] ​[Slot 1]。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>13</ID>
+      <DefaultText>[EN] [Slot 2].
+[ZH] ​[Slot 2]。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>14</ID>
+      <DefaultText>[EN] [Slot 3].
+[ZH] ​[Slot 3]。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>15</ID>
+      <DefaultText>[EN] [Slot 4].
+[ZH] ​[Slot 4]。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>16</ID>
+      <DefaultText>[EN] [Slot 5].
+[ZH] ​[Slot 5]。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>17</ID>
+      <DefaultText>[EN] [Consider other options.]
+[ZH] ​[考虑其它办法]</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>18</ID>
+      <DefaultText>[EN] You grab the latch and apply just the right amount of pressure, nudging the metal until its rust gives way without a sound. 
+
+Carefully, you pull out the window shutters far enough to let the voices flow through.
+[ZH] ​你抓住窗栓并适度使劲直到没有声音地拉开。
+
+你小心翼翼地拉开百叶窗直到能听见屋里的声音。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>19</ID>
+      <DefaultText>[EN] You grab the latch and apply pressure, trying to push the metal past the block of rust that binds it to the shutter. The iron begins to groan. With a loud screech, it snaps free.
+[ZH] ​你抓住窗栓并使劲，试着把窗栓从铁锈中拉出来。窗栓开始发出声响，随着一声刺耳的声音，窗栓被拉开了。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>20</ID>
+      <DefaultText>[EN] [Specified 0] grabs the latch and applies just the right amount of pressure, nudging the metal until its rust gives way without a sound.
+
+Carefully, [Specified 0] pulls the window shutters open enough to let the voices flow through.
+[ZH] ​[Specified 0]抓住窗栓并适当使劲，慢慢拉出铁锈并不要发出一点声音。
+
+小心翼翼地，[Specified 0]拉开窗户直到能听清里面的声音。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>21</ID>
+      <DefaultText>[EN] [Specified 0] grabs the latch and applies pressure, trying to push the metal past the block of rust that binds it to the shutter. The iron begins to groan. With a loud screech, it snaps free.
+[ZH] ​[Specified 0]抓住窗栓并使劲，试图把窗栓从铁锈中拉开。窗栓开始发出噪音。随着一声尖锐的声音，窗栓拉开了。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>32</ID>
+      <DefaultText>[EN] The voices behind the window stop mid-sentence, and you can hear one of them hushing the rest. Only silence follows.
+[ZH] ​窗户后面的声音戛然而止，并且你听见有人示意大家不要出声。接着一片寂静。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>33</ID>
+      <DefaultText>[EN] You hear a man speaking, his tone agitated.
+
+"... you do that?! Hope the mountains will do it? What if Ix-"
+
+His sentence cuts, as if the man were speaking to all sides of the room.
+
+"-ppose he tells them instead. What then?!"
+[ZH] ​你听见一个男人焦虑地说。
+
+“……你做什么？指望群山来搞定？假如伊什——”
+
+他的话断断续续，似乎他正向整个屋子的各个方向说着话。
+
+“——假如相反，他告诉了他们。然后怎么办？！”</DefaultText>
+      <FemaleText>[EN] You hear a man speaking, his tone agitated.
+
+"... you do that?! Hope the mountains will do it? What if Ix-"
+
+His sentence cuts, as if the man were speaking to all sides of the room.
+
+"-ppose she tells them instead. What then?!"
+[ZH] 你听见一个男人焦虑地说。
+
+“……你做什么？指望群山来搞定？假如伊什——”
+
+他的话断断续续，似乎他正向整个屋子的各个方向说着话。
+
+“——假如相反，她告诉了他们。然后怎么办？！”</FemaleText>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>34</ID>
+      <DefaultText>[EN] You recognize Lafda's voice responding.
+
+"Why would he? And with all those dangers near the Battery, our Giftbearer won't delay. I expect th-"
+
+The man interrupts her.
+[ZH] ​你听出拉芙达的声音回答到。
+
+“他怎么会呢？要塞附近如此凶险，我们的巡礼者不会耽误的。我期望——”
+
+那个男人打断她。</DefaultText>
+      <FemaleText>[EN] You recognize Lafda's voice responding.
+
+"Why would she? And with all those dangers near the Battery, our Giftbearer won't delay. I expect th-"
+
+The man interrupts her.
+[ZH] 你听出拉芙达的声音回答到。
+
+“她怎么会呢？要塞附近如此凶险，我们的巡礼者不会耽误的。我期望——”
+
+那个男人打断她。</FemaleText>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>35</ID>
+      <DefaultText>[EN] "You always expect! Look where that's taken us. A dying village. Ogres at the walls! Ixtli's not back yet and now I have to do his pa-"
+
+His voices drops and seethes, muffling what he has to say.
+[ZH] ​“你总是期望！瞧瞧这把我们带到了什么地方！一个快死的村子。巨魔都打到墙边来了！伊什特利还没回来，而我现在只好替他——”
+
+他的声音低了下来，剩下的话听不清。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>36</ID>
+      <DefaultText>[EN] After a moment, Lafda replies.
+
+"Do you think I wanted this? That I could've known in advance?"
+
+A pause ensues, its tension growing until the priestess' voice cuts it in half.
+
+"We can't wait for him. We must fish out the last batch, quickly. After that, we'll decide."
+[ZH] ​等一下，拉芙达回答说。
+
+“你以为我想这样啊？我又不能先知先觉！”
+
+随后是片刻的停顿，气氛越发紧张，直到女牧师的声音再次打破沉默。
+
+“我们不能再等他了。我们要尽快地收网这最后一笔。在那之后，我们再决定。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>37</ID>
+      <DefaultText>[EN] The man responds in a broken voice, barely audible. You only distinguish the last words.
+
+"... in that Russetwood pond... I'll go."
+
+Their exchange seems to end. Cautiously, you step away from the window of Ondra's temple.
+[ZH] ​男人用沙哑的嗓音答复，几乎听不清。你只抓住了最后几个字。
+
+“……在那褐叶林池塘……我会去。”
+
+他们的交流似乎结束了。你谨慎地从昂德拉的神殿窗户边离开。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>38</ID>
+      <DefaultText>[EN] You grab the latch and apply just the right amount of oil, nudging the metal until its rust gives way without a sound. 
+
+Carefully, you pull the window shutters open enough to let the voices flow through.
+[ZH] ​你抓住窗栓并倒上一些油，试着拉开窗栓直到它无声地被拉开。
+
+你小心翼翼地拉开窗户直到能听清窗里面的话。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>39</ID>
+      <DefaultText>[EN] You place your ear against the coarse wood. Muffled voices rise and fall inside the temple. 
+
+It's much too difficult to clearly make out what they say, but you think that something might be learned if you keep at it.
+[ZH] ​你用耳朵紧贴着粗木窗倾听。神殿中谈话声时高时低。
+
+想听请他们说些什么实在是太难了，但你觉得也许能发现点什么，假如你继续听下去的话。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>40</ID>
+      <DefaultText>[EN] [Continue listening through the closed panes.]
+[ZH] ​[继续通过关闭的窗户倾听]</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>41</ID>
+      <DefaultText>[EN] You focus singularly on interpreting what little sound you can pick up. A stream of subdued vibrations gradually shapes into coherent forms.
+[ZH] ​你十分专注地解读你听到的声音。这些低声的震动慢慢地变得连贯起来。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>42</ID>
+      <DefaultText>[EN] You strain to hear, but nothing you pick up is intelligible. Your only option is to open the window panes.
+[ZH] ​你尽力去听，可是没听到什么合理的内容。你现在只好打开窗户了。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>43</ID>
+      <DefaultText>[EN] There's nothing else to gather from the conversation between Lafda and her acolytes.
+[ZH] ​拉芙达和她的助祭之间的谈话已经没什么可听的了。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>44</ID>
+      <DefaultText>[EN] You hear a man speaking, his tone agitated.
+
+"... too dangerous! Who else will co-"
+
+His sentence cuts, as if the man were speaking to all sides of the room.
+
+"... -bout what we do here? What then?!"
+[ZH] ​你听见一个男人焦虑地说。
+
+“……太危险了！谁还会……”
+
+他的话断断续续，似乎他正向整个屋子的各个方向说着话。
+
+“……关于我们在这儿的所作所为？然后怎么办？！”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>48</ID>
+      <DefaultText>[EN] The man responds in a broken voice, barely audible. You only distinguish the last words.
+
+"... I'll go."
+
+Their exchange seems to end. Cautiously, you step away from the window of Ondra's temple.
+[ZH] ​男人用沙哑的嗓音答复，几乎听不清。你只听清了最后几个字。
+
+“……我会去。”
+
+他们的交流似乎结束了。你谨慎地从昂德拉的神殿窗户边离开。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>49</ID>
+      <DefaultText>[EN] A rusty iron latch holds the window shutters closed. With care, you should be able to unfasten it without being noticed.
+[ZH] ​一把锈铁窗栓关着窗户。你也许可以在不被留意的情况下小心翼翼地把它松下来。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+  </Entries>
+</StringTableFile>

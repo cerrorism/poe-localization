@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="utf-8"?>
+<StringTableFile xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <Name>quests\critical_path\act_2\cp_qst_ruins</Name>
+  <EntryCount>9</EntryCount>
+  <Entries>
+    <Entry>
+      <ID>0</ID>
+      <DefaultText>[EN] Ruins Critical Path
+[ZH] 废墟关键路径</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>1</ID>
+      <DefaultText>[EN] Go to the temple of Woedica.
+[ZH] 去娥狄卡的神殿。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>2</ID>
+      <DefaultText>[EN] Find a way into the temple of Woedica.
+[ZH] 找到进入娥狄卡神庙的路。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>3</ID>
+      <DefaultText>[EN] Learn what the Leaden Key are up to.
+[ZH] 弄清楚灰钥社要干什么。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>10000</ID>
+      <DefaultText>[EN] Ruins Critical Path
+[ZH] 废墟关键路径</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>10001</ID>
+      <DefaultText>[EN] The temple of Woedica is located in the First Fires district of Defiance Bay. I should begin my investigation of the Leaden Key by looking there first.
+[ZH] 娥狄卡神庙坐落在反抗湾的火源区地区。我得先去那里看看，开始对灰钥社的调查。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>10002</ID>
+      <DefaultText>[EN] The temple of Woedica is in ruins - above ground, at least. I had a vision of souls descending a ruined staircase to a chamber beneath the temple. The staircase is inaccessible, but it's possible there's an alternate route to the temple through the catacombs of Defiance Bay.
+[ZH] 娥狄卡神庙已是一片废墟——至少在地面上已经是废墟了。我在幻景中看到，灵魂们顺着楼梯向下走到了神殿下面的一个房间。楼梯对我是不可用的，不过在反抗湾的地下墓穴之中或许还会有另一条通往神殿的路。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>10003</ID>
+      <DefaultText>[EN] I reached the underground section of the temple of Woedica. Now I just need to investigate the place and find out what the Leaden Key are doing in Defiance Bay.
+[ZH] 我到达了娥狄卡神庙的地下部分。现在我要调查这个地方，弄清楚灰钥社正在反抗湾做什么。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>20000</ID>
+      <DefaultText>[EN] I posed as a mercenary hired by the Leaden Key and can move around the ruins freely.
+[ZH] 我假装成了灰钥社的雇佣兵，所以我可以在那里自由行动。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+  </Entries>
+</StringTableFile>

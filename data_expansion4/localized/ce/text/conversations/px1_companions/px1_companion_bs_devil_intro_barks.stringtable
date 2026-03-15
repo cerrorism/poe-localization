@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<StringTableFile xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <Name>conversations\px1_companions\px1_companion_bs_devil_intro_barks</Name>
+  <EntryCount>5</EntryCount>
+  <Entries>
+    <Entry>
+      <ID>1</ID>
+      <DefaultText>[EN] "Don't mind Galvino. He's always like this."
+[ZH] “不要介意加尔维诺。他总是这样。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>2</ID>
+      <DefaultText>[EN] "I'll go with you to Stalwart, but Galvino'll have a thing or two to say first."
+[ZH] “我会和你一起去坚忍村，但是加尔维诺之前有几句话要说。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>3</ID>
+      <DefaultText>[EN] "You're making the old man jealous."
+[ZH] “你让人羡慕死了。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>4</ID>
+      <DefaultText>[EN] "Aimico, do not encourage that one. She's nothing but trouble."
+[ZH] “我的朋友，不要鼓励她。她只会惹麻烦。”</DefaultText>
+      <FemaleText>[EN] "Aimica, do not encourage that one. She's nothing but trouble."
+[ZH] “我的朋友，不要鼓励她。她只会惹麻烦。”</FemaleText>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>5</ID>
+      <DefaultText>[EN] "We could just kill him."
+[ZH] “我们可以杀了他。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+  </Entries>
+</StringTableFile>

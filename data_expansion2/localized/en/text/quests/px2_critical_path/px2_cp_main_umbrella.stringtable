@@ -1,0 +1,144 @@
+<?xml version="1.0" encoding="utf-8"?>
+<StringTableFile xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <Name>quests\px2_critical_path\px2_cp_main_umbrella</Name>
+  <NextEntryID>1</NextEntryID>
+  <EntryCount>24</EntryCount>
+  <Entries>
+    <Entry>
+      <ID>0</ID>
+      <DefaultText>The Forgotten Army</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>1</ID>
+      <DefaultText>Seek information about the army in Stalwart.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>2</ID>
+      <DefaultText>Investigate the fort.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>3</ID>
+      <DefaultText>Find out how to call off the army.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>4</ID>
+      <DefaultText>Reforge Abydon's hammer.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>5</ID>
+      <DefaultText>Reach Cayron's Scar.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>6</ID>
+      <DefaultText>Destroy the Eyeless.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>7</ID>
+      <DefaultText>Rest beyond the boundaries of the White March.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>10000</ID>
+      <DefaultText>The White Forge has been restored thanks to your efforts in the White March.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>10001</ID>
+      <DefaultText>In my dream, the army came from the White March, near Stalwart. Perhaps the residents will know of it.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>10002</ID>
+      <DefaultText>A fort has been built to the east of Stalwart. It may house the army I seek.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>10003</ID>
+      <DefaultText>One of the Stalwart delegates was a fanatical worshipper of Ondra, who killed herself before she could provide answers.
+
+I learned from her soul that she came from the Abbey of the Fallen Moon, and that the abbot there knows of the army and is able to call it off from a place he called a reliquary.
+
+If I can reach the room, I may be able to stop an invasion before it begins.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>10004</ID>
+      <DefaultText>I communed with Ondra, who advised me that the Eyeless will not relent until everyone with specific knowledge of the White Forge has been killed. That includes a great many people, including me.
+
+She believes that if I were to reforge the hammer of their creator, Abydon, from a piece of the original tool, that it could be used to destroy them.
+
+The White Forge will enable me to shape the fragment into a likeness of the original.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>10005</ID>
+      <DefaultText>Ondra divulged that the Eyeless remain hidden when inactive, gathered together in a place known as Cayron's Scar.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>10006</ID>
+      <DefaultText>I have found where the Eyeless are based. I must find a way to destroy them before they come after me with their full strength.
+
+Ondra has assured me that when the time comes, she will tell me what I must do. She has said that I need to be in the heart of their stronghold in order to execute her plan.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>10007</ID>
+      <DefaultText>I should depart the White March and rest. In time, Stalwart should begin to mend.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>20000</ID>
+      <DefaultText>The fort was built by Readcerans with an interest in capturing Durgan's Battery.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>20001</ID>
+      <DefaultText>Stalwart sent a group of delegates from among their residents to try and parley with the Readcerans, but the delegates never returned.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>20002</ID>
+      <DefaultText>The abbot also mentioned that someone called a "Tidebringer" would be coming to replace him. That information could prove useful in infiltrating the place.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>20003</ID>
+      <DefaultText>Ondra appeared to me and let me know that I would have to strike at a crystal in the center of the cavern where the Eyeless rest using the fragment of Abydon's hammer.
+
+She believes the Eyeless will come to the sound of their master's hammer and strike at the same spot until the entire cavern collapses. They will be crushed.
+
+However, this means that the person using the hammer will likely share their fate.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>30000</ID>
+      <DefaultText>I escaped the lair of the Eyeless and as they died, their souls left their bodies. I was able to speak with them. They are fragments of the soul of Abydon himself. I decided to disperse the souls so that they never reach their master, and he remains ignorant of his past and his previous role as god of preservation.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>30001</ID>
+      <DefaultText>I escaped the lair of the Eyeless and as they died, their souls left their bodies. I was able to speak with them. They are fragments of the soul of Abydon himself. I decided to allow them to return to their master, so that he might remember the past, and that he was once the god of preservation.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>30002</ID>
+      <DefaultText>I escaped the lair of the Eyeless and as they died, their souls left their bodies. I was able to speak with them. They are fragments of the soul of Abydon himself. We agreed that if I allowed them to return to their master, and he was to become god of preservation once more, that he must in the future temper his actions with context, and allow some things to fade.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>40001</ID>
+      <DefaultText>I dreamed of an army that poured over the White March and came to destroy me. It found me wherever I fled, and left my fortress in ruins. It felt somehow more than a dream.
+
+I must discover the identity of this army and see what can be done to stop it before it's too late.</DefaultText>
+      <FemaleText />
+    </Entry>
+  </Entries>
+</StringTableFile>

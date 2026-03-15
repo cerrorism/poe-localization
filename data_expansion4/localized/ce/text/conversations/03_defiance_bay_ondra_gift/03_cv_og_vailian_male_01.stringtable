@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<StringTableFile xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <Name>conversations\03_defiance_bay_ondra_gift\03_cv_og_vailian_male_01</Name>
+  <EntryCount>3</EntryCount>
+  <Entries>
+    <Entry>
+      <ID>1</ID>
+      <DefaultText>[EN] "I've seen great beauty in my travels. Here, not so much."
+[ZH] ​“我在旅途中见过极好的美景。而这里，不怎么样。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>2</ID>
+      <DefaultText>[EN] "At least, this town's got variety and culture - the rest of the Dyrwood's not so lucky."
+[ZH] ​“最起码这个镇子容纳着多种文明、民族多样——鹿林剩下的人可就没这么好命了。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>3</ID>
+      <DefaultText>[EN] With an assertive grin, this sailor turns his face to the horizon and the sea breeze.
+[ZH] ​水手自信地微笑着，视平线和远方的海平面交汇。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+  </Entries>
+</StringTableFile>

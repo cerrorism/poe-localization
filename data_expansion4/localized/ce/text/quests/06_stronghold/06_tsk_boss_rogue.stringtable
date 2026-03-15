@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="utf-8"?>
+<StringTableFile xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <Name>quests\06_stronghold\06_tsk_boss_rogue</Name>
+  <EntryCount>7</EntryCount>
+  <Entries>
+    <Entry>
+      <ID>0</ID>
+      <DefaultText>[EN] Bounty: Captain Muārumi
+[ZH] 悬赏：玛努米船长</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>1</ID>
+      <DefaultText>[EN] Kill Captain Muārumi in Anslög's Compass and take his head.
+[ZH] 杀死安斯罗格的罗经的玛努米船长，把他的头带回来。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>2</ID>
+      <DefaultText>[EN] Bring Captain Muārumi's head to Warden Fyrgen in Caed Nua.
+[ZH] 把玛努米船长的头交给努亚堡的看守人费迩艮。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>10000</ID>
+      <DefaultText>[EN] The infamous Rauatai pirate, Captain Muārumi, has made landfall in Anslög's Compass. This is a rare opportunity to claim the standing bounty on his head. 
+[ZH] 臭名昭著的努瓦泰海盗，玛努米船长，在安斯罗格的罗经登陆了。他的脑袋被悬赏已久，而这是一个难得的机会。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>10001</ID>
+      <DefaultText>[EN] Captain Muārumi, the pirate, has a considerable price on his head. I have a rare opportunity to collect on it, as he's been sighted at Anslög's Compass. If I can kill and bring back his head, that bounty is mine.
+[ZH] 海盗船长玛努米的脑袋值一大笔钱。现在我有一个难得的机会，因为他出现在了安斯罗格的罗经。如果我能杀死他并带回他的头，那赏金就是我的。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>10002</ID>
+      <DefaultText>[EN] Captain Muārumi's is dead. I need only return his head to Warden Fyrgen to claim my reward.
+[ZH] 玛努米船长已经死了。我只需要把他的头带给看守人费迩艮，以佷换取我的奖赏。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>30000</ID>
+      <DefaultText>[EN] I claimed the bounty on Captain Muārumi.
+[ZH] 我领取了玛努米船长的赏金。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+  </Entries>
+</StringTableFile>

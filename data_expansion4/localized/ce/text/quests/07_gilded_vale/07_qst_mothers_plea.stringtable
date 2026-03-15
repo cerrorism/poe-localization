@@ -1,0 +1,133 @@
+<?xml version="1.0" encoding="utf-8"?>
+<StringTableFile xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <Name>quests\07_gilded_vale\07_qst_mothers_plea</Name>
+  <EntryCount>18</EntryCount>
+  <Entries>
+    <Entry>
+      <ID>0</ID>
+      <DefaultText>[EN] A Mother's Plea
+[ZH] 母亲的请求</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>1</ID>
+      <DefaultText>[EN] Travel to Anslög's Compass and Speak to Mother Ranga.
+[ZH] 前往安斯罗格的罗经与接生婆兰佳交谈。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>2</ID>
+      <DefaultText>[EN] Clear out the Xaurips.
+[ZH] 清除蜥人。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>3</ID>
+      <DefaultText>[EN] Return to Aufra.
+[ZH] 回去见埃芙拉。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>4</ID>
+      <DefaultText>[EN] Collect Dank Spores.
+[ZH] 收集湿孢子。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>10000</ID>
+      <DefaultText>[EN] By order of the lord of Gilded Vale, all mothers who give birth to hollowborn children will be exiled from the village. Aufra worries that she may find herself among their number. 
+[ZH] 根据饰金谷领主的法令，所有生下空婴的母亲都会被逐出村庄。埃芙拉担心她也会成为其中一员。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>10001</ID>
+      <DefaultText>[EN] In Gilded Vale, I met Calisca's sister, Aufra. Aufra is expecting a child and is worried that she, too, will give birth to a hollowborn, as have many unlucky women before her. She has asked me to travel south to Anslög's Compass, where I can find Ranga, a midwife who is said to know a way to ensure that Aufra's child retains its soul.
+[ZH] 在饰金谷，我遇到了卡莉莎的妹妹埃芙拉。埃芙拉即将临盆，但是担心她自己也会像之前许多不幸的女人一样，也会生下空婴。她要我向南前往安斯罗格的罗经，在那里我可以找到一名叫兰佳的接生婆。据说她知道怎样确保埃芙拉的孩子能保留灵魂。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>10002</ID>
+      <DefaultText>[EN] Rather than take payment, Ranga has asked me to help her xaurip assistant, Tana. It seems that he's being hunted down by the members of his old tribe. Their camp is at the northeast section of the lagoon, and Ranga has asked me to deal with them. 
+[ZH] 兰佳没有要求我付钱，兰加叫我帮忙她那个蜥人助手塔纳。听说塔纳被他的旧部落追杀，他们的营地就在潟湖的东北边。兰佳叫我把他们解决掉。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>10003</ID>
+      <DefaultText>[EN] I have acquired the mixture Aufra asked for, but Mother Ranga has revealed to me that this concoction is really only a midwife's remedy to improve Aufra's health, rather than a cure.
+[ZH] 我已经弄到了埃芙拉要的药剂，但接生婆兰佳向我透露，这东西其实只是接生婆用来调养身体的药，不是治疗的药。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>10004</ID>
+      <DefaultText>[EN] Ranga's concoction apparently requires a particular part from one of the sporelings found within the nearby sea cave. She has asked me to retrieve one for her while she works on the rest of the mixture.
+[ZH] 兰佳要做的那个药剂，好像需要一种特殊的材料，只能从附近的海蚀洞里的幼菌怪身上采集。她让我帮她去采集，她自己先把剩下的药剂配好。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>20000</ID>
+      <DefaultText>[EN] I have reached the lagoon. Ranga is said to live around here somewhere.
+[ZH] 我已经到达了潟湖边。据说兰佳就住在这里的某个地方。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>20001</ID>
+      <DefaultText>[EN] I dealt with Ranga's unpleasant neighbors. Perhaps now she'll be willing to help me in turn.
+[ZH] 我帮兰佳解决掉了不愉快的邻居。也许现在她愿意帮助我了。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>20002</ID>
+      <DefaultText>[EN] I have the spores Ranga asked for. She should be able to complete the mixture once I return them to her.
+[ZH] 我弄到了兰佳要求的孢子。把这些交给她之后，她应该就能完成药剂。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>30000</ID>
+      <DefaultText>[EN] Someone critically important to this quest has died.
+[ZH] 此任务中的某个重要人物已死亡。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>30001</ID>
+      <DefaultText>[EN] I returned the potion to Aufra, and let her believe that it holds the magical properties she was expecting. Perhaps she and her child will be fortunate. Only time will tell.
+[ZH] 我把药剂交给了埃芙拉，并让她相信它具有她所期待的神奇功效。也许她和她的孩子将是幸运的。只有时间才知道了。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>30002</ID>
+      <DefaultText>[EN] I returned the potion to Aufra, and told her the truth about the mixture. She was understandably disappointed, though still appreciative of my efforts. She holds little hope, now, however, that she and her child will have a future in Gilded Vale. 
+[ZH] 我把药剂交给了埃芙拉，并告诉她药剂的真相。她虽然很失望，但还是很感谢我的努力。然而，现在她对她和她的孩子在饰金谷有未来这件事几乎不抱任何希望。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>30003</ID>
+      <DefaultText>[EN] Ranga has been killed, and her secrets die with her. 
+[ZH] 兰佳被杀了，带着她的秘密永远沉睡了。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>30005</ID>
+      <DefaultText>[EN] I returned the potion to Aufra, and let her believe that it holds the magical properties she was expecting. Perhaps she and her child will be fortunate. Only time will tell.
+[ZH] 我把药剂交给了埃芙拉，并让她相信它具有她所期待的神奇功效。也许她和她的孩子会是幸运的。只有时间才知道了。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+  </Entries>
+</StringTableFile>

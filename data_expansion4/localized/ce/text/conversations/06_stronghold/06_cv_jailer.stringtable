@@ -1,0 +1,355 @@
+<?xml version="1.0" encoding="utf-8"?>
+<StringTableFile xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <Name>conversations\06_stronghold\06_cv_jailer</Name>
+  <EntryCount>46</EntryCount>
+  <Entries>
+    <Entry>
+      <ID>1</ID>
+      <DefaultText>[EN] "Greetings, my Lord. I'm here to maintain the cells for you. Should you take any prisoners in your travels, I will make sure they are tended to as you see fit." 
+[ZH] ​“您好，大人。我的职责是看守这些牢房。如果您在旅途中抓住囚犯，我会确保他们按您的要求处置。”</DefaultText>
+      <FemaleText>[EN] "Greetings, my Lady. I'm here to maintain the cells for you. Should you take any prisoners in your travels, I'll make sure they're tended to as you see fit." 
+[ZH] “您好，大人。我的职责是看守这些牢房。如果您在旅途中抓住囚犯，我会确保他们按您的要求处置。”</FemaleText>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>2</ID>
+      <DefaultText>[EN] "Nobody in here right now, but... I'm sure you'll change that soon enough!"
+[ZH] ​“这里暂时没人，但……我相信您很快会带人来！”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>3</ID>
+      <DefaultText>[EN] "Do you have any instructions for me? What do you want done with these prisoners?" 
+[ZH] ​“您有什么指示吗？想怎么处置这些囚犯？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>4</ID>
+      <DefaultText>[EN] "Show them who is master here. I want them all flogged regularly." 
+[ZH] ​“让他们知道谁才是大人。我要定期鞭打他们。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>5</ID>
+      <DefaultText>[EN] "I would like to release a prisoner."
+[ZH] ​“我想释放一名囚犯。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>6</ID>
+      <DefaultText>[EN] [Leave] "I don't need anything at the moment." 
+[ZH] ​[离开]“我暂时没任何需要。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>7</ID>
+      <DefaultText>[EN] "Oh? Who's the lucky one today?" 
+[ZH] ​“哦？今天谁是这个幸运儿？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>8</ID>
+      <DefaultText>[EN] "Set Eorn free." 
+[ZH] ​“释放爱欧恩。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>9</ID>
+      <DefaultText>[EN] "Let Nyrid go." 
+[ZH] ​“释放奈尼德。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>11</ID>
+      <DefaultText>[EN] "Release Aefre." 
+[ZH] ​“释放艾弗莉。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>12</ID>
+      <DefaultText>[EN] "I would like to free Gramrfel."
+[ZH] ​“我想释放格兰菲尔。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>13</ID>
+      <DefaultText>[EN] "I would like to free Kestorik."
+[ZH] ​“我想释放科丝卓克。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>14</ID>
+      <DefaultText>[EN] "I would like to free Naelde." 
+[ZH] ​“我想释放娜尔德。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>15</ID>
+      <DefaultText>[EN] "Let Esmar go." 
+[ZH] ​“释放艾斯玛。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>16</ID>
+      <DefaultText>[EN] "My Lord, that... creature you captured, Kestorik... she's been causing some trouble. What would you like me to do about it?"
+[ZH] ​“大人，你捕获的那头……生物，科丝卓克……她一直在惹事。您想怎么处理？”</DefaultText>
+      <FemaleText>[EN] "My Lady, that... creature you captured, Kestorik... she's been causing some trouble. What would you like me to do about it?"
+[ZH] “大人，你捕获的那头……生物，科丝卓克……她一直在惹事。您想怎么处理？”</FemaleText>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>18</ID>
+      <DefaultText>[EN] "Show him what happens when you cross the lord of Caed Nua."
+[ZH] ​“让他知道惹怒努亚堡领主的下场。”</DefaultText>
+      <FemaleText>[EN] "Show him what happens when you cross the master of Caed Nua."
+[ZH] “让他知道惹怒努亚堡领主的下场。”</FemaleText>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>22</ID>
+      <DefaultText>[EN] "Show her what happens when you cross the lord of Caed Nua."
+[ZH] ​“让她知道惹怒努亚堡领主的下场。”</DefaultText>
+      <FemaleText>[EN] "Show her what happens when you cross the lady of Caed Nua."
+[ZH] “让她知道惹怒努亚堡领主的下场。”</FemaleText>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>24</ID>
+      <DefaultText>[EN] "Show her what happens when you cross the lord of Caed Nua."
+[ZH] ​“让她知道惹怒努亚堡领主的下场。”</DefaultText>
+      <FemaleText>[EN] "Show her what happens when you cross the master of Caed Nua."
+[ZH] “让她知道惹怒努亚堡领主的下场。”</FemaleText>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>25</ID>
+      <DefaultText>[EN] "Very well my lord... How, ah, severe did you mean for this punishment to be?" 
+[ZH] ​“那好吧，大人……您想怎么个惩罚法？”</DefaultText>
+      <FemaleText>[EN] "Very well my lady... How, ah, severe did you mean for this punishment to be?" 
+[ZH] “那好吧，大人……您想怎么个惩罚法？”</FemaleText>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>26</ID>
+      <DefaultText>[EN] "Greetings, my Lord! Come to visit the dungeons?" 
+[ZH] ​“您好，大人！来参观地牢吗？”</DefaultText>
+      <FemaleText>[EN] "Greetings, my Lady! Come to visit the dungeons?" 
+[ZH] “您好，大人！来参观地牢吗？”</FemaleText>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>27</ID>
+      <DefaultText>[EN] "My Lord, there's an urgent matter!" 
+[ZH] ​“大人，有急事！”</DefaultText>
+      <FemaleText>[EN] "My Lady, there's an urgent matter!" 
+[ZH] “大人，有急事！”</FemaleText>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>28</ID>
+      <DefaultText>[EN] "My Lord, Nyrid's been causing some trouble recently. What would you like me to do about it?" 
+[ZH] ​“大人，奈尼德最近老惹事。您要我怎么处理？”</DefaultText>
+      <FemaleText>[EN] "My Lady, Nyrid's been causing some trouble recently. What would you like me to do about it?" 
+[ZH] “大人，奈尼德最近老惹事。您要我怎么处理？”</FemaleText>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>29</ID>
+      <DefaultText>[EN] "My Lord, Naelde has been causing trouble. What would like me to do about it?"
+[ZH] ​“大人，娜尔德老惹事。您想我怎么处理？”</DefaultText>
+      <FemaleText>[EN] "My Lady, Naelde has been causing trouble. What would like me to do about it?"
+[ZH] “大人，娜尔德老惹事。您想我怎么处理？”</FemaleText>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>30</ID>
+      <DefaultText>[EN] "Take care of it yourself. It's not my concern." 
+[ZH] ​“您自己看着办。不关我的事。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>33</ID>
+      <DefaultText>[EN] "Three lashes."
+[ZH] ​“三鞭。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>36</ID>
+      <DefaultText>[EN] "Break one of their hands."
+[ZH] ​“打断他们一人一根手指。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>37</ID>
+      <DefaultText>[EN] "Lop off a couple of fingers."
+[ZH] ​“砍掉几根手指。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>38</ID>
+      <DefaultText>[EN] "As you wish, sir!" 
+[ZH] ​“如您所愿，大人！”</DefaultText>
+      <FemaleText>[EN] "As you wish, m'lady!" 
+[ZH] “如您所愿，大人！”</FemaleText>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>39</ID>
+      <DefaultText>[EN] "As you say, my lord! Begging your pardon, my lord." 
+[ZH] ​“就照您说的，大人！失陪了，大人。”</DefaultText>
+      <FemaleText>[EN] "As you say, my lady! Begging your pardon, my lady." 
+[ZH] “就照您说的，大人！失陪了，大人。”</FemaleText>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>40</ID>
+      <DefaultText>[EN] "I've changed my mind. Just keep an eye out." 
+[ZH] ​“我改主意了。时刻留意就行。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>41</ID>
+      <DefaultText>[EN] "Of course, my lord." 
+[ZH] ​“没问题，大人。”</DefaultText>
+      <FemaleText>[EN] "Of course, my lady." 
+[ZH] “没问题，大人。”</FemaleText>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>42</ID>
+      <DefaultText>[EN] "By your command." 
+[ZH] ​“遵命。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>43</ID>
+      <DefaultText>[EN] "Good as done." 
+[ZH] ​“就这么办。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>44</ID>
+      <DefaultText>[EN] "Well, if you're sure... Never liked taking off pieces..." 
+[ZH] ​“好吧，如果您确定……我一直不怎么喜欢切除‘零件’……”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>45</ID>
+      <DefaultText>[EN] "Right away, m'lord." 
+[ZH] ​“马上，大人。”</DefaultText>
+      <FemaleText>[EN] "Right away, m'lady." 
+[ZH] “马上，大人。”</FemaleText>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>46</ID>
+      <DefaultText>[EN] "Right away, m'lord." 
+[ZH] ​“马上，大人。”</DefaultText>
+      <FemaleText>[EN] "Right away, m'lady." 
+[ZH] “马上，大人。”</FemaleText>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>48</ID>
+      <DefaultText>[EN] "If... if you're certain, m'lord." 
+[ZH] ​“如果……如果您确定，大人。”</DefaultText>
+      <FemaleText>[EN] "If... if you're certain, m'lord." 
+[ZH] “如果……如果您确定，大人。”</FemaleText>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>49</ID>
+      <DefaultText>[EN] "Right away, m'lord." 
+[ZH] ​“马上，大人。”</DefaultText>
+      <FemaleText>[EN] "Right away, m'lady." 
+[ZH] “马上，大人。”</FemaleText>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>50</ID>
+      <DefaultText>[EN] "Right away, m'lord." 
+[ZH] ​“马上，大人。”</DefaultText>
+      <FemaleText>[EN] "Right away, m'lady." 
+[ZH] “马上，大人。”</FemaleText>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>51</ID>
+      <DefaultText>[EN] "Right away, m'lord." 
+[ZH] ​“马上，大人。”</DefaultText>
+      <FemaleText>[EN] "Right away, m'lady." 
+[ZH] “马上，大人。”</FemaleText>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>52</ID>
+      <DefaultText>[EN] "Right away, m'lord." 
+[ZH] ​“马上，大人。”</DefaultText>
+      <FemaleText>[EN] "Right away, m'lady." 
+[ZH] “马上，大人。”</FemaleText>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>54</ID>
+      <DefaultText>[EN] "Never mind."
+[ZH] ​“算了。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>55</ID>
+      <DefaultText>[EN] The jailer unfurls a crooked grin. "I do like having company."
+
+"Will there be anything else?"
+[ZH] ​狱卒露出了邪恶的笑容。“我喜欢有人陪。
+
+“还有其它事吗？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>56</ID>
+      <DefaultText>[EN] "Release Ailef."
+[ZH] ​“释放艾利芙。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>57</ID>
+      <DefaultText>[EN] "Right away, m'lord."
+[ZH] ​“马上，主人。”</DefaultText>
+      <FemaleText>[EN] "Right away, m'lady."
+[ZH] “马上，主人。”</FemaleText>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>67</ID>
+      <DefaultText>[EN] "As you wish, sir!" 
+[ZH] ​“如你所愿，大人！”</DefaultText>
+      <FemaleText>[EN] "As you wish, m'lady!" 
+[ZH] “如你所愿，大人！”</FemaleText>
+      <GenderNeutralText/>
+    </Entry>
+  </Entries>
+</StringTableFile>

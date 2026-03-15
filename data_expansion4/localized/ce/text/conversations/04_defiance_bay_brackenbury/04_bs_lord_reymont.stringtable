@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<StringTableFile xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <Name>conversations\04_defiance_bay_brackenbury\04_bs_lord_reymont</Name>
+  <EntryCount>5</EntryCount>
+  <Entries>
+    <Entry>
+      <ID>3</ID>
+      <DefaultText>[EN] "You, girl, take care around the candelabras. If anything breaks, it's your wages."
+[ZH] ​“你，在大烛台附近看着点。要是有东西摔了，就扣你的工资。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>4</ID>
+      <DefaultText>[EN] "Check the records. That copper shipment is late, I know it."
+[ZH] ​“查查记录吧，那批铜没有按时运到，我清楚得很。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>5</ID>
+      <DefaultText>[EN] "Yes, my lord."
+[ZH] ​“是，大人。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>6</ID>
+      <DefaultText>[EN] "Schedule a meeting with Lord Garrow. I think he's finally ready to negotiate a sensible price."
+[ZH] ​“约个时间跟加罗大人会面。我觉得他终于肯商讨下合理的价格了。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>7</ID>
+      <DefaultText>[EN] "Indeed, my lord."
+[ZH] ​“是的，大人。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+  </Entries>
+</StringTableFile>

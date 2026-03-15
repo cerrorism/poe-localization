@@ -1,0 +1,370 @@
+<?xml version="1.0" encoding="utf-8"?>
+<StringTableFile xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <Name>conversations\08_wilderness\08_cv_iovara_intro_vision</Name>
+  <EntryCount>49</EntryCount>
+  <Entries>
+    <Entry>
+      <ID>1</ID>
+      <DefaultText>[EN] "Anyone suspected of treachery must be reported at once."
+[ZH] “看到任何有背叛嫌疑的人必须马上上报。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>2</ID>
+      <DefaultText>[EN] A pale image of Thaos beckons you with the curl of translucent fingers. "Good, you have come. 
+
+"You have heard of the recent defections from our order caused by this- this apostate in Creitum?"
+
+An answer floats to the surface of your consciousness, remembered from ages ago.
+[ZH] 撒奥斯苍白的幻影朝你招手，透明的手指微微蜷曲。“很好，你来了。
+
+“你应该已经听说了最近在卡瑞图发生的背叛事件——那个叛徒造成的事？”
+
+你脑中浮现出一个回答，仿佛是从久远时光里唤醒的记忆。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>4</ID>
+      <DefaultText>[EN] "Yes, I have."
+[ZH] “是的，我听说了。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>5</ID>
+      <DefaultText>[EN] "This is a dangerous woman whose lies spread like plague. She inspires chaos, sows conflict. Because of these... unusual circumstances, I am speaking to all our initiates personally, to ensure there is no more dissension."
+[ZH] “这女人极为危险，她的谎言像瘟疫一样传播。她煽动混乱，挑起冲突。由于这些……特殊情况，我正亲自与所有新入会者谈话，以确保不会再出现异端。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>6</ID>
+      <DefaultText>[EN] "You mean because she was one of us."
+[ZH] “你是说，因为她曾经是我们的一员。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>7</ID>
+      <DefaultText>[EN] Thaos hesitates. "Who she was no longer matters. If her following continues to grow, there will be war, and all our work will be undone."
+[ZH] 撒奥斯犹豫了一下。“她的过去已经不重要了。如果她的追随者继续壮大，战争将无可避免，我们所有的努力都会毁于一旦。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>8</ID>
+      <DefaultText>[EN] "You were recruited from Creitum, were you not? You must have known this heretic woman, Iovara."
+
+At hearing the name, a flood of memories pours into your mind.
+[ZH] “你是从卡瑞图被招募来的，不是吗？你一定认识那个异端女子——爱欧瓦拉。”
+
+当这个名字一说出口，记忆的洪流倾泻而来。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>9</ID>
+      <DefaultText>[EN] "I was in love with her."
+[ZH] “我曾经爱过她。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>10</ID>
+      <DefaultText>[EN] "She was my mentor."
+[ZH] “她是我的导师。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>11</ID>
+      <DefaultText>[EN] "She and I were friends."
+[ZH] “她和我曾经是朋友。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>12</ID>
+      <DefaultText>[EN] "We may have met a few times."
+[ZH] “我们可能见过几次。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>13</ID>
+      <DefaultText>[EN] "She's my sister."
+[ZH] “她是我的妹妹。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>14</ID>
+      <DefaultText>[EN] "[Lie] No, we never met."
+[ZH] “[说谎] 不，我们从未见过。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>15</ID>
+      <DefaultText>[EN] "I see... And did she return the sentiment?"
+[ZH] “我知道了……那她回应你的感情了吗？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>16</ID>
+      <DefaultText>[EN] "Yes."
+[ZH] “是的。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>17</ID>
+      <DefaultText>[EN] "No."
+[ZH] “不。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>18</ID>
+      <DefaultText>[EN] "I trust that you will snuff out this flame if it still burns. The gods do not take pity on traitors."
+[ZH] “我相信你会做好你分内之事的。诸神对叛徒毫不怜悯。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>19</ID>
+      <DefaultText>[EN] "People such as this woman, they carry little room in their hearts for anything but their own delusions. I trust that you will not let these old feelings cloud your judgment."
+[ZH] “像这样的女人，她们内心里除了自己的幻觉，其他什么都装不下。我相信你不会让旧情影响你的判断。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>20</ID>
+      <DefaultText>[EN] "Mm. I pray her old teachings were less blasphemous than the new. Was it worthwhile, this... 'mentorship'?"
+[ZH] “嗯。我只希望她过去的教导不像现在这么异端。这种‘师生关系’……很重要吗？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>22</ID>
+      <DefaultText>[EN] "I learned to be strong in my convictions."
+[ZH] “我学会了坚定信念。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>23</ID>
+      <DefaultText>[EN] "No, she let me down."
+[ZH] “不，她让我失望了。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>24</ID>
+      <DefaultText>[EN] "Indeed? If she had held true to hers, we wouldn't be in this position."
+[ZH] “真的吗？如果她信守诺言的话，我们就不会落入这部田地了。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>25</ID>
+      <DefaultText>[EN] "As she has done for all of us."
+[ZH] “就像她为我们所有人所做的一样。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>26</ID>
+      <DefaultText>[EN] "This friendship has no place in our current state of affairs."
+[ZH] “眼前的形式已经容不下你们的友谊了”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>27</ID>
+      <DefaultText>[EN] "I understand."
+[ZH] “我明白。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>28</ID>
+      <DefaultText>[EN] "We are no longer friends. It won't be a problem."
+[ZH] “我们不再是朋友了，不会有问题的。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>29</ID>
+      <DefaultText>[EN] "This woman has marked herself an enemy of the gods. They will not look favorably upon her friends. "
+[ZH] “这个女人已经成为了诸神的敌人，而她的朋友是不会被诸神庇佑的。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>31</ID>
+      <DefaultText>[EN] "And what was your opinion of her?"
+[ZH] “你对她有什么看法？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>32</ID>
+      <DefaultText>[EN] "She seemed respectable at the time."
+[ZH] “当时她感觉很值得人尊敬。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>33</ID>
+      <DefaultText>[EN] "Overly self-righteous."
+[ZH] “太自以为是了。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>34</ID>
+      <DefaultText>[EN] "It seems we all had the wrong impression."
+[ZH] “看起来我们都看走眼了。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>35</ID>
+      <DefaultText>[EN] "And now she has allowed that flaw to drive her to these crimes."
+[ZH] “而现在她却允许这些缺点引诱她走向犯罪。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>36</ID>
+      <DefaultText>[EN] "This is deeply troubling. She cannot be your sister. Not anymore. For the love of the gods, you must destroy all feelings you have for her."
+[ZH] “这真是太让人心烦了。她不能再是你妹妹了。不再是了。看在众神的份上，你必须斩断对她所有的情感。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>37</ID>
+      <DefaultText>[EN] "I understand."
+[ZH] “我明白。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>38</ID>
+      <DefaultText>[EN] "She stopped being my sister long ago."
+[ZH] “她早就不是我的妹妹了。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>39</ID>
+      <DefaultText>[EN] "Are you sure?"
+[ZH] “你确定吗？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>40</ID>
+      <DefaultText>[EN] "I may have misspoken."
+[ZH] “我可能搞错了。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>41</ID>
+      <DefaultText>[EN] "Yes. I haven't met her before."
+[ZH] “是的。我没有见过她。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>42</ID>
+      <DefaultText>[EN] "As you say, then. But I warn you, it would be... unfortunate, should I learn differently from anywhere else."
+[ZH] “那好吧。但是我警告你，如果我听到的消息不是这样的话，那你就……自求多福吧。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>43</ID>
+      <DefaultText>[EN] "What I ask is no simple thing. But this is the only way I can keep your soul safe."
+[ZH] “我要求的事并不容易。但这是保护你灵魂的唯一方法。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>44</ID>
+      <DefaultText>[EN] "She has become something new and terrible to all of us now."
+[ZH] “现在她已经不是以前的那个人了，而且对我们也极为不利。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>45</ID>
+      <DefaultText>[EN] "I am trusting you to remain loyal to the gods in this. If you do not, you will have greater powers than me to answer to."
+
+After a moment, he adds, "But you will answer to me as well."
+[ZH] “我信任你会对众神保持忠诚。如果你背叛，你就要给比我更强大的存在们作出交代。”
+
+过了一会儿，他说到，“但你同样也要给我一个交代。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>46</ID>
+      <DefaultText>[EN] "I understand, Your Eminence..."
+[ZH] “我明白的，阁下……”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>47</ID>
+      <DefaultText>[EN] "You told me once that you had never met Iovara. Now you will tell me the truth."
+
+Thaos stares into your eyes. He seems never to blink. A rush of panic spreads through your body and you can feel the sweat beginning to seep through your skin. You want to be anywhere else but there is no escaping his gaze.
+[ZH] “你曾经告诉过我你从未见过爱欧瓦拉。现在告诉我实话。”
+
+撒奥斯盯着你的眼睛。他好像从未眨眼。恐惧蔓延了你的身体，你能感受到你的汗水开始渗透到你的皮肤下面。你想要逃离，但是他却紧紧盯着你。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>48</ID>
+      <DefaultText>[EN] "You are wise to be forthcoming with me. I am willing to forget your prior... lapse in memory."
+[ZH] “跟我说实话才是明智的。我会忘记你之前的……健忘。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>49</ID>
+      <DefaultText>[EN] Trigger Conv Node 49
+[ZH] </DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>50</ID>
+      <DefaultText>[EN] "No, we never met."
+[ZH] “不，我们从没见过。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>51</ID>
+      <DefaultText>[EN] "That is for the best. She has been using her prior relationships with our members to manipulate them."
+[ZH] “这样最好。她一直利用之前与我们成员的关系煽动他们。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>52</ID>
+      <DefaultText>[EN] Thaos looks at you, waiting.
+[ZH] 撒奥斯看着你，等待着。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+  </Entries>
+</StringTableFile>

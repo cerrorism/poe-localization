@@ -1,0 +1,667 @@
+<?xml version="1.0" encoding="utf-8"?>
+<StringTableFile xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <Name>conversations\01_defiance_bay_copperlane\01_cv_helig</Name>
+  <EntryCount>88</EntryCount>
+  <Entries>
+    <Entry>
+      <ID>1</ID>
+      <DefaultText>[EN] A lone figure in tattered robes shuffles across the chamber, muttering under its breath. As you approach, the figure halts and swivels its head toward you.
+[ZH] 一个穿着破烂长袍的高高人影蹒跚走过房间，一边嘴里咕哝着什么。你走上前时，那人影停下动作，朝你转过头。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>4</ID>
+      <DefaultText>[EN] Its haggard visage is a labyrinth of wrinkles and sores overgrown by a moss-like beard.
+
+"What's this? Who disturbs Helig's work?" Its voice rattles and gurgles like that of a drowning man.
+[ZH] 他憔悴的面容上是迷宫般的皱纹和溃疡，上面长满了苔藓般的胡子。
+
+“这是干嘛？谁干扰了赫里格的工作？”它的声音夹杂着卡嗒卡嗒声，就像溺水的男人一样。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>12</ID>
+      <DefaultText>[EN] "I was just exploring the catacombs."
+[ZH] “我不过是在探索地下墓穴。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>13</ID>
+      <DefaultText>[EN] "You're Helig? Dalton sent me to look for Rowyna."
+[ZH] “你是赫里格？达尔顿派我来找罗维娜。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>15</ID>
+      <DefaultText>[EN] He leans back and bursts into raucous laughter. His threadbare robes drift apart, revealing an amulet - and a ragged wound running from chest to throat. It spatters a black, viscous fluid on the floor with every cackle. 
+[ZH] 他往后一靠，发出一阵粗声的大笑。他的破长袍敞开，露出了护身符——还有一条锯齿状的从胸部到喉咙的伤疤。他每笑一声，伤疤就喷出一种黑色的粘液到地上。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>16</ID>
+      <DefaultText>[EN] "That old fool is still alive? I do hope he still doesn't bear a grudge for that... incident. It was so very long ago." 
+[ZH] “那老蠢货还活着？我真心希望他不要对那次事件怀恨在心。那件事已经过去都这么久了。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>17</ID>
+      <DefaultText>[EN] "You may want to get that looked at."
+[ZH] “你应该治一下那里。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>18</ID>
+      <DefaultText>[EN] "What happened to you?"
+[ZH] “你怎么了？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>21</ID>
+      <DefaultText>[EN] "What, this?" He points a gnarled thumb at the wound. "Heh. A long story." 
+[ZH] “哪里，这儿？”他用粗糙的拇指指向伤口。“嗨。说来话长。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>26</ID>
+      <DefaultText>[EN] [Attack] "I don't know what you are, but I'll send you back to the grave."
+[ZH] [攻击]“我不知道你是什么东西，但我将送你回坟墓。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>38</ID>
+      <DefaultText>[EN] "What can you tell me about Dalton? "
+[ZH] “关于达尔顿你知道些什么？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>39</ID>
+      <DefaultText>[EN] "Only that it's a miracle - or a joke - of the gods that he's still alive." He picks a bloodied crust from his beard. "The only thing he loved more than his fetching lieutenant was the idea of his own legend."
+[ZH] “只有一点：他还活着，这简直是众神的奇迹——或者说玩笑。”他从胡子那里剥起一片血痂。“相比他那迷人的中尉，他更喜欢的东西只有一样，那就是幻想自己能成为传说。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>40</ID>
+      <DefaultText>[EN] "Dalton believes that Rowyna is in the catacombs."
+[ZH] “达尔顿相信罗维娜就在地下墓穴里。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>41</ID>
+      <DefaultText>[EN] "He claims to hear her voice."
+[ZH] “他声称听见了她的声音。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>42</ID>
+      <DefaultText>[EN] He seems to restrain another bout of chuckling. "Oh, you could say that. If you were to retrieve my grimoire from Moedred, I'll let you in on the secret."
+[ZH] 他好像克制住了又一阵的发笑。“哦，你可以这么说。如果你能帮我从莫德雷德那儿拿回我的魔典，我就告诉你有关此事的秘密。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>49</ID>
+      <DefaultText>[EN] "Why do you disturb me?"
+[ZH] “你为什么打扰我？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>50</ID>
+      <DefaultText>[EN] The figure aims a gnarled finger at the door. "Then go. And thank your gods I'm not hungry."
+[ZH] 人影用粗糙的手指指向木门。“那么走开。感谢你的神明吧，我现在不饿。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>51</ID>
+      <DefaultText>[EN] "All right. What do you need me to do?"
+[ZH] “好吧。你想让我做什么？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>52</ID>
+      <DefaultText>[EN] [Attack] "No bargain. I'll find Rowyna without you."
+[ZH] [攻击]“少跟我讨价还价。不用你，我也会找到罗维娜。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>53</ID>
+      <DefaultText>[EN] The wound oozes as he chuckles. "Oh, I'm sure. She never did know when to hold her tongue."
+[ZH] 他轻笑时，伤口渗出了液体。“哦，我相信。她从不知道什么时候该闭嘴。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>56</ID>
+      <DefaultText>[EN] "On your way to Brackenbury Sanitarium, then. Bring me my grimoire and my revenge, and you can have your Rowyna." He chokes on a burbling chuckle.
+[ZH] “那么，你快去蕨堡区疗养院。带回我的魔典、帮我报仇，你就能带走罗维娜了。”他边笑边呛。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>61</ID>
+      <DefaultText>[EN] "I'll make a deal with you. I can help you find Rowyna, but I need you to visit an animancer named Moedred first."
+[ZH] “我来跟你做个交易。我能帮你找到罗维娜，但是首先你得去拜访一个铸魂师，名字是莫德雷德。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>62</ID>
+      <DefaultText>[EN] "Moedred is already dead."
+[ZH] “莫德雷德已经死了。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>63</ID>
+      <DefaultText>[EN] Helig lets out a bubbling hiss of frustration. "That thrice-cursed quacksalver! Robbing me of my life and my vengeance." He doubles over, clutching at his stomach. "The only thing I was looking forward to more than..."
+[ZH] 赫里格受挫地嘁了一声。“那个挨千刀的江湖骗子！夺走了我的生命，还有我的复仇。”他按着自己的肚子，弯下腰。“那是我唯一期待的事情，除了……”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>66</ID>
+      <DefaultText>[EN] "What are those creatures behind you?"
+[ZH] “你身后那些生物是什么？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>67</ID>
+      <DefaultText>[EN] "Just a few personal projects. Sorry souls stuck in their mortal shells. Their flesh is as dead as mine, though their minds are not as well maintained."
+[ZH] “只是些个人事业。困在凡人躯壳里的可怜灵魂。尽管他们的心灵没有像我那样很好地保持下来，他们的肉体却也如我的一样没有生机。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>68</ID>
+      <DefaultText>[EN] "They flock to me like wurms to drakes. They're not half as intelligent, but..." He watches as one stumbles into a desk. "They serve for amusement."
+[ZH] “他们如幼龙聚集到亚龙旁边一样聚集到我身边。他们没有幼龙的一半聪明，但是……”他看着其中一个撞到书桌。“他们是因为开心才服侍我。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>69</ID>
+      <DefaultText>[EN] "Did you find my grimoire?"
+[ZH] “你找到我的魔典了吗？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>70</ID>
+      <DefaultText>[EN] "Not yet."
+[ZH] “还没。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>71</ID>
+      <DefaultText>[EN] "You lied to me."
+[ZH] “你撒谎。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>72</ID>
+      <DefaultText>[EN] "I opened Moedred's chest, if that's what you mean..."
+[ZH] “我打开了莫德雷德的箱子，你真正关心的是那个吧……”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>73</ID>
+      <DefaultText>[EN] "Don't come back until you have it."
+[ZH] “除非你拿到它否则别回来。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>74</ID>
+      <DefaultText>[EN] Helig feigns shock and places one rotting hand on his chest. "I didn't lie... I just forgot to mention the wicht girl in the trunk."
+[ZH] 赫里格假装很震惊，还把一只烂手放到胸上。“我没有骗你……我只是忘记跟你提及那个箱子里的女鬼童了。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>75</ID>
+      <DefaultText>[EN] He places his hands on the table and leans forward. "Tell me everything. The look on his face. The sound of his screams." He closes his eyes and clasps his gnarled hands together. "I want to bask in every glorious detail."
+[ZH] 他把手放到桌上往前靠。“把一切都告诉我。他脸上的神情。他的尖叫声。”他闭上眼睛，把粗糙的两手扣在一起。“我要享受每一个有趣的细节。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>76</ID>
+      <DefaultText>[EN] "She tore him to pieces. I'm not sure which was louder - his agonized cries or cracking bones."
+[ZH] “她把他撕成了碎片。我不确定哪种声音更大——他痛苦的喊叫声还是骨头的爆裂声。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>77</ID>
+      <DefaultText>[EN] "That wasn't part of our agreement."
+[ZH] “那不属于我们约定的内容。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>78</ID>
+      <DefaultText>[EN] [Attack] "You're going to pay."
+[ZH] [攻击]“你要付出代价。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>79</ID>
+      <DefaultText>[EN] "Where's your sense of humor?" His shoulders shake with mirth. "At least you've given me a good laugh. And now for your reward."
+
+He removes his amulet and hands it to you.
+[ZH] “你的幽默感哪去了？”他的肩膀随着欢笑抖动起来。“至少你给了我很多乐子。现在我给你报酬。”
+
+他拿下护符交给你。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>80</ID>
+      <DefaultText>[EN] Helig bursts into laughter, spewing bilious fluid. He dances a halting, awkward caper before settling his mad eyes on you again.
+
+"I doubt I've ever had this much fun, even in life." He removes his amulet and hands it to you. "And now, your reward."
+[ZH] 赫里格突然大笑起来，嘴里喷出令人作呕的液体。他蹒跚而笨拙地手舞足蹈，然后又把目光盯到你身上。
+
+“我恐怕从没这么开心过，哪怕是活着的时候。”他拿下护符交给你。“现在，给，你的报酬。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>82</ID>
+      <DefaultText>[EN] "You asked for Rowyna, and here she is. Small enough to carry with you." He chuckles again. "She was a formidable warrior, and now her soul is a formidable talisman. It's served me well these years, but I've moved on to bigger and better things." He waves a hand at the texts and runes on his table.
+[ZH] “你问我要罗维娜，她就在这里。小型得可以让你随身带走。”他又轻声地笑。“她曾是个令人敬畏的战士，如今她的灵魂是个强大的护身符。这些年来它都很好地保护着我，但我有了更大更好的东西了。”他挥手指向桌子上的文字和符文。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>85</ID>
+      <DefaultText>[EN] "Imagine it - another lifetime to study the power and dimensions of death."
+[ZH] “想像一下——又是可以研究死亡的力量和深度的一辈子时间。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>86</ID>
+      <DefaultText>[EN] "I was one of the first animancers in the Dyrwood. Practiced necromancy, too, which is what put Dalton and his Northwatch Rangers on my trail." He cackles, making a wet, burbling sound.
+[ZH] “我曾是鹿林最早的铸魂师之一。也练习过死灵术，这就是达尔顿和他的北部岗哨游侠们要来追杀我的原因。”他咯咯笑着，发出一种潮湿的汩汩声。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>87</ID>
+      <DefaultText>[EN] "When animancy started gaining popularity, I came to Defiance Bay in hopes of finding a place where my research would meet with more acceptance. Worked at the Brackenbury Sanitarium for a few months when I met Moedred." He spits a glob of black blood on the floor.
+[ZH] “当铸魂学开始日益受欢迎的时候，我怀着能找到一个更接纳我的研究的地方的希望，来到了反抗湾。我遇到莫德雷德时，已经在蕨堡区疗养院工作了几个月了。”他朝地上吐了一团黑血。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>90</ID>
+      <DefaultText>[EN] "Let's just say Moedred and I didn't see eye to eye. Got so bad we were threatening to kill each other on a daily basis. Obviously, that bastard made good on his threat." He runs a jagged fingernail along his oozing wound. "Sank a dagger into my chest while I was sleeping and dumped my body in the catacombs."
+[ZH] “这么说吧，莫德雷德和我就是互相看不顺眼。我们关系如此坏，以至于每天都威胁着要杀了对方。显然，那混蛋后来真的将他的威胁付诸实施了。”他用锯齿状的指甲摸着他流血的伤口。“我睡觉时他往我胸口刺进了一把匕首，然后把我丢进了地下墓穴。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>91</ID>
+      <DefaultText>[EN] "You look good. For a dead man." 
+[ZH] “你看起来气色不错。对于一个死人来说。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>92</ID>
+      <DefaultText>[EN] "You used animancy to save yourself?"
+[ZH] “你使用了铸魂学来拯救自己？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>93</ID>
+      <DefaultText>[EN] "I'd preserved my mind and my memories with Engwithan magic and a few timely preparations."
+
+He looks at his rotting hands. "Yet now my soul is anchored to this decaying husk."
+[ZH] “我使用英格维仙魔法和一些及时的准备工作保存住了我的心灵和记忆。”
+
+他看着自己腐朽的双手。“可是现在我的灵魂却被固定在这具腐烂中的躯壳上了。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>94</ID>
+      <DefaultText>[EN] His claw-like hands clench into fists. "Moedred stole a life from me and left me with this wrecked corpse. And this craving." He clutches at his stomach and glances at you hungrily, but only for a second.
+[ZH] 他爪子般的双手握成了拳头。“莫德雷德偷走了我的一条命，把我留在这具烂掉的尸体里受苦。还有这种渴求。”他攥住自己的腹部饥饿地看着你，但是只持续了一秒。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>95</ID>
+      <DefaultText>[EN] "In the Brackenbury district. Most of the animancy research in the city begins and ends there. My experiments made some of the other animancers... uncomfortable, but they bore fruit, and I was left to my work without interference. That is, by everyone save Moedred."
+[ZH] “在蕨堡区。城市里绝大多数铸魂学研究，都在那开始，也在那结束。我的实验让其他有些铸魂师感到……不适，但是它们都有确实的成果，于是我得以不受干扰地开展工作。没人干扰，但除了莫德雷德。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>96</ID>
+      <DefaultText>[EN] "Even so, it merely anchored my soul to this decaying husk. Nothing like the life that was stolen from me." Helig lets out a rattling sigh. 
+
+"And yet you see what a little Engwithan magic can do. My mind is my own, my memory is fresh, and my work can continue. And Moedred..." 
+[ZH] “尽管如此，也只能勉强把我的灵魂固定到这具腐朽的躯壳上。没什么比得上我那被偷走的生命。”赫里格轻松地叹了口气。
+
+“不过你倒是看到了，一点点英格维仙魔法能做什么。我的心灵是我自己的，我的记忆是清晰的，我的工作还能继续。而莫德雷德……”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>97</ID>
+      <DefaultText>[EN] "How did you lose your grimoire?"
+[ZH] “你是怎么丢失你的魔典的？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>99</ID>
+      <DefaultText>[EN] "Now, like so many things, it passes to the next generation. Use it as you see fit, or give it to that miserable old sap, Dalton."
+
+He shrugs his bony shoulders and returns to his work. "Whatever you decide, our business is ended."
+[ZH] “现在，正如很多东西一样，它就传给下一代了。随你怎么用，或者把它送给那个可悲的老傻瓜，达尔顿。”
+
+他耸了耸瘦肩又回到工作中去。“不管你怎么选，反正我们的交易结束了。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>101</ID>
+      <DefaultText>[EN] "Moedred told me about your experiments. I can't let your 'research' continue." 
+[ZH] “莫德雷德把你的实验告诉了我。我不能让你的‘研究’继续下去。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>102</ID>
+      <DefaultText>[EN] "Farewell." 
+[ZH] “再会吧。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>105</ID>
+      <DefaultText>[EN] "He said you killed Rowyna and the rest of the Northwatch Rangers." 
+[ZH] “他说你杀了罗维娜和其余的北部岗哨游侠。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>106</ID>
+      <DefaultText>[EN] "Did he mention that they hunted me down like a rabid dog?" He adjusts his moth-eaten robes. "I just wanted to continue my studies. Attitudes towards animancy were not what they are now. And necromancers have never met with much acceptance." 
+[ZH] “他可曾提起他们就像猎杀疯狗一样追杀我？”他理了理被飞蛾蛀坏的长袍。“我只想继续我的研究。对铸魂学的态度已经同过去大为不同了。而死灵法师们则从来没怎么被人接受。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>107</ID>
+      <DefaultText>[EN] "But they're corpses now, and so am I. Surely that's all well enough behind us."
+[ZH] “但他们已经成了尸体，而我也是。这样就让生前之事都过去吧。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>108</ID>
+      <DefaultText>[EN] "Do you know where Rowyna is?" 
+[ZH] “你知道罗维娜在哪里吗？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>109</ID>
+      <DefaultText>[EN] [Attack] "You'll pay for those deaths." 
+[ZH] [攻击]“你要为杀死他们付出代价。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>112</ID>
+      <DefaultText>[EN] "Moedred keeps all that is precious to him in a trunk in his laboratory. Just as he stole my grimoire..." He offers you a key with a claw-like hand.
+[ZH] “莫德雷德把他所有的珍贵东西放在他实验室的行李箱内。我的魔典也被他偷走放在那里……”他用爪子般的手交给你一个钥匙。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>113</ID>
+      <DefaultText>[EN] Helig lets out a bubbling hiss of frustration. "You sound just like him. No ambition, stuck on his pet project and his self-righteous sense of ethics."
+[ZH] 赫里格烦躁地嘁了一声。“你听起来跟他一模一样。毫无野心，只会抱着他那宠物项目和那套自以为是的道德标准。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>123</ID>
+      <DefaultText>[EN] "Oh, no." Helig waves a half-rotted hand. "This is magic. And it took a great deal of... rather timely preparation, I must say." 
+[ZH] “哦，不是的。”赫里格摇着烂掉一半的手。“这是魔法。而且这需要……相当及时的准备，我必须这么说。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>126</ID>
+      <DefaultText>[EN] "I spoke to Moedred. He doesn't have your grimoire." 
+[ZH] “我跟莫德雷德说了。他没有你的魔典。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>127</ID>
+      <DefaultText>[EN] "If it were left to people like Moedred, animancy would be little more than sorting Engwithan pottery. We'd be as stuck in time as those hut-dwellers." He gestures at the table in front of him. "Everyone wants immortality, but nobody wants to know what it costs."
+[ZH] “要是让像莫德雷德那种人主导，铸魂学不过是在打点英格维仙陶器罢了。我们会像那些野人一样停滞不前。”他指了指面前的桌子。“人人都想要长生不死，却没人愿意知道那要付出什么代价。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>128</ID>
+      <DefaultText>[EN] A tremor passes through him. He clutches at his stomach. "Costs, indeed. There's a purpose yet that you can serve."
+[ZH] 他身体颤抖了一下，攥住肚子。“代价，是呢……你还是有点用处。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>129</ID>
+      <DefaultText>[EN] "I killed Moedred for you." 
+[ZH] “我替你杀了莫德雷德。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>130</ID>
+      <DefaultText>[EN] Helig's grooved brow furrows. "You what?" His hooked fingers claw through his beard. "The whole point was to make him suffer, you fool. Moedred may have robbed me of my life, but you've robbed me of my satisfaction."
+[ZH] 赫里格皱起原本就满是皱纹的额头。“你什么？”他用钩子般的手指抓着胡子。“关键是要让他受折磨，你个蠢货。莫德雷德是夺走了我的生命，但是你夺走了我的乐趣。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>134</ID>
+      <DefaultText>[EN] Helig lets out a bubbling hiss of frustration. "There's not much fun in a joke if you have to explain it, is there?" 
+[ZH] 赫里格受挫地嘁了一声。“要是你必须解释一个玩笑，那它就不好笑了，对吧？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>137</ID>
+      <DefaultText>[EN] He tugs a few hairs out of his beard. "If you can't fulfill my need for vengeance, then you'll have to serve another purpose." A dried and shriveled tongue darts over his cracked lips. "I'm afraid a fierce hunger was awakened along with me."
+[ZH] 他拔下了几根胡子。“既然你不能完成我复仇的愿望，那你得再帮我个别的忙。”一条干瘪皱缩的舌头从他裂开的嘴唇中伸出。“恐怕和我一同醒来的，还有强烈的饥饿感。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>138</ID>
+      <DefaultText>[EN] A shriveled tongue lashes his cracked lips. "Of course, there's still the matter of this... other hunger. You'll do nicely, I think." He crooks his fingers and rushes at you.
+[ZH] 一条干瘪皱缩的舌头舔着他裂开的嘴唇。“当然，还有这么一件事尚未解决……另一种饥饿。我想，你就很不错。”他伸爪冲向你。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>139</ID>
+      <DefaultText>[EN] "If Moedred killed you, how are we having this conversation?"
+[ZH] “既然莫德雷德杀了你，我们怎么能彼此对话呢？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>140</ID>
+      <DefaultText>[EN] "You're standing here now."
+[ZH] “你不正站在这儿么。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>141</ID>
+      <DefaultText>[EN] "If there's nothing else, be on your way."
+[ZH] “要是没别的事，你就走吧。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>142</ID>
+      <DefaultText>[EN] "What are you doing down here?"
+[ZH] “你在这做什么？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>143</ID>
+      <DefaultText>[EN] "Research. A hodgepodge of animancy and necromancy. I have peace and quiet as well as an... abundant supply of subjects."
+[ZH] “因为我做研究。铸魂学和死灵术的大杂烩。我拥有宁静和丰富的……实验用品供给。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>144</ID>
+      <DefaultText>[EN] "What if I just beat the secret out of you?"
+[ZH] “你是要我打你才肯说吗？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>145</ID>
+      <DefaultText>[EN] He smirks. "You could try, but then you'll just end up dead."
+[ZH] 他得意地笑了笑。“你可以试试，不过然后你会死得很惨。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>146</ID>
+      <DefaultText>[EN] "So, do we have a bargain? My grimoire for Rowyna?"
+[ZH] “那么，我们说定了？我的魔典换罗维娜？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>147</ID>
+      <DefaultText>[EN] "I didn't lose it, it was stolen from me."
+[ZH] “我没弄丢它，只是被偷了。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>148</ID>
+      <DefaultText>[EN] Trigger Conv Node 148
+[ZH] </DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>149</ID>
+      <DefaultText>[EN] Helig lets out a bubbling hiss of frustration. "There's not much fun in a joke if you have to explain it, is there? I was certain you of all people could appreciate a little jape." 
+[ZH] 赫里格受挫地嘁了一声。“要是你必须解释一个玩笑，那它就不好笑了，对吧？我敢肯定所有人当中，你是最能开得起一个小玩笑的。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>150</ID>
+      <DefaultText>[EN] "And you of all people are offended?" Helig feigns shock and places one rotting hand on his chest. "I didn't lie... I just forgot to mention the wicht girl in the trunk."
+[ZH] “而在所有人当中，你居然好意思感到被冒犯？”赫里格假装很震惊，还把一只烂手放到胸上。“我没有骗你……我只是忘记跟你提及那个箱子里的女鬼童了。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>151</ID>
+      <DefaultText>[EN] "I knew you had a sense of humor."
+
+Helig bursts into laughter, spewing bilious fluid. He dances a halting, awkward caper before settling his mad eyes on you again.
+
+"I doubt I've ever had this much fun, even in life." He removes his amulet and hands it to you. "And now, your reward."
+[ZH] “我就知道你有幽默感。”
+
+赫里格突然大笑起来，嘴里喷出令人作呕的液体。他蹒跚而笨拙地手舞足蹈，然后又把目光盯到你身上。
+
+“我恐怕从没这么开心过，哪怕是活着的时候。”他拿下护符交给你。“现在，给，你的报酬。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>152</ID>
+      <DefaultText>[EN] Helig bursts into laughter, spewing bilious fluid. He dances a halting, awkward caper before settling his mad eyes on you again.
+
+"I'd say you've enjoyed this almost as much as I have." He removes his amulet and hands it to you. "But now, your real reward."
+[ZH] 赫里格突然大笑起来，嘴里喷出令人作呕的液体。他蹒跚而笨拙地手舞足蹈，然后又把目光盯到你身上。
+
+“我恐怕从没这么开心过，哪怕是活着的时候。”他拿下护符交给你。“但现在嘛，给，你真正的报酬。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>153</ID>
+      <DefaultText>[EN] "I thought you had a sense of humor." His shoulders shake with mirth. "At least you've given me a good laugh. And now for your reward."
+
+He removes his amulet and hands it to you.
+[ZH] “我还以为你有幽默感呢。”他的肩膀随着欢笑抖动起来。“至少你给了我很多乐子。现在该给你报酬了。”
+
+他拿下护符交给你。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>154</ID>
+      <DefaultText>[EN] "Where's your sense of humor? Am I to believe you're offended by a little nastiness?" His shoulders shake with mirth. "At least you've given me a good laugh. And now for your reward."
+
+He removes his amulet and hands it to you.
+[ZH] “你的幽默感哪去了？我该相信你居然因为中了一个小小的下流招数就感到被冒犯了吗？”他的肩膀随着欢笑抖动起来。“至少你给了我很多乐子。现在我给你报酬。”
+
+他拿下护符交给你。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>156</ID>
+      <DefaultText>[EN] Helig lets out a bubbling hiss of frustration. "You're even more self-righteous than he is."
+[ZH] 赫里格受挫地嘁了一声。“你甚至比他更自以为是。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>157</ID>
+      <DefaultText>[EN] "Did I offend your delicate sensibilities?" Helig feigns shock and places one rotting hand on his chest. "I didn't lie... I just forgot to mention the wicht girl in the trunk."
+[ZH] “我是否冒犯了你脆弱的情感？”赫里格假装很震惊，还把一只烂手放到胸上。“我没有骗你……我只是忘记跟你提及那个箱子里的女鬼童了。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+  </Entries>
+</StringTableFile>

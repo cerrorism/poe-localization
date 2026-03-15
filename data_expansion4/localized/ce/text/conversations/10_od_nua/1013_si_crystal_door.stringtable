@@ -1,0 +1,298 @@
+<?xml version="1.0" encoding="utf-8"?>
+<StringTableFile xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <Name>conversations\10_od_nua\1013_si_crystal_door</Name>
+  <EntryCount>41</EntryCount>
+  <Entries>
+    <Entry>
+      <ID>1</ID>
+      <DefaultText>[EN] A large, ornate Engwithan door stands before you. To either side rest large crystals, glowing with a faint light. You feel a peculiar change in the air, as if some presence were nearby, yet there is nobody to be seen. 
+[ZH] ​一扇巨大的华丽的英格维仙大门矗立在你眼前，门的两侧各有一块散发着微光的巨大水晶。空气中出现一种异样的变化，仿佛有某种存在正在靠近，却看不见任何人影。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>2</ID>
+      <DefaultText>[EN] You hear a whisper, emerging as from thin air, from the general direction of the door. It grows, in both volume and number - many voices, speaking quietly. 
+[ZH] ​你听见一道低语，仿佛从空气中凭空出现，自门的方向传来。声音渐强，数量也愈来愈多——无数细语同时响起，争先恐后地挤进你耳中。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>3</ID>
+      <DefaultText>[EN] The voices seem to surround you, merging into a low and rumbling sound you feel in your chest. They speak quickly and harshly in a language you do not understand. Yet something about the sounds stirs an itching in your mind, a faint recognition that seems more memory than conscious thought. Try as you might to focus upon it, that memory slips out of reach, and you feel it will take more than effort to unlock it.
+
+After several moments, the voices pause in their recitation, as if expecting a response. 
+[ZH] ​这些声音似乎在你周围环绕，汇聚成一种低沉而隆隆的声音，在你胸中回荡。它们用你听不懂的语言快速而刺耳地交谈着。然而，这些声音却让你脑海中泛起一丝涟漪，你隐约觉得自己认识这些声音。尽管你想努力专注地去听，但那记忆却很快就消失了，你感觉到要解开它需要的不仅仅是更多的努力。
+
+过了一会儿，那些声音停止了，似乎在等待你的回答。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>4</ID>
+      <DefaultText>[EN] "...Hello?" 
+[ZH] ​“……哈啰？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>12</ID>
+      <DefaultText>[EN] Leave.
+[ZH] ​离开。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>13</ID>
+      <DefaultText>[EN] Speak the phrase the banshee spoke: "Carith! Exter naolus Od Nua!" 
+[ZH] ​念出哀妖说过的咒语：“Carith! Exter naolus 奥德·努亚!”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>14</ID>
+      <DefaultText>[EN] Examine the door.
+[ZH] [检查大门]</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>15</ID>
+      <DefaultText>[EN] Worn smooth by the passage of time, the door bears no obvious means of opening it. There is no place for a key, nor any handle. It seems you'll have to try something else.
+[ZH] ​石门经岁月磨蚀，表面早已光滑如镜。上头看不见任何打开机关——既无钥匙孔，也无门把，似乎得另寻他法。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>16</ID>
+      <DefaultText>[EN] Try to open the door.
+[ZH] ​尝试推门。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>17</ID>
+      <DefaultText>[EN] You push and shove and pull, but the door is far too heavy, and there is no obvious means of opening it. 
+[ZH] ​你试着推、拉、拽，但门沉如山岳，纹风不动，毫无打开迹象。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>24</ID>
+      <DefaultText>[EN] The voice emits a thundering string of syllables, apparently angered. 
+[ZH] ​石门传出一连串轰鸣的音节，声音中隐含怒意。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>25</ID>
+      <DefaultText>[EN] You feel a sudden arcing lash of pain, as the door sends a wave of energy against you. The voice falls silent. 
+[ZH] ​下一刻，你感到一阵电光火石般的剧痛掠过全身，石门对你释放出一道能量冲击。声音随之归于沉寂。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>28</ID>
+      <DefaultText>[EN] You get no answer. The door stands still and silent. 
+[ZH] ​你没有得到回答。大门安静的立在那里。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>32</ID>
+      <DefaultText>[EN] [Speak to the voice.]
+[ZH] ​[对着声音的主人说话]</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>45</ID>
+      <DefaultText>[EN] "Door, open." 
+[ZH] ​“芝麻开门。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>47</ID>
+      <DefaultText>[EN] Try something else.
+[ZH] ​试试其它方法。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>76</ID>
+      <DefaultText>[EN] In moments it has become a chaotic hiss of voices, each vying to be heard. But as you listen, the voices begin to settle into a cadence, and then into words - a phrase spoken by many at once.
+[ZH] ​不消片刻，这些呢喃已化作混乱嘶鸣，每一道声音都渴望被听见。但当你专心倾听，它们开始慢慢统一节奏，并最终聚合为一句齐声低诵的话语：</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>77</ID>
+      <DefaultText>[EN] "I wish to speak to the Master Below." 
+[ZH] ​“我想和下域之主谈谈。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>78</ID>
+      <DefaultText>[EN] "Let me through!" 
+[ZH] ​“让我过去！”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>79</ID>
+      <DefaultText>[EN] "Beneath stone and weight of years rests one who would slay Death." 
+[ZH] ​“石压岁月，其下沉睡者，誓斩死神。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>80</ID>
+      <DefaultText>[EN] "Who comes to wake him?" 
+[ZH] ​“谁胆敢打扰他？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>81</ID>
+      <DefaultText>[EN] "I am enemy to Od Nua. My sword arm is pledged against his followers. My soul is sworn to this purpose."
+[ZH] ​“吾乃奥德·努亚之敌，吾剑誓斩其仆，吾魂献于此志。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>82</ID>
+      <DefaultText>[EN] "I am servant to Od Nua. My sword arm is pledged against his enemies. My soul is sworn to his purpose." 
+[ZH] ​“吾乃奥德·努亚之仆，吾剑誓斩其敌，吾魂献于其志。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>83</ID>
+      <DefaultText>[EN] The voices seem to draw in breath. You hear the rumble of stone... 
+[ZH] ​声音仿佛在屏息，石门内传出轰然石响……</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>84</ID>
+      <DefaultText>[EN] ...and the door slides open. The crystals to either side of it dim, and with the light go the voices, fading first into murmuring whispers and then silence. The path is clear.
+[ZH] ​……石门缓缓滑开，两侧水晶的光芒渐暗。随着光芒消逝，那些声音也消融于空气之中，先是低语，终归寂静。道路已然打开。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>85</ID>
+      <DefaultText>[EN] Once more the buzzing swarm of discordant voices rises around you. As one, they speak: 
+[ZH] ​不和谐的嗡嗡声群再一次环绕着你。他们融为一体说着：</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>86</ID>
+      <DefaultText>[EN] Once more the buzzing swarm of discordant voices rises around you. As one, they speak, in ancient and forgotten words you have no understanding of. 
+[ZH] ​不和谐的嗡嗡声群再一次环绕着你。他们融为一体说着，用的是一种你完全不懂的古老的被遗忘的词语。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>87</ID>
+      <DefaultText>[EN] You feel a peculiar chill in the air, and the voices grow sharp and terse. "Here pass no traitors."
+[ZH] ​空气冷冽如霜，声音变得锐利而短促：“叛徒不得通行。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>88</ID>
+      <DefaultText>[EN] You are struck by a sudden, lashing arc of energy from the door. It is a sharp, piercing pain - but after a few moments, only the memory of it lingers. The voices quiet and fade, leaving you alone. 
+[ZH] ​你遭到石门发布的能量打击——如针刺骨，锐痛难当。几秒过后，只余余痛记忆，而周遭的声音早已消逝。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>89</ID>
+      <DefaultText>[EN] "I am [Player Name], rightful lord of Caed Nua." 
+[ZH] ​“我是[Player Name]，努亚堡真正的主人。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>90</ID>
+      <DefaultText>[EN] "An explorer." 
+[ZH] ​“一个冒险者。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>91</ID>
+      <DefaultText>[EN] The voices whisper and murmur - and then fade, so swiftly and suddenly that the silence that follows is jarring. 
+[ZH] ​那些声音低语细诉——然后骤然止息，快得让人措手不及，余下的静默突兀得仿佛震耳欲聋。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>92</ID>
+      <DefaultText>[EN] Examine the door.
+[ZH] ​[检查大门]</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>93</ID>
+      <DefaultText>[EN] Try to force open the door.
+[ZH] ​试着强行开门。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>94</ID>
+      <DefaultText>[EN] Worn smooth by the passage of time, the door bears no obvious means of opening it beyond whatever enchantment lends it voice. There is no place for a key, nor any handle. It seems you'll have to try something else.
+[ZH] ​石门经岁月磨蚀，表面早已光滑如镜。除了赋予它声音的魔法外，上头看不见任何打开机关——既无钥匙孔，也无门把，似乎得另寻他法。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>95</ID>
+      <DefaultText>[EN] You push and shove and pull, but the door does not so much as creak. 
+[ZH] ​你试着推、拉、拽，但是大门连响都不响一声。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>96</ID>
+      <DefaultText>[EN] "I come seeking the Master Below." 
+[ZH] ​“我是来找下域之主的。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>97</ID>
+      <DefaultText>[EN] Nothing follows. It seems you have been dismissed.
+[ZH] ​什么反应也没有。看起来你好像是被忽略了。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>98</ID>
+      <DefaultText>[EN] [Lie.] "I have come to put a stop to Od Nua's reign." 
+[ZH] ​[说谎]“我是来终结奥德·努亚的统治的。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>99</ID>
+      <DefaultText>[EN] Trigger Conv Node 99
+[ZH] </DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>100</ID>
+      <DefaultText>[EN] Trigger Conv Node 100
+[ZH] </DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+  </Entries>
+</StringTableFile>

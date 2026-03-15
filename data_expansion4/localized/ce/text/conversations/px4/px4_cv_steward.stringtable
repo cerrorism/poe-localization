@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<StringTableFile xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <Name>conversations\px4\px4_cv_steward</Name>
+  <EntryCount>3</EntryCount>
+  <Entries>
+    <Entry>
+      <ID>1</ID>
+      <DefaultText>[EN] A scent hangs in the air near the Steward - a warm odor of foreign spices and the musty brine of the sea.
+[ZH] 一股异香萦绕在管家周围——既有异国香料的温暖芬芳，又有海水的潮湿咸味。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>2</ID>
+      <DefaultText>[EN] "Good tidings, my lord."
+[ZH] “大人，好消息。”</DefaultText>
+      <FemaleText>[EN] "Good tidings, my lady."
+[ZH] “夫人，好消息。”</FemaleText>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>3</ID>
+      <DefaultText>[EN] "Your reputation extends far beyond the borders of this keep. We have received tokens from across the Eastern Reach. Though each giver claimed their gift possessed of unique and unusual powers, the legends of these objects, I'm afraid, have been lost to time."
+
+You sense the objects granted to you, each empty and yearning to be used.
+[ZH] “您的名声早已传遍了这座堡垒之外。我们从东方的边陲收到了许多礼物。虽然每位赠送者都声称他们的礼物拥有独特且非凡的力量，但这些物品的传说，恐怕已经随着时间的流逝而遗失了。”
+
+你感觉到这些赠予你的物品，每一个都空空如也，渴望被使用。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+  </Entries>
+</StringTableFile>

@@ -1,0 +1,426 @@
+<?xml version="1.0" encoding="utf-8"?>
+<StringTableFile xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+	<Name>conversations\px1_03_wilderness\px1_03_si_cursed_weapon</Name>
+	<NextEntryID>1</NextEntryID>
+	<EntryCount>68</EntryCount>
+	<Entries>
+		<Entry>
+			<ID>1</ID>
+			<DefaultText>​一道冰冷水幕遮掩着内部的凹室，墙壁上结着霜。正中央是一座粗糙的石座，同样被飞溅的瀑水结冰覆盖。
+
+从石座中伸出一柄十字护手与细长剑身的武器，依照剑柄与剑身的长度判断，这应该是一把穿甲剑。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>2</ID>
+			<DefaultText>​[握住武器并试着拔出]</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>3</ID>
+			<DefaultText>​[告诉[Slot 0]握住武器并试着拔出]</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>4</ID>
+			<DefaultText>​[告诉[Slot 1]握住武器并试着拔出]</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>5</ID>
+			<DefaultText>​[告诉[Slot 2]握住武器并试着拔出]</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>6</ID>
+			<DefaultText>​[告诉[Slot 3]握住武器并试着拔出]</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>7</ID>
+			<DefaultText>​[告诉[Slot 4]握住武器并试着拔出]</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>8</ID>
+			<DefaultText>​[告诉[Slot 5]握住武器并试着拔出]</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>9</ID>
+			<DefaultText>​[离开]</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>10</ID>
+			<DefaultText>​[上前，把武器从石头中拔出来]</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>11</ID>
+			<DefaultText>​谁去？</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>12</ID>
+			<DefaultText>[检查周围环境]</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>13</ID>
+			<DefaultText>​这处凹室与石座几乎已成残迹，冰霜顺着裂缝渗入石缝，地面湿滑难行。
+
+然而，那柄剑——虽仅露出少部分——状况却异常良好，看上去不应该被丢弃在这里。
+
+你一靠近，耳边便传来嘶吼与尖叫，像是无数受难灵魂在哀嚎。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>14</ID>
+			<DefaultText>​这处凹室与石座几乎已成残迹，冰霜顺着裂缝渗入石缝，地面湿滑难行。
+
+然而，那柄剑——虽仅露出少部分——状况却异常良好，看上去不应该被丢弃在这里。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>15</ID>
+			<DefaultText>​[Specified 0]穿过瀑布，在冰冷的水下喘着气，喘息声在狭小的空间中回荡。
+
+当[Specified 0]走近石座时，从剑身上映出瀑布奔流的倒影。
+
+[Specified 0]伸手握住剑柄。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>16</ID>
+			<DefaultText>​十几个疯狂嘶语的声音一拥而上，充满仇恨、恐惧与暴力。
+
+[Specified 0]的心灵受到重创，全身颤抖，几乎无法承受这股怒意。凹室内回响着[Specified 0]压抑不住的呻吟与痛苦低吼。
+
+但[Specified 0]继续握住剑柄，最后终于恢复了注意力。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>17</ID>
+			<DefaultText>​十几个疯狂嘶语的声音一拥而上，充满仇恨、恐惧与暴力。
+
+[Specified 0]的心灵受到重创，全身颤抖，几乎无法承受这股怒意。凹室内回响着[Specified 0]压抑不住的呻吟与痛苦低吼。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>18</ID>
+			<DefaultText>​你穿过瀑布，冰冷的水柱猛然浇淋全身，让你倒抽一口气。喘息声在狭小的空间中回荡。
+
+当你走近石座时，从剑身上映出瀑布奔流的倒影。
+
+你伸手握住剑柄。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>19</ID>
+			<DefaultText>​十几个疯狂嘶语的声音一拥而上，充满仇恨、恐惧与暴力。
+
+你的心灵受到重创，全身颤抖，几乎无法承受这股怒意。凹室内回响着你压抑不住的呻吟与痛苦低吼。
+
+但你继续握住剑柄，最后终于恢复了注意力。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>20</ID>
+			<DefaultText>​十几个疯狂嘶语的声音一拥而上，充满仇恨、恐惧与暴力。
+
+你的心灵受到重创，全身颤抖，几乎无法承受这股怒意。凹室内回响着你压抑不住的呻吟与痛苦低吼。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>21</ID>
+			<DefaultText>​[握住不放]</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>22</ID>
+			<DefaultText>​[放开穿甲剑]</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>23</ID>
+			<DefaultText>​你想松手，但手指像被冻住一样黏在剑柄上。
+
+你拚命挣扎，最终猛地向后一甩，才脱离该剑，摔进积雪中。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>24</ID>
+			<DefaultText>​你咬牙死死握着剑，双臂因用力颤抖。
+
+慢慢地，你勉强稳住心神，杂乱声音也慢慢远去。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>25</ID>
+			<DefaultText>​但就在你呼吸渐趋平稳之时，忽然有一股力量猛地往前拉扯你的双臂。
+
+你感觉自己像是扛着一件沉重而折磨人的负担。
+
+你大概可以拔出这把穿甲剑，但若不用点技巧与准备，代价会很大。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>26</ID>
+			<DefaultText>​[把穿甲剑从石头中拔出来]</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>27</ID>
+			<DefaultText>​[放开穿甲剑]</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>28</ID>
+			<DefaultText>​你颤抖着站起来，拂去身上的雪，气息紊乱，仿佛刚历过一场搏命之战。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>29</ID>
+			<DefaultText>​你尝试松手，却发现有什么东西紧紧束缚着你的指节，使你与剑柄紧紧相连。
+
+你挣扎了整整一分钟，仍无法脱离穿甲剑。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>30</ID>
+			<DefaultText>​你猛然发力，将长剑从石座中拔出——这一幕几乎是蛮力的极致展现。剑身随之震响，发出一声清脆回响。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>31</ID>
+			<DefaultText>​你历经长时间的拉扯与挣扎，终于将长剑从石中拔出。汗水淋漓而下，四肢酸痛不堪。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>32</ID>
+			<DefaultText>​但当你想松开穿甲剑，却发现它依旧牢牢黏在你的掌心。你能感觉到剑中有某种存在正在攫住你的灵魂，与你产生了无形的链接。
+
+当你再度低头望向那剑身时，赫然发现其金属表面上，正浮现出一行行闪耀着光芒的崭新铭文。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>33</ID>
+			<DefaultText>​[握住不放]</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>34</ID>
+			<DefaultText>​但就在[Specified 0]呼吸渐趋平稳之时，忽然有一股力量猛地往前拉扯[Specified 0]的双臂。
+
+[Specified 0]感觉自己像是扛着一件沉重而折磨人的负担。
+
+[Specified 0]大概可以拔出这把穿甲剑，但若不用点技巧与准备，代价会很大。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>35</ID>
+			<DefaultText>​[把穿甲剑从石头中拔出来]</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>36</ID>
+			<DefaultText>​[Specified 0]猛然发力，将长剑从石座中拔出——这一幕几乎是蛮力的极致展现。剑身随之震响，发出一声清脆回响。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>37</ID>
+			<DefaultText>​[Specified 0]历经长时间的拉扯与挣扎，终于将长剑从石中拔出。[Specified 0]汗水淋漓而下，四肢酸痛不堪。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>38</ID>
+			<DefaultText>​但当[Specified 0]松开穿甲剑，却发现它依旧牢牢黏在掌心。剑中有某种存在正在攫住[Specified 0]的灵魂，两者之间产生了无形的链接。
+
+剑身上浮现出一行行闪耀着光芒的铭文。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>39</ID>
+			<DefaultText>​[Specified 0]咬牙死死握着剑，双臂因用力颤抖。
+
+最后，尽管那个声音很吵，但[Specified 0]还是设法让自己精神集中起来。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>40</ID>
+			<DefaultText>​[Specified 0]想松手，但手指像被冻住一样黏在剑柄上。
+
+他拚命挣扎，最终猛地向后一甩，才脱离该剑，摔进积雪中。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>41</ID>
+			<DefaultText>​[Specified 0]想松手，但手指像被冻住一样黏在剑柄上。
+
+她拚命挣扎，最终猛地向后一甩，才脱离该剑，摔进积雪中。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>42</ID>
+			<DefaultText>​[Specified 0]颤抖着站起来，拂去身上的雪，气息紊乱，仿佛刚历过一场搏命之战。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>43</ID>
+			<DefaultText>​[脚踩石座、拔剑]</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>44</ID>
+			<DefaultText>​[放开穿甲剑]</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>45</ID>
+			<DefaultText>​[放开穿甲剑]</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>46</ID>
+			<DefaultText>​[脚踩石座、拔剑]</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>47</ID>
+			<DefaultText>​你站上石座，张开双脚取得支撑，准备以更有力的姿势拔剑。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>48</ID>
+			<DefaultText>​你想要放开剑柄，但你感觉你的手指已经和剑柄冻结在了一起。
+
+你拚命挣扎，最终猛地向后一甩，才脱离该剑，摔进积雪中。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>49</ID>
+			<DefaultText>​在一切弄好之后，你没用多大力气就把它拔了出来。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>50</ID>
+			<DefaultText>​在一切弄好之后，[Specified 0]没用多大力气就把它拔了出来。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>51</ID>
+			<DefaultText>​[Specified 0]想要放开剑柄，但感觉到手指已经和剑柄冻结在了一起。
+
+他拚命挣扎，最终猛地向后一甩，才脱离该剑，摔进积雪中。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>52</ID>
+			<DefaultText>​[Specified 0]尝试松手，却发现有什么东西紧紧束缚着指节，与剑柄紧紧相连。
+
+[Specified 0]挣扎了整整一分钟，仍无法脱离穿甲剑。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>53</ID>
+			<DefaultText>​[Specified 0]想要放开剑柄，但感觉到手指已经和剑柄冻结在了一起。
+
+她拚命挣扎，最终猛地向后一甩，才脱离该剑，摔进积雪中。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>54</ID>
+			<DefaultText>​[Specified 0]站上石座，张开双脚取得支撑，准备以更有力的姿势拔剑。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>55</ID>
+			<DefaultText>​[查看剑身]</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>56</ID>
+			<DefaultText>​剑刃由优质且坚固的钢材锻造而成。当[Specified 0]靠近细看时，发现剑身刻有一段诗句：
+
+“叛徒之命，乃沉眠而不得安息，
+恶行之知，深埋胸臆永不褪去；
+唯有真诚忏悔可抚哀痛之人，
+唯有正义行为能止行刑之刃。”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>57</ID>
+			<DefaultText>​剑刃由优质且坚固的钢材锻造而成。有人竟然把这把剑留在这个石头里，这让人感觉很奇怪。不过，除了这把剑品质很不错之外，[Specified 0]看不出别的东西。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>58</ID>
+			<DefaultText>​[查看剑身]</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>59</ID>
+			<DefaultText>​剑刃由优质且坚固的钢材锻造而成。当你靠近细看时，发现剑身刻有一段诗句：
+
+“叛徒之命，乃沉眠而不得安息，
+恶行之知，深埋胸臆永不褪去；
+唯有真诚忏悔可抚哀痛之人，
+唯有正义行为能止行刑之刃。”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>60</ID>
+			<DefaultText>​剑刃由优质且坚固的钢材锻造而成。有人竟然把这把剑留在这个石头里，这让人感觉很奇怪。不过，除了这把剑品质很不错之外，你看不出别的东西。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>61</ID>
+			<DefaultText>​[施展火焰扇]</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>62</ID>
+			<DefaultText>​[晃动剑身，试图松开它]</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>63</ID>
+			<DefaultText>​[Specified 0]的双手放出热能，将包裹剑身的冰霜熔化了一些。
+
+这似乎让剑身松动了一点点。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>64</ID>
+			<DefaultText>​[Specified 0]以细腻的技巧晃动剑身，小心地撼动剑身。
+
+剑柄略为抬起几寸，但穿甲剑仍深嵌在石中。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>65</ID>
+			<DefaultText>​[施展火焰扇]</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>66</ID>
+			<DefaultText>​你的双手放出热能，将包裹剑身的冰霜熔化了一些。
+
+这似乎让剑身松动了一点点。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>67</ID>
+			<DefaultText>​[晃动剑身，试图松开它]</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>68</ID>
+			<DefaultText>​你以细腻的技巧晃动剑身，小心地撼动剑身。
+
+剑柄略为抬起几寸，但穿甲剑仍深嵌在石中。</DefaultText>
+			<FemaleText/>
+		</Entry>
+	</Entries>
+</StringTableFile>

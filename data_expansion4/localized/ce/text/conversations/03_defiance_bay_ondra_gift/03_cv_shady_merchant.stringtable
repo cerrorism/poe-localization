@@ -1,0 +1,147 @@
+<?xml version="1.0" encoding="utf-8"?>
+<StringTableFile xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <Name>conversations\03_defiance_bay_ondra_gift\03_cv_shady_merchant</Name>
+  <EntryCount>20</EntryCount>
+  <Entries>
+    <Entry>
+      <ID>1</ID>
+      <DefaultText>[EN] A hooded figure leans against a wall. When he notices you draw near, he stands upright and raises his hand to halt your approach.
+[ZH] ​有个带帽的人靠在墙边。他发现你走近后，立即直起身子，并举手示意你停下。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>2</ID>
+      <DefaultText>[EN] "If you know the words, speak them and we can do business. If not, then we are done speaking."
+[ZH] ​“如果知道暗号的话，就说出来，那样我们才能做生意。如果不知道，我们可没什么好谈的。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>3</ID>
+      <DefaultText>[EN] "What words?"
+[ZH] ​“什么暗号？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>4</ID>
+      <DefaultText>[EN] "How about you just give me your business, and I don't crack your skull across the pavement?"
+[ZH] ​“要不你直接跟我说明你的意图，那样的话，我也用不着将你打趴在地。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>5</ID>
+      <DefaultText>[EN] "We have no business, then. Begone."
+[ZH] ​“那我们没什么好谈的。你走吧。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>6</ID>
+      <DefaultText>[EN] The man lowers his hand to his belt where a dagger rests in its sheath.
+[ZH] ​那人伸手摸向皮带，皮带上有着未出鞘的匕首。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>7</ID>
+      <DefaultText>[EN] "You may not have the words, but you have the brawn. Let's do business."
+[ZH] ​“你可能不知道暗号，但你很有威慑力。我们谈谈吧。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>8</ID>
+      <DefaultText>[EN] "Farewell."
+[ZH] ​“再会吧。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>9</ID>
+      <DefaultText>[EN] "Yc Nybeon Eyldfeon."
+[ZH] ​“Yc Nybeon Eyldfeon.”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>10</ID>
+      <DefaultText>[EN] "I apologize for the unpleasantries. I am Curnd, the 'midnight merchant' as some would say."
+[ZH] ​“我为刚才的不愉快道歉。我是库伦德，有人称我为‘午夜商人’。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>11</ID>
+      <DefaultText>[EN] "Now, let us do business."
+[ZH] ​“现在，让我们做买卖吧。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>12</ID>
+      <DefaultText>[EN] The hooded figure emerges from the shadows again, this time wearing a smile. "Greetings, friend. Do you care to do business?"
+[ZH] ​带帽的男人再次从阴影里出现，这次脸上带着笑容。“你好，朋友。想谈谈生意吗？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>13</ID>
+      <DefaultText>[EN] The man regards you with wary eyes from beneath his hood. "You return. Do you have the words?"
+[ZH] ​那带帽男人机警得看着你。“你回来了。知道暗号吗？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>14</ID>
+      <DefaultText>[EN] "I deal in... sensitive commodities. Precautions must be taken."
+[ZH] ​“我出售……较为敏感的商品。必须有所防范。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>15</ID>
+      <DefaultText>[EN] "Yes, let me see what you have."
+[ZH] ​“给我看看货。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>16</ID>
+      <DefaultText>[EN] "Not today, Curnd. Farewell."
+[ZH] ​“今天不行，库伦德。再会吧。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>17</ID>
+      <DefaultText>[EN] "Have you seen anyone come this way carrying a large chest?"
+[ZH] ​“你见到过有任何人以这种方式现身吗？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>18</ID>
+      <DefaultText>[EN] "That depends. Have you come carrying copper?"
+[ZH] ​“那得看情况。带钱了吗？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>19</ID>
+      <DefaultText>[EN] [Pay 200 cp.]
+[ZH] ​[付200铜币]</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>21</ID>
+      <DefaultText>[EN] The coins disappear from your hand. "They went south. Along the pier."
+[ZH] ​钱币从你手中消失。“他们去南边了。在码头一带。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+  </Entries>
+</StringTableFile>

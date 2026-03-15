@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="utf-8"?>
+<StringTableFile xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <Name>quests\06_stronghold\06_tsk_boss_fampyr</Name>
+  <EntryCount>7</EntryCount>
+  <Entries>
+    <Entry>
+      <ID>0</ID>
+      <DefaultText>[EN] Bounty: Daroth Grimault
+[ZH] 悬赏：达罗斯·格利摩特</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>1</ID>
+      <DefaultText>[EN] Kill Daroth Grimault and take his head.
+[ZH] 杀死达罗斯·格利摩特，把他的头带回来。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>2</ID>
+      <DefaultText>[EN] Bring Daroth Grimault's head to Warden Fyrgen at Caed Nua.
+[ZH] 把达罗斯·格利摩特的头交给努亚堡的看守人费迩艮。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>10000</ID>
+      <DefaultText>[EN] Daroth Grimault, the fampyr, has been holding court in the Copperlane catacombs. The ducal palace wants him dealt with. 
+[ZH] 吸血妖达罗斯·格利摩特一直在铜板巷的地下墓穴场中主持讨伐大会。公爵宫希望把他解决掉。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>10001</ID>
+      <DefaultText>[EN] Daroth Grimault has survived an earlier brush with death, and continues to lead some manner of cult in the catacombs beneath the Copperlane District in Defiance Bay. I'm to kill him a second time - and bring back his head, this time, as proof of the deed.
+[ZH] 达罗斯·格利摩特从早先的死亡中幸存下来，并且继续带领某种邪教，深藏于反抗湾铜板巷区的地下墓穴中。我需要再杀他一次——这一次带回他的头作为证据。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>10002</ID>
+      <DefaultText>[EN] Daroth Grimault lives no more. If I bring his head to Warden Fyrgen, I can claim my reward. 
+[ZH] 达罗斯·格利摩特已经死亡。如果我给看守人费迩艮带回他的头，我可以换取我的奖赏。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>30000</ID>
+      <DefaultText>[EN] I claimed the bounty on Daroth Grimault.
+[ZH] 我领取了达罗斯·格利摩特的赏金。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+  </Entries>
+</StringTableFile>

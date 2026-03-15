@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<StringTableFile xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <Name>conversations\px1_02_durgans_battery\px1_02_si_minecart_shenanigans_return</Name>
+  <EntryCount>5</EntryCount>
+  <Entries>
+    <Entry>
+      <ID>1</ID>
+      <DefaultText>[EN] Another minecart sits at the mouth of an ascending tunnel. You cannot be sure where it leads - apart from out of this room. 
+[ZH] ​另一辆矿车停留在地道口，你无法确定它通向哪里。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>2</ID>
+      <DefaultText>[EN] [Hop in.]
+[ZH] ​[跳进去]</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>3</ID>
+      <DefaultText>[EN] [Stay here for now.] 
+[ZH] ​[暂时待在这里]</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>4</ID>
+      <DefaultText>[EN] You climb up into the minecart, and pull the nearby lever. With a creak of rusty wheels, the cart starts rolling along the track. After a series of gentle twists and turns, the cart approaches a familiar cavern. 
+[ZH] ​你爬进矿车，拉动边上的杠杆，矿车生锈的轮子开始向前滚动。转了几个弯之后，矿车靠近了一个熟悉的洞穴。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>6</ID>
+      <DefaultText>[EN] You and your companions clamber into the minecart. You pull the lever, and hear the now-familiar whine of rusty wheels as the minecart starts rolling along the track. After a series of gentle twists and turns, the cart approaches a familiar cavern. 
+[ZH] ​你和同伴们爬进矿车，拉动杠杆，矿车生锈的轮子开始向前滚动，发出一阵嘈杂声。转了几个弯之后，矿车靠近了一个熟悉的洞穴。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+  </Entries>
+</StringTableFile>

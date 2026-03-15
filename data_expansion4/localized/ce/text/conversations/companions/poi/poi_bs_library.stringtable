@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<StringTableFile xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <Name>conversations\companions\poi\poi_bs_library</Name>
+  <EntryCount>5</EntryCount>
+  <Entries>
+    <Entry>
+      <ID>1</ID>
+      <DefaultText>[EN] Bank Node 1
+[ZH] </DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>2</ID>
+      <DefaultText>[EN] "I'd wager there are more than a few banned books in here."
+[ZH] “我敢打赌这里面肯定有不少禁书。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>3</ID>
+      <DefaultText>[EN] "I could while away hours in here. If we had the time, of course. ...Do we?" 
+[ZH] “我可以在这里待上好几个小时。如果我们有时间的话，当然。……我们有吗？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>4</ID>
+      <DefaultText>[EN] "Books hold so many answers, yet you cannot merely ask them a question aloud. You must pore through the pages and hunt for knowledge yourself. I like to think of libraries as way shrines to Wael."
+[ZH] “书里藏着那么多答案，但你不能直接对着它们大声发问。你必须自己翻阅书页，寻找知识。我喜欢把图书馆当成沃艾珥的圣坛。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>5</ID>
+      <DefaultText>[EN] "All these pages serve no better use than fuel for the fire."
+[ZH] “这些书最大的用处就是点火。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+  </Entries>
+</StringTableFile>

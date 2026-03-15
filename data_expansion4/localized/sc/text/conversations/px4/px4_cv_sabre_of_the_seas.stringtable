@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<StringTableFile xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+	<Name>conversations\px4\px4_cv_sabre_of_the_seas</Name>
+	<NextEntryID>1</NextEntryID>
+	<EntryCount>4</EntryCount>
+	<Entries>
+
+		<Entry>
+			<ID>1</ID>
+			<DefaultText>​乍看之下仿佛是发育不良、歪歪扭扭的树枝在从巨树的虬根中探出。然而粗略的检查揭示，它是一件武器的柄，而其刀刃深深地插在木头里面。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>2</ID>
+			<DefaultText>​[拿走武器]</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>3</ID>
+			<DefaultText>​[不去动它]</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>4</ID>
+			<DefaultText>​把你的手指包住握把，你对武器发力，却发现它惊人容易地就滑动出来了。随着你拔出它，水珠从它的尖端滴落到树下的土表，仿若血滴。即使在饰金谷的阴霾下，这把弯刀依然闪闪发光，其弯曲的刀身沾着水汽。</DefaultText>
+			<FemaleText/>
+		</Entry>
+	</Entries>
+</StringTableFile>

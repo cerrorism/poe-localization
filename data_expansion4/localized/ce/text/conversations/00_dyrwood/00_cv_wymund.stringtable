@@ -1,0 +1,642 @@
+<?xml version="1.0" encoding="utf-8"?>
+<StringTableFile xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <Name>conversations\00_dyrwood\00_cv_wymund</Name>
+  <EntryCount>75</EntryCount>
+  <Entries>
+    <Entry>
+      <ID>1</ID>
+      <DefaultText>[EN] A large, bull-necked man in a hood helps a young elven woman down from a glass chamber connected to a dizzying array of cables and machinery. Her skin and clothing glisten with fresh blood.
+[ZH] 一名脖子粗壮、戴着兜帽的壮汉，正扶着一位年轻的精灵女子从一座玻璃舱中下来，那舱体连接着一整套错综复杂的导管与机械。她的皮肤与衣物上还泛着湿亮的鲜血光泽。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>3</ID>
+      <DefaultText>[EN] "The transfusion will be smoothest if you relax and rest. The implanted essence already has a hold on your mind, so fighting it will be useless."
+
+He turns to you with a cold glare. "And I hope our new visitor does not complicate matters overly."
+[ZH] “输注的效果会在你放松与休息时达到最佳。植入的精粹已经开始影响你的心神，反抗是没用的。”
+
+他转向你，冷冷地瞪着。“我希望我们这位新访客不会过度干扰我们的工作。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>12</ID>
+      <DefaultText>[EN] "What's going on here?"
+[ZH] “这儿发生什么了？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>13</ID>
+      <DefaultText>[EN] "You filled her mind with essence from that strange blood pool, didn't you?"
+[ZH] “你是把那奇异血池里的精粹植入她体内了，对吧？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>20</ID>
+      <DefaultText>[EN] "I don't expect you to understand what I'm doing. Neither the rituals of Skaen nor the labors of animancy meet with much approval in polite society." 
+
+He takes a lock of the young woman's hair in one large, blood-smeared hand. "But unsightliness reminds polite society that there are limits. When no one pays attention to the excesses and debaucheries of a lord, you give them something they can't look away from."
+[ZH] “我不指望你明白我在做什么，也不期望上流社会能明白司坎仪式和铸魂师的努力。”
+
+他伸出一只沾着血的手，捻起年轻女子的一缕发丝。“但丑恶会提醒这些上流之人，世间自有极限。当没有人肯正眼看贵族们的放纵与糜烂时，你就给他们一个无法移开视线的理由。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>22</ID>
+      <DefaultText>[EN] The girl sobs into the back of her hand.
+[ZH] 那女孩低声啜泣，把脸埋进手背。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>27</ID>
+      <DefaultText>[EN] "I do not wish to destroy Nestor Harond. I wish to end his entire rotten line. His name will become a curse among strangers. The deeds of his house will be eclipsed by his ruin. Foes will hear his name and shudder with pity, and any relatives who should survive him will abandon their fortunes just to rid themselves of the association."
+[ZH] “我不只是想毁掉奈斯托·哈伦德，我是要终结他整个腐朽的家族。他的姓氏将会成为陌生人之间的诅咒。他家族的行谊将会被他的败亡所掩盖。敌人听到他的名字时会感到一阵怜悯，而他那幸存的亲戚们将会主动抛弃所有财富，只为与他撇清关系。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>33</ID>
+      <DefaultText>[EN] "Subversion. The black sheep cousin of justice.
+
+"Or haven't you heard Lord Harond's tale of woe about a missing daughter and an impending marriage? He's sent his soldiers to scour the village while he bides his time at the Dracogen Inn."
+[ZH] “颠覆活动。正义的败家子堂兄。
+
+“莫非你还没听说，哈伦德领主的失踪的女儿及其迫近的婚姻的悲伤故事？他派他的士兵搜索这个村落，而此时他正在龙酿酒馆焦急等待着。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>39</ID>
+      <DefaultText>[EN] "Watcher, do not let this girl and her child become fodder for revenge. Let me touch her mind... I can free her from this snare... as well as from the memories that hold her captive."
+[ZH] “灵视者，别让这个女孩和她的孩子沦为复仇的祭品。让我触碰她的心灵……我可以将她从这陷阱中解放出来……也能从那些囚禁她的记忆中将她释放。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>40</ID>
+      <DefaultText>[EN] [Wipe Aelys' mind of the vengeful essence.] "I'll free Aelys from him, and I'll free her from you, too."
+[ZH] [抹去伊莱丝脑中的复仇灵魂精粹]“我会将伊莱丝从他手中解放的，也会从你手上解救出来。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>41</ID>
+      <DefaultText>[EN] "Do it."
+[ZH] “去做吧。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>42</ID>
+      <DefaultText>[EN] "Fine. If you want to destroy the Harond family, I won't stop you."
+[ZH] “好吧。如果你想毁灭哈伦德家族，我不会阻止你的。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>43</ID>
+      <DefaultText>[EN] You reach out to Aelys, seeking the dark crevices of her mind. The essence of a hundred vindictive souls clouds her psyche, and you clear it the only way you can - by ripping out the horrifying memories to which they've attached themselves.
+
+It's taxing work, and some of the souls lash and sting at your mind.
+[ZH] 你触及到了伊莱丝，寻找着她脑海中的黑暗裂缝。一百个怨念灵魂精粹占据着她的心灵，然后你用尽全力将之清除干净——通过将附在他们身上的恐怖记忆通通粉碎掉。
+
+这是一件费力的事情，其中的一些灵魂鞭笞着刺痛着你的心灵。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>44</ID>
+      <DefaultText>[EN] Dozens of voices hiss in rage and despair. You work faster and faster, uprooting thoughts and images of a man Aelys once knew as family. As you tear through the tangles of memory, leaving the shredded remains to waft away and dissipate, you hear the sobbing of a lonely, scared girl at the middle of it all.
+[ZH] 数十个声音发出绝望伴随着愤怒的哀鸣。你加快速度，连根拔除伊莱丝脑海中曾经的家庭的一幕幕景象。当你撕裂纠缠着的记忆，使得那些记忆碎片开始远去并且飘散，你听见一个孤单的，害怕的小女孩在其间哭泣。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>56</ID>
+      <DefaultText>[EN] Her sobs have already subsided. She wipes at her cheek with the heel of her hand, sniffing away the last of her tears.
+[ZH] 她的哭泣已经渐渐平息。她用手背擦去面颊的泪痕，抚去她脸上最后一滴泪水。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>57</ID>
+      <DefaultText>[EN] "Go. The plot will come to fruition on its own now."
+[ZH] “去吧。这个秘密计划会自然而然地收获成果。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>73</ID>
+      <DefaultText>[EN] "We have nothing further to discuss. It is best if we know as little as possible of one another."
+[ZH] “我没有什么其他的事情要说的了。我们互相之间，了解得越少越好。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>74</ID>
+      <DefaultText>[EN] "No. I'll solve this another way."
+[ZH] “不。我会用另一个办法解决的。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>75</ID>
+      <DefaultText>[EN] The Grieving Mother bows her head. "Thank you, Watcher."
+
+You feel her reach out, persistent yet gentle. Aelys does not move, but the Grieving Mother trembles with exertion, and the air around her rings with the sound of chimes.
+
+At last, she collapses, her energy spent. The strain throbs in her mind.
+[ZH] 哀悼之母低下头。“谢谢你，灵视者。”
+
+你感受到她向外伸展心念，坚定却温柔。伊莱丝没有任何动作，但哀悼之母因过度消耗而颤抖起来，周遭的空气响起细微的铃声。
+
+最终，她倒下了，精力耗尽。她的意识因负荷而剧烈跳动。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>76</ID>
+      <DefaultText>[EN] For just a moment, Aelys' eyes close. When they open again, her expression is blank. But as she takes in the scene before her - you, Wymund, and the machinery in this strange, dark room - her confusion turns to fear. She lets out a choked cry.
+[ZH] 短暂的一瞬间，伊莱丝闭上了眼睛。当她再度睁开时，脸上是一片空白。但当她看到面前的景象——你、怀蒙德，以及这间昏暗诡异的房间里的机械设备——她的迷惘转为惊惧。她发出一声哽咽的惊叫。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>79</ID>
+      <DefaultText>[EN] "Please, don't do this."
+[ZH] “求求你，别这么做。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>80</ID>
+      <DefaultText>[EN] He curses under his breath and turns to the other cultists. "Kill them. All of them. If she can't destroy Harond, then we can destroy his legacy with her."
+[ZH] 他低声咒骂一声，转向其他信徒。“杀了他们，通通杀了。如果她不能摧毁哈伦德，那我们就用她来毁掉他的遗产。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>83</ID>
+      <DefaultText>[EN] "What is any of this to you? Don't tell me you pity Harond. The girl was already his slave. Soon, she'll be free of him, and the world will be a better place for it."
+[ZH] “这跟你有丝毫关系吗？不要告诉我，你可怜哈伦德。那个女孩已经成了他的奴隶。很快，她就能从他的魔掌解脱了，而这个世界将变得更加美好。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>84</ID>
+      <DefaultText>[EN] Wymund gasps as Aelys falls. 
+
+"Effigy's eyes, do you realize what you've done? She was going to die anyway, but at least...
+
+"You'll pay now, even if Harond won't."
+[ZH] 随着伊莱丝倒下，怀蒙德喘息着。
+
+“化神之眼啊，你知道你刚才做了什么吗？反正她本来就要死了，但是最起码……
+
+“你现在要付出代价，即使哈伦德不用了。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>85</ID>
+      <DefaultText>[EN] "Calm down. I share the yoke of the Quiet Slave."
+[ZH] “冷静一点。我和你共享沉默奴隶的枷锁。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>86</ID>
+      <DefaultText>[EN] "Show me how I can ease the burden of the Quiet Slave."
+[ZH] “让我看看怎么样缓解沉默奴隶的负担。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>87</ID>
+      <DefaultText>[EN] The hooded man slowly looks you over. "His ways are subtle, indeed. I've tweaked the ritual of the Effigy with animancy to make it more... predictable. The girl will return to the village and continue her journey with Harond..."
+
+The hood shifts as he cocks his head. "I don't suppose you know the full story, do you?"
+[ZH] 戴兜帽的男人慢慢地打量着你。“实际上，他的做法很巧妙。我用铸魂学修改了化神的仪式，使之更加……可预测。那个女孩会回到村子里，然后继续她和哈伦德的旅程……”
+
+兜帽随着他点头而晃动着。“你该不会已经知道整个故事了吧，是吗？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>89</ID>
+      <DefaultText>[EN] He nods. "Return to Dyrford above and see that Harond continues onward with her. Neither of us shall witness Aelys' vengeance, but if all goes as planned, the whole of the Dyrwood will hear of it." He nudges the young woman forward.
+[ZH] 他点点头。“回到鹿滩然后看看哈伦德继续与她生活着。我们都不想看到伊莱丝的复仇，但是如果事情按计划进行的话，整个鹿林都会听说的。”他轻推着年轻女性向前走。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>90</ID>
+      <DefaultText>[EN] [Let Aelys go.]
+[ZH] [让伊莱丝走]</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>91</ID>
+      <DefaultText>[EN] [Lunge for Aelys and break her neck.]
+[ZH] [冲向艾莉并扭断她的脖子]</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>92</ID>
+      <DefaultText>[EN] A large, bull-necked man in a hood regards a dazed-looking young woman before him. He looks at you when you enter.
+
+With a sigh, he turns back to the girl and snaps her neck.
+[ZH] 一名脖子粗壮、戴着兜帽的壮汉，站在一脸茫然的年轻女子跟前。当你进去之后他看着你。
+
+伴随着一声叹息，他转向女孩，然后掐断了她的脖子。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>97</ID>
+      <DefaultText>[EN] The hood shifts as he cocks his head. "And that would make you a fellow animancer. Or something more.
+
+"Either way, this is about something larger than us both."
+[ZH] 他偏了偏头，兜帽随之移动。“那么你应该也是个铸魂师，或者更甚一筹。
+
+“不论是哪种情况，这牵涉的事，已经远超我们两人了。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>99</ID>
+      <DefaultText>[EN] "What are you talking about?"
+[ZH] “你在说些什么？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>100</ID>
+      <DefaultText>[EN] "Aelys Harond is pregnant."
+[ZH] “伊莱丝·哈伦德怀孕了。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>101</ID>
+      <DefaultText>[EN] "People around town seemed suspicious of Lord Harond."
+[ZH] “镇上的居民都怀疑是哈伦德领主干的。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>102</ID>
+      <DefaultText>[EN] "Decency's a funny thing. Most people have just enough of it to turn their noses up at something distasteful, but not enough to get their own hands dirty fixing it."
+[ZH] “体面是一件可笑的事情。大多数人变得体面之后，就会足以对厌恶的事情趾高气扬，但是却不足以弄脏他们的手来修正问题。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>103</ID>
+      <DefaultText>[EN] "Harond said he was taking her to Eina's Rest to find a suitor, but a few pieces of his story didn't add up."
+[ZH] “哈伦德说他会带她前往艾娜之息为她寻找求婚者，但是他的故事有些部分却说不通。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>104</ID>
+      <DefaultText>[EN] "And from your tone, I take it you don't know the circumstances of the child's conception."
+[ZH] “听你的口气，我可以认为你不了解这孩子在怎样的状况下被怀上的。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>105</ID>
+      <DefaultText>[EN] "Did a bit of digging, did you? That's more than can be said for most."
+[ZH] “你倒是做了一点调查，是吧？大多数人都没有做到这个地步。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>106</ID>
+      <DefaultText>[EN] "Harond's own wife's delivered nothing but Hollowborn. Now, he's got no heir, and his sister's child - Aelys - is reaching the age to marry. Without progeny of his own, Harond's legacy would pass to her issue.
+
+"So he found a way to continue his own noble line. By putting his child in this girl, his own niece."
+[ZH] “哈伦德的妻子生下的尽是空婴。他眼看没有继承人，而他姊姊的女儿——伊莱丝——正到了适婚年龄。如果他自己无嗣，未来哈伦德的遗产都会传给她的后代。
+
+“于是他找到了方法继续自己的贵族血脉——把自己的孩子种在这个女孩，他自己的姪女腹中。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>107</ID>
+      <DefaultText>[EN] "You didn't have to resort to violence. Someone would have helped Aelys."
+[ZH] “你大可不必诉诸暴力。总会有人帮伊莱丝的。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>108</ID>
+      <DefaultText>[EN] "And yet no one did. Not that innkeeper, who wasn't above taking his lordship's coin. Not Harond's attendants, who must have known. Not even his wife, the poor girl's aunt. Depravity like this doesn't happen but that people allow it.
+
+"This is the truth that 'decent' folk don't want to see. Sometimes you need excess to fight men like Harond."
+[ZH] “可没人帮过她。那家旅店的老板，愿意收那大人的钱财却视而不见；哈伦德的随从，必然知道内情却缄口不言；甚至连他的妻子，那可怜女孩的姑妈，也没有出手相救。这种堕落之事之所以发生，正是因为人们允许它发生。
+
+“这就是那些‘体面人’不愿正视的真相。有时，要对付像哈伦德那样的人，便必须用极端手段来应对。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>109</ID>
+      <DefaultText>[EN] "Couldn't he have gotten a child by some other means?"
+[ZH] “他不能用其他方式得到孩子吗？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>110</ID>
+      <DefaultText>[EN] "And animancy is part of your plan to destroy him?"
+[ZH] “所以铸魂学也是你毁掉他计划的一环？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>111</ID>
+      <DefaultText>[EN] "Not a highborn heir. Even if he disposed of his own wife by some means, what family will marry their fertile daughter off to him?
+
+"You can see the problem with this foolishness about blood and birth, I hope."
+[ZH] “不可能得到一个‘贵胄血统’的继承人。就算他把他妻子扫地出门，又有哪个家族肯把自家有生育能力的女儿嫁给他？
+
+“你该看出来了吧，这就是这种对血统与出身的愚昧迷信会带来的问题。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>112</ID>
+      <DefaultText>[EN] "This isn't just about Harond or the girl. It's about the corrupting influences of power and wealth. How people of privilege - people like Harond - are so often insulated from the consequences of their actions.
+
+"The charged essence of dozens of maltreated slaves and underlings is already taking root in her mind. Once it's established, it'll drive her to murder her uncle, her aunt, and anyone foolish enough to get in her way. People won't be able to look away from Harond's sins then."
+[ZH] “这不只关乎哈伦德，或那个女孩。这是关于权力与财富的腐蚀力量。像哈伦德这样的特权阶层，总能逃避自己所作所为的后果。
+
+“现在，数十位受虐奴仆与下人灌注的精粹，已经在她的心智中生根发芽。一旦完全稳定，她将会动手杀死她的叔父、她的姑妈，还有所有胆敢挡她去路的傻子。到了那时，所有人都无法再对哈伦德的罪行视而不见。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>113</ID>
+      <DefaultText>[EN] "It's already done. The essence is at work in her mind."
+
+He nudges her forward.
+[ZH] “已经弄好了。这些精粹已经在她的大脑中活跃起来了。”
+
+他轻轻的向前推了她一下。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>114</ID>
+      <DefaultText>[EN] She only hesitates for a moment, seeming to rediscover her balance. She starts for the door, already drying her tears.
+[ZH] 她犹豫了一下，好像是在寻找新的平衡。她擦干眼泪，朝门走去。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>115</ID>
+      <DefaultText>[EN] "I should thank you for killing the old man, but now my weeks of preparation are useless." He looks at the motionless body at his feet.
+
+"And the only story people will know is that Nestor Harond was murdered by a brigand in Dyrford. Not that he had impregnated his own niece to give himself a noble heir."
+
+He turns to the other hooded figures. "Kill him."
+[ZH] “我应该谢谢你把这个老男人干掉了，不过为此我也准备了数周时间，看来是用不上了。”他看着脚边那具一动不动地尸体。
+
+“人们只知道奈斯托·哈伦德是被鹿滩的一个强盗所杀。而不是他为了生下继承人，让自己的外甥女怀孕。”
+
+他望向一个蒙面人。“杀了他。”</DefaultText>
+      <FemaleText>[EN] "I should thank you for killing the old man, but now my weeks of preparation are useless." He looks at the motionless body at his feet.
+
+"And the only story people will know is that Nestor Harond was murdered by a brigand in Dyrford. Not that he had impregnated his own niece to give himself a noble heir."
+
+He turns to the other hooded figures. "Kill her."
+[ZH] “我应该谢谢你把这个老男人干掉了，不过为此我也准备了数周时间，看来是用不上了。”他看着脚边那具一动不动地尸体。
+
+“人们只知道奈斯托·哈伦德是被鹿滩的一个强盗所杀。而不是他为了生下继承人，让自己的外甥女怀孕。”
+
+他望向一个蒙面人。“杀了她。”</FemaleText>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>116</ID>
+      <DefaultText>[EN] He pauses. You hear a smile in his voice. "Word of the bloody trail you leave in your wake has reached even my ears. You of all people should understand what I'm doing. Polite society frowns on your extremes as much as they do my animancy and Skaen's rituals." 
+
+He takes a lock of the young woman's hair in one large, blood-smeared hand. "But unsightliness reminds polite society that there are limits. When no one pays attention to the excesses and debaucheries of a lord, you give them something they can't look away from."
+[ZH] 他停了一下。你听得出他语中带笑。“你一路留下的血腥传闻，连我这里都听说了。你，尤其是你，应该最能理解我正在做的事。所谓上流社会对你的极端手段皱眉，就像他们厌恶我的铸魂学和司坎的仪式一样。”
+
+他伸出一只沾着血的手，捻起年轻女子的一缕发丝。“但丑恶会提醒这些上流之人，世间自有极限。当没有人肯正眼看贵族们的放纵与糜烂时，你就给他们一个无法移开视线的理由。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>117</ID>
+      <DefaultText>[EN] You hear a sneer in his voice. "I don't expect you to understand what I'm doing. You carry your privilege on your straight shoulders and in your soft hands. Neither the rituals of Skaen nor the labors of animancy meet with much approval in polite society." 
+
+He takes a lock of the young woman's hair in one large, blood-smeared hand. "But unsightliness reminds polite society that there are limits. When no one pays attention to the excesses and debaucheries of a lord, you give them something they can't look away from."
+[ZH] 他冷笑着说。“我不指望你理解。你那笔直的肩膀与细嫩的双手，全都透着你身上的特权气息。司坎仪式和铸魂学的工作，在所谓上流社会眼中，从来都不受欢迎。”
+
+他伸出一只沾着血的手，捻起年轻女子的一缕发丝。“但丑恶会提醒这些上流之人，世间自有极限。当没有人肯正眼看贵族们的放纵与糜烂时，你就给他们一个无法移开视线的理由。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>118</ID>
+      <DefaultText>[EN] He pauses. You hear a smile in his voice. "You of all people should understand what I'm doing. I don't know who you are, but I can read that look of discontent on your face. Polite society frowns on your struggles and ideals as much as they do my animancy and Skaen's rituals." 
+
+He takes a lock of the young woman's hair in one large, blood-smeared hand. "But unsightliness reminds polite society that there are limits. When no one pays attention to the excesses and debaucheries of a lord, you give them something they can't look away from."
+[ZH] 他停了一下。你听得出他语中带笑。“你，尤其是你，应该最能理解我正在做的事。我不知道你是谁，但我看得出你脸上的那种不满。所谓的上流社会对你的挣扎与理想皱眉，就像他们厌恶我的铸魂学和司坎的仪式一样。”
+
+他伸出一只沾着血的手，捻起年轻女子的一缕发丝。“但丑恶会提醒这些上流之人，世间自有极限。当没有人肯正眼看贵族们的放纵与糜烂时，你就给他们一个无法移开视线的理由。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>119</ID>
+      <DefaultText>[EN] Bank Node 119
+[ZH] </DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>123</ID>
+      <DefaultText>[EN] "Hah! Leave it to Skaen to go to such lengths to avoid confrontation. How will this lord learn if he is not directly punished?
+
+"Break this lord's body. Bestow on him a hundred red gifts. Let him know why he must suffer. Only then do you correct the problem."
+[ZH] “哈！把这事儿交给司坎，用尽手段就是不敢正面对决。这个贵族若不受到直接的惩罚，又怎么会学到教训？
+
+“打碎这贵族的身体，送他一百个血红的赠礼，让他明白为何必须受苦。只有那样，错误才能得到矫正。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>124</ID>
+      <DefaultText>[EN] "Seems like a lot of trouble to go to when a simple lynch mob will do. They don't get a lot of things right, but this kind of thing they know what to do with."
+[ZH] “本来一次单纯的私刑聚众就能搞定，却偏偏搞得这么一大堆麻烦。聚众作乱，虽然很多事情都做不对，但是对做这种事，他们还是知道该怎么做的。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>125</ID>
+      <DefaultText>[EN] He looks to the young woman. "Lord Harond's been telling everyone she's his daughter. He brought her all the way out here just to avoid anyone who might know differently.
+
+"She's his niece, and she's carrying his child."
+[ZH] 他看向那名年轻的女子。“哈伦德领主对外都说她是他的女儿。他千里迢迢把她带到这里，就是不想让任何人看出真相。
+
+“她其实是他的姪女，而且怀了他的孩子。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>126</ID>
+      <DefaultText>[EN] Bank Node 126
+[ZH] </DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>127</ID>
+      <DefaultText>[EN] "Such evil this crisis has wrought... to force a child on the daughter of one's own blood... unthinkable."
+[ZH] “这场危机造就了多么邪恶的事啊……强迫一个孩子怀上亲族之子的骨血……不可理喻。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>128</ID>
+      <DefaultText>[EN] Sagani's eyes are bright white orbs against her face paint. "Her own kin?" Her voice grows quiet. "I know how I'd deal with that one."
+[ZH] 在她的面彩的衬托下，萨佳妮的眼睛显得像是明亮的白色珠子。“亲族？”她的声音变轻。“我知道该如何处置那家伙。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>129</ID>
+      <DefaultText>[EN] Pallegina's mouth curls into a sneer. "Preying on a young woman. His own kin, no less."
+[ZH] 帕蕾吉娜抿着嘴冷笑。“欺负一个年轻女子，而且居然还是他自己的亲人。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>130</ID>
+      <DefaultText>[EN] "He's her own flesh and blood? That's the vilest thing I've ever heard of."
+[ZH] “他们有血缘关系？我还曾未听说过如此丑陋的事情。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>131</ID>
+      <DefaultText>[EN] "Why would he do that?"
+[ZH] “为什么他要这么做？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>132</ID>
+      <DefaultText>[EN] "You can't be serious! That's horrible!"
+[ZH] “你不是认真的吧？这太可怕了！”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>133</ID>
+      <DefaultText>[EN] "I'll kill that monster myself as soon as I return to town."
+[ZH] “我一回到城里，就亲手宰了那个畜生。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>134</ID>
+      <DefaultText>[EN] "Are you sure? That just seems a bit... far-fetched."
+[ZH] “你确定？这听起来……有点太牵强了。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>135</ID>
+      <DefaultText>[EN] "It is the product of a corrupt and degenerate system of nobility. This is all to ensure that some drop of his blood, some mote of his essence, cleaves to his fortune long after he's dust in the ground."
+[ZH] “这就是腐败而堕落的贵族制度的产物。他这一切都是为了确保他那一点血脉、一丝精粹，能在他死后仍绵延在他的财产之中。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>136</ID>
+      <DefaultText>[EN] "You'll do no such thing. Believe me, I've already taken steps to deal with Harond in a more visible way."
+[ZH] “你大可不必。相信我，我早已安排好更显眼的手段来对付哈伦德。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>137</ID>
+      <DefaultText>[EN] He shakes his head. "Easy to disbelieve. Easy to look away from something this ugly and question what you saw. And that's how he's gotten away with it so far."
+[ZH] 他摇摇头。“选择不相信很容易。选择去忽视那些你所看见的丑陋现实也很容易。这就是为什么他能逍遥这么久。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>138</ID>
+      <DefaultText>[EN] "Why would he do a thing like this?"
+[ZH] “为什么他要这么做？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>139</ID>
+      <DefaultText>[EN] "I take it this is where that pool of blood comes in."
+[ZH] “我猜，那个血池就是为了这事。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>140</ID>
+      <DefaultText>[EN] He nods slowly.
+[ZH] 他缓缓点头。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>141</ID>
+      <DefaultText>[EN] The uprooted souls turn on you in earnest, but you don't stop until you've severed the last thread of connection. When you've finally cleared the choking brambles of memory and fear, you retreat.
+
+You also feel the strain of your labors. Your head is pounding, and the slightest movement makes you dizzy with pain.
+[ZH] 你背景离乡，却真诚热情，你从不停止，直到找到了最后一丝连接。当你将黑暗压抑的记忆连带恐惧全都清理掉之后，你退却了。
+
+你的身体同样疲惫不堪。你的头在疼，轻微的转动都会让你头晕。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>142</ID>
+      <DefaultText>[EN] "I do not wish to destroy Nestor Harond. I wish to end his entire rotten line. His name will become a curse among strangers. The deeds of his house will be eclipsed by his ruin. Foes will hear his name and shudder with pity, and any relatives who should survive him will abandon their fortunes just to rid themselves of the association."
+
+He watches you. "You're hot-blooded. Willful. But there is no room for mercy in vengeance."
+[ZH] “我不只是想毁掉奈斯托·哈伦德，我是要终结他整个腐朽的家族。他的姓氏将会成为陌生人之间的诅咒。他家族的行谊将会被他的败亡所掩盖。敌人听到他的名字时会感到一阵怜悯，而他那幸存的亲戚们将会主动抛弃所有财富，只为与他撇清关系。”
+
+他注视着你。“你血气方刚，桀骜不驯。但在复仇里，没有宽恕的余地。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>143</ID>
+      <DefaultText>[EN] "You may feel a little light-headed for the next hour or two, but that will pass. Have a meal and get some sleep when you return to town. The transfusion-"
+
+[ZH] “接下来一两个小时你可能会感到有些头晕，但那很快就会过去。回镇上后吃点东西，好好睡一觉。输注——”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>144</ID>
+      <DefaultText>[EN] "You try my patience."
+[ZH] “你在考验我的耐心。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+  </Entries>
+</StringTableFile>

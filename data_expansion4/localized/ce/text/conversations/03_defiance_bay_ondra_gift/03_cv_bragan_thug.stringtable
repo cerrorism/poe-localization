@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="utf-8"?>
+<StringTableFile xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <Name>conversations\03_defiance_bay_ondra_gift\03_cv_bragan_thug</Name>
+  <EntryCount>12</EntryCount>
+  <Entries>
+    <Entry>
+      <ID>1</ID>
+      <DefaultText>[EN] "I got as much right to stand here as the guys going into that whorehouse. They don't like what I got to say, they can go someplace else."
+[ZH] “他们能去逛窑子，我为啥不能站在这儿。他们不爽老子说的话，就滚到别的地方去。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>2</ID>
+      <DefaultText>[EN] [Show him the dagger you found on Derrin.] "This belong to you?"
+[ZH] [把你在戴林找到的匕首给他看]“这是你的吗？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>3</ID>
+      <DefaultText>[EN] "Never mind."
+[ZH] “算了。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>5</ID>
+      <DefaultText>[EN] "You murdered a boy here two days ago."
+[ZH] “你两天前在这里杀了一个男孩。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>6</ID>
+      <DefaultText>[EN] "What the hell are you talking about? Even if I did kill some runt, you've got nothing to prove it."
+[ZH] “你他妈的在胡说八道什么？就算老子真的宰了哪个小鬼，你也没证据。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>7</ID>
+      <DefaultText>[EN] "That's mine, all right. And no one touches my dagger and lives."
+[ZH] “没错，那是老子的。没人碰了老子的匕首还能活着。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>10</ID>
+      <DefaultText>[EN] [Attack] "I'd like to see you try."
+[ZH] [攻击]“我很乐意看你试试。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>11</ID>
+      <DefaultText>[EN] "Save yourself the trouble. For a little coin, you can keep your dagger and your pride."
+[ZH] “省省你的力气。花点小钱，你就能保住你的匕首和你的面子。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>12</ID>
+      <DefaultText>[EN] "Just pay him, Bragan. He looks a lot tougher than that kid."
+[ZH] “付钱了事吧，布拉甘。他看起来比那个小鬼难缠多了。”</DefaultText>
+      <FemaleText>[EN] "Just pay her, Bragan. She looks a lot tougher than that kid."
+[ZH] “付钱了事吧，布拉甘。他看起来比那个小鬼难缠多了。”</FemaleText>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>13</ID>
+      <DefaultText>[EN] "Fine. Here, let's keep this between us."
+[ZH] “好吧。给你，咱们就当没这回事。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>21</ID>
+      <DefaultText>[EN] "We're done. Fuck off." Bragan picks his nails with the dagger.
+[ZH] “完事了。滚开。”布拉甘用匕首挑着指甲。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>22</ID>
+      <DefaultText>[EN] "Shove off. We've got nothing to talk about."
+[ZH] “滚开。我们没什么好谈的。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+  </Entries>
+</StringTableFile>

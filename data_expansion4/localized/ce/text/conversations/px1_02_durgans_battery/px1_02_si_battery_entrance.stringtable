@@ -1,0 +1,518 @@
+<?xml version="1.0" encoding="utf-8"?>
+<StringTableFile xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <Name>conversations\px1_02_durgans_battery\px1_02_si_battery_entrance</Name>
+  <EntryCount>65</EntryCount>
+  <Entries>
+    <Entry>
+      <ID>1</ID>
+      <DefaultText>[EN] Though the wind and the ice have pried long, jagged cracks in the walls, the doors feel as solid - and as cold - as a glacier. 
+
+Gilded panels are arranged in columns along the doors. Though most depict scenes from daily life - dwarves chiseling at tunnel walls, hauling minecarts, or feasting at long tables - one pane at eye level catches your attention.
+
+It's a relief showing a crenelated wall and, above it, an indentation in the shape of an anvil.
+[ZH] ​虽然风雪长年侵蚀，在墙上撬出一道道又深又长的裂缝，这扇门依旧坚固如初——冷得像座冰川。
+
+门上镶着一整排镀金浮雕板，大多描绘着矮人日常生活的场景：凿掘岩壁、推运矿车，或在长桌前大快朵颐——但其中一块与你视线齐平的浮雕板引起了你的注意。
+
+那是一幅带有城垛的墙，其上方有一个铁砧形状的凹槽。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>2</ID>
+      <DefaultText>[EN] The gilded panel shows an image of a crenelated wall and an iron anvil that you socketed into place.
+[ZH] ​镀金的浮雕板描绘的是带有城垛的墙，以及你嵌入其中的那块铁砧。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>3</ID>
+      <DefaultText>[EN] "Hammers of Durgan, ring loud! May the anvil's deep music resound."
+[ZH] ​“锻钢之锤，轰然作响！铁砧之音，回荡深长。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>4</ID>
+      <DefaultText>[EN] [Examine the relief.]
+[ZH] [检查浮雕]</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>5</ID>
+      <DefaultText>[EN] [Push the door.]
+[ZH] [推开门]</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>6</ID>
+      <DefaultText>[EN] [Leave.]
+[ZH] [离开]</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>7</ID>
+      <DefaultText>[EN] Distantly, you hear the melodic chime of metal on metal and the low chorus of a work song.
+[ZH] ​你隐约听见远方传来金属交击的悦耳声响，还有低沈和声的工歌。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>8</ID>
+      <DefaultText>[EN] "Walls of the Battery safeguard our works from marauder and wilder alike."
+[ZH] ​“砲台之墙，护我等造作，免于掠人与野者之害。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>9</ID>
+      <DefaultText>[EN] "Abydon's faithful travail by the Forge and the fires that brighten the ore."
+[ZH] ​“信仰亚拜登者，操铸于熔炉与烁火之间。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>10</ID>
+      <DefaultText>[EN] Nothing happens.
+[ZH] ​什么也发生。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>12</ID>
+      <DefaultText>[EN] [Strike the anvil relief.]
+[ZH] [敲击铁砧浮雕]</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>13</ID>
+      <DefaultText>[EN] [Push the crenelated wall relief.]
+[ZH] [推动有城垛的墙的浮雕]</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>14</ID>
+      <DefaultText>[EN] [Strike the crenelated wall relief.]
+[ZH] [敲击有城垛的墙的浮雕]</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>15</ID>
+      <DefaultText>[EN] [Leave it for now.] 
+[ZH] [暂且不动它]</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>16</ID>
+      <DefaultText>[EN] The thrum of essence dissipates into the brisk mountain air.
+[ZH] ​精粹的脉动消散在寒冷的山间空气中。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>17</ID>
+      <DefaultText>[EN] Peering closer, you notice that the anvil-shaped impression is strangely dull and smooth, as if hasn't been exposed to the elements for long. 
+
+You suspect that something may have filled it until recently.
+[ZH] ​你凑近一看，发现那铁砧形凹槽异常平滑黯淡，仿佛不久前才刚暴露于风霜之中。
+
+你怀疑这个凹槽直到最近还被什么东西嵌住。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>18</ID>
+      <DefaultText>[EN] Even with all of your weight behind it, it doesn't budge.
+[ZH] ​即使使出了所有力气去推，它依然丝毫不动。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>19</ID>
+      <DefaultText>[EN] The buzz of essence fades, and the relief reverts to its original state.
+[ZH] ​精粹的嗡鸣声渐息，浮雕也恢复了原本静止的状态。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>20</ID>
+      <DefaultText>[EN] As you do, a single, ringing tone whistles through the air. Your hand buzzes and vibrates like struck metal.
+
+When you look back at the relief, the panels on either side of the wall and anvil have come alive. Ogres and warriors of all races gather for battle, their shapes and silhouettes formed by flaring, whorled heat patterns.
+
+The tiny figures move and dance, animated by the flicker and blaze of an unseen fire.
+[ZH] ​一道清脆悠长的声响在空气中回荡。你的手像是金属一般地震动、发麻。
+
+当你回头望向那浮雕时，铁砧与墙壁两侧的面板已活了过来。巨魔与来自各族的战士集结备战，其形体与轮廓由旋转翻涌的热浪光纹构成。
+
+那些细小的身影在暗焰之中起舞，仿若受无形之火所赋予生命。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>21</ID>
+      <DefaultText>[EN] It doesn't move.
+[ZH] ​还是不动。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>22</ID>
+      <DefaultText>[EN] [Strike the warriors.] 
+[ZH] [敲击那些战士]</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>23</ID>
+      <DefaultText>[EN] "Walls of the Battery safeguard our works from marauder and wilder alike."
+[ZH] ​“砲台之墙，护我等造作，免于掠人与野者之害。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>24</ID>
+      <DefaultText>[EN] "Abydon's faithful travail by the Forge and the fires that brighten the ore."
+[ZH] ​“信仰亚拜登者，操铸于熔炉与烁火之间。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>27</ID>
+      <DefaultText>[EN] The hot metal burns your hand. The warriors continue their martial dance. 
+[ZH] ​灼热的金属烫伤你的手。战士们依然在战舞中起舞。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>29</ID>
+      <DefaultText>[EN] Nothing happens.
+[ZH] ​什么也发生。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>30</ID>
+      <DefaultText>[EN] You hear the heavy thud of some kind of mechanism loosening behind the plaque.
+[ZH] ​你听见浮雕板后方传来某种机关松动的沉重声响。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>32</ID>
+      <DefaultText>[EN] [Push the crenelated wall relief.]
+[ZH] [推动有城垛的墙的浮雕]</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>33</ID>
+      <DefaultText>[EN] [Press the panel.]
+[ZH] [按压浮雕板]</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>34</ID>
+      <DefaultText>[EN] [Leave.]
+[ZH] [离开]</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>35</ID>
+      <DefaultText>[EN] The panel cools and returns to its original state.
+[ZH] ​面板冷却下来，回复原状。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>37</ID>
+      <DefaultText>[EN] The gilded panel now feels pleasantly warm, but it doesn't move.
+[ZH] ​这块镀金面板现在触起来温热宜人，但它没有任何反应。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>38</ID>
+      <DefaultText>[EN] It slides easily with the slightest pressure from your fingers. You guide it up and over the anvil relief, where it clicks into place.
+
+Beneath it is a deep cavity. It's shaped like a dragon's gaping jaws.
+[ZH] ​你用手指轻轻一推，它就顺势滑动了起来。你将它向上推动，越过铁砧浮雕，直到它“喀哒”一声就位。
+
+下方露出一个深邃的空腔，形状宛如一头张嘴咆哮的龙。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>39</ID>
+      <DefaultText>[EN] "Abydon's faithful travail by the Forge and the fires that brighten the ore."
+[ZH] “信仰亚拜登者，操铸于熔炉与烁火之间。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>41</ID>
+      <DefaultText>[EN] [Stick your finger into the cavity.]
+[ZH] [将手指插入洞中]</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>42</ID>
+      <DefaultText>[EN] Warm air gusts from the open mouth, tingling your cold-numbed face.
+[ZH] ​温暖的气流从张口中呼地喷出，抚触着你冻麻的面庞。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>44</ID>
+      <DefaultText>[EN] You take one finger and stick it into the mouth of the sculpture, probing the space behind it. You pull your hand back, only to see...
+[ZH] ​你伸出一根手指探入雕像的口中，试着在里头摸索些什么。当你抽回手时，你看到……</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>45</ID>
+      <DefaultText>[EN] [Use your torch to light a fire in the mouth.]
+[ZH] [用你的火把在口中点火]</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>46</ID>
+      <DefaultText>[EN] [Use your head to light a fire in the mouth.]
+[ZH] [用你的头在口中点火]</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>47</ID>
+      <DefaultText>[EN] [Examine the mouth more closely.]
+[ZH] [仔细检查张开的龙口]</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>48</ID>
+      <DefaultText>[EN] [Stick your weapon into the mouth.]
+[ZH] [把武器插进龙口]</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>49</ID>
+      <DefaultText>[EN] "Hammers of Durgan, ring loud! May the anvil's deep music resound."
+[ZH] “锻钢之锤，轰然作响！铁砧之音，回荡深长。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>50</ID>
+      <DefaultText>[EN] The heat billowing from the mouth prevents you from getting too close, but the rim of the cavity - and the tiny teeth surrounding it - are blackened with soot. 
+
+You accidentally inhale some of the vapor. It's odorless, but it leaves you light-headed.
+[ZH] ​从那张口中冒出的热气让你无法靠得太近，但你注意到洞缘以及环绕口部的细小齿列都被烟灰熏黑了。
+
+你不小心吸入了一些气体。虽然闻起来没有气味，却让你一阵头昏目眩。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>51</ID>
+      <DefaultText>[EN] You poke at the edge of the mouth, but nothing happens.
+[ZH] ​你用武器戳了戳张开的嘴边，但没有任何反应。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>52</ID>
+      <DefaultText>[EN] Nothing happens.
+[ZH] ​什么也发生。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>53</ID>
+      <DefaultText>[EN] Fire catches the warm vapor with a billowing whoosh. The dragon's eyes are alight, and flames lick at the edges of its mouth. 
+
+A few seconds later, the panel is sliding away from you as the two enormous doors swing open into a grand hall.
+[ZH] ​火舌点燃了温热的气体，发出一声“呼”的巨响。龙眼燃起火光，火焰沿着它口部四周舔舐。
+
+几秒后，那面浮雕板开始向后滑开，两扇巨大的门也随之向内敞开，通往一座宏伟的殿堂。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>55</ID>
+      <DefaultText>[EN] [Place the anvil tile in the relief.] 
+[ZH] [将铁砧镶块嵌入浮雕]</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>56</ID>
+      <DefaultText>[EN] The anvil-shaped tile fits perfectly in the impression. You feel a warm thrum in your fingertips as you snap it into place.
+[ZH] ​铁砧形镶块恰好吻合那凹槽。你在将其嵌入时，指尖感到一阵温暖的震动。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>57</ID>
+      <DefaultText>[EN] [Examine the relief.]
+[ZH] ​[检查浮雕]</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>58</ID>
+      <DefaultText>[EN] This panel isn't as bright or detailed as the others, but it's a masterwork of precision - every ridge and groove is straight and even.
+
+The relief is pitted from centuries of exposure, yet the metal feels warmish to your hands.
+[ZH] ​这一块浮雕板虽然不如其他的明亮或细致，却展现出精工巧艺——每一道线条与刻痕都笔直均匀。
+
+虽经历数百年的风蚀洗礼，这片金属摸起来却仍隐隐带着暖意。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>59</ID>
+      <DefaultText>[EN] [Leave it for now.] 
+[ZH] [暂且不动它]</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>60</ID>
+      <DefaultText>[EN] [Push the door.] 
+[ZH] [推开门]</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>61</ID>
+      <DefaultText>[EN] Even with all of your weight behind it, it doesn't budge.
+[ZH] ​即使使出了所有力气去推，它依然丝毫不动。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>62</ID>
+      <DefaultText>[EN] Peering closer, you notice that the anvil-shaped impression is strangely dull and smooth, as if hasn't been exposed to the elements for long. 
+
+Judging by the depth of the impression, you suspect that it's a socket for a tile or relief of some kind.
+
+Furthermore, you see well-worn grooves alongside the anvil socket.
+[ZH] ​你凑近一看，发现那铁砧形凹槽异常平滑黯淡，仿佛不久前才刚暴露于风霜之中。
+
+从凹槽的深度来看，这应该是用来置放一片镶块或者某种浮雕。
+
+而且，你还发现铁砧凹槽旁边有磨损的痕迹。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>63</ID>
+      <DefaultText>[EN] Peering closer, you notice that the anvil-shaped impression is strangely dull and smooth, as if hasn't been exposed to the elements for long. 
+
+Judging by the depth of the impression, you suspect that it's a socket for a tile or relief of some kind.
+[ZH] ​你凑近一看，发现那铁砧形凹槽异常平滑黯淡，仿佛不久前才刚暴露于风霜之中。
+
+从凹槽的深度来看，这应该是用来置放一片镶块或者某种浮雕。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>65</ID>
+      <DefaultText>[EN] This panel isn't as bright or detailed as the others, but it's a masterwork of precision - every ridge and groove is straight and even.
+
+In fact, you notice well-worn grooves running alongside the anvil pane.
+
+The relief is pitted from centuries of exposure, yet the metal feels warmish to your hands.
+[ZH] ​这面板虽不若其他浮雕明亮细致，却展现出精工巧艺——每一道线条与刻痕都笔直均匀。
+
+实际上，你还发现铁砧凹槽旁边有磨损的痕迹。
+
+虽经历数百年的风蚀洗礼，这片金属摸起来却仍隐隐带着暖意。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>66</ID>
+      <DefaultText>[EN] "Hammers of Durgan, ring loud! May the anvil's deep music resound."
+[ZH] ​“锻钢之锤，轰然作响！铁砧之音，回荡深长。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>69</ID>
+      <DefaultText>[EN] [Push the door.]
+[ZH] [推开门]</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>70</ID>
+      <DefaultText>[EN] Even with all of your weight behind it, it doesn't budge.
+[ZH] ​即使使出了所有力气去推，它依然丝毫不动。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>71</ID>
+      <DefaultText>[EN] ...a layer of soot covering your finger.
+[ZH] ​……你的手指覆满了一层煤灰。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>72</ID>
+      <DefaultText>[EN] [Stick your finger into the cavity.]
+[ZH] [将手指插入洞中]</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>73</ID>
+      <DefaultText>[EN] You reach toward the open mouth but draw back as the heat stings your hand.
+[ZH] ​你伸手靠近那张开的嘴巴，却因热气灼痛了手而缩了回来。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>74</ID>
+      <DefaultText>[EN] [Use flint and tinder to light a fire in the mouth.]
+[ZH] [用燧石和火绒在口中点火]</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>75</ID>
+      <DefaultText>[EN] "Hammers of Durgan, ring loud! May the anvil's deep music resound."
+[ZH] ​“锻钢之锤，轰然作响！铁砧之音，回荡深长。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>76</ID>
+      <DefaultText>[EN] You also notice that the dragon's "tongue" is a fire striker. It's hinged and attached to a chunk of flint.
+[ZH] ​你也注意到龙的“舌头”其实是一个打火器，它以铰链固定，底部连着一块燧石。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>77</ID>
+      <DefaultText>[EN] [Press the dragon's tongue to light a fire in the mouth.]
+[ZH] [按下龙舌以在口中点火]</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+  </Entries>
+</StringTableFile>

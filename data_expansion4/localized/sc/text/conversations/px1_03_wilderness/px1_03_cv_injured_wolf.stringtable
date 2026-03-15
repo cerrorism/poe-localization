@@ -1,0 +1,163 @@
+<?xml version="1.0" encoding="utf-8"?>
+<StringTableFile xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+	<Name>conversations\px1_03_wilderness\px1_03_cv_injured_wolf</Name>
+	<NextEntryID>1</NextEntryID>
+	<EntryCount>25</EntryCount>
+	<Entries>
+
+		<Entry>
+			<ID>1</ID>
+			<DefaultText>​这只狼痛苦并疲惫地躺在雪地上。一支箭刺穿了它的前腿，从它的侧面穿了出来。
+
+当你接近它时，它的尾巴在两腿间摇晃着，温柔地咆哮了一声。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>2</ID>
+			<DefaultText>​[检查伤口]</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>3</ID>
+			<DefaultText>​[用你的医疗知识处理伤口]</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>4</ID>
+			<DefaultText>​[试着把箭拔出来]</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>5</ID>
+			<DefaultText>​[安抚这只狼]</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>6</ID>
+			<DefaultText>​看来这只狼是遇到了猎人。一支银箭射中了它的前腿，嵌在了身体中。
+
+然而，你感觉拔出箭头可能会扩大伤口。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>7</ID>
+			<DefaultText>​看来这只狼是遇到了猎人。一支银箭射中了它的前腿。从箭上的羽毛可以看出这只狼试图将它咬下来。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>8</ID>
+			<DefaultText>​你的安抚似乎起到了作用，它渐渐接受了你，只有偶尔会呜咽一声。
+
+你小心地拔出了箭头，然后包扎了下伤口。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>9</ID>
+			<DefaultText>​[不去碰它]</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>10</ID>
+			<DefaultText>​你慢慢地向狼走去，用低沉平静的声音安抚它。尽管这只狼的眼神里依旧充满恐惧。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>11</ID>
+			<DefaultText>​[让它解脱]</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>12</ID>
+			<DefaultText>​你抓住了狼的脊背。它由于恐慌而挣扎，但你轻松的就压住了它。
+
+虽然一刀杀了它也没什么。但片刻之后，它仍旧顽强地活着。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>13</ID>
+			<DefaultText>​它一开始还没有什么反应，但当你的手放在伤口时的瞬间，它痛苦地挣扎起来。它尖叫着，咬住你的手，敌视着你。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>14</ID>
+			<DefaultText>​你抓住了狼的脊背，试图按住它，但它惊恐地挣扎着。很遗憾，它挣脱了你的束缚，并向你扑了过来。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>15</ID>
+			<DefaultText>​[唱首歌来安抚它]</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>16</ID>
+			<DefaultText>​[对它释放魅惑野兽]</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>17</ID>
+			<DefaultText>​你慢慢地接近它，嘴里哼着轻快的旋律。它的耳朵耷拉了下来，但它停止了咆哮。
+
+尽管这只狼的眼神里依旧充满恐惧。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>18</ID>
+			<DefaultText>​你的法术迅速产生了效果——它停止了咆哮，无声的趴在了雪上，尾巴一摇一摆地。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>19</ID>
+			<DefaultText>​[SkillCheck 0]向前移动对它进行救助。你的安抚似乎起到了作用，它渐渐接受了你，只有偶尔会呜咽一声。
+
+[SkillCheck 0]小心地拔出箭，然后包扎伤口。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		
+		<Entry>
+			<ID>21</ID>
+			<DefaultText>​在你完成了治疗后的下一刻，这只狼突然摇摇晃晃地站了起来。
+
+它注视了你相当长的一段时间后，一瘸一拐地走进了树林中。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>22</ID>
+			<DefaultText>​你的安抚似乎起到了作用，它渐渐接受了你，只有偶尔会呜咽一声。
+
+你小心地拔出箭，然后包扎伤口。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>23</ID>
+			<DefaultText>​几乎在一瞬间[SkillCheck 0]就做完了，这只狼突然站了起来。
+
+它注视了你很长一段时间后，一瘸一拐地走进了树林中。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>24</ID>
+			<DefaultText>​它一开始还没有什么反应，当你的手放倒伤口时的瞬间，它开始痛苦的挣扎起来。
+
+艾德尔走到你身边，他的表情非常镇定。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>25</ID>
+			<DefaultText>​“来，让我看看。”
+
+他跪在那只狼的面前，慢慢地抱起它的胸部和躯干。他一边抚摸它蓬乱的鬓毛，一边哄它。
+
+他向你点点头。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>26</ID>
+			<DefaultText>​“现在试试。”
+
+当你的手伸向狼时它再次开始咆哮，但是艾德尔紧紧保住了它，让他不会影响到你。它咬住了艾德尔，虽然血从他的手上留了下来，但艾德尔没有表现出一丝痛苦，而是继续静静地安抚它。
+
+你小心的拔出了箭头，然后包扎了下伤口。</DefaultText>
+			<FemaleText/>
+		</Entry>
+	</Entries>
+</StringTableFile>

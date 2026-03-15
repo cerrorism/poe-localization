@@ -1,0 +1,629 @@
+<?xml version="1.0" encoding="utf-8"?>
+<StringTableFile xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <Name>conversations\px2_05_wildernesses\px2_05_cv_mylla</Name>
+  <EntryCount>85</EntryCount>
+  <Entries>
+    <Entry>
+      <ID>1</ID>
+      <DefaultText>[EN] "Aaand the fox from the farmer did run and leap! Run and leap! Oooh what he did to those poor little sheep!"
+
+Despite the girl's singing, the wichts around her are strangely calm. They scratch their claws in the dirt, bloodshot eyes half-closed, while the girl sings and hums her song.
+[ZH] ​“然~后，狐狸躲农民，跑来又跳去！跑来又跳去！噢~被他祸害了，可怜的小羊群！”
+
+"Aaand the fox from the farmer did run and leap! Run and leap! Oooh what he did to those poor little sheep!"
+
+尽管女孩在唱歌，她周围的鬼童们却奇怪地很平静。在女孩哼唱着她的歌的同时，他们用爪子抓着土，布满血丝的眼睛半睁着。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>2</ID>
+      <DefaultText>[EN] The young girl is crying, clearly troubled by the agitated wichts prowling the cave. Though they aren't attacking her, they are constantly hissing and whipping their limbs through the air in a spastic frenzy.
+[ZH] ​小女孩哭泣着，明显被在洞里流窜的鬼童吓得不轻。虽然他们没有攻击她，但他们持续地嘶叫并且在空中疯狂痉挛地挥动着四肢。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>3</ID>
+      <DefaultText>[EN] Suddenly, she looks up and notices you. She looks around the cave, as if hoping that you're here for someone else.
+[ZH] ​突然，她抬起头，然后注意到了你。她观察了下山洞周围，仿佛希望你是为其他人来的。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>4</ID>
+      <DefaultText>[EN] "I'm Mylla. These are my friends." She waves an arm toward the wichts, then regards you with some concern. "Did you come to play with us?"
+
+The wichts look up at the worry in her voice. Their pupils narrow to pinpricks.
+[ZH] ​“我是迈拉，这些是我的朋友。”她朝鬼童们挥挥手，然后略带担心的问你。“你是来和我们玩的吗？”
+
+鬼童们感觉到她声音中的不安。他们的瞳孔缩成针孔般大小。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>5</ID>
+      <DefaultText>[EN] "I came to rescue you."
+[ZH] ​“我是来救你的。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>6</ID>
+      <DefaultText>[EN] "Your mother's looking for you."
+[ZH] ​“你的母亲在找你。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>7</ID>
+      <DefaultText>[EN] "Your father misses you."
+[ZH] ​“你的父亲想念你。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>8</ID>
+      <DefaultText>[EN] "I don't want to go back. She yells at me."
+[ZH] ​“我不想回去。她总是凶我。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>9</ID>
+      <DefaultText>[EN] [Attack the wichts.]
+[ZH] ​[攻击鬼童]</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>10</ID>
+      <DefaultText>[EN] Mylla lets out an ear-piercing scream as you rush into the fray.
+[ZH] ​当你冲进战场的时候，迈拉发出刺耳的尖叫声。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>11</ID>
+      <DefaultText>[EN] "What are YOU doing here?"
+[ZH] ​“你在这里干什么？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>12</ID>
+      <DefaultText>[EN] "Did you see my snowman outside? I made it."
+[ZH] ​“你看见外面的雪人了吗？那是我做的。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>13</ID>
+      <DefaultText>[EN] "I just want to play here with my friends." She makes a little mound of dirty snow.
+[ZH] ​“我只是想在这里和朋友们玩耍。”她用脏脏的雪堆起一座小丘。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>15</ID>
+      <DefaultText>[EN] "These aren't your 'friends.' They're wichts."
+[ZH] ​“这些不是你的‘朋友’。他们是鬼童。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>16</ID>
+      <DefaultText>[EN] "You can't stay here forever."
+[ZH] ​“你不能永远呆在这里。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>17</ID>
+      <DefaultText>[EN] "You're in big trouble, you know."
+[ZH] ​“你知道吗，你的麻烦大了。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>18</ID>
+      <DefaultText>[EN] "You like sweets? How about a Rauatai cookie?"
+[ZH] ​“你喜欢点心吗？一块努瓦泰饼干怎么样？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>19</ID>
+      <DefaultText>[EN] She stops and thinks about this. Her lower lip wobbles.
+[ZH] ​她停下来想了想。她的下嘴唇微微抖动。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>20</ID>
+      <DefaultText>[EN] "I went to see Papa, and Mother got mad. I don't want Papa to get in trouble."
+[ZH] ​“我去见爸爸，然后妈妈生气了。我不想让爸爸惹上麻烦。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>21</ID>
+      <DefaultText>[EN] Mylla flinches. Her face scrunches into a defiant little frown.
+
+The wichts notice the sudden movement and hiss.
+[ZH] ​迈拉退缩着。她的脸变成了叛逆的皱眉。
+
+鬼童们注意到这突然的动作，发出嘶嘶声。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>22</ID>
+      <DefaultText>[EN] Her face pales and her eyes widen.
+[ZH] ​她的脸变得苍白并且眼睛张大。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>23</ID>
+      <DefaultText>[EN] "Asca promised she wouldn't tell about the chicken. Does Mother know?"
+
+The wichts growl and gurgle as Mylla's voice rises.
+[ZH] ​“阿丝卡答应说她不会告鸡肉的状的。妈妈知道了？”
+
+随着迈拉的声调提高，鬼童开始咆哮并咕噜起来。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>24</ID>
+      <DefaultText>[EN] Her brow scrunches up, and she looks around again.
+[ZH] ​她的眉头紧皱，又开始环顾四周。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>25</ID>
+      <DefaultText>[EN] "Why? Am I in trouble?" Her voice wobbles, and the wichts hiss.
+[ZH] ​“为什么？我遇到麻烦了么？”她的声音颤抖着，而鬼童们嘶嘶地叫。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>26</ID>
+      <DefaultText>[EN] "They ARE my friends! I saw them eating a stinky deer because they were hungry."
+[ZH] ​“他们*是*我的朋友！我看见他们吃一头发臭的鹿，因为他们饿了。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>27</ID>
+      <DefaultText>[EN] "Then I brought them some chicken. Now they're my friends." She looks at you matter-of-factly, as though completing a lecture. "So don't call them 'wichts'."
+[ZH] ​“然后我给他们拿来一些鸡肉。现在他们是我的朋友了。”她实事求是地看着你，像是在完成一场演讲。“所以不要叫他们‘鬼童’。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>28</ID>
+      <DefaultText>[EN] "You can't make me go." She crosses her arms over her knees, dangerously close to holding her breath.
+[ZH] ​“你不能逼我走。”她双臂抱住膝盖，似乎快要因为紧张而无法呼吸了。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>29</ID>
+      <DefaultText>[EN] "A real Rauatai cookie? I've heard of those!" Mylla's eyes are wide with wonder.
+[ZH] ​“真正的努瓦泰饼干？我听说过！”迈拉的眼睛因为惊奇而睁得大大的。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>30</ID>
+      <DefaultText>[EN] "Can I really have one?"
+[ZH] ​“真的给我一个？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>31</ID>
+      <DefaultText>[EN] [Pretend to leave.] "I guess I'll just have to tell your parents..."
+[ZH] ​[假装要离开]“我猜我不得不告诉你的父母……”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>32</ID>
+      <DefaultText>[EN] "No!" Mylla screams, and the sound drives the wichts into a frenzy. They lock on you, ready to attack.
+[ZH] ​“不要！”迈拉尖叫道，声音使得鬼童进入狂暴状态。他们锁定你，准备攻击。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>34</ID>
+      <DefaultText>[EN] "See you back in the village, mister!"
+[ZH] ​“村子里再见，先生！”</DefaultText>
+      <FemaleText>[EN] "See you back in the village, lady!"
+[ZH] “村子里再见，女士！”</FemaleText>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>36</ID>
+      <DefaultText>[EN] "You killed my friends! I want Mother!"
+[ZH] ​“你杀掉了我的朋友！我要妈妈！”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>37</ID>
+      <DefaultText>[EN] "You! You lied to me! I don't wanna talk to you anymore!"
+[ZH] ​“你！你骗了我！我不想再跟你说话了！”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>38</ID>
+      <DefaultText>[EN] "You found the bubble hat!"
+[ZH] ​“你找到了泡泡帽子！”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>39</ID>
+      <DefaultText>[EN] "I didn't even tell Papa about the bubble hat. It's by the lake, under the big roots."
+[ZH] ​“我甚至没有跟爸爸说过泡泡帽子。它就在湖边，大树根的下面。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>40</ID>
+      <DefaultText>[EN] She sticks her tongue out at you.
+[ZH] ​她朝你吐舌头。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>41</ID>
+      <DefaultText>[EN] [Raise your voice.] "I'll say this one more time. These wichts are not your friends. Go home, Mylla."
+[ZH] ​[提高你的声音]“我再说一次。这些鬼童不是你的朋友。回家去，迈拉。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>42</ID>
+      <DefaultText>[EN] "I don't want to go home." She shrugs. "Mother will just yell at me more. Besides, I like being here with my friends."
+[ZH] ​“我不想回家。”她耸耸肩。“妈妈又会凶我的。另外，我喜欢在这里和朋友们在一起。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>43</ID>
+      <DefaultText>[EN] "I'm sorry. I don't have your level of expertise. Thanks for the explanation."
+[ZH] ​“对不起。我没有你的专业知识水平。感谢你的解释。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>44</ID>
+      <DefaultText>[EN] "You're welcome." She waves her hand, graciously accepting the apology. "I know all about them, actually."
+[ZH] ​“不用谢。”她摆摆手，优雅地接受道歉。“实际上，我了解他们的一切。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>45</ID>
+      <DefaultText>[EN] "These wichts will turn on you the moment you stop bringing them food."
+[ZH] ​“一旦你停止为他们带来食物，这些鬼童马上会转过头攻击你的。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>46</ID>
+      <DefaultText>[EN] "That's not true!" Mylla's shrill voice rings through the cave. "You're LYING!"
+[ZH] ​“那不可能！”迈拉尖锐的声音在山洞里回荡。“你说谎！”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>47</ID>
+      <DefaultText>[EN] "No, your mother doesn't know about any of this. She just wants you home."
+[ZH] ​“不，你的母亲对此一无所知。她只想要你回家。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>48</ID>
+      <DefaultText>[EN] Mylla lets out an extremely long sigh of relief.
+[ZH] ​迈拉长长地舒了一口气。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>49</ID>
+      <DefaultText>[EN] "Stop! Calling! Them! Wichts!" Each one of Mylla's shrill words rings off of the cave walls.
+[ZH] ​“别！叫！他们！鬼童！”迈拉每一个尖锐的词都在山洞里回响。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>50</ID>
+      <DefaultText>[EN] [Lie] "Of course she knows, but she promised she wouldn't be mad if you came home right now. She even said she'd get you something from Hamond's."
+[ZH] ​[说谎]“她当然知道，但如果你现在就回家，她答应不会生你的气。她甚至说会给你从哈蒙德那里带点东西。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>51</ID>
+      <DefaultText>[EN] "Well, good news. He was fired when he went looking for you."
+[ZH] ​“好嘛，好消息。他去寻找你的时候，被开除了。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>52</ID>
+      <DefaultText>[EN] The wichts grow agitated at the sound of Mylla's voice, their heads shaking violently. Their eyes fall upon you and they start to lope forward.
+[ZH] ​鬼童被迈拉的声音刺激得激动起来，他们的头猛烈摇动。他们的眼睛盯着你，并开始朝前方大步慢跑。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>53</ID>
+      <DefaultText>[EN] Mylla's eyes grow wide and watery. After a moment's consideration, she begins quickly shuffling toward the mouth of the cave.
+[ZH] ​迈拉水汪汪的眼睛睁得大大的。在考虑片刻之后，她开始迅速朝着洞口爬去。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>54</ID>
+      <DefaultText>[EN] "I'm not leaving this cave without you."
+[ZH] ​“我不会把你留在这个洞里。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>55</ID>
+      <DefaultText>[EN] "Papa doesn't care about me. All he cares about is his job at the Battery." The words fall from her mouth with a disaffected tone, but she chews at her lip and gazes out of the cave's mouth expectantly.
+[ZH] ​“爸爸不关心我。他只关心要塞的工作。”她的话语中带着心怀不满的语气，但她一边咬着嘴唇，一边满怀期待地望向洞口外面。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>56</ID>
+      <DefaultText>[EN] [Lie] "That's not true. He's at home right now, waiting for you."
+[ZH] ​[说谎]“不是那样的。他现在就在家里，等你回去。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>57</ID>
+      <DefaultText>[EN] "What about your father? He's been worried sick about you."
+[ZH] ​“那你的父亲怎么办？他快担心死你了。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>58</ID>
+      <DefaultText>[EN] "He works at the Battery because he wants you and your mother to have good lives. Do you understand?"
+[ZH] ​“他在要塞工作，因为他想让你和你的母亲能过上好的生活。你明白吗？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>59</ID>
+      <DefaultText>[EN] Mylla chews on her lip as she considers your words. "You're right." Her shoulders slump a little.
+[ZH] ​迈拉咬着嘴唇，考虑你说的话。“你说得对。”她的肩膀垂下了一点。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>60</ID>
+      <DefaultText>[EN] "I give up. Rot here with these creatures for all I care."
+[ZH] ​“我放弃。和这些生物一起，烂在这里吧，我不管了。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>61</ID>
+      <DefaultText>[EN] "Don't call them that!" Mylla shrieks at you. "Get out of here!"
+[ZH] ​“别那么叫他们！”迈拉朝你尖叫。“给我出去！”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>62</ID>
+      <DefaultText>[EN] "What? Was i-it my fault?" As the words sink in, Mylla's eyes well with tears. After a few sobs, she lets out a high-pitched wail that bounces off the walls of the cave.
+[ZH] ​“什么？是、是我的错？”迈拉逐渐理解你话语的含义，她的眼睛涌出泪水。抽泣了一阵之后，她刺耳的嚎啕大哭起来，声音在山洞的墙壁间回荡。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>63</ID>
+      <DefaultText>[EN] "I should probably go home so I'm there when he gets back." She nods to herself and begins shuffling toward the mouth of the cave.
+[ZH] ​“我也许该回家，他回来的时候我就能在那里等他。”她对自己点点头然后开始朝洞口爬去。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>64</ID>
+      <DefaultText>[EN] "Is that really all it took to calm your... 'friends' down?"
+[ZH] ​“那样就可以让你的……‘朋友’平静下来？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>65</ID>
+      <DefaultText>[EN] "Of course you have! They're the very best cookies in the world."
+[ZH] ​“当然了！它们是世界上最好的饼干。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>66</ID>
+      <DefaultText>[EN] "If I give you this cookie, will you go home to your mother?"
+[ZH] ​“如果我给你这个饼干，你会回家找妈妈吗？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>67</ID>
+      <DefaultText>[EN] [Lie] "If you go home now, I'll give you one when I see you in Stalwart."
+[ZH] ​[说谎]“如果你现在回家，我在坚忍村看见你的时候会给你一个。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>68</ID>
+      <DefaultText>[EN] [Lie] "You like sweets? How about a Rauatai cookie?"
+[ZH] ​[说谎]“你喜欢点心吗？一块努瓦泰饼干怎么样？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>69</ID>
+      <DefaultText>[EN] "No! Bad children don't get cookies. Now go back to your mother!"
+[ZH] ​“不行！不听话的孩子得不到饼干。现在给我回你妈妈那里去！”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>70</ID>
+      <DefaultText>[EN] Mylla nods silently.
+[ZH] ​迈拉默默点头。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>71</ID>
+      <DefaultText>[EN] Mylla instantly bursts into a sustained, high-pitched scream. The wichts around the cave immediately go into a frenzy and turn toward you, hissing and brandishing their claws.
+[ZH] ​迈拉瞬间持续发出高声尖叫。山洞周围的鬼童立刻进入狂暴状态朝你跑过来，嘶嘶叫并挥舞着爪子。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>72</ID>
+      <DefaultText>[EN] [Give Mylla the cookie.]
+[ZH] ​[给迈拉饼干]</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>73</ID>
+      <DefaultText>[EN] "Yes." She sighs and rolls her eyes. "You'd know that if you tried being friends with them."
+[ZH] ​“是的。”她叹声气，翻了翻白眼。“如果你试着和他们做朋友，你就会知道的。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>74</ID>
+      <DefaultText>[EN] "Bigtongue!" Mylla's high-pitched voice cries out at the nearest hissing wicht. "Be nice!" She turns her attention back to you.
+[ZH] ​“大舌头！”迈拉朝着最近的嘶叫着的鬼童喊出尖尖的声音。“乖一点！”她重新将注意力转到你的身上。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>75</ID>
+      <DefaultText>[EN] "Bigtongue!" Mylla's high-pitched voice cries out at the nearest hissing wicht. "Be nice!" She turns her attention back to you.
+[ZH] ​“大舌头！”迈拉朝着最近的嘶叫着的鬼童喊出尖尖的声音。“乖一点！”她重新将注意力转到你的身上。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>76</ID>
+      <DefaultText>[EN] Mylla twirls a bit of hair between her lips and chews on it as she thinks. After a few moments, she nods and starts toward the mouth of the cave.
+[ZH] ​迈拉捻弄着嘴唇之间的头发，然后一边咀嚼着它，一边思考。过了一会儿，她点点头并开始朝洞口爬去。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>77</ID>
+      <DefaultText>[EN] Mylla approaches you and carefully takes the cookie into her tiny hands. Transfixed on the delicacy, she begins nibbling on the edges of it as she wordlessly shuffles toward the mouth of the cave.
+[ZH] ​迈拉接近你，小心翼翼的将饼干抓进小手中。被美味惊呆的她开始啃着饼干的边缘，并朝着洞口默默爬去。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>78</ID>
+      <DefaultText>[EN] Mylla's head lolls to the side as she considers her options. After a few moments, she shrugs and begins shuffling past the wichts toward the mouth of the cave.
+[ZH] ​迈拉思考选项的时候头靠向一边。过了一会儿，她耸耸肩并开始爬过鬼童朝洞口走去。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>79</ID>
+      <DefaultText>[EN] "Bigtongue! Littletooth! Why'd you do that?" Mylla sobs faintly. It's hard to tell if the wichts are able to process any of her words. "Why'd you hit my dad?"
+[ZH] ​“大舌头！小牙齿！你们那样做是要干什么？”迈拉轻声抽泣。很难说清鬼童是不是理解了她的话。“你为什么要打我的爸爸？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>80</ID>
+      <DefaultText>[EN] "I don't WANT to go home!" Mylla's shrill voice rings through the cave. "I don't want you here!"
+[ZH] ​“我不想回家！”迈拉尖叫的声音在洞里回荡。“我们这里不欢迎你！”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>81</ID>
+      <DefaultText>[EN] Mylla chews on her lip as she considers your words. Her shoulders slump a little.
+[ZH] ​迈拉咬着嘴唇考虑你说的话。她的肩膀稍微垂下。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>82</ID>
+      <DefaultText>[EN] Mylla's bloodshot eyes eventually rest on you. Her mouth hangs open as she quickly glances to gauge the reaction of the wichts. The deformed children seem to sense her fear and turn, one by one, to face you.
+[ZH] ​迈拉布满血丝的眼睛最终落在了你身上。她的嘴大张着，迅速看向鬼童，判断他们的反应。这些畸形的儿童似乎感觉到了她的恐惧，并一个接一个地，转身面向了你。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>83</ID>
+      <DefaultText>[EN] All at once, the wichts drop into a low and aggressive stance, a chorus of hisses reverberating off of the walls of the cave. Mylla lets out a shrill scream that manages to rise above the din just as they lope toward you.
+[ZH] ​鬼童们顿时全部一起把身体重心下移，进入攻击姿态，嘶叫的合奏回荡在山洞的墙壁间。随着他们朝你飞奔而来，迈拉发出了压过噪音的惊声尖叫。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>84</ID>
+      <DefaultText>[EN] [Smile as you drop the cookie on the ground and slowly grind it into the ice with your boot.]
+[ZH] ​[微笑着将饼干丢在地上，然后用你的靴子慢慢地将它磨碎进冰里面]</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>85</ID>
+      <DefaultText>[EN] [Gesture toward Mylla.] "Sagani, would you mind... ?" 
+[ZH] ​[朝迈拉做手势]“萨佳妮，你能不能……？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>86</ID>
+      <DefaultText>[EN] Sagani leans close. "Young lady, either you get yourself home right now, or I'll drag you there by your ears.
+
+"I'm gonna count to ten." She stands up and folds her arms. She raises one finger.
+
+Then another.
+[ZH] ​萨佳妮将身体前倾靠近。“年轻的女士，要么你现在自己回家，要么我拽着你的耳朵拉你回去。
+
+“我数到十。”她站起来并交叉手臂。举起一根手指。
+
+然后再一根。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>87</ID>
+      <DefaultText>[EN] "Anyway, I like playing here. It's more fun than being yelled at by mother and Hamond." She scowls.
+[ZH] ​“不管怎样，我喜欢在这里玩。这比被妈妈和哈蒙德吼，要好玩得多。”她皱着眉头。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>88</ID>
+      <DefaultText>[EN] The wichts begin to follow her out, but as they leave the cave, they are distracted by the sights and sounds of animals in the wilderness. One by one, the wichts slink off into the underbrush to hunt.
+[ZH] ​鬼童们开始跟着她出去，但当离开山洞的时候，他们被野外的动物的声音所吸引。鬼童一个接一个地溜进灌木丛，狩猎去了。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+  </Entries>
+</StringTableFile>

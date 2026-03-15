@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<StringTableFile xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <Name>conversations\04_defiance_bay_brackenbury\04_cv_doemenel_messenger</Name>
+  <EntryCount>2</EntryCount>
+  <Entries>
+    <Entry>
+      <ID>1</ID>
+      <DefaultText>[EN] A woman approaches you with a gleam in her eye. "[Player Name], I presume? I've heard a lot about you. So has my employer. In fact, he has a business proposition for you."
+[ZH] ​一个目光闪闪的女人走近了你。“你是[Player Name]吧？我听过你很多事情。我的老板也是。事实上，他有一个商业提案。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>2</ID>
+      <DefaultText>[EN] She glances over her shoulder and draws nearer to you. "If you ever find yourself in Brackenbury, look for Abrecan Doemenel. His family's manor sits in the middle of the district. He has a job suited to someone of your skills." 
+
+With a parting wink, she melts into the crowd.
+[ZH] ​她朝身后瞄了一眼，向你走近了一步。“如果你要去蕨堡区，就找阿博瑞肯·多伊门内。他的家族的府邸在街区中央。他有个活儿，特别适合像你这样的人才。”
+
+和你告别之后，她消失在人群中。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+  </Entries>
+</StringTableFile>

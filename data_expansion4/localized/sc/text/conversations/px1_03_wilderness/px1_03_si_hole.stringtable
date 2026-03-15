@@ -1,0 +1,464 @@
+<?xml version="1.0" encoding="utf-8"?>
+<StringTableFile xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+	<Name>conversations\px1_03_wilderness\px1_03_si_hole</Name>
+	<NextEntryID>1</NextEntryID>
+	<EntryCount>76</EntryCount>
+	<Entries>
+		<Entry>
+			<ID>1</ID>
+			<DefaultText>​厚冰上切开了一个大洞，混浊的水面下可隐约见底。这洞口比钓鱼洞还大，宽得能让一名魁梧的海裔也轻松进出。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>2</ID>
+			<DefaultText>​[潜下去搜索池塘底部]</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>3</ID>
+			<DefaultText>​[离开]</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>4</ID>
+			<DefaultText>​[Specified 0]潜入水中，身形消失于黑暗翻涌中。寒意夺走了所有温度，每一次动作都是艰辛的挣扎。
+
+然而，仰仗惊人的体魄与耐力，[Specified 0]仍能轻松游至池底。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>5</ID>
+			<DefaultText>​[让[Slot 0]潜下去]</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>6</ID>
+			<DefaultText>​[让[Slot 1]潜下去]</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>7</ID>
+			<DefaultText>​[让[Slot 2]潜下去]</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>8</ID>
+			<DefaultText>​[让[Slot 3]潜下去]</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>9</ID>
+			<DefaultText>​[让[Slot 4]潜下去]</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>10</ID>
+			<DefaultText>​[让[Slot 5]潜下去]</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>11</ID>
+			<DefaultText>​你亲自潜下去。冰冷的黑暗将你包裹，如同冰刀刮骨，将你身上的暖意一点点抽离。
+
+四肢逐渐麻木，但你天生强健，仍能轻松潜到底部。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>12</ID>
+			<DefaultText>​你亲自潜下去。冰冷的黑暗将你包裹，如同冰刀刮骨，将你身上的暖意一点点抽离。
+
+四肢逐渐麻木。动作愈来愈困难，最后几乎无法动弹。
+
+一阵抽搐窜过你的背脊，把你从迟钝中惊醒。你拼命向上游去，挣扎着从水中冲出来，浑身颤抖，筋疲力尽。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>13</ID>
+			<DefaultText>​你亲自潜下去。冰冷的黑暗将你包裹，如同冰刀刮骨，将你身上的暖意一点点抽离。
+
+四肢逐渐麻木，但你天生御寒，仍能轻松潜到底部。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>16</ID>
+			<DefaultText>​你甩开心头的错愕，转而打开另一只箱子。结果如出一辙──里头尽是石块，毫无价值可言。
+
+事有蹊跷。为了留下证据，你带走了其中一个空箱子。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>18</ID>
+			<DefaultText>​依据位置判断，这正是你在伊什特利的笔记本中地图所标记的地方。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>19</ID>
+			<DefaultText>​冰层下的水面微微荡漾，拍击着层叠的寒冰。你伸手试水，每一道涟漪都像刀刃般刺入指尖，几秒之内便将手指冻得麻木。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>20</ID>
+			<DefaultText>​你走近池面那道凿开的冰洞。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>21</ID>
+			<DefaultText>​谁来潜水？</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>22</ID>
+			<DefaultText>[你亲自下潜]</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>23</ID>
+			<DefaultText>[仔细查看周遭]</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>24</ID>
+			<DefaultText>[试着看穿水面，看清池底]</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>25</ID>
+			<DefaultText>​你仔细地打量四周。动物的踪迹处处可见，不过在洞口附近，还发现了疑似是一名基斯留下的脚印。
+
+再往洞里看去，洞壁边缘依稀可见一道锯齿状的霜痕，看来这冰洞曾被重新敲破过──不只一次。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>26</ID>
+			<DefaultText>​水流浑浊，泥沙翻腾，几乎不见底。
+
+你定神细看，总算在模糊的视野中勉强辨出几个形体。
+
+你可以确定，底下埋着好几样东西。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>27</ID>
+			<DefaultText>​水流浑浊，泥沙翻腾，几乎不见底。
+
+你认真观察着水下的动静，但看不出什么特别的。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>28</ID>
+			<DefaultText>​[考虑你的选择]</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>29</ID>
+			<DefaultText>​你亲自潜下去。四周黑暗翻涌，它的拥抱却几乎温暖宜人。偶尔一股寒意掠过四肢，但法术的保护让你能轻松潜到底部。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>30</ID>
+			<DefaultText>​[下水前施放元素壁障]</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>31</ID>
+			<DefaultText>​[谁来施放元素壁障？]</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>32</ID>
+			<DefaultText>​[你施放了元素壁障]</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>33</ID>
+			<DefaultText>​[让[Slot 0]施放元素壁障]</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>34</ID>
+			<DefaultText>​[让[Slot 1]施放元素壁障]</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>35</ID>
+			<DefaultText>​[让[Slot 2]施放元素壁障]</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>36</ID>
+			<DefaultText>​[让[Slot 3]施放元素壁障]</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>37</ID>
+			<DefaultText>​[让[Slot 4]施放元素壁障]</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>38</ID>
+			<DefaultText>​[让[Slot 5]施放元素壁障]</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>39</ID>
+			<DefaultText>​[不施放元素壁障]</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>40</ID>
+			<DefaultText>​你开始从以太中调集能量，灌注进魔典，你感觉到力量从中涌出，你整个人被一层保护的灵光笼罩。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>41</ID>
+			<DefaultText>​[Specified 0]从以太中调集能量，灌注进魔典。魔典翻页间光芒闪现，你整个人被一层保护的灵光笼罩。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>47</ID>
+			<DefaultText>​[Specified 0]潜入水中，身形消失于黑暗翻涌中，但那拥抱几乎温暖宜人。
+
+有法术庇护，[Specified 0]轻松潜到底部。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>48</ID>
+			<DefaultText>​[Specified 0]潜入水中，身形消失于黑暗翻涌中。寒意夺走了所有温度，每一次动作都是艰辛的挣扎。
+
+然而，仰赖对酷寒的天然抗性，[Specified 0]仍能轻松游至池底。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>49</ID>
+			<DefaultText>​[Specified 0]潜入水中，身形消失于黑暗翻涌中。寒意夺走了所有温度，每一次动作都是艰辛的挣扎，最终几乎无法动弹。
+
+一道剧烈的痉挛自脊背窜起，[Specified 0]惊觉危机，猛力往上游去，终于冲出水面，浑身颤抖，筋疲力尽。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>51</ID>
+			<DefaultText>​你将手探入水中，水波爬上肌肤，却感受不到任何寒意──仿佛水本身变得温暖。
+
+严寒似乎已不再是威胁。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>52</ID>
+			<DefaultText>​你休息片刻，恢复体力，准备检查战利品。
+
+箱子上刻着昂德拉的符记。你挑起其中一个，撬开箱盖，只见里头是满满的石块。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>53</ID>
+			<DefaultText>​这次尝试以失败告终。你在旁边坐下休息一会儿，思索下一步──只有对严寒有极强抵抗力者，才有足够时间搜索池底的物品。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>74</ID>
+			<DefaultText>​在冰洞正下方，你的手触到几件木制与金属构成的沉重物体。
+
+那是几个小箱子，虽不大却分外沈重。你逐一将它们拖上水面，艰难地拉着穿越冰冷水域。
+
+历经一番苦战，你终于爬出冰水。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>80</ID>
+			<DefaultText>​在冰洞正下方，[Specified 0]的手触到几件木制与金属构成的沉重物体。
+
+那是几个小箱子，虽不大却分外沈重。[Specified 0]逐一将它们拖上水面，艰难地拉着穿越冰冷水域。
+
+历经一番苦战，[Specified 0]终于爬出冰水。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>86</ID>
+			<DefaultText>​你后退几步，看着池塘上的洞，考虑着最好的应对措施。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>87</ID>
+			<DefaultText>​你甩开心头的错愕，转而打开另一只箱子。这次，你打开发现一件做工精美的护甲，上面还有一个镶嵌着宝石的银挂坠。
+
+你认出这些物品是欧库仑的传家宝。不过，其它的箱子中放满了石头，你意识到这件事并不寻常。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>88</ID>
+			<DefaultText>​[阅读伊什特利的笔记]</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>89</ID>
+			<DefaultText>​伊什特利的笔记中有一些做了标记的地方，内容是：
+
+“Notoc Tlocotl，当然，礼节第一。这样她就会上来。
+
+“Cualla Micha，她是个好姑娘，喜欢在游下去之前先听这句。
+
+“Xitlac Cualla，记得确保她喜欢这些作为出色工作的奖励的鱼。”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>90</ID>
+			<DefaultText>​[阅读伊什特利笔记中的“Cualla Micha”部分]</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>91</ID>
+			<DefaultText>​[阅读伊什特利笔记中的“Xitlac Cualla”部分]</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>92</ID>
+			<DefaultText>​[让鱼人走开]</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>93</ID>
+			<DefaultText>​[恐吓鱼人]</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>94</ID>
+			<DefaultText>​[阅读伊什特利笔记中的“Notoc Tlocotl”部分]</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>95</ID>
+			<DefaultText>​当你念出那些词语，水的深处涌上来很多气泡。下面出现了一个阴影，越来越大，最后它冲破了水面。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>96</ID>
+			<DefaultText>​鱼人把自己奇形怪状的头偏到一边，用一只眼睛看着你。它的鼻孔突然张开。
+
+那个生物发出嘶嘶的声音，吸入一口冷气，然后潜了下去消失了。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>97</ID>
+			<DefaultText>​时不时地有几个气泡浮上来，说明鱼人还在下面的某个地方。这一分钟过得很漫长。浑浊的水在翻涌，一个影子再次开始在洞下面出现。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>98</ID>
+			<DefaultText>​一个笨重的物品出现了，把冰冷的水带了上来。这是个箱子。在它下面，鱼人举着它，露出一排牙齿，似乎是在微笑。
+
+那个生物把箱子放到冰面上，然后再次潜了下去。它重复了几次，带上来好几个箱子，都被放在洞的周围。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>99</ID>
+			<DefaultText>​鱼人通过鼻孔大口地呼吸着。它把头扭到一边盯着你。
+
+它又微笑起来，看上去很期待，鱼人对着你张开了自己的嘴。
+
+“卡……啦。”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>100</ID>
+			<DefaultText>​它的眼睛凸出，一副兴奋的样子。这个生物张着嘴，盯着你，重复着它的话。
+
+“Cah llah. Cah llah.”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>101</ID>
+			<DefaultText>​[给鱼人喂一些鱼]</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>102</ID>
+			<DefaultText>​你从储物箱中拿出一大把鱼，扔到这个生物的嘴里。它的嘴一张一合，然后一口吞下了所有的鱼。它满意地瞇着眼，散发出一阵恶臭的气息。
+
+鱼人把头扭到一边。在它重新跳进水中的时候，牙齿上还挂着大块的鱼肉。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>103</ID>
+			<DefaultText>​你把注意力切回到洞口的箱子上来。上面有昂德拉的标记。你打开箱子，看看里面的物品。不过你看到的只有石头。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>104</ID>
+			<DefaultText>​你对鱼人发出嘘嘘的声音，示意它离开。它从你身边走开，嘴一张一合，但没有碰触食物。
+
+那个生物瞇着眼睛，不满地看看你，然后跳进了水中。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>105</ID>
+			<DefaultText>​你对鱼人挥舞着拳头。它从你身边走开，没有碰触食物。
+
+那个生物瞇着眼睛，不满地看看你，然后跳进了水中。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>106</ID>
+			<DefaultText>​你念出那段话，然后等待着。什么都没发生。你把注意力转向巡礼者的笔记。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>107</ID>
+			<DefaultText>​那个生物把头扭到一边，眼睛凸出，满是兴奋。
+
+这个生物张着嘴，盯着你，重复着它的话。
+
+“卡啦。卡啦。”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>108</ID>
+			<DefaultText>​你念出那段话，然后等待着。什么都没发生。你把注意力转向巡礼者的笔记。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>109</ID>
+			<DefaultText>​你从储物箱中拿出一大把鱼，扔到这个生物的嘴里。它的嘴一张一合，然后一口吞下了所有的鱼。它满意地瞇着眼，散发出一阵恶臭的气息。
+
+鱼人把头扭到一边。它的嘴弯曲着，偷偷地笑。你觉得自己被它算计了。那个生物再次跳进了水里。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>110</ID>
+			<DefaultText>​就在你打算离开的时候，鱼人张开嘴发出了刺耳的叫声。
+
+它把头放进水里，瞇着眼睛看着你。你觉得自己没能满足它的期望。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>111</ID>
+			<DefaultText>​你对鱼人发出嘘嘘的声音，示意它离开。它从你身边走开，嘴一张一合，但没有碰触食物。
+
+那个生物瞇着眼睛，不满地看看你，然后跳进了水中。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>112</ID>
+			<DefaultText>​[尝试与鱼人进行商议]</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>113</ID>
+			<DefaultText>​[离开]</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>114</ID>
+			<DefaultText>​这个生物用鼻孔吸了一口气，不满地盯了你一眼，然后跳进了水里。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>117</ID>
+			<DefaultText>​洞里有一只带着伤疤的生物盯着你，它眼睛凸出，嘴张开着。艰难地从尖牙中吐出一些话。
+
+“嗒……卡特。”
+
+年轻的鱼人看上去并不害怕你的出现，扭着头，盯着你，似乎在期待什么。</DefaultText>
+			<FemaleText/>
+		</Entry>
+	</Entries>
+</StringTableFile>

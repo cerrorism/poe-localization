@@ -1,0 +1,646 @@
+<?xml version="1.0" encoding="utf-8"?>
+<StringTableFile xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <Name>conversations\06_stronghold\06_cv_warden</Name>
+  <EntryCount>89</EntryCount>
+  <Entries>
+    <Entry>
+      <ID>1</ID>
+      <DefaultText>[EN] "Be mindful in the wilds. The beasts are restless these days."
+[ZH] ​“在野外时，务必小心。当下，那些野兽很焦躁不安。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>2</ID>
+      <DefaultText>[EN] "Had a run in with a skuldr. Figured you wouldn't mind if I mounted my prize on the wall."
+[ZH] ​“不久前，遇到了蝠魔。我已经将它镶在墙上了，希望你不会介意。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>3</ID>
+      <DefaultText>[EN] "Tracked a troll near Black Meadow a day ago. Watch your step in that thicket."
+[ZH] ​“昨天，在黑草甸遇到了巨怪。在那里的时候，请小心点。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>4</ID>
+      <DefaultText>[EN] "Seen some odd folks over in Magran's Fork... bandits, by my reckoning." 
+[ZH] ​“在玛珈岚岔路遇到了奇怪的人……可能是强盗。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>5</ID>
+      <DefaultText>[EN] "Good hunting." 
+[ZH] ​“祝狩猎成功。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>6</ID>
+      <DefaultText>[EN] "Heard a band of xaurips set up camp over at the Compass. Shame. Fine view out there." 
+[ZH] ​“听说一群蜥人已在安斯罗格的罗经创建了营地。真遗憾。那里的风景挺不错的。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>7</ID>
+      <DefaultText>[EN] This grizzled old man takes a puff from his pipe and nods at you. "Was wondering when you'd be dropping by. Kith around here have been hit with more than their share of trouble, of late. I'm up to my ear in bounty offers." 
+
+"Figured at least one of these might interest someone with your skills."
+[ZH] ​灰发男人抽了口烟，朝你点了点头。“我在想你什么时候会过来。这一带的人们最近有着各类麻烦。我仔细听着各类悬赏。
+
+“估计你可能会对其中的悬赏感兴趣。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>8</ID>
+      <DefaultText>[EN] Fyrgen nods at you. "Good hunting, I hope? What can I do for you?" 
+[ZH] ​费迩艮朝你点了点头。“狩猎成功不？有什么可以为你效劳的？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>9</ID>
+      <DefaultText>[EN] "What are the most recent bounties?"
+[ZH] ​“最近有啥悬赏？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>10</ID>
+      <DefaultText>[EN] [Leave] "Farewell."
+[ZH] ​[离开]“再会吧。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>11</ID>
+      <DefaultText>[EN] "Let's see... word is this big forest lurker's taken up residence in the Black Meadow, just off the main road. The merchants have been calling it the Dweller, and they want it gone before it starts chewing up their caravans."
+[ZH] ​“让我看下……有消息说一个巨大的森林潜妖在黑草甸定居了下来，就在大道附近。商人称之为‘原住民’，他们希望趁它还没摧毁他们的车队前，能来人解决掉它。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>12</ID>
+      <DefaultText>[EN] "This bounty comes all the way from New Heomar. Sly Cyrdel and some of his accomplices have escaped the prison there, and killed two justiciars on the way out. The guards are itching after revenge."
+
+"A man matching his description was seen near Magran's Fork. He's well-armed, and he'll have his friends with him, too."
+[ZH] ​“这是新锡玛发出的悬赏。“滑头”赛德尔和共犯逃离了监狱，并在逃离时，杀死了两名正法士。守卫们想要报仇。
+
+“有人在玛珈岚岔路附近，看到了与通缉中描述相仿的那人。他有着精良装备，身边还有许多帮手。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>13</ID>
+      <DefaultText>[EN] "That's one that keeps making the rounds - Nalrend the Wise. He's some kind of ogre shaman. They say he's raided a half-dozen farms all over the Dyrwood. Word is he's holed up somewhere in Elmshore, though nobody who went looking has been seen since."
+[ZH] ​“诸多人都在谈论智者纳伦德。他是巨魔萨满。人们说他劫掠了鹿林的半打农场。有消息称他躲在榆树滨，不过去那里查看的人都没能回来。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>14</ID>
+      <DefaultText>[EN] "Warchief Iklak. He's a xaurip, if the name didn't tip you off. He moves around a lot, but he's known to haunt the Valewood from time to time. Folks want him dealt with before he takes up with a dragon."
+[ZH] ​“艾克拉克酋长。从名字就可以看出，他是蜥人。他经常四处游荡，不过人们都知道他会时不时去谷林地。人们希望在他跟巨龙结盟前，将他解决掉。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>15</ID>
+      <DefaultText>[EN] "Found a few new offers. Let's see what I have here..." 
+[ZH] ​“找了些新悬赏。让我看看都有什么……”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>16</ID>
+      <DefaultText>[EN] "I'm here to claim the bounty for Nalrend the Wise."
+[ZH] ​“我是来认领智者纳伦德的悬赏的。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>17</ID>
+      <DefaultText>[EN] "Warchief Iklak is dead."
+[ZH] ​“艾克拉克酋长已死。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>18</ID>
+      <DefaultText>[EN] "Sly Cyrdel is dead."
+[ZH] ​““滑头”赛德尔已死。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>19</ID>
+      <DefaultText>[EN] "I took down the Dweller."
+[ZH] ​“我干掉了原住民。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>20</ID>
+      <DefaultText>[EN] "Whew. Smells as bad as he looked. Good work. Here's the bounty." 
+[ZH] ​“哟。他不仅长相难看，味道也难闻。干得好。给，你的悬赏奖金。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>21</ID>
+      <DefaultText>[EN] "That ought to make the Valewood a little safer for a time. Here's your reward." 
+[ZH] ​“谷林地应该暂时安全了。给，你的奖励。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>22</ID>
+      <DefaultText>[EN] "Good work. They'll be celebrating in New Heomar soon enough. Here's the bounty."
+[ZH] ​“做得不错。他们很快就会在新锡玛庆祝了。给，你的悬赏奖金。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>23</ID>
+      <DefaultText>[EN] "To the relief of the merchants, I'm sure. Here's the coin they were offering." 
+[ZH] ​“商人们可以松口气了。这是他们的悬赏奖金。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>24</ID>
+      <DefaultText>[EN] "Some alchemist in Mercy Vale wants the head of Glasdial the troll, also known as The Green Death. The fellow didn't say what he wanted it for, only that he's willing to pay very well. If that suits you, I'd suggest you look for Glasdial in Lle a Rhemen."
+[ZH] ​“在仁慈谷的炼金术士希望取得‘绿色死神’——巨怪伽斯迪尔的头颅。那人没说其中缘由，我只知道他愿意出高价购买那头颅。如果可以的话，我建议你去瑞·阿·内门找这伽斯迪尔。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>25</ID>
+      <DefaultText>[EN] "Songsmith Roska, a Norwaech chanter. She and her associates have been looting Engwithan ruins, and the Glanfathans at Ibrel's Well want her to pay for her crimes. And they'll pay us to see it done. Roska has a camp outside of Clîaban Rilag."
+[ZH] ​“‘谱曲家’洛丝卡，来自北顾郡的咏者。她和她的同伙一直在洗劫英格维仙遗迹，贝瑞之井的格兰芬瑟人出高价，希望她能为她的罪行付出代价。在成事后，他们就会支付我们。洛丝卡的营地就在卡利班·里格外。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>26</ID>
+      <DefaultText>[EN] "The ranger Foemyna has been waging a one-woman campaign of terror against travelers passing through Woodend Plains. Survivors report that she feeds her victims to the pack of wild animals that travel with her. A lot of folks would be glad to hear she's been dealt with." 
+[ZH] ​“游侠费尔米娜一直侵害着滞林平原的旅客。有幸存者说，她将受害者喂给同她一起的动物吃。很多人希望有人能解决掉她。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>27</ID>
+      <DefaultText>[EN] "This one's got teeth. Galen Dalgard, the slaver. He and his friends have been spotted at Madhmr Bridge. None of the local authorities are willing to touch him because he's got powerful connections back in Aedyr. But some nameless soul is willing to put coin down to see Galen breathes his last. Says it's personal."
+[ZH] ​“这个很棘手。奴隶主贾伦·达嘉德。有人在梅德慕桥附近看到了他和他的帮手。当局没人愿意处理他，因为他在聚鹿帝国有着强大后台。但某位无名人士愿意出钱让贾伦送他归西。说是私人恩怨。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>28</ID>
+      <DefaultText>[EN] "...I'm not sure what to make of this one. Something about a murderous cult of druids, led by a menpŵgra. The creature goes by Devŵen, and it looks like she and her followers have set up in a cave in the Northweald."
+[ZH] ​“……这事我自己也不明白。貌似是由腐叶所领导的德鲁伊残忍邪教。她叫做戴芙温。她和她的追随者似乎住在北旷野的山洞中。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>29</ID>
+      <DefaultText>[EN] "Captain Muārumi. Mainly goes after Vailian vessels - and his crew just made landfall at Anslög's Compass. Not sure how long he's planning on staying, but this is your chance to take him down before he sets sail again."
+[ZH] ​“玛努米船长。他主要追杀瓦利亚人——而他的船员刚刚在安斯罗格的罗经上岸了。不知道他打算呆多久，但趁他还没出海之前，这是解决他的绝佳机会。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>30</ID>
+      <DefaultText>[EN] "You've taken down some dangerous foes. Impressive work. Kith know they can count on you."
+
+"I've still got a few more for you, though, if you fancy getting your hands dirty again." 
+[ZH] ​“你解决了许多危险的敌人。做得非常不错。人们会知道到他们能指望你。
+
+“如果你还想处理些棘手事的话，我这还有其他悬赏。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>31</ID>
+      <DefaultText>[EN] "Now, this one... Ah. Looks like someone crossed the Doemenels. High Arcanist Ysly. She and her cabal of wizards are holed up in the tower in Heritage Hill."
+[ZH] ​“这个……啊。看起来有人惹到了多伊门内家族。高阶奥术师——伊思莱。她和她的法师同党正躲在古迹岭的高塔中。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>32</ID>
+      <DefaultText>[EN] "The bounty's for Naroc the Prophet, a Glanfathan exile. He was banished from his tribe for his, ah, extreme views. Naroc's a cipher, and it seems like he's taken an interest in an Engwithan site north of Gilded Vale - Cilant Lîs. Several tribes have pooled together the coin for his bounty - they say they don't want him tampering with some 'machine' out there."
+[ZH] ​“这是格兰芬瑟逃犯——先知纳罗克的悬赏。他因为有着极端观点而被部落驱逐。纳罗克是名译灵使，他似乎对饰金谷以北的英格维仙遗迹——锡兰尼斯感兴趣。诸多部落筹钱悬赏他——他们说他们不希望他瞎搞那里的机器。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>33</ID>
+      <DefaultText>[EN] "Well, one of their exarchs, this Sserkal, has turned up in Pearlwood Bluff with some of his kin. This offer's unsigned - but it seems like someone doesn't want him sticking around."
+[ZH] ​“督主之一，丝丝喀尔，与他的亲族一起，在珍木崖附近现身了。这悬赏没留名字，但看起来有人不希望他霸占那里。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>34</ID>
+      <DefaultText>[EN] He shakes his head. "That's all I have on offer right now. By the time you've claimed those, I ought to have received word of more targets."
+[ZH] ​他摇了摇头。“那就是我当下的所有悬赏。等你完成后，我应该就会有更多目标的相关消息。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>35</ID>
+      <DefaultText>[EN] He shakes his head. "That's all I had on hand. I'll keep an ear to the ground. Ought to have more by the time you're finished."
+[ZH] ​他摇了摇头。“目前就这些。我会密切留意的。等你完成后，我应该会有更多消息。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>36</ID>
+      <DefaultText>[EN] He shakes his head. "That's all I have at the moment. Give me some time and I'll find you a real challenge. Those bounties ought to keep you busy."
+[ZH] ​他摇了摇头。“目前就这些。给我点时间，我好来给你找个极具挑战性的悬赏。那些悬赏应该够你忙了。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>37</ID>
+      <DefaultText>[EN] He shakes his head. "I've given you all the bounties I had. That's a good amount of coin on offer, though. Ought to line your vaults pretty nicely once you're finished." 
+[ZH] ​他摇了摇头。“我给了你所有的悬赏。话说回来，那可算一笔丰厚的钱。完成后，应该能让你的宝库陈列不少好东西。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>38</ID>
+      <DefaultText>[EN] "Nothing I'd bother you with. Every outlaw, beast and charlatan seems to be avoiding the Dyrwood because of you."
+[ZH] ​“没有其他悬赏了。因为你，所有逃犯、野兽和骗子都远离鹿林。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>39</ID>
+      <DefaultText>[EN] "Daroth Grimault won't be a problem anymore."
+[ZH] ​“达罗斯·格利摩特不会再惹麻烦了。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>40</ID>
+      <DefaultText>[EN] "I've brought the head of Glasdial."
+[ZH] ​“我带来了伽斯迪尔的头颅。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>41</ID>
+      <DefaultText>[EN] "I'm here for the bounty on Roska."
+[ZH] ​“我来认领洛丝卡的赏金。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>42</ID>
+      <DefaultText>[EN] "Well done. You've outdone the ducal palace. Mind, that's not terribly difficult... Anyway, here's your pay." 
+[ZH] ​“干得不错。你比公爵宫的那些人干要好。不过那也不算特别困难……总之，这是你的报酬。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>43</ID>
+      <DefaultText>[EN] "One nasty troll's head, for a nasty little alchemist. I'll let him know the job's done. In the meantime, here's your bounty." 
+[ZH] ​“给炼金术士的巨怪头颅。我会通知他的。给，你的悬赏奖金。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>44</ID>
+      <DefaultText>[EN] "You may have averted another War of the Black Trees, eh? Here's the coin they were offering." 
+[ZH] ​“你可能避免了另一场焦木之战，是吧？给你，他们提供的奖金。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>45</ID>
+      <DefaultText>[EN] "Foemyna's no longer a problem. Here's her head."
+[ZH] ​“费尔米娜的问题已解决。这是她的头颅。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>46</ID>
+      <DefaultText>[EN] "Galen Dalgard's slaving days are over. I've brought his head."
+[ZH] ​“贾伦·达嘉德奴役的日子已结束。我将他的头颅带过来了。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>47</ID>
+      <DefaultText>[EN] "I'm here for the bounty on Devŵen."
+[ZH] ​“我是来认领戴芙温的悬赏的。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>48</ID>
+      <DefaultText>[EN] "Captain Muārumi has been dealt with." 
+[ZH] ​“我已解决掉玛努米船长。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>49</ID>
+      <DefaultText>[EN] "Have to wonder what gets into kith like her. I'm glad to hear the matter's done with. Here's your bounty." 
+[ZH] ​“不知道怎么会有人喜欢她。得知解决这事后，我感到很高兴。这是你的奖金。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>50</ID>
+      <DefaultText>[EN] "That's a piece of news that ought to help quite a few souls sleep a little better. Hope it brings our client some peace. Here's the payment." 
+[ZH] ​“不少人听到这消息后，应该能安然入睡了。希望这能给客户带来一丝安宁。给，你的奖励。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>51</ID>
+      <DefaultText>[EN] "Ah, good. Here's the bounty."
+[ZH] ​“做得不错。给，你的悬赏奖金。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>52</ID>
+      <DefaultText>[EN] "I'd wager a Vailian sea captain's singing your praises right about now. Well, here you are, as promised." 
+[ZH] ​“我猜现在肯定有名瓦利亚船长在歌唱着你。同当初许诺过的一样，这是给你的奖励。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>53</ID>
+      <DefaultText>[EN] "I've got Thorfen's head."
+[ZH] ​“我带来了托尔芬的头颅。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>54</ID>
+      <DefaultText>[EN] "Ysly's dead."
+[ZH] ​“伊思莱已死。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>55</ID>
+      <DefaultText>[EN] "I've brought Naroc's head." 
+[ZH] ​“我带来了纳罗克的头颅。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>56</ID>
+      <DefaultText>[EN] "There's one less vithrack in the world. Sserkal's dead." 
+[ZH] ​“世上的蛛人又少了一个。丝丝喀尔已经死了。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>57</ID>
+      <DefaultText>[EN] "Seems like crossing the Knights tends to lead to a bad end. They pay well enough, anyway. Here you are." 
+[ZH] ​“看起来惹到骑士可没什么好下场。反正，他们给出的报酬足够丰厚了。拿去吧。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>58</ID>
+      <DefaultText>[EN] "I'll ah, drop a word with one of the Doemenels' agents. Here's the pay they had on offer." 
+[ZH] ​“我会联系多伊门内家族的密探的。给，这是他们提供的奖励。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>59</ID>
+      <DefaultText>[EN] "Good. Last thing we need is ciphers tampering with ancient machines. Nothing good can possibly come of it. Here you are - you've earned it." 
+[ZH] ​“很好。我们可绝不希望译灵使鼓捣远古机器。那肯定没啥好结果。给——你应得的。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>60</ID>
+      <DefaultText>[EN] "Ugh. Horrid creatures, aren't they? If the client's not interested, I may just stuff and mount this one myself. In the meantime, here's your bounty." 
+[ZH] ​“呃。可怕的生物，对不？要不是客户感兴趣，我可能就会将其制成标本，镶在某个地方。给，你的悬赏奖金。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>61</ID>
+      <DefaultText>[EN] "Anything else?"
+[ZH] ​“还有其它事吗？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>62</ID>
+      <DefaultText>[EN] "You here about the bounties?"
+[ZH] ​“你是为悬赏而来的？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>63</ID>
+      <DefaultText>[EN] "Now, I ought to warn you - there's a reason these bounties are still on offer. These are tough bastards, every one of them. If you're not up to it now, feel free to come back around when you're better prepared." 
+[ZH] ​“我得警告下你——这些悬赏之所以无人领认是有原因的。悬赏的各个目标可都是棘手的混蛋。如果你现在办不到，不妨等你做好准备后再回来。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>64</ID>
+      <DefaultText>[EN] "Tell me about the forest lurker." 
+[ZH] ​“跟我说说这森林潜妖。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>65</ID>
+      <DefaultText>[EN] [Leave] "I'll be going." 
+[ZH] ​[离开]“我走了。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>66</ID>
+      <DefaultText>[EN] "Thorfen, a high priest of the Scattered God, has been desecrating gravesites all over Dyrwood. No idea what he's looking for, but he and his men killed a squad of Crucible Knights sent to stop him, and now they want his head."
+
+"The last known sighting was in the Esternwood."
+[ZH] ​“托尔芬，破碎之神的大祭司，一直在亵渎鹿林各处的墓地。不知道他在找什么，不过他和他的手下杀害了前来阻止他们的坩埚骑士小队。现在坩埚骑士想要他死。
+
+“他最后出没的地方是在东林地。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>67</ID>
+      <DefaultText>[EN] "In the meantime, here's a good batch to start us off." 
+[ZH] ​“一批不错的悬赏。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>68</ID>
+      <DefaultText>[EN] "Let's see here..." 
+[ZH] ​“让我们看看……”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>69</ID>
+      <DefaultText>[EN] "I want to know about Sly Cyrdel." 
+[ZH] ​“跟我说说这“滑头”赛德尔。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>70</ID>
+      <DefaultText>[EN] "I'll take on the ogre." 
+[ZH] ​“我来解决这巨魔。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>71</ID>
+      <DefaultText>[EN] "Tell me about the warchief." 
+[ZH] ​“跟我说说那战争酋长。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>72</ID>
+      <DefaultText>[EN] "There's the standing bounty on Sly Cyrdel's head, of course. Then there's the forest lurker haunting the trade routes, and this ogre shaman - should fetch a good price. And up last is one, ah, Warchief Iklak." 
+[ZH] ​“有悬赏要求取走“滑头”赛德尔的头颅。还有在贸易线路上的森林潜妖，然后还有这巨魔萨满，价格应该不错。最后还有这艾克拉克酋长。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>73</ID>
+      <DefaultText>[EN] "A couple of big names on here, this time around. There's Daroth Grimault, the fampyr, and this priest the Crucible Knights are after. Also have a bounty here for The Green Death. And this last one's from the Glanfathans at Ibrel's Well - seems they're after a looter." 
+[ZH] ​“这段时期，有不少大人物。有吸血妖达罗斯·格利摩特，还有坩埚骑士所追捕的牧师。另外还有‘绿色死神’的悬赏。而最后一个是住在贝瑞之井的格兰芬瑟人所发的悬赏——看样子，他们在追捕一个劫掠者。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>74</ID>
+      <DefaultText>[EN] "Tell me about Daroth Grimault." 
+[ZH] ​“和我说说达罗斯·格利摩特。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>75</ID>
+      <DefaultText>[EN] "Daroth Grimault's some kind of rabble-rouser, fancies himself a visionary. Thing is, they've tried killing him before... It didn't stick. Now this fampyr's set up some kind of cult in the catacombs beneath the Copperlane District in Defiance Bay. The ducal palace wants him removed. Permanently." 
+[ZH] ​“达罗斯·格利摩特是名煽动者，自认为是愿景家。问题在于，他们以前已经尝试杀掉他……不过没做彻底。现在这个吸血妖在反抗湾铜板巷区的地下墓穴内置立了异教。公爵宫希望解决掉他。永久地解决掉。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>76</ID>
+      <DefaultText>[EN] "What's this about a priest?" 
+[ZH] ​“那牧师犯了什么事？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>77</ID>
+      <DefaultText>[EN] "What's The Green Death?" 
+[ZH] ​“那‘绿色死神’是什么？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>78</ID>
+      <DefaultText>[EN] "Who are the Glanfathans after?" 
+[ZH] ​“那些格兰芬瑟人在追捕谁？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>79</ID>
+      <DefaultText>[EN] [Leave] "Farewell." 
+[ZH] ​[离开]“再会吧。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>80</ID>
+      <DefaultText>[EN] He browses through a stack of parchment. "Claimed, claimed... ah, here we are. Let me see..." 
+[ZH] ​他翻阅着一堆羊皮纸。“已认领，已认领……啊，有了。让我看看……”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>81</ID>
+      <DefaultText>[EN] "There's some ranger causing trouble out in the wilds. Then there's Galen Dalgard - slaver, not exactly popular around here. Then there's... some kind of cult, looks like. And here's one I haven't seen in a while - Captain Muārumi, the pirate."
+[ZH] ​“在野外捣乱的游侠。然后是奴隶主贾伦·达嘉德。他在这里也没什么好名声。然后是……某种异教。然后是海盗——玛努米船长，这有段时间没见过了，现在才看到。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>82</ID>
+      <DefaultText>[EN] "I'll go after this ranger." 
+[ZH] ​“我来解决这游侠。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>83</ID>
+      <DefaultText>[EN] "Tell me about Galen Dalgard." 
+[ZH] ​“跟我说说贾伦·达嘉德。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>84</ID>
+      <DefaultText>[EN] "What's this about a cult?" 
+[ZH] ​“这异教是怎么回事？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>85</ID>
+      <DefaultText>[EN] "I'll hunt down this pirate." 
+[ZH] ​“我来追捕这名海盗。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>86</ID>
+      <DefaultText>[EN] "Let's see... There's a pack of wizards with a price on their heads. Then there's another bounty offer from the Glanfathan tribes. Last one is going to be rough - ever tangled with a vithrack before?" 
+[ZH] ​“让我看下……有人出价要一帮法师的头颅。然后有来自格兰芬瑟部落的悬赏。最后一个很棘手——以前对付过蛛人吗？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>87</ID>
+      <DefaultText>[EN] "Tell me about the wizards."
+[ZH] ​“跟我说说那些法师。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>88</ID>
+      <DefaultText>[EN] "Tell me about the Glanfathan bounty."
+[ZH] ​“跟我说说这格兰芬瑟悬赏。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>89</ID>
+      <DefaultText>[EN] "I'm going after the vithrack." 
+[ZH] ​“我来解决那蛛人。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+  </Entries>
+</StringTableFile>

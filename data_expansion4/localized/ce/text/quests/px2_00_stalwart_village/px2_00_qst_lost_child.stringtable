@@ -1,0 +1,168 @@
+<?xml version="1.0" encoding="utf-8"?>
+<StringTableFile xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <Name>quests\px2_00_stalwart_village\px2_00_qst_lost_child</Name>
+  <EntryCount>23</EntryCount>
+  <Entries>
+    <Entry>
+      <ID>0</ID>
+      <DefaultText>[EN] Wild Mylla
+[ZH] 野孩子迈拉</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>1</ID>
+      <DefaultText>[EN] Find Mylla.
+[ZH] 找到迈拉</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>2</ID>
+      <DefaultText>[EN] Return to Royse in Stalwart.
+[ZH] 返回坚忍村，去见罗伊瑟</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>10000</ID>
+      <DefaultText>[EN] Royse can't seem to find her daughter, Mylla.
+[ZH] 罗伊瑟找不到她的女儿迈拉了</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>10001</ID>
+      <DefaultText>[EN] Mylla's been getting herself into trouble around Stalwart lately. Her mother, Royse, hasn't seen her but mentioned that she's been bothering Hamond, the new shopkeeper.
+[ZH] 迈拉最近似乎在坚忍村附近陷入了麻烦。她的母亲罗伊瑟没见到她，但是提到迈拉最近经常打扰新店店主哈蒙德。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>10002</ID>
+      <DefaultText>[EN] I got Mylla safely out of the wicht cave. Royse will be waiting for her in Stalwart.
+[ZH] 我将迈拉从鬼童巢穴中安全地救了出来。罗伊瑟在坚忍村等着她。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>20000</ID>
+      <DefaultText>[EN] Hamond hasn't seen Mylla, but he saw Asca scolding her the other day. Asca's usually by the yurt just south of Hamond's shop.
+[ZH] 哈蒙德没见到迈拉，但是他曾看到阿丝卡有一天在训斥她。阿丝卡通常在哈蒙德店的南边的帐篷旁边。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>20001</ID>
+      <DefaultText>[EN] Asca mentioned that Mylla doesn't seem to have a lot of guidance. Her father, Lödgar, works at Durgan's Battery and has had trouble keeping a job. Mylla got in trouble recently for visiting him, and she's been hanging around the village temple ever since.
+[ZH] 阿丝卡说迈拉似乎没人管。她的父亲洛加尔在锻钢要塞工作，似乎连工作都保不住了。迈拉因为最近去找他时惹入了麻烦，从那之后她就一直在村庄的神殿附近转悠。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>20002</ID>
+      <DefaultText>[EN] At the temple, Engrim said that Mylla likes to sit by the furnace and draw. He worries that she's lonely without any friends her own age.
+[ZH] 神殿的英格利姆说迈拉喜欢坐在火炉画画。迈拉没有同龄朋友，很孤独，对此他表示担忧。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>20003</ID>
+      <DefaultText>[EN] I found Whitestone Hollow. The cave Mylla drew must be nearby.
+[ZH] 我找到白石湖。迈拉画的山洞肯定在附近。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>20004</ID>
+      <DefaultText>[EN] The farmers of Whitestone Hollow haven't seen any children, though they warned that something's been killing a lot of deer lately.
+[ZH] 白石湖的农民没看到什么孩子，尽管他们警告说最近有东西杀了很多鹿。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>20005</ID>
+      <DefaultText>[EN] I told Lödgar about Mylla's disappearance. He ran off to look for her.
+[ZH] 我告知洛加尔关于迈拉的失踪。他跑去寻找她。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>20006</ID>
+      <DefaultText>[EN] I found one of Mylla's drawings at the temple. It depicts children playing near a cave. I should ask someone who knows Mylla well to see if they know more about this place.
+[ZH] 在神殿我找到迈拉的一幅画。上面画着小孩们在一个山洞附近玩。我应该去问问更了解迈拉的人，看他们是否知道这个地方。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>20007</ID>
+      <DefaultText>[EN] The place Mylla drew is somewhere in Whitestone Hollow.
+[ZH] 迈拉画的这个地方在白石湖。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>20008</ID>
+      <DefaultText>[EN] I told Lödgar about Mylla's disappearance, but I convinced him to stay at Durgan's Battery and let me look for her.
+[ZH] 我告知洛加尔关于迈拉的失踪，但是我让他待在锻钢要塞，我会去找她。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>20009</ID>
+      <DefaultText>[EN] Royse mentioned that her husband, Lödgar, is stationed at Durgan's Battery. She told me not to mention Mylla's disappearance to him.
+[ZH] 罗伊瑟说她丈夫，洛加尔，驻扎在锻钢要塞。她让我不要告诉他迈拉失踪的事情。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>20010</ID>
+      <DefaultText>[EN] Hamond is dead and no longer of any use.
+[ZH] 哈蒙德死了，也就派不上用场了。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>20011</ID>
+      <DefaultText>[EN] Asca is dead and no longer of any use.
+[ZH] 阿丝卡死了，也就派不上用场了。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>20012</ID>
+      <DefaultText>[EN] Engrim is dead and no longer of any use.
+[ZH] 英格利姆死了，也就派不上用场了。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>30000</ID>
+      <DefaultText>[EN] Mylla had befriended a group of wichts and was hanging around their cave. I returned her to Stalwart.
+[ZH] 迈拉和一群鬼童成了朋友，在他们的巢穴附近。我把她送回了坚忍村。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>30001</ID>
+      <DefaultText>[EN] Mylla had befriended a group of wichts. I returned her to Stalwart, but Lödgar lost his job when he went looking for her.
+[ZH] 迈拉和一群鬼童成为了朋友。我把她送回了坚忍村，但是洛加尔因为寻找女儿失去了工作。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>30002</ID>
+      <DefaultText>[EN] Mylla had befriended a group of wichts. Unfortunately, they killed Lödgar when he went looking for her. I've returned the girl safely to Stalwart now.
+[ZH] 迈拉和一群鬼童成为了朋友。不幸的是，在洛加尔寻找女儿的时候，鬼童杀死了他。我现在已经把迈拉安全地送回了坚忍村。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>30003</ID>
+      <DefaultText>[EN] Mylla had befriended a group of wichts and was hanging around their cave. I returned her to Stalwart. Before I left, she told me about a "bubble hat" hidden in Whitestone Hollow by some large roots.
+[ZH] 迈拉和一群鬼童成了朋友，在他们的巢穴附近晃荡。我把她送回了坚忍村。离开前，她告诉我有一个“泡泡帽子”，说它藏在白石湖的某个巨大树根附近。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+  </Entries>
+</StringTableFile>

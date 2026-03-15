@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<StringTableFile xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <Name>conversations\12_oldsong\12_bs_pale_elf_wizard_f_01</Name>
+  <EntryCount>3</EntryCount>
+  <Entries>
+    <Entry>
+      <ID>1</ID>
+      <DefaultText>[EN] "So strange that Rymrgand's greatest temple should be here, in these warm lands."
+[ZH] ​“奇怪的是，睿姆冈最伟大的神殿会在这里，在这温暖的土地上。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>2</ID>
+      <DefaultText>[EN] "I can think of no better fate than to be dissolved and dispersed into the ether, joined to all existence."
+[ZH] ​“我能想到没有比被溶解且消散成以太界，结合成为一体更好的命运。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>3</ID>
+      <DefaultText>[EN] She closes her eyes and shivers, a serene expression on her face.
+[ZH] ​她闭上眼睛微微颤抖，脸上是平静的表情。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+  </Entries>
+</StringTableFile>

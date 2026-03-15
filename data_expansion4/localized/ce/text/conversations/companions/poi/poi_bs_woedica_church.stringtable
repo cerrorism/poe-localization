@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<StringTableFile xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <Name>conversations\companions\poi\poi_bs_woedica_church</Name>
+  <EntryCount>6</EntryCount>
+  <Entries>
+    <Entry>
+      <ID>1</ID>
+      <DefaultText>[EN] Bank Node 1
+[ZH] </DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>2</ID>
+      <DefaultText>[EN] "This looks like the place Maerwald described."
+[ZH] “这看起来像是梅沃德描述的地方。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>3</ID>
+      <DefaultText>[EN] "Is this the old church you were looking for?"
+[ZH] “这是你正在寻找的老教堂？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>4</ID>
+      <DefaultText>[EN] "This would be the temple Maerwald spoke of. Or what remains of it." 
+[ZH] “这就是梅沃德谈到的神殿。或者它的遗址。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>5</ID>
+      <DefaultText>[EN] "This was once hallowed ground for Woedica's faithful. I wonder how long it's been abandoned..."
+[ZH] “这曾是忠于娥狄卡的神圣之所。我想知道它被遗弃了多久……”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>6</ID>
+      <DefaultText>[EN] "This'd be our church of Woedica. Heh, Dyrwoodans. Probably the first thing we burned during the revolution."
+[ZH] “这就是我们要找的娥狄卡教堂。呵，鹿林人。也许我们革命时首先要烧的东西。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+  </Entries>
+</StringTableFile>

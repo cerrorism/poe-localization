@@ -1,0 +1,205 @@
+<?xml version="1.0" encoding="utf-8"?>
+<StringTableFile xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <Name>conversations\px2_04_eyeless_stronghold\px2_04_si_pool</Name>
+  <NextEntryID>1</NextEntryID>
+  <EntryCount>35</EntryCount>
+  <Entries>
+    <Entry>
+      <ID>1</ID>
+      <DefaultText>Judging by claw marks and scales around the edges of this pool, you believe it is regularly used by lagufaeth. You see something shimmering in the depths of the frigid, murky water.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>2</ID>
+      <DefaultText>[Dive in yourself.]</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>3</ID>
+      <DefaultText>[Leave.]</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>4</ID>
+      <DefaultText>[Specified 0] dives in and immediately feels the cold bite of the water. The water is calm, but a person with a weak constitution will suffer greatly if submerged for more than a few moments.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>5</ID>
+      <DefaultText>[Specified 0] shrugs off the intense cold and dives toward the light glinting in the murky depths of the ice cave.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>6</ID>
+      <DefaultText>[Specified 0] quickly recovers a cache of lagufaeth treasures including a variety of coins and a set of surprisingly well-preserved plate greaves.
+
+Unfortunately, the disturbance of the hoard was observed by a pack of lagufaeth that are swimming over to investigate.
+
+Hiding from the lagufaeth will be difficult, but attempting to outswim them would require phenomenal athletic ability.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>7</ID>
+      <DefaultText>[Specified 0] confidently launches off of the bottom of the ice cave. Even with the lagufaeth's treasure under one arm, [Specified 0] manages to easily reach the surface ahead of their clawing hands.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>8</ID>
+      <DefaultText>[Send [Slot 0].]</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>9</ID>
+      <DefaultText>[Send [Slot 1].]</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>10</ID>
+      <DefaultText>[Send [Slot 2].]</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>11</ID>
+      <DefaultText>[Send [Slot 3].]</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>12</ID>
+      <DefaultText>[Send [Slot 4].]</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>13</ID>
+      <DefaultText>[Send [Slot 5].]</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>14</ID>
+      <DefaultText>[Attempt to hide.]</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>15</ID>
+      <DefaultText>[Swim to the surface as fast as possible.]</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>16</ID>
+      <DefaultText>[Specified 0] launches off of the bottom of the ice cave and begins to swim toward the surface. 
+
+Unfortunately, outswimming a band of determined lagufaeth is difficult even under the best of circumstances. One of [Specified 0]'s legs is horribly mangled in the process of escaping from the pool.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>17</ID>
+      <DefaultText>Moments later, furious lagufaeth erupt from the pool!</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>19</ID>
+      <DefaultText>The lagufaeth circle around, looking for the source of the disturbance, but don't notice [Specified 0]. After a frustratingly fruitless search, they lose interest and swim off.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>20</ID>
+      <DefaultText>[Specified 0] returns to the surface with the treasure. The lagufaeth do not follow.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>21</ID>
+      <DefaultText>Despite a desperate effort, [Specified 0] is quickly spotted by the angry lagufaeth. 
+
+[Specified 0] bolts up through the water toward the surface but the lagufaeth take several swipes along the way, leaving one leg badly injured.
+
+[Specified 0] barely manages to escape the water with the leg still attached.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>22</ID>
+      <DefaultText>[Dive toward the shimmering light.]</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>23</ID>
+      <DefaultText>[Return to the surface.]</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>24</ID>
+      <DefaultText>The ice-cold water is too intense. [Specified 0] reaches the source of the glinting at the bottom of the cave, but is already going numb.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>25</ID>
+      <DefaultText>You dive into the water and immediately feel the cold bite into your skin. It's incredibly frigid, rapidly sapping the warmth from your body. 
+
+The water is calm, but a person with a weak constitution would suffer greatly if submerged for more than a few moments.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>26</ID>
+      <DefaultText>You shrug off the intense cold and dive toward the light glinting in the murky depths of the ice cave.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>27</ID>
+      <DefaultText>The ice-cold water is too intense. You reach the source of the glinting at the bottom of the cave, but your fingers have already gone completely numb.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>28</ID>
+      <DefaultText>The lagufaeth circle around, looking for the source of the disturbance, but don't notice you. After a frustratingly fruitless search, they lose interest and swim off.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>29</ID>
+      <DefaultText>Despite your best efforts, the lagufaeth spot you, leaving you no choice but to swim to the surface. 
+
+One of the creatures viciously grabs one of your legs and mauls it. You barely manage to shake free and scramble out of the pool.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>30</ID>
+      <DefaultText>You return to the surface with your treasure. The lagufaeth do not follow.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>31</ID>
+      <DefaultText>You launch yourself off the bottom of the ice cave and begin to swim toward the surface.
+
+Unfortunately, you aren't a strong enough swimmer to escape a band of determined lagufaeth. Two of them catch up with you and claw at one of your legs. 
+
+You barely manage to crawl out of the pool with the mangled limb still attached.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>32</ID>
+      <DefaultText>You confidently launch yourself from the bottom of the ice cave. Even with the lagufaeth's treasure under one arm, you manage to easily reach the surface ahead of their clawing hands.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>33</ID>
+      <DefaultText>You quickly recover a cache of lagufaeth treasures including a variety of coins and a set of surprisingly well-preserved plate greaves.
+
+Unfortunately, the disturbance of the hoard was noted by a pack of lagufaeth that are swimming over to investigate.
+
+Hiding from the lagufaeth will be difficult, but attempting to outswim them would require phenomenal athletic ability.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>34</ID>
+      <DefaultText>You shrug off the intense cold and dive toward the light glinting in the murky depths of the ice cave.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>35</ID>
+      <DefaultText>[Specified 0] shrugs off the intense cold and dives toward the light glinting in the murky depths of the ice cave.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>36</ID>
+      <DefaultText>[Specified 0] shrugs off the intense cold and dives toward the light glinting in the murky depths of the ice cave.</DefaultText>
+      <FemaleText />
+    </Entry>
+  </Entries>
+</StringTableFile>

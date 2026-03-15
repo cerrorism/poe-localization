@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<StringTableFile xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <Name>conversations\10_od_nua\1011_bs_hag</Name>
+  <EntryCount>3</EntryCount>
+  <Entries>
+    <Entry>
+      <ID>1</ID>
+      <DefaultText>[EN] "No! Not again! You won't hurt us again! Stay away!" 
+[ZH] ​“不！别再这样了！不许你再伤害我们！走开！”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>2</ID>
+      <DefaultText>[EN] "You won't take our power! Not this time! I won't let you!" 
+[ZH] ​“别想夺走我们的能量！这一次绝对不可以！我绝不会让你得逞！”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>3</ID>
+      <DefaultText>[EN] "W-what? How did...? Get them, quick! Before they destroy everything!" 
+[ZH] ​“什么？怎么——？搞定他们，快点！不能让他们再搞破坏！”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+  </Entries>
+</StringTableFile>

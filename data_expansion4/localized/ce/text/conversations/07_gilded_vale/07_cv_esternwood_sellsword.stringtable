@@ -1,0 +1,253 @@
+<?xml version="1.0" encoding="utf-8"?>
+<StringTableFile xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <Name>conversations\07_gilded_vale\07_cv_esternwood_sellsword</Name>
+  <EntryCount>35</EntryCount>
+  <Entries>
+    <Entry>
+      <ID>1</ID>
+      <DefaultText>[EN] "Hold there! What business do you have in the Esternwood?" 
+[ZH] ​“站住！你来东林地有什么事？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>2</ID>
+      <DefaultText>[EN] "Is this the way to Raedric's Hold?" 
+[ZH] ​“这是去瑞德利克堡的路吗？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>3</ID>
+      <DefaultText>[EN] "You guard this road? For who?"
+[ZH] ​“你在这里守路？替谁守？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>4</ID>
+      <DefaultText>[EN] [Leave] "Farewell."
+[ZH] ​[离开]“再会吧。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>5</ID>
+      <DefaultText>[EN] "Yes. Our lord's keep lies to the East. I warn you, he's not one to suffer trespassers. ...Nor does he enjoy minstrels, if that's your trade."
+[ZH] ​“是的。我们领主的城堡在东方。我警告你，他不喜欢擅闯者……如果你是吟游诗人，他也不喜欢。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>6</ID>
+      <DefaultText>[EN] The guardsman stands a little straighter. "We are sworn to Lord Raedric, last of his line, thayn of Gilded Vale and lord of the land you walk upon." He smirks. "He of the Deep Pockets."
+[ZH] ​卫兵站直了一下身子。“我们效忠瑞德利克领主，他是他家最后的血脉、饰金谷的子爵、也是你所踏上的这片土地的领主。”他露出得意的笑容。“财大气粗的大人。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>7</ID>
+      <DefaultText>[EN] "Can you tell me about Raedric's Hold?" 
+[ZH] ​“你能跟我说说瑞德利克堡吗？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>8</ID>
+      <DefaultText>[EN] "I could. If I wished to." The guardsman grins at his own jest. "And if I were in a position to tell you anything. A comfortable position. Counting my copper." He smiles thinly. "Fifty pands, say." 
+[ZH] ​“我可以。如果我愿意。”卫兵对自己的笑话感到得意。“在一个舒适的环境下，一个数着我的铜板的环境，我可能会愿意。”他奸笑着。“打个比方，五十铜板。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>9</ID>
+      <DefaultText>[EN] He shrugs. "Have it your way."
+[ZH] ​他耸耸肩。“随便你。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>10</ID>
+      <DefaultText>[EN] [Give 50cp.] "Here you are." 
+[ZH] ​[交出50铜币]“给你。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>11</ID>
+      <DefaultText>[EN] "I think not." 
+[ZH] ​“我不这么认为。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>12</ID>
+      <DefaultText>[EN] "My business is my own." 
+[ZH] ​“我的事与你无关。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>13</ID>
+      <DefaultText>[EN] The guardsman glances around with affected caution before taking your coin. "Right, then. What was it you wanted to know about the Hold?" 
+[ZH] ​收下你的铜币之前卫兵谨慎地朝四周扫了一眼。“那好吧。你想知道要塞什么事？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>14</ID>
+      <DefaultText>[EN] The guardsman sets a hand on the pommel of his blade. "Not here, it isn't. Nobody passes through without Lord Raedric's permission. So I ask you again - What is your business in the Esternwood?"
+[ZH] ​卫兵将一只手放在剑的圆头上。“这里不行。没有瑞德利克领主的许可，谁都不能通过。所以我再问你一遍——你来东林地到底什么事？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>15</ID>
+      <DefaultText>[EN] "What is it? I thought we'd, ah, come to satisfactory terms." 
+[ZH] ​“怎么？我们不是要先达成双方满意的共识么。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>16</ID>
+      <DefaultText>[EN] "Yes? What is it now?" 
+[ZH] ​“嗯？又怎么了？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>17</ID>
+      <DefaultText>[EN] "My business is putting down nosy sellswords." 
+[ZH] ​“我就是来放倒多事的佣兵的。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>18</ID>
+      <DefaultText>[EN] "You're a clever one, are you? You won't be so clever with a few new holes in your face." The guard whistles sharply for his comrade, and moves towards you. 
+[ZH] ​“你是个聪明人，对吧？要是给你脸上戳几个洞就不聪明了。”护卫吹了个口哨示意战友过来，并朝你走来。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>19</ID>
+      <DefaultText>[EN] "I've come to pay my respects to Lord Raedric." 
+[ZH] ​“我是来表达对瑞德利克领主的敬意的。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>20</ID>
+      <DefaultText>[EN] "Right." The guardsman looks you over doubtfully. "Go about your business, then. But mark me - you get it into your head to strike up trouble, and you'll be rotting in the dungeons for the rest of your life."
+[ZH] ​“呵呵。”卫兵怀疑地看着你。“那就哪凉快哪儿去。但记住我的话——你要是惹麻烦，吃亏的是你自己，你的余生会腐烂在地牢里。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>21</ID>
+      <DefaultText>[EN] "Hold there, si- ...Hylea's tits, what in the blazes are you?"
+[ZH] ​“站住，先——……见鬼了，你他娘的是个什么玩意？”</DefaultText>
+      <FemaleText>[EN] "Hold there, mada- ...Hylea's tits, what in the blazes are you?" 
+[ZH] “站住，女——……见鬼了，你她娘的是个什么玩意？”</FemaleText>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>22</ID>
+      <DefaultText>[EN] "You're a long way from home, I know that much. What business do you have in the Esternwood?" 
+[ZH] ​“你离家还远得很呢，这点我知道。你来东林地有什么事？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>23</ID>
+      <DefaultText>[EN] "Tell me about Lord Raedric."
+[ZH] ​“跟我说说瑞德利克领主。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>24</ID>
+      <DefaultText>[EN] "Is the keep heavily defended?" 
+[ZH] ​“要塞守卫严密吗？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>25</ID>
+      <DefaultText>[EN] "How can I get in to see Lord Raedric?" 
+[ZH] ​“我怎样才能见到瑞德利克领主？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>26</ID>
+      <DefaultText>[EN] "I'm only passing through. I don't mean any trouble." 
+[ZH] ​“我只是路过。我不想惹任何麻烦。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>27</ID>
+      <DefaultText>[EN] The guardsman looks you up and down, a dubious expression on his face, and then nods sharply. "Then you'd do better to turn back to the west. Lord Raedric's keep lies east of here, and he hasn't any patience for trespassers." 
+[ZH] ​卫兵上下打量了你，脸上露出怀疑的表情，然后点点头。“那你向西前进才是明智之举。瑞德利克领主的要塞在这里的东面，而他对擅入者可没什么耐心。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>28</ID>
+      <DefaultText>[EN] The guardsman shakes his head. "You can't. There's been an... incident, at the keep. In any case, he's doubled the watch and told everyone that there are to be no visitors. Suppose that includes you." 
+[ZH] ​卫兵摇摇头。“不行。要塞最近出了……点事。不管怎样，他加倍了看守人员，并告诉大家不允许进入访客。当然也包括你。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>29</ID>
+      <DefaultText>[EN] "As I said... A little copper goes a long way. And fifty pands would go even further." 
+[ZH] ​“就像我说的……付点铜板大有帮助。50铜板的话帮助更大。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>30</ID>
+      <DefaultText>[EN] "That's all the questions I had." 
+[ZH] ​“我的问题就这么多。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>31</ID>
+      <DefaultText>[EN] "You would turn on your liege lord for a handful of coins? I should tell Lord Raedric just how cheaply your loyalty is bought." 
+[ZH] ​“你为了几枚铜板就要出卖你的主子？我应该告诉瑞德利克大人，要买你的忠诚是有多便宜。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>32</ID>
+      <DefaultText>[EN] "H-hey now, none of that. I wasn't suggesting anything." The guardsman glances nervously at his comrade. "It's not as if you can see Lord Raedric as it is. He isn't taking visitors." He sniffs. "So, no harm done, right?" 
+[ZH] ​“嘿，别闹，我可不是那个意思。”卫兵紧张地看了一眼他的同伴。“反正你也见不到瑞德利克大人。他现在不接待访客。”他哼了一声。“那么，没记仇吧？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>33</ID>
+      <DefaultText>[EN] [Waiting on some lore from Rob]
+[ZH] ​[等待罗伯分享传说]</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>34</ID>
+      <DefaultText>[EN] "Of course. You'd need an army to take the keep. And you'd have to be mad to consider it in the first place. Lord Raedric's been hiring the finest blades coin can buy, and he's got them on constant watch duty." 
+[ZH] ​“当然，攻下这座城堡，你至少需要一支军队。而且，你首先得疯了才会考虑这件事。瑞德利克大人可是花重金聘请了最厉害的佣兵，而且他们二十四小时轮流值守。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>35</ID>
+      <DefaultText>[EN] "Right. Then I'm back to patrol. You'd best move along yourself. Gilded Vale's got plenty to offer." He points down the road to the west. "And it's that way." 
+[ZH] ​“唉。然后我又回去巡逻了。你最好快赶路吧。饰金谷能提供的东西很多。”他指了指向西的路。“那边。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+  </Entries>
+</StringTableFile>

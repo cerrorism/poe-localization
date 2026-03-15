@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="utf-8"?>
+<StringTableFile xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <Name>conversations\px1_companions\poi\px2_poi_bs_abbey_entrance</Name>
+  <EntryCount>7</EntryCount>
+  <Entries>
+    <Entry>
+      <ID>1</ID>
+      <DefaultText>[EN] Bank Node 1
+[ZH] </DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>2</ID>
+      <DefaultText>[EN] "You're sure you want to go in there?"
+[ZH] ​“你确定你想要进去那里？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>3</ID>
+      <DefaultText>[EN] "There's a presence here... as vast and powerful as the tides."
+[ZH] ​“这里有一个……像潮汐一样广大和强力的存在。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>4</ID>
+      <DefaultText>[EN] "Ain't that something. The things you never see in your own backyard."
+[ZH] ​“好家伙。你在自家后院是永远看不到这种东西的。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>6</ID>
+      <DefaultText>[EN] "Something familiar about this place. It reeks of divine meddling."
+[ZH] ​“这地方有种熟悉的感觉。它散发出神圣的瞎捣鼓。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>7</ID>
+      <DefaultText>[EN] "Somehow this place reminds me of a decaying deer carcass. Which is making me hungry."
+[ZH] ​“不知怎么，这地方让我想起腐烂的鹿的尸体。让我感到饿了。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>8</ID>
+      <DefaultText>[EN] "Such a strange façade. I've not seen or heard of anything like it, even in Eir Glanfath."
+[ZH] ​“好奇怪的建筑物正面啊。我从没见过或听过这样的东西，即使是在艾尔·格兰芬瑟。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+  </Entries>
+</StringTableFile>

@@ -1,0 +1,248 @@
+<?xml version="1.0" encoding="utf-8"?>
+<StringTableFile xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <Name>quests\13_twin_elms_elms_reach\13_qst_sacrificial_bloodlines</Name>
+  <EntryCount>31</EntryCount>
+  <Entries>
+    <Entry>
+      <ID>0</ID>
+      <DefaultText>[EN] Sacrificial Bloodlines
+[ZH] 献祭血脉</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>1</ID>
+      <DefaultText>[EN] Fetch the orlan child from a house in southeast Hearthsong.
+[ZH] 从东南边的炉歌区一所房子中带回一个绒精孩子。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>2</ID>
+      <DefaultText>[EN] Deliver the baby to Blood Sands.
+[ZH] 将孩子送往血沙。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>4</ID>
+      <DefaultText>[EN] Optionally, get poison from Bledha in Elms' Reach.
+[ZH] 可选的是，从榆林地的贝莱达那里获得毒药。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>5</ID>
+      <DefaultText>[EN] Give the essence potion to Simoc.
+[ZH] 把灵魂精粹药剂给塞莫克。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>6</ID>
+      <DefaultText>[EN] Trick Simoc into drinking the poison.
+[ZH] 哄骗塞莫克喝下毒药。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>8</ID>
+      <DefaultText>[EN] Deliver the baby to Blood Sands or trick Simoc into drinking the poison.
+[ZH] 将婴儿送到血沙或哄骗塞莫克喝下的毒药。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>9</ID>
+      <DefaultText>[EN] Give the essence potion to Simoc or trick him into drinking the poison.
+[ZH] 把灵魂精粹药剂给塞莫克或哄骗他喝下毒药。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>10000</ID>
+      <DefaultText>[EN] Simoc, anamfath of the Three-Tusk Stelgaer, has led his tribe for nearly two hundred years, but he has failed to produce offspring with souls fit to succeed him. Simoc confided his fears that his tribe, which defends the Glanfathan border, will grow weak without aggressive leadership.
+
+However, he told me he's found a way to endow his next child with a stronger soul.
+[ZH] 三牙狮尾虎的安纳法沙塞莫克近两百年来一直带领着他的部落，但他未能繁衍出带有适合接替他的灵魂的后代。塞莫克吐露了他的担忧：保卫着格兰芬瑟边界的他的部落，将因没有有野心的领袖而变弱。
+
+然而，他告诉我，他已经找到赋予他未来的孩子一个更强大的灵魂的办法。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>10001</ID>
+      <DefaultText>[EN] Anamfath Simoc is fostering a daughter of the Fisher Crane's anamfath. He's asked me to bring her to Keeper Wrdha of the Ethik Nôl for a ritual that will allow him to consume her essence.
+
+The child is in a house by the river. Simoc has arranged for her to be left unattended.
+[ZH] 安纳法沙塞莫克收养了渔鹤部安纳法沙的一名女儿。他要求我把她带给无伦会的淮萨看守以举行一种仪式，让他能够吸收她的灵魂精粹。
+
+这个孩子在河边的房子里。塞莫克已经安排让她孤身一人、无人照看。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>10002</ID>
+      <DefaultText>[EN] I have the Fisher Crane child. Simoc asked me to take her to Keeper Wrdha in Blood Sands.
+
+Blood Sands in a cave at the northern edge of Elms' Reach, next to Teir Evron itself.
+[ZH] 我得到了渔鹤部的孩子。塞莫克要我把她带给血沙上的淮萨看守。
+
+血沙在榆林地的北部边缘，紧挨着泰尔埃弗隆。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>10004</ID>
+      <DefaultText>[EN] Simoc's son, Lliras, confronted me about his father's plan. He implored me not to go through with it.
+
+Instead, Lliras asked me to obtain a poison from Bledha, one of the Ovates of the Golden Grove. Even though Lliras has already been deemed an unsuitable successor, he does not want to see Simoc's kind of leadership continue in this manner.
+
+I can find Bledha in the southeast corner of Elms' Reach.
+[ZH] 塞莫克的儿子莱纳斯为此与我对峙。他恳求我不要去做这件事。
+
+相反，莱纳斯让我从金林众贤之一的贝莱达获得合适的毒药。虽然莱纳斯已经被认为是不合适的继任者，但他并不想看到塞莫克的领导以这种方式继续下去。
+
+我能在榆林地的东南角找到贝莱达。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>10005</ID>
+      <DefaultText>[EN] Keeper Wrdha has given me a potion for Simoc made from the child's essence. Simoc is waiting for it in the Hall of Warriors.
+[ZH] 淮萨看守已经给我一瓶提取自孩子的灵魂精粹的药剂给塞莫克。塞莫克在勇者之殿等着这瓶药剂。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>10006</ID>
+      <DefaultText>[EN] I convinced Bledha to give me a rather potent poison. Since Simoc's already expecting a potion, I should be able to dupe him into drinking this.
+[ZH] 我说服了贝莱达给我一种强效毒药。既然塞莫克正盼望着一副药剂，我应该能够哄骗他喝下这个。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>10008</ID>
+      <DefaultText>[EN] I have taken Vela and have also acquired the poison. Following through with Simoc's plan means giving the child to Wrdha in Blood Sands. Even so, I can still poison Simoc instead.
+[ZH] 我带走了维拉，并且还获得了毒药。接下来，塞莫克的计划意味着要把孩子交给血沙的淮萨。即便如此，我仍然可以毒害塞莫克。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>10009</ID>
+      <DefaultText>[EN] With the essence potion, I can ensure that Simoc fathers an elemfath capable of leading Three-Tusk Stelgaer.
+
+Alternatively, I could give him the poison I acquired from Bledha.
+[ZH] 有了灵魂精粹药剂，我能够确保塞莫克会生下一个有能力领导三牙狮尾虎的安纳法沙。
+
+要不然，我也可以把我从贝莱达那里获得的毒药给他。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>20000</ID>
+      <DefaultText>[EN] Simoc admitted that the ritual will involve sacrificing the child.
+[ZH] 塞莫克承认，那个仪式会牺牲孩子。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>20001</ID>
+      <DefaultText>[EN] 
+[ZH] </DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>20003</ID>
+      <DefaultText>[EN] Lliras attacked as I was leaving with Vela. I had to kill him.
+[ZH] 莱纳斯攻击了正要离开的我与维拉。我不得不杀了他。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>20004</ID>
+      <DefaultText>[EN] Simoc's son, Lliras, confronted me about his father's plan. He asked me to poison Simoc instead. I can obtain a suitable poison from Bledha, one of the Ovates of the Golden Grove.
+[ZH] 塞莫克的儿子莱纳斯为他父亲的计划而与我对峙。他让我反过来毒死塞莫克。我可以从金林众贤之一的贝莱达里获得合适的毒药。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>20005</ID>
+      <DefaultText>[EN] I have taken the baby from the dwelling in Hearthsong, but I still can acquire the poison that would kill Simoc.
+[ZH] 我从炉歌区宅中带走了孩子，但我仍可以获取能够杀都塞莫克的毒药。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>20006</ID>
+      <DefaultText>[EN] While I already have the poison, I still can take the baby and bring her to Wrdha, in Blood Sands, to follow through with Simoc's plan.
+[ZH] 虽然我已经有了毒药，我还是可以带着孩子，根据塞莫克的计划把她带到血沙的淮萨那里。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>20007</ID>
+      <DefaultText>[EN] I've also acquired the poison from Bledha. Tricking Simoc into drinking it, now that Lliras and Vela are dead, might leave the Three-Tusk Stelgaer without a clear successor.
+[ZH] 我已经从贝莱达那里得到了毒药。在诱骗塞莫克喝了毒药之后，既然莱纳斯和维拉都死了，我令三牙狮尾虎没有明确的继任者了。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>20009</ID>
+      <DefaultText>[EN] Tricking Simoc into drinking the poison, now that Lliras and Vela are dead, would leave the Three-Tusk Stelgaer without a clear successor.
+[ZH] 在诱骗塞莫克喝了毒药之后，既然莱纳斯和维拉都死了，我令三牙狮尾虎没有明确的继任者了。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>30000</ID>
+      <DefaultText>[EN] I gave Simoc a potion made with the essence of his adopted orlan daughter. With this, he'll be able to produce an heir capable of succeeding him, thus ensuring the continued strength of Three-Tusk Stelgaer.
+[ZH] 我给了塞莫克用他领养的绒精女儿的灵魂精粹所制成的一瓶药剂。有了它，他将能够生下一个有能力接替他、从而确保三牙狮尾虎强大的继承人。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>30001</ID>
+      <DefaultText>[EN] I gave Simoc's adopted orlan daughter to a childless couple in Hearthsong. She'll have a chance at a normal and happy life.
+[ZH] 我把塞莫克领养的绒精女儿给了炉歌区的一对膝下无子的夫妇。她将有机会得到正常而幸福的人生。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>30002</ID>
+      <DefaultText>[EN] After hearing Simoc's plan to sacrifice his adopted orlan daughter, I went along with Lliras' plan to poison him. While this leaves the future of Three-Tusk Stelgaer uncertain, it prevents Simoc from executing his wicked plan.
+[ZH] 听完后塞莫克打算牺牲他领养的绒精女儿后，我打算按照莱纳斯的计划毒死他。尽管这让三牙狮尾虎的未来难以预测，但它阻止了塞莫克执行他邪恶的计划。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>30003</ID>
+      <DefaultText>[EN] After hearing Simoc's proposal that I sacrifice his adopted daughter, I killed him in the Hall of Warriors. This old anamfath had lived past his time.
+[ZH] 听完塞莫克牺牲自己收养的女儿的建议后，我在勇者之殿把他杀了。这个安纳法沙活的够久了。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>30004</ID>
+      <DefaultText>[EN] Someone critically important to this quest has died.
+[ZH] 此任务中的某个重要人物已死亡。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>30005</ID>
+      <DefaultText>[EN] After sacrificing Vela in Blood Sands, I decided to kill Simoc. With the old anamfath and his adoptive successor gone, Three-Tusk Stelgaer will have to find new leadership.
+[ZH] 在血沙上献祭出维拉之后，我决定要杀了塞莫克。老安纳法沙和他领养的继承人都死了，三牙狮尾虎将不得不寻找新的领导人。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>30006</ID>
+      <DefaultText>[EN] My attempt at poisoning Simoc failed, and I was forced to kill him in combat instead.
+[ZH] 我毒死塞莫克的尝试失败了，相反我不得不在战斗中杀了他。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+  </Entries>
+</StringTableFile>

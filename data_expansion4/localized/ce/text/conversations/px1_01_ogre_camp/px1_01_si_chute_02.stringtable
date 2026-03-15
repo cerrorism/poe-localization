@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="utf-8"?>
+<StringTableFile xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <Name>conversations\px1_01_ogre_camp\px1_01_si_chute_02</Name>
+  <EntryCount>9</EntryCount>
+  <Entries>
+    <Entry>
+      <ID>1</ID>
+      <DefaultText>[EN] Your rope remains anchored at the top of the chute far above you.
+[ZH] 你的绳子还固定在斜坡上方的锚点上。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>2</ID>
+      <DefaultText>[EN] [Climb the chute.]
+[ZH] [爬上斜坡]</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>3</ID>
+      <DefaultText>[EN] [Leave.]
+[ZH] [离开]</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>4</ID>
+      <DefaultText>[EN] Handholds are few and slips are frequent. It's a long, slow climb. By the time you arrive at the top, you're thoroughly exhausted.
+[ZH] 能用手抓住的地方很少而且时常出现滑动。爬上去是段漫长又缓慢的过程。在你抵达顶点的时候，你已经精疲力尽了。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>5</ID>
+      <DefaultText>[EN] You grasp the rope and climb back to the top in no time.
+[ZH] 你抓住绳子迅速爬上顶点。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>6</ID>
+      <DefaultText>[EN] [Climb up the rope.]
+[ZH] [顺着绳子往上爬]</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>7</ID>
+      <DefaultText>[EN] Your heritage allows you to determine the safest, most efficient way up the chute, and you reach the top almost effortlessly.
+[ZH] 你的天赋让你能选择最安全，最有效的方法爬上斜坡，所以你毫不费力的到达了顶点。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>8</ID>
+      <DefaultText>[EN] An icy shaft leads up into the darkness. The walls of the shaft are slick and handholds are few - there's no way to climb up from down here.
+[ZH] 一个冰冷的竖井指向黑暗。井壁很滑，能抓的地方不多——从这下面没法爬上去。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>9</ID>
+      <DefaultText>[EN] Your rope remains anchored at the top of the chute far above you.
+[ZH] 你的绳子还固定在斜坡上方的锚点上。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+  </Entries>
+</StringTableFile>

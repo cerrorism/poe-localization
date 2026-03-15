@@ -1,0 +1,981 @@
+<?xml version="1.0" encoding="utf-8"?>
+<StringTableFile xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <Name>conversations\px2_08_yenwood\px2_08_cv_chancellor</Name>
+  <EntryCount>135</EntryCount>
+  <Entries>
+    <Entry>
+      <ID>1</ID>
+      <DefaultText>[EN] "Thank you for coming, [Player Name]. I've been trying to track you down for some time."
+
+
+[ZH] “感谢您的到来，[Player Name]。我已经找寻您一段时间了。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>2</ID>
+      <DefaultText>[EN] "What's this about?"
+[ZH] “是有什么事？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>3</ID>
+      <DefaultText>[EN] "Get to the point."
+[ZH] “说重点。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>4</ID>
+      <DefaultText>[EN] "The legitimacy of your claim to Caed Nua is in question. Erl Bademar has issued a ruling on the matter."
+[ZH] “你对努亚堡的所有权主张存在争议。巴德马伯爵已经就此事颁布了裁决。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>5</ID>
+      <DefaultText>[EN] "Caed Nua is mine. Any who challenge my claim will face my wrath." 
+[ZH] “努亚堡是我的。谁不同意这一点就要面对我的愤怒。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>6</ID>
+      <DefaultText>[EN] "I trust the erl to make a fair judgment."
+[ZH] “我相信伯爵会做出公正的判断。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>7</ID>
+      <DefaultText>[EN] "All will be made clear once Lord Gathbin arrives. Do you have any questions for me while we wait?"
+[ZH] “等加斯宾大人一到，一切就会明了。在等待期间，你还有什么问题想问我吗？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>8</ID>
+      <DefaultText>[EN] Ask about the Grasp.
+[ZH] 询问关于攫取郡的事。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>9</ID>
+      <DefaultText>[EN] "What do you know of Gathbin?"
+[ZH] “你对加斯宾了解多少？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>10</ID>
+      <DefaultText>[EN] "Tell me more about Rännig Gathbin."
+[ZH] “给我说说朗尼格·加斯宾的事情。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>11</ID>
+      <DefaultText>[EN] "Do you know which way Erl Bademar has ruled?"
+[ZH] “你知道巴德马伯爵以往是怎么进行裁决的吗？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>12</ID>
+      <DefaultText>[EN] "I don't have any more questions."
+[ZH] “我没有其它问题了。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>13</ID>
+      <DefaultText>[EN] Warrin talks about the Grasp.
+[ZH] 瓦宁谈论关于攫取郡的事。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>14</ID>
+      <DefaultText>[EN] "While I've met him but once, it was ample time to determine the character of Lord Arledr Gathbin, or lack thereof."
+[ZH] “尽管我只见过他一次，但那段时间足以我断定艾利德·加斯宾大人有着什么性格，或者说欠缺了什么性格。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>15</ID>
+      <DefaultText>[EN] "Rännig Gathbin, the Erl of Yenwood, sided with Aedyr during the War of Defiance. In the latter days of the campaign, when it was clear Aedyr would be defeated, Rännig attempted to negotiate a peace with the duc."
+[ZH] “朗尼格·加斯宾，望林郡伯爵，曾在反抗之战中站在聚鹿人那边。在战役的最后阶段，聚鹿败局已定，朗尼格便想要与公爵议和。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>16</ID>
+      <DefaultText>[EN] "I'm sorry, milord, I do not. The erl's decree is sealed."
+[ZH] “抱歉，大人，我不清楚。伯爵的法令是保密的。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>17</ID>
+      <DefaultText>[EN] "Your timing is impeccable. Here comes Lord Gathbin now."
+[ZH] “你的时机真是恰到好处。加斯宾大人来了。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>18</ID>
+      <DefaultText>[EN] An opulently dressed man strides towards the chancellor, his sandy hair trailing him like a banner caught in a light breeze, boot heels echoing throughout the hall. 
+
+An elven woman with cropped hair dressed in dark, glinting mail shadows his steps before taking position alongside him. She watches you unabashedly, taking your measure.
+[ZH] 一位衣着华丽的男子阔步走向大臣，他那沙色的头发像一面在微风中飘扬的旗帜般随之舞动，靴子的后跟在厅堂内回荡着声响。
+
+一位留着短发、身穿深色闪亮锁子甲的精灵女子紧随其后，然后站到他身旁。她毫不避讳地打量着你。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>19</ID>
+      <DefaultText>[EN] [Remain silent.]
+[ZH] [保持沉默]</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>20</ID>
+      <DefaultText>[EN] "Don't be so sure Caed Nua is yours. The erl could rule in my favor."
+[ZH] “别以为努亚堡都属于你。伯爵也可能会支援我。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>21</ID>
+      <DefaultText>[EN] "This man here? This is the Lord of Caed Nua? I thought he was just another servant. Perhaps a valet or a porter."
+[ZH] “这个人？他就是努亚堡的领主？我还以为他只是个仆人。或许是个贴身男仆或是搬运工。”</DefaultText>
+      <FemaleText>[EN] "This woman here? This is the Lady of Caed Nua? I thought she was just another servant. Perhaps a valet or a scullery maid." 
+[ZH] “这个女人？她就是努亚堡的女主人？我还以为她只是个仆人，或许是个贴身女仆或是洗碗女工。”</FemaleText>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>22</ID>
+      <DefaultText>[EN] "Well, I can't say that Gathbin's reaction was entirely unexpected. Through no fault of your own, I'm afraid you've made a powerful enemy."
+[ZH] “嗯，加斯宾的反应倒也不能说是完全出乎意料。恐怕你无意之间，已经树立了一个强大的敌人。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>23</ID>
+      <DefaultText>[EN] "My apologies, but these are dire times. Our business must wait until these riots have ceased, milord!"
+[ZH] “抱歉，但我们面临着严峻的形势。我们必须中止骚乱才能继续处理正事，大人！”</DefaultText>
+      <FemaleText>[EN] "My apologies, but these are dire times. Our business must wait until these riots have ceased, milady!"
+[ZH] “抱歉，但我们面临着严峻的形势。我们必须中止骚乱才能继续处理正事，女士！”</FemaleText>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>24</ID>
+      <DefaultText>[EN] "I've dealt with much worse."
+[ZH] “我见过更糟糕的情况。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>25</ID>
+      <DefaultText>[EN] "All of my enemies are dead or will soon be dead."
+[ZH] “我所有的敌人现在都死了或者快要死了。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>26</ID>
+      <DefaultText>[EN] [Shrug.]
+[ZH] [耸肩]</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>27</ID>
+      <DefaultText>[EN] "I hope you're right." Warrin smiles thinly.
+[ZH] “我希望你是对的。”瓦宁淡淡地笑了笑。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>28</ID>
+      <DefaultText>[EN] "In any case, Caed Nua now officially belongs to you since Lord Gathbin has rejected the erl's decree." He hands you a deep blue scepter which looks to have been carved entirely out of sapphire. "Here - this belonged to one of the old lords of Caed Nua. By right, it's yours now."
+[ZH] “总之，既然加斯宾领主拒绝了伯爵的裁决，努亚堡现在就正式属于你了。”他递给你一根深蓝色的权杖，看起来完全是由蓝宝石雕刻而成。“给你——这是以前努亚堡的某位领主所有的。按理说，现在是你的了。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>29</ID>
+      <DefaultText>[EN] "And where is this pretender? He who murdered the Raedrics - my own sister and her husband - and now steals MY land! Where is this low-born wretch?" 
+[ZH] “那个冒牌货在哪里？那个杀害了瑞德利克一家——我的亲姐姐和她的丈夫——现在又偷走了我的土地的人！那个卑贱的家伙在哪？”</DefaultText>
+      <FemaleText>[EN] "And where is this pretender? She who murdered the Raedrics - my own sister and her husband - and steals my land! Where is this low-born wretch?" 
+[ZH] “那个冒牌货在哪里？那个杀害了瑞德利克一家——我的亲姐姐和她的丈夫——现在又偷走了我的土地的人！那个卑贱的家伙在哪？”</FemaleText>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>30</ID>
+      <DefaultText>[EN] Warrin clears his throat and glances at you.
+[ZH] 瓦宁清了清嗓子，瞥了你一眼。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>31</ID>
+      <DefaultText>[EN] "Actually, I'm part of the aristocracy myself."
+[ZH] “事实上，我本人就是贵族中的一员。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>32</ID>
+      <DefaultText>[EN] "Actually, I'm part of the gentry myself."
+[ZH] “说实话，我其实也是个贵族。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>33</ID>
+      <DefaultText>[EN] [Raise your hand.] "Everyone who owns their own keep, raise a hand. Go on, don't be shy."
+[ZH] [举起你的手]“拥有自己城堡的人，请举起手。别害羞。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>34</ID>
+      <DefaultText>[EN] "Can we get on with this, please?"
+[ZH] “我们能继续了吗？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>35</ID>
+      <DefaultText>[EN] "I don't know what distant lands you come from, but your title carries little weight in the Dyrwood. Chancellor, read the decree. I'm losing my patience with this backwater fop."
+[ZH] “我不知道你来自什么偏僻的地方，但你的头衔在鹿林这里什么也不是。大臣，宣读法令。我对这个穷乡僻壤的蠢货已经没有耐心了。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>36</ID>
+      <DefaultText>[EN] Warrin breaks the seal on the scroll and unfurls it.
+[ZH] 瓦宁破开卷轴上的封漆，将其展开。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>37</ID>
+      <DefaultText>[EN] "'Regarding the matter of the Gathbin claim on Caed Nua, Erl Bademar finds that the Gathbin claim was never relinquished. By law, Caed Nua is the rightful property of the Gathbin family.'"
+[ZH] “‘关于加斯宾家族主张对努亚堡的所有权一事，巴德马伯爵查明，加斯宾家族从未放弃其所有权。加斯宾家族仍然依法拥有努亚堡。’”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>38</ID>
+      <DefaultText>[EN] "I knew it." Gathbin smirks at you, triumphantly.
+[ZH] “我就知道。”加斯宾得意地对你冷笑。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>39</ID>
+      <DefaultText>[EN] "I'm not yet finished reading, milord." 
+[ZH] “我还没读完呢，大人。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>40</ID>
+      <DefaultText>[EN] "'However, the erl recognizes [Player Name]'s part in reclaiming Caed Nua, a site that has stood abandoned and even, some would say, cursed, for over a century. Before Caed Nua is returned to the Gathbin family, the erl has decreed that Lord Gathbin will provide compensation in the form of-"
+[ZH] “‘然而，伯爵承认[Player Name]在收复努亚堡一事中所扮演的角色。努亚堡已经废弃了一个多世纪，甚至有人说它被诅咒了这么久。在努亚堡归还给加斯宾家族之前，伯爵裁定，加斯宾大人必须提供赔偿，形式为——’”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>41</ID>
+      <DefaultText>[EN] "Absolutely not." Gathbin folds his arms, a defiant scowl on his face.
+[ZH] “绝对不行。”加斯宾抱着双臂，脸上一幅不服的怒容。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>42</ID>
+      <DefaultText>[EN] "Milord?" Warrin raises his eyebrows.
+[ZH] “大人？”瓦宁抬起了眼睑。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>43</ID>
+      <DefaultText>[EN] "I'll not pay a single copper to this miscreant for MY ancestral land! Do you think I'm blind to the erl's motives, lackey? He thinks he can send a message with this insult."
+[ZH] “我绝不会为了*我*祖先土地而付给这个恶棍一分钱！你以为我眼瞎到看不出伯爵的动机吗，你这应声虫？他以为可以用这种侮辱来传达他的意思。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>44</ID>
+      <DefaultText>[EN] [Punch Gathbin.]
+[ZH] [用拳头打加斯宾]</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>45</ID>
+      <DefaultText>[EN] [Grab Gathbin's arm.]
+[ZH] [抓住加斯宾的手臂]</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>46</ID>
+      <DefaultText>[EN] "Gah!" Gathbin's nose crunches under your fist. He staggers back with a hand clutched over the injury, teary eyes wide with shock.
+[ZH] “呃！”你的拳头击中了加斯宾的鼻子。他踉跄地向后退去，一只手捂着伤处，泪眼盈眶，满脸震惊。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>47</ID>
+      <DefaultText>[EN] "Enough!"
+[ZH] “够了！”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>48</ID>
+      <DefaultText>[EN] [Do nothing.]
+[ZH] [什么都不做]</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>49</ID>
+      <DefaultText>[EN] "Milord, I suggest you calm yourself. Immediately." The marshal's tone is calm, but his hand rests on the hilt of his sword.
+[ZH] “大人，我建议你冷静一下。马上。”元帅的口吻很平静，但他的手已经握住了剑柄。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>50</ID>
+      <DefaultText>[EN] "Keep your hands off me, you... you peasant!" Gathbin yanks his arm free of your hand and steps back.
+[ZH] “别碰我，你这个……泥腿子！”加斯宾挣脱你的手，后退了几步。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>51</ID>
+      <DefaultText>[EN] "How DARE you give me an order!" Gathbin whirls to face you.
+[ZH] “你竟敢给我下命令！”加斯宾转过来面对你。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>52</ID>
+      <DefaultText>[EN] "I'll be coming for what's mine. Count on it! Come, Captain Emery - we're leaving." 
+[ZH] “我一定会拿回属于我的东西。等着吧！来吧，艾梅莉队长——我们走。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>53</ID>
+      <DefaultText>[EN] "My lords, please! There's no need for violence!"
+[ZH] “大人，请冷静，没有必要用暴力的方式解决问题！”</DefaultText>
+      <FemaleText>[EN] "Milord, milady, please! There's no need for further violence!"
+[ZH] “女士，请冷静，没有必要用暴力的方式解决问题！”</FemaleText>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>54</ID>
+      <DefaultText>[EN] "He did seem a little upset, didn't he?"
+[ZH] “他看起来确实有点不高兴，不是吗？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>55</ID>
+      <DefaultText>[EN] "I've heard he's always been vicious, even as a boy. And he can hold a grudge for a very long time."
+[ZH] “我听说他从小就很恶毒，而且非常记仇。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>56</ID>
+      <DefaultText>[EN] [Give 1000 cp.] "Have this sent to Lord Gathbin as a token of friendship."
+[ZH] [付1000铜币]“把这个给加斯宾领主，当作是友谊的象征。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>57</ID>
+      <DefaultText>[EN] "Tell Gathbin if I catch him or any of his people on my land, they'll be executed."
+[ZH] “告诉加斯宾，如果他和他的人敢踏入我的土地，我就把他们就地处决。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>58</ID>
+      <DefaultText>[EN] "I'm done here."
+[ZH] “再见。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>59</ID>
+      <DefaultText>[EN] "That is a generous offer, and I'll make sure it reaches Lord Gathbin."
+[ZH] “这是个慷慨的提议，我一定会向加斯宾领主转达的。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>60</ID>
+      <DefaultText>[EN] "It was a pleasure to finally meet you, milord." Warrin bows. "Perhaps we'll speak again under more pleasant circumstances."
+[ZH] “见到你很高兴，我的大人。”瓦宁鞠了一躬。“也许我们下次见面时，情况可以更愉快一些。”</DefaultText>
+      <FemaleText>[EN] "It was a pleasure to finally meet you, milady." Warrin bows. "Perhaps we'll speak again under more pleasant circumstances."
+[ZH] “见到你很高兴，我的女士。”瓦林鞠了一躬。“也许我们下次见面时，情况可以更愉快一些。”</FemaleText>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>61</ID>
+      <DefaultText>[EN] "An extreme measure to be sure, but I will pass the message along."
+[ZH] “这是非常极端的做法，但我会向加斯宾大人转达你的意愿的。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>62</ID>
+      <DefaultText>[EN] "Please extend an invitation to Lord Gathbin to feast with me within the halls of Caed Nua. There's no need for us to be enemies."
+[ZH] “请一定要请我和加斯宾领主到努亚堡去做客。我们没有必要成为敌人。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>63</ID>
+      <DefaultText>[EN] "Imbecile! I hope you've enjoyed your time squatting on my land. Provoke me further and I'll hang you from the highest wall of Caed Nua when our business is finished. Chancellor, read the erl's decree."
+[ZH] “蠢货！好好享受你霸占我土地的日子吧。再敢挑衅我，等我们的事情办完，我就把你吊死在努亚堡最高的城墙上。大臣，宣读伯爵的裁决。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>64</ID>
+      <DefaultText>[EN] "Lord [Player Name]! What brings you to Brackenbury?"
+[ZH] “[Player Name]大人！是什么风把您吹到蕨堡区来？”</DefaultText>
+      <FemaleText>[EN] "Lady [Player Name]! What brings you to Brackenbury?"
+[ZH] “[Player Name]夫人！是什么风把您吹到蕨堡区来？”</FemaleText>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>65</ID>
+      <DefaultText>[EN] "You sent a missive."
+[ZH] “你送了一封信函。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>66</ID>
+      <DefaultText>[EN] "Put down the ale, old man - you summoned me!"
+[ZH] “放下你的酒杯，老家伙——是你叫我来的！”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>67</ID>
+      <DefaultText>[EN] [Look around the room.]
+[ZH] [环顾房间]</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>68</ID>
+      <DefaultText>[EN] "No, I didn't. I received a missive. From you." 
+
+The chancellor sets down his mug of ale and looks at you quizzically. 
+
+"As far as I know, nothing has changed regarding your rightful possession of Caed Nua."
+[ZH] “不，我没有。我收到一封信。是您寄来的。”
+
+大臣放下他的啤酒杯，疑惑地看着你。
+
+“据我所知，您合法拥有努亚堡一事并未发生任何改变。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>69</ID>
+      <DefaultText>[EN] You realize that the Charred Barrel has gone quiet, and turn to see the last of the patrons quickly disappearing through the front door. A moment later, a group of armed men and women stride into the tavern.
+[ZH] 你意识到焦木桶酒馆突然安静下来，转过身，看到最后几位客人正迅速地从前门消失。片刻之后，一群武装男女走进了酒馆。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>70</ID>
+      <DefaultText>[EN] Trigger Conv Node 70
+[ZH] </DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>71</ID>
+      <DefaultText>[EN] "Oh, dear." The chancellor quickly ducks behind the table.
+[ZH] “哎呀，不好。”大臣迅速地躲到了桌子后面。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>72</ID>
+      <DefaultText>[EN] "Well, that was unexpected." Warrin emerges from beneath his table and smooths the rumpled sleeves of his robe. "It does make the strange reports I've received from the Grasp make more sense in context, however."
+[ZH] “嗯，这倒是出乎意料。”瓦宁从桌子底下钻出来，抚平他长袍上皱巴巴的袖子。“这倒是让我收到的那些来自攫取郡的奇怪报告有了更合理的解释。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>73</ID>
+      <DefaultText>[EN] "Erl Bademar decided to keep an eye on Lord Gathbin's activities. Gathbin has been hiring a lot of men recently, but for what purpose, we can't say. I'd advise you to take extra precautions at Caed Nua - he may be attempting to place spies or saboteurs within your walls."
+[ZH] “巴德马伯爵决定密切关注加斯宾大人的动向。加斯宾最近雇佣了很多人，但目的不明。我建议您在努亚堡采取额外的预防措施——他可能正试图在您的城墙内安插间谍或破坏分子。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>74</ID>
+      <DefaultText>[EN] "Go on."
+[ZH] “继续。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>75</ID>
+      <DefaultText>[EN] "Be wary, [Player Name]. I don't think you've seen Lord Gathbin's endgame yet." He swallows the rest of his ale and gives you a curt nod before heading for the door.
+[ZH] “小心点，[Player Name]。我觉得你还没见识到加斯宾大人的最终目的。”他喝完剩下的啤酒，朝你简短地点了点头，然后走向门口。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>76</ID>
+      <DefaultText>[EN] "What haven't you told me?"
+[ZH] “你还有什么要说的？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>77</ID>
+      <DefaultText>[EN] "Well met, Roadwarden. Your reputation precedes you. I admit, you've created a bit of stir throughout the nobility with your reclamation of Caed Nua. Most are still not sure what to think of you."
+[ZH] “幸会，巡路者。你的声名早已远播。我承认，你收复努亚堡的举动，在贵族阶层中引起了不小的轰动。大多数人还不确定该如何看待你。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>78</ID>
+      <DefaultText>[EN] "Farewell, [Player Name]." The marshal nods at you and leaves.
+[ZH] “再会，[Player Name]。”元帅对你点头示意，然后离开了。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>79</ID>
+      <DefaultText>[EN] "Tell me about Erl Bademar."
+[ZH] “给我说说巴德马伯爵的事情。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>80</ID>
+      <DefaultText>[EN] "Erl Bademar comes from an esteemed line of lords that rose to prominence after the War of Defiance, some 150 years ago."
+[ZH] “巴德马伯爵出身于一个在大约150年前反抗之战后声名鹊起的显赫贵族世家。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>81</ID>
+      <DefaultText>[EN] "This is Marshal Forywn, Erl Bademar's military advisor. He will serve as a witness for this proceeding."
+[ZH] “这位是弗洛温元帅，巴德马伯爵的军事顾问。他会作为本次进程的见证人。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>82</ID>
+      <DefaultText>[EN] He gestures at the man next to him.
+[ZH] 他对旁边的那个人伸手示意。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>83</ID>
+      <DefaultText>[EN] "Caed Nua was abandoned for over a century and I've claimed the land through strength of arms. My claim is legitimate."
+[ZH] “努亚堡被废弃了一个多世纪，我凭借武力占领了这片土地。我的所有权是合法的。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>84</ID>
+      <DefaultText>[EN] "Your cooperation is duly noted and much appreciated."
+[ZH] “明白你的合作，非常感谢。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>85</ID>
+      <DefaultText>[EN] "If there were no other claimant you would be correct. Unfortunately, this is not the case."
+[ZH] “假如没有其他人提出所有权，那你就是对的。不幸的是，这次的情况并非如此。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>86</ID>
+      <DefaultText>[EN] "Threats will not make your occupation of Caed Nua legal, I'm afraid. Only the erl can do that."
+[ZH] “恐吓并不能让你占领努亚堡的行为合法化。只有伯爵才能做出最终决定。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>87</ID>
+      <DefaultText>[EN] "The Dyrwood consists of seven erldoms. The Bademars govern the northern erldom known as the Grasp."
+[ZH] “鹿林由七个伯爵领组成。巴德马家族统治着北方的伯爵领，称为攫取郡。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>88</ID>
+      <DefaultText>[EN] "That is all I need to know."
+[ZH] “我需要知道的就这些。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>89</ID>
+      <DefaultText>[EN] ""
+[ZH] “”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>90</ID>
+      <DefaultText>[EN] "Tell me more about the Grasp."
+[ZH] “再给我讲讲攫取郡。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>91</ID>
+      <DefaultText>[EN] "The Grasp is now the largest of the seven erldoms after it consumed the prewar erldom of Yenwood. It encompasses notable settlements such as New Heomar, Geiran's Grasp, Gilded Vale and, of course, Caed Nua."
+[ZH] “攫取郡在吞并了战前的望林郡之后，现在是七个伯爵领中最大的。它包含了像新锡玛、戈兰之握、饰金谷，当然还有努亚堡这样的重要聚落。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>94</ID>
+      <DefaultText>[EN] "Yenwood?"
+[ZH] “望林郡？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>95</ID>
+      <DefaultText>[EN] "I thought Lord Raedric was the lord of Gilded Vale?"
+[ZH] “瑞德利克领主不就是饰金谷的统治者吗？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>96</ID>
+      <DefaultText>[EN] "I have other questions."
+[ZH] “我还有其它问题。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>97</ID>
+      <DefaultText>[EN] "He is... er, was. Lord Raedric was a thayn, however - a title below that of an erl. If your claim on Caed Nua is legitimized, I assume it is a title you will soon carry."
+[ZH] “他是的……呃，曾经是。不过，瑞德利克领主是一位子爵——这一头衔比伯爵要低。如果你对努亚堡的统治被合法化，那么很快你也将拥有子爵头衔。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>98</ID>
+      <DefaultText>[EN] "He is. Lord Raedric is a thayn, however - a title below that of an erl. If your claim on Caed Nua is legitimized, I assume it is a title you will soon carry." "
+[ZH] “是的。不过，瑞德利克领主是一位子爵——这一头衔比伯爵要低。如果你对努亚堡的统治被合法化，那么很快你也将拥有子爵头衔。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>99</ID>
+      <DefaultText>[EN] "As to the current Bademar, he is as fine a man as I know. It is an honor to serve him."
+[ZH] “至于现任的巴德马，他是个非常优秀的人。能为他效力是我的荣幸。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>100</ID>
+      <DefaultText>[EN] "When the Dyrwood was a mere colony of Aedyr, it was divided into nine erldoms. When the Aedyrans were defeated, and ultimately driven out, two of the erldoms were absorbed and borders were adjusted. The Yenwood was one such erldom."
+[ZH] “最早，鹿林只是聚鹿的一个殖民地，当时它被划分为九大伯爵领。聚鹿人被打败后遭到了驱逐，随后两大伯爵领被并入其他伯爵领，它们之间的边界也随之发生变化。望林郡就是其中之一。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>101</ID>
+      <DefaultText>[EN] "I thought Lord Kolsc was the lord of Gilded Vale?"
+[ZH] “寇沙大人不就是饰金谷的统治者吗？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>102</ID>
+      <DefaultText>[EN] "From what I hear you had a hand in that, no? To your question, Lord Kolsc is a thayn, a title below that of an erl. If your claim on Caed Nua is legitimized, I assume it is a title you will soon carry."
+[ZH] “我听说你在那件事里插了一脚，是不？寇沙大人是一位子爵，这个头衔比伯爵低。如果你对努亚堡的所有权主张合法，我想，很快你也会有一个一样的头衔。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>103</ID>
+      <DefaultText>[EN] "He is descended from an old Aedyran line that predates the War of Defiance. His great grandfather, Rännig Gathbin, was the erl of Yenwood during the war. That is, until he was stripped of his lands and driven from the Dyrwood." 
+[ZH] “他来自一个显赫的聚鹿家族，这个家族可以追溯到反抗之战时期。他的曾祖父，朗尼格·加斯宾曾在大战时期担任望林郡伯爵。但是，只持续到他被夺去封地、逐出鹿林为止。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>104</ID>
+      <DefaultText>[EN] "Without any leverage, the erl was forced to accept a near complete forfeiture of his lands and the erldom of Yenwood was absorbed into the erldom known today as the Grasp."
+[ZH] “由于手中没有任何筹码，这位伯爵被迫接受了自己的领地已几乎完全被吞并的事实，而望林郡因此并入了今天的攫取郡。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>105</ID>
+      <DefaultText>[EN] "As an additional slight, the duc allowed Gathbin to retain his claim to Caed Nua, a cursed, and therefore worthless, ruin. Knowing he could not reside within the halls of Caed Nua, Rännig Gathbin returned to Aedyr in shame."
+[ZH] “作为一个额外的轻蔑之举，当时的公爵允许加斯宾保留对努亚堡的所有权。那个地方受到了诅咒，因此是个毫无价值的废墟。自知无法进驻努亚堡的府邸，朗尼格·加斯宾带着羞愧回到了聚鹿。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>108</ID>
+      <DefaultText>[EN] "The amount is quite reasonable and a requirement for your land to be returned to you. If you'll just allow me to finish..."
+[ZH] “这个金额相当合理，也是你收回自己的土地的前提条件。如果你能让我把话说完……”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>109</ID>
+      <DefaultText>[EN] "I have a message you can send that son of a whore!" Gathbin raises an open hand as the chancellor shrinks from him, arms raised in defense.
+[ZH] “我有话让你跟那婊子养的说！”加斯宾扬起手掌，而大臣退后一步，双手挡在身前。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>110</ID>
+      <DefaultText>[EN] "No. The erl hasn't been able to enforce his edicts this far south in decades... and now Duc Aevar is dead! Erl Bademar's enemies outweigh his allies, it appears."
+[ZH] “不。在过去几十年里，伯爵的法令都从没能够推行到这么远的南方……而现在艾瓦公爵死了！看来，巴德马伯爵的敌人比他的盟友要多得多了。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>112</ID>
+      <DefaultText>[EN] "Let's move past this formality as quickly as possible. I've other matters to attend to. It's well known that Caed Nua belongs to me, by right."
+[ZH] “我们还是尽快结束这些客套的礼节吧。我还有正事要做。我是努亚堡合法的统治者，这是人尽皆知的。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>113</ID>
+      <DefaultText>[EN] The elven woman deftly draws a pistol from her thick leather belt. Her eyes widen in anticipation.
+[ZH] 精灵女人敏捷地从皮腰带下面拿出一把枪。她期待地睁大眼睛。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>114</ID>
+      <DefaultText>[EN] He sneers defiantly before storming down the hall. 
+
+The captain lowers her pistol and gives a smirking shrug before following her employer.
+[ZH] 他轻蔑地冷笑一声，然后怒气冲冲地走出大厅。
+
+那位队长放下手枪，耸耸肩，带着一丝嘲讽的笑容，跟着她的雇主离开了。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>115</ID>
+      <DefaultText>[EN] Gathbin rolls his eyes and motions for the chancellor to continue.
+[ZH] 加斯宾翻了下眼，示意大臣继续。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>116</ID>
+      <DefaultText>[EN] "I see."
+[ZH] “我明白了。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>117</ID>
+      <DefaultText>[EN] Holding the hem of his robe as he steps over several bodies, Chancellor Warrin approaches you. Although his face is pale, and he looks as if he will be sick at any moment, he forces a smile.
+[ZH] 瓦宁大臣小心翼翼地提着长袍的下摆，跨过几具尸体，朝你走来。虽然他脸色苍白，看起来随时都可能呕吐，但他还是强颜欢笑。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>118</ID>
+      <DefaultText>[EN] "Lord [Player Name], while I'm grateful this dispute is finally over, it is regrettable so many lives were lost in the process. Gathbin should have just been reasonable from the start." He gags involuntarily as his silk boot brushes against a severed head.
+[ZH] “[Player Name]大人，虽然我很感激这场纷争终于结束了，但过程中牺牲了这么多生命，实在令人惋惜。加斯宾一开始就应该理智一点。”他的丝绸靴子不小心蹭到一颗断头，让他忍不住干呕了一下。</DefaultText>
+      <FemaleText>[EN] "Lady [Player Name], while I'm grateful this dispute is finally over, it is regrettable so many lives were lost in the process. Gathbin should have just been reasonable from the start." He gags involuntarily as his silk boot brushes against a severed head.
+[ZH] “[Player Name]夫人，虽然我很感激这场纷争终于结束了，但过程中牺牲了这么多生命，实在令人惋惜。加斯宾一开始就应该理智一点。”他的丝绸靴子不小心蹭到一颗断头，让他忍不住干呕了一下。</FemaleText>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>119</ID>
+      <DefaultText>[EN] "In any event, as the legal arbiter of Erl Bademar, I'm here to inform you that you've been declared a thayn of the Dyrwood, and Caed Nua has been recognized as your domain. It shall forever be thus, and will pass down to any descendants you may have in the future."
+[ZH] “无论如何，作为巴德马伯爵的合法仲裁人，我在此告知您，您已被册封为鹿林的子爵，努亚堡也被正式承认为您的领地。此裁决将永远有效，将来也由你的子嗣继承。”</DefaultText>
+      <FemaleText>[EN] "In any event, as the legal arbiter of Erl Bademar, I'm here to inform you that you've been declared a thaynu of the Dyrwood, and Caed Nua has been recognized as your domain. It shall forever be thus, and will pass down to any descendants you may have in the future."
+[ZH] “无论如何，作为巴德马伯爵的合法仲裁人，我在此告知您，您已被册封为鹿林的女子爵，努亚堡也被正式承认为您的领地。此裁决将永远有效，将来也由你的子嗣继承。”</FemaleText>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>120</ID>
+      <DefaultText>[EN] "Sounds reasonable."
+[ZH] “听上去很合理。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>121</ID>
+      <DefaultText>[EN] [Nod.]
+[ZH] [点头]</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>122</ID>
+      <DefaultText>[EN] "Maybe I should add another keep or two to my name - I do have an army here..."
+[ZH] “或许我应该再以我的名义再添一两个要塞——毕竟我有一支军队在这儿……”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>123</ID>
+      <DefaultText>[EN] "Tell Erl Bademar that I'm grateful for his assistance. I'll make sure his taxes are collected with regularity."
+[ZH] “告诉巴德马伯爵，我很感激他的帮助。我会保证按时为他收取赋税。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>124</ID>
+      <DefaultText>[EN] "Well, then... if everything is in order..." The chancellor clears his throat.
+[ZH] “唔，那么……既然所有的事情都结束了……”大臣清了清喉咙。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>125</ID>
+      <DefaultText>[EN] "It appears my work is done. Feel free to visit the palace if-" He steps in a pile of entrails with a wet squish as he turns to leave. "On second thought, I'll come and visit you. Yes, yes. Perhaps in a year... or three."
+[ZH] “看来我的工作完成了。如果您有空，欢迎随时来访宫殿——”他转身离开时，脚下踩进一堆湿漉漉的内脏。“嗯，再想想，还是我来拜访您吧。对，对。或许一年后……或者三年后。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>126</ID>
+      <DefaultText>[EN] "Lord [Player Name], it's been an honor to serve you. I'll be making my way back to Geiran's Grasp, the erl has some urgent business for me there, unfortunately." 
+[ZH] “[Player Name]大人，能为您效劳是我的荣幸。我现在要赶回戈兰之握，很遗憾，伯爵在那里有一些紧急事务需要我处理。”</DefaultText>
+      <FemaleText>[EN] "Lady [Player Name], it's been an honor to serve you. I'll be making my way back to Geiran's Grasp. The erl has some urgent business for me there, unfortunately."
+[ZH] “[Player Name]夫人，能为您效劳是我的荣幸。我现在要赶回戈兰之握，很遗憾，伯爵在那里有一些紧急事务需要我处理。”</FemaleText>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>127</ID>
+      <DefaultText>[EN] "Excellent. I'll inform Erl Bademar that everything is in order."
+[ZH] “很好。我会告诉巴德马伯爵，这里的事情已经结束了。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>128</ID>
+      <DefaultText>[EN] The chancellor really hopes the player is just joking. Erl Bademar wouldn't appreciate that kind of talk, joking or not.
+[ZH] 大臣真心希望玩家只是在开玩笑。巴德马伯爵可不喜欢这种论调，不管它到底是不是玩笑话。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>132</ID>
+      <DefaultText>[EN] "And where is this pretender? He who murdered Lord Kolsc, my own cousin - and now steals MY land! Where is this low-born wretch?" 
+[ZH] “那个冒牌货在哪里？那个他杀了寇沙领主——我的表亲——现在又偷走了我的土地的人！那个卑贱的家伙在哪？”</DefaultText>
+      <FemaleText>[EN] "And where is this pretender? She who murdered Lord Kolsc, my own cousin, and now steals MY land! Where is this low-born wretch?" 
+[ZH] “那个冒牌货在哪里？那个她杀了寇沙领主——我的表亲——现在又偷走了我的土地的人！那个卑贱的家伙在哪？”</FemaleText>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>133</ID>
+      <DefaultText>[EN] "And where is this pretender? Show me the fool that thinks to steal MY land! Where is this low-born wretch?" 
+[ZH] “那个冒牌货在哪里？让我看看那个想偷走*我*的领地的蠢货！那个卑贱的家伙在哪？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>134</ID>
+      <DefaultText>[EN] Lord Gathbin holds your gaze for several heartbeats, his eyes burning with hatred.
+[ZH] 加斯宾领主盯着你，眼睛里充满了仇恨。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>136</ID>
+      <DefaultText>[EN] "Well! This is by far the best legal dispute I've ever been to."
+[ZH] “好嘛！这真是至今为止我经历的最棒的法律纠纷。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>137</ID>
+      <DefaultText>[EN] "Of course."
+[ZH] “当然。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>138</ID>
+      <DefaultText>[EN] "Of course, now that your claim has been upheld, you are expected to forward a small portion of any taxes you collect to your rightful lord, Erl Bademar."
+[ZH] “当然，既然您的所有权已经得到确认，您需要将征收到的部分税款上缴给您合法的领主，巴德马伯爵。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>139</ID>
+      <DefaultText>[EN] "I've done all the work and I'll keep all the taxes."
+[ZH] “我一手一脚打理出来的，收的税当然也都是我的。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>140</ID>
+      <DefaultText>[EN] "I see. I assure you, the erl will not be happy with that decision, but I will convey your wishes all the same, Lord [Player Name]."
+[ZH] “明白了。我向您保证，伯爵不会对这个决定感到满意，但我仍会将您的意愿如实禀告，[Player Name]大人。”</DefaultText>
+      <FemaleText>[EN] "I see. I assure you, the erl will not be happy with that decision, but I will convey your wishes all the same, Lady [Player Name]."
+[ZH] “明白了。我向您保证，伯爵不会对这个决定感到满意，但我仍会将您的意愿如实禀告，[Player Name]夫人。”</FemaleText>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>141</ID>
+      <DefaultText>[EN] "What was that about 'Roadwarden'?"
+[ZH] “你刚才说的‘巡路者’是什么意思？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>142</ID>
+      <DefaultText>[EN] "The one who rules Caed Nua on behalf of the erl of Yenwood is traditionally known as the Roadwarden. Your position might not be entirely official - yet - but the title is an appropriate form of address." The marshal nods and smiles.
+[ZH] “传统上，代表望林郡伯爵掌管努亚堡的人就被称为巡路者。你的地位或许尚未完全正式——但这个称谓是一种恰当的称呼方式。”元帅点点头，微微一笑。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>143</ID>
+      <DefaultText>[EN] "In fact, that blade you carry was forged by the very first Roadwarden." He gestures at the sword at your side. "I've heard that the Whispers of Yenwood is only ever found by those meant to rule Caed Nua."
+[ZH] “事实上，你佩戴的那把剑，正是第一任巡路者所铸造的。”他示意了一下你腰间的剑。“我听说，‘望林轻语’只会被那些注定要掌管努亚堡的人找到。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>144</ID>
+      <DefaultText>[EN] "Should you ever find yourself that far north, feel free to call on me. I'd love to trade war stories with you over a cup or two." He grasps your hand briefly in a firm grip, then turns on his heel.
+[ZH] “如果你有机会去到北方那么远的地方，请务必来拜访我。我很乐意与你一起喝上几杯，交流一下战场上的经历。”他有力地握了握你的手，然后转身离开。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+  </Entries>
+</StringTableFile>

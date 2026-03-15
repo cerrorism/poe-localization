@@ -1,0 +1,281 @@
+<?xml version="1.0" encoding="utf-8"?>
+<StringTableFile xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <Name>conversations\px1_00_stalwart_village\px1_00_cv_andred_knife_toss</Name>
+  <EntryCount>39</EntryCount>
+  <Entries>
+    <Entry>
+      <ID>1</ID>
+      <DefaultText>[EN] "Wager's fifty pands. You in?" 
+[ZH] ​“赌注是五十铜板。加入吗？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>2</ID>
+      <DefaultText>[EN] [Pay 50p] "Let's play."
+[ZH] ​[付50铜币]“开始吧。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>3</ID>
+      <DefaultText>[EN] [Leave.] "Actually, I've changed my mind."
+[ZH] ​[离开]“我改变主意了。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>4</ID>
+      <DefaultText>[EN] Andred aims carefully, and throws his blade... 
+[ZH] ​安德鲁仔细瞄准好，投出了刀子……</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>6</ID>
+      <DefaultText>[EN] [Aim for the Ears.]
+[ZH] ​[瞄准耳朵]</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>7</ID>
+      <DefaultText>[EN] [Aim for the Nose.] 
+[ZH] ​[瞄准鼻子]</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>9</ID>
+      <DefaultText>[EN] "That's [OrlansHeadGame_PlayerTotalScore] for you, and [OrlansHeadGame_OpponentTotalScore] for me. Not bad, stranger. Looks like you win this one."
+[ZH] ​“你[OrlansHeadGame_PlayerTotalScore]，我[OrlansHeadGame_OpponentTotalScore]。不错嘛，陌生人。看来这回合你赢了。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>10</ID>
+      <DefaultText>[EN] "That's [OrlansHeadGame_PlayerTotalScore] for you, and [OrlansHeadGame_OpponentTotalScore] for me. The game's mine!"
+[ZH] ​“你[OrlansHeadGame_PlayerTotalScore]，我[OrlansHeadGame_OpponentTotalScore]。哈哈，这场是我赢了。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>11</ID>
+      <DefaultText>[EN] "That's [OrlansHeadGame_PlayerTotalScore]  and [OrlansHeadGame_OpponentTotalScore]. Which puts us neck and neck."
+[ZH] ​“你[OrlansHeadGame_PlayerTotalScore]，我[OrlansHeadGame_OpponentTotalScore]。意想不到，竟然是平手。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>12</ID>
+      <DefaultText>[EN] Andred pulls a throwing knife from his belt, turning it over in his hands.
+[ZH] ​安德鲁从腰带中拔出一把飞刀，紧握在手中。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>13</ID>
+      <DefaultText>[EN] "Let's put an end to this tie."
+[ZH] ​“一局定胜负。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>15</ID>
+      <DefaultText>[EN] "Stop prattling and throw."  
+[ZH] ​“别婆妈，快投。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>16</ID>
+      <DefaultText>[EN] "Go on."
+[ZH] ​“继续。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>19</ID>
+      <DefaultText>[EN] [Leave] "I forfeit." 
+[ZH] ​[离开]“我放弃。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>20</ID>
+      <DefaultText>[EN] "What, seriously? Well, as you like, I suppose. I'll be here if you want a chance at winning your coin back!" 
+[ZH] ​“你是认真的？好吧，随你便。要是你想赢回自己的钱币那就随时来找我！”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>21</ID>
+      <DefaultText>[EN] "Scared you off, did I? Well, come on back if you think better of it." 
+[ZH] ​“吓跑你了？算了，改变主意的话就来找我。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>22</ID>
+      <DefaultText>[EN] "Here's your prize. Guess I ought to get in some practice..." 
+[ZH] ​“这是你的战利品。看来我需要多加练习了……”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>25</ID>
+      <DefaultText>[EN] "The coin, too." Andred snickers. "Come on back if you want to try again!"
+[ZH] ​“还有铜币。”安德鲁窃笑着。“想再玩的话就来找我。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>26</ID>
+      <DefaultText>[EN] "Good man! I'll go first, just to show you how it's done." 
+[ZH] ​“这才是男子汉嘛！我先来，让你看看它怎么玩。”</DefaultText>
+      <FemaleText>[EN] "Lovely! I'll go first, just to show you how it's done." 
+[ZH] “真可爱！我先来，让你看看它怎么玩。”</FemaleText>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>27</ID>
+      <DefaultText>[EN] The knife hits [OrlansHeadGame_PlayerLastResult], scoring [OrlansHeadGame_PlayerLastScore].
+[ZH] ​飞刀击中[OrlansHeadGame_PlayerLastResult]，得分[OrlansHeadGame_PlayerLastScore]。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>28</ID>
+      <DefaultText>[EN] Bank Node 28
+[ZH] </DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>29</ID>
+      <DefaultText>[EN] The knife hits [OrlansHeadGame_PlayerLastResult], scoring [OrlansHeadGame_PlayerLastScore].
+[ZH] ​飞刀击中[OrlansHeadGame_PlayerLastResult]，得分[OrlansHeadGame_PlayerLastScore]。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>30</ID>
+      <DefaultText>[EN] The knife hits [OrlansHeadGame_PlayerLastResult], scoring [OrlansHeadGame_PlayerLastScore].
+[ZH] ​飞刀击中[OrlansHeadGame_PlayerLastResult]，得分[OrlansHeadGame_PlayerLastScore]。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>31</ID>
+      <DefaultText>[EN] The knife hits [OrlansHeadGame_PlayerLastResult], scoring [OrlansHeadGame_PlayerLastScore].
+[ZH] ​飞刀击中[OrlansHeadGame_PlayerLastResult]，得分[OrlansHeadGame_PlayerLastScore]。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>32</ID>
+      <DefaultText>[EN] The knife hits [OrlansHeadGame_PlayerLastResult], scoring [OrlansHeadGame_PlayerLastScore].
+[ZH] ​飞刀击中[OrlansHeadGame_PlayerLastResult]，得分[OrlansHeadGame_PlayerLastScore]。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>33</ID>
+      <DefaultText>[EN] The knife hits [OrlansHeadGame_PlayerLastResult], scoring [OrlansHeadGame_PlayerLastScore].
+[ZH] ​飞刀击中[OrlansHeadGame_PlayerLastResult]，得分[OrlansHeadGame_PlayerLastScore]。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>34</ID>
+      <DefaultText>[EN] The knife hits [OrlansHeadGame_PlayerLastResult], scoring [OrlansHeadGame_PlayerLastScore].
+[ZH] ​飞刀击中[OrlansHeadGame_PlayerLastResult]，得分[OrlansHeadGame_PlayerLastScore]。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>35</ID>
+      <DefaultText>[EN] The knife hits [OrlansHeadGame_PlayerLastResult], scoring [OrlansHeadGame_PlayerLastScore].
+[ZH] ​飞刀击中[OrlansHeadGame_PlayerLastResult]，得分[OrlansHeadGame_PlayerLastScore]。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>36</ID>
+      <DefaultText>[EN] Bank Node 36
+[ZH] </DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>37</ID>
+      <DefaultText>[EN] The knife hits [OrlansHeadGame_OpponentLastResult], scoring [OrlansHeadGame_OpponentLastScore].
+[ZH] ​飞刀击中[OrlansHeadGame_OpponentLastResult]，得分[OrlansHeadGame_OpponentLastScore]。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>38</ID>
+      <DefaultText>[EN] The knife hits [OrlansHeadGame_OpponentLastResult], scoring [OrlansHeadGame_OpponentLastScore].
+[ZH] ​飞刀击中[OrlansHeadGame_OpponentLastResult]，得分[OrlansHeadGame_OpponentLastScore]。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>39</ID>
+      <DefaultText>[EN] The knife hits [OrlansHeadGame_OpponentLastResult], scoring [OrlansHeadGame_OpponentLastScore].
+[ZH] ​飞刀击中[OrlansHeadGame_OpponentLastResult]，得分[OrlansHeadGame_OpponentLastScore]。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>40</ID>
+      <DefaultText>[EN] The knife hits [OrlansHeadGame_OpponentLastResult], scoring [OrlansHeadGame_OpponentLastScore].
+[ZH] ​飞刀击中[OrlansHeadGame_OpponentLastResult]，得分[OrlansHeadGame_OpponentLastScore]。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>41</ID>
+      <DefaultText>[EN] The knife hits [OrlansHeadGame_OpponentLastResult], scoring [OrlansHeadGame_OpponentLastScore].
+[ZH] ​飞刀击中[OrlansHeadGame_OpponentLastResult]，得分[OrlansHeadGame_OpponentLastScore]。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>42</ID>
+      <DefaultText>[EN] The knife hits [OrlansHeadGame_OpponentLastResult], scoring [OrlansHeadGame_OpponentLastScore].
+[ZH] ​飞刀击中[OrlansHeadGame_OpponentLastResult]，得分[OrlansHeadGame_OpponentLastScore]。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>43</ID>
+      <DefaultText>[EN] The knife hits [OrlansHeadGame_OpponentLastResult], scoring [OrlansHeadGame_OpponentLastScore].
+[ZH] ​飞刀击中[OrlansHeadGame_OpponentLastResult]，得分[OrlansHeadGame_OpponentLastScore]。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>44</ID>
+      <DefaultText>[EN] The knife hits [OrlansHeadGame_OpponentLastResult], scoring [OrlansHeadGame_OpponentLastScore].
+[ZH] ​飞刀击中[OrlansHeadGame_OpponentLastResult]，得分[OrlansHeadGame_OpponentLastScore]。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>45</ID>
+      <DefaultText>[EN] Script Node 45
+[ZH] </DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>46</ID>
+      <DefaultText>[EN] Andred walks up to retrieve the knife. "Your turn."
+[ZH] ​安德鲁取回飞刀。“到你了。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+  </Entries>
+</StringTableFile>

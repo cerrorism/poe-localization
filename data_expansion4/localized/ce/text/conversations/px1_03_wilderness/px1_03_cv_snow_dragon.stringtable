@@ -1,0 +1,755 @@
+<?xml version="1.0" encoding="utf-8"?>
+<StringTableFile xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <Name>conversations\px1_03_wilderness\px1_03_cv_snow_dragon</Name>
+  <EntryCount>96</EntryCount>
+  <Entries>
+    <Entry>
+      <ID>1</ID>
+      <DefaultText>[EN] The dragon turns its head to look at you. Its red eyes are clouded like dirty ice, and its sides heave with labored breaths.
+
+Frosty plumes jet between its teeth.
+[ZH] 巨龙转过头来看着你。它红色的眼睛像脏污的冰块般混浊，两侧因费力的呼吸而剧烈起伏。
+
+冰冷的气息从它的齿间喷出。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>2</ID>
+      <DefaultText>[EN] "Leave. Now." The only sound the dragon makes is a hoarse growl, but you hear it as clearly as if it were spoken language.
+
+The beast bares its teeth.
+[ZH] “给我离开。”巨龙只发出粗哑的低吼，但你听得一清二楚，仿佛它在说话。
+
+野兽露出它的獠牙。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>3</ID>
+      <DefaultText>[EN] "I just want to look around."
+[ZH] “我只是随便转转。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>4</ID>
+      <DefaultText>[EN] "You look ill."
+[ZH] “你看起来生病了。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>5</ID>
+      <DefaultText>[EN] [Attack] "Die, dragon!"
+[ZH] [攻击]“受死吧！”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>6</ID>
+      <DefaultText>[EN] [Leave.]
+[ZH] [离开]</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>7</ID>
+      <DefaultText>[EN] It snorts. "I've no patience for trespassing vermin. Go, or I'll gnaw the living flesh from your bones."
+
+It pulls its lips into a snarl. You see something femur-shaped stuck between its teeth.
+[ZH] 它喷着鼻息。“我没耐心应付入侵的害虫。滚，否则我就咬碎你的骨头。”
+
+它龇牙咧嘴地发出嘶吼。你看到它牙齿间卡着一块大腿骨形状的东西。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>8</ID>
+      <DefaultText>[EN] "Did you eat Ygadr? The young man by the road?"
+[ZH] “你吃掉了伊伽德？就是路边那个年轻人？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>9</ID>
+      <DefaultText>[EN] "What's the problem, exactly?"
+[ZH] “有什么问题？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>10</ID>
+      <DefaultText>[EN] "You're barely staying on your feet. I think you're too weak to fight me."
+[ZH] “你几乎都站不起来。我不认为你能打的过我。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>11</ID>
+      <DefaultText>[EN] "If you wanted to kill me, you'd have tried already."
+[ZH] “如果你想杀我的话，你早就会动手了。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>12</ID>
+      <DefaultText>[EN] "Was that the rodent's name? I only know that he tasted mealy and lean." The dragon probes the leg bone with its tongue.
+[ZH] “那就是那个啮齿类动物的名字吗？我只知道他吃起来又干又瘦。”巨龙用舌头拨弄着那根腿骨。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>13</ID>
+      <DefaultText>[EN] "He came looking for his soul twin. What did that have to do with you?"
+[ZH] “他是来找他的灵魂双胞胎的。这跟你有什么关系？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>14</ID>
+      <DefaultText>[EN] "Then why do you look injured? He didn't seem like much of an adversary."
+[ZH] “那你为什么看起来受伤了？他看起来可不像你的对手。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>15</ID>
+      <DefaultText>[EN] The dragon gnashes its teeth. "Centuries I've lived. I won't share my soul with some mewling youth."
+[ZH] 它咬牙切齿地说道。“我已经活了好几百年。我才不会跟一个小年轻分享我的灵魂。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>16</ID>
+      <DefaultText>[EN] "I killed him with one swipe of my claws while he stared at me with those vacant lamb's eyes." It digs its talons into the snow.
+[ZH] “他用迷茫的眼睛看着我，我就用爪子碾碎了他。”它把爪子埋进了雪里。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>17</ID>
+      <DefaultText>[EN] "Wait, you're his soul twin? Why did you kill him?"
+[ZH] “等等，你就是他的灵魂双胞胎？那你为什么要杀了他？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>18</ID>
+      <DefaultText>[EN] "He thought you could ease his suffering."
+[ZH] “他以为你可以减轻他的痛苦。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>19</ID>
+      <DefaultText>[EN] "I take it you've been through this before."
+[ZH] “我认为你以前也有过这样的经历。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>20</ID>
+      <DefaultText>[EN] "Didn't I?" The dragon's mouth stretches into something that could almost be a grin.
+[ZH] “我没有吗？”龙的嘴巴张成了一个微笑的形状。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>21</ID>
+      <DefaultText>[EN] "While he lived, his suffering became mine. And as he drew closer, his weakness infected my essence."
+[ZH] “如果他活着，他的痛苦就是我的痛苦。当他接近我时，他的虚弱就会影响到我的灵魂精粹。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>22</ID>
+      <DefaultText>[EN] The dragon flicks its tail. "I can never be strong while a soul twin of mine lives."
+[ZH] 龙甩了甩尾巴。“如果我的灵魂双胞胎活着，我就永远不会变强。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>23</ID>
+      <DefaultText>[EN] "Since I was a wurm. Sudden fits of agony and terror would paralyze me. I was a prisoner to experiences that weren't mine." The dragon's tail slowly coils and uncoils.
+[ZH] “自从我是一个幼龙开始。突然一阵阵的痛苦和恐怖麻痹着我。我成了那些不属于我的痛苦的囚徒。”龙的尾巴一卷一卷的。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>24</ID>
+      <DefaultText>[EN] "I killed as many of the other hatchlings as I could. I felt their pain, but I also felt parts of their souls become mine."
+
+Its slitted pupils widen at the memory.
+[ZH] “我尽可能地杀了很多幼体。我感受到了他们的痛苦，但我也感受到他们一部分灵魂进入到我的身体中。”
+
+它的瞳孔随着回忆变大了。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>25</ID>
+      <DefaultText>[EN] "I understand. You do what you must to survive."
+[ZH] “我懂了。你这么做是为了能活下去。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>26</ID>
+      <DefaultText>[EN] "Could you have grown stronger by uniting with your soul twins?"
+[ZH] “你能和你的灵魂双胞胎一起变强吗？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>27</ID>
+      <DefaultText>[EN] "Killing your soul twins was wrong. Your reasons don't change that."
+[ZH] “杀掉你自己的灵魂双胞胎是错的。说什么也改变不了这个事实。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>28</ID>
+      <DefaultText>[EN] "Perhaps another of your soul twins has done the same. One day, you may find yourself at the mercy of someone stronger."
+[ZH] “或许你另一个灵魂双胞胎也会这样做。有一天，你也会在比你强大的存在面前乞求怜悯的。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>30</ID>
+      <DefaultText>[EN] "You again?" The dragon groans and shifts its bulk.
+[ZH] “又是你？”龙呻吟了一声然后换了个姿势。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>31</ID>
+      <DefaultText>[EN] "Stay or go, I'll leave you alone."
+[ZH] “走不走随便吧，我不会再理你了。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>32</ID>
+      <DefaultText>[EN] "I can still peel the flesh from your bones."
+
+The dragon coughs, spattering the ice with crimson droplets. You see something femur-shaped stuck between its teeth.
+[ZH] “我还是可以把你的肉从骨头上剥下来。”
+
+巨龙咳了一声，鲜红的血滴溅在冰上。你看到它牙齿间卡着一块大腿骨形状的东西。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>33</ID>
+      <DefaultText>[EN] "Wait, were you his soul twin?"
+[ZH] “等等，你就是他的灵魂双生？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>34</ID>
+      <DefaultText>[EN] "But his soul shared a connection with mine. One that left me strained. Briefly." It fixes its slit-pupiled eyes on you.
+[ZH] “简单的说。他的灵魂是跟我有关联的。我会一直受到他的回馈。”它瞇起眼睛看着你。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>35</ID>
+      <DefaultText>[EN] "Eventually, I noticed something similar in my fellow hatchlings. I felt their cries and shrieks become mine as they nipped and flew at one another."
+[ZH] “终于，我注意到这跟我同类的幼体有着相似之处。当他们哭喊尖叫时，我也会有所感应。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>36</ID>
+      <DefaultText>[EN] "Go on."
+[ZH] “继续。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>37</ID>
+      <DefaultText>[EN] "How did you become linked with your siblings?"
+[ZH] “你是怎么把这个与你的同类联系起来的？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>38</ID>
+      <DefaultText>[EN] It snorts. "I don't waste my time with the mysteries of souls - what sunders them and how the turning of the Wheel apportions them.
+
+"What matters is power. Survival."
+[ZH] 它冷哼一声。“我可不想浪费时间讨论灵魂的奥秘——它们是怎么诞生的，神轮又是怎么分派它们的。
+
+“重要的是它的力量。生存。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>39</ID>
+      <DefaultText>[EN] Something churns noisily in the dragon's stomach.
+[ZH] 龙的肚子里有什么东西蠕动了一下。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>40</ID>
+      <DefaultText>[EN] "As interesting as this conversation has been, I've had enough of it."
+
+The dragon picks at its teeth with a claw and finally pops the leg bone free. It chews on the morsel, its eyes fixed on you.
+[ZH] “虽然挺有趣，但我不想再多说了。”
+
+最终龙吐出了腿骨。它咬了一口，然后盯着你。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>41</ID>
+      <DefaultText>[EN] "Don't start a fight you can't win, dragon."
+[ZH] “别挑事，你赢不了我。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>42</ID>
+      <DefaultText>[EN] "You're still weakened. Save your strength and leave me be."
+[ZH] “你仍旧很虚弱。省省力气让我离开吧。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>43</ID>
+      <DefaultText>[EN] "Calm down. Friends are more useful than enemies."
+[ZH] “冷静。朋友比敌人更有益。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>44</ID>
+      <DefaultText>[EN] [Attack] "Try me."
+[ZH] [攻击]“放马过来。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>45</ID>
+      <DefaultText>[EN] "I slaughtered and devoured, and the scent of blood drove my siblings into a frenzy. Our nest became a maelstrom of chaos as we fought, dying and feeding together."
+[ZH] “我只会屠杀和吞噬，鲜血的气味会令我的同胞们狂暴。我们的巢穴由于战斗变成了混沌的漩涡，混合著死亡和进食。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>46</ID>
+      <DefaultText>[EN] "At last, only a handful of us were left. We were sickened by all we'd consumed and suffered." The spines along its head flatten.
+[ZH] “最终，只剩下了少数几只。我们由于吞噬的一切而患病，备受折磨。”它低下了头。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>47</ID>
+      <DefaultText>[EN] "I eventually hunted down some of my missing siblings. Others returned to me in other skins and other lives. As that boy did."
+[ZH] “我终于开始猎杀我缺失的兄弟姐妹。他们会以不同的模样和生命形式出现在我面前。正如那个男孩那样。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>48</ID>
+      <DefaultText>[EN] "What happened to the hatchlings that survived?"
+[ZH] “幸存下来的幼仔会怎样？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>49</ID>
+      <DefaultText>[EN] "I didn't think it was possible to consume the soul of another."
+[ZH] “我不认为吞噬别人的灵魂是可能的。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>50</ID>
+      <DefaultText>[EN] "I'd heard of rare instances in which soul twins could absorb one another's essence."
+[ZH] “我听说过一个稀有的个案，灵魂双胞胎可以吸收对方的灵魂精粹。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>51</ID>
+      <DefaultText>[EN] "Nor is it possible for most to feel the experiences of another so keenly, but it has always been this way with my soul twins. Our essence remains connected somehow."
+[ZH] “对于大多人来说，如此真切地感受到对方的经历，也是不可能的。但这就是我跟我的灵魂双胞胎的情况。我们的灵魂精粹依旧以某种方式连接着。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>52</ID>
+      <DefaultText>[EN] "Then you understand my choice. Vanquish or perish." Its eyes flicker.
+[ZH] “现在你明白我为什么这么做了。要么征服，要么毁灭。”它眨了眨眼。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>53</ID>
+      <DefaultText>[EN] "Indeed."
+[ZH] “确实。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>55</ID>
+      <DefaultText>[EN] "Careful. I killed the last wanderer I found in these parts."
+[ZH] “小心点。在这一带的上一个流浪者被我杀了。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>56</ID>
+      <DefaultText>[EN] As the dragon falls dead, essence erupts from its corpse. It seems as if many lives - or fragments of them - are returning to the Wheel all at once.
+
+The freshest of these gives you the brief impression of a young man trekking through the mountains in search of-
+[ZH] 龙死后，灵魂精粹从它的尸体上散了出来。看起来很多生命——或者说生命的片段——又要进行新的神轮了。
+
+其中最显眼的给你一种感觉：一个年轻的小伙子跋山涉水的来寻找——</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>57</ID>
+      <DefaultText>[EN] "Consider it indigestion. And consider yourself lucky I've eaten." A belch rumbles up from the dragon's throat and reverberates in the ice under your feet.
+[ZH] “把那当作是消化不良吧。你该感到幸运，我刚刚才吃完。”龙的打嗝声回荡在你脚下。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>58</ID>
+      <DefaultText>[EN] Before you can see the rest of the memory, the essence dissipates.
+[ZH] 在你看到剩下的记忆之前，灵魂精粹消散了。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>59</ID>
+      <DefaultText>[EN] "I could still kill you for this annoyance." Its four crimson eyes follow you.
+[ZH] “因为这次骚扰，我还是要把你杀了。”它深红的眼睛一直盯着你。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>60</ID>
+      <DefaultText>[EN] It looks at you, still crunching and splintering the bone between its teeth.
+
+Finally, it swallows the jagged mess.
+[ZH] 它一边看着你，一边咀嚼牙上的骨头。
+
+终于，它把嘴里的东西吞了下去。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>61</ID>
+      <DefaultText>[EN] "Caution is the crutch of the weak. It pays to strike first."
+[ZH] “谨慎是弱者的拐杖。先发制人才是王道。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>62</ID>
+      <DefaultText>[EN] "So cautious now. What was it you said about striking first?" It roars, flashing its fangs and claws as it prepares to attack.
+[ZH] “那么现在还是谨慎点。你说先发制人会怎样来着？”它咆哮着，它的尖牙和利爪闪烁着，看起来随时它准备发动攻击。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>63</ID>
+      <DefaultText>[EN] "Perhaps you're right."
+[ZH] “或许你是对的。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>64</ID>
+      <DefaultText>[EN] "You'll gain nothing from my soul - why don't you focus on your soul twins?"
+[ZH] “你从我的灵魂这得不到任何好处——为什么你不关心自己的灵魂双胞胎呢？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>65</ID>
+      <DefaultText>[EN] It looks at you, still crunching and splintering the bone between its teeth.
+
+Finally, it swallows the jagged mess.
+[ZH] 它一边看着你，一边咀嚼牙上的骨头。
+
+终于，它把嘴里的东西吞了下去。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>66</ID>
+      <DefaultText>[EN] "Moments ago you condemned my hunger, and now you sing a different tune.
+
+"The more I hear, the less I trust." It roars, flashing its fangs and claws as it prepares to attack.
+[ZH] “不久之前你还谴责我的行为，现在却又唱起了反调。
+
+“我听到的越多，就越不敢相信。”它咆哮着，它的尖牙和利爪闪烁着，看起来它随时准备发动攻击。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>68</ID>
+      <DefaultText>[EN] It looks at you, still crunching and splintering the bone between its teeth.
+
+Finally, it swallows the jagged mess.
+[ZH] 它一边看着你，一边咀嚼牙上的骨头。
+
+终于，它把嘴里的东西吞了下去。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>69</ID>
+      <DefaultText>[EN] "Perhaps you're right. If another soul twin like me..."
+
+The dragon snorts.
+[ZH] “或许你是对的。如果另一个灵魂双胞胎跟我一样……”
+
+龙冷哼一声。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>70</ID>
+      <DefaultText>[EN] "I'll take my chances."
+[ZH] “我会把握住机会的。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>71</ID>
+      <DefaultText>[EN] [Leave] "I should go now."
+[ZH] [离开]“我该走了。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>72</ID>
+      <DefaultText>[EN] "Too late." The dragon lunges for you, its hungry growl echoing in the cave.
+[ZH] “太迟了。”龙向你扑了过来，它饥饿的咆哮声在整个山洞里回荡。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>73</ID>
+      <DefaultText>[EN] "Remaining fettered to them? Hoping they never think to turn on me?"
+[ZH] “然后依旧被他们束缚着吗？希望着他们永远不会对我下手？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>74</ID>
+      <DefaultText>[EN] It looks at you, still crunching and splintering the bone between its teeth.
+
+Finally, it swallows the jagged mess.
+[ZH] 它一边看着你，一边咀嚼牙上的骨头。
+
+终于，它把嘴里的东西吞了下去。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>75</ID>
+      <DefaultText>[EN] "Go, then. Or stay. Just let me rest." The dragon keeps its eyes on you even while it gouges a broad trough into the soft snow.
+[ZH] “走不走。随便吧。我要休息了。”龙的眼睛一直盯着你尽管上面都落了一层雪。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>76</ID>
+      <DefaultText>[EN] Before you can see the rest of the memory, the essence dissipates.
+[ZH] 在你看到剩下的记忆之前，灵魂精粹消散了。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>77</ID>
+      <DefaultText>[EN] Zahua frowns thoughtfully. "I have always felt that if I had a soul twin, we would be good friends. 
+
+"I had not considered the advantages of being able to pummel them."
+[ZH] 扎奥华皱眉沉思着。“我以前一直以为，如果我有个灵魂双胞胎，那我们一定会成为好朋友。
+
+“我从没想过跟他相杀会有什么好处。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>78</ID>
+      <DefaultText>[EN] "Yet what will you offer me if I let you go?" It lowers its head to peer at you.
+[ZH] “如果我让你走，你能给我什么好处？它低下头看着你。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>79</ID>
+      <DefaultText>[EN] "I'll spare your life, worm."
+[ZH] “我会绕你一命，虫子。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>80</ID>
+      <DefaultText>[EN] "As a Watcher, I could sever your connection with your soul twins."
+[ZH] “作为灵视者，我可以切开你跟你的灵魂双胞胎的联系。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>81</ID>
+      <DefaultText>[EN] "I've gathered plenty of treasure on my travels. I'll give you a share of it."
+[ZH] “我在旅途中收集了大量的财宝。我把他们都给你。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>82</ID>
+      <DefaultText>[EN] It snorts. "What use do I have for kith trinkets?"
+[ZH] 它冷哼一声。“这种小饰品对我来说有什么用？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>83</ID>
+      <DefaultText>[EN] "I tire of your bravado, [Player Race]."
+[ZH] “我对你的虚张声势感到厌倦了，[Player Race]。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>84</ID>
+      <DefaultText>[EN] "If you can offer me nothing better, then at least you'll satisfy my hunger." It roars, flashing its fangs and claws as it prepares to attack.
+[ZH] “如果你只能提供这些，那至少就让你填报我的肚子吧。”它咆哮着，它的尖牙和利爪闪烁着，看起来随时它准备发动攻击。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>85</ID>
+      <DefaultText>[EN] "Lies! You would make me vulnerable. How foolish I was to nearly fall for your tricks!" The dragon hisses and recoils.
+[ZH] “说谎！你会让我变得脆弱。你认为我会蠢到上你的当吗！”龙发出嘶嘶声。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>86</ID>
+      <DefaultText>[EN] "You're weakened even now. Let me help you."
+[ZH] “即使是现在你也很虚弱。让我帮助你吧。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>87</ID>
+      <DefaultText>[EN] "I mean you no harm."
+[ZH] “我对你没有恶意。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>88</ID>
+      <DefaultText>[EN] "Listen to my voice and know that I tell the truth - I will help you."
+[ZH] “听我的声音，你就知道我说的是真话——我会帮助你的。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>89</ID>
+      <DefaultText>[EN] "What have you got to lose by trusting me?"
+[ZH] “再说就算上当，你还有什么可失去的吗？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>90</ID>
+      <DefaultText>[EN] The dragon roars, flashing its fangs and claws as it prepares to attack.
+[ZH] 它咆哮着，它的尖牙和利爪闪烁着，看起来它随时准备发动攻击。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>91</ID>
+      <DefaultText>[EN] The spines along its back relax, and it lowers its outstretched wings.
+[ZH] 它趴了下来，收起了翅膀。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>92</ID>
+      <DefaultText>[EN] "Very well. But I warn you..." The dragon narrows its eyes to watch you approach.
+[ZH] “那好吧。但我警告你……”它瞇着眼睛看着你。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>93</ID>
+      <DefaultText>[EN] As you draw close, you feel the shape of the dragon's soul. Something about it seems broken, and you feel a place that leaks essence like blood.
+
+Gathering the energy of your own essence, you extend yourself to the wound in the dragon's soul and cauterize it.
+[ZH] 当你离近时，你感受到了龙的灵魂。有什么东西似乎破碎了，你感到有个地方正在泄露精粹。
+
+你用自己的精粹能量，填补了龙的灵魂上的伤口。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>94</ID>
+      <DefaultText>[EN] The beast roars, and distantly, you worry that it will bring the cave down on your head. If it doesn't bite you in two first.
+[ZH] 它不停的咆哮着，你担心这会不会把山洞弄塌了。如果它没有一开始就把你咬成两半的话。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>95</ID>
+      <DefaultText>[EN] But you hold on, and as the wound in the dragon's essence fuses shut, you hear its shriek recede. 
+
+At last, you pull back and feel the physical world take shape around you once more.
+[ZH] 你停下来，而随着巨龙的精粹的伤口熔接般地愈合，尖叫也渐渐消失了。
+
+终于，你恢复过来，再次感受到了真实的世界。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>96</ID>
+      <DefaultText>[EN] "I feel it - some part of me aches, yet another part is healed. I no longer feel the tug of so many others."
+
+It cocks its head and gazes at the icy walls in contemplation.
+[ZH] “我有知觉了，身上有地方很疼，其它地方已经恢复。我终于不用感觉其他人的拖拽了。”
+
+它的头高抬着，静静凝视着冰墙，陷入深思。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>97</ID>
+      <DefaultText>[EN] "You have done as you said. Now, take this and consider the debt paid." It pulls something from the heap of bones and debris.
+[ZH] “你兑现了自己的诺言，收下这个，就当是还了你的人情。”它从骨头的残骸中拿出某个东西。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>98</ID>
+      <DefaultText>[EN] "I won't harm you or those who travel with you, but I make no promises for any others who wander to my cave."
+
+It yawns. "Now, please, leave me to rest."
+[ZH] “我不会伤害你，以及和你一起的人，不过至于其他敢闯进我山洞的人，我就不做承诺咯。”
+
+它打着哈欠，“现在，请你离开，让我休息。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>99</ID>
+      <DefaultText>[EN] "Thief!"
+[ZH] “小偷！”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+  </Entries>
+</StringTableFile>

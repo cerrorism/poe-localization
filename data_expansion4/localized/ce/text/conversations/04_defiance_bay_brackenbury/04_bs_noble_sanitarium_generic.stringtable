@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<StringTableFile xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <Name>conversations\04_defiance_bay_brackenbury\04_bs_noble_sanitarium_generic</Name>
+  <EntryCount>5</EntryCount>
+  <Entries>
+    <Entry>
+      <ID>1</ID>
+      <DefaultText>[EN] "The animancers here are doing some of the most advanced research in the Dyrwood."
+[ZH] ​“鹿林的铸魂师开展的是最先进的研究。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>2</ID>
+      <DefaultText>[EN] "Only in Brackenbury could you have an institution like this. Not all of Defiance Bay is so forward-thinking."
+[ZH] ​“只有在蕨堡区有这样的机构。反抗湾还是有人具备如此前瞻的思维。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>3</ID>
+      <DefaultText>[EN] "Those whispering fools in the Temple of Wael are behind the times. They're just as bad as the Dozens."
+[ZH] ​“沃艾珥神殿内窃窃私语的笨蛋都落后于时代。他们跟十二人众一样坏。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>4</ID>
+      <DefaultText>[EN] "This is a real first step in curing the Legacy."
+[ZH] ​“这是治疗遗祸的真正第一步。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>5</ID>
+      <DefaultText>[EN] "The gods help those who help themselves. That's what I always say."
+[ZH] ​“我一直都说，自助者天助。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+  </Entries>
+</StringTableFile>

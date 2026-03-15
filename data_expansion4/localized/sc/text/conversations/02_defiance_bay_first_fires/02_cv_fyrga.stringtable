@@ -1,0 +1,460 @@
+<?xml version="1.0" encoding="utf-8"?>
+<StringTableFile xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+	<Name>conversations\02_defiance_bay_first_fires\02_cv_fyrga</Name>
+	<NextEntryID>1</NextEntryID>
+	<EntryCount>82</EntryCount>
+	<Entries>
+		<Entry>
+			<ID>1</ID>
+			<DefaultText>女子低着头，嘴唇微动，虔诚地祷告着。当你走近时，你注意到她瞥了她身旁的雕像一眼。
+
+她注意到你，勉强挤出笑容。“赞美玛珈岚，欢迎来到她的神殿。有什么我可以效劳的吗？”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>2</ID>
+			<DefaultText>她的嘴唇形成一个僵硬的笑容。“什么风把你吹回神殿来了？”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>3</ID>
+			<DefaultText>菲尔加点点头。“愿你受到火焰的指引和磨练。”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>4</ID>
+			<DefaultText>“多亏了你，圣火能在城市周围灼烧。”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>5</ID>
+			<DefaultText>“尽管我很快会辞去我的职位，但目前还有大量工作要做。找个合适的继任者不是那么容易的。”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>6</ID>
+			<DefaultText>“你好像很心烦。怎么了？”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>7</ID>
+			<DefaultText>“神殿？这里不是宫殿吗？”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>8</ID>
+			<DefaultText>“再见。”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>10</ID>
+			<DefaultText>她耸了耸肩膀。“你是为了圣火而来的，对吧？”她把一只手搭在你的肩上。“那些只是象征。不要把你的信仰寄托在它们上面。”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>11</ID>
+			<DefaultText>“圣火？”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>12</ID>
+			<DefaultText>“其实都对。这是德艾瓦公爵治理城市的地方，也是供奉玛珈岚的圣地。女神带领我们赢得了独立，一直眷顾着我们城市……”她的微笑渐渐淡去。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>13</ID>
+			<DefaultText>[拿出燃烧的石头]“我去了趟陨星泉。这是我在那里找到的。”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>21</ID>
+			<DefaultText>“最睿智的玛珈岚，用你的火焰转变我们……”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>22</ID>
+			<DefaultText>“我让它们稳定燃烧了十五年，但最近几个月我都无法祈祷召唤出火焰了。而人们现在却比以往任何时候都需要看到它们。”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>23</ID>
+			<DefaultText>“这听上去可能会太牵强，尤其对你这样的人……”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>24</ID>
+			<DefaultText>“有些事情即便不是很了解也能明白个大概。如果我没弄错，你似乎明白我的意思。”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>25</ID>
+			<DefaultText>“慢点，告诉我这到底怎么回事。”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>26</ID>
+			<DefaultText>“只是象征？那你还这么忧虑干嘛？”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>27</ID>
+			<DefaultText>她叹了口气。“是城镇周围的神圣柴堆。你肯定在镇子周围看到过举着空火盆的女神雕像。”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>28</ID>
+			<DefaultText>“不！只是——”她烦躁地叹了口气，像是泄气般地说道。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>29</ID>
+			<DefaultText>“那是什么意思？”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>30</ID>
+			<DefaultText>“那再去点燃它们啊。这里有这么多火焰。”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>31</ID>
+			<DefaultText>[耸肩]</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>32</ID>
+			<DefaultText>“不是光点着就行了。那些是神圣之火。”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>33</ID>
+			<DefaultText>“是我的奉献和祈祷才使它们一直燃烧。但最近每当我试图祈祷时，我脑子里都是城市中的那些空婴、难民……以及悲伤的家庭。”
+
+她摇摇头。“玛珈岚怎么会让我们受这样的苦？从空婴身上我们能看到什么希望？”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>34</ID>
+			<DefaultText>“这动摇了你的信念？”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>35</ID>
+			<DefaultText>“打起精神，不要太轻易抛弃你的信念。”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>36</ID>
+			<DefaultText>她点点头，用双手缕了缕头发。“但我相信玛珈岚会再次对我倾述。”她皱了皱眉头，然后朝你瞥了一眼。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>37</ID>
+			<DefaultText>“你似乎是那种对信念的奥秘不太感冒的类型，但我想不出任何其他方式来解释。”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>38</ID>
+			<DefaultText>“你也是虔诚的人，不是吗？你定然能明白我下面要说的话。”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>39</ID>
+			<DefaultText>“最近，我经常看到幻景。在一片有五彩斑斓的水塘的荒野中的某个地方。瀑布虽然冲进地底，却奇怪地让人感觉是喷上天堂。”
+
+她抬起手，仿佛在描绘幻景的样子。“瀑布后有一个山洞。里面充满了火焰、炽热、危险……还有女神的某个信物。”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>40</ID>
+			<DefaultText>“好吧，我不能这么灰心，但我相信玛珈岚会再对我倾述。”她皱了皱眉头，然后朝你瞥了一眼。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>41</ID>
+			<DefaultText>她怀着希望点点头，双手紧握在一起。“你说得对。幸运的话，我相信玛珈岚很快会再对我倾述的。”她朝你瞥了一眼。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>42</ID>
+			<DefaultText>“我想知道更多关于神殿的事。”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>43</ID>
+			<DefaultText>“玛珈岚是我们鹿林人当中最受人尊敬的女神，所以这一点不奇怪，她的神殿是公爵宫的一部分。她的火焰象征着试炼，革命以及通往新道路的荣耀，这些都对我们弥足珍贵。”
+
+她指了指雕像。“这是第一神圣柴堆。只要点燃它，城市中的其他的柴堆都会燃起。”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>44</ID>
+			<DefaultText>“神圣柴堆有什么重要意义？”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>45</ID>
+			<DefaultText>“它们象征玛珈岚的力量和指引。眼下反抗湾的人民急需确信她的存在。”她叉起胳膊，盯着雕像。
+
+“我们瓦利亚共和国的邻居认为我们迷信，但我们只是善于体会神的预兆和警示。”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>46</ID>
+			<DefaultText>“它们象征玛珈岚的力量和领导力。眼下反抗湾的人民需要确信她的存在。”她叉起胳膊，盯着雕像。
+
+“你们瓦利亚人认为我们迷信，但我们只是善于体会神的预兆和警示。”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>47</ID>
+			<DefaultText>“还有别的吗？”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>48</ID>
+			<DefaultText>“你仍然有瀑布的幻景？”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>49</ID>
+			<DefaultText>她的声音低沉而安静。“是的，在山洞……里面的什么。可怕的危险围绕着那微小而明亮的余烬，我真希望我能亲自去那里。”她转身，愧疚地看着雕像。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>50</ID>
+			<DefaultText>她用双手捧起了石头，呼吸开始变得急促。“圣火在上！你知道这是什么吗？”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>51</ID>
+			<DefaultText>“这是神锤炸弹的碎片。”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>52</ID>
+			<DefaultText>“不。”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>53</ID>
+			<DefaultText>“不管是什么，听起来感觉我当初就该把它给私吞了。”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>54</ID>
+			<DefaultText>她在手中翻弄着它。“这是神锤炸弹的碎片。在圣战中，玛珈岚亲自帮助我们造出的，正是个武器，击败了维德温。”
+
+她端详着手中的石头，凝视着它明亮的光芒。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>55</ID>
+			<DefaultText>“对的……是它。”她将手中的石头翻了过来。“这正是圣战时期玛珈岚亲自锻造并帮助我们击败了维德温的武器。”
+
+她端详着手中的石头，凝视着它明亮的光芒。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>56</ID>
+			<DefaultText>她撇着嘴，脸上的阴影在橙光的照耀下更加浓重。“我怎么不觉得有什么区别？而这又有什么用呢？”
+
+她紧握着石头，指节发白。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>57</ID>
+			<DefaultText>“你拥有神所设计的武器的一部分。有了这样一个东西的存在，就足以让人们对你充满敬畏。”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>58</ID>
+			<DefaultText>“玛珈岚是掌管试炼的女神，但你却派我去寻找她赐予你的幻景。你证明了自己的信仰毫不坚定。”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>59</ID>
+			<DefaultText>“我不知道该怎么跟你说。”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>60</ID>
+			<DefaultText>她的脸松弛下来，但她的双眼痴痴地望着手中发光的石头。“原来如此。它并不是答案……而是另有深意。”她紧握手中的石头，然后收了起来。“我居然忘记了它有多重要了。”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>61</ID>
+			<DefaultText>“她曾经将神锤托付给了她的追随者。也许她还会再次信任他们能终结遗祸。”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>62</ID>
+			<DefaultText>“通过试炼得以浴火重生。”她将手中的石头翻了个身。“这不是个简单的答案，但我不应该不对女神抱有期望。”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>63</ID>
+			<DefaultText>她的表情因痛苦而崩坏。“那是一次测试？亦或只是玛珈岚已经知道了的证据？”她收起石头。“我觉得我早就猜测到了……但我一直希望能有个不同的答案。”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>64</ID>
+			<DefaultText>“也许根本没有答案。反正，没有给我们凡人的答案。”她紧紧抓住石头。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>65</ID>
+			<DefaultText>她伤心地看着两手空空的雕像。“这就是信仰的真正负担。不是因为女神的挑战，而是因为她的缺席。她的沉默。又或者是以一个回应来戳破你空洞的信仰。”
+
+她在她把双手叠在身前。“任命一位合适的继承人还需要几周时间。但在此期间，我会尽我所能为人民服务。”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>66</ID>
+			<DefaultText>当她看着雕像时，火焰已经在雕像举起的手中翩翩起舞。“我一直深爱玛珈岚着的一点就是她与火的亲和力。使火焰壮大、扩散。”你能从房间里闪耀的火焰中感到温暖。
+
+“你给予了我所需要的帮助。而我也将给予反抗湾的人民所需要的帮助。”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		
+		<Entry>
+			<ID>68</ID>
+			<DefaultText>杜兰斯不屑地嘟哝着。“逆境和考验？你以为这些东西能带给我们什么力量？
+
+“火焰熄灭不是因为她缺乏信仰，而是因为她不知道该如何对一个婊子忠诚。
+
+“那些赞美和奉献对个婊子有什么意义？婊子要的是她服务的报酬，而玛珈岚要的就是你的汗水、你的奋斗、你的痛苦。而这个……哭哭啼啼的白痴根本不配玛珈岚的青睐。”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		
+		<Entry>
+			<ID>70</ID>
+			<DefaultText>“哼。一文不值，就像许多玛珈岚的教徒一样。他们害怕神的考验。如果玛珈岚找她倾述，那定然是为了加速终结某些虚伪者的生命，而这幻景无疑是对弱者的死亡陷阱。”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>71</ID>
+			<DefaultText>“要是还有其他人跟能随她的梦想，不知道她会陶醉成什么样。但这些天路上确实很不太平。或许我们去会更好。”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>72</ID>
+			<DefaultText>萨佳妮皱起画过的眉毛。“一个没有结果也没有原因的任务，我能理解她的困惑。不过，既然是她看见的幻景为何又要派我们去，这有点奇怪。”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>73</ID>
+			<DefaultText>“通常我对幻景不会抱太大的希望，但我承认这次的行动令我非常着迷。”卡纳露出牙咧大嘴笑着。“也许我们能找到这个宝贝。我相信菲尔加会很高兴，没准玛珈岚会在我们自己的试炼中给与恩宠。”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		
+		<Entry>
+			<ID>75</ID>
+			<DefaultText>“看到它就这样出现在你的面前，感觉怪怪的。原本它……只是故事而已，从来都没有真实感。”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>76</ID>
+			<DefaultText>“众神和人类共同的杰作。”卡纳若有所思地看着石头。“不凡的遗物。”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		
+		<Entry>
+			<ID>78</ID>
+			<DefaultText>“看到它就这样出现在你的面前，感觉怪怪的。原本它……只是故事而已，从来都没有真实感。”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>79</ID>
+			<DefaultText>“在努瓦泰我们有大炮，炸药，炸弹……但这是不同风格的作品。”卡纳若有所思地看着石头。“历史的片段……这不正是你所追寻的吗？”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		
+		<Entry>
+			<ID>81</ID>
+			<DefaultText>“哈。含意？她根本不知道这意味着什么，代表什么，有什么来头。”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		
+		<Entry>
+			<ID>83</ID>
+			<DefaultText>“每个人都有自己的试炼，回避不了，回避就等于失败。她的软弱在遗物的光芒下暴露无遗。或许她确实是穿着玛珈岚的长袍，但她从来都不是玛珈岚的信徒。
+
+“这个人已经迷失在了黑暗中，不要忘记她是怎么迷失自我的。”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		
+		<Entry>
+			<ID>85</ID>
+			<DefaultText>“这个女人根本没被考验！假如就只有我们自己，我会亲自为灌输*真正*的转变而接受考验。”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		
+		<Entry>
+			<ID>87</ID>
+			<DefaultText>“除了那些不愿屈服于试炼的人，还有就是走运到没有被强迫参与的人。
+
+“她是个空壳，为了那些所谓的追随者们的要求而被神拒绝。如果玛珈岚还有一丝怜惜，她就会像对付虚伪的杂种一样消灭她。”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>88</ID>
+			<DefaultText>“等等，有件东西你或许能用上。”她离开了一会，很快又拿着什么回来了。“这是一把和女神相称的武器，作为帮助玛珈岚以及我的感谢，请务必收下。”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>89</ID>
+			<DefaultText>她又叹了口气。“在这里稍等。”她离开了，然后很快又拿着什么东西回来了。“我已不配再拥有这件武器，但它也许能为你所用。再说，你为这里作出的贡献确实值得奖赏。”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>90</ID>
+			<DefaultText>“幸好不用。既然我的信仰已经恢复了，我的梦想一直很平静。”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>91</ID>
+			<DefaultText>“我经常回想，纠结自己做过却不该这么做的事。但不，我怕玛珈岚不会再找我倾述了。”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>92</ID>
+			<DefaultText>“谢谢。再会吧。”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>93</ID>
+			<DefaultText>“我知道，那里有什么东西。但它在哪里，或我如何到那……”她摇摇头。
+
+“我一直在探险大厅到处打听，看是否有人认识出我描述的地方。但说实话，即使我找到了那地方，我也不知道该做什么。”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>94</ID>
+			<DefaultText>“我对幻景不抱太大希望，但是……也许我们可以帮助她，[Player Name]。为了我自己的疑惑能得到答案，我也会愿意付出许多。”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>95</ID>
+			<DefaultText>她的头发蓬乱，双眼空心一副失眠的样子。“我们已经没绷带和药膏了，但大门还继续为寻求指引和庇护所的人敞开着。”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>96</ID>
+			<DefaultText>她朝你干笑了一下。“那我该从哪里着手？现在暴徒们几乎烧毁了整个城市，而人们都来找我寻求答案。搞得好像我懂政治，能采取措施维持和平一样。就因为玛珈岚是火焰的女神……”
+
+她摇摇头。“但问题是，圣火始终没有复燃。我试图告诉他们这只是一个象征，但似乎很难扭转他们的观念。”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>97</ID>
+			<DefaultText>“通过试炼以得到转变。”她将手中的石头翻了个身。“现在我们无疑看到开端了。”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>98</ID>
+			<DefaultText>“你一直关注着这个世界中更深层次的奥秘，不是吗？那你应该能明白我下面说的话。”</DefaultText>
+			<FemaleText/>
+		</Entry>
+	</Entries>
+</StringTableFile>

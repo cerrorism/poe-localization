@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8"?>
+<StringTableFile xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <Name>conversations\01_defiance_bay_copperlane\01_cv_merchant_weyd</Name>
+  <EntryCount>7</EntryCount>
+  <Entries>
+    <Entry>
+      <ID>1</ID>
+      <DefaultText>[EN] The merchant smiles brightly. "Well met, traveler. Are you interested in purchasing any rations for your journeys?"
+[ZH] ​商人开朗地笑起来。“你好！旅行者。有兴趣购买旅途中需要的口粮吗？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>2</ID>
+      <DefaultText>[EN] "Show me your wares."
+[ZH] ​“给我看看你的货物。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>3</ID>
+      <DefaultText>[EN] "Are you selling a dagger made of March steel?"
+[ZH] ​“你这有白际钢制成的匕首吗？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>4</ID>
+      <DefaultText>[EN] [Leave.]
+[ZH] ​[离开]</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>5</ID>
+      <DefaultText>[EN] Narmer blinks at you. "Apologies, but I sell no weapons here. Only fruits, vegetables, and meat. Would you be interested in any of those?"
+[ZH] ​纳尔默吵你眨了眨眼睛。“很抱歉，但是我这不卖武器。只有水果，蔬菜还有肉。你对这些感兴趣吗？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>6</ID>
+      <DefaultText>[EN] "In the market for fresh fruit or vegetables?"
+[ZH] ​“在集市上买些水果和蔬菜吗？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>7</ID>
+      <DefaultText>[EN] "I'm glad the fighting finally stopped. I couldn't imagine what the fuss was about when I heard the racket coming from First Fires, but I'm thankful I ran."
+
+He dusts his hands on his tunic. "Looking to buy rations?"
+[ZH] ​“很庆幸战斗最后结束了。我不敢想像当听说在火源区传来骚乱的时候会是怎样一副景象，但是我很庆幸我跑掉了。”
+
+他在外衣上弹去手上的灰尘。“想买一些口粮？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+  </Entries>
+</StringTableFile>

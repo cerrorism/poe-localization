@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<StringTableFile xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <Name>conversations\12_oldsong\12_bs_pale_elf_priest_m_01</Name>
+  <EntryCount>3</EntryCount>
+  <Entries>
+    <Entry>
+      <ID>1</ID>
+      <DefaultText>[EN] "One day, even the stones of Noonfrost will crumble into dust. This is Rymrgand's way."
+[ZH] ​“有一天，即使午霜的石头也会化为尘土。这是睿姆冈的风格。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>2</ID>
+      <DefaultText>[EN] "Healing repairs the body, but it chains the soul to a broken vessel."
+[ZH] ​“治疗修复身体，但它将灵魂链到破碎的容器中。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>3</ID>
+      <DefaultText>[EN] The priest shows no sign of discomfort despite the biting cold.
+[ZH] ​这位牧师并没有对刺骨的严寒表示任何不适。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+  </Entries>
+</StringTableFile>

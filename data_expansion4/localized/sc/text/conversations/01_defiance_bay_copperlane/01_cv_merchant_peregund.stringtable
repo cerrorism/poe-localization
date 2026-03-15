@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="utf-8"?>
+<StringTableFile xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+	<Name>conversations\01_defiance_bay_copperlane\01_cv_merchant_peregund</Name>
+	<NextEntryID>1</NextEntryID>
+	<EntryCount>11</EntryCount>
+	<Entries>
+
+		<Entry>
+			<ID>1</ID>
+			<DefaultText>“那边的你好！”当你靠近的时候绒精向微笑。“你看起来像是个探险者。在集市上寻找探险者物品？我这有你需要的所有东西！”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>2</ID>
+			<DefaultText>“给我看看你的货物。”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>3</ID>
+			<DefaultText>“你这有白际钢制成的匕首吗？”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>4</ID>
+			<DefaultText>[离开]</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>5</ID>
+			<DefaultText>“白际钢？我希望我有一些可以卖给你但是很抱歉，我没有。找找伊格朗，那个造武器的铁匠。他在那儿，是个海裔。他货源充沛——最好去问问他吧。”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>6</ID>
+			<DefaultText>“有什么事我可以为你效劳的吗？”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>7</ID>
+			<DefaultText>“探险者供给品……你需要它们，而我有。”女绒精微笑着说道。“想看看我的物品吗？”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>38</ID>
+			<DefaultText>“又见面了。”女绒精用熟悉的语气说道。“感谢来光临小店。
+
+“上次那批货丢了，我还在心疼呢”她轻哼了一声。“现在店里的货色是没以前那么齐全，不过……希望还能找到你喜欢的。”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>39</ID>
+			<DefaultText>女绒精在你靠近时，兴奋地跳了跳。“还记得我吗？我们在梅德慕桥那边见过。”
+
+她轻快地拍了拍你的肩膀。“谢谢你当时在那儿帮助我。正如我承诺过的，给你全城最优惠的价格。要不是你，我现在还穷着呢！”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>41</ID>
+			<DefaultText>“给我看看你的货物。”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>42</ID>
+			<DefaultText>“给我看看你的货物。”</DefaultText>
+			<FemaleText/>
+		</Entry>
+	</Entries>
+</StringTableFile>

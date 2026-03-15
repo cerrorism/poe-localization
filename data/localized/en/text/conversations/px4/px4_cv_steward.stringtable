@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<StringTableFile xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <Name>conversations\px4\px4_cv_steward</Name>
+  <EntryCount>3</EntryCount>
+  <Entries>
+    <Entry>
+      <ID>1</ID>
+      <DefaultText>A scent hangs in the air near the Steward - a warm odor of foreign spices and the musty brine of the sea.</DefaultText>
+      <FemaleText />
+      <GenderNeutralText />
+    </Entry>
+    <Entry>
+      <ID>2</ID>
+      <DefaultText>"Good tidings, my lord."</DefaultText>
+      <FemaleText>"Good tidings, my lady."</FemaleText>
+      <GenderNeutralText />
+    </Entry>
+    <Entry>
+      <ID>3</ID>
+      <DefaultText>"Your reputation extends far beyond the borders of this keep. We have received tokens from across the Eastern Reach. Though each giver claimed their gift possessed of unique and unusual powers, the legends of these objects, I'm afraid, have been lost to time."
+
+You sense the objects granted to you, each empty and yearning to be used.</DefaultText>
+      <FemaleText />
+      <GenderNeutralText />
+    </Entry>
+  </Entries>
+</StringTableFile>

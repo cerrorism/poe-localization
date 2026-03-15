@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="utf-8"?>
+<StringTableFile xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <Name>quests\critical_path\act_1\cp_qst_clearing_stronghold</Name>
+  <EntryCount>11</EntryCount>
+  <Entries>
+    <Entry>
+      <ID>0</ID>
+      <DefaultText>[EN] Clearing the Road.
+[ZH] 清理道路。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>5</ID>
+      <DefaultText>[EN] Repair the Eastern Barbican and Travel to Woodend Plains.
+[ZH] 修理东门楼，然后前往滞林平原。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>6</ID>
+      <DefaultText>[EN] Speak with the Steward.
+[ZH] 与总管交谈。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>7</ID>
+      <DefaultText>[EN] Travel to Defiance Bay.
+[ZH] 前往反抗湾。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>10000</ID>
+      <DefaultText>[EN] In the wake of Maerwald's demise, I have come into ownership of a disrepaired stronghold, Caed Nua. However, if I wish to venture further, repairs must be made.
+[ZH] 就在梅沃德去世之后，留给我一个年久失修的要塞——努亚堡。可是，如果我想继续冒险，就必须先修整它。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>10005</ID>
+      <DefaultText>[EN] Caed Nua is now mine, but the path is blocked by debris. If I am to travel on to Woodend Plains, the crossroads between here and Defiance Bay, I must repair the Eastern Barbican.
+[ZH] 努亚堡现在属于我，但路被碎石土堵住了。如果我想继续前往滞林平原，那是这里与反抗湾的交叉路口，就必须修好东门楼。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>10006</ID>
+      <DefaultText>[EN] The old watcher is dead and now the derelict keep known as Caed Nua is abandoned. Perhaps I should speak with the Steward about how I may find my way to Defiance Bay.
+[ZH] 老灵视者已经离世，而如今荒废的主楼——即努亚堡，也被弃置。或许我应该跟总管谈谈怎样才能找到去反抗湾的路。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>10007</ID>
+      <DefaultText>[EN] I have cleared the road to Defiance Bay. I should make my way to the city as soon as possible.
+[ZH] 已经清理了去反抗湾的路。我应该尽快赶往城里。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>30000</ID>
+      <DefaultText>[EN] I repaired the road leading to out of Caed Nua. It was a long road, but I have arrived in Defiance Bay.
+[ZH] 我已经修好了努亚堡通往外面的路。长路漫漫，不过我还是抵达了反抗湾。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>30001</ID>
+      <DefaultText>[EN] I managed to pull together my resources and repair the road to Defiance Bay.
+[ZH] 我成功地集中财力并修好了通往反抗湾的路。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>30002</ID>
+      <DefaultText>[EN] 
+[ZH] </DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+  </Entries>
+</StringTableFile>

@@ -1,0 +1,336 @@
+<?xml version="1.0" encoding="utf-8"?>
+<StringTableFile xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+	<Name>conversations\px2_05_wildernesses\px2_05_si_infiltration</Name>
+	<NextEntryID>1</NextEntryID>
+	<EntryCount>57</EntryCount>
+	<Entries>
+		<Entry>
+			<ID>1</ID>
+			<DefaultText>​你从下方观察，注意到侧门旁的瞭望塔似乎没有人驻守。围栏上也不见任何敌意的脸孔探出。
+
+塔顶横跨筑垒的墙壁。爬上去或许能找到进入里面的方法。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>2</ID>
+			<DefaultText>​抓钩砸在木梁上，发出一声令人不安的闷响。没有警报声随之而来。
+
+你拉了几下绳索，确定钩爪已牢牢卡住。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>3</ID>
+			<DefaultText>​你隐约听见门后传来几句零散的对话声。在明亮的白天，营地里活动频繁。
+
+一个谨慎的人可以尝试在警报响起前打开大门，但在光天化日之下风险极高。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>4</ID>
+			<DefaultText>​在这个夜晚时分，随着寒意袭来，营地里的大部分声响都集中在营火旁。
+
+一个谨慎的人可以趁机爬过去，在不惊动任何人的情况下打开大门。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>5</ID>
+			<DefaultText>​[派人翻过墙]</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>6</ID>
+			<DefaultText>​[离开]</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>7</ID>
+			<DefaultText>​谁去？</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>8</ID>
+			<DefaultText>​[你自己做]</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>9</ID>
+			<DefaultText>​你得以窥见热闹的营地——以及不远处的守卫。
+
+当你落在地上，你的动作引起了他的注意，他转身看你。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>10</ID>
+			<DefaultText>​你得以窥见夜色掩映下的营地轮廓——以及不远处的守卫。
+
+片刻的观察显示，那个人正在打鼾，睡得很熟。你悄悄上前去打开大门。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>11</ID>
+			<DefaultText>​[扔抓钩上屋顶]</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>12</ID>
+			<DefaultText>​你得以窥见夜色掩映下的营地轮廓——以及不远处的守卫。
+
+片刻的观察显示，那个人正在打鼾，睡得很熟。你悄悄上前去打开大门。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>13</ID>
+			<DefaultText>​你退回瞭望塔的阴影中，一动不动。守卫对大门草草一瞥，然后转过头去。
+
+你悄悄上前去打开大门。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>15</ID>
+			<DefaultText>​你握住绳索开始攀登，成功爬进瞭望塔之中。
+
+接着再沿着内墙而下，落地于筑垒之内。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>16</ID>
+			<DefaultText>​[派遣[Slot 0]]</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>17</ID>
+			<DefaultText>​[派遣[Slot 1]]</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>18</ID>
+			<DefaultText>​[派遣[Slot 2]]</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>19</ID>
+			<DefaultText>​[派遣[Slot 3]]</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>20</ID>
+			<DefaultText>​[派遣[Slot 4]]</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>21</ID>
+			<DefaultText>​[派遣[Slot 5]]</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>22</ID>
+			<DefaultText>​[Specified 0]握住绳索开始攀登，成功爬进瞭望塔之中。
+
+很快，[Specified 0]降落到墙的另一边，进入了筑垒。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>23</ID>
+			<DefaultText>​在那[Specified 0]得以窥见热闹的营地——以及不远处的守卫。
+
+当[Specified 0]落下蹲着，动作引起守卫的注意，他转身朝向[Specified 0]。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		
+		<Entry>
+			<ID>25</ID>
+			<DefaultText>​在那[Specified 0]得以窥见夜色掩映下的营地轮廓——以及不远处的守卫。
+
+那个人正在打鼾，睡得很熟。[Specified 0]悄悄上前去打开大门。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>26</ID>
+			<DefaultText>​在那[Specified 0]得以窥见夜色掩映下的营地轮廓——以及不远处的守卫。
+
+那个人正在打鼾，睡得很熟。[Specified 0]悄悄上前去打开大门。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>27</ID>
+			<DefaultText>​[挤过缺口]</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>28</ID>
+			<DefaultText>​你退回瞭望塔的阴影中，但是守卫立刻发现了你。
+
+守卫在你后面大声调用增援，你快速冲出去打开门。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>31</ID>
+			<DefaultText>​[检查门]</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>32</ID>
+			<DefaultText>​纵观外墙，你发现两个木桩已经有点松动了，形成了一道缺口。
+
+虽然这个缺口对大家伙来说太小了，你觉得你也许能挤过去。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>33</ID>
+			<DefaultText>​大门看来加固得相当严密。透过外墙几道窄缝，可以看到内侧设有支撑结构。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>34</ID>
+			<DefaultText>​你爬向木桩上的缺口。
+
+经过许多的蠕动之后，你成功通过了躯干，接着是身体的剩余部分。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>35</ID>
+			<DefaultText>​但是你的脚步声在安静的夜晚格外响亮，几秒钟之后，你听到守卫猛然醒来。
+
+你快速冲出去打开门，守卫在你后面大声调用增援。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>36</ID>
+			<DefaultText>​[Specified 0]退回瞭望塔的阴影中，一动不动。守卫对大门草草一瞥，然后转过头去。
+
+[Specified 0]悄悄上前去打开大门。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>37</ID>
+			<DefaultText>​[Specified 0]退回瞭望塔的阴影中，但是太迟了。
+
+守卫调用增援，[Specified 0]快速冲出去打开大门。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>38</ID>
+			<DefaultText>​但是[Specified 0]脚步声在安静的夜晚格外响亮，几秒钟之后，守卫突然醒来。
+
+守卫调用增援，[Specified 0]快速冲出去打开大门。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>39</ID>
+			<DefaultText>​纵观外墙，你在两个木桩底下发现了缺口。虽然对人来说太小了，但小动物也许能穿过去。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>40</ID>
+			<DefaultText>​[对某人施放无助野兽形态法术]</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>41</ID>
+			<DefaultText>​将谁变形？</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>42</ID>
+			<DefaultText>​谁来施法。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>43</ID>
+			<DefaultText>​[Slot 0]。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>44</ID>
+			<DefaultText>​[Slot 1]。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>45</ID>
+			<DefaultText>​[Slot 2]。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>46</ID>
+			<DefaultText>​[Slot 3]。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>47</ID>
+			<DefaultText>​[Slot 4]。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>48</ID>
+			<DefaultText>​[Slot 5]。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>49</ID>
+			<DefaultText>​[试试其它办法]</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>50</ID>
+			<DefaultText>​[你自己做]</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>51</ID>
+			<DefaultText>​[你自己做]</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>52</ID>
+			<DefaultText>​[派遣[Slot 0]]</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>53</ID>
+			<DefaultText>​[派遣[Slot 1]]</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>54</ID>
+			<DefaultText>​[派遣[Slot 2]]</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>55</ID>
+			<DefaultText>​[派遣[Slot 3]]</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>56</ID>
+			<DefaultText>​[派遣[Slot 4]]</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>57</ID>
+			<DefaultText>​[派遣[Slot 5]]</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>58</ID>
+			<DefaultText>​片刻之后，你发现你的视角在急剧转变。大门耸立在你面前，与你相比显得异常巨大。
+
+下面的缺口也同样很大，你的小蹄子轻易地就能带你过去了。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>59</ID>
+			<DefaultText>​伴随着一阵光和一缕烟，[Specified 0]消失了——取而代之的是一只小猪。这只猪嗅了嗅空气，然后径直走向木桩下的缺口，扭动着过去了。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>60</ID>
+			<DefaultText>​变形没有持续太久，你变回了自己的样子，在雪里不太体面地躺着。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>61</ID>
+			<DefaultText>​似乎没有人注意到门口的猪。但是没多久，法术消褪了，使得[Specified 0]狼狈地躺在雪里。</DefaultText>
+			<FemaleText/>
+		</Entry>
+	</Entries>
+</StringTableFile>

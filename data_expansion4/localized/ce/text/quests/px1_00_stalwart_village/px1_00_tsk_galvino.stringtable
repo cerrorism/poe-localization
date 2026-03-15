@@ -1,0 +1,109 @@
+<?xml version="1.0" encoding="utf-8"?>
+<StringTableFile xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <Name>quests\px1_00_stalwart_village\px1_00_tsk_galvino</Name>
+  <EntryCount>14</EntryCount>
+  <Entries>
+    <Entry>
+      <ID>0</ID>
+      <DefaultText>[EN] The Fisherman's Penance
+[ZH] 渔夫的忏悔</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>1</ID>
+      <DefaultText>[EN] Search the fishery at night.
+[ZH] 在夜间搜查渔场。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>2</ID>
+      <DefaultText>[EN] Return to Galvino.
+[ZH] 回去见加尔维诺。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>10000</ID>
+      <DefaultText>[EN] Galvino holds a grudge against Grynde, Stalwart's head fisherman. He wants me to expose Grynde's ripple sponge addiction to the rest of the town.
+[ZH] 加尔维诺非常怨恨盖恩德，坚忍村的渔夫领头。他希望我向整个村庄的人曝光，盖恩德对涟绵粉成瘾。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>10001</ID>
+      <DefaultText>[EN] Galvino believes that Grynde keeps a stash of ripple sponge somewhere in the fishery.
+
+He warned me to search the building at night when all the fishermen have gone home.
+[ZH] 加尔维诺认为盖恩德把涟绵粉藏在渔场的某个地方。
+
+他提醒我要在所有渔民都回家之后的夜间搜查这座建筑。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>10002</ID>
+      <DefaultText>[EN] I've dealt with Grynde. Galvino will want to know how things turned out.
+[ZH] 我已解决盖恩德。加尔维诺需要得知事情结果如何。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>30000</ID>
+      <DefaultText>[EN] Someone critically important to this quest has died.
+[ZH] 此任务中的某个重要人物已死亡。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>30001</ID>
+      <DefaultText>[EN] I killed Grynde before I discovered anything incriminating. Galvino was disappointed.
+[ZH] 在发现任何有牵连的东西之前，我就把盖恩德杀了。加尔维诺很失望。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>30002</ID>
+      <DefaultText>[EN] Grynde ambushed me, and I killed him. Galvino was satisfied, though he would have preferred to see Grynde thoroughly disgraced.
+[ZH] 盖恩德伏击我，于是我杀了他。加尔维诺很满意，不过他更乐意看到盖恩德颜面尽失的场面。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>30003</ID>
+      <DefaultText>[EN] Galvino was pleased to hear that Grynde was leaving town in disgrace. He rewarded me accordingly.
+[ZH] 听到盖恩德灰溜溜地离开小镇的消息，加尔维诺感到很开心。他给我了相应的奖励。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>30004</ID>
+      <DefaultText>[EN] Grynde convinced me not to turn him in. Galvino may be disappointed, but I think I made the right choice.
+[ZH] 盖恩德说服我不要告发他。加尔维诺或许会不高兴，但我觉得这是正确的选择。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>30005</ID>
+      <DefaultText>[EN] Grynde thanked me for informing him about Galvino's plot. 
+[ZH] 盖恩德非常感谢我把加尔维诺的阴谋告知他。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>30006</ID>
+      <DefaultText>[EN] Grynde paid me for my silence. Galvino will be disappointed.
+[ZH] 盖恩德付钱让我保守秘密。加尔维诺将会失望了。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>40001</ID>
+      <DefaultText>[EN] I met Grynde, the head fisherman of Stalwart. He's a gruff fellow, but he seems to take a lot of pride in his role.
+[ZH] 我见到了盖恩德，坚忍村的渔夫领头。他是个很粗暴的人，但看上去对自己的角色感到相当自豪。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+  </Entries>
+</StringTableFile>

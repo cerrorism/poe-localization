@@ -1,0 +1,484 @@
+<?xml version="1.0" encoding="utf-8"?>
+<StringTableFile xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <Name>conversations\px2_00_stalwart_village\px2_00_cv_asca</Name>
+  <EntryCount>67</EntryCount>
+  <Entries>
+    <Entry>
+      <ID>1</ID>
+      <DefaultText>[EN] A well-built dwarven woman stands before you, one hand on her head and the other holding a few sheets of paper.
+[ZH] ​一个体型匀称的矮人族女人站在你的面前，一只手扶额，另一只手握着几张纸。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>2</ID>
+      <DefaultText>[EN] "Things may have quieted down some with the ogres lately, but there's been no shortage of new trouble. Or work, for those interested. Just saying."
+[ZH] ​“巨魔最近可能是消停了点，但是从来不缺新的麻烦。或者说工作，对于有兴趣的人而言。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>3</ID>
+      <DefaultText>[EN] "Looking for work? I know we've got plenty to do around here."
+[ZH] ​“在找工作吗？我知道我们这附近有很多活儿可做。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>4</ID>
+      <DefaultText>[EN] "Blazes. What am I to do with all of these?"
+[ZH] ​“炽火哦。我对所有这些事情该怎么办啊？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>5</ID>
+      <DefaultText>[EN] "Fresh out of targets. You did a fine job cleaning up around here."
+[ZH] ​“目标都被清理了。你在这儿的清扫工作做得不错。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>6</ID>
+      <DefaultText>[EN] "You mentioned blights?"
+[ZH] ​“你提到了魂怪？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>7</ID>
+      <DefaultText>[EN] "Who are 'Magran's Faithful'?"
+[ZH] ​“谁是‘玛珈岚之忠信徒’？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>8</ID>
+      <DefaultText>[EN] "I'll take on the lagufaeth."
+[ZH] ​“我会对付鱼人的。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>9</ID>
+      <DefaultText>[EN] "Tell me more about this pirate, Brynlod."
+[ZH] ​“再跟我说说这个海盗，拜罗德。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>10</ID>
+      <DefaultText>[EN] [Leave.]
+[ZH] ​[离开]</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>11</ID>
+      <DefaultText>[EN] "'The Terror of Whitestone Hollow.' It's a grand blight that turned up after the avalanche. Real disaster, that - a great big heap of snow, right on top of one of our main trade routes."
+[ZH] ​“‘白石湖的恐怖’。它是在雪崩之后出现的高等魂怪。那是真正的灾难——一大堆的雪，刚好在我们的主要贸易线之上。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>12</ID>
+      <DefaultText>[EN] "Bandits and horse-thieves, far as I can tell. Led by a woman named Roedwith. Problem is their little group keeps growing, and they've started tearing through some of the smaller villages."
+[ZH] ​“强盗与马贼，据我所知。由一个名叫罗德维茨的女人带领着。问题是他们的小队伍在不断壮大，于是他们开始侵袭一些小村庄。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>13</ID>
+      <DefaultText>[EN] "Earned a little nickname for themselves. 'Redwater Lagufaeth'. On account these little charmers drag their prey under the water."
+[ZH] ​“为他们自己赢得了一个小绰号：‘红水鱼人’。这些小家伙在水下拖着他们的猎物。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>14</ID>
+      <DefaultText>[EN] "A cipher from the Deadfire Archipelago. The kind that swings onto a ship and 'convinces' the entire crew to drown themselves."
+[ZH] ​“一个来自亡焰列岛的译灵使。那种人会跳到船舱甲板上然后‘说服’所有船员把他们自己溺死。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>15</ID>
+      <DefaultText>[EN] "Had some new reports come in. Thought you might be interested. Hoped, anyway."
+[ZH] ​“有新的情报来了。我想你可能会感兴趣。总之，希望你感兴趣。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>16</ID>
+      <DefaultText>[EN] "The Terror of Whitestone Hollow has been dealt with."
+[ZH] ​“白石湖的恐怖被解决了。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>17</ID>
+      <DefaultText>[EN] "I'm here to collect on Roedwith's bounty."
+[ZH] ​“我是来领取罗德维茨的悬赏的。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>18</ID>
+      <DefaultText>[EN] "The Redwater Lagufaeth won't trouble anyone anymore."
+[ZH] ​“红水鱼人再也不会打扰任何人了。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>19</ID>
+      <DefaultText>[EN] "Brynlod has been taken care of."
+[ZH] ​“拜罗德已被搞定了。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>20</ID>
+      <DefaultText>[EN] "Good to know this one's taken care of. A shame we lost all those people, but at least we'll finally be able to get some workers out there to clear up that avalanche."
+[ZH] ​“很高兴知道这家伙已被搞定了。我们损失了这么多人，真是遗憾，但至少我们终于能够找工人来清理雪崩了。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>21</ID>
+      <DefaultText>[EN] "That's a relief. Even if they weren't headed for Stalwart, I didn't want to take the chance."
+[ZH] ​“那真是让人松了口气。哪怕他们并没有向坚忍村进发，我也不想冒这个险。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>22</ID>
+      <DefaultText>[EN] "I'll tell our farmers they can sleep soundly."
+[ZH] ​“我会告诉我们的农民们，他们可以睡个安稳觉了。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>23</ID>
+      <DefaultText>[EN] "I'll be damned. I didn't think you had it in you. I'll let the Fangs know."
+[ZH] ​“我的天。我没想到你身上带着它。我会让尖牙知道的。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>24</ID>
+      <DefaultText>[EN] "You know, I'm glad to see you're bright-eyed and eager to help us out. I appreciate that. But I'm not sure you're ready to tangle with this bunch just yet."
+[ZH] ​“你知道的，我很高兴看到你目光明亮并急于帮助我们。我很感激。但是我不确定你目前准备好了对付这一伙人。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>25</ID>
+      <DefaultText>[EN] "You know, I'm glad to see you're bright-eyed and eager to help us out. I appreciate that. But I'm not sure you're ready to tangle with this bunch just yet."
+[ZH] ​“你知道的，我很高兴看到你目光明亮并急于帮助我们。我很感激。但是我不确定你目前准备好了对付这一伙人。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>26</ID>
+      <DefaultText>[EN] "I'll be the judge of that. Give me the bounty."
+[ZH] ​“这点我自己来判断。给我悬赏。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>27</ID>
+      <DefaultText>[EN] "Perhaps you're right."
+[ZH] ​“或许你是对的。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>28</ID>
+      <DefaultText>[EN] "I'll be the judge of that. Give me the bounty."
+[ZH] ​“这点我自己来判断。给我悬赏。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>29</ID>
+      <DefaultText>[EN] "Perhaps you're right."
+[ZH] ​“或许你是对的。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>30</ID>
+      <DefaultText>[EN] "You know, Tarfos has been having some trouble with this little orlan lady if you're still looking to help."
+[ZH] ​“那啥，塔佛斯跟着这个小个子绒精女士有些过节，若果你仍然想要帮忙的话。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>31</ID>
+      <DefaultText>[EN] "Don't want to add you to the list of victims, is all."
+[ZH] ​“没啥，只是不想把你加进受害者名单而已。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>32</ID>
+      <DefaultText>[EN] "I heard you scolded Royse's girl."
+[ZH] ​“我听说你训斥过罗伊瑟的丫头。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>33</ID>
+      <DefaultText>[EN] Asca cocks her head, thinking for a moment. Then she begins laughing.
+[ZH] ​阿丝卡翘起她的脑袋，想了一会儿。然后她开始哈哈大笑起来。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>34</ID>
+      <DefaultText>[EN] "You know what that girl did? Snatched a whole chicken from the Gréf's Rest. Raw."
+[ZH] ​“你知道那女孩干了什么吗？从总督居那偷来了整只鸡。生的。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>35</ID>
+      <DefaultText>[EN] "Told her I'd better not catch her thieving again, but I was trying my damnedest not to laugh. Funny kid." She wipes a tear from the corner of her eye.
+[ZH] ​“我告诉她，最好不要再让我抓住她偷窃，但我其实是在努力忍着不笑出声。有趣的孩子。”她从眼角擦掉了一滴眼泪。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>36</ID>
+      <DefaultText>[EN] "But it's gotta be rough on her, you know? Her old man's working at the Battery, and he's one absence away from getting fired - again."
+[ZH] ​“但是她肯定也很不容易，你知道吗？她那老头子在要塞工作，而他再缺勤一次就要被——再次被炒掉了。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>39</ID>
+      <DefaultText>[EN] "Blazes, only reason Lödgar still has a job is 'cause Wengra's a softy beneath all that soot. But Mylla, she showed up at the Battery the other day and nearly got him sacked."
+[ZH] ​“炽火哦，洛加尔还能有一份工作的原因是翁格拉在那层煤灰表面下的仁慈之心。但是迈拉，有一天在要塞出现，并差点害他被开除。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>40</ID>
+      <DefaultText>[EN] "Since then, I've seen her keeping to herself. Spends a lot of time at the temple, come to think of it."
+[ZH] ​“从那以后，我就见她独来独往了。这么说起来，她花了大量的时间在神殿。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>41</ID>
+      <DefaultText>[EN] [Show her the drawing.] "Do you recognize this place?"
+[ZH] ​[把画给她看]“你认得出这个地方吗？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>42</ID>
+      <DefaultText>[EN] She squints at it. "Mountains and a cave? Lot of those in these parts." She squints. "Those lines there could be standing stones, like the ones at Whitestone Hollow."
+[ZH] ​她斜眼看着它。“群山和一个山洞？在这块儿那样的地方可不少。”她斜眼看了看。“那边的那些线条可能是立石柱，就像白石湖的那些一样。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>44</ID>
+      <DefaultText>[EN] "No offense, but you got some work to do on perspective."
+[ZH] ​“无意冒犯，但你在透视上得再花点功夫啊。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>45</ID>
+      <DefaultText>[EN] "Here's the reward, as promised."
+[ZH] ​“这是说好的奖赏。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>46</ID>
+      <DefaultText>[EN] "Here's the reward, as promised."
+[ZH] ​“这是说好的奖赏。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>47</ID>
+      <DefaultText>[EN] "Here's the reward, as promised."
+[ZH] ​“这是说好的奖赏。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>48</ID>
+      <DefaultText>[EN] "Here's the reward, as promised."
+[ZH] ​“这是说好的奖赏。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>49</ID>
+      <DefaultText>[EN] "Alright, but you can't say I didn't warn you."
+[ZH] ​“好吧，但是你别说我没提醒你。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>50</ID>
+      <DefaultText>[EN] "We can't start fixing the roads until we get the blights out of there. Can't exactly ask you to bring back this thing's head, but word is the Terror's last victim was a caravan master."
+[ZH] ​“不把那些魂怪弄出来，我们就没法开始维修道路。倒不是说要你把拿东西的脑袋拿回来，但是据说那恐怖最后杀死的是个车队长。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>51</ID>
+      <DefaultText>[EN] "Apparently Brynlod heard some stories about the kind of treasures that turn up in Engwithan ruins. He's come inland."
+[ZH] ​“很显然拜罗德听说了在英格维仙的遗迹中的宝藏的故事。他来到内陆了。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>52</ID>
+      <DefaultText>[EN] "The Fangs sent their best warriors after Brynlod after he poached a few temples, but they didn't put a scratch on him. Word is Brynlod was last spotted around Dyrford Crossing."
+[ZH] ​“尖牙在拜罗德侵袭几座神殿后派出了他最好的勇士去追捕他，但他们连他根毛都没伤到。传闻说拜罗德最后一次被看到，是在鹿滩岔口附近。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>53</ID>
+      <DefaultText>[EN] "There's a group of lagufaeth causing trouble in Whitestone Hollow - Like the avalanche wasn't bad enough, right? Then there's a pirate, Brynlod, that the Fangs want dead."
+[ZH] ​“有一群鱼人在白石湖那边惹麻烦——就好像雪崩还不够糟糕一样。还有个海盗，拜罗德，尖牙想要他死。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>54</ID>
+      <DefaultText>[EN] "They were last spotted by Searing Falls, and rumor is they're headed in our direction. Stalwart's just getting its bearings. We can't afford this kind of trouble."
+[ZH] ​“他们最后被看到出现在陨星泉附近，有传言说他们在往我们这个方向来。坚忍村真是有的受了。我们可受不了这样的麻烦。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>56</ID>
+      <DefaultText>[EN] "Three complaints of blights in Whitestone Hollow. And who're these people? 'Magran's Faithful?' Great. Another pack of religious zealots."
+[ZH] ​“三起关于白石湖魂怪的投诉。还有，这些人是谁？‘玛珈岚之忠信徒’？好极了。又一群宗教狂热者。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>57</ID>
+      <DefaultText>[EN] "Alright, but you can't say I didn't warn you."
+[ZH] ​“好吧，但是你别说我没提醒你。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>58</ID>
+      <DefaultText>[EN] "Bring me Roedwith's head, and I'll see you a little richer for it."
+[ZH] ​“把罗德维茨的头提来见我，我会让你变得更有钱。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>59</ID>
+      <DefaultText>[EN] "Bring me Roedwith's head, and I'll see you a little richer for it."
+[ZH] ​“把罗德维茨的头提来见我，我会让你变得更有钱。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>60</ID>
+      <DefaultText>[EN] "Bring me Brynlod's head, and you can collect on the payment the Fangs are offering."
+[ZH] ​“把拜罗德的头提来见我，你能拿到尖牙提供的悬赏。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>61</ID>
+      <DefaultText>[EN] "Last up is Lafda, a thief who fled Stalwart and has recently been spotted in the port district of Defiance Bay."
+[ZH] ​“最新一个是拉芙达，逃离坚忍村的盗贼，最近被看到出现在反抗湾的港口城区。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>62</ID>
+      <DefaultText>[EN] "What do you know about Lafda?"
+[ZH] ​“你对拉芙达知道什么吗？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>63</ID>
+      <DefaultText>[EN] "I've taken care of Lafda and her thieves."
+[ZH] ​“我搞定拉芙达和她的盗贼们了。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>64</ID>
+      <DefaultText>[EN] "Hard to miss. Pale elf. She came to Stalwart and set up a little temple, pretending to serve Ondra."
+[ZH] ​“很难错过的。苍精灵。她来到坚忍村并建起一座小神殿，假装侍奉昂德拉。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>65</ID>
+      <DefaultText>[EN] "Lafda's had some training as a priestess, for sure, but she's no holy woman. Turns out she and her friends were just helping themselves to the temple offerings."
+[ZH] ​“可以肯定的是拉芙达接受了一些女牧师的训练，但她可不是什么圣洁的女人。结果是她和她的朋友们只是自己享受了那些神殿的供品。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>66</ID>
+      <DefaultText>[EN] "Anyway, Lafda and her buddies fled once the truth came out. Looks like they're headed for Defiance Bay. I think they're planning on catching a boat out from the harbor."
+[ZH] ​“总而言之，拉芙达和她的同伙们在真相败露后就逃走了。看起来他们是往反抗港去了。我想他们是计划在港口搭一条船逃走。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>67</ID>
+      <DefaultText>[EN] "Folks around here will be happy to hear it. Might put you in Ondra's good graces, too, right?"
+
+She chuckles.
+[ZH] ​“这边的民众会很高兴听到这消息的。或许还会让你受到昂德拉的青睐，对吧？”
+
+她咯咯地笑。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>68</ID>
+      <DefaultText>[EN] "Here's your reward, as promised."
+[ZH] ​“正如说好的那样，这是给你的奖赏。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>69</ID>
+      <DefaultText>[EN] "It's like they're popping up out of the snow, these days."
+
+She glances up at you. "Oh. Sorry, [Player Name]. Just a little preoccupied."
+[ZH] ​“就好像他们这些天从雪地里突然冒出来一样。”
+
+她打量了你一眼。“哦。对不起，[Player Name]。只是有点全神贯注了。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>70</ID>
+      <DefaultText>[EN] "They turned up in Whitestone Hollow recently and have been menacing the locals. Plenty of coin in it for the one who takes them out."
+[ZH] ​“他们最近出现在白石湖附近，而且已经在威胁当地人。这份活儿有大把的钱币给能干掉他们的人。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>71</ID>
+      <DefaultText>[EN] "Turns out the fellow always wore a certain brooch. Figure it's somewhere in that monstrosity's belly. Bring me the brooch, and I'll take it as proof you handled the blight. Sound fair?"
+[ZH] ​“结果发现这人总是戴着一个特定的胸针。它应该在那个怪物肚子里的某处吧。把胸针拿过来，我会把它最为你搞定魂怪的证据。听起来怎么样？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+  </Entries>
+</StringTableFile>

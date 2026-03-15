@@ -1,0 +1,151 @@
+<?xml version="1.0" encoding="utf-8"?>
+<StringTableFile xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <Name>quests\03_defiance_bay_ondras_gift\03_qst_at_all_costs</Name>
+  <EntryCount>20</EntryCount>
+  <Entries>
+    <Entry>
+      <ID>0</ID>
+      <DefaultText>[EN] At All Costs
+[ZH] 不惜代价</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>1</ID>
+      <DefaultText>[EN] Deliver the package to Gareth in Copperlane.
+[ZH] 把包裹送给铜板巷的盖瑞斯。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>2</ID>
+      <DefaultText>[EN] Return to Verzano in Ondra's Gift.
+[ZH] 返回昂德拉福地，去见弗扎诺。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>12</ID>
+      <DefaultText>[EN] Get bitter squash seeds from Verzano at the warehouse in Ondra's Gift.
+[ZH] 在昂德拉福地仓库中的弗扎诺那里得到苦瓜籽。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>13</ID>
+      <DefaultText>[EN] Defeat Danna Doemenel.
+[ZH] 击败丹娜·多伊门内。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>14</ID>
+      <DefaultText>[EN] Kill Verzano.
+[ZH] 杀死弗扎诺。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>10000</ID>
+      <DefaultText>[EN] Mestre Verzano, the head of the Vailian Trading Company in Defiance Bay, wants me to deliver a package.
+[ZH] 弗扎诺先生是反抗湾瓦利亚商行的老大，他想让我来递送一个包裹。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>10001</ID>
+      <DefaultText>[EN] Mestre Verzano has given me a package to deliver to Gareth at the Goose and Fox in Copperlane.
+[ZH] 弗扎诺先生给了我一个包裹，让我带给在铜板巷的鹅与狐旅店的盖瑞斯。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>10002</ID>
+      <DefaultText>[EN] Verzano's gotten himself in trouble with the local crime cartel. Unfortunately, he's dragged me with him. 
+
+He's waiting for me at the Vailian Trading Company in Ondra's Gift. When I confront him, I'll have to decide how I want to handle his treachery.
+[ZH] 弗扎诺与当地的犯罪联合体纠缠不清。不幸的是，他已经把我拉上了贼船。
+
+他在昂德拉福地的瓦利亚商行等着我。当我对质他时，我得决定怎么处理他的背叛。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>10012</ID>
+      <DefaultText>[EN] I told Verzano that I wasn't interested in his delivery job. He told me to return to him if I change my mind.
+[ZH] 我告诉弗扎诺我对他的递送工作不感兴趣。他告诉我，如果我回心转意了可以再来找他。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>10013</ID>
+      <DefaultText>[EN] I've decided to protect Verzano from Danna Doemenel. Now, she and her thugs have it in for me, too.
+[ZH] 我决定从丹娜·多伊门内手上保护弗扎诺。现在，她和她的手下也跟我杠上了。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>10014</ID>
+      <DefaultText>[EN] I've decided to kill Verzano. This shouldn't be much of a challenge.
+[ZH] 我决定要杀了弗扎诺。这算不上很有挑战性。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>20000</ID>
+      <DefaultText>[EN] I defeated Danna and her thugs at the Goose and Fox, so Verzano has one less thing to worry about.
+[ZH] 我在鹅与狐旅店打败了丹娜和她的手下，这样一来弗扎诺又少了一件操心事。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>30000</ID>
+      <DefaultText>[EN] I protected Verzano from the vengeful Danna Doemenel. I'll have to watch my step around the rest of House Doemenel.
+[ZH] 我决定从丹娜·多伊门内手上保护弗扎诺。我得在多伊门内家族剩下的地方中小心行事了。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>30001</ID>
+      <DefaultText>[EN] I washed my hands of the dispute between Mestre Verzano and House Doemenel. Danna Doemenel made short work of the merchant.
+[ZH] 我决定不再插手弗扎诺先生和多伊门内家族之间的争端。丹娜·多伊门内干掉了商人。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>30002</ID>
+      <DefaultText>[EN] I killed Mestre Verzano. With as many enemies as he'd made, it was only a matter of time before someone did it.
+[ZH] 我杀了弗扎诺先生。反正他也树了这么多敌人了，早死晚死都一样。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>30003</ID>
+      <DefaultText>[EN] I attempted to protect Verzano from the vengeful Danna Doemenel, but he died during the fight. I'll have to watch my step around the rest of House Doemenel.
+[ZH] 我决定从丹娜·多伊门内手上保护弗扎诺，但他在战斗中死了。在多伊门内家族其他人的附近我得小心行事了。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>30004</ID>
+      <DefaultText>[EN] I killed Mestre Verzano, but Danna Doemenel was also killed in the fight. Hopefully, the rest of House Doemenel won't hold me responsible for her death.
+[ZH] 我杀了弗扎诺先生，但丹娜·多伊门内也在战斗中丧生。但愿多伊门内家族的其他人不会让我对她的死负责。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>30005</ID>
+      <DefaultText>[EN] I killed Verzano before completing the job.
+[ZH] 在完成这项工作之前，我杀了弗扎诺。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>30006</ID>
+      <DefaultText>[EN] I killed Gareth before delivering the package from Verzano.
+[ZH] 我在送出弗扎诺的包裹之前杀了盖瑞斯。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+  </Entries>
+</StringTableFile>

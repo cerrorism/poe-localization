@@ -1,0 +1,119 @@
+<?xml version="1.0" encoding="utf-8"?>
+<StringTableFile xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <Name>quests\critical_path\act_4\cp_qst_hunt_down_lka</Name>
+  <EntryCount>16</EntryCount>
+  <Entries>
+    <Entry>
+      <ID>0</ID>
+      <DefaultText>[EN] The Assassin at Large
+[ZH] 逍遥法外的刺客</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>1</ID>
+      <DefaultText>[EN] Travel to Twin Elms.
+[ZH] 去双榆城。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>2</ID>
+      <DefaultText>[EN] Seek audience with the anamenfath in the Passage of the Six.
+[ZH] 寻求拜见六部长廊里的安纳法沙。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>3</ID>
+      <DefaultText>[EN] Search Twin Elms for signs of Thaos.
+[ZH] 找到双榆城询问撒奥斯的线索</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>4</ID>
+      <DefaultText>[EN] Speak with the delemgan at Teir Evron in Elms' Reach.
+[ZH] 到榆林地的泰尔埃弗隆与树妖交谈。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>10000</ID>
+      <DefaultText>[EN] Thaos has killed the duc and Lady Webb, and sent Defiance Bay into chaos. But Lady Webb saw where he intended to go next - to the city of Twin Elms. It is there I must go if there is any chance of catching up to him.
+[ZH] 撒奥斯杀了公爵和韦伯夫人，并让反抗湾陷入了混乱。但是韦伯夫人知道他接下来要去哪——双榆城。如果在那里我有机会追上他，我就必须要去。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>10001</ID>
+      <DefaultText>[EN] I saw Lady Webb's last moments. Thaos killed her in her bed, but not before she got him to admit he was headed to Twin Elms. I wonder if she did that knowing that I'd see it.
+[ZH] 我看到了韦伯夫人生命的最后时刻。撒奥斯把她杀死在了床上，不过在此之前，她让他承认了他要去双榆城。我在想，她是不是知道我会看到，所以才这么做的。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>10002</ID>
+      <DefaultText>[EN] I was told that foreigners are not allowed beyond Hearthsong. I will have to speak to the presiding anamenfath in the Passage of the Six to get permission.
+[ZH] 有人告诉我外人不允许越过炉歌区。我要和六部长廊里的当值的安纳法沙谈谈，以获取许可。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>10003</ID>
+      <DefaultText>[EN] I have reached Twin Elms. The city has a front gate. With any luck, someone saw him when he passed through. I'll have to ask around.
+[ZH] 我到达了双榆城。有个城门。如果幸运的话，有人会看到他从这里经过。我得去问问。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>10004</ID>
+      <DefaultText>[EN] Anamenfath Bethwl has granted me access to the Oldsong and Elms' Reach districts. She suggested that I speak with the delemgan sisters in Elms' Reach, near a place called Teir Evron.
+[ZH] 安纳法沙贝瑟尔允许我进入遗颂区和榆林地。她建议我到榆林地与树妖姐妹谈话，她们在一个叫泰尔埃弗隆的地方的旁边。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>20000</ID>
+      <DefaultText>[EN] Foreigners are forbidden from going deeper into the city. They said that Anamenfath Bethwl, currently presiding in the Passage of the Six in the middle of Hearthsong, could grant me entry to the other districts.
+[ZH] 外人不允许深入城市。他们说安纳法沙贝瑟尔，目前正在炉歌区中部的六部长廊里当值，可以授权我进入其它地区。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>20001</ID>
+      <DefaultText>[EN] Glanfathans of Twin Elms have heard of a mysterious man, a foreigner, that recently broke into one of their forbidden districts, Elms' Reach.
+[ZH] 双榆城的格兰芬瑟人听说有一个神秘的外族人，最近闯进了他们的禁区，榆林地。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>20002</ID>
+      <DefaultText>[EN] Glanfathans have told me that I can find the delemgan sisters under the giant trees of Elms' Reach.
+[ZH] 格兰芬瑟人告诉我我可以在榆林地的巨树下找到树妖姐妹。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>20003</ID>
+      <DefaultText>[EN] Anamenfath Bethwl is dead. Since I can't rely on her for information about Thaos or permission to move around Twin Elms, I'll have to find answers on my own.
+[ZH] 安纳法沙贝瑟尔死了。既然我无法依靠她获取撒奥斯的消息，也得不到在双榆城行动的许可，我得自己寻找答案。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>20004</ID>
+      <DefaultText>[EN] Anamenfath Bethwl is dead. Since I can't rely on her for information about Thaos or permission to move around Twin Elms, I'll have to find answers on my own.
+[ZH] 安纳法沙贝瑟尔死了。既然我无法依靠她获取撒奥斯的消息，也得不到在双榆城行动的许可，我得自己寻找答案。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>30000</ID>
+      <DefaultText>[EN] The delemgan sisters directed me to Teir Evron to petition the favor of the gods.
+[ZH] 树妖姐妹指引我去泰尔埃弗隆，寻求诸神的帮助。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+  </Entries>
+</StringTableFile>

@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<StringTableFile xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <Name>conversations\11_hearthsong\11_bs_glanfathan_tribesman_01</Name>
+  <EntryCount>6</EntryCount>
+  <Entries>
+    <Entry>
+      <ID>1</ID>
+      <DefaultText>[EN] "Mind your manners, foreigner, and be welcome."
+[ZH] ​“注意你的举止，外族人，也欢迎你。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>2</ID>
+      <DefaultText>[EN] "May starlight guide you, foreigner."
+[ZH] ​“愿星光指引你，外族人。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>3</ID>
+      <DefaultText>[EN] This Glanfathan stares at you and then slowly blinks away.
+[ZH] ​这名格兰芬瑟人盯着你，然后慢慢眨着眼回避。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>4</ID>
+      <DefaultText>[EN] "For shelter, stay at the inn on the southeast end of Hearthsong."
+[ZH] ​“关于住处，去炉歌区东南端的旅店。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>5</ID>
+      <DefaultText>[EN] "Provisions and trade happens in the market. Northwest Hearthsong."
+[ZH] ​“供应品和贸易在市场里。炉歌区西北西北炉歌区。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>6</ID>
+      <DefaultText>[EN] "Our anamfatha oversee Twin Elms from the Passage of the Six."
+[ZH] ​“我们的安纳法沙们在六部长廊监察着双榆城。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+  </Entries>
+</StringTableFile>

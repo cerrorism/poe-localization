@@ -1,0 +1,99 @@
+<?xml version="1.0" encoding="utf-8"?>
+<StringTableFile xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <Name>conversations\px1_03_wilderness\px1_03_cv_lagufaeth_nests</Name>
+  <EntryCount>9</EntryCount>
+  <Entries>
+    <Entry>
+      <ID>1</ID>
+      <DefaultText>[EN] You peer into this pool. The water is perfectly clear, but you don't see anything of note.
+[ZH] ​你凝视着水池。池水很干净，但你什么都看不见。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>2</ID>
+      <DefaultText>[EN] You brush the cloak of steam away from this pool. You think you see...
+
+But no. It's just a bubble rolling up from the depths. This pool is empty.
+[ZH] ​你的斗篷撩起一阵水花。你认为你看到了……
+
+但不对，那只是深处的水泡。这个池子是空的。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>3</ID>
+      <DefaultText>[EN] Looking into the third pool, you see something round and iridescent resting on the bottom.
+[ZH] ​转向第三个池子，你看到湖底有个彩色圆形的东西。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>4</ID>
+      <DefaultText>[EN] You feel someone nudge the small of your back.
+
+You turn around. No one's standing there, but you feel it again.
+
+Something is moving in your pack.
+[ZH] ​你感觉有人轻轻推了你的后背。
+
+你转过身去。但身后并没有人，但你又感到有人再推你了。
+
+有什么东西在你的包裹里乱动。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>5</ID>
+      <DefaultText>[EN] You open your pack and hear a soft burbling sound. As you rummage through your belongings, something slick brushes your hand.
+
+It's a baby lagufaeth. It watches you with benign curiosity, eggshell fragments still stuck to its body.
+[ZH] ​你打开你的包裹然后听到了一声嘟囔。当你翻东西的时候，你的手突然碰到了什么光滑的东西。
+
+是一个鱼人小宝宝。它好奇地看着你，身上还有蛋壳的碎片。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>6</ID>
+      <DefaultText>[EN] "You're the first person it saw. It's gonna think you're its papa now. That little four-armed fish baby is your son.
+
+Edér beams. "I couldn't be happier for you."
+[ZH] ​“你是他它出生后看到的第一个人。它现在把你当成爸爸了。这个四只胳膊的鱼宝宝现在是你的儿子了。”
+
+艾德尔笑容满面。“我真为你感到高兴。”</DefaultText>
+      <FemaleText>[EN] "You're the first person it saw. It's gonna think you're its mama now. That little four-armed fish baby is your son."
+
+Edér beams. "I couldn't be happier for you."
+[ZH] “你是她它出生后看到的第一个人。它现在把你当成妈妈了。这个四只胳膊的鱼宝宝现在是你的儿子了。”
+
+艾德尔笑容满面。“我真为你感到高兴。”</FemaleText>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>7</ID>
+      <DefaultText>[EN] [Take it.]
+[ZH] ​[带上它]</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>8</ID>
+      <DefaultText>[EN] [Leave it.]
+[ZH] ​[不管它]</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>10</ID>
+      <DefaultText>[EN] You reach in, your flesh tingling in the warm water, and pull the sphere out. It's heavier than it looked, and its smooth, pearlescent surface shines as you turn it.
+
+You stick it into your pack.
+[ZH] ​你的身体在温暖的水里感到有些刺痛，你潜了下去，然后把那个球状的东西捞了出来。它比看起来的要重，而且表面很光滑。
+
+你把它放进了包里。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+  </Entries>
+</StringTableFile>

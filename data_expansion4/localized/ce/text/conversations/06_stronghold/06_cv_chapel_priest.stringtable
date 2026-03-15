@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="utf-8"?>
+<StringTableFile xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <Name>conversations\06_stronghold\06_cv_chapel_priest</Name>
+  <EntryCount>10</EntryCount>
+  <Entries>
+    <Entry>
+      <ID>1</ID>
+      <DefaultText>[EN] "Greetings, my lord. I thank you for restoring our chapel to its former glory. I am certain the gods look favorably upon you." 
+[ZH] ​“你好，大人。感谢你让我们的教堂恢复往日的辉煌。我相信神会保佑你的。”</DefaultText>
+      <FemaleText>[EN] "Greetings, my lady. I thank you for restoring our chapel to its former glory. I am certain the gods look favorably upon you." 
+[ZH] “你好，女士。感谢你让我们的教堂恢复往日的辉煌。我相信神会保佑你的。”</FemaleText>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>2</ID>
+      <DefaultText>[EN] "Hello again, my lord. I trust you are well?" 
+[ZH] ​“又见面了，大人。一切安好吧？”</DefaultText>
+      <FemaleText>[EN] "Hello again, my lady. I trust you are well?" 
+[ZH] “又见面了，女士。一切安好吧？”</FemaleText>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>3</ID>
+      <DefaultText>[EN] "Let me see what you have." 
+[ZH] ​“我看看你有什么。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>4</ID>
+      <DefaultText>[EN] "Farewell."
+[ZH] ​“再会吧。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>5</ID>
+      <DefaultText>[EN] "I have gathered what scrolls I could find. Perhaps they can be of use to you in your travels."
+[ZH] ​“我已经收集了我所找到的卷轴。或许你能在旅途上派上用场。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>6</ID>
+      <DefaultText>[EN] "May the Twinned God grant you his blessing." 
+[ZH] ​“愿双生之神赐予你祝福。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>7</ID>
+      <DefaultText>[EN] "May the Shining Lord's light fall upon us both, and lift us out of darkness." 
+[ZH] ​“愿闪耀之主的光芒照耀我们两，并引导我们走出黑暗。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>8</ID>
+      <DefaultText>[EN] "May Magran grant you strength in overcoming the trials before you." 
+[ZH] ​“愿玛珈岚赐予你克服试炼的力量。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>9</ID>
+      <DefaultText>[EN] "When your trials weigh upon you, remember - the Effigy waits. Your time will come."
+[ZH] ​“当试炼成为你的负担，记住——化神等待着你。你的时代将到来。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>10</ID>
+      <DefaultText>[EN] "In this time of mysteries, The Obscured walks among us, I am certain." 
+[ZH] ​“在这神秘的时刻，我敢肯定，胧纱者在我们中间行走。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+  </Entries>
+</StringTableFile>

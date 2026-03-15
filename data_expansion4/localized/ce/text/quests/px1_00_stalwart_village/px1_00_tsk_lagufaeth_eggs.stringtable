@@ -1,0 +1,162 @@
+<?xml version="1.0" encoding="utf-8"?>
+<StringTableFile xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <Name>quests\px1_00_stalwart_village\px1_00_tsk_lagufaeth_eggs</Name>
+  <EntryCount>21</EntryCount>
+  <Entries>
+    <Entry>
+      <ID>0</ID>
+      <DefaultText>[EN] The Thermal Pearl
+[ZH] 温热珍珠</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>1</ID>
+      <DefaultText>[EN] Travel to Longwatch Falls.
+[ZH] 去远望瀑布。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>2</ID>
+      <DefaultText>[EN] Find the hot springs near Longwatch Falls.
+[ZH] 寻找远望瀑布附近的温泉。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>3</ID>
+      <DefaultText>[EN] Find a thermal pearl.
+[ZH] 找到一颗温热珍珠。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>4</ID>
+      <DefaultText>[EN] Return to Tealdor outside the Gréf's Rest.
+[ZH] 返回总督居外面，去见提尔铎。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>10000</ID>
+      <DefaultText>[EN] Tealdor wants a thermal pearl from the hot springs near Longwatch Falls.
+[ZH] 提尔铎想要远望瀑布附近的温泉里的一颗温热珍珠。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>10001</ID>
+      <DefaultText>[EN] The hot springs Tealdor told me about are east of town, near Longwatch Falls.
+
+That's where he saw the thermal pearl. And a horde of lagufaeth.
+[ZH] 提尔铎告诉我得温泉在小镇的东部，远望瀑布附近。
+
+他就是在那里看到温热珍珠的。以及一群鱼人部落。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>10002</ID>
+      <DefaultText>[EN] I've reached Longwatch Falls. The hot springs Tealdor mentioned should be nearby.
+[ZH] 我已到达远望瀑布。提尔铎提到的温泉应该就在这附近了。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>10003</ID>
+      <DefaultText>[EN] I found the hot springs northwest of the road. Now I'll have to search them for thermal pearls.
+[ZH] 我发现西北方向的温泉。现在我要做的就是寻找温热珍珠。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>10004</ID>
+      <DefaultText>[EN] The last pool I checked held something that looked like the thermal pearl Tealdor described. 
+
+He's waiting for me in Stalwart.
+[ZH] 我所检查的最后一个池子里好像有提尔铎描述的温热珍珠。
+
+他正在坚忍村等着我。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>20000</ID>
+      <DefaultText>[EN] Thyrsc warned me that lagufaeth are fast and resistant to cold. He also gave me potions that might help with the fight.
+[ZH] 希尔斯警告我，鱼人速度快而且耐寒。他还给了我一些可以帮助战斗的药剂。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>20001</ID>
+      <DefaultText>[EN] I didn't find any thermal pearls in the first spring I searched.
+[ZH] 在第一个温泉当中并没有找到温热珍珠。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>20002</ID>
+      <DefaultText>[EN] Thyrsc told me about the lagufaeth and gave me some potions.
+[ZH] 希尔斯和我说过鱼人，并且给我一些药剂。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>20003</ID>
+      <DefaultText>[EN] The second hot spring didn't have any thermal pearls, either. But there's still another to search.
+[ZH] 第二个温泉里也没有任何温热珍珠。但还有另一个温泉有待检查。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>20005</ID>
+      <DefaultText>[EN] The "thermal pearl" just hatched, and now I have a baby lagufaeth in my pack.
+[ZH] 那颗“温热珍珠”刚刚孵化了，于是我的背包里有一个鱼人宝宝。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>20006</ID>
+      <DefaultText>[EN] Tealdor recommended that I visit Thyrsc, an experienced hunter, before braving Longwatch Falls.
+[ZH] 提尔铎建议我去远望瀑布之前先去拜访希尔斯，他是一名经验丰富的猎人。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>20007</ID>
+      <DefaultText>[EN] I told Tealdor about the egg, but he didn't seem to believe me. If I show him the baby lagufaeth, he'll have to.
+[ZH] 关于那颗大鱼卵，我告诉了提尔铎，但他似乎不相信。如果我把鱼人宝宝给他看，他就会不得不信了。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>30000</ID>
+      <DefaultText>[EN] I sold the lagufaeth to Tealdor.
+[ZH] 我把鱼人卖给了提尔铎。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>30001</ID>
+      <DefaultText>[EN] Tealdor offered to buy the lagufaeth, but I decided to keep it.
+[ZH] 提尔铎提议买下鱼人，但是我决定留下它。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>30002</ID>
+      <DefaultText>[EN] I sold the lagufaeth to a merchant.
+[ZH] 我把鱼人卖给了一个商人。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>30003</ID>
+      <DefaultText>[EN] 
+[ZH] </DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+  </Entries>
+</StringTableFile>

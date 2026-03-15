@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<StringTableFile xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <Name>conversations\02_defiance_bay_first_fires\03_cv_ff_noble_dyrwoodan_male_01</Name>
+  <EntryCount>4</EntryCount>
+  <Entries>
+    <Entry>
+      <ID>1</ID>
+      <DefaultText>[EN] "Animancy isn't the problem. It's the solution to all our ills."
+[ZH] ​“铸魂学不是问题。而是我们的疾病的解决办法。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>2</ID>
+      <DefaultText>[EN] "Defiance Bay will lead the Dyrwood into a new era."
+[ZH] ​“反抗湾会带领鹿林进入新时代。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>3</ID>
+      <DefaultText>[EN] "When will something be done about Heritage Hill, I wonder?"
+[ZH] ​“我想知道什么时候对古迹岭做些事情？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>4</ID>
+      <DefaultText>[EN] "The common folk don't appreciate the sacrifices we've made to try and end this."
+[ZH] ​“老百姓根本不会感激我们为此做出的牺牲。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+  </Entries>
+</StringTableFile>

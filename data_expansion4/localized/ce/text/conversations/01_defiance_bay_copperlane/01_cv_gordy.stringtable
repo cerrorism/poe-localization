@@ -1,0 +1,770 @@
+<?xml version="1.0" encoding="utf-8"?>
+<StringTableFile xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <Name>conversations\01_defiance_bay_copperlane\01_cv_gordy</Name>
+  <EntryCount>99</EntryCount>
+  <Entries>
+    <Entry>
+      <ID>1</ID>
+      <DefaultText>[EN] A young boy watches the passersby and counts a grimy handful of coins. His face and arms are smudged with dirt, but except for the grass stains, his clothes are in good condition.
+
+As you approach, he blinks and makes a quick, furtive effort to pocket his coins.
+[ZH] 一个小男孩盯着路人看，数着手里一把脏兮兮的硬币。他的脸和胳膊都沾着泥巴，但除了草渍，他的衣服还算整洁。
+
+你走近时，他眨了眨眼，迅速把他的硬币装到了口袋里。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>3</ID>
+      <DefaultText>[EN] "Really? What is it?"
+[ZH] “真的吗？这是什么？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>4</ID>
+      <DefaultText>[EN] [Leave] "I don't have time for this."
+[ZH] [离开]“我没这个时间。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>9</ID>
+      <DefaultText>[EN] He shrugs and clasps his hands behind his back, kicking a loose pebble. "I just saw folks hiding some really neat things. I could show you where, but Mom and Dad told me not to talk to strangers."
+
+His eyes slowly roll up at you. "But maybe you could help me with something. Then we wouldn't be strangers."
+[ZH] 他耸耸肩，双手背在身后，踢着一颗松动的鹅卵石。“我刚看到有人藏了一些很酷的东西。我可以带你去看，但我爸妈不让我跟陌生人说话。”
+
+他慢慢地抬起头，看着你。“不过，也许你能帮我个忙。这样我们就不是陌生人了。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>10</ID>
+      <DefaultText>[EN] "Oh... hello." Gordy quickly masks his surprise with coyness. "Did you come back to hear the secret?"
+[ZH] “哦……你好”格尔迪很快用羞怯掩饰了他的惊喜之情。“你是回来听秘密的吗？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>12</ID>
+      <DefaultText>[EN] Gordy bounces on the pavement. "Did you get it? Do you have the dagger? Can I see it?"
+[ZH] 格尔迪在人行道上跳着。“你弄到了吗？你弄到匕首了吗？我能看看吗？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>13</ID>
+      <DefaultText>[EN] "Sounds reasonable. I'll get it for you."
+[ZH] “听上去很合理。我会给你弄到手。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>14</ID>
+      <DefaultText>[EN] "You're too young to play with knives. I'm sure your parents told you that or you wouldn't be asking me."
+[ZH] “你还太小，不能拿剑玩。我敢肯定你父母肯定和你说过了，否则你不会问我的。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>15</ID>
+      <DefaultText>[EN] [Grab Gordy by the shirt and hold him above your head.] "How about you tell me that secret right now, before I get angry?"
+[ZH] [抓起格尔迪的汗衫然后将他举过头顶]“在我发火之前，你现在就把那个秘密告诉我如何？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>16</ID>
+      <DefaultText>[EN] [Lie] "I tell you what. You tell me your secret now, and I'll get you a dagger from the Knights of the Crucible themselves."
+[ZH] [说谎]“我跟你说啊。你把你的秘密告诉我，我会给你弄一把坩埚骑士的匕首。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>17</ID>
+      <DefaultText>[EN] Gordy bursts into tears, stuttering through his sobs.
+[ZH] 格尔迪大哭起来，声音因哭泣而变得结巴。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>19</ID>
+      <DefaultText>[EN] Gordy puts his hand up to his mouth and whispers loudly. "I saw one of the actors hide something under a loose stone near the theater. Probably nothing as good as a March steel dagger, though."
+[ZH] 格尔迪把手放在嘴边，很大声地悄悄话。“我看到个演员把东西藏在戏院附近一块松动的石头下面。不过，大概没白际钢那么好啦。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>24</ID>
+      <DefaultText>[EN] "Thanks. Now I don't need to get your stupid dagger. You're not a very bright little boy, are you?"
+[ZH] “多谢了。现在我不需要给你那蠢匕首了。你不是个特别聪明的孩子呢？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>25</ID>
+      <DefaultText>[EN] [Leave.]
+[ZH] [离开]</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>26</ID>
+      <DefaultText>[EN] [Hurl Gordy to the ground.] "Don't try anything like that again, or you'll see what grown-ups can do with a nice, sharp dagger." 
+[ZH] [将格尔迪扔到地上]“别再尝试那样做，否则的话你会看到成年人拿着一把精美的、锋利的匕首可以做些什么。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>27</ID>
+      <DefaultText>[EN] [Set him down and leave.] "See? That wasn't so hard." 
+[ZH] [把他放倒然后离开]“看到没？这也不是那么难。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>28</ID>
+      <DefaultText>[EN] Gordy yelps as you send him tumbling to the ground, landing with an audible crack. 
+
+He lies motionless. After several seconds, he quivers with sobs.
+[ZH] 你把格尔迪绊倒了，他被重重的摔到地上，大声尖叫了起来。
+
+他一动不动地躺着。几秒钟之后，他啜泣着抽搐着。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>29</ID>
+      <DefaultText>[EN] You set Gordy down, and he turns away from you, hunching forward and trembling with sobs.
+[ZH] 你把格尔迪绊倒了，他转身离开，弯着腰，啜泣着抽搐着。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>30</ID>
+      <DefaultText>[EN] "I have the dagger right here."
+[ZH] “我把匕首就放在那里了。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>31</ID>
+      <DefaultText>[EN] "I don't have it yet."
+[ZH] “我还没拿到。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>32</ID>
+      <DefaultText>[EN] "You know what they look like, right? Real Crucible Knight daggers have a special seal on the pommel. Also, you can tell March steel from Wyflan steel because Wyflan steel has this wavy pattern and March steel doesn't have a pattern at all..."
+[ZH] “你知道他们长什么样，对吧？真正的坩埚骑士匕首的柄头上面有一个特别的封印。同样的，你也可以分辨白际钢和怀弗兰钢的不同，因为怀弗兰钢上面有波浪形的花纹，而白际钢上面则没有……”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>33</ID>
+      <DefaultText>[EN] Gordy bounces on the pavement. "Did you get the dagger? From a real Crucible Knight? Can I see it?"
+[ZH] 格尔迪在人行道上跳着。“你得到匕首了吗？一把真正的坩埚骑士匕首？我能看看吗？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>34</ID>
+      <DefaultText>[EN] "One day, when I'm a Crucible Knight, I'll go after bad people like you."
+[ZH] “当我成为了坩埚骑士之后，我也会像你一样去追击坏人。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>35</ID>
+      <DefaultText>[EN] "I'll get it for you. Eventually."
+[ZH] “我会给你弄到手的。早晚吧。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>37</ID>
+      <DefaultText>[EN] Gordy sees you and starts to wail again.
+[ZH] 格尔迪看见了你，又开始哭泣了起来。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>38</ID>
+      <DefaultText>[EN] Gordy stops bouncing and stares at it, gaping in awe. "It's so sharp..."
+[ZH] 格尔迪停止了蹦跳，盯着它，畏惧的张着嘴。“它真锋利……”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>40</ID>
+      <DefaultText>[EN] [Slowly hold out the dagger, pommel-first.] "Listen first. When you're not using it, keep it sheathed or it will rust. Don't show it off or someone's going to take it away from you - or worse. It's a weapon, not a toy. Understand?" 
+[ZH] [慢慢递过去匕首，圆头朝外]“先听。当你不使用它的时候，将它装入刀鞘，否则它会生锈。别到处炫耀，否则别人会想从你手里抢走它——或者更糟。这是一件武器，不是玩具。你明白了吗？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>41</ID>
+      <DefaultText>[EN] He flips the weapon into the air and grabs at the hilt, almost slicing his palm open in the process. His eyes dart away from yours as he sheathes the dagger.
+[ZH] 他把那武器抛向空中，然后抓住了刀柄，在这个过程中他差点把手掌划破。当他将匕首装入剑鞘的时候，他的视线从你那里移开。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>42</ID>
+      <DefaultText>[EN] Gordy's hand trembles as he restrains himself from snatching the dagger away. He nods, holding the dagger in its sheath. "I'll take good care of it. I promise."
+[ZH] 格尔迪的手颤抖着，极力控制着自己不去一把抢过匕首。他点点头，握住匕首的鞘。“我会好好保管的。我保证。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>43</ID>
+      <DefaultText>[EN] "Thank you for telling me, Gordy."
+[ZH] “谢谢你告诉我，格尔迪。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>44</ID>
+      <DefaultText>[EN] "Great secret. I already knew that. Tell me something else."
+[ZH] “天大的秘密。我已经知道了。告诉我点别的什么事情。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>45</ID>
+      <DefaultText>[EN] [Leave.]
+[ZH] [离开]</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>47</ID>
+      <DefaultText>[EN] "Bye!"
+[ZH] “再见。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>48</ID>
+      <DefaultText>[EN] He scratches his head and wrinkles his brow. "Um... sometimes my dad goes to Ondra's Gift without telling my mom. Some place called the Salty Mast."
+[ZH] 他皱着眉挠挠头。“呃……有时候我爸爸会瞒着我妈妈偷偷的去昂德拉福地。一个叫咸桅杆的地方。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>52</ID>
+      <DefaultText>[EN] Gordy jumps up and down, whooping and hollering. "I knew a real adventurer would understand!" He points to a large building. "There's a big merchant over by Admeth's Den who sells weapons. He's the one with the dagger."
+
+"I'll wait right here for you." His gap-toothed grin stretches from ear to ear.
+[ZH] 格尔迪上下跳着，大声呼喊着。“我就知道一个真正的冒险者会理解我！”他指着一个大型的建筑物。“在艾德玛斯的小窝边上，有一个卖武器的大商人。他拥有那把匕首。
+
+“我会在这里等你。”他开心得嘴巴咧到了耳边。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>53</ID>
+      <DefaultText>[EN] "But if I'm going to be a real warrior, I have to start training young, just like the heroes in the stories. I just know I was a great warrior in a previous life. My mom even says I have an old soul."
+[ZH] “但是如果我想成为一个正真的武士，我得年轻时就开始训练，就像许多英雄传说中描述的那样。我知道我前世是一个伟大的武士。我妈甚至说我有一个多次转世的灵魂。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>54</ID>
+      <DefaultText>[EN] "Watch this!" Gordy spins and slashes with his dagger, barely missing his own arm.
+[ZH] “看看这个！”格尔迪转着圈，挥舞着这把匕首，差点伤到他自己的胳膊。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>55</ID>
+      <DefaultText>[EN] "I'm really careful with the dagger, just like you taught me."
+[ZH] “使用这把匕首时我都很小心，就像你告诉我的那样。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>56</ID>
+      <DefaultText>[EN] [Present the dagger.] "A dagger made of March steel? Like this one?"
+[ZH] [拿出匕首]“一把白际钢的匕首？像这一把？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>58</ID>
+      <DefaultText>[EN] "Help you with what?"
+[ZH] “帮你什么？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>59</ID>
+      <DefaultText>[EN] Gordy's voice suddenly rises in pitch and tempo. "The Crucible Knights have these daggers made out of March steel. It's the best steel around, except for Durgan steel, which doesn't count because no one makes it any more."
+[ZH] 格尔迪的声音突然提高了音调和语速。“坩埚骑士有种用白际钢做的匕首。那是最好的钢材，除了锻钢，但那不算，因为现在没人做了。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>60</ID>
+      <DefaultText>[EN] "See, I know plenty about daggers, and I really, really want this one, and if you could just get it for me, I promise I'll never, ever ask anyone for anything ever again."
+[ZH] “你看，我懂很多关于匕首的事，而且我真的很想要这把，如果你能给我一把，我保证我以后再也不会求任何人任何事了。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>61</ID>
+      <DefaultText>[EN] Gordy trails off, rambling about the various types of steel and no longer paying you any mind.
+[ZH] 格尔迪尾随其后，闲谈着各种类型的钢，不在关注你。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>62</ID>
+      <DefaultText>[EN] "Right. I'm sure a squeaky-voiced kid knows amazing things about this city."
+[ZH] “没错。我知道一个声音很尖的孩子知道这个城市的一些很有趣的事情。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>63</ID>
+      <DefaultText>[EN] "One of the ac-actors hid something under a loose s-stone near the theater!"
+[ZH] “我看到个演员把东西藏在戏院附近一块松动的石头下面！”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>64</ID>
+      <DefaultText>[EN] "So, about that secret."
+
+Gordy puts his hand up to his mouth and whispers loudly. "I saw one of the actors hide something under a loose stone near the theater. Probably nothing as good as a March steel dagger, though."
+[ZH] “那么，关于那个秘密。”
+
+格尔迪把手放在嘴边，很大声地悄悄话。“我看到个演员把东西藏在戏院附近一块松动的石头下面。不过，大概没白际钢那么好啦。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>65</ID>
+      <DefaultText>[EN] The boy stares at you, his mouth hanging open.
+
+After several seconds frozen in silence, he waves a hand. "Can you see me? Do you even have eyes?"
+
+He snaps out of his trance but continues to watch you with fascination.
+[ZH] 那孩子看着你，嘴巴张得大大的。
+
+尴尬的僵持了几秒钟之后，他挥了挥手。“你能看见我吗？你有眼睛的吗？”
+
+他恍过神来，但还是继续入迷地看着你。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>67</ID>
+      <DefaultText>[EN] "Hey, mister, want to know a secret?" He wipes his nose with a sleeve. "I know a real good secret."
+[ZH] “嘿，先生，想知道个秘密吗？”他用袖子擦了擦鼻子。“我知道一个天大的秘密。”</DefaultText>
+      <FemaleText>[EN] "Hey, miss, want to know a secret?" He wipes his nose with a sleeve. "I know a real good secret."
+[ZH] “嘿，小姐，想知道个秘密吗？”他用袖子擦了擦鼻子。“我知道一个天大的秘密。”</FemaleText>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>68</ID>
+      <DefaultText>[EN] "Fine, I'll help you."
+[ZH] “好吧，我会帮助你的。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>69</ID>
+      <DefaultText>[EN] [Toss him the dagger.] "Don't kill yourself or anything." 
+[ZH] [把匕首丢给他]“别弄死你自己，或者别的什么。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>70</ID>
+      <DefaultText>[EN] He snatches it out of the air, heedless of anything else. He yanks it out of its sheath and holds the blade up to the light. 
+
+"I'm going to be just like the Crucible Knights." He saws and chops at the air.
+[ZH] 他一把抓住半空中的匕首，什么都顾不上。他猛地拔出刀鞘，把刀刃举到光线下。
+
+“我要变得跟坩埚骑士一样。”他对着空气又锯又砍。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>71</ID>
+      <DefaultText>[EN] "What's this secret you were telling me about?"
+[ZH] “你要告诉我什么秘密？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>72</ID>
+      <DefaultText>[EN] "No, I promise, it's a really good secret!" He scampers in front of you and starts talking rapidly. "I know this place where people hide things. Really special things. If you help me, I promise I'll show you."
+[ZH] “不，我保证，这是个大秘密！”他连忙跑到你前面，开始叽哩呱啦地说起来。“我知道有个地方，大家都会把东西藏在那里。是很特别的东西。如果你帮助我，如果你帮我，我保证会带你去看。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>73</ID>
+      <DefaultText>[EN] "That's amazing. Here's a secret for you. Your dad doesn't love you or your mother. Thanks for wasting my time, you little dolt."
+[ZH] “真棒啊。我也告诉你一个秘密吧。你爸根本不爱你跟你妈。谢啦，小笨蛋，浪费我的时间。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>74</ID>
+      <DefaultText>[EN] Gordy blinks for a few seconds before his eyes water and his mouth twists into a frown. He stares at the ground and starts to cry.
+[ZH] 格尔迪愣了好几秒，接着眼眶开始泛红，嘴角也撇了下去。他盯着地面，哇地一声哭了出来。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>76</ID>
+      <DefaultText>[EN] Gordy pushes out his lower lip. "One day, I'll get a March steel dagger, and then you'll be sorry. You wait and see!"
+[ZH] 格尔迪噘起了下嘴唇。“有一天，我一定会弄到一把白际钢匕首，到时候你就后悔了！你等着瞧！”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>77</ID>
+      <DefaultText>[EN] You set Gordy down and he turns away from you, hunching forward and trembling with sobs.
+[ZH] 你把格尔迪绊倒了，他转身离开，弯着腰，啜泣着抽搐着。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>78</ID>
+      <DefaultText>[EN] He flips the weapon into the air and grabs at the hilt, almost slicing his palm open in the process. His eyes dart away from yours as he sheathes the dagger.
+[ZH] 他把武器抛向空中，然后抓住刀柄，差点划破手掌。他的目光从你身上移开，同时把匕首收回刀鞘。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>79</ID>
+      <DefaultText>[EN] "Thanks! I'll take real good care of it, I promise!" 
+[ZH] “多谢！我会好好保管的，我保证！”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>80</ID>
+      <DefaultText>[EN] Enraptured, he gazes at his prize.
+[ZH] 他兴奋的盯着他的奖品。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>81</ID>
+      <DefaultText>[EN] "So, about that secret."
+
+Gordy puts his hand up to his mouth and whispers loudly. "I saw one of the actors hide something under a loose stone near the theater. Probably nothing as good as a March steel dagger, though."
+[ZH] “那么，关于那个秘密。”
+
+格尔迪把手放在嘴边，很大声地悄悄话。“我看到个演员把东西藏在戏院附近一块松动的石头下面。不过，大概没白际钢那么好啦。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>82</ID>
+      <DefaultText>[EN] "You can't have a dagger! You'll poke your eye out!"
+[ZH] “你不能拿匕首！你会戳瞎自己的眼睛的！”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>83</ID>
+      <DefaultText>[EN] He stops long enough to catch his breath. "Anyway, there's this merchant, over by the expedition hall, and he has a dagger made of real March steel!" His eyes grow large and round. "He said he wouldn't sell it to me because I'm a kid, and kids don't know anything about daggers.
+
+"But that's not true. I know lots about daggers. I know about the different kinds of steel, I know how the Crucible Knights make them in a forge, I know that the tip can pierce low-gauge scale armor, that one that's good and sharp can cut through bone..."
+[ZH] 他停顿了一下，喘口气。“总之，在探险大厅那边有个商人，他有一把白际钢铸成的匕首！”他的眼睛睁得又大又圆。“他说他不会卖给我，因为我是个小孩，小孩什么都不懂匕首。
+
+“但这不是真的。我知道很多关于匕首的事。我知道不同种类的钢，我知道坩埚骑士是如何铸它们的，我知道刀尖可以刺穿便宜的鳞甲，一把锋利的好匕首可以切开骨头……”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>85</ID>
+      <DefaultText>[EN] "Beat it. It wouldn't interest me."
+[ZH] “一边儿去。我不会感兴趣的。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>86</ID>
+      <DefaultText>[EN] Gordy's jaw drops. "A real dagger from the Knights? Okay, here's the secret."
+[ZH] 格尔迪惊得下巴都要掉下来了。“一把真正的坩埚骑士的匕首？好吧，我把这个秘密告诉你。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>87</ID>
+      <DefaultText>[EN] The boy stares at you, his mouth hanging open.
+
+After several seconds frozen in silence, he mumbles. "Um... your head is on fire."
+
+He snaps out of his trance but continues to watch you with fascination.
+[ZH] 那孩子看着你，嘴巴张得大大的。
+
+尴尬的僵持了几秒钟之后，他挥了挥手。“呃，你的头着火了。”
+
+他恍过神来，但还是继续入迷地看着你。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>88</ID>
+      <DefaultText>[EN] The boy stares at you, his mouth hanging open.
+
+After several seconds frozen in silence, he squints and mumbles. "What's that on your head?"
+
+He snaps out of his trance but continues to watch you with fascination.
+[ZH] 那孩子看着你，嘴巴张得大大的。
+
+尴尬的僵持了几秒钟之后，他挥了挥手。“你头上是什么？”
+
+他恍过神来，但还是继续入迷地看着你。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>89</ID>
+      <DefaultText>[EN] The boy stares at you, his mouth hanging open.
+
+After several seconds frozen in silence, he rubs his scalp. "How did you get your horns? Can I get them, too?"
+
+He snaps out of his trance but continues to watch you with fascination.
+[ZH] 那孩子看着你，嘴巴张得大大的。
+
+尴尬的僵持了几秒钟之后，他挠了下头皮。“你是怎么得到你的角的？能把它们也给我吗？”
+
+他恍过神来，但还是继续入迷地看着你。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>90</ID>
+      <DefaultText>[EN] [Give Gordy the dagger.] "A deal's a deal. Here you go."
+[ZH] [把匕首给格尔迪]“一言为定。给你。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>91</ID>
+      <DefaultText>[EN] "It's not fair."
+[ZH] “这不公平。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>92</ID>
+      <DefaultText>[EN] "Psst! Over here, mister!"
+[ZH] “喂！到这边来，先生！”</DefaultText>
+      <FemaleText>[EN] "Psst! Over here, miss!"
+[ZH] “喂！到这边来，小姐！”</FemaleText>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>93</ID>
+      <DefaultText>[EN] Bank Node 93
+[ZH] </DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>94</ID>
+      <DefaultText>[EN] "Why do people have children, again?"
+[ZH] “说到底，为什么人要生孩子啊？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>95</ID>
+      <DefaultText>[EN] "Looks like we got a little hustler here. Someone raised this kid right."
+[ZH] “看来我们在这儿遇到了一个小骗子。谁把这娃养得怎么好哦。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>96</ID>
+      <DefaultText>[EN] "Careful. I've traveled the continent, and the hardest bargains still come from my seven-year-old."
+[ZH] “小心点。我都走过整个大陆了，而最棘手的那些交易还来自我七岁大的。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>97</ID>
+      <DefaultText>[EN] Bank Node 97
+[ZH] </DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>98</ID>
+      <DefaultText>[EN] "In Massuk, we begin training our daughters with the hunting knife as soon as they can talk. Many can field-dress a hare before their tenth birthday."
+
+She frowns. "I wouldn't trust this kid with a butter knife."
+[ZH] “在马苏克，我们训练自己的女儿们，在能开口说话的时候就使用狩猎小刀。很多女孩十岁生日之前就能给野兔清理内脏。”
+
+她皱着眉。“我可不信任这个孩子摆弄哪怕一把牛油刀。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>99</ID>
+      <DefaultText>[EN] Pallegina shrugs. "Sure, why not?"
+[ZH] 帕蕾吉娜耸耸肩。“当然，为什么不？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>100</ID>
+      <DefaultText>[EN] "I used to have a knife when I was his age. I don't know a better way to learn what you should and shouldn't stab. I say we give him a chance."
+[ZH] “我在他那个年纪就有一把小刀了。我不知道还有什么更好的方法来学会该捅什么、不该捅什么。我说，我们应该给他个机会。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>101</ID>
+      <DefaultText>[EN] "Why do I get the feeling this kid would manage to hurt himself with a picture of a knife? Can't we just scare the information out of this kid like responsible adults?"
+[ZH] “我怎么觉得这孩子连张刀的图片都能把自己弄伤？我们就不能像负责任的成年人一样，吓唬一下这孩子，把情报问出来吗？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>103</ID>
+      <DefaultText>[EN] "March steel! The lad has good taste. I only ever had little shark-stickers, as a child. Mostly for oysters. Still managed to poke a hole through my palm once..."
+[ZH] “白际钢！这小子品味不错。我小时候只有一把小小的猎鲨刀。大多是用来撬牡蛎的。不过，还是有一次不小心戳穿了我的手掌……”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>104</ID>
+      <DefaultText>[EN] Bank Node 104
+[ZH] </DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>105</ID>
+      <DefaultText>[EN] "Was that really necessary, [Player Name]?"
+[ZH] “有这个必要吗，[Player Name]？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>106</ID>
+      <DefaultText>[EN] "Gellarde. You've shown this small child who's the boss around here."
+[ZH] “了不起哦！你已经让这个小孩子知道了这片儿是谁说了算。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>107</ID>
+      <DefaultText>[EN] "You should've let me know you wanted to shake down a kid. I got this thing where I blow pipe smoke in their face. They get the message."
+[ZH] “我你想勒索小孩的话，早跟我说啊。我往他们脸上吹股烟就成了。他们能明白。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>108</ID>
+      <DefaultText>[EN] Hiravias sniffs at the air and smirks. "Not sure if you were trying to make the kid soil himself but... congratulations? Maybe you should give him new pantaloons instead of a knife."
+[ZH] 席拉维亚斯闻了闻空中的气味，笑了起来。“不知道你是不是想吓得这个孩子尿裤裆，但……恭喜？也许你该给他一条新裤子，而不是一把刀。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>109</ID>
+      <DefaultText>[EN] "He's only a lad, [Player Name]! We can't be that hard up for coin." 
+[ZH] “他还是个孩子，[Player Name]！我们还没那么缺钱吧。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>110</ID>
+      <DefaultText>[EN] Bank Node 110
+[ZH] </DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>111</ID>
+      <DefaultText>[EN] Aloth's eyes are cold and dark as he looks back at you. "Fye and shame on ye, wickt creature."
+[ZH] 当亚洛斯看着你的时候，他的眼神阴冷，“不知羞耻，恶心东西。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>112</ID>
+      <DefaultText>[EN] Pallegina makes a sweeping motion with her hand near her neck and angrily mutters, "Batetica."
+[ZH] 帕蕾吉娜挥舞着她的手，愤怒的吼道，“Batetica.”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>113</ID>
+      <DefaultText>[EN] Edér stares you down. "Hey. How about we save the violence for someone who's a real threat next time, huh?"
+[ZH] 艾德尔盯得你的眼睛。“嘿。何不让我们省点力气，留这给真正的敌人？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>114</ID>
+      <DefaultText>[EN] Bank Node 114
+[ZH] </DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>115</ID>
+      <DefaultText>[EN] "Hopefully he's one of those ones that goes there just to talk about his feelings."
+[ZH] “但愿他到那里去只是为了谈谈自己的感受。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>116</ID>
+      <DefaultText>[EN] "I suppose if I saw this kid come out of my wife, I'd lose interest too..."
+[ZH] “我估计，假如我发现我老婆生了这么个娃儿，我也会失去兴趣的……”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>117</ID>
+      <DefaultText>[EN] The Grieving Mother suddenly towers over you, her eyes burning. "Save your cruelty for our foes, Watcher. Do not raise your hand against a child again." 
+[ZH] 哀悼之母的身影猛然笼罩你，她的双眼燃烧着怒火。“把你的残酷留给我们的敌人，灵视者。别再对孩子动手。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>118</ID>
+      <DefaultText>[EN] "What are you doing? Is there not enough violence and fear in the world? Leave the child be!"
+[ZH] “你在做什么？难道世界上的暴力和恐惧还不够多吗？放那孩子走！”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>119</ID>
+      <DefaultText>[EN] The Grieving Mother's eyes glow with warmth. "Is not the determination of a child an amazing thing? Yet it quickly turns to mischief... untempered by age and experience."
+[ZH] 哀悼之母眼中闪烁着温暖的光芒。“孩子的决心难道不令人惊叹吗？然而，它很快就会变成恶作剧……毕竟没有经过岁月的历练。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>120</ID>
+      <DefaultText>[EN] "How nimble are young minds." Her eyes gleam. "It has been long since I was reminded of a child's precociousness."
+[ZH] “年轻人是多么聪明啊。”她的眼神明亮。“已经很久没有一个早熟的孩子能让我这么难忘了。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>121</ID>
+      <DefaultText>[EN] "Hah! There's a secret worth some investigation."
+[ZH] “哈！有一个值得探索一下的秘密。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+  </Entries>
+</StringTableFile>

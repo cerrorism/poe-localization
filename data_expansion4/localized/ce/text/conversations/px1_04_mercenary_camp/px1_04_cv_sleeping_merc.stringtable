@@ -1,0 +1,489 @@
+<?xml version="1.0" encoding="utf-8"?>
+<StringTableFile xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <Name>conversations\px1_04_mercenary_camp\px1_04_cv_sleeping_merc</Name>
+  <EntryCount>64</EntryCount>
+  <Entries>
+    <Entry>
+      <ID>1</ID>
+      <DefaultText>[EN] A sleeping orlan lies atop a filthy bedroll several paces from you, snoring loudly. A large key rests atop his chest, tied to a leather thong around his neck. His left hand loosely holds an empty tankard. 
+[ZH] ​在离你几步远的脏铺盖上睡着一个绒精，打呼声很响。一把很大的钥匙绑在他胸前的皮带上。他的左手随意的握着一个空酒杯。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>5</ID>
+      <DefaultText>[EN] [Examine the orlan.]
+[ZH] ​[检查这个绒精]</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>6</ID>
+      <DefaultText>[EN] [Quietly approach the orlan.]
+[ZH] ​[安静地接近这个绒精]</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>7</ID>
+      <DefaultText>[EN] [Leave.]
+[ZH] ​[离开]</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>8</ID>
+      <DefaultText>[EN] The orlan's heavily-scarred chest rises and falls with loud, uneven snoring. He mutters in his sleep.
+[ZH] ​绒精布满伤疤的胸膛随着鼾声不规律的起伏着。他还在小声嘀咕。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>10</ID>
+      <DefaultText>[EN] You edge toward the sleeping orlan, avoiding the twigs and dried leaves that litter the ground.
+[ZH] ​你一边避开地上的树枝和干树叶一边朝睡着的绒精慢慢移动。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>11</ID>
+      <DefaultText>[EN] You edge toward the sleeping orlan. 
+
+Suddenly, you feel a twig snap under your feet. A loud crack splits the air. 
+[ZH] ​你朝绒精慢慢移动。
+
+突然，你感觉踩到了一根树枝。响声发出。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>13</ID>
+      <DefaultText>[EN] The orlan sits up, his eyes shifting back and forth under half-closed lids.
+[ZH] ​绒精坐了起来，半瞇着眼。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>15</ID>
+      <DefaultText>[EN] Who will approach?
+[ZH] ​谁将靠近？</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>16</ID>
+      <DefaultText>[EN] [You will.]
+[ZH] ​[你自己]</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>17</ID>
+      <DefaultText>[EN] [Send [Slot 0].]
+[ZH] ​[派遣[Slot 0]]</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>18</ID>
+      <DefaultText>[EN] [Send [Slot 1].]
+[ZH] ​[派遣[Slot 1]]</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>19</ID>
+      <DefaultText>[EN] [Send [Slot 2].]
+[ZH] ​[派遣[Slot 2]]</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>20</ID>
+      <DefaultText>[EN] [Send [Slot 3].]
+[ZH] ​[派遣[Slot 3]]</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>21</ID>
+      <DefaultText>[EN] [Send [Slot 4].]
+[ZH] ​[派遣[Slot 4]]</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>24</ID>
+      <DefaultText>[EN] [Send [Slot 5].]
+[ZH] ​[派遣[Slot 5]]</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>25</ID>
+      <DefaultText>[EN] [Do something else.]
+[ZH] ​[干别的事]</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>26</ID>
+      <DefaultText>[EN] [Specified 0] edges toward the sleeping orlan. 
+
+Suddenly, [Specified 0] steps on a twig. A loud crack splits the air. 
+[ZH] ​[Specified 0]朝绒精慢慢移动。
+
+突然，[Specified 0]踩到了一根树枝。响声发出。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>27</ID>
+      <DefaultText>[EN] [Specified 0] edges toward the sleeping orlan, avoiding the twigs and dried leaves that litter the ground.
+[ZH] ​[Specified 0]一边避开地上的树枝和干树叶一边朝睡着的绒精慢慢移动。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>28</ID>
+      <DefaultText>[EN] "The short pretty one... How much for her? ...Well what will this buy?"
+
+The orlan's voice drifts off as he continues to snore. Suddenly, he stirs, his eyelids tightening.
+[ZH] ​“短小漂亮的那个……她要多少钱？……这够买什么吗？”
+
+绒精的声音渐渐消失在鼾声中。突然间，他动了一下，眼皮紧闭着。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>30</ID>
+      <DefaultText>[EN] "No! Not the aumaua! No!"
+
+The orlan curls into a ball and rocks, but does not wake.
+[ZH] ​“不！不要海裔！不！”
+
+绒精蜷曲成了球状，但是没有醒过来。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>31</ID>
+      <DefaultText>[EN] His gaze settles upon your shadowed figure, crouched beneath the waning moon. 
+[ZH] ​他的目光凝视着你蹲在月光下的人影。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>32</ID>
+      <DefaultText>[EN] "One more round with the aumaua, please."
+
+The orlan smacks his lips as if tasting an unfamiliar food.
+
+[ZH] ​“同海裔再来一轮，谢谢。”
+
+绒精抿了抿嘴唇好像在尝一种不熟悉的食物。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>33</ID>
+      <DefaultText>[EN] Lowering himself back on the bedroll, he rolls onto his side, cradling his empty mug like a child's doll. 
+
+Within a few heartbeats, his snoring returns, but with a steady rhythm that reminds you of a puring cat.
+
+[ZH] ​又躺回了他的铺盖上，抱着他的杯子好像在抱玩偶一般。
+
+一阵心跳过后，他的鼾声再起，不过这次节奏平稳得像只小猫一样。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>34</ID>
+      <DefaultText>[EN] His gaze settles upon you, crouched suspiciously in broad daylight.
+[ZH] ​他凝视着你，可疑地蹲在日光之下。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>35</ID>
+      <DefaultText>[EN] His feline eyes go wide as he takes a deep breath.
+[ZH] ​他的猫眼睁开的同时深深吸了口气。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>36</ID>
+      <DefaultText>[EN] [Throw your dagger at the orlan.]
+[ZH] ​[朝绒精扔匕首]</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>37</ID>
+      <DefaultText>[EN] [Fire your crossbow at the orlan.]
+[ZH] ​[朝绒精发射十字弓]</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>38</ID>
+      <DefaultText>[EN] [Fire your bow at the orlan.]
+[ZH] ​[朝绒精射弓箭]</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>39</ID>
+      <DefaultText>[EN] [Do nothing.]
+[ZH] ​[什么都不做]</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>41</ID>
+      <DefaultText>[EN] [Throw your spear at the orlan.]
+[ZH] ​[朝绒精扔矛]</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>51</ID>
+      <DefaultText>[EN] [Take the key.]
+[ZH] ​[拿走钥匙]</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>52</ID>
+      <DefaultText>[EN] [Kill the orlan.]
+[ZH] ​[杀死绒精]</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>53</ID>
+      <DefaultText>[EN] You carefully remove the leather thong from the orlan's neck, maneuvering it around his large ears.
+[ZH] ​你小心地从绒精的脖子上取下了皮带，灵活地绕过了他的大耳朵。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>54</ID>
+      <DefaultText>[EN] As you begin to remove the key, the leather thong catches on one of the orlan's many earrings.
+[ZH] ​正当你准备取下钥匙时，皮带勾住了绒精的一只耳环。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>55</ID>
+      <DefaultText>[EN] The orlan yelps, and his eyes snap open.
+[ZH] ​绒精叫了一声，睁开了眼。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>56</ID>
+      <DefaultText>[EN] [Take the key.]
+[ZH] ​[拿走钥匙]</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>57</ID>
+      <DefaultText>[EN] [Kill the orlan.]
+[ZH] ​[杀死绒精]</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>58</ID>
+      <DefaultText>[EN] [Specified 0] carefully removes the leather thong from the orlan's neck, maneuvering it around the sleeping man's large ears.
+[ZH] ​[Specified 0]小心地从绒精的脖子上取下了皮带，灵活地绕过了他的大耳朵。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>59</ID>
+      <DefaultText>[EN] As [Specified 0] begins to remove the key, the leather thong catches on one of the orlan's many earrings.
+[ZH] ​正当[Specified 0]准备取下钥匙时，皮带勾住了绒精的一只耳环。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>60</ID>
+      <DefaultText>[EN] You quietly dispatch the sleeping mercenary with a well-aimed death blow.
+[ZH] ​你安静地朝睡着的佣兵发出精准的致命一击。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>61</ID>
+      <DefaultText>[EN] You swing at the orlan, but the blow wakes him up. He shakes his head, injured but alive.
+[ZH] ​正当你挥向绒精的时候，绒精醒了。他摇了下头，虽然受伤了但是还活着。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>62</ID>
+      <DefaultText>[EN] [Specified 0] quietly dispatches the sleeping mercenary with a well-aimed death blow.
+[ZH] ​[Specified 0]安静地朝睡着的佣兵发出精准的致命一击。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>63</ID>
+      <DefaultText>[EN] [Specified 0] swings at the orlan, but the blow wakes him up. He shakes his head, injured but alive.
+[ZH] ​正当[Specified 0]挥向绒精的时候，绒精醒了。他摇了下头，虽然受伤了但是还活着。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>64</ID>
+      <DefaultText>[EN] [Cast Call to Slumber.]
+[ZH] ​[施放晕晕欲睡。]</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>65</ID>
+      <DefaultText>[EN] [Cast Puppetmaster.]
+[ZH] ​[施放傀儡师。]</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>66</ID>
+      <DefaultText>[EN] [Charge the orlan with Wild Sprint.]
+[ZH] ​[朝绒精施放野蛮冲刺。]</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>67</ID>
+      <DefaultText>[EN] You break into a sprint and are upon the orlan with a well-placed strike before he can scream.
+[ZH] ​你全速冲向绒精并且在他喊叫前击倒了他。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>69</ID>
+      <DefaultText>[EN] Before the orlan can utter a word, he's encircled in the soft glow of magic.
+[ZH] ​在绒精发出声响前，他就被柔和的魔法包围了。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>71</ID>
+      <DefaultText>[EN] [Charge the orlan with Long Stride.]
+[ZH] ​[朝绒精奔袭冲锋。]</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>72</ID>
+      <DefaultText>[EN] [Charge the orlan.]
+[ZH] ​[冲向绒精]</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>74</ID>
+      <DefaultText>[EN] The panicked orlan lets out a bloodcurdling scream that echoes through the canyon.
+[ZH] ​害怕的绒精在峡谷里留下了恐怖的尖叫与回声。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>75</ID>
+      <DefaultText>[EN] You dash headlong at the orlan, hoping to silence him before he can give you away.
+[ZH] ​你猛然冲向绒精，希望在暴露前让他安静下来。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>76</ID>
+      <DefaultText>[EN] Unfortunately, you aren't fast enough to stop him.
+[ZH] ​不幸的是你还不够快，没能阻止他。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>77</ID>
+      <DefaultText>[EN] The blow catches the orlan just under the chin, killing him instantly.
+[ZH] ​致命一击击中了绒精的下巴，即刻杀死了他。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>78</ID>
+      <DefaultText>[EN] The blow lands, but the wound is not mortal.
+[ZH] ​这次打击并没有造成致命的伤口。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>79</ID>
+      <DefaultText>[EN] The orlan sits up, his eyes shifting back and forth under half-closed lids.
+[ZH] ​绒精坐了起来，半瞇着眼。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>80</ID>
+      <DefaultText>[EN] His gaze settles upon [Specified 0]'s shadowed figure, crouched beneath the waning moon. 
+[ZH] ​他的目光凝视着[Specified 0]蹲在月光下的人影。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>81</ID>
+      <DefaultText>[EN] His gaze settles upon [Specified 0], crouched suspiciously in broad daylight.
+[ZH] ​他凝视着[Specified 0]，可疑地蹲在日光之下。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>82</ID>
+      <DefaultText>[EN] [Specified 0] breaks into a sprint and is upon the orlan with a well-placed strike before he can scream.
+[ZH] ​[Specified 0]全速冲向绒精并且在他喊叫前击倒了他。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>83</ID>
+      <DefaultText>[EN] [Specified 0] dashes headlong at the orlan, hoping to silence him.
+
+Unfortunately, [Specified 0] isn't fast enough.
+[ZH] ​[Specified 0]猛然冲向绒精，希望能让他安静下来。
+
+不幸的是，[Specified 0]还不够快。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>84</ID>
+      <DefaultText>[EN] [Walk away.]
+[ZH] ​[走开]</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>85</ID>
+      <DefaultText>[EN] The blow catches the orlan just under the chin, killing him instantly.
+
+Hiravias gives you an accusing glare.
+[ZH] ​致命一击击中了绒精的下巴，即刻杀死了他。
+
+席拉维亚斯责问地盯着你。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>86</ID>
+      <DefaultText>[EN] "You better not have learned that where I think you learned that."
+[ZH] ​“你最好不是在，我认为你学到那个的地方，学到那个的。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+  </Entries>
+</StringTableFile>

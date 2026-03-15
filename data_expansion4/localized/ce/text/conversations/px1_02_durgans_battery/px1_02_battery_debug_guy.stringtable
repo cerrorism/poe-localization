@@ -1,0 +1,91 @@
+<?xml version="1.0" encoding="utf-8"?>
+<StringTableFile xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <Name>conversations\px1_02_durgans_battery\px1_02_battery_debug_guy</Name>
+  <EntryCount>12</EntryCount>
+  <Entries>
+    <Entry>
+      <ID>1</ID>
+      <DefaultText>[EN] This debug character deals specifically with the critpath. For sidequests, try the Stalwart inn.
+[ZH] ​这个测试角色专门用来处理关键路径。要想接收支线任务，可以去坚忍村旅店碰碰运气。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>2</ID>
+      <DefaultText>[EN] What would you like to do?
+[ZH] ​你要怎么做？</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>3</ID>
+      <DefaultText>[EN] Galvino will now treat you as if you have already spoken, and Beregan as if you have made an accord. At this point you only need to figure out the puzzle at the door to the Battery.
+[ZH] ​加尔维诺现在会和你已经说过了一样对待你，贝拉刚会和已经和你达成协议一样对待你。此时此刻，你只需要解开通向要塞的大门上的谜题。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>4</ID>
+      <DefaultText>[EN] Done - at this point you will still need to speak to Galvino and Beregan to acquire information and the door relief, respectively.
+[ZH] ​已完成-此时你需要分别和加尔维诺以及贝拉刚交谈来获取有关门上浮雕的消息。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>5</ID>
+      <DefaultText>[EN] Debug the Critical Path.
+[ZH] ​测试关键路径。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>7</ID>
+      <DefaultText>[EN] Give me the item that opens the door to the forge from the mines.
+[ZH] ​把能打开从矿山通往锻炉的大门的东西给我。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>9</ID>
+      <DefaultText>[EN] Reach the point in the Crit-path where the player has been sent after Galvino and Beregan.
+[ZH] ​在关键路径中达到玩家要找到加尔维诺和贝拉刚的位置。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>10</ID>
+      <DefaultText>[EN] Reach the point in the Crit-path where the player has the cantec and anvil and only needs to open the door to get into the Battery.
+[ZH] ​在关键路径中达到玩家已经得到了cantec和铁砧，只需要打开门就能进入要塞的位置。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>11</ID>
+      <DefaultText>[EN] Leave.
+[ZH] ​离开。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>12</ID>
+      <DefaultText>[EN] Give me the items required to wake the Forge.
+[ZH] ​把启动锻炉所需的物品给我。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>13</ID>
+      <DefaultText>[EN] This is the 'dial' that opens the way down from the mine level in the Battery. You'll have to interact with the switch at the exit door.
+[ZH] ​这是能从矿井通到要塞的'dial'。你得把它和出口门上的开关交互。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>14</ID>
+      <DefaultText>[EN] This includes an adra disc and two adra spheres (eyes). You will still have to defeat the relevant encounters.
+[ZH] ​这包含一个魂珀圆碟和两个魂珀球体(眼睛)。你需要击败有关的遭遇对手。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+  </Entries>
+</StringTableFile>

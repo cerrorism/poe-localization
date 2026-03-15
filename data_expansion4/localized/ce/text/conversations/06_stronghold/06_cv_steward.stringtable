@@ -1,0 +1,1544 @@
+<?xml version="1.0" encoding="utf-8"?>
+<StringTableFile xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <Name>conversations\06_stronghold\06_cv_steward</Name>
+  <EntryCount>185</EntryCount>
+  <Entries>
+    <Entry>
+      <ID>1</ID>
+      <DefaultText>[EN] "I felt Maerwald's passing. You slew him?"
+[ZH] “我感觉到梅沃德的灵魂消散了。你杀了他？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>3</ID>
+      <DefaultText>[EN] "It is good to see you here, my lord. I can feel a change in the air already. There is much to do." 
+
+"Is there anything I can do to help?"
+[ZH] “大人，您好。见到您我很高兴。我已经感受到空气中的一丝变化。我们有很多事情要做。
+
+“请问有什么我可以帮忙的吗？”</DefaultText>
+      <FemaleText>[EN] "It is good to see you here, my lady. I can feel a change in the air already. There is much to do." 
+
+"Is there anything I can do to help?" 
+[ZH] “夫人，您好。见到您我很高兴。我已经感受到空气中的一丝变化。我们有很多事情要做。
+
+“请问有什么我可以帮忙的吗？”</FemaleText>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>22</ID>
+      <DefaultText>[EN] "What does being the master of Caed Nua entail?"
+[ZH] “成为努亚堡的主人的主人到底意味着什么？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>23</ID>
+      <DefaultText>[EN] "Why, there are many responsibilities involved in maintaining a keep... The extent to which you wish to get involved is entirely up to you, of course. Part of the reason I am here is to ensure that things run smoothly in your absence - provided we have been given instruction." 
+[ZH] “那个么，维持一座城堡的运作需要承担许多责任……当然，您想参与到什么程度完全取决于您。我之所以在这里，部分原因是为了确保您不在的时候一切都能顺利运转——前提是我们已经收到了指示。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>24</ID>
+      <DefaultText>[EN] "What did you mean by 'risks'?" 
+[ZH] “你说的‘风险’是什么意思？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>25</ID>
+      <DefaultText>[EN] "Every effort to settle here has failed - from the time of our Aedyran colonists onward. Beasts rise from the Endless Paths, until the new lord or lady is no more. The one who dwells below, this... 'Master', does not tolerate rivals, it seems. I have seen, from time to time, intrepid explorers descend to lay claim to what answers they can... but none return.
+
+"This is the force which has kept Caed Nua a barren ruin... and robbed me of my hopes."
+
+
+[ZH] “自从我们聚鹿的殖民者来到这里，就没有人能成功定居。野兽从无终古径涌出，直到新的领主或夫人被杀死。看来，那个居住在下面的……‘主人’，不容忍任何对手。我曾经见过一些勇敢的探险者下到这里，试图找到答案……但没有人回来过。
+
+“这就是让努亚堡成为一块荒芜废墟的力量……也夺走了我的希望。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>26</ID>
+      <DefaultText>[EN] "What are the Endless Paths?"
+[ZH] “什么是‘无终古径’？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>27</ID>
+      <DefaultText>[EN] "Who is this Master Below?" 
+[ZH] “这个‘下域之主’是谁？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>28</ID>
+      <DefaultText>[EN] "But am I not the master of Caed Nua?"
+[ZH] “难道我不是努亚堡的主人吗？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>29</ID>
+      <DefaultText>[EN] "The Endless Paths of Od Nua. That is the name given to the labyrinth beneath the keep. The erl, he... We were warned, by the Glanfathans, that this site was cursed. And there is a legend attached to it, though at the time we thought nothing of it." 
+[ZH] “奥德·努亚的无终古径。那是对城堡下方迷宫的称呼。伯爵他……我们被格兰芬瑟人警告过，这个地方被诅咒了。而且这里还有一个传说，不过当时我们谁也没当回事。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>30</ID>
+      <DefaultText>[EN] "No one living knows how far down the tunnels stretch, and few who have ventured there have returned. There is much talk of riches and treasure... the promise of Engwithan relics alone has drawn many fortune-seekers. To their deaths, I fear." 
+[ZH] “没有人知道那些地道到底有多深，进去过的人也鲜有回来。关于这里的财富和宝藏有许多传言……光是英格维仙遗物这一点，就吸引了许多寻宝者。恐怕他们都死在那里了。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>31</ID>
+      <DefaultText>[EN] "I cannot imagine much remains of his work, for the ruins have been here a thousand years or more. But what is left is... impressive. The erl certainly thought so." 
+[ZH] “我无法想像出他的杰作还剩下多少，毕竟那些遗迹已经存在了一千多年了。但剩下的部分……的确令人印象深刻。伯爵肯定也是这么想的。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>33</ID>
+      <DefaultText>[EN] "Then I shall seek out and defeat this 'Master Below'."
+[ZH] “那么我将找出这个‘下域之主’并打败他。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>34</ID>
+      <DefaultText>[EN] "But should you succeed, your name will be known across the Dyrwood. You will be sole master of Caed Nua, and the restoration of its great name. And I would remember you for it, my lord, for so long as a single stone remains of Caed Nua." 
+[ZH] “但倘若您成功了，您的名字将响彻整个鹿林。您将成为努亚堡唯一的主人，并恢复它的盛名。我会永远记住您，大人，只要努亚堡还剩下哪怕一粒石子。”</DefaultText>
+      <FemaleText>[EN] "But should you succeed, your name will be known across the Dyrwood. You will be sole master of Caed Nua, and the restoration of its great name. And I would remember you for it, my lady, for so long as a single stone remains of Caed Nua." 
+[ZH] “但倘若您成功了，您的名字将响彻整个鹿林。你将成为努亚堡唯一的主人，并恢复它的盛名。我会永远记住您，夫人，只要努亚堡还剩下哪怕一粒石子。”</FemaleText>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>35</ID>
+      <DefaultText>[EN] [Leave] "Time to find this 'queen' in the 'city of defiance'." 
+[ZH] [离开]“该去找在‘反抗之城’的‘女皇’了。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>36</ID>
+      <DefaultText>[EN] "I could... make arrangements to have it repaired, if it is your will. When it ceased to be the previous master's will, I became powerless to do anything about it, for what am I but the master's instrument? 
+
+"It would take time, but far less than finding another route to Defiance Bay."
+[ZH] “我可以……安排修理，如果这是您的意思。前任主人不再愿意维修后，我就无能为力了。我不过是主人的工具，还能做些什么呢？
+
+“修理需要一些时间，但总比另寻一条去往反抗湾的路线要快得多。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>37</ID>
+      <DefaultText>[EN] "What is the state of the keep?" 
+[ZH] “要塞的状况如何？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>38</ID>
+      <DefaultText>[EN] "Ah, where to begin? Let's see here..." 
+[ZH] “啊，从何说起呢？让我看看……”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>39</ID>
+      <DefaultText>[EN] As you come to the end of the great hall, you perceive an inviting warmth radiating from a grand throne wrought out of marble, its masterful artistry out of place amidst the castle's more practical stonework. The veiled face of a woman is carved above the throne's backing, watching over the room with hollow eyes.
+
+At your approach, you feel the warmth fluctuate, as though stirring. A voice rings out from the carving, permeating the fortress through stone and air.
+[ZH] 走过雄伟的大厅，来到尽头。一座由大理石雕琢而成的宏伟宝座映入眼帘。宝座的精美雕工与城堡中其他实用的石砌建筑格格不入。宝座的靠背上雕刻着一位女性的面纱，她空洞的双眼注视着房间。
+
+当你走近时，你感觉到王座散发出的温暖似乎在波动，仿佛在苏醒。一个声音从雕刻中传出，穿透石头和空气，回荡在整个城堡中。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>40</ID>
+      <DefaultText>[EN] "As am I. If you should happen to find him, I would be glad to know of it. Each day his absence brings new dust to my halls, new cracks to my stones. It's- it's shameful is what it is. The erl would never have let it come to this.
+
+"You are free to search for him here. I will unbar the way."
+[ZH] “我也一样。如果你碰巧找到了他，请告诉我。他不在的每一天，我的大厅就多一层尘埃，我的石头就多一丝缝隙。这实在是……很不体面。伯爵绝不会愿看到这里变成这样的。
+
+“你可以在这里自由搜索他。我会为你打开门。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>41</ID>
+      <DefaultText>[EN] "You said these were your halls?"
+[ZH] “你说这些是‘你的’大厅？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>42</ID>
+      <DefaultText>[EN] "Not as a land is its lord's. More... as a child is its mother's. This castle was my design, you see. The erl appointed me to do it. I was... getting on in years. I knew it would be my only chance to build something magnificent."
+[ZH] “并不像领地是它的领主‘的’那样。而更像是……孩子是其母亲‘的’。您瞧，这座城堡是我设计的。伯爵委托我建造它时，那时我已经……年事已高。我知道这将是我唯一一次建造宏伟建筑的机会。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>43</ID>
+      <DefaultText>[EN] "Tell me more about Maerwald."
+[ZH] “请告诉我更多关于梅沃德的事。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>44</ID>
+      <DefaultText>[EN] "He was a great man. He came here one day, young with long hair and polished armor, and he banished the dark things that had come to lurk in this place after centuries of neglect.
+ 
+"He could see the beauty of this place. The way it had been. So he claimed it for his own when no one else would take it. We worked together to restore it."
+[ZH] “他是个伟大的人。他年轻时来到这里，留着长发，穿着光鲜的盔甲，他驱逐了那些在城堡荒废了几个世纪后潜伏在这里的黑暗生物。
+
+“他看到了这个地方的美丽。它曾经的风姿。所以当没有其他人愿意接受它时，他宣称它属于自己。接着我们一起努力来复原它。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>45</ID>
+      <DefaultText>[EN] "Any idea where I can find Maerwald?"
+[ZH] “你知道我在哪能找到梅沃德吗？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>46</ID>
+      <DefaultText>[EN] "I can feel his presence faintly somewhere deeper inside the keep. But he uses his gifts to confound me, and my senses are dulled while he does so. I only wish I could know his mind."
+[ZH] “我可以微弱地感觉到，他就在城堡的深处。但他用他的天赋来迷惑我，而他在这么做时，我的感知也会变迟钝。我真希望我能知道他究竟在想什么。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>47</ID>
+      <DefaultText>[EN] "Farewell."
+[ZH] “再会吧。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>48</ID>
+      <DefaultText>[EN] "The Watcher returns. Well, one of them, at least. Have you had any luck finding Maerwald?" 
+[ZH] “灵视者回来了。唔，至少是其中一个。你运气如何，找到梅沃德没有？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>49</ID>
+      <DefaultText>[EN] The energy seems all at once to drain from the air. "I see.
+
+"If it's Defiance Bay you seek, I'm sorry to tell you that you've come a long way for nothing. The Eastern Barbican collapsed decades ago, and Maerwald never got around to rebuilding it. The road here is a dead end. He got as far as gathering materials before his mind became... preoccupied."
+[ZH] 空气中的能量一下子似乎都消失了。“我明白了。
+
+“如果您要找的是反抗湾，很遗憾地告诉您，您白跑一趟了。东城门几十年前就塌了，梅沃德大人一直没空重建。那条路现在是条死路。他有收集到一些材料，但后来就……分心了。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>50</ID>
+      <DefaultText>[EN] "How do I repair the barbican?"
+[ZH] “我该怎么修理门楼？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>51</ID>
+      <DefaultText>[EN] "Maerwald set aside materials for the barbican, and they are still available to you. In the future, if you wish to make further repairs to the keep, we will need coin for supplies and labor."
+[ZH] “梅沃德大人为门楼准备了一些材料，您现在还可以使用。如果您以后还想进一步修缮城堡，我们需要钱来购买材料和雇佣工人。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>52</ID>
+      <DefaultText>[EN] "Maerwald kept a ledger, as it happens, and I have taken the liberty of updating it... You could take a look, if you wish?"
+[ZH] “说来也巧，梅沃德留下了账簿，我已经擅自更新过了……您要是愿意，可以看看。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>53</ID>
+      <DefaultText>[EN] "I have other questions."
+[ZH] “我还有其它问题。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>54</ID>
+      <DefaultText>[EN] "Yes? How can I help?"
+[ZH] “请问您想问什么？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>57</ID>
+      <DefaultText>[EN] "You - you've done it. I felt the change from here. It's as if there was a noise - a voice, underlying every sound in the keep, and I had simply ceased to notice... The silence now seems almost strange."
+[ZH] “您……您成功了。我从这里就感受到变化了。就好像有一种声音……一种底蕴，贯穿了城堡里的每一个声音，而我只是习惯了没有注意到它……现在的寂静反而显得有些奇怪。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>58</ID>
+      <DefaultText>[EN] "My lord, you seem to have received a letter. From a rather unpleasant messenger, I have to say. Still, I have it here, and I can relay the contents to you if you wish."
+[ZH] “大人，您好像收到了一封信。说实话，送信的人看起来不太友善。不过，信已经送到这里了，如果您愿意，我可以把内容转告给您。”</DefaultText>
+      <FemaleText>[EN] "My lady, you seem to have received a letter. From a rather unpleasant messenger, I have to say. Still, I have it here. I can relay the message if you wish." 
+[ZH] “夫人，您好像收到了一封信。说实话，送信的人看起来不太友善。不过，信已经送到这里了，如果您愿意，我可以把内容转告给您。”</FemaleText>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>59</ID>
+      <DefaultText>[EN] "What did the messenger want?" 
+[ZH] “信使想要什么？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>60</ID>
+      <DefaultText>[EN] "I can't be troubled with this right now." 
+[ZH] “现在我没空处理这个。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>61</ID>
+      <DefaultText>[EN] "To issue a challenge, it seems. Not his own, but on behalf of his lord. It seems you've made an enemy, I'm afraid. This Lord Raedric seems to be very angry with you." 
+
+"He demands that you face him at his keep, and has threatened to attack Caed Nua until you do so. He has a touch of the dramatic in him, I have to say." 
+[ZH] “似乎是来下战帖的。不是他自己的，而是代表他的主人。恐怕您已经树敌了。这个叫瑞德利克的领主似乎对您非常生气。
+
+“他要求您到他的城堡去面对他，并威胁说如果您不这么做，他就会攻打努亚堡。我不得不说，他有点戏剧化。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>62</ID>
+      <DefaultText>[EN] "About that mysterious missive..."
+[ZH] “关于那封神秘的信……”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>63</ID>
+      <DefaultText>[EN] "Oh, yes - would you like me to relay the message now?" 
+[ZH] “啊，是的——您现在想让我传达消息吗？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>64</ID>
+      <DefaultText>[EN] "Of course, of course. Another time, then."
+[ZH] “当然，当然。那我们改天再说吧。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>65</ID>
+      <DefaultText>[EN] "Another Watcher in Caed Nua. Glowing very brightly indeed to these eyes. What strange happenstance."
+[ZH] “努亚堡又出现了一位灵视者。阁下的光芒真是耀眼夺目，真是奇特的缘分。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>66</ID>
+      <DefaultText>[EN] "I'm looking for Maerwald."
+[ZH] “我在找梅沃德。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>67</ID>
+      <DefaultText>[EN] "What erl were you speaking of?"
+[ZH] “你在说的是什么伯爵？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>68</ID>
+      <DefaultText>[EN] "Are you imprisoned in that throne?"
+[ZH] “你被囚禁在宝座里吗？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>69</ID>
+      <DefaultText>[EN] "When it was built I couldn't bring myself to part from it. To go back to my lonely home. I begged the erl to let me stay, to take care of it. It was all I wanted, and he granted it.
+
+"Years later, when Berath's Usher finally came calling, I begged the erl to find a way to let me remain. And so he did."
+[ZH] “城堡建成后，我舍不得离开它，也不想回到我那孤独的家。我恳求伯爵让我留下，照顾它。这是我唯一的愿望，他也答应了。
+
+“多年后，当贝拉斯的引魂人终于来临时，我又恳求伯爵想办法让我留下来。最后，他做到了。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>70</ID>
+      <DefaultText>[EN] "But he began to grow distant some time ago. He never told me why. He retreated deeper and deeper into the keep, never leaving, sending servants for food, hiding himself from my sight. The restorations stopped." The voice gives a wistful sigh.
+
+"Now to look at the place, you'd never know the progress we'd made. In most places it's worse than it ever was. And all I can do is watch it crumble around me."
+[ZH] “可是，不知从何时起，他开始变得疏远。他从不告诉我为什么。他越躲越深，从不离开城堡，只派仆人去取食物，也不让我见他。城堡的修缮工程也停了下来。”那声音发出了一阵充满了惆怅的叹声。
+
+“如今看看这里，你根本看不出来我们曾经做过的努力。大多数地方都比以前更糟了。而我能做的，只是眼睁睁地看着它在我周围崩塌。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>71</ID>
+      <DefaultText>[EN] "The Erl of Yenwood. The original, in fact, when Dyrwood was a colony. He found this site, the only ruin Eir Glanfath refused to defend, and he believed its wealth would be great. The keep was his way of defending his family's claim, and that claim became his obsession. He had to know what lay beneath."
+[ZH] “望林郡的伯爵。事实上是最初的伯爵，那时鹿林还是个殖民地。他发现了这个地点——艾尔·格兰芬瑟人唯一拒绝保卫的遗迹，而他相信这里有着大量的财富。这个要塞是他用来防范他的家族声明所有权的手段，而该声明成了他的执念。他必须要知道下面有什么。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>72</ID>
+      <DefaultText>[EN] "Imprisoned? At times it feels that way, I suppose. But it's more that I reside here.
+
+"The throne was brought up from the ruins. One of the first things they found. As a last favor to a dying woman, the erl arranged for me to be moved into it. Adra is an accommodating vessel for a soul."
+[ZH] “囚禁？有时候我的确这么觉得。但更多时候我觉得我是居住在这里。
+
+“这个宝座是从遗迹中搬上来的。他们所发现的第一批东西之一。作为对一名将死的女士的最后善举，伯爵安排我进入其中。魂珀是灵魂的一种寄宿容器。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>73</ID>
+      <DefaultText>[EN] "He devoted his life to excavating the ruins below the keep. They had been sealed with rock and soil. Deliberately, it would seem."
+
+"Years passed, and with them the erl. He dug his entire life and never found what he sought. His obsession became his son's, and his son's son's. And one day, that young erl broke through."
+[ZH] “他毕生致力于挖掘城堡下方的遗迹。那些遗迹当时被岩石和泥土封住了，看起来像是故意封上的。
+
+“一晃眼，多年过去了，老伯爵也去世了。他挖了一辈子，却始终没有找到他所寻求的东西。他的执念成了他儿子、孙子的执念。终于有一天，那位年轻的伯爵成功突破了。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>74</ID>
+      <DefaultText>[EN] "What did he find?"
+[ZH] “他发现了什么？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>75</ID>
+      <DefaultText>[EN] "I'd like to ask you something else."
+[ZH] “我想问你别的问题。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>76</ID>
+      <DefaultText>[EN] "An endless maze, incomprehensible in its construction. But he would never come to learn more than that. Vile things had taken residence there. Vile and dangerous. They poured up through the keep and slew its residents, the erl among them."
+[ZH] “一个无尽的迷宫，其构造令人费解。但他也再也没有机会了解更多了。邪恶的生物已经在那儿安了家。邪恶而危险。他们倾巢而出，经过要塞各处，杀掉了要塞的居民，而伯爵也在其中。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>77</ID>
+      <DefaultText>[EN] "After that the keep remained abandoned. Unused. Wasted. Maerwald's mastery of this place was the first hope I'd had in two hundred years. How I've longed to see it as it once was."
+[ZH] “从那以后，城堡一直被废弃着。没有人使用它，荒废了。梅沃德掌控这个地方，是我两百年来第一次感到有希望。我是多么期盼它恢复昔日的风貌。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>78</ID>
+      <DefaultText>[EN] "Oh it's not as confining as it seems. I can feel the whole keep from here, and all things that are tied to it. There's something about this throne and its construction. Or maybe it's something about this place."
+[ZH] “哦，其实并没有想像中那么局促。我可以在这里感受到整个城堡，以及与它关联的一切。这宝座的构造很特别。或者，也许是这个地方本身很特别。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>79</ID>
+      <DefaultText>[EN] "I can only guess why this all has happened. I fear I've wronged the gods, putting this place here, and they've doomed me to watch it wear away into dust. To witness my own folly."
+[ZH] “我只能猜测这一切为何发生。我恐怕我得罪了神祇，将此地创建在此，而他们注定我要看着它化为尘土。见证我自己的愚蠢。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>80</ID>
+      <DefaultText>[EN] "He gave me no choice."
+[ZH] “他让我别无选择。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>81</ID>
+      <DefaultText>[EN] "The old fool was barking mad. I did him a favor."
+[ZH] “那个老糊涂真是疯了，我算是帮他个忙。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>82</ID>
+      <DefaultText>[EN] "Several of him."
+[ZH] “有好几个‘他’。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>83</ID>
+      <DefaultText>[EN] The steward is silent a moment. The air seems to chill.
+
+"It saddens me to hear it. But part of me is grateful to no longer have to wait and worry in darkness."
+[ZH] 管家沉默了一会儿，空气似乎变得更冷了。
+
+“听到这个消息我感到很难过。但有一部分我感到庆幸，因为我不用再在黑暗中等待和担忧了。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>84</ID>
+      <DefaultText>[EN] "This place has always known its master, long as it's had one. It has a will all its own, which has little to do with the castle and much to do with the land it's built on. It looks to you as Maerwald's successor now, whether you care for it or not.
+
+"A dubious honor, inheriting a fortress both broken and cursed. But in the right hands it could be so much more! If you had only seen it in its day.
+
+"Will you- will you stay?"
+[ZH] “这地方总能知道它的主人，只要它有一位主人的话。它有自己的意志，这与城堡本身关系不大，而与它所建之上的土地息息相关。如今，它将您视为梅沃德的继承者，无论您是否愿意。
+
+“继承一座既破败又诅咒的堡垒，的确是一个模棱两可的荣耀。但在合适的人手中，它将会焕发出新的光彩！要是您可以看到它曾经的辉煌就好了。
+
+“您……您会留下吗？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>86</ID>
+      <DefaultText>[EN] "Maerwald said that I must go to the 'city of defiance' in search of 'the queen.'"
+[ZH] “梅沃德说，我必须去‘反抗之城’寻找‘女王’。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>90</ID>
+      <DefaultText>[EN] "You must know, this queen you're looking for... Defiance Bay has no queen. The mecwyns of Aedyr haven't reigned here since the war.
+
+"The only queen with any power there is Woedica. I am told they erected an exquisite temple in her honor there, but I was never able to see it."
+[ZH] “您有所不知，您要找的这位女王……反抗湾根本没有女王。自从战争之后，聚鹿的耀后就不再统治这里了。
+
+“唯一拥有权力的女王，那就只有娥狄卡一个了。据说他们在那里为她建造了一座精美的神殿，但我从未有机会亲眼目睹。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>91</ID>
+      <DefaultText>[EN] "Take care in your search. Many dangers lie in wait here."
+[ZH] “在您的搜索过程中要小心。这里潜伏着许多危险。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>92</ID>
+      <DefaultText>[EN] "Caed Nua will remain yours. It... could be great again... if you should wish it. Should we rebuild, you'll swiftly find that people will be drawn to your service."
+[ZH] “努亚堡将永远属于您。它……如果您愿意，它就能重现昔日辉煌。重建之后，您很快就会发现，人们会纷纷投奔您的麾下。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>93</ID>
+      <DefaultText>[EN] "That's not possible. Lord Raedric is dead. I saw to that." 
+[ZH] “这不可能。瑞德利克领主已经死了，我亲手杀了他。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>94</ID>
+      <DefaultText>[EN] "This must be some kind of trick." 
+[ZH] “这肯定是某种恶作剧。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>95</ID>
+      <DefaultText>[EN] "I never turn down a challenge." 
+[ZH] “我从不拒绝挑战。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>96</ID>
+      <DefaultText>[EN] "Oh, the messenger was very clear. Or perhaps I should say the letter was. Have a look, if you like." 
+
+"I suppose it might be some kind of jest. Rather poor taste, isn't it?"
+[ZH] “哦，送信的人说得很清楚。或者我应该说信上写得很清楚。你要不要看看？
+
+“我猜这可能是某种恶作剧吧。品味还真是差劲啊。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>97</ID>
+      <DefaultText>[EN] "Was there anything else I could do for you?" 
+[ZH] “还有别的什么是我能为你做的吗？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>98</ID>
+      <DefaultText>[EN] "Who's that speaking?" 
+[ZH] “谁在说话？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>99</ID>
+      <DefaultText>[EN] "You know what I am?" 
+[ZH] “你知道我是谁？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>100</ID>
+      <DefaultText>[EN] "I'm sorry if I startled you. I'm afraid my manners have been slipping. I haven't had much opportunity for introductions, lately." 
+
+"In any case, I assume you're here looking for Maerwald."
+[ZH] “惊扰到您真是抱歉。恐怕我最近礼数不周。最近不太有机会自我介绍。
+
+“总之，我猜您是来找梅沃德的吧？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>101</ID>
+      <DefaultText>[EN] "One could hardly mistake it. You're burning like a candle. Of course, I also know what to look for.
+
+"In any case, I assume you're here looking for Maerwald?" 
+[ZH] “您身上光芒四射，就像一盏明灯，很难不注意到。况且，我也知道该注意什么。
+
+“不过，我想您一定是来找梅沃德吧？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>102</ID>
+      <DefaultText>[EN] "I've always wanted my own keep. Even if it is a little cursed." 
+[ZH] “我一直想要个我自己的要塞。哪怕它有点被诅咒了。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>103</ID>
+      <DefaultText>[EN] "He doesn't appear to be the kind to take 'no' for an answer, as it happens. I hope you'll be cautious, my lord. I don't know why this man means you harm, but he seems rather determined." 
+[ZH] “说实话，他不像是会轻易接受‘不’字的人。我希望能谨慎行事，大人。我不知道这人为何要对您不利，但他似乎决心已定。”</DefaultText>
+      <FemaleText>[EN] "He doesn't appear to be the kind to take 'no' for an answer, as it happens. I hope you'll be cautious, my lady. I don't know why this man means you harm, but he seems rather determined." 
+[ZH] “说实话，他不像是会轻易接受‘不’字的人。我希望能谨慎行事，夫人。我不知道这人为何要对您不利，但他似乎决心已定。”</FemaleText>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>104</ID>
+      <DefaultText>[EN] "So I have heard. I am sure you will prevail, but I trust you will take precautions, even so. He seemed very intent on causing you harm." 
+[ZH] “这是我听说的。我相信您一定能战胜他，但还是请您多加防范。他似乎很想要伤害您。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>105</ID>
+      <DefaultText>[EN] "What do I want with a ruin?"
+[ZH] “我要一座废墟有什么用？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>106</ID>
+      <DefaultText>[EN] The energy seems all at once to drain from the air. "It... is your decision, of course."
+
+"The keep knows you for its master, all the same. Given time, it could be a place you would be proud of." 
+
+"It only needs a guiding hand." 
+[ZH] 空气中的能量似乎一下子消失了。“这……当然是您的决定。
+
+“无论如何，城堡都知道你是它的主人。假以时日，它将成为您会感到骄傲的地方。
+
+“它只需要一个引导它的人。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>107</ID>
+      <DefaultText>[EN] You feel that same emanation of warmth, an energy in the air. "Then it is yours, my lord! I cannot begin to tell you how glad - that is, how good it is to know that the keep is in capable hands once again." 
+[ZH] 你感受到了同样的温暖在流动，空气中有一股能量。“那么，它是您的了，大人。我无法向您表达我有多么高兴。也就是说，知道城堡再次落入有能力的人手中是多么好的事情。”</DefaultText>
+      <FemaleText>[EN] You feel that same emanation of warmth, an energy in the air. "Then it is yours, my lady! I cannot begin to tell you how glad - that is, how good it is to know that the keep is in capable hands once again." 
+[ZH] 你感受到了同样的温暖在流动，空气中有一股能量。“那么，它是您的了，夫人。我无法向您表达我有多么高兴。也就是说，知道城堡再次落入有能力的人手中是多么好的事情。”</FemaleText>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>108</ID>
+      <DefaultText>[EN] "I suppose I should mention, first, that if you mean to travel to Defiance Bay for supplies, there has been a... complication, of a kind." 
+
+"The Eastern Barbican collapsed decades ago, and Maerwald never got around to rebuilding it. The road here is a dead end. He got as far as gathering materials before he became...preoccupied." 
+[ZH] “您要是打算去反抗湾采购物资，我得先跟您说一声，这恐怕有……一点麻烦。
+
+“东城门几十年前就塌了，梅沃德大人一直没空重建。那条路现在是条死路。他有收集到一些材料，但后来就……分心了。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>109</ID>
+      <DefaultText>[EN] "If you truly do mean to continue on, I should mention, first, that you'll find the road barred to you." 
+
+"The Eastern Barbican collapsed decades ago, and Maerwald never got around to rebuilding it. The road here is a dead end. He got as far as gathering materials before his mind became... preoccupied." 
+[ZH] “您要是真打算继续走下去，我可得先跟您说声，前面路不通。
+
+“东城门几十年前就塌了，梅沃德大人一直没空重建。那条路现在是条死路。他有收集到一些材料，但后来就……分心了。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>110</ID>
+      <DefaultText>[EN] "Let me see what repairs I can make." 
+[ZH] “让我看看我能修复些什么。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>111</ID>
+      <DefaultText>[EN] "Not right now." 
+[ZH] “暂且不了。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>112</ID>
+      <DefaultText>[EN] "As you like. Another time, then."
+[ZH] “随你喜欢。那么，下次吧。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>113</ID>
+      <DefaultText>[EN] "...You should know, however, that the position does come with some risk. Your name will grow in fame, and you must contend with threats to the keep. And then... there are other things." 
+[ZH] “……不过，您要知道，这个位置也伴随着一些风险。您的名声会越来越大，您必须应对对城堡的威胁。还有……还有其他一些事情。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>116</ID>
+      <DefaultText>[EN] "Maerwald's curse was his own - a Watcher's curse. But his predecessors have not fared better. There is a... presence, within the keep. Or rather, far beneath it." 
+[ZH] “梅沃德的诅咒是他自身的——一名灵视者的诅咒。但他的前任也好不到哪里去。在城堡里有着一个……存在。准确来说，是在城堡之下深处。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>120</ID>
+      <DefaultText>[EN] "What did you mean when you said this keep was cursed?" 
+[ZH] “你说要塞被诅咒了，是什么意思？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>123</ID>
+      <DefaultText>[EN] "You have done what the erls, their descendants, and hosts of explorers could not. There is nobody left to challenge your claim. You are well and truly Master of Caed Nua."
+
+"We have known that from the beginning, of course. But now all the world will know, and share my pride in your accomplishments." 
+[ZH] “您做到了连历代伯爵、他们的后裔和无数探险家都无法做到的事情。现在，再也没有人可以挑战您的地位了。您是名副其实的努亚堡主人。
+
+“当然，我们从一开始就知道您会成功。但现在，全世界都会知道，并和我一起为您的成就感到骄傲。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>124</ID>
+      <DefaultText>[EN] "Word of Caed Nua is spreading far and wide. I expect we'll be receiving visitors from every corner of the world, soon!" 
+
+"It's... I can't tell you how wonderful it is, seeing this place restored to its original grandeur." 
+[ZH] “努亚堡的名声可是传遍了四面八方。我预计很快就会有来自世界各地的访客到来！
+
+“这真是……看到这个地方恢复了昔日的辉煌，真是令人感到无比的欣慰啊。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>125</ID>
+      <DefaultText>[EN] "Thank you, my lord. This keep only reflects what you have done for us. A... monument, if you will." 
+
+"...I've kept you too long, haven't I? I'll give you my report." 
+[ZH] “谢谢您，大人。这座城堡只是反映了您为我们所做的一切。可以说是……一座纪念碑啊。
+
+“……我是不是占用了您太长时间？我这就来向您报告。”</DefaultText>
+      <FemaleText>[EN] "Thank you, my lady. This keep only reflects what you have done for us. A...monument, if you will." 
+
+"...I've kept you too long, haven't I? I'll give you my report." 
+[ZH] “谢谢您，夫人。这座城堡只是反映了您为我们所做的一切。可以说是……一座纪念碑啊。
+
+“……我是不是占用了您太长时间？我这就来向您报告。”</FemaleText>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>126</ID>
+      <DefaultText>[EN] "I have to say, my lord, you've done an impressive job of restoring the keep's defenses. I don't think a mouse could sneak past the walls." 
+[ZH] “大人，我不得不说，您在修复城堡防御工事方面做得非常出色。我看连老鼠都别想偷偷溜进城墙。”</DefaultText>
+      <FemaleText>[EN] "I have to say, my lady, you've done an impressive job of restoring the keep's defenses. I don't think a mouse could sneak past the walls." 
+[ZH] “夫人，我不得不说，您在修复城堡防御工事方面做得非常出色。我看连老鼠都别想偷偷溜进城墙。”</FemaleText>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>127</ID>
+      <DefaultText>[EN] "Well, on to business..." 
+[ZH] “好了，回到正事……”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>128</ID>
+      <DefaultText>[EN] "People are starting to notice your hard work. I daresay we'll have more visitors shortly." 
+
+"I'm... glad you decided to stay on, my lord. It's been difficult, watching this place tumble into decay time and again." 
+[ZH] “大家开始注意到您的努力了。我敢说，不久后我们会有更多的访客。
+
+“我……我很高兴您决定留下来，大人。一次又一次地看着这个地方陷入衰败，真是太难受了。”</DefaultText>
+      <FemaleText>[EN] "People are starting to notice your hard work. I daresay we'll have more visitors shortly." 
+
+"I'm... glad you decided to stay on, my lady. It's been difficult, watching this place tumble into decay time and again." 
+[ZH] “大家开始注意到您的努力了。我敢说，不久后我们会有更多的访客。
+
+“我……我很高兴您决定留下来，夫人。一次又一次地看着这个地方陷入衰败，真是太难受了。”</FemaleText>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>129</ID>
+      <DefaultText>[EN] "To see it restored is... I can imagine the great crowds, the petitioners. Music, perhaps, in the evenings?" 
+
+"Oh, I've gotten carried away, haven't I? Here's the report." 
+[ZH] “能够亲眼目睹它恢复原貌真是……我可以想像到届时将会有络绎不绝的参观者和请愿者。晚上或许还会举办音乐会呢？
+
+“哎呀，我真是想得太远了。言归正传，以下是报告。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>130</ID>
+      <DefaultText>[EN] "I trust all is well, my lord? Please let me know if there's anything I can do to help." 
+[ZH] “大人，您一切可好？若有任何需要，请随时吩咐。”</DefaultText>
+      <FemaleText>[EN] "I trust all is well, my lady? Please let me know if there's anything I can do to help." 
+[ZH] “夫人，您一切可好？若有任何需要，请随时吩咐。”</FemaleText>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>131</ID>
+      <DefaultText>[EN] "It seems your fame is spreading, my lord. I have heard travelers speaking of your accomplishments in Defiance Bay." 
+[ZH] “大人，看来您的声名远播了。我听说有旅人在传颂您在反抗湾的功绩。”</DefaultText>
+      <FemaleText>[EN] "It seems your fame is spreading, my lady. I have heard travelers speaking of your accomplishments in Defiance Bay." 
+[ZH] “夫人，看来您的声名远播了。我听说有旅人在传颂您在反抗湾的功绩。”</FemaleText>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>132</ID>
+      <DefaultText>[EN] "If you'll forgive me saying so, it is a relief to find the keep in the command of someone more connected to the world. It's so easy to let things fall by the wayside..."
+[ZH] “恕我直言，看到堡垒由一位更了解世事的人掌管，我真是松了一口气。不然的话，很容易就会让事情变得一团糟……”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>133</ID>
+      <DefaultText>[EN] "You need not worry, my lord. You have been doing a fine job. I do not think we could have hoped for better... nor would I have dared, before." 
+[ZH] “大人，您不必担心。您做得很好，我认为我们没有理由奢求更好……以前我也不敢这么想。”</DefaultText>
+      <FemaleText>[EN] "You need not worry, my lady. You have been doing a fine job. I do not think we could have hoped for better... nor would I have dared, before." 
+[ZH] “夫人，您不必担心。您做得很好，我认为我们没有理由奢求更好……以前我也不敢这么想。”</FemaleText>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>134</ID>
+      <DefaultText>[EN] "I am certain you are more than up to the task." 
+[ZH] “我敢肯定，您完全可以胜任。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>135</ID>
+      <DefaultText>[EN] "I have some questions." 
+[ZH] “我有些问题要问。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>136</ID>
+      <DefaultText>[EN] "Then I will do all in my power to answer. What would you like to know?" 
+[ZH] “那么，我会尽我所能来回答您的问题。请问您想知道什么？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>137</ID>
+      <DefaultText>[EN] "Was this your keep, once?" 
+[ZH] “这曾经是你的领地吗？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>138</ID>
+      <DefaultText>[EN] "Not as a land is its lord's. More... as a child is its mother's. This castle was my design, you see. The erl appointed me to do it. I was... getting on in years. I knew it would be my only chance to build something magnificent."
+[ZH] “并不像领地是它的领主‘的’那样，而更像是……孩子是其母亲‘的’。您瞧，这座城堡是我设计的。伯爵委托我建造它时，那时我已经…年事已高。我知道这将是我唯一一次建造宏伟建筑的机会。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>139</ID>
+      <DefaultText>[EN] "When it was built I couldn't bring myself to part from it. To go back to my lonely home. I begged the erl to let me stay, to take care of it. It was all I wanted, and he granted it.
+
+"Years later, when Berath's Usher finally came calling, I begged the erl to find a way to let me remain. And so he did."
+[ZH] “城堡建成后，我舍不得离开它，也不想回到我那孤独的家。我恳求伯爵让我留下，照顾它。这是我唯一的愿望，他也答应了。
+
+“多年后，当贝拉斯的引魂人终于来临时，我又恳求伯爵想办法让我留下来。最后，他做到了。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>140</ID>
+      <DefaultText>[EN] "I don't have any more questions." 
+[ZH] “我没有其它问题了。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>141</ID>
+      <DefaultText>[EN] "Was there anything else?" 
+[ZH] “还有别的事吗？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>142</ID>
+      <DefaultText>[EN] "You mentioned an Erl, before." 
+[ZH] “你提过以前的伯爵。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>143</ID>
+      <DefaultText>[EN] "Yes - The Erl of Yenwood. The original, in fact, when Dyrwood was a colony. He found this site, the only ruin Eir Glanfath refused to defend, and he believed its wealth would be great. The keep was his way of defending his family's claim, and that claim became his obsession. He had to know what lay beneath."
+[ZH] “他毕生致力于挖掘城堡下方的遗迹。那些遗迹当时被岩石和泥土封住了，看起来像是故意封上的。
+
+“一晃眼，多年过去了，老伯爵也去世了。他挖了一辈子，却始终没有找到他所寻求的东西。他的执念成了他儿子、孙子的执念。终于有一天，那位年轻的伯爵成功突破了。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>144</ID>
+      <DefaultText>[EN] "He devoted his life to excavating the ruins below the keep. They had been sealed with rock and soil. Deliberately, it would seem."
+
+"Years passed, and with them the erl. He dug his entire life and never found what he sought. His obsession became his son's, and his son's son's. And one day, that young erl broke through."
+[ZH] “他毕生致力于挖掘城堡下方的遗迹。那些遗迹当时被岩石和泥土封住了，看起来像是故意封上的。
+
+“一晃眼，多年过去了，老伯爵也去世了。他挖了一辈子，却始终没有找到他所寻求的东西。他的执念成了他儿子、孙子的执念。终于有一天，那位年轻的伯爵成功突破了。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>145</ID>
+      <DefaultText>[EN] "And he found the Endless Paths waiting for him."
+[ZH] “随后他发现了无终古径。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>146</ID>
+      <DefaultText>[EN] "What did he find?" 
+[ZH] “他发现了什么？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>147</ID>
+      <DefaultText>[EN] "I'd like to ask something else." 
+[ZH] “我想问问其它事。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>148</ID>
+      <DefaultText>[EN] "An endless maze, incomprehensible in its construction. But he would never come to learn more than that. Vile things had taken residence there. Vile and dangerous. They poured up through the keep and slew its residents, the erl among them."
+[ZH] “一个无尽的迷宫，其构造令人费解。但他也再也没有机会了解更多了。邪恶的生物已经在那儿安了家。邪恶而危险。他们倾巢而出，经过要塞各处，杀掉了要塞的居民，而伯爵也在其中。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>149</ID>
+      <DefaultText>[EN] "After that the keep remained abandoned. Unused. Wasted. Maerwald's mastery of this place was the first hope I'd had in two hundred years. How I've longed to see it as it once was."
+[ZH] “从那以后，城堡一直被废弃着。没有人使用它，荒废了。梅沃德掌控这个地方，是我两百年来第一次感到有希望。我是多么期盼它恢复昔日的风貌。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>150</ID>
+      <DefaultText>[EN] "I can only guess why this all has happened. I fear I've wronged the gods, putting this place here, and they've doomed me to watch it wear away into dust. To witness my own folly."
+[ZH] “关于这一切为何发生，我只能猜猜而已。我担心我已经因为在这里施工而招惹了众神，于是他们判处我看着这里破败成灰。以见证我自己的愚行。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>151</ID>
+      <DefaultText>[EN] "Certainly. What would you like to know?" 
+[ZH] “行啊。你想知道些什么？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>152</ID>
+      <DefaultText>[EN] "Now it has a new master, and a second chance....As do I." 
+[ZH] “现在它同我一样，有了新的主人，有了第二次机会。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>154</ID>
+      <DefaultText>[EN] "Yes. An endless maze, incomprehensible in its construction. But he would never come to learn more than that. Vile things had taken residence there. Vile and dangerous. They poured up through the keep and slew its residents, the erl among them." 
+[ZH] “一个无尽的迷宫，其构造令人费解。但他再也没能取得更多的进步了。邪恶的生物已经在那儿安了家。邪恶，而且危险。他们倾巢而出，经过要塞各处，杀掉了要塞的居民，而伯爵也在其中。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>155</ID>
+      <DefaultText>[EN] "You have avenged those deaths, and I thank you for it. I can only hope their souls have found peace, or else new lives, out in the world somewhere." 
+[ZH] “你为那些人报了仇，我对此表示感谢。我希望他们的灵魂能够安息，或者在其它地方找到新生。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>156</ID>
+      <DefaultText>[EN] "After the attack, the keep remained abandoned for two hundred years. When Maerwald arrived, I hoped that I might finally see the keep restored." 
+[ZH] “在那次袭击后，要塞就一直被遗弃了两百多年。当梅沃德到来时，我期望我终于有可能看到要塞被复原了。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>157</ID>
+      <DefaultText>[EN] "It seems I was mistaken - for you have been the salvation of this place, not he. I thought the curse upon this place would never fall. That I would watch the very stones wear away into dust." 
+[ZH] “看起来我弄错了——是你才是这个地方的救星。我还以为这地的诅咒永远不会散去。以为会看着这地的一切任由时间消磨，化为尘土。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>158</ID>
+      <DefaultText>[EN] "In restoring the keep... my great design... you have restored my purpose. Your name, your soul, is writ upon the very stone. I know Caed Nua will not fall again." 
+[ZH] “这要塞是我的设计。你在恢复了它的同时，也恢复了我的存在意义。你的名字，你的灵魂，都被写在这块石头上。我知道努亚堡不会再次倒下了。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>159</ID>
+      <DefaultText>[EN] "Are you imprisoned in that throne?" 
+[ZH] “你被囚禁在宝座里吗？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>160</ID>
+      <DefaultText>[EN] "Imprisoned? At times it feels that way, I suppose. But it's more that I reside here.
+
+"The throne was brought up from the ruins. One of the first things they found. As a last favor to a dying woman, the erl arranged for me to be moved into it. Adra is an accommodating vessel for a soul."
+[ZH] “囚禁？有时候我的确这么觉得。但更多时候我觉得我是居住在这里。
+
+“这个宝座是从遗迹中搬上来的。他们所发现的第一批东西之一。作为对一名将死的女士的最后善举，伯爵安排我进入其中。魂珀是灵魂的一种寄宿容器。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>161</ID>
+      <DefaultText>[EN] "Oh it's not as confining as it seems. I can feel the whole keep from here, and all things that are tied to it. There's something about this throne and its construction. Or maybe it's something about this place."
+[ZH] “哦，它没有看起来那么局促。我能从这儿感觉到整个要塞，以及所有与之关联的东西。这个宝座和它的构造有某种力量。或者可能是这个地方有某种力量。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>162</ID>
+      <DefaultText>[EN] "There is some kind of barrier blocking passage down below. Where does it lead?" 
+[ZH] “有某种屏障堵住了下方的信道。那它通往哪里？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>163</ID>
+      <DefaultText>[EN] "At least, such has been the conclusion drawn by all who have come to this place, for what spirits still linger in the Endless Paths oft speak of a Master Below."
+[ZH] “至少，那是来到这个地方的所有人所得出的结论。游荡在无终古径的灵体经常谈起一位‘下域之主’。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>165</ID>
+      <DefaultText>[EN] "I could not say with any certainty. I believe it must be tied to the man said to have been the architect of the Endless Paths - the Engwithan tyrant, Od Nua. Some claim his spirit endures - or at least has laid a curse upon the site." 
+[ZH] “我也不确定。不过这一定同英格维仙暴君——奥德·努亚有关，据说他是无终古径的建筑师。有人说他的灵体仍健在。即便不在，起码也给此地下了诅咒。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>166</ID>
+      <DefaultText>[EN] "The ruins were built, it is said, by a powerful Engwithan, named Od Nua, who ruled there until his people turned against him. They destroyed his 'Endless Paths', and filled many of the upper tunnels in with soil and stone." 
+[ZH] “据说，那遗迹由极有权力的英格维仙人，奥德·努亚所造。在他的人民造反之前，他一直统治着那里。那些人摧毁了‘无终古径’，并用石土封堵了上层地道。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>167</ID>
+      <DefaultText>[EN] "You may have seen, while below, the hand of the great statue Od Nua constructed. ...Perhaps it is a statue of Od Nua himself?" 
+[ZH] “您在下面时，或许已经看过那座由奥德·努亚建造的巨大雕像的巨手了……您觉得那会是奥德·努亚本人的雕像吗？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>168</ID>
+      <DefaultText>[EN] "Of course you are! The keep would have no other... but the Endless Paths are a different thing entirely. It is unfortunate, really, that they are so closely entwined." 
+[ZH] “您当然是！除了您之外，没有人能当此大任……但无终古径则是完全不同的东西。说来也真是遗憾，两者竟然如此紧密地交织在一起。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>169</ID>
+      <DefaultText>[EN] "If the Master Below is not dealt with... there will always be a threat to the keep from within." 
+
+"I... I know it is much to take in. But if you would remain - if you would be lord of this place... then I can only advise you to seek out this foe before it destroys you." 
+[ZH] “如果不解决掉那个下域之主……城堡内部将永远存在威胁。
+
+“我知道，这些消息有点多了，消化不过来。但如果您想继续留在此处，成为这里的主人……我只能建议您在它毁灭您之前，先找出这个敌人。”</DefaultText>
+      <FemaleText>[EN] "If the Master Below is not dealt with... there will always be a threat to the keep from within." 
+
+"I... I know it is much to take in. But if you would remain - if you would master this place... then I can only advise you to seek out this foe before it destroys you." 
+[ZH] “如果不解决掉那个下域之主……城堡内部将永远存在威胁。
+
+“我知道，这些消息有点多了，消化不过来。但如果您想继续留在此处，成为这里的主人……我只能建议您在它毁灭您之前，先找出这个敌人。”</FemaleText>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>170</ID>
+      <DefaultText>[EN] "You will? I... You have my full support in this, my lord, and I shall see that the way is opened for you. But I must warn that it will not be an easy task. Many have gone before you... I worry that you, too, may fall prey to that which took their lives." 
+[ZH] “您真的决定要这么做吗？我……我会全力支持您，大人，并且会为您排除万难。但我要提醒您，这可不是件容易的事。在您之前，已经有很多人尝试过，但都失败了……我担心您也会步上他们的后尘。”</DefaultText>
+      <FemaleText>[EN] "You will? I... You have my full support in this, my lady, and I shall see that the way is opened for you. But I must warn that it will not be an easy task. Many have gone before you... I worry that you, too, may fall prey to that which took their lives." 
+[ZH] “您真的决定要这么做吗？我……我会全力支持您，夫人，并且会为您排除万难。但我要提醒您，这可不是件容易的事。在您之前，已经有很多人尝试过，但都失败了……我担心您也会步上他们的后尘。”</FemaleText>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>171</ID>
+      <DefaultText>[EN] "That, my lord... leads to the Endless Paths. And the true curse upon this keep. It is what small measure I could take to defend the keep, but in truth it will do little..."
+
+"I can open the way for you, but perhaps you should first be warned..." 
+[ZH] “大人，那个……通往‘无终古径’。而这是本要塞的真正诅咒。那是我所能采取的用来防守要塞的小小措施，但事实上几乎没什么作用……
+
+“我可以为你打开那道路，但您必须做好准备……”</DefaultText>
+      <FemaleText>[EN] "That, my lady... leads to the Endless Paths. And the true curse upon this keep. It is what small measure I could take to defend the keep, but in truth it will do little..."
+
+"I can open the way for you, but perhaps you should first be warned..." 
+[ZH] “夫人，那个……通往‘无终古径’。而这是本要塞的真正诅咒。那是我所能采取的用来防守要塞的小小措施，但事实上几乎没什么作用……
+
+“我可以为你打开那道路，但您必须做好准备……”</FemaleText>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>172</ID>
+      <DefaultText>[EN] [Leave] "Farewell." 
+[ZH] [离开]“再会吧。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>174</ID>
+      <DefaultText>[EN] "If you mean to go there, we can get started right away on repairing the barbican. You need only tell me what you wish to do, and I'll make the necessary arrangements." 
+[ZH] “您要是想去的话，我们可以马上开始修缮门楼。您只需要告诉我您想做什么，我会安排好一切。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>175</ID>
+      <DefaultText>[EN] "I must say, your latest visitor is rather a rowdy individual. I don't believe I've seen anyone quite that inebriated in about a century."
+
+"He's quite the hit with the guards, however... apparently they've got him juggling knives, now." 
+[ZH] “我必须说，您最近的访客是个相当喧闹的人物。近一个世纪来，我从未见过一个如此醉醺醺的人。
+
+“不过，他倒是挺受守卫们欢迎的……据说他们现在正让他表演耍刀呢。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>176</ID>
+      <DefaultText>[EN] "It seems you have quite the esteemed visitor. A veteran of the Saint's War. He's an inspiration to your guards - and makes for fascinating conversation, I've found... I wonder if it wouldn't be worthwhile to have someone take his account down on parchment..." 
+[ZH] “您今天有一位非常尊贵的客人。他是圣战的老兵，您的守卫们都很敬佩他。我和他也聊了几句，真是让人大开眼界…我说，不如找个人把他的经历都记录下来……”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>177</ID>
+      <DefaultText>[EN] "I noticed that a rather important visitor has come to the keep. A dignitary from Aedyr. It rather reminds me of the old days..." 
+
+"In any case, I suppose I should have the servants see to it that he's comfortable." 
+[ZH] “我发现有一位贵客来到了城堡。是来自聚鹿的使节。这让我想起了以前啊……
+
+“总而言之，我得让仆人们去好好招待他。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>178</ID>
+      <DefaultText>[EN] "I'm afraid one of your guests seems to be setting your people on edge... It's just that he's wanted in several cities, you see, and some of them aren't sure he isn't going to swipe their coinpurses. I'm sure you have your reasons for keeping him around, of course." 
+[ZH] “恐怕您的其中一位客人让仆人们有些不安……据我所知，他在几个城市都有通缉令，有些人担心他会偷他们的钱包。当然，您留他在身边一定有您的理由。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>179</ID>
+      <DefaultText>[EN] "My lord! I have heard terrible things - I worried you would not return. Is it true? That there are riots in Defiance Bay?" 
+
+"And... that Aevar Wolf-Grin has been slain?" 
+[ZH] “大人！我听到了可怕的消息，我担心您不会回来。是真的吗？反抗湾发生了暴动？
+
+“还有……艾瓦·狼笑公爵被人杀害了？”</DefaultText>
+      <FemaleText>[EN] "My lady! I have heard terrible things - I worried you would not return. Is it true? That there are riots in Defiance Bay?" 
+
+"And... that Aevar Wolf-Grin has been slain?" 
+[ZH] “夫人！我听到了可怕的消息，我担心您不会回来。是真的吗？反抗湾发生了暴动？
+
+“还有……艾瓦·狼笑公爵被人杀害了？”</FemaleText>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>180</ID>
+      <DefaultText>[EN] "How terrible... But I am glad that you are unharmed, my lord. I can only hope the city recovers." 
+[ZH] “太可怕了……不过，大人您没事真是太好了。我只希望这座城市能早日恢复。”</DefaultText>
+      <FemaleText>[EN] "How terrible... But I am glad that you are unharmed, my lady. I can only hope the city recovers." 
+[ZH] “太可怕了……不过，夫人您没事真是太好了。我只希望这座城市能早日恢复。”</FemaleText>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>181</ID>
+      <DefaultText>[EN] "It's true." 
+[ZH] “是真的。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>182</ID>
+      <DefaultText>[EN] "Yes. And I'll make Thaos pay for what he's done." 
+[ZH] “是的。我会让撒奥斯付出代价的。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>183</ID>
+      <DefaultText>[EN] [Nod.] 
+[ZH] [点头]</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>184</ID>
+      <DefaultText>[EN] "Yes. And good riddance to him." 
+[ZH] “是的。谢天谢地。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>185</ID>
+      <DefaultText>[EN] "I am sure you will, my lord. And much does he deserve it. May the gods harry his every step." 
+
+"I am glad, above all, that you are unharmed. I can only hope that Defiance Bay recovers."
+[ZH] “您一定能成功，大人。他也确实罪有应得。愿诸神在他每一步都降下惩罚。
+
+“最重要的还是，您平安无事真是太好了。但愿反抗湾也能早日恢复。”</DefaultText>
+      <FemaleText>[EN] "I am sure you will, my lady. And much does he deserve it. May the gods harry his every step." 
+
+"I am glad, above all, that you are unharmed. I can only hope that Defiance Bay recovers."
+[ZH] “您一定能成功，夫人。他也确实罪有应得。愿诸神在他每一步都降下惩罚。
+
+“最重要的还是，您平安无事真是太好了。但愿反抗湾也能早日恢复。”</FemaleText>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>186</ID>
+      <DefaultText>[EN] "....I know you aren't one to... mourn such figures, my lord, but... his death threatens to destabilize the region. If nothing else, I worry for the state of the keep, if citizens are turning on outsiders." 
+
+"I'm just glad you seem to be unharmed, my lord. I did worry." 
+[ZH] “……我知道大人您不是那种，会为这种人哀悼的人，但……他的死可能会导致该地区局势不稳。就算不说别的，我也担心城堡的状况，如果市民们开始攻击外来者。
+
+“我只是庆幸您没事，大人。我真的很担心。”</DefaultText>
+      <FemaleText>[EN] "....I know you aren't one to... mourn such figures, my lady, but... his death threatens to destabilize the region. If nothing else, I worry for the state of the keep, if citizens are turning on outsiders." 
+
+"I'm just glad you seem to be unharmed, my lord. I did worry." 
+[ZH] “……我知道夫人您不是那种，会为这种人哀悼的人，但……他的死可能会导致该地区局势不稳。就算不说别的，我也担心城堡的状况，如果市民们开始攻击外来者。
+
+“我只是庆幸您没事，夫人。我真的很担心。”</FemaleText>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>187</ID>
+      <DefaultText>[EN] "My lord! Surely you can't mean that... His death will bring great chaos to the entire region. I only hope that the city recovers." 
+
+"Well, I'm just glad you seem to be unharmed. I did worry." 
+[ZH] “大人！您可不能这么说……他的死会给整个地区带来巨大的混乱。我只希望那座城市能够恢复过来。
+
+“我很庆幸您似乎没有受伤。我真的很担心。”</DefaultText>
+      <FemaleText>[EN] "My lady! Surely you can't mean that... His death will bring great chaos to the entire region. I only hope that the city recovers." 
+
+"Well, I'm just glad you seem to be unharmed. I did worry." 
+[ZH] “夫人！您可不能这么说……他的死会给整个地区带来巨大的混乱。我只希望那座城市能够恢复过来。
+
+“我很庆幸您似乎没有受伤。我真的很担心。”</FemaleText>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>189</ID>
+      <DefaultText>[EN] "The Endless Paths! That, my friend, is where I must go - where we must go, if you will go with me. Whatever devils lie beneath... think too what knowledge we will find! ...Perhaps this Master speaks Aedyran?"
+[ZH] “无终古径！我的朋友，那就是我必须去的地方——我们必须去的地方，如果你希望跟我一起过去的话。无论那里有着什么魔鬼……试想下我们将发现的知识啊！……也许那主人会说聚鹿语？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>190</ID>
+      <DefaultText>[EN] "I, of course, am your faithful servant, and so long as you are master here we shall always be linked. You need not return here, to speak with me. Wherever your travels may take you, you can make your will known to me, if you but reach out." 
+[ZH] “我是你忠诚的仆人，只要你还是此地的主人，我们就会一直关联在一起。你无须回到这里来同我说话。无论你在哪里旅行，只要你触及我，我就会知道你的意愿。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>191</ID>
+      <DefaultText>[EN] "Then we'll get underway at once." The steward's voice belies a giddy excitement. "Know, my lord, that this is but the first and least of a great many undertakings. The keep supported a great many buildings and servants for many years." 
+[ZH] “那么我们立即开工吧。”总管的声音中有着一丝兴奋。“您要知道，这只是众多工程中第一个也是最小的。城堡有着诸多建筑，多年来也供养着诸多仆人。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>192</ID>
+      <DefaultText>[EN] "If you should wish it, we can repair some of the outlying structures, and these will bring you wealth and recognition, drawing people to your service. Rebuilding the defenses will keep your grounds from becoming overrun, as they did under Maerwald's keeping." 
+[ZH] “如果您愿意，我们可以修复一些外围的建筑，这些建筑可以为您带来财富和声誉，吸引人们为您服务。重建防御工事可以防止您的领地被侵占，避免重犯梅沃德管理时所犯的错误。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>193</ID>
+      <DefaultText>[EN] "You need not choose all at once. I am pledged to your aid, and so long as you are master here, we shall always be linked. You need not step upon these grounds to speak with me. Wherever your travels may take you, you can make your will known to me, if you but reach out." 
+[ZH] “您不必一下子就做出决定。我已向您宣誓效忠，只要您是这里的主人，我们就永远联系在一起。您不必亲自来到这里与我说话。无论您走到哪里，只要您宣明，就能让我知道您的意愿。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>194</ID>
+      <DefaultText>[EN] "Oh - but first, of course, the barbican!" 
+[ZH] “哦——不过首先，要重建门楼！”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>195</ID>
+      <DefaultText>[EN] "Let me see what repairs I can make." 
+[ZH] “让我看看我能修复些什么。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>196</ID>
+      <DefaultText>[EN] "Farewell."
+[ZH] “再会吧。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>197</ID>
+      <DefaultText>[EN] "If you instruct me on which repairs you wish to conduct next, I will make the necessary arrangements. These may take some time to finish, but each will provide you with additional resources once they are complete. Given somewhere to place them, we can hire tradesmen - to provide you with supplies or ingredients." 
+[ZH] “只要您指示我接下来要进行哪些修缮，我就会做出必要的安排。这些修缮可能需要一些时间才能完成，但一旦完成，每项修缮都会为您提供额外的资源。如果我们有地方安置商人，我们可以雇佣他们，为您提供补给或原料。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>198</ID>
+      <DefaultText>[EN] "Repairing the keep will raise your prestige... and draw both helpful individuals and unwelcome attention from bandits and opportunists. If we can raise the keep's security in turn, these will become less of a concern." 
+[ZH] “维修城堡将提高您的威望……并吸引到人才，但也会引来强盗和机会主义者。如果我们反过来提高城堡的安全，这些将不再是个问题。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>199</ID>
+      <DefaultText>[EN] "Was there anything else, my lord?" 
+[ZH] “还有什么吩咐吗，大人？”</DefaultText>
+      <FemaleText>[EN] "Was there anything else, my lady?" 
+[ZH] “还有什么吩咐吗，夫人？”</FemaleText>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>200</ID>
+      <DefaultText>[EN] "Yes? How can I help?" 
+[ZH] “请问您想问什么？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>201</ID>
+      <DefaultText>[EN] "Was there anything else, my lord?" 
+[ZH] “还有什么吩咐吗，大人？”</DefaultText>
+      <FemaleText>[EN] "Was there anything else, my lady?" 
+[ZH] “还有什么吩咐吗，夫人？”</FemaleText>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>202</ID>
+      <DefaultText>[EN] "Of course. What would you like to know?" 
+[ZH] “当然可以。请问您想了解什么？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>203</ID>
+      <DefaultText>[EN] "My lord, there is a matter I hesitate to bring up for its probable insignificance, but as the master of this place, I feel you should be informed of all happenings in the surrounding lands.
+
+"There has been word on the roads lately of a robed man with a burning staff who has been harassing travelers near Magran's Fork."
+[ZH] “大人，有一件事我原本犹豫是否要禀告，因为它可能微不足道，但作为这个地方的主人，我觉得您应该知道周围地区发生的一切。
+
+“最近在路上流传着一个消息，说有一个穿着长袍、手持燃烧法杖的男人在玛珈岚岔路附近骚扰旅客。”</DefaultText>
+      <FemaleText>[EN] "My lady, there is a matter I hesitate to bring up for its probable insignificance, but as the mistress of this place, I feel you should be informed of all happenings in the surrounding lands.
+
+"There has been word on the roads lately of a robed man with a burning staff who has been harassing travelers near Magran's Fork."
+[ZH] “夫人，有一件事我原本犹豫是否要禀告，因为它可能微不足道，但作为这个地方的主人，我觉得您应该知道周围地区发生的一切。
+
+“最近在路上流传着一个消息，说有一个穿着长袍、手持燃烧法杖的男人在玛珈岚岔路附近骚扰旅客。”</FemaleText>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>204</ID>
+      <DefaultText>[EN] "Why is this worthy of my time?"
+[ZH] “这为什么值得我花时间去处理？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>205</ID>
+      <DefaultText>[EN] "Can someone else take care of it?"
+[ZH] “就不能让其他人去解决这事吗？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>206</ID>
+      <DefaultText>[EN] "It may not be, which is why I was reluctant to broach the subject. But if he continues to be a problem, travelers may come to avoid the area. He may chase off traders or invited guests."
+[ZH] “可能不值得，所以我才不愿意提起这件事。但如果他继续这样下去，旅客可能会避开这一带。他可能会赶走商人和受邀的客人。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>207</ID>
+      <DefaultText>[EN] "What does he want?"
+[ZH] “他想要什么？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>208</ID>
+      <DefaultText>[EN] "I... do not know, my lord. He merely insults passersby, or threatens them. He is most likely a madman."
+[ZH] “我……不知道，大人。他只是辱骂路人，或者威胁他们。他很可能是个疯子。”</DefaultText>
+      <FemaleText>[EN] "I... do not know, my lady. He merely insults passersby, or threatens them. He is most likely a madman."
+[ZH] “我……不知道，夫人。他只是辱骂路人，或者威胁他们。他很可能是个疯子。”</FemaleText>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>209</ID>
+      <DefaultText>[EN] "He seems to have a talent for combat, my lord. I understand that he insulted a passing cohort of mercenaries, then got the better of them when it came to blows. They, in turn, informed the local constables, who fared no better.
+
+"This may best be handled personally, if you intend to do anything about him at all."
+[ZH] “不过他挺会战斗的，大人。据我了解，他辱骂了一队路过的佣兵，然后在打斗中打败了他们。他们又去通知当地的治安官，但也不敌他。
+
+“如果您打算对他做点什么，这件事最好亲自处理”</DefaultText>
+      <FemaleText>[EN] "He seems to have a talent for combat, my lady. I understand that he insulted a passing cohort of mercenaries, then got the better of them when it came to blows. They, in turn, informed the local constables, who fared no better.
+
+"This may best be handled personally, if you intend to do anything about him at all."
+[ZH] “不过他挺会战斗的，夫人。据我了解，他辱骂了一队路过的佣兵，然后在打斗中打败了他们。他们又去通知当地的治安官，但也不敌他。
+
+“如果您打算对他做点什么，这件事最好亲自处理”</FemaleText>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>210</ID>
+      <DefaultText>[EN] "I'd rather discuss other matters."
+[ZH] “我想讨论其它事。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>211</ID>
+      <DefaultText>[EN] "Of course, my lord."
+[ZH] “没问题，大人。”</DefaultText>
+      <FemaleText>[EN] "Of course, my lady."
+[ZH] “没问题，夫人。”</FemaleText>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>212</ID>
+      <DefaultText>[EN] Trigger Conv Node 212
+[ZH] </DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>213</ID>
+      <DefaultText>[EN] "My lord, I have a letter for you. It was accompanied by a very large sum of coin. I assume you've made some friends in your time abroad." 
+[ZH] “大人，我给你带来一个消息。它伴随着一大笔钱。我猜想你在海外的时候交到了一些朋友。”</DefaultText>
+      <FemaleText>[EN] "My lady, I have a letter for you. It was accompanied by a very large sum of coin. I assume you've made some friends in your time abroad." 
+[ZH] “夫人，我给你带来一个消息。它伴随着一大笔钱。我猜想你在海外的时候交到了一些朋友。”</FemaleText>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>214</ID>
+      <DefaultText>[EN] "Now, then, was there something I can do for you?" 
+[ZH] “那么，我能为你做点什么呢？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>215</ID>
+      <DefaultText>[EN] "I have questions about Concelhaut and the Torn Bannermen."
+[ZH] “我对康赛豪和裂旗团有些问题。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>216</ID>
+      <DefaultText>[EN] "Yes?"
+[ZH] “什么事？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>217</ID>
+      <DefaultText>[EN] "Who is Concelhaut?" 
+[ZH] “康赛豪是谁？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>218</ID>
+      <DefaultText>[EN] "Do you know anything else about these mercenaries?" 
+[ZH] “你还知道其他有关这些雇佣兵的事吗？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>219</ID>
+      <DefaultText>[EN] "A famed archmage. I am given to understand that the Brackenbury Sanitarium puts much stock in his work, as regards the manipulation of the soul. His spells are widely circulated." 
+[ZH] “著名的大法师。按我的理解，蕨堡区疗养院对他的工作非常重视，关于操纵灵魂的方面。他的法术被广泛传播。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>220</ID>
+      <DefaultText>[EN] "But he is poorly regarded in many circles. Some call him a madman, or else cruel and barbarous." 
+
+The Steward pauses. "He must be very old by now. Perhaps that is why the Torn Bannermen believe they can best him."
+[ZH] “但是他在很多圈子内并不受认可。有人叫他疯子，也有人说他残忍、野蛮。”
+
+总管顿了顿。“他现在应该非常老了。或许正因如此，裂旗团才觉得能打败他。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>221</ID>
+      <DefaultText>[EN] "Little enough, I'm afraid. The Torn Bannermen are well-supplied and well-organized, and there are rumors that they are backed by an unknown benefactor." 
+[ZH] “恐怕很少。裂旗团供给充足，纪律严格，还有传言说他们背后有一位不明的赞助者。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>222</ID>
+      <DefaultText>[EN] "They have proved remarkably effective in the past, and they are certainly a threat now." 
+[ZH] “他们过去战绩斐然，如今也是一大威胁。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+  </Entries>
+</StringTableFile>

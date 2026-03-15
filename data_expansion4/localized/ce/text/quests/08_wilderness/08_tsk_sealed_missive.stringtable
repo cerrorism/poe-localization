@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="utf-8"?>
+<StringTableFile xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <Name>quests\08_wilderness\08_tsk_sealed_missive</Name>
+  <EntryCount>11</EntryCount>
+  <Entries>
+    <Entry>
+      <ID>0</ID>
+      <DefaultText>[EN] The Sealed Missive
+[ZH] 密封的信函</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>1</ID>
+      <DefaultText>[EN] Deliver Missive.
+[ZH] 传递信函</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>10000</ID>
+      <DefaultText>[EN] I stumbled across a monk in Elmshore that was attacked by a stelgaer pack. In his last, dying moments, he gave me a sealed missive to deliver on his behalf to the brothers of his order.
+[ZH] 在榆树滨，我偶然遇见了一名遭到狮尾虎群袭击的武僧。在他临终时，他将一封密封的信件交给我，嘱托我代他送给他的同门师兄弟。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>10001</ID>
+      <DefaultText>[EN] I need to deliver the dead monk's missive to members of his order. They should be staying at the Celestial Sapling - an inn located within Twin Elms.
+[ZH] 我必须将这位亡僧的信函送达他所属的教派成员手中。他们应该是在神树幼苗——双榆城里的一家旅店。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>20000</ID>
+      <DefaultText>[EN] I have read the missive the monk carried. Here is what it said:
+
+Rejoice, seekers. The judicious application of pain has loosened the tongue of our informant. The artifact we seek has recently been moved to Elm's Reach - it should be secured in a residence near the entrance of the settlement. The informant suggested it is likely stashed away under the floor. We have endured much in our pursuit of this hallowed relic - soon our efforts will come to fruition. The council of Archmartyrs awaits your triumphant return. Do not fail us.
+[ZH] 我读了武僧的信函。里面写着：
+
+可喜可贺，探求者们！经过审慎的拷问，线人终于松口了。我们苦苦追寻的圣物最近被转移到了榆林地，应该被藏匿在靠近定居点入口的一处住所内。线人透露，它极有可能被藏于地板之下。为了追寻这件圣物，我们已经忍受了太多磨难——很快我们的努力就会开花结果。殉道者议会正翘首以待你们的凯旋归来。切勿辜负我们的期望。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>30000</ID>
+      <DefaultText>[EN] I returned the message, with the seals intact, to the monks.
+[ZH] 我没有动过封蜡，而把信交给了武僧们。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>30001</ID>
+      <DefaultText>[EN] I returned the message to the monks, though I was attacked when it was discovered the seals on the scroll case had been broken.
+[ZH] 我把信件交给了武僧们，但他们发现封蜡有拆封过的痕迹后便对我发起攻击。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>30002</ID>
+      <DefaultText>[EN] Someone critical to the completion of this task has died.
+[ZH] 完成此任务所必需的决定性人物已经死了。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>30003</ID>
+      <DefaultText>[EN] I returned the message to the monks. I was able to read the contents of the message without physically breaking the seals. The monks are none the wiser...
+[ZH] 我把信件交给了武僧们。我成功地读到了里面的内容，而没有破坏外面的封蜡。武僧们一点也没有发觉……</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>30004</ID>
+      <DefaultText>[EN] I reported the monk's death to his brethren, but I lied about the monk giving me anything, and have kept the missive.
+[ZH] 我将武僧的死讯告诉了他的师兄弟，但并没提到关于他给我信的事，我把信函私自留了下来。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>30005</ID>
+      <DefaultText>[EN] I returned the message to the monks. Though I read the missive, I was able to convince the monks that I was not the one who broke the seal.
+[ZH] 我把信函交给了武僧们。虽然我读了那封信，但我成功地说服武僧们相信，拆信的人不是我。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+  </Entries>
+</StringTableFile>

@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<StringTableFile xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+	<Name>quests\px2_bounties\px2_00_tsk_boss_deadfire</Name>
+	<NextEntryID>1</NextEntryID>
+	<EntryCount>7</EntryCount>
+	<Entries>
+		<Entry>
+			<ID>0</ID>
+			<DefaultText>悬赏：拜罗德</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>1</ID>
+			<DefaultText>杀了拜罗德并带回他的头颅。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>2</ID>
+			<DefaultText>将拜罗德的头带给坚忍村的阿丝卡。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>10000</ID>
+			<DefaultText>拜罗德，一名来自亡焰列岛的臭名昭著的海盗，为了英格维仙的宝藏，正在洗劫艾尔·格兰芬瑟的遗迹。艾尔·格兰芬瑟的六大部落想要立刻阻止他的亵渎行为。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>10001</ID>
+			<DefaultText>拜罗德最后一次是在鹿滩和卡利班·里格之间被目击到。尖牙已经派遣了他们最好的人去对抗他了，但是无济于事。他们极度渴望有人能够阻止他对遗迹的侮辱。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>10002</ID>
+			<DefaultText>阿丝卡拥有悬赏拜罗德的钱。她只是需要他死亡的证明。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>30000</ID>
+			<DefaultText>我领取了拜罗德的悬赏。</DefaultText>
+			<FemaleText/>
+		</Entry>
+	</Entries>
+</StringTableFile>

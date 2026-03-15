@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="utf-8"?>
+<StringTableFile xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+	<Name>quests\07_gilded_vale\07_qst_deathguard</Name>
+	<NextEntryID>1</NextEntryID>
+	<EntryCount>12</EntryCount>
+	<Entries>
+		<Entry>
+			<ID>0</ID>
+			<DefaultText>贝拉斯的捍卫者</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>1</ID>
+			<DefaultText>返回瑞德利克堡，去见你的挑战者</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>2</ID>
+			<DefaultText>击败瑞德利克七世</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>3</ID>
+			<DefaultText>返回瑞德利克堡，去见你的挑战者</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>10000</ID>
+			<DefaultText>杀死瑞德利克领主后，我想饰金谷终于摆脱了他的影响。但似乎那座伟大的要塞里还有什么事情。这可能是一个新篡位者干的好事，或者只是纯粹的迷信。不管怎样，这应该值得调查一下。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>10001</ID>
+			<DefaultText>在双榆城的神树幼苗，我遇到了一个饰金谷的前守卫。他声称瑞德利克领主本人回到他的要塞——尽管他确实已经死在了我的手里。
+
+显然瑞德利克为了报复我杀死他而发出了挑战。不管怎样这都值得好好调查一下。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>10002</ID>
+			<DefaultText>看来是瑞德利克的决心将他一直拴在这副凡人躯壳内而不得转生。想再次分离出他的灵魂可不是件容易的事。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>10003</ID>
+			<DefaultText>看来我已经收到了一个挑战——来自被我杀死的瑞德利克七世。
+
+瑞德利克想跟我在他的要塞里来一场决定性的最终决战——否则就要冒险进一步攻击我自己的要塞。他看似复活了，不管这是黑魔法还是诡计，看来答案只能去瑞德利克堡揭晓了。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>20000</ID>
+			<DefaultText>看来耐德玛在政变中幸存了下来。他告诉我瑞德利克领主在塔顶等我。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>20001</ID>
+			<DefaultText>看来奥瑟亚在瑞德利克回归的混乱中幸存了下来，回到了她最喜欢的位置上。尽管如此，她还是很快的告诉了我他在哪：要塞的最高点。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>30000</ID>
+			<DefaultText>此任务中的某个重要人物已死亡。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>30001</ID>
+			<DefaultText>我打败了瑞德利克七世，彻彻底底。</DefaultText>
+			<FemaleText/>
+		</Entry>
+	</Entries>
+</StringTableFile>

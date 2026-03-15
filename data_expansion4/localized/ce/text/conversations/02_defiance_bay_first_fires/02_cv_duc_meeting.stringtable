@@ -1,0 +1,1221 @@
+<?xml version="1.0" encoding="utf-8"?>
+<StringTableFile xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <Name>conversations\02_defiance_bay_first_fires\02_cv_duc_meeting</Name>
+  <EntryCount>163</EntryCount>
+  <Entries>
+    <Entry>
+      <ID>1</ID>
+      <DefaultText>[EN] The room below is animated amidst a heated debate. All the representative groups are easily discerned in the crowd. Crucible Knights, stiff in their noisy armor, sit in one section. In another are well-dressed members of House Doemenel, casual, watching with a predator's interest. Still elsewhere are the ramshackle Dozens, who have made no special effort to dress up for their liege lord. Interspersed are animancers in their academic's robes with expressions either sour or concerned.
+[ZH] 下方的听证会大厅内气氛激昂，辩论声此起彼落。各个代表团体清楚地分布于人群中。穿着笨重护甲的坩埚骑士坐在一区；另一边是穿着得体、举止从容的多伊门内家族成员，带着掠食者般的冷静注视；而那边则是衣着随便、没特别为了见君主打扮的十二人众。人群之间夹杂着几位身穿学者长袍的铸魂师，脸上流露出担忧和失望。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>2</ID>
+      <DefaultText>[EN] "As I've said, it isn't about progress, it's about potential."
+[ZH] “就如我之前所言，重点不是在进展，而是潜力。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>7</ID>
+      <DefaultText>[EN] "So you admit, Master Barrasc, that animancy is no closer to stopping the Legacy than it ever was."
+[ZH] “所以你承认，巴拉斯克大师，铸魂术对于终结遗祸的进展和过去相比，根本没什么差别。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>8</ID>
+      <DefaultText>[EN] "No! We have had many promising experiments. Caedman Azo has shown- "
+[ZH] “不！我们有许多非常有前景的实验。凯德曼·亚佐的研究就曾经——”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>9</ID>
+      <DefaultText>[EN] "Caedman Azo murdered a child! For a complete failure! We should be hanging him right now for what he done! The Dozens won't stand for it!"
+[ZH] “凯德曼·亚佐杀了一个小孩！结果还是个完全失败的实验！我们现在就该把他吊起来！十二人众可不会袖手旁观！”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>10</ID>
+      <DefaultText>[EN] "The experiment failed, yes, but his work- "
+[ZH] “实验确实失败了，但他的研究——”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>11</ID>
+      <DefaultText>[EN] "There is no need. Master Azo recently passed the Shroud. And while the experiment failed, his work- "
+[ZH] “没必要。亚佐大师近日已经穿过门帷。虽然实验失败了，但他的研究——”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>12</ID>
+      <DefaultText>[EN] "His work was sabotaged."
+[ZH] “他的研究被动过手脚。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>13</ID>
+      <DefaultText>[EN] All at once, the attendees turn their faces toward you, a mishmash of judgment and incredulity. Only the duc, a wild-looking man with a scraggly beard, seems unfazed by your interruption. "Ah, our new delegate from the Dozens. What makes you say sabotage?"
+[ZH] 一时间，大厅充满了吵杂的评论和质疑，所有的人都转身看向你。只有公爵——一名胡须凌乱、模样狂放的男人——丝毫不受你插话所动，反而露出兴致盎然的神情。“啊，我们的十二人众新代表。你说研究被动过手脚，有何根据？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>14</ID>
+      <DefaultText>[EN] All at once, the attendees turn their faces toward you, a mishmash of judgment and incredulity. Only the duc, a wild-looking man with a scraggly beard, seems unfazed by your interruption. "Ah, our new delegate from the Knights of the Crucible. What makes you say sabotage?"
+[ZH] 一时间，大厅充满了吵杂的评论和质疑，所有的人都转身看向你。只有公爵——一名胡须凌乱、模样狂放的男人——丝毫不受你插话所动，反而露出兴致盎然的神情。“啊，我们的坩埚骑士新代表。你说研究被动过手脚，有何根据？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>15</ID>
+      <DefaultText>[EN] All at once, the attendees turn their faces toward you, a mishmash of judgment and incredulity. Only the duc, a wild-looking man with a scraggly beard, seems unfazed by your interruption. "Ah, our new delegate from House Doemenel. What makes you say sabotage?"
+[ZH] 一时间，大厅充满了吵杂的评论和质疑，所有的人都转身看向你。只有公爵——一名胡须凌乱、模样狂放的男人——丝毫不受你插话所动，反而露出兴致盎然的神情。“啊，我们的多伊门内家族新代表。你说研究被动过手脚，有何根据？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>16</ID>
+      <DefaultText>[EN] All at once, the attendees turn their faces toward you, a mishmash of judgment and incredulity. Only the duc, a wild-looking man with a scraggly beard, seems unfazed by your interruption. "Ah, our new one-man delegation. What makes you say sabotage?"
+[ZH] 一时间，大厅充满了吵杂的评论和质疑，所有的人都转身看向你。只有公爵——一名胡须凌乱、模样狂放的男人——丝毫不受你插话所动，反而露出兴致盎然的神情。“啊，我们的新代表。你说研究被动过手脚，有何根据？”</DefaultText>
+      <FemaleText>[EN] "Ah, our new one-woman delegation. What makes you say sabotage?"
+[ZH] 一时间，大厅充满了吵杂的评论和质疑，所有的人都转身看向你。只有公爵——一名胡须凌乱、模样狂放的男人——丝毫不受你插话所动，反而露出兴致盎然的神情。“啊，我们的新代表。你说研究被动过手脚，有何根据？”</FemaleText>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>17</ID>
+      <DefaultText>[EN] "I met a false patient in Brackenbury Sanitarium who had tampered with Azo's machinery."
+[ZH] “我在蕨堡区疗养院碰到一个伪装的病人，他对亚佐的机器动过手脚。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>18</ID>
+      <DefaultText>[EN] [Lie] "A rival animancer confessed it to me during an investigation I conducted there."
+[ZH] [说谎]“一位铸魂师竞争者在我调查期间向我供认的。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>19</ID>
+      <DefaultText>[EN] "The fuck's that even matter? These are people who would toy with the lives of our children!"
+[ZH] “这他妈又怎样？这些人可是在玩弄我们孩子生死！”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>20</ID>
+      <DefaultText>[EN] "There! These are the people we're supposed to pin our hopes to! Saboteurs and crackpots!"
+[ZH] “看呐！这些我们本该寄予厚望的人！他们却干着蓄意破坏和疯子的勾当！”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>21</ID>
+      <DefaultText>[EN] "Indeed. Even assuming there WAS sabotage, is this animancer Azo not still accountable here?"
+[ZH] “的确。就算研究真有被动过手脚，这位铸魂师亚佐难道就没有责任了？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>22</ID>
+      <DefaultText>[EN] "This is not the Baelreach Incident. This is a responsible scientist who was manipulated."
+[ZH] “这不是橘临郡事件。这是一位有责任心的科学家被人摆布了。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>23</ID>
+      <DefaultText>[EN] "Those who know me around here know me to be fair in judgment. Caedman Azo should be held innocent."
+[ZH] “在坐认识我的人应该知道我这人评判公正。凯德曼·亚佐理应被判无罪。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>24</ID>
+      <DefaultText>[EN] "Those who know me around here know me to be fair in judgment. Caedman Azo should be held guilty."
+[ZH] “在坐认识我的人应该知道我这人评判公正。凯德曼·亚佐理应被判有罪。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>25</ID>
+      <DefaultText>[EN] "No, he isn't. This was a responsible scientist who was manipulated."
+[ZH] “不，他无罪。他明显是一个被人摆布的有责任心的科学家。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>26</ID>
+      <DefaultText>[EN] "Yes, he is. Caedman Azo's ambitions exceeded his ethics."
+[ZH] “是的，他有罪。凯德曼·亚佐的雄心壮志超过了他的职业道德。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>27</ID>
+      <DefaultText>[EN] "Horseshit! These animancers can't be trusted! Look at what happened in Heritage Hill! Our supposed 'protectors' from Crucible Keep can't even clean up the messes animancy leaves."
+[ZH] “放屁！这些铸魂师根本靠不住！看看古迹岭发生了什么事！我们那些坩埚堡所谓的‘守护者’，连铸魂术留下的烂摊子都收拾不了。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>28</ID>
+      <DefaultText>[EN] "Exactly! Look at what happened in Heritage Hill! Our supposed 'protectors' from Crucible Keep can't even clean up the messes animancy leaves."
+[ZH] “没错！看看古迹岭发生了什么事！我们那些坩埚堡所谓的‘守护者’，连铸魂术留下的烂摊子都收拾不了。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>29</ID>
+      <DefaultText>[EN] "Are you sure this is YOUR delegate, Eadric?"
+[ZH] “你确定这人是你的代表吗，伊德理克？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>30</ID>
+      <DefaultText>[EN] "He won't be for long, making claims like that."
+[ZH] “要是他继续说这种话，很快就不是了。”</DefaultText>
+      <FemaleText>[EN] "She won't be for long, making claims like that."
+[ZH] “要是她继续说这种话，很快就不是了。”</FemaleText>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>31</ID>
+      <DefaultText>[EN] "Your Grace, we'd have a much easier time of it if our Knights weren't so occupied trying to keep THEIR ORGANIZATION from igniting a revolution on our very doorstep!"
+[ZH] “大人，要不是我们的骑士得分心去防着他们那个组织在我们家门口搞革命，事态本该会好很多。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>32</ID>
+      <DefaultText>[EN] "Heritage Hill is blood on YOUR HANDS, Justiciar. You turn a blind eye and look what happens."
+[ZH] “古迹岭那滩血，是你们的错，正法士。你们视而不见，结果就是这样。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>33</ID>
+      <DefaultText>[EN] "I have been to Heritage Hill since the quarantine. Though the Knights were unable to control the damage, it was not animancy, but an ancient machine that caused it. "
+[ZH] “我在封锁之后亲自去过古迹岭。虽然骑士团无法控制灾情，但造成那一切的不是铸魂术，而是一座古老的机器。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>34</ID>
+      <DefaultText>[EN] "The Crucible Knights are blameless here. This was not the workings of animancy but an ancient device in Teir Nowneth."
+[ZH] “坩埚骑士没有过失。这不是铸魂学所造成的，而是高风之殿的古代设备造成的。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>35</ID>
+      <DefaultText>[EN] "You've some strange taste in travels, friend. The height of your tales expands with every breath."
+[ZH] “你这人还真特别，居然会往那种地方跑。你每开一次口，故事就大上一圈。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>36</ID>
+      <DefaultText>[EN] "You think some rotting corpse or volunteer guard could stand in my way? I earned my answers."
+[ZH] “你认为腐烂的尸体或志愿护卫能阻挡我？这些问题的答案都是我用辛苦换来的。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>37</ID>
+      <DefaultText>[EN] "Look me in the eye and tell me I'm a liar, Your Grace."
+[ZH] “请看着我的眼睛然后告诉我我是在撒谎，阁下。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>38</ID>
+      <DefaultText>[EN] "My word is my oath. I challenge anyone here to find someone who knows different."
+[ZH] “我言出即誓。若有人说我胡言乱语，尽管站出来。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>39</ID>
+      <DefaultText>[EN] "Ask around. When I see problems I take matters into my own hands."
+[ZH] “你打听打听。在我手上没有解决不了的问题。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>40</ID>
+      <DefaultText>[EN] "I ask only that you listen to what I have to say. Make your own judgment."
+[ZH] “我要求的只是你能听完我要说的话。具体怎么判断是你的事。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>41</ID>
+      <DefaultText>[EN] The duc cracks half a smile. "I'll grant that you look the part."
+[ZH] 公爵微微笑了笑。“我承认你看上去像是那样的人。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>42</ID>
+      <DefaultText>[EN] The duc stares hard into your eyes for what feels like ages. "I cannot. Not without risk of making a liar of myself."
+[ZH] 公爵死死盯着你的眼睛，感觉上盯了好一阵。“我做不到。我不想骗自己。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>43</ID>
+      <DefaultText>[EN] "I had heard whispers of a new delegate set to attend today's hearing. I admit that your candor was mentioned more than once."
+[ZH] “我早就听说今天会来一位新代表，据说你最出名的就是你的坦诚。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>44</ID>
+      <DefaultText>[EN] "I had heard whispers of a new delegate set to attend today's hearing. I was told to expect threats and intimidation. Which is nothing new here, as you can see.
+
+"Very well, perhaps you are the sort."
+[ZH] “我已经听说了今天的听证会有新代表参加。据说还会有威胁和恐吓，但如你所见这些在这里根本不足为奇。
+
+“那好吧，或许你就是这样的人。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>45</ID>
+      <DefaultText>[EN] "Very well. Tell us what you claim to have seen in Heritage Hill."
+[ZH] “很好，那你就说说你声称在古迹岭看见了什么。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>46</ID>
+      <DefaultText>[EN] "Tell us what you saw in Heritage Hill."
+[ZH] “告诉大家你在古迹岭看到什么了。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>47</ID>
+      <DefaultText>[EN] "Teir Nowneth houses an Engwithan machine that holds dominion over the flow of souls. It was this machine that made the district undead."
+[ZH] “高风之殿里有一座英格维仙的机器，它能掌控灵魂流转。就是这台机器导致古迹岭活尸入侵。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>49</ID>
+      <DefaultText>[EN] "My house would agree, Your Grace. We see great potential in its future."
+[ZH] “我家族也同意这点，阁下。我们对铸魂术的未来深具信心。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>50</ID>
+      <DefaultText>[EN] "And I suppose your blazing profits during the Legacy don't have nothing to do with that, do they, Doemenel? You can't have it both ways no more! Animancy goes, or this country goes."
+[ZH] “我想你们在遗祸时期赚得盆满钵满，也肯定跟这个信心有关吧？你们不能两头讨好！要么铸魂学消失，要么这个国家消失。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>51</ID>
+      <DefaultText>[EN] "Even if it is as you say, we have testimony that a group of animancers had been spending time there. Surely their tinkering had something to do with this."
+[ZH] “就算真如你所说，我们也收到证词，说有一群铸魂师曾长时间出入那里。他们的研究定然和这件事脱不了关系。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>52</ID>
+      <DefaultText>[EN] "Their presence doesn't prove cause. This testimony is not evidence, it is a guess."
+[ZH] “他们在那证明不了什么。这证词不是在陈述，而是在猜测。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>53</ID>
+      <DefaultText>[EN] "I have reason to believe there were others at the tower who might have done this."
+[ZH] “我有理由相信，塔里还有其他人，真正做下这事的可能是他们。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>54</ID>
+      <DefaultText>[EN] "There is no denying that they were studying dangerous machinery they did not understand."
+[ZH] “不可否认的是，他们在研究着自己无法理解的危险机器。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>55</ID>
+      <DefaultText>[EN] "They followed ambition blindly, taking few precautions and allowing personal feelings to get in the way of solving the problem."
+[ZH] “他们盲目的遵循野心，而且不采取预防措施，还任由私人感情阻碍问题的解决。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>57</ID>
+      <DefaultText>[EN] "Animancy has many enemies. You need only look around this room to see it."
+[ZH] “铸魂学有很多敌人。看看这房间里的这些人就清楚了。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>58</ID>
+      <DefaultText>[EN] "You're just- you're missing the point! Everywhere there's animancers, there's disaster."
+[ZH] “你——你没抓住重点！只要有铸魂师的地方就会有灾难。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>59</ID>
+      <DefaultText>[EN] "But- but the very purpose of these experiments is to understand! So these dangerous things can be used responsibly."
+[ZH] “但、但这些实验已经很明确的做过规范了，这些危险的东西应该被谨慎的对待。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>60</ID>
+      <DefaultText>[EN] "THIS is what it comes down to, Your Grace! Whatever their 'intentions,' animancy's a pox. It makes a fucking wreck of everything."
+[ZH] “*这*就是它最终的结果，阁下！不管他们出于什么‘好意’，铸魂学就是个灾难。它把一切都他妈的搞得完蛋。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>61</ID>
+      <DefaultText>[EN] "We all know what Waidwen's Legacy's really about. And it ain't about some sparkling saint from Creed-ceras who's mad because he took a stroll down the wrong bridge."
+[ZH] “我们都知道维德温的遗祸的真面目。不是那个什么走错了桥的所谓的克理德赛拉斯闪光圣人的疯子。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>62</ID>
+      <DefaultText>[EN] "Is it, though? Should we not take the time to reach a clear conclusion? I mean, what proof do we have?"
+[ZH] “是吗？难道我们不该花点时间得出一个确切的结论吗？我的意思是，你有什么确凿的证据？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>63</ID>
+      <DefaultText>[EN] "My son and daughter are BURIED beneath the floor of my house. We don't own no land, so that's where we lay them. My son, my wife let him slip when she was bathing him, got water in his lungs he couldn't cough up. My daughter, we put her to bed one night and the next morning she wasn't breathing. 
+
+"This Hollowborn thing, it ain't ending. And it ain't ending 'cause we still let these charlatans play god. THERE'S your proof, you damned copperfucker."
+[ZH] “我儿子和女儿还埋在家里的地板下！我的儿子……在我妻子给他洗澡时滑倒了，水进到了肺里咳不出来。而我的女儿……前一天晚上我们才把她抱上床睡觉，第二天她就没有了呼吸……我们没有土地，所以我们只能把他们埋在那里。
+
+“所谓的空婴并不是结局，也不会结束。因为我们还继续让这些江湖骗子扮演神！这就是你要的证据，你这混账的死财迷！”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>64</ID>
+      <DefaultText>[EN] "Enough, Eadric. Lady Doemenel makes a point. If it's animancy, then why do the other states that permit the practice not suffer the same fate? Who among us can say he truly understands why the Legacy has taken hold here?"
+[ZH] “够了，伊德理克。多伊门内女士已经阐述了立场。如果是因为铸魂学，那其他允许研究它的国家为何没遭受同样的命运？我们当中又有谁能说自己了解遗祸的来龙去脉？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>65</ID>
+      <DefaultText>[EN] "I can."
+[ZH] “我能。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>66</ID>
+      <DefaultText>[EN] The crowd begins to mutter, the sound taking a doubtful character.
+[ZH] 人群开始低声细语，似乎充满疑惑与质疑。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>67</ID>
+      <DefaultText>[EN] "Waidwen's Legacy is the creation of the Leaden Key. Caedman Azo's downfall was their work. As was the tower in Heritage Hill. They want you to do this. They want animancy to fall."
+[ZH] “维德温的遗祸是灰钥社的产物，凯德曼·亚佐实验的失败也是他们的杰作，还有古迹岭的高塔。他们之所以这么做，是因为想要铸魂学没落。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>68</ID>
+      <DefaultText>[EN] The dull muttering expands into a din of skepticism that fills the hall.
+[ZH] 低声的细语变成了喧嚣的质疑充满了大厅。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>69</ID>
+      <DefaultText>[EN] "I have seen them in the ruins of Eir Glanfath, operating machines that disrupt and redirect the flow of souls, near towns like Gilded Vale and Dyrford where the Legacy is universal. As a Watcher I have heard their dead confess their plot. They are stealing the souls of the unborn."
+[ZH] “我在艾尔·格兰芬瑟的遗迹中见过他们，他们在操作那些可以干扰和改变灵魂流向的机器，集中在如饰金谷和鹿滩那些附近有遗物的村子。作为一名灵视者，我在他们的尸体上读出了他们的计划。而他们想要的，是偷走未出生婴儿的灵魂！”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>70</ID>
+      <DefaultText>[EN] "Beasts, another lunatic at the hearing. Did you remember to lock your sanitarium before you left, Master Barrasc?"
+
+The room laughs.
+[ZH] “荒谬，听证会又来了一个疯子。你离开疗养院时忘记锁门了吗，巴拉斯克大师？”
+
+大厅内一阵大笑。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>71</ID>
+      <DefaultText>[EN] "Please, I want only to help Dyrwood."
+[ZH] “拜托，我只想帮助鹿林。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>72</ID>
+      <DefaultText>[EN] "You want to see crazy, make one more smart comment, just like that."
+[ZH] “你想知道什么是疯狂，那你就像刚才那样再来打断我一次试试。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>73</ID>
+      <DefaultText>[EN] "Birth invalids until your womb dries, for all I care. The rest of these people will hear the truth."
+[ZH] “你的子宫在烂掉前能不能生育并不是我所关心的问题。但剩下这些人必须知道真相。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>74</ID>
+      <DefaultText>[EN] "You shame your order by dismissing the truth before hearing it, madam. I expected better from a Knight of the Crucible."
+[ZH] “在听到真相前就开始散播谣言会让你丢你组织的脸，夫人。我没想到坩埚骑士团会做这样的事。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>75</ID>
+      <DefaultText>[EN] "If he did, for your husband's sake I hope he at least left a brothel unlocked."
+[ZH] “要是这样，为你丈夫着想我希望公爵至少关剩一间妓院给他了。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>76</ID>
+      <DefaultText>[EN] A bigger laugh resounds through the hall. Taragyth's cheeks flush, but she says nothing in rejoinder.
+[ZH] 大厅里回荡着更猛烈的笑声。塔拉姬丝的脸颊通红，但她没作出任何回答。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>77</ID>
+      <DefaultText>[EN] "If, as the duc says, no theory has more proof than any other, what is the harm in hearing one more?"
+[ZH] “正如公爵所说，如果没有哪一个假说比别的更有证据，那么多听一个也无妨吧？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>78</ID>
+      <DefaultText>[EN] "Your quips cannot change the truth."
+[ZH] “你的嘲弄无法改变事实。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>79</ID>
+      <DefaultText>[EN] The duc leans forward in his throne, a trace of curiosity in his eyes. "You must know, friend, that the Leaden Key is a mantle for small-time ruffians and children at play.
+
+"I'm not saying you're a liar - not yet. But you'd better start making sense of all this. Help us believe you."
+[ZH] 公爵眼中闪过一丝好奇，坐在王座上身体也稍稍前倾。“朋友，你须得知道，灰钥社只是些小孩和流氓用来唬人的组织。
+
+“我没说你在撒谎——暂时没说。但要让我们相信你最好能把这一切解释清楚。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>80</ID>
+      <DefaultText>[EN] "What's more likely? That the gods are destroying Dyrwood for a science practiced in many parts of the world? Or that a group of people hates animancy and wants it suppressed?"
+[ZH] “那什么才更可信？众神为了一个在世界上其它地方都存在的学术摧毁鹿林？还是一群讨厌铸魂学，并希望它被抑制的人？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>81</ID>
+      <DefaultText>[EN] "The Leaden Key is very real. They are foreigners from Aedyr and Readceras who hate Dyrwood and want to see us suffer."
+[ZH] “灰钥社这个组织是真实存在的。他们是一群来自聚鹿和瑞德赛拉斯的外来者，讨厌鹿林且想看我们遭受磨难。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>82</ID>
+      <DefaultText>[EN] "Let's say a lord is cuckolded by his wife. If he tells her to stop, she'll only want her lover more. But if he spreads a rumor that her lover has just visited a brothel and acquired a pox on his loins, she'll end it on her own."
+[ZH] “假如一位君主被妻子戴了绿帽子。如果他加以阻挠，那他的妻子只会更喜欢第三者。但如果他散播第三者去过妓院而且得了性病的传言，他的妻子会自己与那个第三者断绝联系。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>83</ID>
+      <DefaultText>[EN] "We all want the same thing here. We want Waidwen's Legacy to end. If we work together instead of arguing, we can stop the people who are doing this."
+[ZH] “我们有着相同的目标。我们都希望能终结维德温的遗祸。如果我们之间不是争论而是互相合作，那我们没准能阻止幕后黑手。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>84</ID>
+      <DefaultText>[EN] "Another guess! Throw him out on his ass, Your Grace. He's wasting our time."
+[ZH] “又是猜测！把他扔出去，阁下。他在浪费我们的时间。”</DefaultText>
+      <FemaleText>[EN] "Another guess! Throw her out on her ass, Your Grace. She's wasting our time."
+[ZH] “又是猜测！把她扔出去，阁下。她在浪费我们的时间。”</FemaleText>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>85</ID>
+      <DefaultText>[EN] "I have seen these machines with my own eyes and they operate by mechanisms only someone with ancient knowledge would understand. No group but the Leaden Key traces back that far."
+[ZH] “我亲眼见过这些机器，其运作方式只有懂古代知识的人能明白。除了灰钥社组织，我不知道还有谁能追溯到那么久远的年代。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>86</ID>
+      <DefaultText>[EN] "Shall I tell you then of the robes these people wore? Of the runes inscribed in a dead language swearing an oath to Woedica to seal knowledge with a key of lead? Sound like children to you?"
+[ZH] “要我告诉你这些人穿的袍子意味什么吗？还是那些铭刻着将以暗灰之钥来为娥狄卡封印知识的毒誓的符咒？这些对你来说像是儿戏吗？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>87</ID>
+      <DefaultText>[EN] "This is no guess. I have seen these people carrying out their missions in the ruins of Eir Glanfath."
+[ZH] “这不是猜测。我见过这些人在艾尔·格兰芬瑟的遗迹中执行任务。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>88</ID>
+      <DefaultText>[EN] "Now that's the first thing you've said that makes some sense."
+[ZH] “你终于讲了句说得通的话。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>89</ID>
+      <DefaultText>[EN] "Please, this is pandering."
+[ZH] “拜托，这完全是怂恿。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>90</ID>
+      <DefaultText>[EN] "Is it so hard to believe our historical enemies would conspire against us? The Legacy started on the heels of the Saint's War. And Aedyr has been trying to reclaim us since Admeth Hadret's days."
+[ZH] “我们曾经的敌人用阴谋来对付我们不可信吗？遗祸紧随圣战而来。而自从艾德玛斯·哈德莱特时代聚鹿人就试图感化我们。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>91</ID>
+      <DefaultText>[EN] "You would suggest that the sacrifices of the people of Dyrwood were insufficient to gain us bitter enemies? How dare you?"
+[ZH] “你还觉得鹿林人的牺牲不足以让我们的宿敌获利？你好大的胆子！”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>92</ID>
+      <DefaultText>[EN] "Call it what you want, but there are people out to get Dyrwood. They are to blame here!"
+[ZH] “随你怎么说，但冲鹿林来的人多了去了。要怪就怪他们！”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>93</ID>
+      <DefaultText>[EN] "I don't see what some rich lord's got to do with any of this."
+[ZH] “我不明白君主跟这有什么关系？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>94</ID>
+      <DefaultText>[EN] "Think of it this way then. It's like a bard at an inn, playing his favorite song night after night. If you tell him you don't like the song, he'll play it louder. But if you pay the patrons to leave, he'll think the song is to blame and stop playing it."
+[ZH] “那你就这么想。假设有位吟游诗人夜复一夜在旅店弹奏他最喜欢的歌曲。如果你告诉他你不喜欢那首歌，他会弹得更响。但如果你付钱让顾客走人，他会觉得是歌有问题，便不会再弹奏。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>95</ID>
+      <DefaultText>[EN] "It's no different than Thorne's farce 'The Doughty Burglar,' where the burglar has to get Aedeldred to leave his wife by making him think it was his own idea."
+[ZH] “跟索恩的喜剧《勇敢的窃贼》差不多，剧情是窃贼被选设法让艾戴尔德理德离开他的妻子，还要令他以为这是他自己的想法。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>96</ID>
+      <DefaultText>[EN] "Look, the wife is Dyrwood. The lord is the Leaden Key. The affair is animancy. Get it?"
+[ZH] “你看，妻子是鹿林。君主是灰钥社。婚外恋是铸魂学。明白了吗？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>97</ID>
+      <DefaultText>[EN] "You're saying they don't like animancy so they're trying to trick us into banning it."
+[ZH] “你是说他们讨厌铸魂学，所以试图骗我们将其禁止。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>98</ID>
+      <DefaultText>[EN] "That play was commissioned by my grandfather. You mean to say that we are all Aedeldred, and that some 'burglar' seeks to change our opinions without us realizing it."
+[ZH] “那出剧是我爷爷委办的。你的意思是说我们都是艾戴尔德理德，而某个‘窃贼’想在我们没意识到的情况下改变我们的想法。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>99</ID>
+      <DefaultText>[EN] "No self-respecting member of the Dozens is gonna let these animancers keep casting their black magics in the same districts where there's children being born."
+[ZH] “任何有尊严的十二人众成员都不会继续让这些铸魂师在我们小孩们出生的地方施放黑暗的魔法。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>100</ID>
+      <DefaultText>[EN] "I swear to you that no animancer has anything to do with your children's tragic fate. The Legacy continues until we stop the right people."
+[ZH] “我向你发誓铸魂师与孩子们的悲惨命运没任何关系。遗祸在我们阻止该阻止的人之前不会停止。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>101</ID>
+      <DefaultText>[EN] "If any animancer so much as breathes within a league of an unborn child, they'll have me to answer to. But right now we need to focus on the Leaden Key."
+[ZH] “要是有铸魂师胆敢在未出生的孩子的一里格范围内露头，我会让他们好瞧。但当下我们需要把注意力放在灰钥社上。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>102</ID>
+      <DefaultText>[EN] "You need to get over that. Animancers have nothing to do with this. The Leaden Key is your enemy."
+[ZH] “你需要恢复清醒。这一切跟铸魂师无关。灰钥社才是你的敌人。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>103</ID>
+      <DefaultText>[EN] "I don't know about all this..."
+[ZH] “我……对这些事不是很了解……”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>104</ID>
+      <DefaultText>[EN] "I think I can tell my friends from my enemies on my own. You better watch which side you fall on."
+[ZH] “我觉得我自己能分辨敌友。你最好注意自己站在哪边。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>105</ID>
+      <DefaultText>[EN] "You're making less sense now than you was when you started. You done talking yet?"
+[ZH] “你现在说得比开始时更没章法了。你有完没完？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>106</ID>
+      <DefaultText>[EN] "I- that wasn't what I meant. He twists my words."
+[ZH] “我——我不是那意思。他曲解了我的话。”</DefaultText>
+      <FemaleText>[EN] "I- that wasn't what I meant. She twists my words."
+[ZH] “我——我不是那意思。她曲解了我的话。”</FemaleText>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>107</ID>
+      <DefaultText>[EN] "Outrageous! My ancestors didn't give their lives in Dyrwood's name so some knight-for-a-day could question their sacrifice!"
+[ZH] “放肆！我们的祖先为鹿林献出了他们的生命，可不是为了某个兼职骑士来质疑他们的牺牲！”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>108</ID>
+      <DefaultText>[EN] "We been saying they couldn't be trusted. No one listened. Now look where we are."
+[ZH] “我们一直在说他们不可信任。但是没人听。看看我们现在的下场。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>109</ID>
+      <DefaultText>[EN] "I see no gain in trading an enemy we know for one we don't. This is an enemy of straw you take aim at."
+[ZH] “将认识的敌人换成不认识的，我没看出有任何好处。你瞄准的敌人只是个稻草人。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>110</ID>
+      <DefaultText>[EN] "If you know anything about me, you know this - I have been called many things, but never a liar. An honest witness is the best piece of evidence you have in this matter."
+[ZH] “如果你对我有所了解，你就知道——我有过很多外号，但从没被说是骗子。坦诚的目击者是你拥有的最好的一份证据。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>111</ID>
+      <DefaultText>[EN] "The only piece of evidence."
+[ZH] “唯一一份证据。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>112</ID>
+      <DefaultText>[EN] "The only piece of evidence that doesn't send your kind to the gallows, you mean."
+[ZH] “你的意思是，让你们这种人不被送上绞刑架的唯一一份证据。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>113</ID>
+      <DefaultText>[EN] "The justiciar's right, this is sanitarium talk."
+[ZH] “正法士说的没错，这是胡说八道。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>114</ID>
+      <DefaultText>[EN] "You've made an... unexpected case, friend. I'll say that much. It seems we have a new possibility to consider, at the very least.
+
+"How was it you came to learn all this?"
+[ZH] “你阐述了一个……出人意料的观点，朋友。我只能说这么多。然而我们又多了个新的可能性要考虑。
+
+“你是怎么得以了解这一切的？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>115</ID>
+      <DefaultText>[EN] "The Knights of the Crucible were instrumental in aiding my investigation."
+[ZH] “坩埚骑士的协助在调查当中起了相当大的作用。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>116</ID>
+      <DefaultText>[EN] "House Doemenel provided me with the resources I needed. We owe them a great debt."
+[ZH] “多伊门内家族为我提供了所需的资源。我欠他们一个很大的人情。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>117</ID>
+      <DefaultText>[EN] "The martyrs of the Dozens supported my search for answers."
+[ZH] “十二人众的烈士支援着我寻找出答案。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>118</ID>
+      <DefaultText>[EN] "I took a personal interest in the matter, and tried to learn what I could."
+[ZH] “我自己对这件事也很有兴趣，并试图尽可能了解。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>119</ID>
+      <DefaultText>[EN] "But these hearings are about more than Waidwen's Legacy, even though that is our most pressing concern.
+
+"Let's say for the moment that I were to take you at your word that our friends in Brackenbury Sanitarium and their peers bear no responsibility for this curse upon my country.
+
+"I'm curious, what would you do if you were in my position?"
+[ZH] “但这些听证会不止牵扯到维德温的遗祸，尽管那是我们最迫在眉睫的问题。
+
+“就算是我暂且相信你所说的，我们蕨堡区疗养院的朋友及他们的同辈，跟降临于我们国家的诅咒无关。
+
+“我很好奇，如果换成你，你会怎么做？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>120</ID>
+      <DefaultText>[EN] "I see. I am impressed the Knights seized such an unlikely opportunity to find an end to all of this."
+[ZH] “我明白了。骑士团抓住如此渺茫的机会以求结束这一切，真是让我大开眼界。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>121</ID>
+      <DefaultText>[EN] "Though it would seem that not all of them were in on your investigation." He flicks his eyes toward Eadric.
+
+"Nevertheless, I am pleasantly surprised by their open-mindedness here."
+[ZH] “虽然似乎他们中有些人没参与你的调查。”他朝伊德理克眨了眨眼。
+
+“不管怎样，我为他们开放的思想感到惊喜。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>122</ID>
+      <DefaultText>[EN] "It is very good to see House Doemenel putting their considerable resources to use in solving this matter in which we all have a stake."
+[ZH] “很高兴看到多伊门内家族把可观的资源用在解决这件我们都息息相关的事情上。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>123</ID>
+      <DefaultText>[EN] The duc raises his eyebrows. "Indeed? This land is foreign to you, unless I miss my guess. Your efforts on its behalf are to be commended."
+[ZH] 公爵竖起眉毛。“真的？如果我没猜错这片土地对你来说还很陌生。你为它作出的努力值得赞扬。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>124</ID>
+      <DefaultText>[EN] "I would allow animancers to continue their work. They explore questions we all wish to understand. If we'd known more, perhaps this crisis could've been averted."
+[ZH] “我会允许铸魂师继续他们的研究。他们探索的问题是我们都想了解的。如果我们知道得更多，这样的危机或许本可以避免。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>125</ID>
+      <DefaultText>[EN] "Animancy should be studied in Dyrwood. If you don't, someone else will, and they will wield great power over you."
+[ZH] “铸魂学应该在鹿林进行下去。如果你不去做，那别人就会去，到那时他们的力量将远大于你。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>126</ID>
+      <DefaultText>[EN] "The animancers of Dyrwood have been given too long a leash. The practice should be restricted and controlled."
+[ZH] “鹿林的铸魂师缺乏管束太久了。研究理应受到限制和控制。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>127</ID>
+      <DefaultText>[EN] "Animancy is too dangerous. We were not meant to use it, and we have proven why we are unworthy of it. It should be outlawed."
+[ZH] “铸魂学太危险了。我们没有能力使用它，我们也证明了我们不能用它的原因。研究应该被取缔。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>128</ID>
+      <DefaultText>[EN] "In truth I'm not completely confident animancy doesn't have something to do with Waidwen's Legacy. It would be wise to ban the practice, at least for now."
+[ZH] “事实上我并不完全相信铸魂学与维德温的遗祸无关。但至少现在禁止研究是明智之举。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>129</ID>
+      <DefaultText>[EN] "Very well. That is all I wished to hear. Not just from you, but from everyone. Many days we've been at this. It is time we put it to rest."
+[ZH] “那好吧。这才是我想听的。不只是从你口中，而是从大家口中。我们纠结这个问题很多天了。是时候为这一切画上句号了。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>133</ID>
+      <DefaultText>[EN] "I want to thank the delegations for helping me to collect my thoughts. In particular I want to thank our new delegate, who has given me much to think about, and who alerted me to a new enemy I had failed to see."
+[ZH] “我要感谢代表们帮我理清头绪。尤其要感谢的是，我们的这位新代表，给了我太多要思考的东西，并且提醒了我一个我还没发现的新敌人。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>134</ID>
+      <DefaultText>[EN] "I want to thank the delegations for helping me to collect my thoughts. And our new delegate, who has warned us of a new possibility that must be looked into."
+[ZH] “我想感谢代表们帮我理清头绪。还有我们的新代表，他提醒了我们一个必须深究的新可能性。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>135</ID>
+      <DefaultText>[EN] "I want to thank the delegations for helping me to collect my thoughts. And our new delegate, who, if nothing else, has made this final day a little more interesting."
+[ZH] “我想感谢代表们帮我理清头绪。还有我们的新代表，其他不说，他让这最后一天变得更有有趣了。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>138</ID>
+      <DefaultText>[EN] Pallegina leans in for a whisper. "Ramir di Barrasc is originally from Palminia. He's one of the finest minds in animancy to come out of the Vailian Republics. He left for Defiance Bay five years ago because he believed this was the true heart of animancy research."
+
+In Pallegina's words and the way she looks at her countryman, you sense both pride and a mild sense of frustration.
+[ZH] 帕蕾吉娜靠前悄悄话。“拉米尔·迪·巴拉什来自帕米尼亚。是瓦利亚共和国出过最杰出的铸魂学者之一。五年前他为了追求更深的研究，离开家乡来到反抗湾，因为他认为这里才是铸魂学的真正内核。”
+
+她言语间与望向同乡的目光中，透露出一份自豪，也有淡淡的失望。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>139</ID>
+      <DefaultText>[EN] Aloth whispers between gritted teeth. "What Azo did to Gram was not the work of a responsible scientist."
+[ZH] 亚洛斯磨着牙细语道。“亚佐对格兰姆做的，可不是一个负责任的科学家的作为。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>140</ID>
+      <DefaultText>[EN] Aloth whispers between gritted teeth. "After the farce we saw at the sanitarium, I couldn't agree more."
+[ZH] 亚洛斯磨着牙细语道。“经过我们在疗养院看到的情形，我非常赞同。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>141</ID>
+      <DefaultText>[EN] Bank Node 141
+[ZH] </DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>143</ID>
+      <DefaultText>[EN] Bank Node 143
+[ZH] </DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>145</ID>
+      <DefaultText>[EN] Bank Node 145
+[ZH] </DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>146</ID>
+      <DefaultText>[EN] Her face still, Pallegina looks your way and subtly nods in approval.
+[ZH] 她的脸一动不动，帕蕾吉娜朝你看了眼，然后赞同地点点头。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>147</ID>
+      <DefaultText>[EN] Aloth shakes his head. "Animancers serve their own ambitions and their own purses. Giving them this power is like setting a child loose in an armory."
+[ZH] 亚洛斯摇摇头。“铸魂师是为了自己的野心和目的。给他们这样的力量就像在武器库里放了一个小孩一样。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>148</ID>
+      <DefaultText>[EN] "I do not trust these animancers... seeking first after gain and glory. But if they can heal our children, I would not hinder them."
+[ZH] “我不信任这些铸魂师……他们惟利是图。但如果他们能治愈我们的孩子，我不会妨碍他们。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>150</ID>
+      <DefaultText>[EN] Pallegina shoots a glance your way, her eyebrows furrowing in annoyance.
+[ZH] 帕蕾吉娜朝你瞄了一眼，她的眉头因为烦恼而紧锁。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>151</ID>
+      <DefaultText>[EN] "And just who would regulate it? Charlatans like Azo? Or fools like Ethelmoer, clueless as to what goes on within their own walls?"
+[ZH] “这又是谁规定的？亚佐这样的江湖骗子？还是艾瑟莫尔这样的蠢货，蠢到连自己的墙壁内出了什么事都不知道？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>154</ID>
+      <DefaultText>[EN] Pallegina blurts out in surprise, "Di verus?" Disappointed, she shakes her feathered head from side to side while muttering, "Gliente igniare... "
+[ZH] 帕蕾吉娜惊讶地说道，“当真？”失望的她，左右摇着插满羽毛的脑袋，嘴里还喃喃道，“Gliente igniare……”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>155</ID>
+      <DefaultText>[EN] Aloth gives you a small nod. "Well said."
+[ZH] 亚洛斯朝你点了点头。“说得好。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>158</ID>
+      <DefaultText>[EN] Durance chuckles. "You've learned the way to the people's hearts on our travels, I see."
+[ZH] 杜兰斯轻笑道。“你已经在旅途中学到蛊惑人心的方法了。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>159</ID>
+      <DefaultText>[EN] "Right idea, Watcher, taking this hearing by the curly ones. Don't waste your chance."
+[ZH] “干得好，灵视者，就用这个曲折的故事来征服这次听证会。别浪费你的机会。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>160</ID>
+      <DefaultText>[EN] "Hah! Wrong bridge indeed."
+[ZH] “哈哈！确实走错桥了。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>161</ID>
+      <DefaultText>[EN] "It's about a bunch of so-called intellectuals fucking with the natural order while the rest of us gotta suffer for it."
+[ZH] “而是一群不把自然秩序放在眼里的、他妈的所谓的知识分子，我们所有的人要为他们的行为此付出代价。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>162</ID>
+      <DefaultText>[EN] At the back of the chamber sits the duc, sprawled in his throne, worn down but alert and feisty nonetheless.
+
+"...well then answer me this, Master Barrasc. If you animancers represent our best hope to cure the Legacy, what progress can you demonstrate?"
+[ZH] 会场后方，公爵瘫坐在他的王座上，虽然神情疲惫，但仍保持警觉与锐利。
+
+“……回答我，巴拉斯克大师。既然你们铸魂师自诩是解决遗祸的最大希望，那么能拿出什么成果来证明？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>163</ID>
+      <DefaultText>[EN] "Do you think that was the machine's purpose? Or just a dire side effect?" Kana shudders. "But then, why would the Engwithans build such a machine at all?" 
+[ZH] “你觉得这是那台机器的用途？还是只是可怕的副作用？”卡纳耸耸肩。“但说起来，当时英格维仙人为何要建造这样的机器？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>164</ID>
+      <DefaultText>[EN] You open your eyes to the beamed ceiling of the palace's grand entry hall. The clangs of metal striking metal waft in from outside alongside the cries of the injured as you stagger to your feet.
+
+Thaos is gone.
+[ZH] 你睁开眼睛，看到的是宫殿大厅横梁交错的天花板。金属相击的声响与伤者的呻吟从外头传来，你踉跄着站起来。
+
+撒奥斯已经不见了。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>170</ID>
+      <DefaultText>[EN] Bank Node 170
+[ZH] </DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>171</ID>
+      <DefaultText>[EN] Edér leans in, his head upside-down in your sight as he peers down at you from above. "Hey, you're alive!"
+
+He looks you over, frowning. "Can you move? We shouldn't stick around. When Dyrwoodans get stirred up they like to start burning things."
+[ZH] 艾德尔俯下身，你看到他的脑袋倒置着，他脸朝下地看着你。“嘿，你还活着！”
+
+他仔细打量你，皱起眉头。“你还能动吗？我们不能久留。鹿林人一激动起来，就喜欢放火烧东西。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>172</ID>
+      <DefaultText>[EN] Durance taps you with the end of his staff. "Get up, already!"
+
+He shakes his head. "I don't see how you plan to survive your trial, Watcher, if the very sight of your enemy makes you faint like a priest in a whorehouse.
+
+"Let's be out of this place before something else goes wrong."
+[ZH] 杜兰斯用杖尖戳了你一下，“快起来！”
+
+他摇了摇头。“光是看到敌人的脸你就昏过去，灵视者，你打算怎么活过接下来的审判？就像妓院里的牧师一样没用。
+
+“趁着还没出更大的乱子，赶紧离开这鬼地方吧。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>174</ID>
+      <DefaultText>[EN] Aloth hovers over you, worry etched on his face. "[Player Name], we've got to get out of here. Fast." His eyes dart to the hall.
+[ZH] 亚洛斯站在你身旁，脸上写满担忧。“[Player Name]，我们得赶快离开。”他的双眼看向大厅。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>179</ID>
+      <DefaultText>[EN] "[Player Name]!" Kana Rua moves to your side, looking around anxiously. "I hope you're fit to walk, because we can't stay here any longer." 
+[ZH] “[Player Name]！”卡纳·露瓦走到你身旁，四下张望，满脸焦急。“希望你还走得动，因为我们不能在这里多待一刻。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>180</ID>
+      <DefaultText>[EN] Sagani is patting your cheek with a firm but gentle hand. "Get up. Trouble's already found us."
+[ZH] 萨佳妮用坚定而温柔的手摸了摸你的脸颊。“起来。麻烦已经找上门来了。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>181</ID>
+      <DefaultText>[EN] Pallegina is standing over you, her eyes darting around the room before looking down and thrusting her hand out to grab yours.
+
+Her eyes glow with an inner light, her voice taking on an otherworldly timbre.
+
+"Get up! NOW!"
+[ZH] 帕蕾吉娜站在你上方，警惕地环顾四周，然后低头望着你，猛地伸出手拉你一把。
+
+她的双眼闪烁着内在的光芒，声音中带着一股超凡脱俗的威严。
+
+“起来！快！”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>182</ID>
+      <DefaultText>[EN] The Grieving Mother hovers over you with wide, fearful eyes. "We are surrounded by spirits of rage and fear. We must flee."
+[ZH] 哀悼之母睁大了恐惧的双眼在你身边盘旋。“我们被愤怒和恐惧的灵体包围了。我们必须快逃。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>183</ID>
+      <DefaultText>[EN] "[Player Name], we need to get moving!" Hiravias hovers next to you, his head scanning about with nervous energy while he pulls on your clothing. "Come on, no sense in standing around!"
+[ZH] “[Player Name]，我们得动起来了！”席拉维亚斯紧贴在你旁边，神经质地扫视着四周，一边扯着你的衣服。“走啦，别站着等死！”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>184</ID>
+      <DefaultText>[EN] Off to one side you can hear the clinking rustle of chainmail, and you look over to see a wounded guard slumped against the wall. He is trying to say something, seemingly directed at you, but at first it is too faint to hear. He gathers his breath and manages to rasp out a few words.
+
+"Lady Webb. She's the only- she must be told. She'll know what to do. Please... find her. Tell her everything." The guard passes out and slides to the floor, still.
+[ZH] 你听到一旁传来锁甲轻响，你转头一看，只见一名受伤的守卫斜靠在墙上。他似乎想对你说些什么，但声音太微弱，一开始听不清楚。他深吸一口气，艰难地挤出几个字。
+
+“韦伯夫人。只有她——她得知道。她知道该怎么做。拜托……去找她。告诉她一切。”守卫随即昏了过去，瘫倒在地，不再动弹。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>185</ID>
+      <DefaultText>[EN] "The delegate's testimony was both enlightening and just, and the Crucible Knights wish to formally thank him for that."
+[ZH] “代表的证词既有启发性又不偏不倚，坩埚骑士想为此正式地感谢他。”</DefaultText>
+      <FemaleText>[EN] "The delegate's testimony was both enlightening and just, and the Crucible Knights wish to formally thank her for that."
+[ZH] “代表的证词既有启发性又不偏不倚，坩埚骑士想为此正式地感谢她。”</FemaleText>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>186</ID>
+      <DefaultText>[EN] "Smartest person in the room, I thought."
+[ZH] “我想是这大厅里最聪明的人。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>187</ID>
+      <DefaultText>[EN] "Wise words were spoken by our new delegate. I hope you will take them to heart, Your Grace."
+[ZH] “我们的新代表说出了智慧之言。希望您能从善如流，阁下。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>188</ID>
+      <DefaultText>[EN] Aloth whispers between gritted teeth. "How can you call him responsible? You saw the state of the sanitarium."
+[ZH] 亚洛斯磨着牙，低语道。“你怎么能说他有责任心？你看到了疗养院的状况。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>189</ID>
+      <DefaultText>[EN] The Grieving Mother reaches toward your mind with hers. "Bring order to the chaos here."
+[ZH] 哀悼之母与你的想法完全一致。“给这里的混乱结束吧。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>190</ID>
+      <DefaultText>[EN] "You speak truth, Watcher. Unfortunately, I fear it falls on deaf ears in this place..."
+[ZH] “你说得没错，灵视者。不幸地是，但这地方的人恐怕都是聋子……”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>191</ID>
+      <DefaultText>[EN] "The time has come to choose a direction for the Dyrwood. I am ready to make my pronouncement."
+[ZH] “为鹿林选择方向的时候到了。我准备好宣布了。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+  </Entries>
+</StringTableFile>

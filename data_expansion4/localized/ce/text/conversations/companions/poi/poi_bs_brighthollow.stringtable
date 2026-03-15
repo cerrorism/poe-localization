@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="utf-8"?>
+<StringTableFile xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <Name>conversations\companions\poi\poi_bs_brighthollow</Name>
+  <EntryCount>8</EntryCount>
+  <Entries>
+    <Entry>
+      <ID>1</ID>
+      <DefaultText>[EN] Bank Node 1
+[ZH] </DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>2</ID>
+      <DefaultText>[EN] "Place is getting too nice. You start having fancy dinner parties and I don't know if we can still be friends."
+[ZH] “这地方太好了。你开始参加高档宴会，我不知道我们是否还是朋友。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>3</ID>
+      <DefaultText>[EN] "Elegant yet understated. [Player Name], I had no idea..."
+[ZH] “优雅而低调。[Player Name]，我不知道……”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>4</ID>
+      <DefaultText>[EN] "Oh, I like the fountain." 
+[ZH] “哦，我喜欢喷泉。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>5</ID>
+      <DefaultText>[EN] "I imagine lots of Dyrwoodan men peeing in that fountain late at night because walking all the way outside would be too much effort."
+[ZH] “我想很多鹿林男人在晚上会向喷泉小便，因为走到外面太费劲了。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>16</ID>
+      <DefaultText>[EN] "Ah, the famed 'rustic charm' of the Dyrwood."
+[ZH] “啊，鹿林著名的‘乡村魅力’。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>17</ID>
+      <DefaultText>[EN] "You really don't see enough fountains in Dyrwoodan architecture."
+[ZH] “在鹿林建筑学中喷泉越多越好。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>18</ID>
+      <DefaultText>[EN] "I wouldn't mind the use of that laboratory once in a while."
+[ZH] “我不介意偶尔使用一下那个实验室。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+  </Entries>
+</StringTableFile>

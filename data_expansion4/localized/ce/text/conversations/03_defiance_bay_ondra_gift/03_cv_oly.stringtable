@@ -1,0 +1,371 @@
+<?xml version="1.0" encoding="utf-8"?>
+<StringTableFile xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <Name>conversations\03_defiance_bay_ondra_gift\03_cv_oly</Name>
+  <EntryCount>52</EntryCount>
+  <Entries>
+    <Entry>
+      <ID>1</ID>
+      <DefaultText>[EN] The man is at a table by himself, but he constantly glances at the opposite bench as if waiting for someone. He reeks of alcohol, and he moves with the torpor of someone who's gotten used to spending most of his time drunk.
+[ZH] 这名男子独自坐在桌边，但他的目光不断飘向对面的长凳，仿佛在等待某人。他浑身酒气，动作迟缓，活像一个把醉酒当日常的人。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>3</ID>
+      <DefaultText>[EN] "Goodbye."
+[ZH] “再见。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>4</ID>
+      <DefaultText>[EN] "What now?"
+[ZH] “现在呢？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>6</ID>
+      <DefaultText>[EN] "I've got questions about Lendry."
+[ZH] “我有关于兰德利的事情想问。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>7</ID>
+      <DefaultText>[EN] His face twists into a confused scowl. "What's it to you?"
+[ZH] 他他皱起眉头，脸上写满困惑与不悦。“你问那家伙干嘛？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>8</ID>
+      <DefaultText>[EN] "I was told you were the last person to see Lendry."
+[ZH] “有人告诉我你是最后见过兰德利的人。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>9</ID>
+      <DefaultText>[EN] "Lendry was your friend. The least you can do is answer a few questions."
+[ZH] “兰德利是你的朋友啊。你至少也该回答几个问题。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>10</ID>
+      <DefaultText>[EN] [Leave] "Nothing at all."
+[ZH] [离开]“我什么都不知道。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>11</ID>
+      <DefaultText>[EN] Oly eyes you warily. "Yeah, fine. You don't have to get your smallclothes in a knot about it."
+[ZH] 奥利带着警惕看着你。“好吧，行。你不用为了这点事就气得内裤打结。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>12</ID>
+      <DefaultText>[EN] [Grab Oly by the collar.] "I need answers, so you'd better sober up fast."
+[ZH] [揪住奥利的领子]“我需要答案，最好立刻给我清醒过来！”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>13</ID>
+      <DefaultText>[EN] "Whoa, whoa! Calm down!" He tries to push you away, but his movements are sluggish and imprecise. "Just don't hold me like that. Makes the room spin."
+[ZH] “喂、喂！冷静点！”他试图把你推开，但动作迟缓又不准。“别那样抓我，我头都晕了。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>14</ID>
+      <DefaultText>[EN] His scowl deepens. "Here to help, huh? Well, you're two weeks late."
+[ZH] 他皱眉更深。“来帮忙是吧？那你也晚了两个礼拜。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>15</ID>
+      <DefaultText>[EN] "I just have a few questions about him."
+[ZH] “我有关于他的问题要问。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>16</ID>
+      <DefaultText>[EN] Oly finishes his drink and drums his fingers on the empty mug. "My throat's feeling mighty dry. If you want to talk, that'll be 10 pands for a refill."
+[ZH] 奥利一口饮尽杯中的酒，手指在空杯上敲了几下。“我喉咙现在干得很，要聊可以，先拿10枚铜板来买酒。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>20</ID>
+      <DefaultText>[EN] "So... what was it you were wanting with Lendry?"
+[ZH] “那……关于兰德利你想知道点什么？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>22</ID>
+      <DefaultText>[EN] "When and where did you last see Lendry?" 
+[ZH] “你最后一次看到他是什么时候、在哪里？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>23</ID>
+      <DefaultText>[EN] "Who's this woman you're talking about?" 
+[ZH] “你说的这个女人是谁？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>24</ID>
+      <DefaultText>[EN] "That's all I need to know right now."
+[ZH] “现在我只需要知道这些。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>26</ID>
+      <DefaultText>[EN] A sly smile stretches across his face. "A real fancy lady. Name's Lumdala." He taps his head. "I don't remember much these days, but I remember her. Usually, you have to pay a month's copper to spend time with a woman like that. But Lumdala..." He shakes his head. "She was falling all over Lendry that night. Left with him, too."
+[ZH] 他露出一抹狡黠的笑容。“一位非常美丽的女人，叫纳达拉。”他指了指自己的脑袋。“我这脑子现在不灵光了，但她我记得。像她那样的女人，通常得花你一个月的铜币才请得动。但纳达拉……”他摇了摇头。“那晚她就黏着兰德利，最后还跟他一起走了。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>27</ID>
+      <DefaultText>[EN] "Right here, getting drinks with me." He slaps a spot on the bench. "Just like we have every night for the last five years. I couldn't actually tell you much about him, and I think he preferred it that way." He frowns at the rough wood grain of the table. "It's probably why we got on so well. Plenty of things we didn't talk about."
+[ZH] “就在这儿，跟我一起喝酒。”他拍了拍长椅上的某个位置。“就跟过去五年每一晚一样。我对他其实也没什么了解，我想他自己也乐得如此。”他皱着眉盯着桌上的粗糙木纹。“可能也正是因为什么都不聊，我们才处得来。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>33</ID>
+      <DefaultText>[EN] "Where did Lendry and Lumdala go?"
+[ZH] “兰德利和纳达拉去哪里了？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>34</ID>
+      <DefaultText>[EN] A gruff laugh rattles his throat. "She said they were going on to see some frilly performance. If you ask me, they had their own plans to perform that night." He makes an obscene gesture and grins. "She just said they had to pick something up at her house in Copperlane first, some cozy little place by the northern gate." He picks up his cup. "Even a drunk like me knows what that means."
+[ZH] 他的喉咙蹦出几声干笑。“她说要去看什么花里胡哨的表演。依我看，他们自己那晚才要上场表演吧。”他做了个下流手势，咧嘴一笑。“她是说先要去她在铜板巷的家拿点东西，就在北大门那边什么地方来着。”他又端起酒杯。“就算我这种醉鬼也知道那是什么意思。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>35</ID>
+      <DefaultText>[EN] [Leave] "Never mind, then." 
+[ZH] [离开]“那就算了。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>37</ID>
+      <DefaultText>[EN] Oly waves the serving maid over. He raises his drink to you and takes a long gulp. 
+[ZH] 奥利挥手让侍应退下。他冲你举起了酒杯，猛地喝了一大口。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>38</ID>
+      <DefaultText>[EN] Oly nods. "Right. Let me know if you find him, yeah? Because that bastard owes me a round if he's found the good life." 
+[ZH] 奥利点点头。“对了，要是你找到他，记得告诉我一声好吗？那家伙要是真过上了好日子，可还欠我一轮酒呢。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>39</ID>
+      <DefaultText>[EN] Oly looks over as you approach. "What did you find? Is Lendry living the high life with his respectable job and fancy woman?"
+[ZH] 奥利在你靠近时望了过来。“怎么样？兰德利是不是正过着什么体面的生活，跟他那个漂亮女人一起？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>40</ID>
+      <DefaultText>[EN] "Lendry's dead." 
+[ZH] “兰德利死了。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>41</ID>
+      <DefaultText>[EN] [Leave] "Nothing right now." 
+[ZH] [离开]“还没查到什么。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>42</ID>
+      <DefaultText>[EN] "Well, if that don't just..." His hand tightens around his cup, and he looks away. "I told that clod to enjoy the simple life. But he got these high-minded ideas, couldn't stop thinking about how things might be different..."
+[ZH] “唉……”他手紧握着酒杯，偏过头去不看你。“我早就叫那笨蛋安分过简单日子，他偏不听，非要妄想日子能不一样……”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>43</ID>
+      <DefaultText>[EN] "Look, thanks for telling me. I guess." He takes a gulp from his drink. "I'm going to need a few more of these."
+[ZH] “总之，谢了。你能来告诉我这件事……也算有心了。”他仰头灌下一大口酒。“我得再多喝几杯才行。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>44</ID>
+      <DefaultText>[EN] "This table's taken. Find another." He spreads his elbows on the wood and pulls his drink between them.
+[ZH] “这桌有人了，去别处坐吧。”他张开手肘撑在桌上，把酒杯拉到中间。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>45</ID>
+      <DefaultText>[EN] [Finish Oly's drink.] "I'm your new drinking buddy. And I've got questions for you."
+[ZH] [喝掉奥利的酒]“我现在是你新的酒友。我要问几个问题。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>47</ID>
+      <DefaultText>[EN] He stares at you, flabbergasted. "Well, then... ask away."
+[ZH] 他愣住了，眼睛瞪得老大。“呃……那你问吧。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>48</ID>
+      <DefaultText>[EN] "Anyway, I remember that night because he said things were finally turning around. He was going to find a steady job, clean up, have another crack at the respectable life. I told him in that case, he could buy the drinks." He traces the rim of his cup. "That's when she showed up."
+[ZH] “我记得那天晚上，是因为他说事情总算有点起色了。他要找份稳定的工作，戒酒，重新做人。我还笑他说，那他该请我喝酒了。”他手指在杯沿绕着。“就在那时候，她出现了。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>50</ID>
+      <DefaultText>[EN] [Give 50 cp.] "Drinks are on me."
+[ZH] [付50铜币]“我请你喝一杯。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>51</ID>
+      <DefaultText>[EN] [Give 50 cp.] "Get yourself cleaned up and get out of here."
+[ZH] [付50铜币]“好好去戒酒，离开这儿吧。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>52</ID>
+      <DefaultText>[EN] "Good luck."
+[ZH] “祝你好运。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>53</ID>
+      <DefaultText>[EN] "Great idea. We can see how well that worked out for Lendry."
+[ZH] “好主意。你看兰德利尝试改变命运，结果如何？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>54</ID>
+      <DefaultText>[EN] "Rotting away in here won't bring Lendry back. It's time for a change."
+[ZH] “继续烂在这里也唤不回兰德利。你该试着做些改变了。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>55</ID>
+      <DefaultText>[EN] "Trying to change your stars is futile. It's best to enjoy what you have while you can."
+[ZH] “想改变命运是徒劳的，还不如趁还有的时候享受眼前的生活。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>56</ID>
+      <DefaultText>[EN] Oly raises his cup. "I'll drink to that."
+[ZH] 奥利举起了自己的杯子。“那就为他干一杯吧。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>57</ID>
+      <DefaultText>[EN] "Nope, it's time for a drink. Goodbye, stranger."
+[ZH] “不，我该再喝一杯。再见了，陌生人。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>58</ID>
+      <DefaultText>[EN] Oly raises his cup. "Mighty kind of you. Take care of yourself."
+[ZH] 奥利举起酒杯。“你真够意思。保重啊。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>59</ID>
+      <DefaultText>[EN] Oly looks at the coins on the table. "No promises, but... maybe after this one."
+[ZH] 奥利看着桌上的钱币。“我不保证什么，不过……也许在这一杯之后吧。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>60</ID>
+      <DefaultText>[EN] Oly buries his face in his cup. "I've learned my lesson. I'm staying away from classy women and sticking with my own kind." He takes a drink.
+[ZH] 奥利把脸埋进杯里。“我算是学乖了。不会再招惹那种高攀不起的女人了，还是跟自己阶层的人混比较实在。”他又喝了一口。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>61</ID>
+      <DefaultText>[EN] Oly raises his glass to you and takes a drink.
+[ZH] 奥利冲你举起杯子来猛喝了一口。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>63</ID>
+      <DefaultText>[EN] "Table's taken. All of it."
+[ZH] “啊，都喝光了。都没了。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>64</ID>
+      <DefaultText>[EN] [Pay him.] "Here. Ready to talk now?"
+[ZH] [付他钱]“来。准备讲讲了么？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>65</ID>
+      <DefaultText>[EN] "Let's talk about Lendry again."
+[ZH] “我们再聊聊兰德利吧。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>66</ID>
+      <DefaultText>[EN] "Tell me about Lendry."
+[ZH] “跟我说说兰德利的事。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>67</ID>
+      <DefaultText>[EN] "He spent most of his time here, drinking with me. Tells you enough, doesn't it?" He takes a gulp of his drink and shrugs. "He didn't volunteer details, and I didn't ask. But he had a working man's hands and a working man's taste for drink."
+[ZH] “他大多数时间都泡在这，陪我喝酒。这还不够清楚吗？”他灌下一口酒，耸了耸肩。“他从不多说，我也从不多问。不过他那双手一看就是干粗活的，喝酒的口味也是个工人样。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>68</ID>
+      <DefaultText>[EN] "For what it's worth, she said she earns her coin over at that amphitheater in Copperlane. That's where she said they were going to see their show. Maybe someone there saw him."
+[ZH] “我还听到，她说她在铜板巷那边的露天剧场赚钱，那两人说是要去那边看演出。也许那边有人看过他。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+  </Entries>
+</StringTableFile>

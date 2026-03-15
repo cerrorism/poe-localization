@@ -1,0 +1,141 @@
+<?xml version="1.0" encoding="utf-8"?>
+<StringTableFile xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <Name>quests\04_defiance_bay_brackenbury\04_qst_elder_archives</Name>
+  <EntryCount>18</EntryCount>
+  <Entries>
+    <Entry>
+      <ID>0</ID>
+      <DefaultText>[EN] The Theorems of Pandgram
+[ZH] 潘哲拉姆定理</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>1</ID>
+      <DefaultText>[EN] Go to the Hall of Revealed Mysteries in Copperlane.
+[ZH] 前往铜板巷的显秘堂</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>2</ID>
+      <DefaultText>[EN] Find the Elder Archives.
+[ZH] 找到古籍封存室</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>3</ID>
+      <DefaultText>[EN] Get the Theorems of Pandgram.
+[ZH] 拿取潘哲拉姆定理</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>4</ID>
+      <DefaultText>[EN] Retrieve the scroll of Wael for Grimda.
+[ZH] 为葛琳达取回沃艾珥的卷轴。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>5</ID>
+      <DefaultText>[EN] Return to Nedyn outside the Brackenbury Sanitarium.
+[ZH] 返回蕨堡区疗养院前，去见涅黛恩。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>10000</ID>
+      <DefaultText>[EN] Nedyn, an animancer I met in front of the Brackenbury Sanitarium, told me of the Elder Archives and the rare manuscripts they contain, including one by an animancer named Pandgram.
+
+She needs the Theorems of Pandgram to continue her research, but the archivists won't give her access.
+[ZH] 在蕨堡区疗养院前，我遇到了一位名为涅黛恩的铸魂师。她向我讲述了古籍封存室其收藏的稀有手稿，包括一个叫潘哲拉姆的铸魂师的手稿。
+
+她需要用潘哲拉姆定理以继续她的研究，但档案保管员拒绝让她查阅。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>10001</ID>
+      <DefaultText>[EN] The Elder Archives are hidden in the Hall of Revealed Mysteries, which is in Copperlane. I'll find the Elder Archives somewhere in the great library located there.
+[ZH] 古籍封存室就藏在铜板巷的显秘堂里。我将在那个巨大的藏书库里的某处地方发现古籍封存室。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>10002</ID>
+      <DefaultText>[EN] I found a way inside the Hall of Revealed Mysteries, but the Elder Archives lie behind more locked doors.
+[ZH] 我来到了显秘堂，但是古籍封存室有繁复的锁锁着。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>10003</ID>
+      <DefaultText>[EN] I made it into the Elder Archives. The manuscript that Nedyn asked for should be in here somewhere.
+[ZH] 我成功进入古籍封存室，涅黛恩所要的手稿也许就在这里的某个地方。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>10004</ID>
+      <DefaultText>[EN] Grimda has asked me to retrieve a stolen scroll of Wael. 
+
+If I do this for her, I may be able to get access to the Elder Archives.
+[ZH] 葛琳达要我找回被偷的沃艾珥卷轴。
+
+如果我为她做这件事，也许我能得到古籍封存室的通行权。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>10005</ID>
+      <DefaultText>[EN] I found the Theorems of Pandgram in the Elder Archives. Nedyn will be pleasantly surprised to see it.
+[ZH] 在古籍封存室里，我找到了潘哲拉姆定理，涅黛恩看到它一定会很惊喜。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>20000</ID>
+      <DefaultText>[EN] I've learned that Grimda is the only one who can grant access to the Archives.
+[ZH] 我了解到葛琳达是唯一一个有权准许进入档案室的人。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>20001</ID>
+      <DefaultText>[EN] Grimda has granted me access to the Elder Archives.
+[ZH] 葛琳达已经准许我进入古籍封存室了。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>30000</ID>
+      <DefaultText>[EN] I obtained the Theorems of Pandgram for Nedyn, who was ecstatic to finally have it in her hands.
+[ZH] 我为涅黛恩得到了潘哲拉姆定理，他狂喜的把它捏在手心里。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>30001</ID>
+      <DefaultText>[EN] I obtained the Theorems of Pandgram for Nedyn. She wasn't too pleased with the bloodshed at the Hall of Revealed Mysteries.
+[ZH] 我为涅黛恩得到了潘哲拉姆定理。对于在显秘堂的杀戮她很不高兴。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>30002</ID>
+      <DefaultText>[EN] I informed Grimda of Nedyn's interest in the Theorems of Pandgram. Grimda thanked me for warning her and has taken measures to protect the book from any further attempts. She rewarded me for my honesty.
+[ZH] 我通知葛琳达，涅黛恩对潘哲拉姆定理感兴趣。她感谢我的警告，并采取了措施防止书籍遭到进一步的窥探。她奖励了我诚实的行为。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>30003</ID>
+      <DefaultText>[EN] Nedyn has been slain.
+[ZH] 涅黛恩被杀了。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+  </Entries>
+</StringTableFile>

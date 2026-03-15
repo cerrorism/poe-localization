@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="utf-8"?>
+<StringTableFile xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+	<Name>quests\critical_path\act_4\cp_qst_enter_breith_eaman</Name>
+	<NextEntryID>1</NextEntryID>
+	<EntryCount>12</EntryCount>
+	<Entries>
+		<Entry>
+			<ID>0</ID>
+			<DefaultText>忏悔之庭</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>1</ID>
+			<DefaultText>到葬仪岛。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>2</ID>
+			<DefaultText>找到忏悔之庭。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>3</ID>
+			<DefaultText>到深坑里去。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>10000</ID>
+			<DefaultText>双榆城的树妖姐妹告诉我，撒奥斯逃进了通往叫作影中阳的英格维仙地点的一条地下道路，并阻断了他身后的入口。
+
+那对姐妹告诉了我另一条可以找到他的路——或许甚至会追上他。葬仪岛有一条穿过英格维仙古老监狱的路，布雷斯·伊曼。那条路很危险，但或许是去影中阳最快的路，因为有个深坑可以直接跳下去。
+
+我的幻觉记忆正变得越来越频繁，几乎混淆了真实世界。我没有时间了。我需要知道撒奥斯所记得的那些我们以前分享的往事，那样的话，无论是什么在污染我的灵魂，都可以让它平息。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>10001</ID>
+			<DefaultText>我听玺撒和瑞茵说，那条通往影中阳的路，位于葬仪岛城区。那里有一个古老的法庭可以让我找到撒奥斯。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>10002</ID>
+			<DefaultText>我到达了葬仪岛的岸边。在岛的某处的忏悔之庭里，有一条路通往布雷斯·伊曼以及影中阳。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>10003</ID>
+			<DefaultText>在忏悔之庭的中心有一个大坑，深不见底，往里面扔一个石子也不会听到声响。任何人跳下去都必死无疑。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>20000</ID>
+			<DefaultText>多瓦尔是遗颂区的守卫和船手。他告诉我葬仪岛不像双榆城的其它任何地方。这个小岛是六大部落的安纳法沙的埋葬地，也是个危险的地方。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>20003</ID>
+			<DefaultText>我找到了一条去法庭的近路，似乎可以让我避开危险的旅途。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>20004</ID>
+			<DefaultText>我需要利用某处形式的神之干预，来得以安全地到达这个深坑的底部。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>30000</ID>
+			<DefaultText>我下落到了忏悔之庭的深坑底部并活了下来。</DefaultText>
+			<FemaleText/>
+		</Entry>
+	</Entries>
+</StringTableFile>

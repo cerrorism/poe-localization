@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="utf-8"?>
+<StringTableFile xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <Name>conversations\12_oldsong\12_cv_oldsong_cipher_01</Name>
+  <EntryCount>9</EntryCount>
+  <Entries>
+    <Entry>
+      <ID>1</ID>
+      <DefaultText>[EN] "I am instructing, estramor. What do you need?"
+[ZH] ​“我在指点你，外族人。你需要什么？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>2</ID>
+      <DefaultText>[EN] [Show steel sun.] "Are you a cipher? I need to know about someone who might've touched this."
+[ZH] ​[展示铁太阳]“你是一位译灵使吗？我需要知道是否有人曾碰过这个。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>3</ID>
+      <DefaultText>[EN] "Nothing. Farewell."
+[ZH] ​“没什么。再会吧。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>4</ID>
+      <DefaultText>[EN] The orlan's eyes trace along the contours of the ornamental sun. Now and then he grunts appreciatively at some hidden detail.
+[ZH] ​绒精瞪大眼睛研究着那上面太阳的形状。他不时嘟囔出赞美的话，表示对那些隐秘细节的欣赏。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>5</ID>
+      <DefaultText>[EN] "I find demonstrations far more instructive than lectures. Perhaps we may make progress today after all."
+
+He glances at his student.
+[ZH] ​“我发现演示远比语言更有效。也许我们今天就能有进展。”
+
+他扫了眼他的学生。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>6</ID>
+      <DefaultText>[EN] "Pay attention."
+
+He takes the relic in his hand, and his eyelids begin to flicker involuntarily over elongated pupils. For a moment it feels as though some slick and wriggling insect is crawling through your ear canal, and when it is over you can feel the mind hunter's presence hovering over your consciousness. 
+[ZH] ​“注意咯。”
+
+他一只手拿着遗物，眼皮不由自主地在他细长的瞳孔上跳动着。有一瞬间你感觉似乎有光滑的小昆虫爬进了你的耳孔，当这种感觉过去后，你发觉心灵猎手出现在了你的意识中。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>7</ID>
+      <DefaultText>[EN] "Come. I will show you the way." The voice reverberates through the channels of your mind.
+[ZH] ​“来吧。我将为你指路。”声音在你的脑海里回响。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>8</ID>
+      <DefaultText>[EN] Trigger Conv Node 176
+[ZH] </DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>9</ID>
+      <DefaultText>[EN] "A welcome lesson for my young student. I am grateful you sought me out."
+[ZH] ​“给我年轻学生的一堂欢迎之课。谢谢你把我找了出来。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+  </Entries>
+</StringTableFile>

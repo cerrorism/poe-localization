@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="utf-8"?>
+<StringTableFile xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <Name>quests\06_stronghold\06_tsk_boss_forest_lurker</Name>
+  <EntryCount>7</EntryCount>
+  <Entries>
+    <Entry>
+      <ID>0</ID>
+      <DefaultText>[EN] Bounty: The Dweller
+[ZH] 悬赏：原住民</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>1</ID>
+      <DefaultText>[EN] Kill The Dweller in Black Meadow and take its head.
+[ZH] 杀死位于黑草甸的原住民，把它的头带回来。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>2</ID>
+      <DefaultText>[EN] Bring The Dweller's head to Warden Fyrgen in Caed Nua.
+[ZH] 把原住民的头交给努亚堡的看守人费迩艮。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>10000</ID>
+      <DefaultText>[EN] A massive forest lurker known as The Dweller has been deemed a threat to merchant caravans passing through Black Meadow. A bounty has been offered for its head.
+[ZH] 一只被称为原住民的巨大森林潜妖对通过黑草甸的车队们产生了威胁。已经有人悬赏要它的脑袋。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>10001</ID>
+      <DefaultText>[EN] A large forest lurker has been spotted in Black Meadow, and merchants have dubbed it The Dweller. It will soon become a serious threat to the merchant caravans, however, and they have offered a bounty if I can kill the creature and bring back its head - or what passes for its head, at least. 
+[ZH] 一只巨大的森林潜妖出现于黑草甸，商人们都叫它原住民。然而它很快就会成为商队的严重威胁，他们会提供赏金，只要我能杀死那东西并带回它的头——或者至少是相当于头的东西。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>10002</ID>
+      <DefaultText>[EN] The Dweller has been dealt with, and I can claim my reward once I return its head to Warden Fyrgen.
+[ZH] 原住民不再是威胁了，我可以把它的头带给看守人费迩艮并换取我的奖赏。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>30000</ID>
+      <DefaultText>[EN] I claimed the bounty on The Dweller.
+[ZH] 我领取了原住民的赏金。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+  </Entries>
+</StringTableFile>

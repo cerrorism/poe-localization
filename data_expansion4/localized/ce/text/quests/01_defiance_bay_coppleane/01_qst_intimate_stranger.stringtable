@@ -1,0 +1,259 @@
+<?xml version="1.0" encoding="utf-8"?>
+<StringTableFile xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <Name>quests\01_defiance_bay_coppleane\01_qst_intimate_stranger</Name>
+  <EntryCount>36</EntryCount>
+  <Entries>
+    <Entry>
+      <ID>0</ID>
+      <DefaultText>[EN] His Old Self
+[ZH] 昔日的他</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>1</ID>
+      <DefaultText>[EN] Give Kaenra's ring to Purnisc.
+[ZH] 把柯伦娜的戒指给普尼斯克</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>2</ID>
+      <DefaultText>[EN] Uncover what happened at Purnisc's house in Copperlane.
+[ZH] 到铜板巷查看普尼斯克的家里发生了什么</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>7</ID>
+      <DefaultText>[EN] Find Kaenra in Copperlane.
+[ZH] 到铜板巷找到柯伦娜</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>14</ID>
+      <DefaultText>[EN] Confront Nyrid.
+[ZH] 对质奈尼德</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>15</ID>
+      <DefaultText>[EN] Kill Nyrid.
+[ZH] 杀死奈尼德</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>16</ID>
+      <DefaultText>[EN] Get the ring from Kaenra at the Goose and Fox.
+[ZH] 到鹅与狐从柯伦娜手里得到戒指</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>18</ID>
+      <DefaultText>[EN] Free Purnisc.
+[ZH] 解救普尼斯克</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>10000</ID>
+      <DefaultText>[EN] Something unusual is happening at a house in Copperlane. A man named Purnisc is acting strangely.
+[ZH] 在铜板巷的一栋房子里，正发生着一件不寻常的事情。名叫普尼斯克的男人举止怪异。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>10001</ID>
+      <DefaultText>[EN] Kaenra asked me to return the betrothal ring Purnisc gave her. She told me that Purnisc's house located next to the marketplace in Copperlane.
+[ZH] 柯伦娜请我归还普尼斯克给她的婚戒。她告诉我普尼斯克的房子位于铜板巷的集市旁边。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>10002</ID>
+      <DefaultText>[EN] The house next to the Copperlane market that has become a svef den. Purnisc was home, but something about the man seemed unusual.
+[ZH] 紧邻铜巷市场的屋子，如今已成了幻叶果窟。普尼斯克就在家里，但他的神情透着一股异样。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>10007</ID>
+      <DefaultText>[EN] Considering all that has happened and all I have learned while at Purnisc's house, I should find Kaenra and tell her what happened.
+[ZH] 考虑到在普尼斯克家里发生的以及我听到的事，我应该去找到柯伦娜，告诉她发生了什么。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>10014</ID>
+      <DefaultText>[EN] A wizard named Nyrid has been impersonating Purnisc. I found the real Purnisc upstairs, and it's time to confront Nyrid with the truth.
+[ZH] 一个叫奈尼德的法师囚禁了普尼斯克。我在楼上发现了普尼斯克，是时候带着真相去对质奈尼德了。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>10015</ID>
+      <DefaultText>[EN] Nyrid and his thugs attacked me when I told him that I found the real Purnisc upstairs.
+[ZH] 当我告诉奈尼德我已经在楼上找到普尼斯克时，他和他的手下便开始攻击我。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>10016</ID>
+      <DefaultText>[EN] I told Kaenra I wouldn't deliver her ring, but I doubt she'll find another messenger. I could still go get it from her.
+[ZH] 我告诉过柯伦娜我不会替她递送戒指，但是我认为她无法再找到其他信使了。我依然可以从她手里得到戒指。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>10018</ID>
+      <DefaultText>[EN] With Nyrid gone, the real Purnisc is free to go. He's waiting upstairs.
+[ZH] 奈尼德死了，真正的普尼斯克可以获得自由了。他就在楼上等着。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>20000</ID>
+      <DefaultText>[EN] I found the real Purnisc tied up and bloodied, locked in an upstairs room in his own home. He informed me that the impostor was a wizard named Nyrid and asked me to kill him.
+[ZH] 我发现真正的普尼斯克被绑了起来，浑身是血，被锁在他的家里的一个楼上房间里。他告诉我，那个冒牌货是个叫奈尼德的法师，并叫我杀了他。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>20003</ID>
+      <DefaultText>[EN] The man downstairs who claimed to be Purnisc attacked me once I started asking questions.
+[ZH] 我正要问问题的时候，楼下那个自称是普尼斯克的人袭击了我。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>20004</ID>
+      <DefaultText>[EN] I killed the man who was impersonating Purnisc. Perhaps the real one is around here somewhere.
+[ZH] 我杀了那个囚禁普尼斯克的人。真正的普尼斯克或许就在这附近。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>20005</ID>
+      <DefaultText>[EN] I let the real Purnisc know that he was safe from further harm. He then begged me to refrain from telling his lover, Kaenra, about his involvement in the svef trade, and promised me a discount on his stock in exchange for convincing her to return.
+[ZH] 我告诉真正的普尼斯克他不会再受伤害了。然后他恳求我不要告诉柯伦娜他卷入了幻叶果交易，并保证如果我能说服她回来，他就会给我打折。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>20006</ID>
+      <DefaultText>[EN] I killed the man who was impersonating Purnisc. I should probably go tell the real Purnisc.
+[ZH] 我杀了那个囚禁普尼斯克的人。我或许应该去告诉真正的普尼斯克。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>20007</ID>
+      <DefaultText>[EN] I gave Purnisc the ring as requested, yet he didn't seem to recognize it. I could go back to Kaenra now, but there's something peculiar about this situation. 
+[ZH] 我把戒指给了普尼斯克，但他好像没认出来。我现在可以回去找柯伦娜，但是这种情况有些奇怪。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>20008</ID>
+      <DefaultText>[EN] I spoke with Kaenra earlier at the Goose and Fox.
+[ZH] 我之前在鹅与狐与柯伦娜谈过。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>20009</ID>
+      <DefaultText>[EN] Nyrid offered me a discount on his stocks if I kill Purnisc for him.
+[ZH] 如果我替他杀了普尼斯克，奈尼德就会给我打折。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>20010</ID>
+      <DefaultText>[EN] Purnisc asked me to find Kaenra, his fiancée, in Copperlane. He wants her back, and he doesn't want her to know that he's dealing svef. He promised me a discount in exchange for my help.
+[ZH] 普尼斯克要我到铜板巷去找他的未婚妻柯伦娜，他想让她回来，而且不想让她知道他搞幻叶果的事。他说如果我能帮他，他就给我打折。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>20011</ID>
+      <DefaultText>[EN] I met Kaenra, Purnisc's fiancée, at the Goose and Fox. She didn't seem to know that the real Purnisc is a prisoner in his own home.
+[ZH] 我在鹅与狐遇到了普尼斯克的未婚妻柯伦娜。她好像还不知道普尼斯克被囚禁在了他自己家里。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>30000</ID>
+      <DefaultText>[EN] While I was in Purnisc's house, I learned that Purnisc was actually a svef dealer. I broke the news to Kaenra and she was appalled that he had lied to her. Even so, she thanked me for all that I had done for her.
+[ZH] 我在普尼斯克家中，我意外发现了他竟是一名幻叶果贩。我把这事告诉了柯伦娜，她得知后，对普尼斯克的欺骗感到愤慨和失望。即使这样，她也为我帮她做过的事感谢了我。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>30001</ID>
+      <DefaultText>[EN] I eventually uncovered the truth about Purnisc's abuse towards Kaenra. Kaenra was relieved to hear that the man who attacked her was actually an impostor. She thanked me profusely for my help in clearing him of the deed, and seemed ecstatic to be able to return to her beloved's arms.
+[ZH] 我终究揭开了普尼斯克家暴柯伦娜的真相。柯伦娜得知打她的男人其实是个冒牌货，松了一口气。她感谢我救了普尼斯克，并且很高兴她又能回到爱人的怀抱。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>30002</ID>
+      <DefaultText>[EN] I told Kaenra that I killed Purnisc. She did not take the loss very well.
+[ZH] 我告诉了柯伦娜我杀了普尼斯克。她有些无法接受。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>30003</ID>
+      <DefaultText>[EN] Quest Failed
+[ZH] 任务失败</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>30005</ID>
+      <DefaultText>[EN] I eventually uncovered the truth about Purnisc's abuse towards Kaenra. Kaenra was relieved to hear that the man who attacked her was actually an impostor. She thanked me profusely for my help in clearing him of the deed, but was a little hurt to realize I'd be taking payment for my help by way of the betrothal ring Purnisc gave her. I'm sure Purnisc can get together the coin for a new one.
+[ZH] 我终究揭开了普尼斯克家暴柯伦娜的真相。柯伦娜得知打她的男人其实是个冒牌货，松了一口气。她感谢我救了普尼斯克，不过意识我要拿普尼斯克给她的婚戒作为报酬，她又有点伤心。我肯定普尼斯克可以筹钱再买个新的。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>30006</ID>
+      <DefaultText>[EN] I returned to Kaenra, and told her that I gave Purnisc the ring as she'd requested. She thanked me for my kindness, and seemed ready to move on with her life. 
+[ZH] 我回去找到了柯伦娜，告诉她我已经按她要求把戒指给了普尼斯克。她感谢了我，并已准备好向前开始她的生活了。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>30007</ID>
+      <DefaultText>[EN] While I was in Purnisc's house, I learned that Purnisc was actually a svef dealer. I broke the news to Kaenra and she was appalled that he had lied to her. However, I was able to convince her to give Purnisc a second chance.
+[ZH] 我在普尼斯克家中，我意外发现了他竟是一名幻叶果贩。我把这事告诉了柯伦娜，她得知后，对普尼斯克的欺骗感到愤慨和失望。然而，我还是劝说她给他一次改过自新的机会。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>30008</ID>
+      <DefaultText>[EN] I told Kaenra that Nyrid killed Purnisc. She did not take the loss very well.
+[ZH] 我告诉柯伦娜奈尼德杀了普尼斯克。她有些无法接受。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>30009</ID>
+      <DefaultText>[EN] After everything, Purnisc wanted me to find his fiancée, Kaenra, and win her back. I refused.
+[ZH] 这之后，普尼斯克想让我找到他的未婚妻柯伦娜，求她回来。我拒绝了。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>30010</ID>
+      <DefaultText>[EN] I made deal with Nyrid and killed Purnisc in exchange for a discount on svef.
+[ZH] 我和奈尼德做了个交易，我杀了普尼斯克，然后他的幻叶果会给我打折。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+  </Entries>
+</StringTableFile>

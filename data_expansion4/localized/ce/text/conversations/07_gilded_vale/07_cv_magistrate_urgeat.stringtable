@@ -1,0 +1,750 @@
+<?xml version="1.0" encoding="utf-8"?>
+<StringTableFile xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <Name>conversations\07_gilded_vale\07_cv_magistrate_urgeat</Name>
+  <EntryCount>90</EntryCount>
+  <Entries>
+    <Entry>
+      <ID>1</ID>
+      <DefaultText>[EN] A man approaches you, his skin as dull and gray as the desolate village behind him.
+
+He scans you with sunken, lifeless eyes. "You must be one of the new settlers." His voice is a dry croak. "Welcome to Gilded Vale.
+
+"You'll be pleased to know that we've had some recent vacancies here." He glances at the gnarled, leafless monstrosity of a tree next to him.
+[ZH] 一个男人朝你走来，他的皮肤和身后荒凉的村庄一样灰暗。
+
+他用凹陷、毫无生气的眼睛扫视着你。“你一定是新来的定居者吧。”他的声音干涩而嘶哑。“欢迎来到饰金谷。”
+
+“你会很高兴知道，我们这里最近有一些空缺。”他看了看身边那棵扭曲而没有叶子的树。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>2</ID>
+      <DefaultText>[EN] "I still await the birth of Lord Raedric's heir. When that matter is settled, I can attend to your business."
+[ZH] “我还在等着瑞德利克子嗣的降生。在那事完了之后，我才能处理你的问题。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>3</ID>
+      <DefaultText>[EN] Urgeat wears a twisted frown. "I'm afraid I still can't help you find residence here. Lord Raedric's son was deemed a Hollowborn. This makes circumstances even more fraught than before."
+[ZH] 厄吉特皱起眉头，语气带着不耐烦。“我恐怕还是无法帮你在这里找到落脚之处。瑞德利克的儿子是个空婴，这让情况变得更加棘手。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>4</ID>
+      <DefaultText>[EN] "Wirtan lied about the presence of worshipers in the Temple of Eothas. I found the bones of the men and women who were sealed inside."
+[ZH] “对于俄撒斯神殿里参拜者这事，沃尔坦说谎了。我找到了被封在里面男女老少的骨头。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>5</ID>
+      <DefaultText>[EN] "Goodbye."
+[ZH] “再见。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>6</ID>
+      <DefaultText>[EN] Magistrate Urgeat looks down his nose at you. "This means, of course, that you went into the temple yourself." He scratches his chin with a long, thin finger. "Not ideal, but it's better to know this now, before the temple is rededicated to Berath."
+[ZH] 治安官厄吉特轻蔑地看了你一眼。“这就意味着，你自己也进去了那神殿。”他用细长的手指抓了抓下巴。“不太理想，但现在知道了，总比在它被改成贝拉斯的神殿之后才知道要好。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>7</ID>
+      <DefaultText>[EN] "There is no excuse for Wirtan, however. His deceit cost lives and could have jeopardized Lord Raedric's careful efforts. He will be dealt with." He turns toward the tree.
+
+"I appreciate your coming forward. Here is a token of that appreciation."
+[ZH] “不过，沃尔坦没有任何借口。他的欺瞒闹出了人命，还可能危及瑞德利克大人周密的努力。他将受到惩罚。”他转身对着那树。
+
+“谢谢你的帮助。这是一点小小的谢意。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>12</ID>
+      <DefaultText>[EN] "He already has been."
+[ZH] “他已经被处置了。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>14</ID>
+      <DefaultText>[EN] "There is no excuse for Wirtan, however. His deceit cost lives and could have jeopardized Lord Raedric's careful efforts. He will be dealt with." He turns toward the tree.
+[ZH] “不过，沃尔坦没有任何借口。他的欺瞒闹出了人命，还可能危及瑞德利克大人周密的努力。他将受到惩罚。”他转身对着那树。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>15</ID>
+      <DefaultText>[EN] "Then you've saved us trouble twice over. Accept this with our thanks."
+[ZH] “你为我们省了大麻烦。我们对此表示感激，请务必收下。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>18</ID>
+      <DefaultText>[EN] "I should warn you, stranger. Here in Gilded Vale, we have a special place for dissidents, charlatans, and those who would hide a curse in our midst." He steps to the side and inclines his head ever so slightly toward the deformed tree.
+[ZH] “外乡人，我得警告你。在饰金谷，我们对于那些异议分子、骗子和隐瞒诅咒的人可是有特别的招待方式。”他向旁边走了一步，头微微向那棵畸形的树倾斜。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>19</ID>
+      <DefaultText>[EN] His gaze swivels back to you. "Of course, we'll need to make some inquiries first. The inestimable Lord Raedric VII has taken great pains to insulate our town from Waidwen's Legacy."
+
+He appraises you over half-moon spectacles and scratches his chin. "Have you ever sired a Hollowborn child?"
+[ZH] 他的目光又回到你身上。“当然，我们首先得做些询问。无比尊贵的瑞德利克七世领主为了让我们的小镇免受‘维德温的遗祸’的影响，可是煞费苦心。”
+
+他透过半月形的眼镜打量着你，然后挠了挠下巴。“你有过空婴的孩子吗？”</DefaultText>
+      <FemaleText>[EN] His gaze swivels back to you. "Of course, we'll need to make some inquiries first. The inestimable Lord Raedric VII has taken great pains to insulate our town from Waidwen's Legacy."
+
+He appraises you over half-moon spectacles and scratches his chin. "Have you ever conceived a Hollowborn child?"
+[ZH] 他的目光又回到你身上。“当然，我们首先得做些询问。无比尊贵的瑞德利克七世领主为了让我们的小镇免受‘维德温的遗祸’的影响，可是煞费苦心。”
+
+他透过半月形的眼镜打量着你，然后挠了挠下巴。“你生下过空婴吗？”</FemaleText>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>20</ID>
+      <DefaultText>[EN] "What are you talking about?"
+[ZH] “你在说些什么？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>21</ID>
+      <DefaultText>[EN] "That's a rather personal question..."
+[ZH] “那是个相当隐私的问题……”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>22</ID>
+      <DefaultText>[EN] "Mind your own damn business."
+[ZH] “管好你自己的事。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>23</ID>
+      <DefaultText>[EN] "No."
+[ZH] “不。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>24</ID>
+      <DefaultText>[EN] [Refuse to answer.]
+[ZH] [拒绝回答]</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>25</ID>
+      <DefaultText>[EN] "And an important one nevertheless.
+
+"Lord Raedric has made it his first priority to eliminate this scourge from our village."
+[ZH] “然而这可是件大事。
+
+“瑞德利克大人将消灭村里的这股祸害视为是重中之重。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>26</ID>
+      <DefaultText>[EN] "His lordship's wife is with child and due any day now. Without his approval, I shan't be able to find you a permanent settlement. It will have to wait until after the birth." He folds his arms. "We can continue our interview then, after the bell tolls from Raedric's Hold to signal my lord's new heir."
+
+"In the meantime, you can find temporary accommodations at the inn just southwest of here."
+[ZH] “领主夫人马上就要临盆了。没有大人的首肯，我无法为你安排永久居所。这事得等到孩子出生再说。”他抱起双臂。“等到瑞德利克堡的钟声响起，声明大人喜得麟儿，我们再继续面谈吧。
+
+“在这期间，你可以先到西南边的旅店暂住。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>27</ID>
+      <DefaultText>[EN] Urgeat gapes at you. "You! You're the one who murdered Lord Raedric on behalf of that cretinous traitor." He sniffs. "I'm sure you understand your request for housing and land is completely out of my hands now..."
+[ZH] 厄吉特瞪着你。“你！是你替那愚蠢叛徒杀了瑞德利克领主。”他吸了口气。“我敢说你已经明白，你的住房和土地要求完全不在我的管辖范围内了……”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>28</ID>
+      <DefaultText>[EN] "If you have any other questions, don't hesitate to ask. It's important that everyone in Gilded Vale understand our rules."
+[ZH] “如果还有其它问题，尽管问吧。让饰金谷的所有人都了解我们的规矩，是很重要的。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>29</ID>
+      <DefaultText>[EN] His eyes narrow. "Are you... absolutely certain?
+
+"Lord Raedric has made it his first priority to eliminate this scourge from our village."
+[ZH] 他瞇着双眼。“你……百分百确定吗？
+
+“瑞德利克大人将消灭村里的这股祸害视为是重中之重。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>30</ID>
+      <DefaultText>[EN] "An infant born without a soul, of course. Lord Raedric has made it his first priority to eliminate this scourge from our village."
+[ZH] “当然是指没有灵魂的新生儿。瑞德利克大人将消灭村里的这股祸害视为是重中之重。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>31</ID>
+      <DefaultText>[EN] His chest puffs up. "The well-being of this village is my business. You'd best get used to the idea if you intend to live among us."
+[ZH] 他挺起胸膛。“这个村庄的福祉是我的职责。如果你打算住在这里，最好习惯这个想法。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>32</ID>
+      <DefaultText>[EN] "That kind of surliness will get you nowhere in Gilded Vale. Lord Raedric has made it his first priority to eliminate this scourge from our village, and to him, no answer at all is as good as an admission of guilt."
+[ZH] “这种傲慢的态度在饰金谷可行不通。瑞德利克大人将消灭村里的这股祸害视为是重中之重。对他来说，没有回答就相当于是默认供罪。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>33</ID>
+      <DefaultText>[EN] "Tell me about Lord Raedric."
+[ZH] “跟我说说瑞德利克领主。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>34</ID>
+      <DefaultText>[EN] "You said something about 'Hollowborn' and 'Waidwen's Legacy' before..."
+[ZH] “你之前提到了‘空婴’……”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>35</ID>
+      <DefaultText>[EN] "Before I got here, I saw several people conducting a strange ceremony near some ruins."
+[ZH] “在我到这之前，我看到好几个人在遗迹附近举行奇怪的仪式。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>36</ID>
+      <DefaultText>[EN] "I'd like to know more about Gilded Vale."
+[ZH] “我想进一步了解饰金谷。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>37</ID>
+      <DefaultText>[EN] "He comes from a line of nobles who have defended these lands since Aedyre times. Raedric II was an early supporter of Dyrwoodan independence during the revolution, and the current lord's father perished in the Saint's War.
+
+"Hollowborn began appearing in the Dyrwood shortly after the war's end."
+[ZH] “他是自聚鹿时期就守护着这些土地的贵族的后裔。在革命期间，瑞德利克二世是鹿林独立的早期支援者。而当下这位领主的父亲，则在圣战中亡故了。
+
+“在战争结束后不久，鹿林就开始出现了空婴。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>38</ID>
+      <DefaultText>[EN] "The Saint's War?"
+[ZH] “圣战？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>39</ID>
+      <DefaultText>[EN] "I see."
+[ZH] “我明白了。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>40</ID>
+      <DefaultText>[EN] "Lord Raedric's decrees may seem strict at times, but he has our best interests at heart." He nods.
+[ZH] “瑞德利克领主的法令有时可能很严格，但他都是为了我们好。”他点了点头。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>41</ID>
+      <DefaultText>[EN] "Our age's most egregious example of man's madness. Fifteen years ago, the people of Readceras decided that Waidwen, their living saint, was the literal incarnation of the god Eothas." Urgeat wrinkles his pinched nose.
+
+"This supposed saint took it upon himself to liberate the Dyrwood. Supposedly from allegiances to less worthy gods, but I've never known an army to conquer a land for its people's own good."
+[ZH] “在我们这一年代里，最为恶名昭彰的狂人的例子。十五年前，瑞德赛拉斯的人们认定，他们的活圣人，维德温，是神明俄撒斯的化身。”厄吉特皱了皱紧缩的鼻子。
+
+“这所谓的圣人自认为肩负着解放鹿林的责任，从对其他不合格的诸神的效忠下解放出来。但就我所知，从来没有哪支军队是为了当地百姓的利益而去征服那片土地的。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>42</ID>
+      <DefaultText>[EN] "The war lasted about a year, but you can guess what that year did to the worship of Eothas in the Dyrwood. Lord Raedric's forebears had all been Eothasians, but after his father fell defending us from those fanatics, he personally saw that the Temple of Eothas here in town was shut down." He points at a few ruined walls near the tree.
+[ZH] “那战争持续了一年，而你能猜到，那一年对在鹿林的俄撒斯崇拜有着什么影响。瑞德利克领主的祖先一直是俄撒斯信徒，但在他的父亲为保护我们免受狂信者伤害而死亡之后，他亲自确保关闭了镇里的俄撒斯神殿。”他指着树旁的废墟墙壁。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>43</ID>
+      <DefaultText>[EN] He shakes his head. "Pitiful, dumb things that breathe - barely - but do not truly live. Some say the Hollowborn are a disease. Some say they are a punishment from the gods."
+
+He raises his empty hands. "In truth, no one knows. But they began spreading after the Saint's War, and so the name 'Waidwen's Legacy' stuck in honor of that foul, blasphemous pretender." His voice shakes with vitriol.
+[ZH] 他摇了摇头。“没反应但会喘气的可怜东西——勉强活着，但不算真正活着。有人说空婴是种病。有人说那是神降下的惩罚。”
+
+他举起空荡荡的手。“说实话，没人知道。但在圣战之后，空婴就开始蔓延，于是‘维德温的遗祸’这个名称就流传起来，纪念那个卑鄙、亵渎神明的冒牌者。”他的声音因仇恨而颤抖。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>44</ID>
+      <DefaultText>[EN] "We're a frontier village, as are most settlements in the Dyrwood. Gilded Vale hasn't grown much since its establishment in the colonial days, and the last fifteen years have seen our population shrink further." He takes in the ramshackle houses and half-fallen fences. 
+
+"Hence our recruitment of fresh settlers."
+[ZH] “我们是位于边境的村庄，鹿林的许多定居点也是一样。自从殖民时代它被创建后，饰金谷就没发展多少。而在最近的15年里，我们的人口进一步减少了。”他看着衰败的屋子和残破的栅栏。
+
+“因此我们在招募新的定居者。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>45</ID>
+      <DefaultText>[EN] "Why has Gilded Vale's population been shrinking?"
+[ZH] “饰金谷的人口为什么在减少？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>46</ID>
+      <DefaultText>[EN] "That tree over there..."
+[ZH] “那边的树……”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>47</ID>
+      <DefaultText>[EN] "Enough about Gilded Vale."
+[ZH] “关于饰金谷就谈那么多。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>48</ID>
+      <DefaultText>[EN] "Waidwen's Legacy, of course. Many women have had difficulty bearing healthy children of late. A few years ago, Lord Raedric decreed that no mothers of Hollowborn are to be allowed in Gilded Vale." His mouth tightens into a firm line. "His lordship dealt swiftly with the objectors.
+
+"It may be harsh, but if it purges us of this curse, is it not worth it?"
+[ZH] “当然是因为维德温的遗祸。许多女人最近都难以生出健康的孩子。几年前，瑞德利克领主下令禁止空婴的母亲进入饰金谷。”他紧抿着嘴，形成一条坚定的线。“大人对反对者采取了迅速的行动。
+
+“也许很残酷，但如果它能让我们摆脱这个诅咒，难道不值得吗？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>49</ID>
+      <DefaultText>[EN] "Lord Raedric has taken it upon himself to purge the curse from Gilded Vale. His measures have been severe but necessary. 
+
+"Now that his own wife is pregnant, he has been especially careful to see that no one afflicted with the curse enters the village."
+[ZH] “瑞德里克大人已经亲自出马，要清除饰金谷诅咒。他的手段虽然严厉，但却是必要的。
+
+“现在，连他的夫人也怀孕了，他更是加倍小心，不让任何染上诅咒的人进入村庄。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>50</ID>
+      <DefaultText>[EN] "Lord Raedric has taken it upon himself to purge the curse from Gilded Vale. His measures have been severe but necessary. 
+
+"Unfortunately, it may not have been enough, if the bells were any indication."
+[ZH] “瑞德里克大人已经亲自出马，要清除饰金谷诅咒。他的手段虽然严厉，但却是必要的。
+
+“不幸的是，这可能还不够，如果那些钟声算是一种表示的话。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>51</ID>
+      <DefaultText>[EN] Urgeat doesn't even look over his shoulder. "Ah, yes. Not everyone has accepted the measures necessary to keep the village safe. Ever since Lord Raedric banished the mothers of Hollowborn, some have taken up arms against him.
+
+"And while he's been searching for a cure, he's been beset with frauds and opportunists."
+[ZH] 厄吉特甚至头也不回地说。“啊，是的。并不是所有人都接受了为了保护村庄安全而必须采取的措施。自从瑞德利克大人流放了空婴母亲，有些人就拿起武器反对他。
+
+“而在他寻找治疗方法的过程中，也被骗子和小人所困扰。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>52</ID>
+      <DefaultText>[EN] "We've had ciphers, wizards, and animancers come through town, taking the lord's coin and promising to end the curse. Lord Raedric finally decided to make an example of those who would profit from our tragedy."
+
+He points to the body of a dwarven woman. "The latest was an animancer from the Vailian Republics, who claimed to know techniques none of us had seen.
+
+"By now, we've seen it all."
+[ZH] “我们请译灵使、法师和铸魂师到镇上来，他们拿着大人的钱，承诺会结束诅咒。最终，瑞德利克领主决定对这些从我们悲剧中获利的人杀鸡儆猴。”
+
+他指着一个矮人女人的身体。“最近的是一个来自瓦利亚共和国的铸魂师，她声称知道我们都没见过的一些技术。
+
+“而到现在，我们已经见过一切了。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>53</ID>
+      <DefaultText>[EN] He regards you carefully. "You'll want to mind where you mention that. Trespassing on Engwithan ruins is illegal, not to mention dangerous.
+
+"You probably saw someone attempting some new ritual to appease the gods. People will try anything these days. Berath have mercy, we certainly have."
+[ZH] 他仔细打量着你。“你要小心在哪里提到这件事。擅闯英格维仙遗迹是违法的，更不用说危险了。
+
+“你可能看到有人试图用新的仪式来安抚神明。这些天，人们什么都在尝试。贝拉斯保佑，我们也如此。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>54</ID>
+      <DefaultText>[EN] "Maybe so."
+[ZH] “或许是吧。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>55</ID>
+      <DefaultText>[EN] "I don't think so. Just as they finished, there was a bîaŵac."
+[ZH] “我不这么认为。正当他们完成的时候，出现了别瓦寇。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>57</ID>
+      <DefaultText>[EN] "You'll get to know the town well enough as you explore, I'm sure."
+[ZH] “随着你的探索，你会越来越了解这个镇子，我敢保证。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>58</ID>
+      <DefaultText>[EN] "Like I said, it's best to stay away from those sorts of places."
+[ZH] “就像我说的，最好离那些地方远点。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>59</ID>
+      <DefaultText>[EN] He polishes his spectacles on his sleeve. "If you'd been that close to a bîaŵac, you wouldn't be standing here."
+[ZH] 他用袖子擦干净眼镜。“如果你曾经那么靠近别瓦寇，你就不会站在这里了。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>61</ID>
+      <DefaultText>[EN] "Tell me about those ruins behind the tree."
+[ZH] “跟我说说这棵树后面的废墟。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>62</ID>
+      <DefaultText>[EN] "That's what's left of the Temple of Eothas." His lips pucker. "Lord Raedric forbade worship of the dead god after the Saint's War. It's been abandoned for almost fifteen years, but there are plans to rededicate it to Berath, the god of life and death."
+[ZH] “那是俄撒斯神殿剩下的部分。”他的嘴唇撅起。“圣战之后，瑞德利克领主禁止了对已死之神的崇拜。它已经被废弃了将近十五年，但是有计划将它献给贝拉斯，生命与死亡之神。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>63</ID>
+      <DefaultText>[EN] "I've been feeling strange ever since a close call with a bîaŵac. Is there someone in town who could help?"
+[ZH] “自从跟别瓦寇擦身而过后，我一直觉得浑身不对劲。镇上有人能帮帮忙吗？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>64</ID>
+      <DefaultText>[EN] The magistrate frowns. "Whatever your... problem, it sounds like a matter for an animancer. However, the only animancer in Gilded Vale isn't in any condition to speak." He points at a body hanging from the tree. 
+
+He sneers. "Consider yourself fortunate. After she failed Lord Raedric, we saw to it that she wouldn't profit from the misplaced trust of others. A bad cure is often worse than none at all."
+[ZH] 治安官皱起眉头。“不管你的……问题是什么，听起来都是铸魂师的事。但是，饰金谷唯一的铸魂师已经不能说话了。”他指着一具挂在树上的尸体。
+
+他冷哼一声。“你该庆幸自己运气好。在她辜负了瑞德利克领主之后，我们确保她不会再从别人的信任中获利。庸医害人，往往比不医还要严重。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>65</ID>
+      <DefaultText>[EN] "But if you're set on finding a bottle of troll piss or a dead adra pebble to rub on your forehead, you're welcome to check her pockets. A little corpse stink is nothing when you're digging for shit.
+
+"My advice, however, is to be satisfied that you escaped and leave it at that."
+[ZH] “但是如果你想找到巨怪的一瓶尿液或者死掉的魂珀的石子擦拭你的额头，欢迎检查她的口袋。当你在挖屎的时候，一点点尸臭就算不上什么了。
+
+“不过，我的建议是，为你逃过一劫感到满足吧，并且别再多想了。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>66</ID>
+      <DefaultText>[EN] "I'd like to report a murder." 
+[ZH] “我要报告一起谋杀案。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>67</ID>
+      <DefaultText>[EN] The magistrate raises a brow. "As is your duty. What was happened?" 
+[ZH] 治安官挑起了眉毛。“正如你的义务。发生什么事了？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>68</ID>
+      <DefaultText>[EN] "The man called Nonton has killed his friend, Perly, out in the wilds." 
+[ZH] “那个叫诺顿的男人在野外杀了他朋友，佩利。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>69</ID>
+      <DefaultText>[EN] "I had a vision of the victim's final moments. I saw the crime unfold." 
+[ZH] “我看见了受害者的最后一刻的幻象。我看到了犯罪的经过。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>70</ID>
+      <DefaultText>[EN] "A cruel and cowardly deed... if, indeed, it occurred at all. What evidence do you have?"
+[ZH] “的确是一种残忍而懦弱的行为……如果这真的发生过的话。你有什么证据吗？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>71</ID>
+      <DefaultText>[EN] "A...vision?" Urgeat sighs. "We do not take such accusations lightly in these parts. Next time you feel inclined to jest about such things, I would suggest that you reflect upon the risks involved." He looks pointedly at the tree.
+[ZH] “幻…幻象？”厄吉特叹了口气。“在这一带我们不接受如此轻率的指控。下次你想开这种玩笑的时候，我建议你先想想后果。”他意味深长地看了眼那棵树。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>72</ID>
+      <DefaultText>[EN] "I will go find some." 
+[ZH] “我会找到证据的。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>74</ID>
+      <DefaultText>[EN] Urgeat nods slowly. "These are not accusations to make lightly." 
+[ZH] 厄吉特慢慢地点点头。“这些指控很严重啊。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>75</ID>
+      <DefaultText>[EN] Aloth snorts. "Indeed."
+[ZH] 亚洛斯冷哼一声。“是呢。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>76</ID>
+      <DefaultText>[EN] "'Abandoned' because some nice lord decided to pull it down because he was scared of its god even after it died.
+
+"Berath's a good choice, though, I like it. Berath believes in cycles. I like to think that what happened to that temple will get repaid someday, too."
+[ZH] “‘废弃’是因为某个英明的领主决定拆毁它，因为害怕他的神，即使那个神已经死了。
+
+“但是贝拉斯是个不错的选择，我喜欢。贝拉斯相信轮回。我想，发生在那座神殿上的事情，总有一天会得到报应。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>77</ID>
+      <DefaultText>[EN] Urgeat nods curtly. "Keep out of-" 
+[ZH] 厄吉特慢慢地点点头。“别靠近——”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>78</ID>
+      <DefaultText>[EN] Urgeat looks out toward the east, his expression unreadable. He blinks slowly, and turns his attention back to you. "It seems your arrival is ill-timed." 
+[ZH] 厄吉特看向东方，他的表情让人读不透。他慢慢地眨眨眼，将注意力放回你身上。“看来你来的不是时候。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>79</ID>
+      <DefaultText>[EN] "Three bells toll only for the death of a Raedric. I fear Lord Raedric's heir is lost - or else Hollowborn, and so lost all the same." 
+
+A peculiar spasm crosses his face, and the corner of his mouth quirks up into a mirthless smile. "You should tread carefully. Circumstances have changed a great deal."
+[ZH] “三下钟声，只为瑞德利克家族的死亡而敲响。恐怕瑞德利克的继承人夭折了——或者是个空婴，而那也算是夭折了。”
+
+他脸上掠过一丝奇怪的表情，嘴角微微上扬，露出一个没有欢乐的笑容。“你应该小心谨慎。情况已经发生了很大的变化。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>80</ID>
+      <DefaultText>[EN] "What happened?" 
+[ZH] “发生了什么？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>82</ID>
+      <DefaultText>[EN] "Does this affect the lord's offer to new settlers?"
+[ZH] “这会影响大人给新移民的政策吗？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>85</ID>
+      <DefaultText>[EN] He shrugs one bony shoulder. "I will know more details when the messengers arrive. The vagaries of childbirth, perhaps. But that is not your concern." 
+[ZH] 他耸耸单薄的肩膀。“等信使到了我才会知道更多细节。也许是分娩出了什么岔子吧。但这跟你无关。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>88</ID>
+      <DefaultText>[EN] "What do you mean?" 
+[ZH] “你什么意思？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>89</ID>
+      <DefaultText>[EN] "You come to us at a time of mourning. The Legacy has struck at the heart of Gilded Vale. Our efforts to redeem ourselves in the eyes of Berath must be redoubled." He sets a steady gaze on you.
+[ZH] “你们在我们哀悼之时前来，真是不幸。遗祸已经牢牢扎在了饰金谷的心脏上。我们必须加倍努力，在贝拉斯女神面前赎罪。”他对你投来坚定的目光。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>90</ID>
+      <DefaultText>[EN] "Don't threaten me, little man." 
+[ZH] “不要威胁我，小家伙。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>91</ID>
+      <DefaultText>[EN] He shakes his head, unmoved. "It is no threat. Only a warning. Lord Raedric will tolerate no threats to his kin, or those who live upon his lands. Grief will not make him more docile." 
+[ZH] 他摇摇头，面无表情地说。“这不是威胁，只是警告。瑞德利克绝不容忍任何人威胁他的家人，或是他的领地上的居民。悲伤可不会使他变得温顺。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>92</ID>
+      <DefaultText>[EN] "I can be sure of nothing right now. I advise you to get some rest - the inn... or a stable for all I care. Find me afterwards. I will know more soon enough."
+[ZH] “现在我什么都确定不了。我劝你还是去休息一下吧——旅店……或者马厩，我随便你。之后再来找我。我很快就会知道更多。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>93</ID>
+      <DefaultText>[EN] "I have received confirmation that Lord Raedric's heir was not... born well.
+
+"My lord has issued an injunction on all new homesteads until he can be assured that the village has been cleansed of Eothasians and whatever other undesirables that have brought this curse upon his lands."
+[ZH] “我收到了证实，瑞德利克领主的后代没有……顺利出生。
+
+“大人颁布了对所有新居民的禁令，直到他确定清除了村庄里的俄撒斯信徒或者其他任何带来诅咒的人。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>94</ID>
+      <DefaultText>[EN] "Farewell."
+[ZH] “再会吧。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>95</ID>
+      <DefaultText>[EN] "It would be best if you left town as soon as possible. I would suggest returning to your old home. There will be no place for you here.
+
+"You may stay at the inn until you can make the necessary arrangements. But I would not advise remaining long. I expect Lord Raedric will be most thorough in his efforts to purify this place."
+[ZH] “你最好赶紧离开这座城镇。我建议你回到你的老家。这里没有你的容身之地。
+
+“你可以暂时住在旅店，直到你做好离开的准备。但我劝你别待太久。我预计瑞德利克大人会不遗余力地净化这个地方。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>96</ID>
+      <DefaultText>[EN] "This is outrageous! I came a long way."
+[ZH] “太荒唐了！我远道而来。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>97</ID>
+      <DefaultText>[EN] "Then you should have no problem continuing on.
+
+"Trust me when I say it would be best if you were not here when Lord Raedric's men are dispatched from his Hold. They will be looking for anyone who might've brought the Legacy upon us - whose very presence might've polluted his wife's womb. They will extinguish all possibilities."
+[ZH] “那么你继续前进也应该没有问题。
+
+“我劝你最好别在瑞德利克领主的部下从城堡出发时还在这里。他们会搜捕任何可能把遗祸带给我们的人——任何可能污染了他妻子子宫的人。他们会消除一切可能性。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>98</ID>
+      <DefaultText>[EN] "Lord Raedric has taken it upon himself to purge the curse from Gilded Vale. His measures have been severe but necessary. 
+
+"Unfortunately, it doesn't appear to have been enough to protect his heir."
+[ZH] “瑞德利克领主主动承担起清除饰金谷诅咒的责任。他的手段很严格但是很有必要。
+
+“不幸的是，这似乎不足以保护他的后代。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>99</ID>
+      <DefaultText>[EN] "Do you welcome everyone this way?"
+[ZH] “你们都这样欢迎来客吗？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>100</ID>
+      <DefaultText>[EN] "I feel at home already!"
+[ZH] “我已经感觉在家一样了！”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>101</ID>
+      <DefaultText>[EN] "Are you mad? No wonder this place looks half-empty."
+[ZH] “你们疯了吗？怪不得这地方看起来空了一半。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>102</ID>
+      <DefaultText>[EN] The only answer you hear is the buzzing of flies from the tree.
+[ZH] 你唯一听到的回答，是树上的苍蝇嗡嗡声。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>103</ID>
+      <DefaultText>[EN] "I might reconsider your lord's offer..."
+[ZH] “我也许会重新考虑你的大人所提供的待遇……”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>104</ID>
+      <DefaultText>[EN] "Nonsense. Gilded Vale is a perfectly suitable village for those who respect the lord's decrees. Besides..." He looks you up and down. "You won't find a better offer anywhere else in the Dyrwood these days. And you look as if you could use a fresh start."
+
+He looks around at the town, his face a mask of sober contentment.
+[ZH] “胡说。饰金谷对于那些遵守领主法令的人来说，是个再合适不过的村庄了。再说了……”他打量着你。“你这阵子在鹿林找不到更好的地方了。而且你看起来也需要重新开始。”
+
+他四处看着这个镇子，他的脸上是装模作样的庄重的满足感。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>105</ID>
+      <DefaultText>[EN] He blinks. "I forget that you foreigners do not have this curse in your homelands. The Hollowborn have been a scourge upon the Dyrwood for almost fifteen years now." He lowers his voice to a whisper. "Children born without souls."
+[ZH] 他眨着眼睛。“我忘了你们外地人的家乡没有这种诅咒。空婴已经在鹿林肆虐了近十五年了。”他压低声音，低声说道。“出生的孩子们没有灵魂。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+  </Entries>
+</StringTableFile>

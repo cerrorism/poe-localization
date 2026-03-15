@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="utf-8"?>
+<StringTableFile xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <Name>conversations\companions\poi\poi_bs_great_hall</Name>
+  <EntryCount>7</EntryCount>
+  <Entries>
+    <Entry>
+      <ID>1</ID>
+      <DefaultText>[EN] Bank Node 1
+[ZH] </DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>2</ID>
+      <DefaultText>[EN] "Do you think he'd be mad if we sat in his chair? He doesn't have to know."
+[ZH] “你觉得他会不会生气我们坐了他的椅子？反正他也不知道。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>3</ID>
+      <DefaultText>[EN] "Well, that's... unusual."
+[ZH] “唔，这……还真是挺奇怪的。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>4</ID>
+      <DefaultText>[EN] "Clearly of Aedyran make... They like their archways." 
+[ZH] “一看就知道是聚鹿风格……他们就是爱搞这种拱门。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>5</ID>
+      <DefaultText>[EN] "This place reeks of mildew and rotting wood. They don't build things to last anymore... not like the Engwithans did..."
+[ZH] “这地方一股霉味加烂木头味。现在的人建东西都不耐用，哪像以前那些英格维仙人一样……”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>16</ID>
+      <DefaultText>[EN] "Such an ominous throne for so humble a keep... "
+[ZH] “这王座看起来真诡异……对这么寒酸的堡垒来说也太夸张了吧。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>17</ID>
+      <DefaultText>[EN] "I wouldn't sit there if I were you."
+[ZH] “要是我，就不会坐上去喔。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+  </Entries>
+</StringTableFile>

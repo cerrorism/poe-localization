@@ -1,0 +1,617 @@
+<?xml version="1.0" encoding="utf-8"?>
+<StringTableFile xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <Name>conversations\px1_00_stalwart_village\px1_00_cv_ailef</Name>
+  <EntryCount>78</EntryCount>
+  <Entries>
+    <Entry>
+      <ID>1</ID>
+      <DefaultText>[EN] "No offense, but I already paid Haeferic for this room."
+[ZH] ​“无意冒犯，但我已经把房钱给海菲理克了。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>2</ID>
+      <DefaultText>[EN] "Not to be rude, but I'm rather busy. Can't you get another room?"
+
+The orlan turns and glances past you with a quick, nervous motion. His ears, shredded and scalloped at the edges, are pressed against his skull.
+[ZH] ​“不想失礼，但我真的很忙。你就不能去另找一间房吗？”
+
+绒精转过身来，迅速看了你一眼，非常紧张。他的耳朵边被切去了一部分，紧贴着他脑袋边上。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>3</ID>
+      <DefaultText>[EN] "If this is about the room, I've already paid Haeferic. And I told him I wanted to be left alone."
+
+He speaks carefully, as if afraid to give offense.
+[ZH] ​“如果是房间的事情，我已经把钱给海菲理克了。而且我告诉他，我不想被打扰。”
+
+他说话非常小心，不想冒犯别人。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>4</ID>
+      <DefaultText>[EN] "Haeferic sent me to check on you. He thinks you're up to something."
+[ZH] ​“海菲理克让我来看看，他觉得你在做什么小动作。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>5</ID>
+      <DefaultText>[EN] "Never mind."
+[ZH] ​“算了。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>6</ID>
+      <DefaultText>[EN] "He... what? Oh no. No."
+
+He runs his claws through his hair and tugs at his long, ragged ears.
+[ZH] ​“他……什么？不不不。”
+
+他用爪子抓着自己的头发，用力拉着自己的耳朵。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>7</ID>
+      <DefaultText>[EN] "Is she there? Did you find Defala?" Ailef shifts, caught between hope and terror.
+[ZH] ​“她在那儿吗？你找到狄珐拉了吗？”艾利芙的心情在希望和恐怖中转换着。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>8</ID>
+      <DefaultText>[EN] "I see."
+[ZH] ​“我明白了。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>10</ID>
+      <DefaultText>[EN] "I just want to get out of here. I've scraped together enough money to reach New Heomar."
+[ZH] ​“我只希望离开这儿，我已经赚了足够的钱，可以去新锡玛了。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>11</ID>
+      <DefaultText>[EN] "I'll do it."
+[ZH] ​“我会去做的。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>12</ID>
+      <DefaultText>[EN] "We'll see."
+[ZH] ​“到时候看吧。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>13</ID>
+      <DefaultText>[EN] "Any progress with Defala?"
+[ZH] ​“和狄珐拉有什么进展吗？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>14</ID>
+      <DefaultText>[EN] [Lie] "I took care of her. You can go."
+[ZH] ​[说谎]“我搞定她了。你可以走了。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>15</ID>
+      <DefaultText>[EN] "She's dead."
+[ZH] ​“她死了。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>16</ID>
+      <DefaultText>[EN] "Not yet."
+[ZH] ​“还没。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>17</ID>
+      <DefaultText>[EN] "Are you sure she's out there?"
+[ZH] ​“你确定她在那儿吗？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>18</ID>
+      <DefaultText>[EN] "Not yet."
+[ZH] ​“还没。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>19</ID>
+      <DefaultText>[EN] "She said you agreed to your indenture. And that you killed a boy in your escape."
+[ZH] ​“她说你同意了你的卖身契。还要，你在逃亡途中杀了一个男孩。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>20</ID>
+      <DefaultText>[EN] "I wish it had gone differently. But I'd do it again. Anything to keep from getting sent back to that place."
+
+He looks at you again, backing away.
+[ZH] ​“我希望事情可以有所改变，但我又那样做了。希望不要被送回到那个地方去。”
+
+他再次看着你，慢慢后退。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>21</ID>
+      <DefaultText>[EN] "I just wanted to hear your side of things. I still mean to deal with Defala."
+[ZH] ​“我只想听听你的想法，我还是同意对付狄珐拉。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>22</ID>
+      <DefaultText>[EN] "Your crime can't go unpunished. You'll do penance in the prison at Caed Nua."
+[ZH] ​“你的罪过一定会受到惩罚，你要在努亚堡的监狱里忏悔。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>23</ID>
+      <DefaultText>[EN] [Lie] "Calm down. I killed Defala anyway. You can go."
+[ZH] ​[说谎]“冷静点，我杀了狄珐拉，你可以走了。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>24</ID>
+      <DefaultText>[EN] "And thank you most of all. Here, take this. And tell Haeferic that he can keep the rest of the week's fee. I'm off."
+[ZH] ​“谢谢你，给，拿着。告诉海菲理克，剩下几天的钱我不要了，我要走了。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>25</ID>
+      <DefaultText>[EN] "Take this, and tell Haeferic he can keep the rest of the week's rent. I'll be out of his way soon enough."
+[ZH] ​“拿着，告诉海菲理克，剩下几天的钱都给他了，我要走了。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>26</ID>
+      <DefaultText>[EN] "It's not a yoke around my neck. And I suppose it's better than dying in this frozen crater of a town."
+
+He musters the last of his dignity and prepares for the long march to Caed Nua.
+[ZH] ​“这对我来说不是束缚，我觉得这比死在这个寒冷的城镇要好多了。”
+
+他拾回自己最后的尊严，准备向努亚堡远行。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>27</ID>
+      <DefaultText>[EN] He slowly relaxes. "Fair enough. Now that you've heard it, don't let them take me back there."
+[ZH] ​他慢慢放松了，“说的也是，既然你听到了，那就别让他们把我带回去。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>28</ID>
+      <DefaultText>[EN] "And thank you most of all. Here, take this. And tell Haeferic that he can keep the rest of the week's fee. I'm off."
+[ZH] ​“谢谢你，给，拿着。告诉海菲理克，剩下几天的钱我不要了，我要走了。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>29</ID>
+      <DefaultText>[EN] "Ah. I'll wait here, then." He looks around the room, anxious and uncertain.
+[ZH] ​“啊，那我就在这儿等着。”他看着房间四周，有点紧张和怀疑地说道。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>30</ID>
+      <DefaultText>[EN] "I'm getting the last of my things together. Don't want to leave a trail."
+[ZH] ​“我正在把所有东西都收拾好，不想留下任何痕迹。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>31</ID>
+      <DefaultText>[EN] "Liar! Monster! I trusted you! How could-"
+
+He falls silent as one of the slavers cuffs him in the side of the head.
+[ZH] ​“你撒谎！怪物！我那么相信你！怎么可以——”
+
+他安静了下来，因为有个奴隶贩子给他套上了枷锁。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>32</ID>
+      <DefaultText>[EN] "Haeferic sent me to check on you. He dislikes orlans, so of course he thinks you're up to something."
+[ZH] ​“海菲理克让我来看看你，他不喜欢绒精，所以他觉得你在做什么小动作。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>34</ID>
+      <DefaultText>[EN] "You've earned your enslavement. You're going back to Readceras."
+[ZH] ​“你被奴役是自找的，你要回到瑞德赛拉斯去。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>35</ID>
+      <DefaultText>[EN] He bares his teeth. "Never. I'll die before I go back."
+[ZH] ​他露出自己的牙齿，“想都别想，我宁愿死也不回去。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>36</ID>
+      <DefaultText>[EN] "Yes. I'm still working on the situation."
+[ZH] ​“嗯，我仍在想办法对付这种情况。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>37</ID>
+      <DefaultText>[EN] "Have you... taken care of Defala? She won't give up now that she knows I'm here."
+[ZH] ​“你……搞定掉狄珐拉了吗？如果知道我在这儿，她不会放弃的。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>39</ID>
+      <DefaultText>[EN] "Is she there? Did you see her?"
+
+He leans around you, peering at the doorway.
+[ZH] ​“她在这儿吗？你看到她了吗？”
+
+他靠在你附近，看着门庭。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>40</ID>
+      <DefaultText>[EN] "Who are you talking about?"
+[ZH] ​“你在说谁？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>41</ID>
+      <DefaultText>[EN] "You seem pretty nervous about something."
+[ZH] ​“你好像很紧张。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>42</ID>
+      <DefaultText>[EN] "Back up and tell me what's going on."
+[ZH] ​“后退，告诉我发生什么事了。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>43</ID>
+      <DefaultText>[EN] "Defala! That woman. The slaver. She..."
+
+He swallows.
+[ZH] ​“狄珐拉！那个女人，那个奴隶贩子，她……”
+
+他沉默了。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>44</ID>
+      <DefaultText>[EN] "I was a slave in Readceras. I ran away. Made it here. The mountains are usually the best place to lose slavers, but Defala's one of the best."
+
+His hands tremble as he picks at his worn tunic.
+[ZH] ​“我在瑞德赛拉斯的时候是个奴隶，后来我逃走了，来到了这里。山上永远是奴隶逃走最好的地方，不过狄珐拉很优秀。”
+
+他拢了拢自己那破烂的外套，手不停地在颤抖。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>45</ID>
+      <DefaultText>[EN] "That's terrible! There must be something we can do."
+[ZH] ​“太可怕了！我们一定能做些什么。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>46</ID>
+      <DefaultText>[EN] "I'm so sorry. Can I help?"
+[ZH] ​“真的很抱歉，我能帮忙吗？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>47</ID>
+      <DefaultText>[EN] "Perhaps we should tell someone. Stalwart wouldn't stand for this."
+[ZH] ​“或许我们应该告诉别人，坚忍村不会容忍这一切的。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>48</ID>
+      <DefaultText>[EN] "Slavery may be illegal here, but I wouldn't be the first runaway to get nabbed in a town like this while some local trapper gets a nice payday."
+[ZH] ​“奴隶制或许在这儿是违法的，可是绝不会是第一个因为逃走而被抓的人，而本地的某个捕兽人却能得到不错的报酬。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>49</ID>
+      <DefaultText>[EN] "Besides, you spoke with Haeferic. I've kept to myself and paid on time, and he assumes the worst."
+[ZH] ​“而且你和海菲理克是一伙的，我一直不和别人来往，按时得到工资，他是最糟糕的。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>50</ID>
+      <DefaultText>[EN] "It's got to be Defala - she's been after me since the foothills. I'll pay you if you can get rid of her. I don't care how."
+[ZH] ​“一定是狄珐拉——她一直在追踪我。如果你帮我解决她，我会给你酬劳的。无论你用什么方法。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>51</ID>
+      <DefaultText>[EN] "Not my problem."
+[ZH] ​“不关我的事。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>52</ID>
+      <DefaultText>[EN] He winces. "Of course. Then please, keep my secret to yourself."
+[ZH] ​他退缩了。“好吧。不过请替我保守秘密。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>53</ID>
+      <DefaultText>[EN] "Thank you. But be careful. She wouldn't have come alone."
+[ZH] ​“谢谢你，但请万分小心。她从不独来独往。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>54</ID>
+      <DefaultText>[EN] "She wouldn't have followed me all the way here just to turn around and go home. No, she's waiting for me to leave."
+
+He thinks, scratching his head with a claw-tipped finger.
+[ZH] ​“她肯定不愿意无功而返的。她一定是在等我出门。”
+
+他用长长的指甲抓头。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>55</ID>
+      <DefaultText>[EN] "A group of woodcutters stopped in the other day, said they'd passed a group of Readcerans west of town. Near a frozen pond, I think."
+[ZH] ​“前几天有一群樵夫进城卖木材。他们声称在城外西边看见一群瑞德赛拉斯人。好像是在某个冰冻池塘附近。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>56</ID>
+      <DefaultText>[EN] "I'll wait until you tell me it's safe to go. Please, don't tell her where I am."
+[ZH] ​“我会在这里等着，直到你告诉我可以平安离开为止。拜托万千不要告诉她我的位置。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>57</ID>
+      <DefaultText>[EN] Relief brightens his expression. "Thank the gods. Every last one of them. I never thought I'd see this day."
+[ZH] ​他露出了放松的表情。“谢天谢地。他们全都死了。我从没想到我还能看到这一天。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>59</ID>
+      <DefaultText>[EN] Relief brightens his expression. "Thank the gods. Every last one of them. I never thought I'd see this day."
+[ZH] ​他露出了放松的表情。“谢天谢地。他们全都死了。我从没想到我还能看到这一天。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>60</ID>
+      <DefaultText>[EN] He slowly relaxes. "Sorry. I've been on the run too long. But thank you for your help."
+[ZH] ​他慢慢放松下来。“抱歉。我逃亡了太久，一时激动。谢谢你的帮忙。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>61</ID>
+      <DefaultText>[EN] His pupils narrow to slits. "And I thought you were going to get rid of Defala, not sell me out to her."
+
+He takes a deep breath, but his eyes are still focused on you.
+[ZH] ​他瞇起瞳孔。“我以为你打算帮我除掉狄珐拉，而不是把我出卖给她。”
+
+他深呼吸了一口气，眼睛紧紧盯着你。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>62</ID>
+      <DefaultText>[EN] "What she said is true. I had a gambling problem when I was younger. I've paid seven years of my life for it - I won't pay any more."
+[ZH] ​“她说的没错。年轻时我烂赌。也为此付出了七年的生命——我已经还够了。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>63</ID>
+      <DefaultText>[EN] "As for the boy... I didn't want to hurt him. But he saw me as I was sneaking out of the stockade."
+
+His shoulders go limp and his gaze distant at the memory. He shakes his head.
+[ZH] ​“至于那位男孩……我没想伤害他的。但他发现了我爬出围栅。”
+
+他双眼放空，摇了摇头。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>64</ID>
+      <DefaultText>[EN] Ailef hunches like a cornered animal, baring his teeth in a grimace. His eyes dart around the dingy room and back to you.
+
+Finally, he straightens and sighs.
+[ZH] ​艾利芙像只困兽般咬牙切齿。他四处张望最后双眼盯紧你。
+
+最终，他如释重负地叹了一口气。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>65</ID>
+      <DefaultText>[EN] "Maybe I'll turn you in."
+[ZH] ​“也许我该举报你。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>66</ID>
+      <DefaultText>[EN] "Please, no!" He falls to his knees, clutching at the edge of your garment.
+[ZH] ​“求求你，不要！”他跪在地上向你乞求。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>67</ID>
+      <DefaultText>[EN] "I- I can pay you! I've scraped together a little money. It's yours if you get rid of her."
+[ZH] ​“我——我可以给你钱！我藏了一点钱。你帮我解决她我就全部给你。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>68</ID>
+      <DefaultText>[EN] "She's west of town. That's the rumor. Please, just help me get out of here." He looks down and wrings his hands.
+[ZH] ​“她就在城外西面。传言是这么说的。拜托你，帮帮我吧。”他低下头摇动自己双手。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>69</ID>
+      <DefaultText>[EN] "Quit babbling and tell me what you want."
+[ZH] ​“废话少说，有什么目的就直说。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>70</ID>
+      <DefaultText>[EN] "But the locals talk about a Readceran party camped west of town." He worries at a ragged shirtsleeve.
+[ZH] ​“听说城外西边有一队瑞德赛拉斯人扎营。”他忧虑地望着衣袖。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>71</ID>
+      <DefaultText>[EN] "This one hides something. His mind is a maze of fear."
+[ZH] ​“这家伙在隐瞒着什么东西。他的脑袋已被恐惧占据了。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>72</ID>
+      <DefaultText>[EN] "Can't imagine why he'd think a thing like that."
+[ZH] ​“难以想像他是怎么想的。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>73</ID>
+      <DefaultText>[EN] Bank Node 73
+[ZH] </DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>74</ID>
+      <DefaultText>[EN] "New Heomar? That's hardly an improv-" He stops himself, eyes wide.
+
+"I mean, it's lovely. You'll love it."
+[ZH] ​“新锡玛？那里也没啥分——”他瞳孔睁大，停了下来。
+
+“我是说，那里也很漂亮。你会爱上那里的。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>75</ID>
+      <DefaultText>[EN] "Aim high."
+[ZH] ​“瞄准高处。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>76</ID>
+      <DefaultText>[EN] [Lie] "I took care of her. You can go."
+[ZH] ​[说谎]“我来照顾她。你可以走了。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>77</ID>
+      <DefaultText>[EN] "Now's my chance!"
+[ZH] ​“有机会！”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>78</ID>
+      <DefaultText>[EN] Zahua's face darkens. "As long as slavers haunt his steps, there can be no freedom for his spirit."
+[ZH] ​扎奥华的脸色暗淡了下来。“只要奴隶主一天还在追捕他，他的精神就不会有真正的自由。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>79</ID>
+      <DefaultText>[EN] "I do not see the wisdom in this. Yes, his suffering is breathtaking, but surely he has earned his freedom.
+
+"The suffering of a slave becomes suffering of a different sort once they escape, but it is no less moving to the soul." Zahua rubs at his wrists absently.
+[ZH] ​“我不觉得这其中有什么智慧。没错，他在受到喘不过气来的苦难，但他定然已经赢得了自由。
+
+“逃跑之后，奴隶之苦变成另一种苦，但至少有了新的希望。”扎奥华摩擦着自己的手腕。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>80</ID>
+      <DefaultText>[EN] "I go where I please." 
+[ZH] ​“我想去哪里就去哪里。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>81</ID>
+      <DefaultText>[EN] He draws back at your tone, cowering.
+
+His eyes widen, and he looks past you.
+[ZH] ​他被你吓到，往后退了退。
+
+他瞳孔大开，望向你的后方。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>82</ID>
+      <DefaultText>[EN] "I've already killed her."
+[ZH] ​“我已经杀了她。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+  </Entries>
+</StringTableFile>

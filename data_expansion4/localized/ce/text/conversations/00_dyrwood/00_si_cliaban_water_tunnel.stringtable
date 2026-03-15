@@ -1,0 +1,522 @@
+<?xml version="1.0" encoding="utf-8"?>
+<StringTableFile xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <Name>conversations\00_dyrwood\00_si_cliaban_water_tunnel</Name>
+  <EntryCount>69</EntryCount>
+  <Entries>
+    <Entry>
+      <ID>1</ID>
+      <DefaultText>[EN] You hear running water and see a small stream that carves its way into the mountain.
+[ZH] ​你听见潺潺水声，一条小溪蜿蜒流入山腹之中。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>2</ID>
+      <DefaultText>[EN] [Inspect the stream.]
+[ZH] [查看溪流]</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>3</ID>
+      <DefaultText>[EN] [Wade to the tunnel.]
+[ZH] [涉水走向隧道]</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>4</ID>
+      <DefaultText>[EN] [Leave.]
+[ZH] [离开]</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>5</ID>
+      <DefaultText>[EN] A shallow bottom flickers and wavers just under the water's edge, but as you look toward the tunnel, the bottom disappears into darkness. From here, it's impossible to tell how deep the stream is.
+[ZH] ​浅水底在水面下闪烁摇曳，但当你望向那通往山腹的水道时，溪底却消失在幽暗之中。从这里看，根本无法判断溪水有多深。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>6</ID>
+      <DefaultText>[EN] However, a faint light plays along the walls of the tunnel. The echo of rushing water suggests that the tunnel and stream continue for quite some distance.
+[ZH] ​不过，微光在隧道墙上跳跃，奔流水声在耳边回荡，显示这条隧道与溪流延伸甚远。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>7</ID>
+      <DefaultText>[EN] You take slow, sloshing steps toward the mouth of the tunnel, holding yourself upright while the current tugs at your legs. The cold water leaves you gasping, and as it rises past your waist, you fight to control your breaths. The streambed soon drops out from under your feet, and the current pushes you toward the tunnel with growing force.
+[ZH] ​你缓缓踏入溪水，溅起的水声与脚步交织。冰冷的水流涌上腿部，使你倒抽一口气。你试着稳住身形，却能感觉水流在拉扯你的双腿。当水面淹过腰间时，你努力调整呼吸，而溪床逐渐没入水底，双脚失去了支撑，身体被水流推向隧道，力道愈发猛烈。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>8</ID>
+      <DefaultText>[EN] [Swim into the tunnel.]
+[ZH] [游入隧道]</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>9</ID>
+      <DefaultText>[EN] [Return to the shallows.]
+[ZH] [返回浅水区]</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>10</ID>
+      <DefaultText>[EN] The current pushes you through the tunnel faster and faster, tugging you downward. Over your head, the tunnel narrows and drops, leaving only a thin pocket of air. You take a final deep breath before the current drags you into the depths.
+[ZH] ​水流拖曳着你在隧道中越游越快，一路往下冲。头顶的空间越来越狭窄，最后只剩一丝气息可供呼吸。你深吸一口气，便被急流拉入深处。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>11</ID>
+      <DefaultText>[EN] Rays of light pierce the darkness, but the current is moving too fast now for you to see more than flickering glimpses as you speed by.
+[ZH] ​黑暗中，有几道光线穿透水面，但你已被水流卷得太快，只来得及瞥见片段闪烁。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>12</ID>
+      <DefaultText>[EN] You keep your hands in front of yourself and focus on avoiding the jagged rocks that appear suddenly in the darkness, jutting from the walls.
+
+A light winks at you up ahead. You're approaching it fast, but it looks to be the mouth of a second, smaller tunnel. You might be able to reach it, but your lungs have started to ache.
+[ZH] ​你将双手伸在身前，专注于闪避那些突兀出现在眼前的尖锐岩石，墙面不时传来冲撞声。
+
+前方，一道光亮闪烁着。你迅速接近它，看来那是另一条更小的支流隧道的入口。你或许能游进去，但肺部已隐隐作痛。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>13</ID>
+      <DefaultText>[EN] With swift, sure strokes, you pull yourself out of the current's grasp and back to the safety of the water's edge. Behind you, the stream rushes into the tunnel.
+[ZH] ​你迅速划水，摆脱水流的控制，回到岸边的浅滩。身后，溪水依然呼啸着奔入黑暗的隧道。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>14</ID>
+      <DefaultText>[EN] [Grab the edge of the tunnel.]
+[ZH] [抓住隧道边缘]</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>15</ID>
+      <DefaultText>[EN] [Continue with the current.]
+[ZH] [继续顺着水流]</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>16</ID>
+      <DefaultText>[EN] You wrap your fingers around the rocks lining the tunnel and peer into it. It terminates in a dead end, but something glints among the rocks at the far side. Reaching it would be a challenge for anyone without strong lung capacity.
+[ZH] ​你抓住隧道内侧的岩石，探身望去。前方是个死胡同，但最深处的石缝中，有东西在闪光。若想潜入取回，对肺活量不足的人来说会很艰难。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>17</ID>
+      <DefaultText>[EN] You rush past the side tunnel and see a corkscrew turn up ahead. You angle your body with the current just in time to avoid the onrushing wall. 
+
+The contortion forces the last burst of air from your lungs.
+[ZH] ​你冲过那侧边的小隧道，前方是一道螺旋急转。你即时调整身体顺应水流，才勉强闪过扑面而来的岩壁。
+
+这一下扭转挤压，挤出了你肺中最后一丝空气。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>18</ID>
+      <DefaultText>[EN] The last of the light disappears behind you. You can't tell whether the tunnel has gone dark or whether you're blacking out from lack of air. In either case, you can no longer see the walls around you. You extend your feet in front of you and hope for the best.
+[ZH] ​最后一点光也消失在身后。你分不清是隧道变暗，还是缺氧让你意识模糊。无论哪一种，你都再看不见四周墙壁。你将双脚伸在前方，只能听天由命。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>19</ID>
+      <DefaultText>[EN] Your foot strikes an outcropping. Your arm grazes another. The pain has you gritting your teeth, but it's not as bad as you'd feared. Either the cold waters have numbed your skin or you've slowed.
+
+Your chest begins to hitch. You clamp your jaw shut and tighten your throat against the choking waters, but soon, your body's reflexes will take over.
+[ZH] ​你的脚撞上一处突出物，手臂擦过另一处。剧痛让你咬紧牙关，但比你想像的还轻。也许是冷水麻痹了神经，也可能你速度已经慢下来了。
+
+胸腔开始抽搐。你咬紧牙、喉咙收紧，拼命抵抗那本能的呛水反应——但你知道，身体迟早会反射性接管一切。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>20</ID>
+      <DefaultText>[EN] A halo of light appears above you. The current is no longer pushing you toward it, so you kick, push, and twist your body up, the surface always seeming just out of reach.
+
+At last, your head breaks the surface. You gulp air into your aching lungs and pull yourself to the edge of the pool. Crawling out of the water, you look at the cavern around you as you massage feeling back into your aching, cold-numbed limbs.
+[ZH] ​就在这时，头顶亮起一道光晕。水流不再将你推向那里，你只能用力踢腿、摆动身体往上冲，而那水面始终像是在咫尺之外。
+
+终于，你的头破水而出。你大口喘气，肺部像要爆开一样燃烧。你拖着身子爬上水潭边缘，在冰冷僵硬的四肢上揉搓着血液回流时，目光环顾四周的洞窟。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>21</ID>
+      <DefaultText>[EN] [Send [Slot 0].]
+[ZH] [派遣[Slot 0]]</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>22</ID>
+      <DefaultText>[EN] [Send [Slot 1].]
+[ZH] [派遣[Slot 1]]</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>23</ID>
+      <DefaultText>[EN] [Slot 0] pulls himself into the tunnel, executing deft scissor kicks while the passage narrows. Before he reaches the end, his lungs hit their limit and he turns back.
+[ZH] ​[Slot 0]潜入小隧道，双腿有力地交错踢动，身体在渐窄的空间中前行。但还没抵达尽头，他的肺部已感到极限逼近，只得折返。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>24</ID>
+      <DefaultText>[EN] [Slot 0] pulls himself into the tunnel, executing deft scissor kicks while the passage narrows. At the end, he finds a skeleton with a handle protruding from its ribs. [Slot 0] pulls it free and pushes off from the wall, propelling himself back toward the main tunnel.
+[ZH] ​[Slot 0]潜入小隧道，双腿有力地交错踢动，身体在渐窄的空间中前行。终于他看见一具骷髅，胸骨间插着一把柄，[Slot 0]一把抽出并用脚猛力一蹬墙壁，迅速游回主隧道。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>27</ID>
+      <DefaultText>[EN] [Continue with the current.]
+[ZH] [继续漂流]</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>28</ID>
+      <DefaultText>[EN] [Slot 0] pulls herself into the tunnel, executing deft scissor kicks while the passage narrows. At the end, she finds a skeleton with a handle protruding from its ribs. [Slot 0] pulls it free and pushes off from the wall, propelling herself back toward the main tunnel.
+[ZH] ​[Slot 0]潜入小隧道，双腿有力地交错踢动，身体在渐窄的空间中前行。终于她看见一具骷髅，胸骨间插着一把柄，[Slot 0]一把抽出并用脚猛力一蹬墙壁，迅速游回主隧道。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>29</ID>
+      <DefaultText>[EN] [Slot 0] pulls herself into the tunnel, executing deft scissor kicks while the passage narrows. Before she reaches the end, her lungs hit their limit and she turns back.
+[ZH] ​[Slot 0]潜入小隧道，双腿有力地交错踢动，身体在渐窄的空间中前行。但还没抵达尽头，她的肺部已感到极限逼近，只得折返。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>30</ID>
+      <DefaultText>[EN] [Slot 1] pulls himself into the tunnel, executing deft scissor kicks while the passage narrows. At the end, he finds a skeleton with a handle protruding from its ribs. [Slot 1] pulls it free and pushes off from the wall, propelling himself back toward the main tunnel.
+[ZH] ​[Slot 1]潜入小隧道，双腿有力地交错踢动，身体在渐窄的空间中前行。终于他看见一具骷髅，胸骨间插着一把柄，[Slot 1]一把抽出并用脚猛力一蹬墙壁，迅速游回主隧道。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>31</ID>
+      <DefaultText>[EN] [Slot 1] pulls himself into the tunnel, executing deft scissor kicks while the passage narrows. Before he reaches the end, his lungs hit their limit and he turns back.
+[ZH] ​[Slot 1]潜入小隧道，双腿有力地交错踢动，身体在渐窄的空间中前行。但还没抵达尽头，他的肺部已感到极限逼近，只得折返。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>32</ID>
+      <DefaultText>[EN] [Slot 1] pulls herself into the tunnel, executing deft scissor kicks while the passage narrows. At the end, she finds a skeleton with a handle protruding from its ribs. [Slot 1] pulls it free and pushes off from the wall, propelling herself back toward the main tunnel.
+[ZH] ​[Slot 1]潜入小隧道，双腿有力地交错踢动，身体在渐窄的空间中前行。终于她看见一具骷髅，胸骨间插着一把柄，[Slot 1]一把抽出并用脚猛力一蹬墙壁，迅速游回主隧道。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>33</ID>
+      <DefaultText>[EN] [Slot 1] pulls herself into the tunnel, executing deft scissor kicks while the passage narrows. Before she reaches the end, her lungs hit their limit and she turns back.
+[ZH] ​[Slot 1]潜入小隧道，双腿有力地交错踢动，身体在渐窄的空间中前行。但还没抵达尽头，她的肺部已感到极限逼近，只得折返。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>34</ID>
+      <DefaultText>[EN] [Slot 2] pulls himself into the tunnel, executing deft scissor kicks while the passage narrows. At the end, he finds a skeleton with a handle protruding from its ribs. [Slot 2] pulls it free and pushes off from the wall, propelling himself back toward the main tunnel.
+[ZH] ​[Slot 2]潜入小隧道，双腿有力地交错踢动，身体在渐窄的空间中前行。终于他看见一具骷髅，胸骨间插着一把柄，[Slot 2]一把抽出并用脚猛力一蹬墙壁，迅速游回主隧道。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>35</ID>
+      <DefaultText>[EN] [Send [Slot 2].]
+[ZH] [派遣[Slot 2]]</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>36</ID>
+      <DefaultText>[EN] [Send [Slot 3].]
+[ZH] [派遣[Slot 3]]</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>37</ID>
+      <DefaultText>[EN] [Send [Slot 4].]
+[ZH] [派遣[Slot 4]]</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>38</ID>
+      <DefaultText>[EN] [Send [Slot 5].]
+[ZH] [派遣[Slot 5]]</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>39</ID>
+      <DefaultText>[EN] [Slot 2] pulls himself into the tunnel, executing deft scissor kicks while the passage narrows. Before he reaches the end, his lungs hit their limit and he turns back.
+[ZH] ​[Slot 2]潜入小隧道，双腿有力地交错踢动，身体在渐窄的空间中前行。但还没抵达尽头，他的肺部已感到极限逼近，只得折返。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>40</ID>
+      <DefaultText>[EN] [Slot 2] pulls herself into the tunnel, executing deft scissor kicks while the passage narrows. At the end, she finds a skeleton with a handle protruding from its ribs. [Slot 2] pulls it free and pushes off from the wall, propelling herself back toward the main tunnel.
+[ZH] ​[Slot 2]潜入小隧道，双腿有力地交错踢动，身体在渐窄的空间中前行。终于她看见一具骷髅，胸骨间插着一把柄，[Slot 2]一把抽出并用脚猛力一蹬墙壁，迅速游回主隧道。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>41</ID>
+      <DefaultText>[EN] [Slot 2] pulls herself into the tunnel, executing deft scissor kicks while the passage narrows. Before she reaches the end, her lungs hit their limit and she turns back.
+[ZH] ​[Slot 2]潜入小隧道，双腿有力地交错踢动，身体在渐窄的空间中前行。但还没抵达尽头，她的肺部已感到极限逼近，只得折返。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>42</ID>
+      <DefaultText>[EN] [Slot 3] pulls himself into the tunnel, executing deft scissor kicks while the passage narrows. At the end, he finds a skeleton with a handle protruding from its ribs. [Slot 3] pulls it free and pushes off from the wall, propelling himself back toward the main tunnel.
+[ZH] ​[Slot 3]潜入小隧道，双腿有力地交错踢动，身体在渐窄的空间中前行。终于他看见一具骷髅，胸骨间插着一把柄，[Slot 3]一把抽出并用脚猛力一蹬墙壁，迅速游回主隧道。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>43</ID>
+      <DefaultText>[EN] [Slot 3] pulls himself into the tunnel, executing deft scissor kicks while the passage narrows. Before he reaches the end, his lungs hit their limit and he turns back.
+[ZH] ​[Slot 3]潜入小隧道，双腿有力地交错踢动，身体在渐窄的空间中前行。但还没抵达尽头，他的肺部已感到极限逼近，只得折返。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>44</ID>
+      <DefaultText>[EN] [Slot 3] pulls herself into the tunnel, executing deft scissor kicks while the passage narrows. At the end, she finds a skeleton with a handle protruding from its ribs. [Slot 3] pulls it free and pushes off from the wall, propelling herself back toward the main tunnel.
+[ZH] ​[Slot 3]潜入小隧道，双腿有力地交错踢动，身体在渐窄的空间中前行。终于她看见一具骷髅，胸骨间插着一把柄，[Slot 3]一把抽出并用脚猛力一蹬墙壁，迅速游回主隧道。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>45</ID>
+      <DefaultText>[EN] [Slot 3] pulls herself into the tunnel, executing deft scissor kicks while the passage narrows. Before she reaches the end, her lungs hit their limit and she turns back.
+[ZH] ​[Slot 3]潜入小隧道，双腿有力地交错踢动，身体在渐窄的空间中前行。但还没抵达尽头，她的肺部已感到极限逼近，只得折返。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>46</ID>
+      <DefaultText>[EN] [Slot 4] pulls himself into the tunnel, executing deft scissor kicks while the passage narrows. At the end, he finds a skeleton with a handle protruding from its ribs. [Slot 4] pulls it free and pushes off from the wall, propelling himself back toward the main tunnel.
+[ZH] ​[Slot 4]潜入小隧道，双腿有力地交错踢动，身体在渐窄的空间中前行。终于他看见一具骷髅，胸骨间插着一把柄，[Slot 4]一把抽出并用脚猛力一蹬墙壁，迅速游回主隧道。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>47</ID>
+      <DefaultText>[EN] [Slot 4] pulls himself into the tunnel, executing deft scissor kicks while the passage narrows. Before he reaches the end, his lungs hit their limit and he turns back.
+[ZH] ​[Slot 4]潜入小隧道，双腿有力地交错踢动，身体在渐窄的空间中前行。但还没抵达尽头，他的肺部已感到极限逼近，只得折返。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>48</ID>
+      <DefaultText>[EN] [Slot 4] pulls herself into the tunnel, executing deft scissor kicks while the passage narrows. At the end, she finds a skeleton with a handle protruding from its ribs. [Slot 4] pulls it free and pushes off from the wall, propelling herself back toward the main tunnel.
+[ZH] ​[Slot 4]潜入小隧道，双腿有力地交错踢动，身体在渐窄的空间中前行。终于她看见一具骷髅，胸骨间插着一把柄，[Slot 4]一把抽出并用脚猛力一蹬墙壁，迅速游回主隧道。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>49</ID>
+      <DefaultText>[EN] [Slot 4] pulls herself into the tunnel, executing deft scissor kicks while the passage narrows. Before she reaches the end, her lungs hit their limit and she turns back.
+[ZH] ​[Slot 4]潜入小隧道，双腿有力地交错踢动，身体在渐窄的空间中前行。但还没抵达尽头，她的肺部已感到极限逼近，只得折返。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>50</ID>
+      <DefaultText>[EN] [Slot 5] pulls himself into the tunnel, executing deft scissor kicks while the passage narrows. At the end, he finds a skeleton with a handle protruding from its ribs. [Slot 5] pulls it free and pushes off from the wall, propelling himself back toward the main tunnel.
+[ZH] ​[Slot 5]潜入小隧道，双腿有力地交错踢动，身体在渐窄的空间中前行。终于他看见一具骷髅，胸骨间插着一把柄，[Slot 5]一把抽出并用脚猛力一蹬墙壁，迅速游回主隧道。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>51</ID>
+      <DefaultText>[EN] [Slot 5] pulls himself into the tunnel, executing deft scissor kicks while the passage narrows. Before he reaches the end, his lungs hit their limit and he turns back.
+[ZH] ​[Slot 5]潜入小隧道，双腿有力地交错踢动，身体在渐窄的空间中前行。但还没抵达尽头，他的肺部已感到极限逼近，只得折返。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>52</ID>
+      <DefaultText>[EN] [Slot 5] pulls herself into the tunnel, executing deft scissor kicks while the passage narrows. At the end, she finds a skeleton with a handle protruding from its ribs. [Slot 5] pulls it free and pushes off from the wall, propelling herself back toward the main tunnel.
+[ZH] ​[Slot 5]潜入小隧道，双腿有力地交错踢动，身体在渐窄的空间中前行。终于她看见一具骷髅，胸骨间插着一把柄，[Slot 5]一把抽出并用脚猛力一蹬墙壁，迅速游回主隧道。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>53</ID>
+      <DefaultText>[EN] [Slot 5] pulls herself into the tunnel, executing deft scissor kicks while the passage narrows. Before she reaches the end, her lungs hit their limit and she turns back.
+[ZH] ​[Slot 5]潜入小隧道，双腿有力地交错踢动，身体在渐窄的空间中前行。但还没抵达尽头，她的肺部已感到极限逼近，只得折返。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>54</ID>
+      <DefaultText>[EN] Swirling and tumbling through the darkness of the tunnel, you at last see a halo of light above, and you swim and kick toward it.
+
+At last, your head breaks the surface. You gulp air into your aching lungs and you pull yourself to the edge of the pool. Crawling out of the water, you look at the cavern around you as you massage feeling back into your aching, cold-numbed limbs.
+[ZH] ​你在隧道中翻腾旋转，黑暗包围四周。直到上方再度出现一道光晕，你奋力踢腿游去。
+
+终于，你的头破水而出。你大口喘气，肺部像要爆开一样燃烧。你拉着身子上岸，在冰冷僵硬的四肢上揉搓着血液回流时，目光环顾四周的洞窟。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>55</ID>
+      <DefaultText>[EN] [Swim toward the glint.]
+[ZH] ​[游向亮光]</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>56</ID>
+      <DefaultText>[EN] You pull yourself into the tunnel, executing deft scissor kicks while the passage narrows around you. At the end, you find a skeleton with a handle protruding from its ribs. You pull it free and push off from the wall, propelling yourself back toward the main tunnel.
+[ZH] ​你潜入小隧道，双腿有力地交错踢动，身体在渐窄的空间中前行。终于你看见一具骷髅，胸骨间插着一把柄，你一把抽出并用脚猛力一蹬墙壁，迅速游回主隧道。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>57</ID>
+      <DefaultText>[EN] You pull yourself into the tunnel, executing deft scissor kicks while the passage narrows around you. Before you reach the end, you feel your lungs hitting their limit and turn back.
+[ZH] ​你潜入小隧道，双腿有力地交错踢动，身体在渐窄的空间中前行。但还没抵达尽头，你的肺部已感到极限逼近，你只得折返。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>58</ID>
+      <DefaultText>[EN] [Put on Iverra's Diving Helmet and swim into the tunnel.]
+[ZH] ​[戴上伊维拉的潜水头盔，游入隧道]</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>59</ID>
+      <DefaultText>[EN] You place the helmet over your head, and press forward. It does little to ward off the chill of the stream, but air, at least, is in plentiful supply. 
+[ZH] ​你戴上头盔向前游。虽然它没能为你御寒，但至少保证了你有足够的空气。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>60</ID>
+      <DefaultText>[EN] The current pushes you through the tunnel faster and faster, tugging you downward. Over your head, the tunnel narrows and drops, leaving only a thin pocket of air. You take a final deep breath before the current drags you into the depths.
+[ZH] ​水流拖曳着你在隧道中越游越快，一路往下冲。头顶的空间越来越狭窄，最后只剩一丝气息可供呼吸。你深吸一口气，便被急流拉入深处。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>61</ID>
+      <DefaultText>[EN] Rays of light pierce the darkness, but the current is moving too fast now for you to see more than flickering glimpses as you speed by.
+[ZH] ​黑暗中，有几道光线穿透水面，但你已被水流卷得太快，只来得及瞥见片段闪烁。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>62</ID>
+      <DefaultText>[EN] You keep your hands in front of yourself and focus on avoiding the jagged rocks that appear suddenly in the darkness, jutting from the walls. 
+
+A light winks at you up ahead. You're approaching it fast, but it looks to be the mouth of a second, smaller tunnel. You might be able to reach it.
+[ZH] ​你将双手伸在身前，专注于闪避那些突兀出现在眼前的尖锐岩石，墙面不时传来冲撞声。
+
+前方，一道光亮闪烁着。你迅速接近它，看来那是另一条更小的支流隧道的入口。你或许能游进去。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>63</ID>
+      <DefaultText>[EN] [Continue with the current.]
+[ZH] ​[继续顺着水流]</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>64</ID>
+      <DefaultText>[EN] You rush past the side tunnel and see a corkscrew turn up ahead. You angle your body with the current just in time to avoid the onrushing wall.
+[ZH] ​你冲过那侧边的小隧道，前方是一道螺旋急转。你即时调整身体顺应水流，才勉强闪过扑面而来的岩壁。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>65</ID>
+      <DefaultText>[EN] The last of the light disappears behind you. You can no longer see the walls around you. You extend your feet outwards and hope for the best.
+[ZH] ​最后一点光也消失在身后。你再看不见四周墙壁。你将双脚伸在前方，只能听天由命。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>66</ID>
+      <DefaultText>[EN] Your foot strikes an outcropping. Your arm grazes another. The pain has you gritting your teeth, but it's not as bad as you'd feared. Either the cold waters have numbed your skin or you've slowed.
+[ZH] ​你的脚撞上一处突出物，手臂擦过另一处。剧痛让你咬紧牙关，但比你想像的还轻。也许是冷水麻痹了神经，也可能你速度已经慢下来了。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>67</ID>
+      <DefaultText>[EN] A halo of light appears above you. The current is no longer pushing you toward it, so you kick, push, and twist your body up, the surface always seeming just out of reach.
+ 
+At last, your head breaks the surface. Crawling out of the water, you look at the cavern around you as you massage feeling back into your aching, cold-numbed limbs.
+[ZH] ​就在这时，头顶亮起一道光晕。水流不再将你推向那里，你只能用力踢腿、摆动身体往上冲，而那水面始终像是在咫尺之外。
+
+终于，你的头破水而出。你拖着身子爬上水潭边缘，在冰冷僵硬的四肢上揉搓着血液回流时，目光环顾四周的洞窟。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>68</ID>
+      <DefaultText>[EN] [Swim toward the glint.]
+[ZH] ​[游向亮光]</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>69</ID>
+      <DefaultText>[EN] You wrap your fingers around the rocks lining the tunnel and peer inside. The tunnel comes to a dead end, but something glints among the rocks at the far side.
+[ZH] ​你抓住隧道上的石块往里面瞄了瞄。这里已经是隧道的末端了，但是前方的石块中有什么东西在闪烁着。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>70</ID>
+      <DefaultText>[EN] You pull yourself into the tunnel, which narrows as you progress. At the end, you find a skeleton with a handle protruding from its ribs. You pull it free and push off from the wall, propelling yourself back toward the main tunnel.
+[ZH] ​你爬进了隧道，信道越走越狭窄。最终你发现一具骷髅，它的肋骨插着一个把手状的物体。你用力把它拔了出来，整个人也被反作用力推出了隧道。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>71</ID>
+      <DefaultText>[EN] Swirling and tumbling through the darkness of the tunnel, you at last see a halo of light above, and you swim and kick toward it.
+
+At last, your head breaks the surface. Crawling out of the water, you look at the cavern around you as you massage feeling back into your aching, cold-numbed limbs.
+[ZH] ​你在隧道中翻腾旋转，黑暗包围四周。直到上方再度出现一道光晕，你奋力踢腿游去。
+
+终于，你的头破水而出。你拖着身子爬上水潭边缘，在冰冷僵硬的四肢上揉搓着血液回流时，目光环顾四周的洞窟。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+  </Entries>
+</StringTableFile>

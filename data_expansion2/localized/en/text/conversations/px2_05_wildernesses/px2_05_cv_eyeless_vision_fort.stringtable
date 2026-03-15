@@ -1,0 +1,97 @@
+<?xml version="1.0" encoding="utf-8"?>
+<StringTableFile xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <Name>conversations\px2_05_wildernesses\px2_05_cv_eyeless_vision_fort</Name>
+  <NextEntryID>1</NextEntryID>
+  <EntryCount>15</EntryCount>
+  <Entries>
+    <Entry>
+      <ID>1</ID>
+      <DefaultText>As the last maegfolc falls, a tide of essence sweeps through the ether.
+
+It washes over you, and you find yourself in the memories of the Eyeless.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>2</ID>
+      <DefaultText>The hulking creatures surround you, their sinew-wrapped skeletons clanking and screeching in the semidarkness. Their bodies fill the air with the tang of metal and the musk of sweat.
+
+The cavern in which you stand - it looks like a cavern, anyway - glows with a dim, ambient light. Steel flashes as the Eyeless shift and stir. They stamp their feet and groan in rasping, metallic voices. Their restless energy prickles at the back of your neck.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>3</ID>
+      <DefaultText>You begin to wonder how many Eyeless are crowded around you. You suspect there must be scores of them - maybe more. It's difficult to tell how far back this chamber goes. Or where it is.
+
+Ahead, you see a glint of light. It might be an exit.
+
+Already, however, the vision is starting to fade.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>5</ID>
+      <DefaultText>[Explore further into the chamber.]</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>6</ID>
+      <DefaultText>[Investigate the glint of light.]</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>7</ID>
+      <DefaultText>You push past the lumbering Eyeless and cling to the wilting shreds of the vision.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>8</ID>
+      <DefaultText>You push past the lumbering Eyeless and cling to the wilting shreds of the vision.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>9</ID>
+      <DefaultText>The light up ahead is blinding after the dark of the cave. You rush toward it even as it fades into a pale blur.
+
+You can't see where you are, but you hear a cold wind whistling through the gap and feel a spray of moisture sting your cheeks.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>10</ID>
+      <DefaultText>The cavern broadens before you. It swells with echoes until you hear the growling, grinding sounds of the Eyeless all around. You pull yourself onto a glowing, crystalline outcropping and survey the expanse of blunt heads and piston arms. 
+
+There aren't scores of them. There are hundreds.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>11</ID>
+      <DefaultText>The vision ends, returning you to the frozen and blood-churned mud of the fort.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>12</ID>
+      <DefaultText>And in the echoing rumble, you hear something familiar. 
+
+It's the pounding noise from your dream. The harbinger of a terrible army.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>13</ID>
+      <DefaultText>Script Node 13</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>14</ID>
+      <DefaultText>Script Node 14</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>15</ID>
+      <DefaultText>Trigger Conv Node 15</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>16</ID>
+      <DefaultText>Script Node 16</DefaultText>
+      <FemaleText />
+    </Entry>
+  </Entries>
+</StringTableFile>

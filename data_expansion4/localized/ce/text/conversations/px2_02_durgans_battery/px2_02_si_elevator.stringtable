@@ -1,0 +1,959 @@
+<?xml version="1.0" encoding="utf-8"?>
+<StringTableFile xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <Name>conversations\px2_02_durgans_battery\px2_02_si_elevator</Name>
+  <EntryCount>124</EntryCount>
+  <Entries>
+    <Entry>
+      <ID>1</ID>
+      <DefaultText>[EN] The lift makes slow, jouncing progress. It lurches every few feet, the rusted chains groaning like the dead.
+[ZH] ​升降台缓慢地颠簸上升，每隔几尺便剧烈一晃，生锈的链条呻吟着，仿佛死者的哀鸣。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>2</ID>
+      <DefaultText>[EN] It comes to a trembling stop, and the entire platform swings precariously. A sharp, metallic odor emanates from one of the winches.
+
+You hear screeching. At first, you think it's coming from the winch, but then you realize it's coming from above...
+[ZH] ​颤抖突然停了下来，整个平台危险地摇晃起来。一股刺鼻的金属气味从其中一个绞盘飘出。
+
+你听见尖锐的尖叫声。起初你以为是绞盘在作响，但很快你意识到，那声音是从上方传来的……</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>3</ID>
+      <DefaultText>[EN] An enormous skuldrak swoops from the shadows. You feel the air from its passage as it whooshes past you, but before you can catch more than a glimpse, it's circling back, searching for you with ear-splitting shrieks.
+
+Rustling wings and a heavy musk alert you to the presence of more of the beasts. As they close, the platform continues to sway and bounce.
+[ZH] ​一头巨大的冰蝠魔从黑暗中俯冲而来。它从你身旁掠过，强烈的气流擦过你的脸颊，而你甚至来不及看清它的模样，就见它已经盘旋回来，伴随震耳欲聋的尖啸声寻找着你的位置。
+
+翅膀扑动的声响与浓重的腥臭味让你意识到，这样的野兽不止一只。当它们靠近时，平台不停地摇晃。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>4</ID>
+      <DefaultText>[EN] [Make a stand in the center of the platform.]
+[ZH] [站在平台的正中央]</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>5</ID>
+      <DefaultText>[EN] [Scatter to the edges of the platform and brace for an attack.]
+[ZH] [分散在平台角落迎接战斗]</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>6</ID>
+      <DefaultText>[EN] [Send someone to fix the winch.]
+[ZH] [派人修理绞盘]</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>7</ID>
+      <DefaultText>[EN] The largest skuldrak dives for the middle of the lift. Its screeches turn to hisses as it spews sizzling acid across the platform.
+[ZH] ​最大的一只冰蝠魔朝着平台中间冲来。尖叫声变成了嘶嘶的声音，它将腐蚀性浓酸喷到了平台上。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>8</ID>
+      <DefaultText>[EN] [Hold your ground in the center.]
+[ZH] [守住平台中间]</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>9</ID>
+      <DefaultText>[EN] Smoke rises from the rattling, grinding winch. Repairing it will be a chore.
+
+In addition, the skuldrak sweep through the air above the platform, their ears swiveling and twitching as they listen for movement. 
+
+Who will go?
+[ZH] ​绞盘嘎嘎作响，冒出浓烟。修理它是个麻烦事。
+
+而且冰蝠魔仍在平台上空盘旋，它们的耳朵不断转动，寻找任何动静。
+
+谁去？</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>10</ID>
+      <DefaultText>[EN] [Do it yourself.]
+[ZH] [你自己做]</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>11</ID>
+      <DefaultText>[EN] [Send [Slot 0].]
+[ZH] [派[Slot 0]]</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>12</ID>
+      <DefaultText>[EN] [Send [Slot 1].]
+[ZH] [派[Slot 1]]</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>13</ID>
+      <DefaultText>[EN] [Send [Slot 2].]
+[ZH] [派[Slot 2]]</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>14</ID>
+      <DefaultText>[EN] [Send [Slot 3].]
+[ZH] [派[Slot 3]]</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>15</ID>
+      <DefaultText>[EN] [Send [Slot 4].]
+[ZH] [派[Slot 4]]</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>16</ID>
+      <DefaultText>[EN] [Send [Slot 5].]
+[ZH] [派[Slot 5]]</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>17</ID>
+      <DefaultText>[EN] You split up and dash for opposite sides of the swaying platform.
+[ZH] ​你们分开，冲向摇晃着的平台的相反方向。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>18</ID>
+      <DefaultText>[EN] You scramble noisily toward the winch, your footfalls echoing in the dark shaft.
+
+A skuldrak pulls away from the pack and flits toward you, drawn by the ruckus.
+[ZH] ​你奔向绞盘，脚步声在昏暗的井道中回响，惊动了上方的生物。
+
+一只冰蝠魔从群中脱队，朝你猛然扑来，被你引起的声响吸引而至。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>19</ID>
+      <DefaultText>[EN] Head low, [Specified 0] darts toward the winch on quick, silent feet.
+[ZH] ​低下头，[Specified 0]向绞盘快速，无声的移动。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>20</ID>
+      <DefaultText>[EN] The smaller skuldrak zip past in tighter and tighter circles as they close. Meanwhile, the largest of the bunch is wheeling back, preparing for another attack.
+[ZH] ​较小的冰蝠魔群以越来越紧的圈飞越而过，迫近包围。而当中那最大的一只，正在盘旋回来，准备发动下一波攻击。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>21</ID>
+      <DefaultText>[EN] The big skuldrak plunges toward the center again, spraying it with acid.
+[ZH] ​巨型蝠魔再次向中央袭来，并且喷着浓酸。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>22</ID>
+      <DefaultText>[EN] [SkillCheck 0] trips, and the swinging motion sends [SkillCheck 0] tumbling toward the edge.
+[ZH] ​[SkillCheck 0]绊倒了，而摇摆将[SkillCheck 0]摇向边缘。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>23</ID>
+      <DefaultText>[EN] You all make it to the edges of the swinging lift and turn to face the large skuldrak. 
+[ZH] ​由于摇摆的升降机，你们都来到了边缘，而你们面前就是巨型冰蝠魔。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>24</ID>
+      <DefaultText>[EN] The beast glides away and disappears into the shadows overhead. 
+
+However, the smaller skuldrak land on the platform and advance toward you.
+[ZH] ​这野兽滑翔走，消失在头顶的黑暗之中。
+
+然而，小型冰蝠魔降落在平台向，向你们前来。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>25</ID>
+      <DefaultText>[EN] [Specified 0] rolls over the side but grabs the lip of the platform, barely holding on.
+
+[Specified 0] calls for help as the platform tilts downward.
+[ZH] ​[Specified 0]翻了个身，勉强抓着平台的边缘。
+
+[Specified 0]呼救，平台向下倾斜着。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>26</ID>
+      <DefaultText>[EN] "Hold on, [Specified 0]!"
+[ZH] ​“坚持住，[Specified 0]！”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>27</ID>
+      <DefaultText>[EN] [Do nothing.]
+[ZH] ​[什么都不做]</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>28</ID>
+      <DefaultText>[EN] [Specified 0] falls screaming into darkness.
+[ZH] ​[Specified 0]尖叫着掉入了黑暗之中。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>29</ID>
+      <DefaultText>[EN] [Rush over and grab [Specified 0].]
+[ZH] ​[冲过去抓住[Specified 0]]</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>30</ID>
+      <DefaultText>[EN] [Use Wild Sprint to rush over and save [Specified 0].]
+[ZH] ​[使用野蛮冲刺，过去救[Specified 0]]</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>31</ID>
+      <DefaultText>[EN] You reach the edge just as [Specified 0]'s fingers slip.
+[ZH] ​来到边缘时，刚好[Specified 0]的手指滑落。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>32</ID>
+      <DefaultText>[EN] [Use Flagellant's Path to rush over and save [Specified 0].]
+[ZH] ​[使用荆棘道，冲去救[Specified 0]]</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>34</ID>
+      <DefaultText>[EN] You grip [Specified 0]'s hand, pulling your companion to safety.
+[ZH] ​你抓住了[Specified 0]的手，将同伴拉回安全点。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>36</ID>
+      <DefaultText>[EN] The beast dives toward the middle of the platform, spewing acid. Most of it lands on the tiles, where it bubbles and sizzles, but [Slot 0] is caught in the spray.
+[ZH] ​野兽向平台中央冲来，喷着酸液。大多数都落在了瓦片上，冒着泡，滋滋作响，但是[Slot 0]被酸液击中了。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>37</ID>
+      <DefaultText>[EN] The beast glides away and disappears into the shadows overhead. 
+
+However, the smaller skuldrak land on the platform and advance toward you.
+[ZH] ​这野兽滑翔走，消失在头顶的黑暗之中。
+
+然而，小型冰蝠魔降落在平台向，向你们前来。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>38</ID>
+      <DefaultText>[EN] You check your own footing and look back to the center of the platform, where the large skuldrak is already descending.
+[ZH] ​你看了看自己的立足点，又看了下平台中央，那儿巨型蝠魔已经着陆。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>39</ID>
+      <DefaultText>[EN] You dart toward the winch on quick, silent feet, keeping your head low.
+[ZH] ​你头低着，快速无声的冲向绞盘。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>40</ID>
+      <DefaultText>[EN] You reach the winch and set to work on the jammed, rusted cogs within.
+[ZH] ​你来到绞盘处，开始处理里面卡住、生锈的齿轮。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>41</ID>
+      <DefaultText>[EN] But you draw yourself up to your full height and throw your shoulders back. 
+
+The skuldrak yelps and speeds past you, rejoining the pack.
+[ZH] ​但是当你全力向后拉着。
+
+冰蝠魔尖叫着从你旁边飞过，回到蝠群。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>42</ID>
+      <DefaultText>[EN] With a hiss, the skuldrak spits a gob of acid into your face before flying away to rejoin the pack.
+[ZH] ​冰蝠魔嘶鸣一声，朝你的脸上吐出一团酸液，随即振翅飞离，重新加入空中的蝠群。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>43</ID>
+      <DefaultText>[EN] Within moments, you've cleared the jam.
+[ZH] ​不一会，你清理了堵塞。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>44</ID>
+      <DefaultText>[EN] The problem isn't as simple as you'd hoped. You see the solution in the snarled metal, but you'll need another minute to fix it.
+
+And the skuldrak overhead are growing bolder.
+[ZH] ​问题并不像你想的那么简单。你从这团纠缠扭曲的金属中看出了解决办法，但还需要些时间来修理它。
+
+而头顶上的冰蝠魔也越来越大胆了。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>45</ID>
+      <DefaultText>[EN] [Continue fixing the winch.]
+[ZH] ​[继续修绞盘]</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>46</ID>
+      <DefaultText>[EN] [Prepare to defend against the skuldrak.]
+[ZH] ​[准备防御冰蝠魔的进攻]</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>47</ID>
+      <DefaultText>[EN] You turn your attention back to the swooping beasts.
+[ZH] ​你将注意力转向猛扑而来的野兽。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>48</ID>
+      <DefaultText>[EN] The problem looks more complex than you'd hoped. You're not certain how long it will take you to fix the snarled mess of gears.
+[ZH] ​问题似乎比想像的复杂。你不确定修理这复杂的问题需要多少时间。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>49</ID>
+      <DefaultText>[EN] You rush toward the lever. 
+
+As you do, the large skuldrak swoops overhead and sprays the platform with acid. It misses you, but you hear a cry of pain somewhere behind you.
+
+You yank on the lever.
+[ZH] ​你冲向控制杆。
+
+就在这时，那只巨大的冰蝠魔俯冲而下，将酸液吐向平台。没击中你，但你听到身后传来一声痛苦的哀号。
+
+你猛地拉下控制杆。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>50</ID>
+      <DefaultText>[EN] Within moments, you've cleared the jam.
+[ZH] ​不一会，你清理了堵塞。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>51</ID>
+      <DefaultText>[EN] Yet some of the creatures turn to the winch, their ears twitching at the clanging racket. 
+
+It's not clear how much longer it will take to repair the device.
+[ZH] ​然而一些蝠魔转向了绞盘，它们的耳朵捕捉到了叮当的声音。
+
+还不清楚修理好需要多久。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>52</ID>
+      <DefaultText>[EN] The largest skuldrak dives for the middle of the lift. Its screeches turn to hisses as it spews sizzling acid across the platform.
+[ZH] ​最大的一只冰蝠魔朝着平台中间冲来。尖叫声变成了嘶嘶的声音，它将腐蚀性浓酸喷到了平台上。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>53</ID>
+      <DefaultText>[EN] The chains rattle and clink, and the platform starts to move. The skuldrak scatter.
+[ZH] ​锁链嘎嘎，叮当作响，平台开始移动。冰蝠魔散开了。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>54</ID>
+      <DefaultText>[EN] The smaller skuldrak zip past in tighter and tighter circles as they close. Meanwhile, the largest of the bunch is wheeling back, preparing for another attack.
+[ZH] ​较小的冰蝠魔群以越来越紧的圈飞越而过，迫近包围。而当中那最大的一只，正在盘旋回来，准备发动下一波攻击。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>55</ID>
+      <DefaultText>[EN] As the lift resumes its climb, the startled skuldrak retreat back into the shadows. 
+
+The platform rises from the tower, and you feel a cold wind on your face.
+[ZH] ​当升降机重新运作，受惊的冰蝠魔退回阴影之中。
+
+平台从塔中升起，你感到一股寒风扑面而来。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>56</ID>
+      <DefaultText>[EN] [Continue fixing the winch.]
+[ZH] ​[继续修绞盘]</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>57</ID>
+      <DefaultText>[EN] [Prepare to defend against the skuldrak.]
+[ZH] ​[准备防御冰蝠魔的进攻]</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>58</ID>
+      <DefaultText>[EN] You turn your attention back to the swooping beasts.
+[ZH] ​你将注意力转向猛扑而来的野兽。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>59</ID>
+      <DefaultText>[EN] [Make a stand in the center of the platform.]
+[ZH] ​[站在平台的正中央]</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>60</ID>
+      <DefaultText>[EN] One skuldrak breaks from the pack and plummets toward you, ramming your shoulder with its blunt head.
+[ZH] ​一只冰蝠魔离开蝠群，向你俯冲而来，用它的钝头撞向你的肩膀。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>61</ID>
+      <DefaultText>[EN] Within moments, you've cleared the jam.
+[ZH] ​不一会，你清理了堵塞。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>62</ID>
+      <DefaultText>[EN] You keep working at the winch, but the effort feels more and more futile.
+[ZH] ​你继续修理绞盘，但越来越感觉是无用功。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>63</ID>
+      <DefaultText>[EN] [Specified 0] scrambles noisily toward the winch, footfalls echoing in the dark shaft.
+
+A skuldrak pulls away from the pack and flits toward [Specified 0], drawn by the ruckus.
+[ZH] ​[Specified 0]奔向绞盘，脚步声在昏暗的井道中回响，惊动了上方的生物。
+
+一只冰蝠魔从群中脱队，朝[Specified 0]猛然扑来，被[Specified 0]引起的声响吸引而至。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>64</ID>
+      <DefaultText>[EN] [Specified 0] reaches the winch and sets to work on the jammed, rusted cogs within.
+[ZH] ​[Specified 0]来到绞盘处，开始处理里面卡住、生锈的齿轮。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>65</ID>
+      <DefaultText>[EN] Within moments, [Specified 0] has cleared the jam.
+[ZH] ​不一会，[Specified 0]清理了堵塞。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>66</ID>
+      <DefaultText>[EN] The problem isn't as simple as [Specified 0] had hoped. You see the solution in the snarled metal, but [Specified 0] will need another minute to fix it.
+
+And the skuldrak overhead are growing bolder.
+[ZH] ​问题并不像[Specified 0]想的那么简单。你从这团纠缠扭曲的金属中看出了解决办法，但[Specified 0]还需要些时间来修理它。
+
+而头顶上的冰蝠魔也越来越大胆了。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>67</ID>
+      <DefaultText>[EN] Unfortunately, the problem looks increasingly complex. It's not clear how quickly - or whether - [Specified 0] can repair the winch.
+[ZH] ​不幸的是，问题看起来越来越复杂。还不清楚多久——甚至是否——[Specified 0]能修好绞盘。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>68</ID>
+      <DefaultText>[EN] But [Specified 0] adopts a fearsome stance, shoulders back and head high.
+
+The skuldrak yelps and speeds past [Specified 0], rejoining the pack.
+[ZH] ​但是[Specified 0]摆出了威吓的姿态，肩膀向后，头抬得高高的。
+
+冰蝠魔尖叫着从[Specified 0]边飞过，回到蝠群。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>69</ID>
+      <DefaultText>[EN] With a hiss, the skuldrak spits a gob of acid into [Specified 0]'s face before flying away to rejoin the pack. [Specified 0] screams in pain.
+[ZH] ​冰蝠魔嘶鸣一声，朝[Specified 0]的脸上吐出一团酸液，随即振翅飞离，重新加入空中的蝠群。[Specified 0]发出一声惨叫。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>70</ID>
+      <DefaultText>[EN] [Continue fixing the winch.]
+[ZH] [继续修绞盘]</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>71</ID>
+      <DefaultText>[EN] [Prepare to defend against the skuldrak.]
+[ZH] [准备防御冰蝠魔的进攻]</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>72</ID>
+      <DefaultText>[EN] [Specified 0] returns to defend alongside the party.
+[ZH] ​[Specified 0]回到队伍一起防御。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>73</ID>
+      <DefaultText>[EN] [Specified 0] rushes back to the lever. 
+
+Just then, the large skuldrak swoops overhead and spews acid. It misses [Specified 0] but catches you and the rest of the platform in the spray.
+
+[Specified 0] yanks on the lever.
+[ZH] ​[Specified 0]冲向控制杆。
+
+就在那时，巨型冰蝠魔俯冲而下，吐着酸液。没击中[Specified 0]，但是击中你，剩余的酸液也喷到了平台上。
+
+[Specified 0]猛拉控制杆。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>75</ID>
+      <DefaultText>[EN] As the lift resumes its climb, the startled skuldrak retreat back into the shadows. 
+
+The platform rises from the tower, and you feel a cold wind on your face.
+[ZH] ​当升降机重新运作，蝠魔受惊，退到了黑暗之中。
+
+平台从塔里升起，一股冷风吹在脸上。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>76</ID>
+      <DefaultText>[EN] The largest skuldrak dives for the middle of the lift. Its screeches turn to hisses as it spews sizzling acid across the platform.
+[ZH] ​最大的一只冰蝠魔朝着平台中间冲来。尖叫声变成了嘶嘶的声音，它将腐蚀性浓酸喷到了平台上。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>77</ID>
+      <DefaultText>[EN] The smaller skuldrak zip past in tighter and tighter circles as they close. Meanwhile, the largest of the bunch is wheeling back, preparing for another attack.
+[ZH] ​较小的冰蝠魔群以越来越紧的圈飞越而过，迫近包围。而当中那最大的一只，正在盘旋回来，准备发动下一波攻击。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>78</ID>
+      <DefaultText>[EN] Within moments, [Specified 0] has cleared the jam.
+[ZH] ​不一会，[Specified 0]清理了堵塞。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>79</ID>
+      <DefaultText>[EN] Yet some of the creatures turn to the winch, their ears twitching at the clanging racket. 
+
+It's not clear how much longer it will take to repair the device.
+[ZH] ​然而一些蝠魔转向了绞盘，它们的耳朵捕捉到了叮当的声音。
+
+还不清楚修理好需要多久。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>80</ID>
+      <DefaultText>[EN] [Continue fixing the winch.]
+[ZH] ​[继续修绞盘]</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>81</ID>
+      <DefaultText>[EN] [Prepare to defend against the skuldrak.]
+[ZH] ​[准备防御冰蝠魔的进攻]</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>82</ID>
+      <DefaultText>[EN] [Specified 0] returns to defend alongside the party.
+[ZH] ​[Specified 0]回到队伍一起防御。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>83</ID>
+      <DefaultText>[EN] [Make a stand in the center of the platform.]
+[ZH] ​[站在平台的正中央]</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>84</ID>
+      <DefaultText>[EN] One skuldrak breaks from the pack and plummets toward the winch, ramming [Specified 0]'s shoulder with its blunt head.
+[ZH] ​一只冰蝠魔离开蝠群，向你垂直俯冲而来，用它不锋利的头撞向[Specified 0]的肩膀。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>85</ID>
+      <DefaultText>[EN] Within moments, [Specified 0] has cleared the jam.
+[ZH] ​不一会，[Specified 0]清理了堵塞。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>86</ID>
+      <DefaultText>[EN] [Specified 0] keeps working at the winch, but the effort appears more and more hopeless.
+[ZH] ​[Specified 0]继续修理绞盘，但越来越感觉是无用功。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>88</ID>
+      <DefaultText>[EN] [Fix the winch.]
+[ZH] ​[修理绞盘]</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>90</ID>
+      <DefaultText>[EN] [SkillCheck 1] trips, and the swinging motion sends [SkillCheck 1] tumbling toward the edge.
+[ZH] ​[SkillCheck 1]绊倒了，而摇摆将[SkillCheck 1]摇向边缘。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>94</ID>
+      <DefaultText>[EN] [Toss a rope to [Specified 0].]
+[ZH] ​[将绳子扔向[Specified 0]]</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>95</ID>
+      <DefaultText>[EN] [Specified 0] grabs the rope and climbs to safety.
+[ZH] ​[Specified 0]抓住绳子，爬向安全点。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>96</ID>
+      <DefaultText>[EN] [Slot 0] reaches the edge just as [Specified 0]'s fingers slip.
+[ZH] ​[Slot 0]刚到边缘，[Specified 0]的手指就滑落。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>97</ID>
+      <DefaultText>[EN] [Slot 0] grips [Specified 0]'s hand, pulling [Specified 0] to safety.
+[ZH] ​[Slot 0]抓住[Specified 0]的手，将[Specified 0]拉回安全点。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>99</ID>
+      <DefaultText>[EN] [Slot 1] reaches the edge just as [Specified 0]'s fingers slip.
+[ZH] ​[Slot 1]刚到边缘，[Specified 0]的手指就滑落。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>103</ID>
+      <DefaultText>[EN] [Slot 2] reaches the edge just as [Specified 0]'s fingers slip.
+[ZH] ​[Slot 2]刚到边缘，[Specified 0]的手指就滑落。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>107</ID>
+      <DefaultText>[EN] [Slot 3] reaches the edge just as [Specified 0]'s fingers slip.
+[ZH] ​[Slot 3]刚到边缘，[Specified 0]的手指就滑落。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>111</ID>
+      <DefaultText>[EN] [Slot 4] reaches the edge just as [Specified 0]'s fingers slip.
+[ZH] ​[Slot 4]刚到边缘，[Specified 0]的手指就滑落。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>115</ID>
+      <DefaultText>[EN] [Slot 5] reaches the edge just as [Specified 0]'s fingers slip.
+[ZH] ​[Slot 5]刚到边缘，[Specified 0]的手指就滑落。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>118</ID>
+      <DefaultText>[EN] [Slot 1] grips [Specified 0]'s hand, pulling [Specified 0] to safety.
+[ZH] ​[Slot 1]抓住[Specified 0]的手，将[Specified 0]拉回安全点。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>119</ID>
+      <DefaultText>[EN] [Slot 2] grips [Specified 0]'s hand, pulling [Specified 0] to safety.
+[ZH] ​[Slot 2]抓住[Specified 0]的手，将[Specified 0]拉回安全点。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>120</ID>
+      <DefaultText>[EN] [Slot 3] grips [Specified 0]'s hand, pulling [Specified 0] to safety.
+[ZH] ​[Slot 3]抓住[Specified 0]的手，将[Specified 0]拉回安全点。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>121</ID>
+      <DefaultText>[EN] [Slot 4] grips [Specified 0]'s hand, pulling [Specified 0] to safety.
+[ZH] ​[Slot 4]抓住[Specified 0]的手，将[Specified 0]拉回安全点。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>122</ID>
+      <DefaultText>[EN] [Slot 5] grips [Specified 0]'s hand, pulling [Specified 0] to safety.
+[ZH] ​[Slot 5]抓住[Specified 0]的手，将[Specified 0]拉回安全点。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>123</ID>
+      <DefaultText>[EN] The beast dives toward the middle of the platform, spewing acid. Most of it lands on the tiles, where it bubbles and sizzles, but you are caught in the spray.
+[ZH] ​野兽向平台中央冲来，喷着酸液。大多数都落在了瓦片上，冒着泡，滋滋作响，但是你在酸液中。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>124</ID>
+      <DefaultText>[EN] The big skuldrak plunges toward the center again, spraying it with acid.
+[ZH] ​巨型冰蝠魔再次向中央袭来，并且喷着浓酸。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>125</ID>
+      <DefaultText>[EN] The big skuldrak plunges toward the center again, spraying it with acid.
+[ZH] ​巨型蝠魔再次向中央袭来，并且喷着浓酸。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>126</ID>
+      <DefaultText>[EN] [Send someone to help [Specified 0].]
+[ZH] ​[派出某人去帮助[Specified 0]]</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>127</ID>
+      <DefaultText>[EN] Who will go?
+[ZH] ​谁去？</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>128</ID>
+      <DefaultText>[EN] [Send [Slot 0].]
+[ZH] ​[派遣[Slot 0]]</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>129</ID>
+      <DefaultText>[EN] [Send [Slot 1].]
+[ZH] ​[派遣[Slot 1]]</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>130</ID>
+      <DefaultText>[EN] [Send [Slot 2].]
+[ZH] ​[派遣[Slot 2]]</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>131</ID>
+      <DefaultText>[EN] [Send [Slot 3].]
+[ZH] ​[派遣[Slot 3]]</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>132</ID>
+      <DefaultText>[EN] [Send [Slot 4].]
+[ZH] ​[派遣[Slot 4]]</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>133</ID>
+      <DefaultText>[EN] [Send [Slot 5].]
+[ZH] ​[派遣[Slot 5]]</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>134</ID>
+      <DefaultText>[EN] [Slot 0] races for the other edge of the lift, but [Specified 0]'s grip falters.
+[ZH] ​[Slot 0]冲向升降机的另一端，但是[Specified 0]摇摇欲坠。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>135</ID>
+      <DefaultText>[EN] [Slot 1] races for the other edge of the lift, but [Specified 0]'s grip falters.
+[ZH] ​[Slot 1]冲向升降机的另一端，但是[Specified 0]摇摇欲坠。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>136</ID>
+      <DefaultText>[EN] [Slot 2] races for the other edge of the lift, but [Specified 0]'s grip falters.
+[ZH] ​[Slot 2]冲向升降机的另一端，但是[Specified 0]摇摇欲坠。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>137</ID>
+      <DefaultText>[EN] [Slot 3] races for the other edge of the lift, but [Specified 0]'s grip falters.
+[ZH] ​[Slot 3]冲向升降机的另一端，但是[Specified 0]摇摇欲坠。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>138</ID>
+      <DefaultText>[EN] [Slot 4] races for the other edge of the lift, but [Specified 0]'s grip falters.
+[ZH] ​[Slot 4]冲向升降机的另一端，但是[Specified 0]摇摇欲坠。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>139</ID>
+      <DefaultText>[EN] [Slot 5] races for the other edge of the lift, but [Specified 0]'s grip falters.
+[ZH] ​[Slot 5]冲向升降机的另一端，但是[Specified 0]摇摇欲坠。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>140</ID>
+      <DefaultText>[EN] It scalds you. Your own scream rings in your ears, and you smell burning flesh.
+[ZH] ​你烫伤了。你自己的尖叫声在耳边盘旋，而且也闻到了肉体燃烧的味道。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>141</ID>
+      <DefaultText>[EN] You hear a scream and smell burning flesh.
+[ZH] ​你听到了尖叫声和肉体燃烧的味道。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>142</ID>
+      <DefaultText>[EN] It scalds you. Your own scream rings in your ears, and you smell burning flesh.
+[ZH] ​你烫伤了。你自己的尖叫声在耳边盘旋，而且也闻到了肉体燃烧的味道。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>143</ID>
+      <DefaultText>[EN] You howl in pain as it splashes you.
+[ZH] ​溅到你时，你痛苦地叫着。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>144</ID>
+      <DefaultText>[EN] You hear more howls of pain.
+[ZH] ​你听到更多惨叫。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>145</ID>
+      <DefaultText>[EN] You howl in pain as it splashes you.
+[ZH] ​溅到你时，你痛苦地叫着。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>146</ID>
+      <DefaultText>[EN] The largest skuldrak dives for the middle of the lift. Its screeches turn to hisses as it spews sizzling acid across the platform.
+[ZH] ​最大的一只冰蝠魔朝着平台中间冲来。尖叫声变成了嘶嘶的声音，它将腐蚀性浓酸喷到了平台上。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>147</ID>
+      <DefaultText>[EN] The largest skuldrak dives for the middle of the lift. Its screeches turn to hisses as it spews sizzling acid across the platform.
+[ZH] ​最大的一只蝠魔朝着平台中间冲来。尖叫声变成了嘶嘶的声音，它将腐蚀性浓酸喷到了平台上。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+  </Entries>
+</StringTableFile>

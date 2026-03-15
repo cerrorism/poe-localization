@@ -1,0 +1,169 @@
+<?xml version="1.0" encoding="utf-8"?>
+<StringTableFile xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <Name>quests\px1_00_stalwart_village\px1_00_mercenary</Name>
+  <EntryCount>23</EntryCount>
+  <Entries>
+    <Entry>
+      <ID>0</ID>
+      <DefaultText>[EN] Siege of Crägholdt
+[ZH] 峭岩堡之围</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>1</ID>
+      <DefaultText>[EN] Travel to Crägholdt and investigate the conflict.
+[ZH] 去峭岩堡调查这次纷争。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>3</ID>
+      <DefaultText>[EN] Enter Crägholdt.
+[ZH] 进入峭岩堡</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>4</ID>
+      <DefaultText>[EN] Enter Crägholdt.
+[ZH] 进入峭岩堡</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>6</ID>
+      <DefaultText>[EN] Find Concelhaut in Crägholdt.
+[ZH] 在峭岩堡内发现康赛豪。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>8</ID>
+      <DefaultText>[EN] Confront Concelhaut.
+[ZH] 对质康赛豪。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>9</ID>
+      <DefaultText>[EN] Defeat Concelhaut.
+[ZH] 打败康赛豪。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>10000</ID>
+      <DefaultText>[EN] The Steward of Caed Nua has informed me of a recent conflict on a remote bluff in the Dyrwood. The Torn Bannermen, a feared collection of mercenaries, have besieged the manor of a local legend, the archmage Concelhaut. The conflict is over a mysterious magical artifact. The Steward believes I should investigate the problem to ensure the safety of Caed Nua.
+
+[ZH] 努亚堡的总管通知我在鹿林的一个偏远断崖最近发生了一次纷争。一群令人害怕的雇佣兵——裂旗团，包围了当地传奇人物康赛豪大法师的府邸。这场纷争是关于一个神秘的魔法制品。总管认为我应该调查此事以确保努亚堡的安全。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>10001</ID>
+      <DefaultText>[EN] Concelhaut's manor is located to the northeast of Caed Nua. It sits atop a remote bluff, known as Crägholdt. I should travel to Crägholdt and ascertain the situation.
+[ZH] 康赛豪的府邸位于努亚堡的东北方向。它坐落在一个偏远的断崖之上，被人称为峭岩堡。我应该赶到峭岩堡去调查现在的局势。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>10003</ID>
+      <DefaultText>[EN] Commander Baelorin did shed some light on the conflict with Concelhaut. Crägholdt is overrun with powerful undead. It is unclear what fate befell Concelhaut. I should explore the ruins of the manor for more answers. 
+[ZH] 橘欧林指挥官透露了一些关于这次与康赛豪之间的纷争的情报。峭岩堡里强大的不死生物已经泛滥成灾。还不清楚什么样的命运会降临在康赛豪身上。我要去勘察府邸的一些废墟，以便得到更多的答案。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>10004</ID>
+      <DefaultText>[EN] I set an ambush for the leader of the Torn Bannermen, Commander Baelorin, and left him dying in the dirt. I should find Concelhaut and inform him of this turn of events. Perhaps he will reward me.
+[ZH] 我伏击了裂旗团的领导人，橘欧林指挥官，然后把他留在泥土里等死。我应当找到康赛豪，并通知他事情已经有了转机。或许他会奖励我。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>10006</ID>
+      <DefaultText>[EN] I've entered Crägholdt. Concelhaut is around here somewhere.
+[ZH] 我已进入峭岩堡。康赛豪就在这附近。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>10008</ID>
+      <DefaultText>[EN] I've learned the key to gaining an audience with Concelhaut. It's time to meet the great archmage himself.
+[ZH] 我已得知能够拜见康赛豪的关键。时候哦见见这位伟大的大法师本人了。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>10009</ID>
+      <DefaultText>[EN] Concelhaut needs a Watcher's soul to complete his new spell, and he's very insistent on using mine.
+[ZH] 康赛豪需要灵视者的灵魂来完成他的新法术，他坚持要使用我的灵魂。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>20001</ID>
+      <DefaultText>[EN] After arriving in Crägholdt, I was approached by members of the Torn Bannermen mercenary company. I wasn't welcome here. I should proceed with caution.
+[ZH] 到达峭岩堡之后，我被雇佣兵连队“裂旗团”的成员发现。我并没有受到欢迎。我应该小心前进。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>20002</ID>
+      <DefaultText>[EN] Members of the Torn Bannermen did not appreciate my presence near their camp. I was forced to defend myself from their agression.
+[ZH] 裂旗团的成员可不喜欢看到我出现在他们的帐篷附近。面对他们的攻击，我被迫保卫自己。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>20003</ID>
+      <DefaultText>[EN] I've learned the name of the leader of the Torn Bannermen, Commander Baelorin. I've also learned the mercenaries are after something called an Engwithan phylactery. Perhaps I can get more answers by speaking with this man.
+[ZH] 我已获悉裂旗团领导人的名字，橘欧林指挥官。我还得知雇佣兵们正在寻找一种被称为英格维仙经匣的东西。和他们的人交谈或许能够得到更多答案。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>20005</ID>
+      <DefaultText>[EN] I was greeted by a servant of Tanoss. His master wants to meet with me.
+[ZH] 塔诺斯的仆人迎接了我。他的主人想见我。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>20006</ID>
+      <DefaultText>[EN] Tanoss told me that only someone with all four parts of a key can get in to see Concelhaut. Each part of the key is carried by a different apprentice.
+[ZH] 塔诺斯告诉我，只有同时拥有钥匙的四个部分才能见到康赛豪。钥匙的每个部分都由不同的学徒拿着。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>20007</ID>
+      <DefaultText>[EN] Tanoss offered to give me his part of the key if I eliminate the other three apprentices.
+[ZH] 塔诺斯答应如果我消灭其它三个学徒，他就把自己手上的钥匙给我。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>20008</ID>
+      <DefaultText>[EN] Uariki made me a counteroffer - if I kill Tanoss instead of her, she'll give me her part of the key.
+[ZH] 瓦利吉给出的条件是——如果我杀了塔诺斯而不是她，她就把手里的部分钥匙给我。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>20009</ID>
+      <DefaultText>[EN] I read a note from one of Concelhaut's apprentices containing some information necessary to reach Concelhaut, but it seems that the information was divided among all the apprentices. I'll need to acquire their notes somehow.
+[ZH] 我读了来自康赛豪的学徒之一的便条，上面包含一些接近康赛豪的必要消息，但是消息好像被分布在不同的学徒手里。我必须设法获得他们的便条。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>30000</ID>
+      <DefaultText>[EN] I've defeated Concelhaut, one of the greatest wizards in Eora.
+[ZH] 我打败了康赛豪，艾欧拉最强大的法师之一。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+  </Entries>
+</StringTableFile>

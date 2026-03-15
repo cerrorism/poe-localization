@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="utf-8"?>
+<StringTableFile xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+	<Name>conversations\prototype_2\p2_cv_lord_harond_guard</Name>
+	<NextEntryID>1</NextEntryID>
+	<EntryCount>13</EntryCount>
+	<Entries>
+
+		<Entry>
+			<ID>1</ID>
+			<DefaultText>​那守卫关注着那扇门。“如果你有伊莱丝小姐的消息，你应该同哈伦德领主谈谈。”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		
+		
+		<Entry>
+			<ID>4</ID>
+			<DefaultText>​他仔细打量着你。“很高兴有人能帮我们寻找伊莱丝小姐。最好能尽快找到她，然后离开这地方。”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>5</ID>
+			<DefaultText>​“很高兴我们终于离开了这地方。”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		
+		<Entry>
+			<ID>7</ID>
+			<DefaultText>​他挠了挠头。“可能是各类事情。当地人就好像还不知道，哈德雷特的叛乱在150年前就结束了。他们吹嘘着说，他们拆除了城堡，并在上面创建了他们的村庄。他们做出这事，我可不会吃惊。”
+
+他耸了耸肩。“如果我知道任何具体的事情，我们现在本可能已经找到她了。”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>8</ID>
+			<DefaultText>​“你觉得她发生了什么？”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>9</ID>
+			<DefaultText>​“跟我说说伊莱丝小姐。”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>10</ID>
+			<DefaultText>​“再见。”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		
+		
+		<Entry>
+			<ID>13</ID>
+			<DefaultText>​“你似乎很急于离开鹿滩。”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>14</ID>
+			<DefaultText>​“谁不想呢？整个村庄闻起来跟湿皮革和猪屎一样，而村民们只会蔑视在一年内洗澡超过一次的任何人。”
+
+他摇了摇头。“他们压根不会帮忙去寻找伊莱丝小姐。但我们去寻找的话，又会惹他们生气。”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		
+		
+		<Entry>
+			<ID>17</ID>
+			<DefaultText>​他挪了挪重心。“还该说什么呢？她是个可爱姑娘。安静。不与人往来。每个父亲都以有她那样的女儿而感到自豪。”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		
+		
+		<Entry>
+			<ID>20</ID>
+			<DefaultText>​“你似乎不怎么了解她啊。”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>21</ID>
+			<DefaultText>​“我的首要责任是为哈伦德领主工作。”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>22</ID>
+			<DefaultText>​“哈伦德领主在楼上休息。”</DefaultText>
+			<FemaleText/>
+		</Entry>
+	</Entries>
+</StringTableFile>

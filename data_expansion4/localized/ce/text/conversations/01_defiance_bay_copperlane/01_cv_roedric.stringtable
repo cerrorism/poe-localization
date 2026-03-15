@@ -1,0 +1,885 @@
+<?xml version="1.0" encoding="utf-8"?>
+<StringTableFile xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <Name>conversations\01_defiance_bay_copperlane\01_cv_roedric</Name>
+  <EntryCount>112</EntryCount>
+  <Entries>
+    <Entry>
+      <ID>1</ID>
+      <DefaultText>[EN] "I do have something, if you don't mind stepping on the toes of the Crucible Knights. Come to think of it, the Doemenels won't be too pleased, either. They've never liked seeing someone with nicer things than them."
+[ZH] “我真的有事要谈，如果你们不介意踩在坩埚骑士的脚趾上的话。这么说起来，多伊门内也不会太高兴。他们从来都不喜欢看到别人的东西比他们的好。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>2</ID>
+      <DefaultText>[EN] This rough-looking man glances at you briefly as he scans the mercenaries milling around the room. "Don't stand on ceremony. State your business."
+[ZH] 这个粗犷的男人扫视了房间里闲逛的佣兵们，然后简短地看了你一眼。“别客气，直接说你的来意。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>3</ID>
+      <DefaultText>[EN] "I'm looking for work."
+[ZH] “我正在找份差事做。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>4</ID>
+      <DefaultText>[EN] "Tell me about the Dozens."
+[ZH] “和我说说十二人众的事。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>6</ID>
+      <DefaultText>[EN] "Farewell."
+[ZH] “再会吧。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>7</ID>
+      <DefaultText>[EN] Wenan's expression becomes serious, the timbre of his voice deepening. "Good men and women trying to walk in the footsteps of great men and women who came before us.
+
+"We're a loose association of warriors and expeditionaries in the Dyrwood. Not as fancy as the Crucible Knights, mind you, but at least we remember our roots."
+[ZH] 威南的神情变得严肃，声音也变得低沉。“我们只是想追随先贤脚步的好男好女。
+
+“我们是由在鹿林的武士和探险家组成的松散联盟。虽然不像坩埚骑士那么有派头，但至少我们记得自己的根。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>8</ID>
+      <DefaultText>[EN] Wenan casually nods your way. His eyes continue to float from mercenary to mercenary as he speaks. "What else do you need?"
+[ZH] 威南随意地向你点了下头，眼神还在一位位佣兵之间游移。“你还想问什么？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>25</ID>
+      <DefaultText>[EN] "The Crucible Knights take pride in having won the Dyrwood's freedom a hundred and fifty years ago, but we're the ones who've protected it.
+
+"Everyone knows that the Saint's War ended when the Godhammer destroyed Waidwen at Evon Dewr Bridge. A lot of folks don't know how Waidwen wound up on that bridge."
+[ZH] “坩埚骑士在150年前为鹿林赢得自由并以此为豪，但是我们才是保卫鹿林的人。
+
+“大家都知道神锤在伊万德尔桥消灭了维德温后圣战就已结束。很多人并不知道维德温是怎么跑到那座桥上去的。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>26</ID>
+      <DefaultText>[EN] "Seven men. Five women. They walked out of Halgot Citadel and faced down a god, held him there until the bomb went off."
+
+He thumps the table. "That's the legacy we defend. Some call us mercenaries, but we don't need matching armor and silky cloaks to remember our roles."
+[ZH] “七个男，五个女。他们走出海歌特堡，面对一个神，拖住他直到炸弹爆炸。”
+
+他用力敲打桌子。“这就是我们要捍卫的遗产。有些人称我们是雇佣兵，但我们不需要穿着相同的盔甲和丝绸斗篷来记住我们的角色。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>32</ID>
+      <DefaultText>[EN] "You there. I've got a new job that might interest you."
+[ZH] “你来了。我这有一份新的差事或许你会有兴趣。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>33</ID>
+      <DefaultText>[EN] "I was hoping to attend the animancy hearings with the Dozens."
+[ZH] “我希望能和十二人众一起去参加铸魂学听证会。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>34</ID>
+      <DefaultText>[EN] He looks you up and down. "Might be I could help you. But if you're asking me to put my good name on the line, I need someone to vouch for you.
+
+"Talk to Osric. He's got an eye for talent. If you can impress him, you've got my attention."
+[ZH] 他打量着你。“或许我可以帮你。但是如果你让我签上自己的名字，我就需要有人为你担保。
+
+“与奥斯尼克交谈。他慧眼识才。如果你可以令他印象深刻，你就能引起我的注意。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>35</ID>
+      <DefaultText>[EN] He sucks in his cheeks. "Osric's sold on you, but for a favor like that, I'll need something more."
+[ZH] 他舔着他的脸颊。“奥斯尼克非常喜欢你，作为回报，我需要更多的好处。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>36</ID>
+      <DefaultText>[EN] He claps you on the shoulder. "It'll be good to have you there under our banner. Someone's got to convince the duc to abandon this folly."
+[ZH] 他拍了拍你的肩膀。“我们的团队有了你会更好。有人要去说服公爵放弃这蠢事。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>37</ID>
+      <DefaultText>[EN] [Give him the tarnished Engwithan weapons.] "I've brought the weaponry you were looking for."
+[ZH] [把那些失去光泽的英格维仙武器交给他]“我把你要的武器带来了。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>38</ID>
+      <DefaultText>[EN] "Speaking of the Knights." His eyes dart back to you. "I hear you had a run-in with a patrol at Stormwall Gorge."
+[ZH] “谈到骑士。”他的目光回到你身上。“听说你在暴风壁峡谷和巡逻队起了冲突。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>39</ID>
+      <DefaultText>[EN] "About that invitation to the animancy hearings..."
+[ZH] “关于铸魂学听证会的邀请……”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>40</ID>
+      <DefaultText>[EN] "And I need those Engwithan weapons. You bring those to me, and then we'll talk."
+[ZH] “而我需要这些英格维仙武器。你把这些带给我，然后我们再谈谈。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>41</ID>
+      <DefaultText>[EN] "I get it, you want the duc's ear. But if you can't even convince Osric you're worth the risk, you're no good to me."
+[ZH] “我知道了，你想要公爵的耳朵。但是如果你不能说服奥斯尼克让你去冒险，你对我来说不合适。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>42</ID>
+      <DefaultText>[EN] "Word has it you're looking for the Heart of White March. I'll sell it to you for a fraction of what Reymont was asking."
+[ZH] “据说你在找白际山的心。我会卖给你，而只要雷蒙特的要价的一小部分。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>43</ID>
+      <DefaultText>[EN] "There's no way you-" He falls silent as you show him the jewel. "By the flame, how did you get this? Wait, no." He holds up a hand. "Best you don't tell me. I'll just accept this as a... fortunate gift. And in return, here's a gift for you."
+[ZH] “你不可能——”当你把珍宝给他看的时候他不说话了。“圣火在上，你怎么得到的？等等，不。”他举起一只手。“你最好别告诉我。我就把它当作是幸运的礼物收下了。做为回报，这个是给你的礼物。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>44</ID>
+      <DefaultText>[EN] Wenan looks at you incredulously. As he examines the gem, his surprise melts into fury. "You think I can't recognize a fake? You'd better head for the door. Fast."
+[ZH] 威南难以置信地看着你。当他检查了宝石之后，他的惊讶就被怒火融化了。“你以为我认不出这是假的吗？你最好滚吧。快点。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>45</ID>
+      <DefaultText>[EN] "If there's anything that can stand a chance against this madness, it's weapons made by the Engwithans themselves. They made the same kinds of abominations in their time. They'd know how to kill 'em.
+
+"I've sent the Giantslayers after the weapons, but they haven't had much luck so far. They're better fighters than treasure-hunters. Meet up with them at Woodend Plains and see how far they've gotten. If you can get those weapons, I'll see you get your cut."
+[ZH] “能对抗这种疯狂东西的，只有英格维仙人打造的武器。他们那时代也搞过同样的怪物，应该知道怎么对付。
+
+“我已经派巨人杀手那支队伍去找那些武器了，但他们运气不太好。他们打仗可以，寻宝就不太行。你去滞林平原那边和他们会合，看看他们进度如何。如果你能拿到那些武器，我保证你有得分。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>46</ID>
+      <DefaultText>[EN] He looks you up and down. Finally, he points to a man leading drills. "Go see Osric. He's usually got something. You do well for him, maybe I can find you more."
+[ZH] 他打量着你。最后，他指着带领训练的人。“去见奥斯尼克。他总会有一些东西。你为他做的好的话，也许我能给你更多。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>47</ID>
+      <DefaultText>[EN] "Not after the way you handled that business with Osric."
+[ZH] “不论你用什么方式与奥斯尼克做交易。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>48</ID>
+      <DefaultText>[EN] "Word is you're cozy with the Doemenels. Nothing against them, but we try to keep our distance."
+[ZH] “听说你和多伊门内相处很好。不是要对抗他们，但我们会保持与他们的距离。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>49</ID>
+      <DefaultText>[EN] He crosses his arms. "Afraid I don't have any for a lackey of the Crucible Knights."
+[ZH] 他叉着手。“恐怕我连一个坩埚骑士的仆从都没有了。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>50</ID>
+      <DefaultText>[EN] "You don't seem surprised."
+[ZH] “你看起来一点不惊讶。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>51</ID>
+      <DefaultText>[EN] "Nothing I couldn't handle."
+[ZH] “没有什么是我应付不了的。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>52</ID>
+      <DefaultText>[EN] "They attacked me first!"
+[ZH] “是他们先动手的！”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>53</ID>
+      <DefaultText>[EN] "I didn't have a choice."
+[ZH] “我别无选择。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>54</ID>
+      <DefaultText>[EN] He looks you clear in the eye. "Might be I sent them your way. Needed them to turn their attention away from the city for a while. Now they'll be doubling and tripling those patrols."
+
+"There's a reckoning coming when these hearings end. Folks have had it with the Legacy. They've had it with soul butchers angering the gods. If the duc won't stop them, I'll be the Effigy if the good people of Dyrwood don't see to it ourselves. And the Dozens'll lead the charge."
+
+
+[ZH] 他直视你的双眼。“或许是我把他们引去那里的。我得让他们从城里的事分点神。现在嘛，他们的巡逻肯定会加倍甚至加三倍。
+
+“这场对峙的日子快到了，就等听证会一结束。人民受够了遗祸的诅咒，也受够了那些玩弄灵魂、惹怒神明的屠夫。若公爵不出手，那就让我成为化神，带领鹿林的百姓自己动手整顿这局面。而我们十二人众会打头阵。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>55</ID>
+      <DefaultText>[EN] He slaps you on the shoulder. "Anyway, I owe you one. I want you to take my old war bow. It's a trusty piece, but I won't be sniping in the shadows when Defiance Bay has need of us. No hard feelings, I hope.
+
+"If there's anything I else can do for you, just let me know."
+[ZH] 他重重拍了你一下肩膀。“总之，我欠你一份情。我希望你收下我那把旧战弓，这把弓靠得住，但当反抗湾需要我时，我不会再躲在阴影里放冷箭了。希望你没放在心上。
+
+“如果你还有需要我帮忙的地方，尽管开口。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>56</ID>
+      <DefaultText>[EN] "Your roots?"
+[ZH] “你的根源？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>57</ID>
+      <DefaultText>[EN] "Thanks for the information."
+[ZH] “谢谢你所提供的消息。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>58</ID>
+      <DefaultText>[EN] "Do you know of a place in the wilderness with colorful pools and a waterfall that rises?"
+[ZH] “你知道荒地里有个地方有个色彩斑斓的水池和一处逆流而上的瀑布？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>59</ID>
+      <DefaultText>[EN] "You're looking for Searing Falls." He taps the map in front of him with a blunt finger. "Fantastic place. The thermal springs alone are worth the journey. Falls are so hot, most of the water turns to steam - that's the rising you were talking about."
+[ZH] “你是在找陨星泉。”他用迟钝的手指轻轻拍拍地图。“好地方啊。光是那些温泉就值得一趟。那瀑布热得惊人，多数水还没落地就化成了蒸气——你说的‘升起’就是那个。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>60</ID>
+      <DefaultText>[EN] He folds his arms. "I do. I've even got a map locked up in one of those chests with the very spot marked." He spits on the floor. "But I'm not selling it to you for anything less than... oh, three hundred coppers."
+[ZH] 他叉着手。“是的。我甚至还有锁在其中一个箱子里的地图，那个箱子标记了明显的记号。”他朝地上吐了口痰。“但是我是不会把它卖给你的除非……300铜币。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>61</ID>
+      <DefaultText>[EN] "I know the place. Got a map locked up in one of those chests with the very spot marked. It's yours for fifty coppers."
+[ZH] “我知道那地方。我的箱子里就有一张地图，标出了那个位置。五十枚铜板，地图就是你的。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>62</ID>
+      <DefaultText>[EN] [Pay 300 cp.] "Fine."
+[ZH] [付300铜币]“好吧。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>63</ID>
+      <DefaultText>[EN] "I don't think so."
+[ZH] “我不这么认为。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>64</ID>
+      <DefaultText>[EN] "You'll find it in the back room, behind Sonild's shop. Place you're looking for is called Searing Falls." He smirks and hands you a key. "Pleasure doing business with you."
+[ZH] “你能在后面的房间里找到，在索奈德商店的后面。你找的地方叫陨星泉。”他笑着给你一个钥匙。“和你做生意是我的荣幸。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>65</ID>
+      <DefaultText>[EN] [Pay 50 cp.] "Here you are."
+[ZH] [付50铜币]“给你。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>66</ID>
+      <DefaultText>[EN] "I'm afraid I can't pay that."
+[ZH] “恐怕我付不了。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>67</ID>
+      <DefaultText>[EN] "You'll find it in the back room, behind Sonild's shop." He hands you a key. "Look on the map for Searing Falls. Fantastic place. The thermal springs alone are worth the journey. Falls are so hot, most of the water turns to steam - that's the rising you were talking about."
+[ZH] “你会在索奈德商店后面的房间找到它。”他递给你一把钥匙。“地图上标的是陨星泉。好地方啊。光是那些温泉就值得一趟。那瀑布热得惊人，多数水还没落地就化成了蒸气——你说的‘升起’就是那个。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>68</ID>
+      <DefaultText>[EN] He shrugs.
+[ZH] 他耸了耸肩。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>69</ID>
+      <DefaultText>[EN] He shrugs. "Then come back when you can."
+[ZH] 他耸了耸肩。“那么等你能付钱的时候再回来。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>70</ID>
+      <DefaultText>[EN] Wenan's expression becomes serious, the timbre of his voice deepening. "Good men and women trying to walk in the footsteps of great men and women who came before us.
+
+"We're a loose association of warriors and expeditionaries in the Dyrwood. Not as fancy as your friends in the Crucible Knights, but at least we remember our roots."
+[ZH] 威南的表情变的严肃，他的声音也低沉起来。“优秀男女尝试走上伟大前辈们的后尘。
+
+“我们是由在鹿林的武士和探险家组成的松散联盟。虽然不像坩埚骑士那么有派头，但至少我们记得自己的根源。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>71</ID>
+      <DefaultText>[EN] Wenan's expression becomes serious, the timbre of his voice deepening. "Good men and women trying to walk in the footsteps of great men and women who came before us.
+
+"We're a loose association of warriors and expeditionaries in the Dyrwood. Not as fancy as the Crucible Knights, mind you, but you know what a sham they really are. At least we remember our roots."
+[ZH] 威南的表情变的严肃，他的声音也低沉起来。“优秀男女尝试走上伟大前辈们的后尘。
+
+“我们是由在鹿林的武士和探险家组成的松散联盟。虽然不像坩埚骑士那么有派头，但至少我们记得自己的根源。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>72</ID>
+      <DefaultText>[EN] "You're no friend of the Knights, so I'm sure it wouldn't please you to hear they're gearing up with some kind of soul-bound metal monstrosities. We need to be ready to protect ourselves. And the city."
+[ZH] “你不是骑士的朋友，所以我知道当你们听到他们在准备某种灵魂绑定的金属怪物时你们不会很高兴。我们需要保护自己，还有这个城市。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>73</ID>
+      <DefaultText>[EN] He gives you an appraising stare. "You're cozy with the Knights. You must have heard some rumor of these soul-bound monstrosities they're building. I don't know about you, but I don't trust that gasbag Clyver with something like that. Us sensible kith need to be ready to protect ourselves. And the city."
+[ZH] 他盯着你打量。“你和骑士关系不错，应该听说过他们最近在搞什么灵魂绑定的怪物。我不知道你怎么想，但我可不信那个满口大话的克莱维能妥善处理这种东西。我们这些有脑子的基斯得自己准备好保护自己，还有整座城市。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>74</ID>
+      <DefaultText>[EN] He casts a sidelong glance at you. "I trust you won't go blathering to the town crier when I tell you the Knights are meddling in animancy. Befouling souls to build metal warriors.
+
+"We've got to be prepared to defend ourselves. And the city."
+[ZH] 他瞥了你一眼。“我相信，如果我告诉你骑士正在干涉铸魂学，你不会去向城镇布告人胡言乱语。他们污染灵魂来制作金属战士。
+
+“我们必须准备好保护我们自己了，还有这个城市。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>75</ID>
+      <DefaultText>[EN] He casts a sidelong glance at you. "The Knights are meddling in animancy. Befouling souls to build metal warriors. Surely you've got enough sense to see how well that's going to go.
+
+"We've got to be prepared to defend ourselves. And the city."
+[ZH] 他瞥了你一眼。“骑士正在干涉铸魂学。污染灵魂来制作金属战士。你定然有足够的判断力看清那会变的多好。
+
+“我们必须准备好保护我们自己了，还有这个城市。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>76</ID>
+      <DefaultText>[EN] He casts a sidelong glance at you. "The Knights are meddling in animancy. Befouling souls to build metal warriors.
+
+"We've got to be prepared to defend ourselves. And the city."
+[ZH] 他瞥了你一眼。“骑士正在干涉铸魂学。污染灵魂来制作金属战士。
+
+“我们必须准备好保护我们自己了，还有这个城市。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>77</ID>
+      <DefaultText>[EN] "Where do I begin?"
+[ZH] “我要从哪开始？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>78</ID>
+      <DefaultText>[EN] "On second thought, I'm not ready for this yet."
+[ZH] “进一步考虑后，我还没准备好。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>79</ID>
+      <DefaultText>[EN] He lowers his voice. "Some of my other expeditions have come back with a rumor about a place called Lle a Rhemen up near Stormwall Gorge. It's supposed to hold some of the greatest weapons those Engwithan bastards ever made. And we've got need of them."
+[ZH] 他压低声音。“我派出去的几支远征队回来时提到一个传闻，说在暴风壁峡谷附近有个叫‘瑞·阿·内门’的地方。据说那里藏着英格维仙那些混帐造出来最强大的武器。我们正好用得上。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>80</ID>
+      <DefaultText>[EN] He looks you up and down and grunts. "If you decide you're ready to get your hands dirty with a real expedition, you know where to find me."
+[ZH] 他打量着你哼了一声。“要是你哪天决定准备好动手参加一次真正的远征，知道到哪儿找我。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>81</ID>
+      <DefaultText>[EN] He frowns as he surveys the bundle of weapons. "They're old, all right, but this isn't what I was expecting."
+
+He looks back up at you. "I don't suppose you figured out what was supposed to make them so special."
+[ZH] 他检查这堆武器的时候皱起了眉。“的确很古老，但这可不是我期待的样子。”
+
+他抬起头看着你。“你该不会知道这些武器到底哪里特别？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>82</ID>
+      <DefaultText>[EN] "The Engwithans used to fill them with fragments of their own essence."
+[ZH] “英格维仙人会把自己灵魂的碎片灌注进去。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>83</ID>
+      <DefaultText>[EN] [Lie] "I have no idea."
+[ZH] [说谎]“我不知道。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>84</ID>
+      <DefaultText>[EN] He grunts. "That makes two of us. But maybe there's some coin in it. Those Brackenbury stiff-necks love junk like this."
+[ZH] 他哼了一声。“那我们俩就一样了。不过也许还能卖点钱。蕨堡区那群死气沉沉的贵族爱这种破铜烂铁。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>85</ID>
+      <DefaultText>[EN] "Beasts take them!" He stares at the rusted weapons in horror and disgust. "If I'd known... I'll see that someone disposes of this perversion."
+[ZH] “愿野兽吞噬它们！”他厌恶地看着这些生锈的武器。“早知道……我会找人把这种亵渎之物处理掉。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>86</ID>
+      <DefaultText>[EN] He sets the weapons down. "At least I don't have to waste any more expeditions on this. If the Knights make a move, we'll just have to face 'em down with old-fashioned Dyrwoodan mettle."
+[ZH] 他把武器放到一旁。“至少我不用再浪费人手去找这些鬼东西了。如果骑士真要行动，那我们就用正统的鹿林精神跟他们干一场。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>87</ID>
+      <DefaultText>[EN] "Good luck to you."
+[ZH] “祝你好运。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>88</ID>
+      <DefaultText>[EN] "They don't stand a chance."
+[ZH] “他们没有机会。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>89</ID>
+      <DefaultText>[EN] "Hopefully you can avoid any conflict."
+[ZH] “但愿你能避免任何冲突。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>90</ID>
+      <DefaultText>[EN] "That's the spirit! Nothing can stand in the way of a few determined Dyrwoodans."
+[ZH] “就该是这种劲头儿！没什么能挡得住下定了决心的鹿林人。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>91</ID>
+      <DefaultText>[EN] He folds his arms. "If they ask for trouble, we'll be there to answer."
+[ZH] 他叉着手。“如果他们想要惹麻烦，我们会给他们好看。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>92</ID>
+      <DefaultText>[EN] "You realize they're better-equipped than you."
+[ZH] “你也知道他们装备比你好得多吧。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>93</ID>
+      <DefaultText>[EN] "Since when does that mean a damn thing? Our forefathers drove out the Aedyran military. Our founders vanquished the army of a so-called god."
+
+He nods at the men and women around the hall. "We've got what it takes to beat them. If it comes to that."
+[ZH] “那又怎样？从来就不是什么决定性因素。我们的祖先当年赶走了聚鹿帝国的正规军。我们的先民还打败了一个自称神的家伙的军队。”
+
+他朝大厅里的男男女女点了点头。“只要真的闹到那一步，我们也有本事挺住。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>95</ID>
+      <DefaultText>[EN] "The Knights are with the duc on this one. If he decides wrong, they'll be in our way. I'm just making preparations."
+
+A lopsided grin spreads across his face. "I knew you'd do well. Don't hold it against me." 
+[ZH] “这一次，骑士团是站在公爵那边的。若他最后下错决定，他们就会站在我们的对立面。我要做的，只是先把准备都备妥。”
+
+他咧嘴一笑，笑容歪斜。“我就知道你干得漂亮。别怪我用你了一把。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>96</ID>
+      <DefaultText>[EN] "We're the same now as we were then. We stand up for the people. First line of defense, whatever it takes.
+
+"We got new enemies now. If it's not Waidwen, it's his damned Legacy. It's the damn soul butchers in Brackenbury making things worse on all of us. Probably causing the whole thing, one way or another.
+
+"Well we haven't gone anywhere, and there's a lot more than twelve of us now. We defended Dyrwood once, we'll do it again." 
+[ZH] “我们和那时是一样的。我们为了人们而挺身而出。第一防线，不惜一切代价。
+
+“我们现在有新的敌人了。如果不是维德温，就是他该死的遗祸。是蕨堡区的灵魂屠夫使得我们所有的事都变的更糟了。可能是引起了这整件事，以某种形式。
+
+“我们哪儿也没去，而我们现在远比12个人要多。我们曾经保卫了鹿林，我们会再一次做到的。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>97</ID>
+      <DefaultText>[EN] "'At least they remember someone else's roots and pretend to be like them,' he means."
+[ZH] “至少他们记得别人的根源并且装得像他们。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>98</ID>
+      <DefaultText>[EN] Bank Node 98
+[ZH] </DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>99</ID>
+      <DefaultText>[EN] "Seems like a reasonable reaction to finding cultural artifacts you don't understand."
+[ZH] “看到自己不了解的文化遗产，反应还真是够理智的。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>100</ID>
+      <DefaultText>[EN] "Little wonder that the Glanfathans don't want you lot digging around those ruins, if you're only going to destroy whatever you find!" Kana grimaces. "Look, now you have me sympathizing with them." 
+[ZH] “有点奇怪，如果你们只是要毁坏找到的东西的话，格兰芬瑟人不会让你们在这遗迹里做太多挖掘的。”卡纳扮了个鬼脸。“瞧，这下子你让我开始同情它们了。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>101</ID>
+      <DefaultText>[EN] Bank Node 101
+[ZH] </DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>102</ID>
+      <DefaultText>[EN] "If they're charging on Brackenbury Sanitarium, there's always the hope that they stay there a while."
+[ZH] “如果他们冲去攻蕨堡区疗养院，也许能顺便留在那里就好。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>103</ID>
+      <DefaultText>[EN] Pallegina's golden eyes narrow and she gives you a sidelong glance, shaking her head in disapproval.
+[ZH] 帕蕾吉娜瞇起金色眼睛，斜着看了你一眼，反对地摇了摇她的头。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>104</ID>
+      <DefaultText>[EN] Bank Node 104
+[ZH] </DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>105</ID>
+      <DefaultText>[EN] "This is a joke, right? He expects us to grave rob the Engwithans for... for a few rusty old weapons!" Hiravias fumes and his little fists ball up.
+
+"I should kill him for even suggesting it! I mean, we're not doing this. Right?" He looks at you for a long moment as his face turns pale. "Oh no... you're thinking about it... I can smell it on you... you're actually thinking about it! Why doing I even TRY to instill decency into you heathens?"
+[ZH] “是在开玩笑，是吗？他想要我们抢劫英格维仙人的生锈的武器！”席拉维亚斯很生气的握紧了他的拳头。
+
+“我应该杀了他，竟然提出这种建议！我是说，我们不能这么做。对吧？”他盯着你看了很久，脸色也变的苍白。“哦不……你在考虑……我能闻出来……你竟然在考虑！为什么我还在努力给你这异教徒灌输道德？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>106</ID>
+      <DefaultText>[EN] "To stand up to the Knights you're willing to risk provoking the Glanfathans? Postenago, what are you thinking?"
+[ZH] “为了对付骑士团，你居然愿意冒着惹怒格兰芬瑟人的风险？白痴，你在想什么？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>107</ID>
+      <DefaultText>[EN] "What's the harm in arming a bunch of angry folks that don't like to think all that much?"
+[ZH] “武装一群愤怒的，不喜欢思考那么多的人们有什么坏处？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>108</ID>
+      <DefaultText>[EN] Kana shakes his head. "Thousand-year-old-ruins, and their only worth to these people is as a means to get a leg up on the Crucible Knights." 
+[ZH] 卡纳摇了摇头。“千年的遗迹啊，而它们唯一的价值就是作为一种手段来打败坩埚骑士。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>109</ID>
+      <DefaultText>[EN] "The Knights started out a lot like you. Mind that you don't turn into them."
+[ZH] “骑士开始的时候很像你们。记住你们不要变成他们那样。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>110</ID>
+      <DefaultText>[EN] "You may not like what the Knights represent, but there's a lot to learn from them."
+[ZH] “你或许不认同骑士团的理念，但他们有很多值得学的地方。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>111</ID>
+      <DefaultText>[EN] "Just consider that Defiance Bay needs order now. The Legacy's done enough damage."
+[ZH] “只要考虑到反抗湾现在需要秩序。遗祸已经造成足够多的伤害了。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>112</ID>
+      <DefaultText>[EN] "As long as you're prepared to take matters into your own hands. Now's the time for decisive action."
+[ZH] “只要你们准备好亲自出马了。现在是时候采取果断行动了。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>113</ID>
+      <DefaultText>[EN] He runs his fingers over rough stubble. "Don't I know it."
+[ZH] 他用手抚摸着粗糙的胡茬。“我何尝不知道。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>114</ID>
+      <DefaultText>[EN] He snorts. "You can be sure of that."
+[ZH] 他冷哼一声。“你尽管放心吧。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>115</ID>
+      <DefaultText>[EN] He snorts. "Like how to scratch pretty letters into armor?" But he looks thoughtful as he rubs his blunt fingers over his stubble.
+[ZH] 他冷哼一声。“学他们怎么在盔甲上刻花写诗？”但他若有所思地摸着粗硬的胡渣，眼神飘忽起来。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>116</ID>
+      <DefaultText>[EN] He snorts. "These would-be lords patrolling the streets haven't helped any. But I see your point."
+[ZH] 他冷哼一声。“让这些未来的大人们巡逻街道一点帮助也没有。但我知道你的意思。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>117</ID>
+      <DefaultText>[EN] Scars cover Wenan's arms, and he sports a purpling eye. But the grin on his face is nothing short of triumphant.
+
+"Finally, we all see what those animancers and their lackeys in the Crucible Keep are really up to. It was only a matter of time."
+[ZH] 伤疤布满了威南的手臂，他转动着他紫色的眼睛。但是他的笑容充满了胜利的气息。
+
+“最终，我们看到了这些铸魂师和他们坩埚堡的走狗们的真正目的。只是时间问题罢了。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>118</ID>
+      <DefaultText>[EN] "What was your part in the riots?"
+[ZH] “你在骚乱中的角色是什么？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>119</ID>
+      <DefaultText>[EN] "Uniting the city against the Knights, of course. They made their intentions clear when their pet animancer assassinated the duc."
+
+He shakes his head. "Lot of blood in the streets. Shame to lose so many good men and women, but we had to act."
+[ZH] “当然是联合城市对抗骑士。当他们的走狗铸魂师协助公爵的时候，他们的意图就很明显了。”
+
+他摇了摇头。“街上血流成河。很遗憾失去了这么多优秀的男人和女人，但我们必须要这么做。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>120</ID>
+      <DefaultText>[EN] "I do have something, if you don't mind stepping on the toes of the Crucible Knights. Come to think of it, the Doemenels won't be too pleased, either. They've never liked seeing someone with nicer things than them.
+
+"But it might suit an explorer like you."
+[ZH] “有是有的，只要你不介意踩到坩埚骑士的脚上。说起来，多伊门内家也不会太高兴。他们从来就看不得别人过得比他们好。
+
+“不过这任务倒挺适合像你这样的探险者。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>121</ID>
+      <DefaultText>[EN] He casts a sidelong glance at you. "The Knights are meddling in animancy. Befouling souls to build metal warriors.
+
+"Surely you can understand why we need to be ready to strike first. We've got to defend ourselves. And the city."
+[ZH] 他瞥了你一眼。“骑士正在干涉铸魂学。污染灵魂来制作金属战士。
+
+“你定然能明白为什么我们要先发制人吧。我们必须保护我们自己。还有这个城市。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>122</ID>
+      <DefaultText>[EN] "I do have something, if you don't mind stepping on the toes of the Crucible Knights. Then again, a radical like you would probably love nothing better. Come to think of it, you'll get to make the Doemenels squirm, too. They've never liked seeing someone with nicer things than them."
+[ZH] “有是有的，只要你不介意踩到坩埚骑士的脚上。还有，像你一样的激进分子应该最喜欢这样了。说起来，你也会使多伊门内十分尴尬。他们从来就看不得别人过得比他们好。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>123</ID>
+      <DefaultText>[EN] "So the Dozens are part of the animancy hearings at the ducal palace?"
+[ZH] “所以十二人众也参与了公爵宫的铸魂学听证会？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>124</ID>
+      <DefaultText>[EN] He rolls his eyes. "Someone's got to keep the blazing Crucible Knights from leading us all to ruin, and the Doemenels certainly aren't doing their part. But Wolf-grin's still a man of the people, and he's always been sensible in other matters. He'll hear us out eventually."
+[ZH] 他翻了个白眼。“总得有人盯着那群该死的坩埚骑士，免得他们把我们全拖进火坑里。多伊门内也指望不上。不过狼笑仍然心系人民，在其他事上也还算明理，他最后会听我们说的。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>125</ID>
+      <DefaultText>[EN] "What are your thoughts on animancy?"
+[ZH] “你怎么看铸魂学？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>126</ID>
+      <DefaultText>[EN] "How are the hearings going?"
+[ZH] “听证会进行得怎么样了？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>127</ID>
+      <DefaultText>[EN] "Enough about the hearings."
+[ZH] “不谈听证会了。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>128</ID>
+      <DefaultText>[EN] "I agree."
+[ZH] “我同意。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>129</ID>
+      <DefaultText>[EN] [Lie] "I agree."
+[ZH] [说谎]“我同意。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>130</ID>
+      <DefaultText>[EN] "The duc will hear the truth about animancy."
+[ZH] “公爵会听到铸魂学的真相。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>131</ID>
+      <DefaultText>[EN] "It'll be our downfall if we let it. Kith weren't meant to meddle in matters of the soul, and it's only fools that can't see it. Or troublemakers that won't." He leans in, arms folded. "And I suspect we've got more than a few of those vying for the duc's ear. Cheats and frauds looking to profit from a disaster."
+[ZH] “如果我们任由它发展，那就是我们的灭亡。基斯本就不该去碰灵魂这种东西，只有蠢人才看不出来——还有些存心闹事的混帐，他们根本不管后果。”他双手交叉倚向前。“我敢说现在有不少这种人正在想办法接近公爵耳边。骗子、诈欺犯，打算在灾难里捞一笔。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>132</ID>
+      <DefaultText>[EN] "Morley tells me it's a rough fight. The duc's looking for any means he can to combat the Legacy, and everyone knows the Knights are working on him in the background. As for the Doemenels, I can't tell what they're up to. Probably taking coin from the Knights to keep this whole farce going."
+[ZH] “莫利跟我说战况很激烈。公爵正在找各种办法来解决遗祸，大家都知道骑士在暗地里影响他。至于多伊门内，我是搞不清他们在盘算什么——大概收了骑士团的钱，才让这整出闹剧还能继续演下去。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>133</ID>
+      <DefaultText>[EN] "I'm not bringing a lackey of the Knights into the palace under my banner."
+[ZH] “我不会带骑士的走狗进入宫殿的。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>134</ID>
+      <DefaultText>[EN] "I have expeditions, but they're not for just anyone. We Dozens help those of like mind and deed. 
+
+"How about you give Osric a hand first. Show us where you stand. I'm not going anywhere."
+[ZH] “我有个探险任务，但不是随便什么人都能接的。我们十二人众只帮那些和我们理念、行动一致的人。
+
+“你先去帮奥斯尼克一把，让我们看看你是什么立场。我又不会跑掉。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>136</ID>
+      <DefaultText>[EN] "Osric sent me to you. I was looking for an expedition."
+[ZH] “奥斯尼克派我来找你。我在找探险任务。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+  </Entries>
+</StringTableFile>

@@ -1,0 +1,89 @@
+<?xml version="1.0" encoding="utf-8"?>
+<StringTableFile xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+	<Name>quests\px1_companions\px1_companion_qst_devil_of_caroc</Name>
+	<NextEntryID>1</NextEntryID>
+	<EntryCount>15</EntryCount>
+	<Entries>
+		<Entry>
+			<ID>0</ID>
+			<DefaultText>逃离之人</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>1</ID>
+			<DefaultText>找到哈姆克。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>3</ID>
+			<DefaultText>密切注意卡洛克恶魔。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>10000</ID>
+			<DefaultText>我在白际山遇见了一位奇特的队友——一个附着谋杀者灵魂的魔像。在我遇见她和她的“主人”不久之后，她就提出了与我一起旅行的要求。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>10001</ID>
+			<DefaultText>卡洛克恶魔想要找到——并杀死——名叫哈姆克的樵夫。她认为那个人要为她全家的死亡负责，但在此之前她想确认无误。
+
+她觉得我，作为一位灵视者，应该能够查清楚。
+
+首先，我们得找到他。坚忍村附近的人或许能告诉我们他现在的位置。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>10003</ID>
+			<DefaultText>当我提到我是一位灵视者并打算返回她所被捕获的那个村庄之后，卡洛克恶魔提出要和我一同旅行。
+
+我不清楚她的目的是什么，但我会牢牢看住她的。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>20000</ID>
+			<DefaultText>我暂且拒绝了帮助她。然而，如果我们不巧遇到了这个哈姆克，她可能就会自己动手了。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>20001</ID>
+			<DefaultText>我告诉魔鬼，我会帮她找到哈姆克的位置。然而，对于找到他后我们会做什么，我还没有做出任何的承诺。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>20002</ID>
+			<DefaultText>她否则自己在坚忍村杀害过任何人，但我不确定她的回答是否可信。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>20003</ID>
+			<DefaultText>有人告诉我哈姆克正在城镇西部的褐叶林的一片空地那工作。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>30000</ID>
+			<DefaultText>此任务中的某个重要人物已死亡。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>30001</ID>
+			<DefaultText>我窥视了哈姆克的灵魂，发现是他点燃了卡洛克恶魔的房子。我告诉了她这件事，并且一起杀了他。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>30002</ID>
+			<DefaultText>在我能读取哈姆克的灵魂前他就死了。卡洛克恶魔永远不会知道他是否对她家庭的命运负责。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>30003</ID>
+			<DefaultText>我窥视了哈姆克的灵魂，发现他并不愿意点燃卡洛克恶魔的房子。我决定认为他不该负最终的责任，并且告诉了她这番话。她放走了他。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>40001</ID>
+			<DefaultText>卡洛克恶魔想要向摧毁她村庄的人复仇。她相信他就在坚忍村附近。</DefaultText>
+			<FemaleText/>
+		</Entry>
+	</Entries>
+</StringTableFile>

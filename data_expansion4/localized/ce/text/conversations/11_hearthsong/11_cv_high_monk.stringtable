@@ -1,0 +1,290 @@
+<?xml version="1.0" encoding="utf-8"?>
+<StringTableFile xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <Name>conversations\11_hearthsong\11_cv_high_monk</Name>
+  <EntryCount>32</EntryCount>
+  <Entries>
+    <Entry>
+      <ID>1</ID>
+      <DefaultText>[EN] The monk massages his temples, his face buried in his palm. As you approach, he looks up. "This room needs a proper door," he mutters.
+
+"My brothers and I rented this space that we may have some measure of privacy in this foreign land. Perhaps you could find another room here in the inn..."
+[ZH] ​这个武僧用手揉着自己的太阳穴，而手掌遮住了自己的脸，他看上去很焦虑。当你靠近时他抬起头看了你一眼，嘟囔道“这房间需要一扇门”。
+
+“我们为了在异国他乡能有点私人空间才租了这地方……你得去再找间房。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>2</ID>
+      <DefaultText>[EN] "Hand me that!" the monk exclaims as he snatches the missive from your grasp. Almost immediately, his face turns red, "I mean, please - this is of great importance!"
+[ZH] ​“拿来！”武僧大喊的同时抢过你手中的信函。他的脸几乎立刻变得通红，“对不起，我的意思是——这很重要！”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>3</ID>
+      <DefaultText>[EN] He turns over the missive, peeling back the broken seal. He glares at you, his brow furrowed with anger. "You've destroyed the seal! You've invaded the privacy of our order!"
+
+The monk throws the missive to the ground and raises his fists into a fighting stance.
+[ZH] ​他将信函翻过来，剥落破掉的封印。他怒视着你并皱起眉头。“你弄坏了封印！你侵犯了我们教团的隐私！”
+
+武僧将信函扔到地上，摆出一副要打架的姿势。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>4</ID>
+      <DefaultText>[EN] "Thank you for relaying the details of our fallen brother. Now if you will please leave us be..."
+[ZH] ​“谢谢你转传我们兄弟倒下的详情。如果没别的事，请离开吧……”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>5</ID>
+      <DefaultText>[EN] "What brings your order to this place?"
+[ZH] ​“什么风把你的教团吹到这里来了？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>6</ID>
+      <DefaultText>[EN] "Who are you?"
+[ZH] ​“你们是谁？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>7</ID>
+      <DefaultText>[EN] Briefly opening his mouth to answer, the monk swallows his words. He looks you up and down, carefully choosing his response. "My brothers and I were having a private discussion in a room we rented for our use. Please, there is a tavern full of people who would provide you with the banter you seek."
+[ZH] ​他刚张嘴，但话到嘴边又咽了下去。随后仔细打量了你一番。“我们弟兄需要点空间来进行私密会谈。拜托，整个酒馆有的是人愿意跟你打趣。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>8</ID>
+      <DefaultText>[EN] "I met another monk in robes like your own. He died of his wounds right as I found him."
+[ZH] ​“我遇到过一个穿着跟你一样长袍的武僧。我遇见他时他已经快死了。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>9</ID>
+      <DefaultText>[EN] The monk's eyes widen, his fists curl in a crackling barrage of popping joints. "Robes like ours, you say? Was he carrying anything? Did he tell you anything - hand you anything? Please, we've been waiting for another of our order to meet us here and if you found him..."
+
+All eyes fall to the floor as the monks begin to whisper chants, in unison, to their fallen friend.
+[ZH] ​武僧的眼睁得很大，紧握的拳头上都能看到凸起的骨节。“你是说他跟我们穿着一样的长袍？他有带什么东西吗？他跟你说了什么——给了你什么吗？求你了，我们一直在等着在这儿遇见另一条命令，如果你找到了……”
+
+在武僧们开始为他们陷落的朋友轻吟圣歌，一致地将视线落到地面上。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>10</ID>
+      <DefaultText>[EN] [Show him the message] "He gave me this missive."
+[ZH] ​[给他看信函]“他给了我这份信函。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>11</ID>
+      <DefaultText>[EN] "I don't remember."
+[ZH] ​“我不记得了。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>13</ID>
+      <DefaultText>[EN] "We travel where the teachings take us," the monk mutters, his voice slow and measured, "not that it is any of your business."
+
+[ZH] ​“我们跟随教义的指引，”武僧喃喃自语，他的话慢而从容，“不过跟你没什么关系。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>16</ID>
+      <DefaultText>[EN] The monk bows as you approach. He speaks in an aggravated tone, unable to hide his impatience.
+
+"If you want something, speak your peace - otherwise, leave us be. We are not being loud or quarrelsome, and we are within our rights to be here."
+[ZH] ​武僧在你靠近时弯下腰。他用加重的语气说道，没能掩盖住不耐烦的情绪。
+
+“如果你有什么需要，请快说——不然请离开。我们不会闹事，我们有权呆在这里。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>17</ID>
+      <DefaultText>[EN] "Thank you again for deliver the message. Our brother was wise to entrust you with completing his final mission."
+[ZH] ​“再次感谢你带给我们的消息。我的兄弟选择你来完成他的遗愿是明智之举。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>19</ID>
+      <DefaultText>[EN] "Goodbye."
+[ZH] ​“再见。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>21</ID>
+      <DefaultText>[EN] [Lie.] "He said nothing and gave me nothing."
+[ZH] ​[说谎]“他什么都没说，也没给我任何东西。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>22</ID>
+      <DefaultText>[EN] Breaking the seals, the monk unrolls the handwritten scroll contained within and quickly reads the message, his lips breathlessly mouthing the text.
+
+He turns to address his brothers, "My brethren, the Archmartyr has sent word! At long last, we now have what we need."
+[ZH] ​打碎封印后，武僧打开放在里面的卷轴并快速看了遍内容，他急促而小声地读着文字。
+
+他转身对兄弟们说，“我的兄弟们，大殉道者传话来了！我们终于找到我们要找的东西了。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>23</ID>
+      <DefaultText>[EN] "Thank you, stranger," the monk says, folding his hands in front of him as he bows deeply. "Your honest soul is to be applauded. I admit I was surprised... when you handed me the message, I expected the seals to be broken."
+
+The monk turns red, his face smiling for the first time, "I am glad to see common decency is not yet lost from this world."
+
+He reaches into the folds of his robes. "Here, your honesty must be rewarded."
+[ZH] ​“谢谢，陌生人，”武僧说道，并在他面前叠起双臂深深鞠了个躬。“你坦诚的灵魂值得赞扬。我承认我很吃惊……当你给我消息的时候，我以为封印被弄碎了。”
+
+武僧的脸变得通红，第一次露出笑容，“我很高兴看到应有的礼貌还没从这个世界消失。”
+
+他伸手摸了摸长袍的交叠处。“来，你的坦诚必须得到奖励。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>24</ID>
+      <DefaultText>[EN] "Wait!!"
+[ZH] ​“等等！！”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>25</ID>
+      <DefaultText>[EN] [Defend yourself.]
+[ZH] ​[自卫]</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>26</ID>
+      <DefaultText>[EN] The monk rears back his fist to strike and his brethren snap into ready positions behind him. As you yell for him to wait, he hesitates.
+[ZH] ​武僧捏紧拳头准备出击，他的兄弟们立刻在他身后做好准备姿势。当你喊他等等时，他犹豫了。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>27</ID>
+      <DefaultText>[EN] [Lie] "Your brother was horribly beaten and it stands to reason that a flimsy piece of wax on a scroll case he was gripping would break in the scuffle."
+[ZH] ​[说谎]“你的兄弟被揍得很惨，卷轴盒上一层薄薄的蜡很显然会在冲突中破裂。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>28</ID>
+      <DefaultText>[EN] [Lie] "Can't you see how worn the scroll case is? No doubt the seals were broken during the attack that killed your brother."
+[ZH] ​[说谎]“你难道看不见卷轴盒有多破旧吗？封印无疑会在打斗中碎裂。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>29</ID>
+      <DefaultText>[EN] [Lie] "The seals were broken when I found it!"
+[ZH] ​[说谎]“封印在我发现时就碎了！”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>30</ID>
+      <DefaultText>[EN] The monk glares at you, shaking his head. He and his brothers lunge at you.
+[ZH] ​武僧摇摇头怒视着你。他和兄弟们朝你冲来。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>31</ID>
+      <DefaultText>[EN] The monk's fist remains poised to strike for several seconds as the monks all freeze in place. At last, the leader of the monks lowers his fist. "I... apologize for my quick judgment."
+
+The monk reaches into his satchel. "Please, allow me to compensate you for bringing this missive to its intended recipient."
+[ZH] ​武僧的拳头几乎一直处于紧握准备出击的状态。最终，武僧的领头人放下了拳头。“我……为我的武断向你道歉。”
+
+武僧伸手摸了摸挎包。“请允许我补偿你把这份信函带给我们。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>32</ID>
+      <DefaultText>[EN] The monk stares at you, wide-eyed and flabbergasted. "You don't remember? You came across a dying man and just... forgot what happened?"
+
+He folds his arms across his chest, glaring at you with a raised eyebrow.
+[ZH] ​武僧盯着你，惊奇地睁大双眼。“你不记得了？你偶遇一个将死之人，然后……忘记发生了什么？”
+
+他将手臂交叉过胸口，立眉怒视着你。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>33</ID>
+      <DefaultText>[EN] [Show him the message.] "I almost forgot - he gave me this."
+[ZH] ​[给他看公函]“我差点忘记了——他给了我这份公函。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>34</ID>
+      <DefaultText>[EN] [Lie] "He might have tried to tell me something, but he was dying - his words were rushed."
+[ZH] ​[说谎]“他试图告诉我些什么，但当时他已奄奄一息——他的话含糊不清。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>36</ID>
+      <DefaultText>[EN] The monk sighs, his gaze falls to the floor. "Then his errand has come to ruin," he says quietly.
+
+"I thank you, traveler, for conveying this news to us. Long have we waited for word of our brother - at least we know more of his fate. Now if you will bid us our privacy, my brethren and I have much to discuss."
+
+
+[ZH] ​武僧叹了口气，他的目光落到地下。“看来他的差事办砸了，”他轻轻说道。
+
+“旅行者，我感谢你把这消息传达给我们。我们等待兄弟的消息很久了——至少我们知道了他的命运。如果没什么事的话，我和兄弟们还有很多事要讨论。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>37</ID>
+      <DefaultText>[EN] "Thank you, stranger," the monk says, folding his hands in front of him as he bows deeply. "Your honest soul is to be applauded. I admit I was surprised... when you handed me the message, I expected the seals to be broken."
+
+The monk turns red, his face smiling for the first time, "I am glad to see common decency is not yet lost from this world."
+
+He reaches into the folds of his robes. "Here, your honesty must be rewarded."
+[ZH] ​“谢谢，陌生人，”武僧说道，并在他面前叠起双臂深深鞠了个躬。“你诚恳的灵魂值得赞扬。我承认我很惊讶……但你转交消息时，我以为封印被弄碎了。”
+
+武僧的脸变得通红，第一次露出笑容，“我很高兴看到应有的礼貌还没从这个世界消失。”
+
+他伸手摸了摸长袍的交叠处。“来，你的坦诚必须得到奖励。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>38</ID>
+      <DefaultText>[EN] Zahua whispers to you.
+
+"The tattoo on his hand, the broken dagger. These are brothers of the Vengeful Slain. They draw strength from any wrong done to them, and are known to take offense nearly everything. 
+
+He pauses before adding, "Most of the great orders think they are pricks."
+[ZH] ​扎奥华悄悄对你说：
+
+“他手上的纹身，还有那个断了的匕首。他们是‘仇弑’的兄弟们。他们很容易被激怒，而且这种狂怒带给他们力量。”
+
+他暂停了一下，然后继续说，“很多伟大的组织都把他们当作眼中钉。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+  </Entries>
+</StringTableFile>

@@ -1,0 +1,91 @@
+<?xml version="1.0" encoding="utf-8"?>
+<StringTableFile xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <Name>quests\px2_00_stalwart_village\px2_00_qst_abydon_shrine</Name>
+  <EntryCount>12</EntryCount>
+  <Entries>
+    <Entry>
+      <ID>0</ID>
+      <DefaultText>[EN] Iron and Flame
+[ZH] 铁与焰</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>1</ID>
+      <DefaultText>[EN] Bless the hammer at the shrine of Abydon in Crucible Keep in First Fires.
+[ZH] 在坩埚堡火源区的亚拜登圣坛上，祝福锤子。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>2</ID>
+      <DefaultText>[EN] Bless the hammer at the shrine of Magran at Magran's Fork.
+[ZH] 在玛珈岚岔路的玛珈岚圣坛上，祝福锤子。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>3</ID>
+      <DefaultText>[EN] Return to Masca at the Temple of Abydon in Stalwart Village.
+[ZH] 返回坚忍村的亚拜登神殿，去见玛斯卡。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>10000</ID>
+      <DefaultText>[EN] Masca, an acolyte at the Temple of Abydon in Stalwart Village, wants me to complete a ritual that will bless her forge hammer and boost her abilities as a smith. Her current skill level is quite poor, and she's afraid she'll be kicked out of the temple if she doesn't show improvement soon. She asked for my help with the ritual since she's unable to leave Stalwart.
+[ZH] 玛斯卡，坚忍村亚拜登神殿的一名助祭，希望我能完成一个仪式，以祝福她锻锤子和增强铁匠的能力。她当前的技能水平很烂，她害怕如果还毫无提升的话她将被踢出神殿。因为她不能离开坚忍村所以求我帮她。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>10001</ID>
+      <DefaultText>[EN] Travel to Crucible Keep in First Fires and bless the hammer at the shrine of Abydon in the keep.
+[ZH] 前往火源区的坩埚堡，在亚拜登圣坛上祝福战锤。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>10002</ID>
+      <DefaultText>[EN] Travel to Magran's Fork and locate the shrine of Magran at the crossroads. Complete the second part of the ritual by blessing Masca's forge hammer at the shrine.
+[ZH] 前往玛珈岚岔路，寻找在十字路口的玛珈岚圣坛。在圣坛上祝福玛斯卡的锻锤，以完成仪式的第二阶段。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>10003</ID>
+      <DefaultText>[EN] I've completed the ritual for Masca and her forge hammer is now enchanted. I need to return it to her at the temple of Abydon in Stalwart.
+[ZH] 我为玛斯卡完成了仪式，现在她的锻锤已经被附魔了。我需要回到坚忍村的亚拜登神殿还给她。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>20000</ID>
+      <DefaultText>[EN] The shrine of Abydon can be found at the rear of the keep.
+[ZH] 亚拜登圣坛在要塞的后部。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>30000</ID>
+      <DefaultText>[EN] Masca has learned her lesson, and Engrim is allowing her to stay at the Temple of Abydon. She'll advance her smithing skills by honest means from now on.
+[ZH] 玛斯卡学到了教训，英格利姆允许她留在亚拜登神殿。从此之后她会踏踏实实地提高她的锻造技巧。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>30001</ID>
+      <DefaultText>[EN] For attempting to fake an improvement in her smithing skills through magical means, Engrim has banished Masca from the Temple of Abydon.
+[ZH] 由于她通过魔法手段而假装增进了锻造技巧，英格利姆将玛斯卡逐出了亚拜登神殿。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>30002</ID>
+      <DefaultText>[EN] I convinced Masca not to use the enchanted forge hammer to enhance her smithing abilities. She'll work to advance her smithing skills by honest means from now on.
+[ZH] 我说服了玛斯卡不使用附魔的锻锤来提高她的锻造能力。从此之后她会踏踏实实地提高她的锻造技巧。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+  </Entries>
+</StringTableFile>

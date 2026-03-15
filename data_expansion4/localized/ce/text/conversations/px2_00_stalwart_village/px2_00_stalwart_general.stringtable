@@ -1,0 +1,428 @@
+<?xml version="1.0" encoding="utf-8"?>
+<StringTableFile xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <Name>conversations\px2_00_stalwart_village\px2_00_stalwart_general</Name>
+  <EntryCount>59</EntryCount>
+  <Entries>
+    <Entry>
+      <ID>1</ID>
+      <DefaultText>[EN] "I should've left town with all my neighbors."
+[ZH] ​“我该和我的邻居们一起离开这座城镇。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>2</ID>
+      <DefaultText>[EN] "I hear some of these newcomers are Iron Flail spies."
+[ZH] ​“我听说有些新来的是铁枷团间谍。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>3</ID>
+      <DefaultText>[EN] "These Readcerans are even worse than the ogres!"
+[ZH] ​“这些瑞德赛拉斯人比巨魔还糟糕！”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>4</ID>
+      <DefaultText>[EN] "Deryan got us into this mess, and Tarfos did nothing to stop him."
+[ZH] ​“德瑞安把我们搅进来，塔佛斯也不做点什么阻止他。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>5</ID>
+      <DefaultText>[EN] "Things were better under Renengild."
+[ZH] ​“在睿娜吉德一切都还好些。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>6</ID>
+      <DefaultText>[EN] "Deryan's from New Yarma! What does he know about our problems?"
+[ZH] ​“德瑞安是新雅马人！他对我们的问题知道什么？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>7</ID>
+      <DefaultText>[EN] "All these newcomers from the cities. I can feel 'em looking down their noses at us."
+[ZH] ​“这些新来的都是来自城市。我能感觉得到他们是用鼻孔看我们的。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>8</ID>
+      <DefaultText>[EN] ACTIVE UNTIL BATTLE PREP - oldtimers
+[ZH] ​直到战役准备好启动——老前辈</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>9</ID>
+      <DefaultText>[EN] BATTLE PREP - all
+[ZH] ​战役准备——全部</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>10</ID>
+      <DefaultText>[EN] PX2 COMPLETE - ALL
+
+-welcome newcomers/Readceran tension
+
+- still at WF/DB trading post
+[ZH] ​PX2 COMPLETE - ALL
+
+-welcome newcomers/Readceran tension
+
+- still at WF/DB trading post</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>11</ID>
+      <DefaultText>[EN] "All these happenings - they're signs that Ondra's angry."
+[ZH] ​“这发生的一切——都是昂德拉愤怒的迹象。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>12</ID>
+      <DefaultText>[EN] "Stalwart's changing. Can't expect the Lady of Lament to like it."
+[ZH] ​“坚忍村在发生改变。不指望悲痛女神会喜欢这些。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>13</ID>
+      <DefaultText>[EN] "Hunting party got stuck in a blizzard last week. Ondra's mad about her temple."
+[ZH] ​“搜索队伍上周被一场暴风雪缚足了。昂德拉正对她的神殿发怒呢。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>14</ID>
+      <DefaultText>[EN] "Maybe Stalwart should've stayed small."
+[ZH] ​“或许坚忍村应该保持小小的。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>15</ID>
+      <DefaultText>[EN] "The moon's been dark all week! It's a sign, I tell you."
+[ZH] ​“这整周月亮都是暗的！这是个迹象，我跟你讲。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>16</ID>
+      <DefaultText>[EN] "Mark my words, rededicating Ondra's temple to Abydon was a mistake."
+[ZH] ​“记住我的话，把昂德拉的神殿再次献给亚拜登是个错误。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>17</ID>
+      <DefaultText>[EN] "Lot of new faces in Stalwart. I don't recognize half of 'em."
+[ZH] ​“坚忍村好多的新面孔。我一半都认不出来。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>18</ID>
+      <DefaultText>[EN] "I grew up in Stalwart, but it feels like I hardly know the place now."
+[ZH] ​“我在坚忍村长大，但现在我感觉我不认识这个地方了。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>19</ID>
+      <DefaultText>[EN] "We're gonna close the gates. Prepare ourselves for what's coming."
+[ZH] ​“我们要关门了。要为即将到来的事做好准备。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>20</ID>
+      <DefaultText>[EN] "You here to hide from those monsters, too?"
+[ZH] ​“你也是来躲避那些怪物的？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>21</ID>
+      <DefaultText>[EN] "I'd always though the Eyeless were just a myth."
+[ZH] ​“我一直以为无眼使徒只是个传说。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>22</ID>
+      <DefaultText>[EN] "My neighbor claims she saw one of those things. Twice as tall as our gates."
+[ZH] ​“我的邻居说她见过无眼使徒。有我们城门的两倍高。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>23</ID>
+      <DefaultText>[EN] "They say the Eyeless caused the recent avalanches."
+[ZH] ​“他们说是无眼使徒造成了最近的山崩。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>24</ID>
+      <DefaultText>[EN] "Is it true that the Eyeless killed the Pargrunen?"
+[ZH] ​“他们说无眼使徒杀死了帕格伦，这是真的吗？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>25</ID>
+      <DefaultText>[EN] "I saw footprints in the snow. Bigger'n any I've ever seen."
+[ZH] ​“我在雪地里发现了他们的脚印。比我所见的一切都要大得多。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>26</ID>
+      <DefaultText>[EN] "Deryan's trying to keep folk calm. But everyone's worried."
+[ZH] ​“德瑞安试着让民众保持冷静。但所有人都很担心。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>27</ID>
+      <DefaultText>[EN] "A merchant caravan disappeared yesterday. Now I know why."
+[ZH] ​“昨天有个商队消失了。现在我知道其中的原因了。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>28</ID>
+      <DefaultText>[EN] "How do you fight something as big as the Eyeless? Seems hopeless."
+[ZH] ​“你该怎么同那么巨大的无眼使徒对抗？完全没有取胜可能。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>29</ID>
+      <DefaultText>[EN] "I'd say it's a good thing Stalwart's growing."
+[ZH] ​“坚忍村在逐渐发展，这是件好事。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>30</ID>
+      <DefaultText>[EN] "Now that we're putting our town back together, we could use some new blood."
+[ZH] ​“现在我们在重建小镇，需要新的人手来帮助。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>31</ID>
+      <DefaultText>[EN] "We could use some more folks to help put Stalwart back together."
+[ZH] ​“我们需要更多的民众来帮忙重建坚忍村。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>32</ID>
+      <DefaultText>[EN] "Now that things have settled down, maybe we'll get some new blood."
+[ZH] ​“现在事情已尘埃落定，也许我们需要新的人手。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>33</ID>
+      <DefaultText>[EN] "We've gotta watch our backs. Who knows who'll come after the White Forge next?"
+[ZH] ​“我们得保持警惕。谁知道接下来又会有谁来争夺白铸炉？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>34</ID>
+      <DefaultText>[EN] "We'd better build higher walls."
+[ZH] ​“我们最好筑起更高的墙。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>35</ID>
+      <DefaultText>[EN] "I told Tarfos we should post guards at the gate. Keep an eye on who's coming in."
+[ZH] ​“我跟塔佛斯说过，我们该派人在门口守卫。密切留意进来的人。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>36</ID>
+      <DefaultText>[EN] "This all goes to show that we've got to look after our own."
+[ZH] ​“这一切都显示我们得照管好自己。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>37</ID>
+      <DefaultText>[EN] "One day, we'll make something even better than Durgan Steel."
+[ZH] ​“总有一天，我们会制造出比锻钢更好的东西。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>38</ID>
+      <DefaultText>[EN] "We've got to look after the White Forge."
+[ZH] ​“我们得照管好白铸炉。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>39</ID>
+      <DefaultText>[EN] "Tarfos is sending even more folk to the White Forge while we're at peace."
+[ZH] ​“在当前这和平之际，塔佛斯准备派更多人手去白铸炉。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>40</ID>
+      <DefaultText>[EN] "The White Forge will make us great."
+[ZH] ​“白铸炉会使我们变得伟大。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>41</ID>
+      <DefaultText>[EN] "The White Forge brought us more bad than good."
+[ZH] ​“白铸炉给我们带来的坏处远多于好处。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>42</ID>
+      <DefaultText>[EN] "Maybe we should forget about Durgan steel and stick with what we know."
+[ZH] ​“也许我们该忘记锻钢，继续做我们擅长的事。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>43</ID>
+      <DefaultText>[EN] "I'm sure we could find another use for the Battery."
+[ZH] ​“我相信我们会找到要塞的其他用途。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>44</ID>
+      <DefaultText>[EN] "Hard to remember how we got so set on keeping the White Forge."
+[ZH] ​“我记不得我们为何执著于留下白铸炉。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>45</ID>
+      <DefaultText>[EN] "Well met."
+[ZH] ​“好啊。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>46</ID>
+      <DefaultText>[EN] "Pleasure to see you."
+[ZH] ​“很高兴见到你。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>47</ID>
+      <DefaultText>[EN] "Do you mind?"
+[ZH] ​“你介意么？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>48</ID>
+      <DefaultText>[EN] "Keep your distance."
+[ZH] ​“保持距离”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>49</ID>
+      <DefaultText>[EN] "I'm busy."
+[ZH] ​“我很忙。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>50</ID>
+      <DefaultText>[EN] "No one knows what to make of you."
+[ZH] ​“没人知道你为什么会这样。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>51</ID>
+      <DefaultText>[EN] "Ever thought of settling down here?"
+[ZH] ​“想过定居在这么？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>52</ID>
+      <DefaultText>[EN] "I feel safer knowing we've got those cannons on our side."
+[ZH] ​“知道我们有那些大炮，我觉得更加安全。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>53</ID>
+      <DefaultText>[EN] "I heard the cannons from here! Wengra must be enjoying herself."
+[ZH] ​“我在这听到了炮响！翁格拉一定玩得很高兴。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>54</ID>
+      <DefaultText>[EN] "The crew at Durgan's Battery said you got those cannons working. Thanks."
+[ZH] ​“锻钢要塞的人说你弄好了那些大炮。谢谢！”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>55</ID>
+      <DefaultText>[EN] "You did it! You beat those metal horrors!"
+[ZH] ​“你做到了！你打败了这些金属恐惧物！”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>56</ID>
+      <DefaultText>[EN] "You've saved Stalwart [Player Name]. Again."
+[ZH] ​“你拯救了坚忍村[Player Name]。又一次。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>57</ID>
+      <DefaultText>[EN] "Your battle against the Eyeless is a tale for the ages, [Player Name]."
+[ZH] ​“你对抗无眼使徒的战役是一个时代的传说，[Player Name]。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>58</ID>
+      <DefaultText>[EN] "Is it true the Eyeless were only pets of a ravenous kraken?"
+[ZH] ​“无眼使徒只是贪婪的海妖的宠物，这是真的吗？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>59</ID>
+      <DefaultText>[EN] "Heard you tracked the Eyeless to Cayron's Scar. No one's ever come back from there."
+[ZH] ​“听说你追踪无眼使徒到了星痕谷。没人曾从哪里回来。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+  </Entries>
+</StringTableFile>

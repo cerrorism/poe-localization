@@ -1,0 +1,112 @@
+<?xml version="1.0" encoding="utf-8"?>
+<StringTableFile xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <Name>conversations\12_oldsong\12_si_maw_thorns</Name>
+  <EntryCount>15</EntryCount>
+  <Entries>
+    <Entry>
+      <ID>1</ID>
+      <DefaultText>[EN] A thick, snarled tangle of dagger-sharp thorns and vines has grown across this passage. As you look on, the entire wall of vegetation seems to move, almost like it were breathing. Thick coils of vines twist and writhe across the gap with a quiet rustle of foliage. 
+[ZH] ​信道被一层厚厚的、缠绕在一起的匕首状的尖刺和籐蔓组成的墙挡住了。你看到“墙”似乎在有节奏地动着，就像在呼吸一样。粗大卷曲的籐蔓在缺口处扭动着、翻滚着，叶子摩擦，发出那种安静的沙沙声。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>2</ID>
+      <DefaultText>[EN] You find a brief opportunity as two vines move in opposite directions, clearing a path, and carefully step forward. 
+[ZH] ​你注意到当两条籐蔓向两边移动时，会短暂地出现一条路，你小心翼翼地踏步向前。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>3</ID>
+      <DefaultText>[EN] [Force your way through.] 
+[ZH] ​[强行穿过]</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>4</ID>
+      <DefaultText>[EN] [Try to sneak through the living wall.] 
+[ZH] ​[试着潜行穿过有生命的墙]</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>5</ID>
+      <DefaultText>[EN] [Leave.]
+[ZH] ​[离开]</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>6</ID>
+      <DefaultText>[EN] You stride boldly forward into the tangle of vines - only to find them as thick and tough as trees. The vines stir to life immediately upon contact, and soon you are surrounded by a writhing mass of thorns and cutting leaves. 
+[ZH] ​你大胆地踏进缠绕的籐蔓中——却发现它们又粗又结实，像树一样。一旦碰到这些籐蔓，它们就立刻快速地搅动起来，很快你就被翻滚着的尖刺和锋利的叶子包围了。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>7</ID>
+      <DefaultText>[EN] [Examine the vines.]
+[ZH] ​[检查籐蔓]</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>8</ID>
+      <DefaultText>[EN] Through the gaps in the twisting vegetation, you catch brief glimpses of what seems to be a wide, circular chamber. From time to time you catch sight of tawny hides, and the rustling of the vines is briefly obscured by low growls. 
+[ZH] ​穿过了那些植物密布的缺口，你看到的是一间开阔的圆形房间。房间里到处是黄褐色的兽皮，籐蔓发出的沙沙声被低吼声掩盖了。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>11</ID>
+      <DefaultText>[EN] You hold your breath as you move through, careful not to brush even the smallest leaf on the branches around you. After one precarious moment where a thorny plant leans towards you, only to come short, you find yourself clear of the wall.
+[ZH] ​你屏息凝神向前走，尽量不碰到身边的枝叶。曾有只植物的尖刺斜着向你刺来，但它不够长，没有能够刺到你，终于，你通过了这堵墙。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>12</ID>
+      <DefaultText>[EN] You start off well, moving carefully around and past the web of plants. But halfway through, [SkillCheck 0] steps on a dry, dead branch, and a vine suddenly darts forward with unnatural speed.
+[ZH] ​你开始小心翼翼地伺机通过籐蔓组成的网。半路上，[SkillCheck 0]踩上了一根干枯的枝条，一条籐蔓以快得难以置信的速度弹了过来。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>13</ID>
+      <DefaultText>[EN] The vines tighten mercilessly around [SkillCheck 0]'s leg, and the ensuing struggle shakes the surrounding vegetation, stirring it into a writhing frenzy. [SkillCheck 0] finally tears their way free, and limps out past the edge of the wall. 
+[ZH] ​那条籐蔓无情地缠紧了[SkillCheck 0]的一条腿，[SkillCheck 0]的挣扎碰到了周围的植物，它们都疯狂地翻滚起来。[SkillCheck 0]最终扯开了那些籐蔓，一瘸一拐地走了出来。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>14</ID>
+      <DefaultText>[EN] You hold your breath as you move through, careful not to brush even the smallest leaf on the branches around you. Despite your best efforts, you find your shoulder jammed against a flowering branch, and a vine suddenly darts for your legs with unnatural speed. You quickly leap clear, and use the momentum to roll away from the wall. 
+[ZH] ​你屏息凝神向前走，尽量不碰到身边的枝叶。尽管你很小心，但不一会儿你的肩膀还是被一根长满花朵的枝条卡住了，一条籐蔓以快得难以置信的速度卷向你的双腿。你快速跳开，顺势倒下翻滚出了这堵“墙”。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>15</ID>
+      <DefaultText>[EN] You step out into the next chamber. 
+[ZH] ​你走了出去，进入了紧邻的房间。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>20</ID>
+      <DefaultText>[EN] Moving quickly, you grab [SkillCheck 0] and yank them aside, and the vines miss their target. The motion stirs other plants, however, and the two of you quickly scramble for the far side of the wall. 
+[ZH] ​你抓住[SkillCheck 0]，把他猛地拉向一边，避开了籐蔓的攻击。这一连串动作刺激了周围的植物，你们两个手忙脚乱地快速冲向墙外。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>22</ID>
+      <DefaultText>[EN] One vine finally swings towards you like a slung club, and you find yourself knocked unceremoniously back in the direction you came. The quiet rustling of the vines has become a roar, echoing through the Maw.
+[ZH] ​终于，一条籐蔓象舞动的棍棒一样击中了你，你被打得退了回去。籐蔓安静的沙沙声变成了一声咆哮，回荡在兽喉中。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+  </Entries>
+</StringTableFile>

@@ -1,0 +1,119 @@
+<?xml version="1.0" encoding="utf-8"?>
+<StringTableFile xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <Name>quests\px1_00_stalwart_village\px1_00_qst_sacred_instruments</Name>
+  <EntryCount>16</EntryCount>
+  <Entries>
+    <Entry>
+      <ID>0</ID>
+      <DefaultText>[EN] Sacred Instruments
+[ZH] 神圣的仪器</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>1</ID>
+      <DefaultText>[EN] Use Ista's device to track down precious metals outside of Durgan's Battery.
+[ZH] 在锻钢要塞外面用伊斯塔的设备追踪贵金属。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>2</ID>
+      <DefaultText>[EN] Retrieve the ore.
+[ZH] 取回矿石。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>3</ID>
+      <DefaultText>[EN] Return to Ista.
+[ZH] 回去见伊斯塔。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>10000</ID>
+      <DefaultText>[EN] A woman named Ista is trying to recreate the alchemical instruments by which the Battery dwarves first located the site upon which they erected their fortress. She has a prototype she wants tested - if someone will brave the wilds to do so. 
+[ZH] 一名叫伊斯塔的女人想重现炼金仪器，当年要塞矮人们就是用它们定位到了合适的地点以建起他们的堡垒。她想要测试一台原型机——如果有人愿意冒险穿越荒野的话。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>10001</ID>
+      <DefaultText>[EN] Ista is certain that her device works similarly to those used by the dwarves of Durgan's Battery to divine the location of valuable metals. She has asked me to test the device on the mountainside surrounding the Battery.
+[ZH] 伊斯塔确定，她的设备会和锻钢要塞的矮人们用来勘探贵金属位置的仪器一样有效。她要求我在要塞附近的山坡上测试这个设备。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>10002</ID>
+      <DefaultText>[EN] The device seems to be responding to something within the cave at the base of the approach to Durgan's Battery.
+[ZH] 在通往锻钢要塞的道路底部的山洞里，设备似乎对什么东西做出了反应。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>10003</ID>
+      <DefaultText>[EN] Ista's device didn't point to ore, but it did detect a small hoard of white adra jewels. She would probably be interested to hear of these results.
+[ZH] 伊斯塔的设备没有发现矿石，但是探测到了一小堆白色魂珀珠宝。听到这个结果她会很感兴趣的。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>20000</ID>
+      <DefaultText>[EN] From the top of an outer tower east of the keep, the device points southwest.
+[ZH] 在要塞东部的外塔顶部，设备指向了西南。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>20001</ID>
+      <DefaultText>[EN] From the stone bridge, the device points west.
+[ZH] 在石桥上，设备指向了西方。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>20002</ID>
+      <DefaultText>[EN] From the raised platform along the keep's outer wall, the device points southwest.
+[ZH] 在要塞外墙的上升平台上，设备指向了西南。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>20003</ID>
+      <DefaultText>[EN] At the crossroads, Ista's device points west.
+[ZH] 在十字路口，伊斯塔的设备指向了西方。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>30000</ID>
+      <DefaultText>[EN] Someone critically important to this quest has died.
+[ZH] 此任务中的某个重要人物已死亡。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>30001</ID>
+      <DefaultText>[EN] Ista's "ore-locating divination tool" didn't point me to an ore deposit, but it did locate a stash of white adra gems. I gave them to Ista as evidence that her device works, and she was elated to know that her research is on the right track.
+[ZH] 伊斯塔的“矿石勘探工具”没有指引我找到矿石，但是定位到了一堆白色魂珀宝石。我把它们交给伊斯塔，证明她的设备有用了，她很高兴知道她的研究是在正确的轨道上。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>30002</ID>
+      <DefaultText>[EN] Ista's "ore-locating divination tool" didn't point me to an ore deposit, but it did locate a stash of valuable white adra gems. I kept the knowledge of them to myself, and let Ista go on believing that her device does not work. 
+[ZH] 伊斯塔的“矿石勘探工具”没有指引我找到矿石，但是定位到了一堆白色魂珀宝石。我保留了这个知识，而让伊斯塔继续以为她的设备没有用。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>30003</ID>
+      <DefaultText>[EN] Ista's "ore-locating divination tool" didn't point me to an ore deposit, but it did locate a stash of valuable white adra gems. I told Ista about the success of her device - but decided that I would keep the gems for myself, which left her without a shred of evidence.
+[ZH] 伊斯塔的“矿石勘探工具”没有指引我找到矿石，但是定位到了一堆白色魂珀宝石。我告诉了伊斯塔她的设备成功了——但是我决定自己留着宝石，对此她没有丝毫证据。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+  </Entries>
+</StringTableFile>

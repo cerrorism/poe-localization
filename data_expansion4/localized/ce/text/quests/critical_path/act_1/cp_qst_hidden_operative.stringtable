@@ -1,0 +1,147 @@
+<?xml version="1.0" encoding="utf-8"?>
+<StringTableFile xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <Name>quests\critical_path\act_1\cp_qst_hidden_operative</Name>
+  <EntryCount>20</EntryCount>
+  <Entries>
+    <Entry>
+      <ID>0</ID>
+      <DefaultText>[EN] Hidden Operative
+[ZH] 隐藏的特工</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>1</ID>
+      <DefaultText>[EN] Speak with Headmaster Ethelmoer at the sanitarium in Brackenbury.
+[ZH] 与艾瑟莫尔院长在蕨堡区的疗养院谈话。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>2</ID>
+      <DefaultText>[EN] Speak to other Animancers.
+[ZH] 与其他铸魂师说话。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>3</ID>
+      <DefaultText>[EN] Inform Ethelmoer of Riply.
+[ZH] 通知艾瑟莫尔关于瑞普莱的事。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>4</ID>
+      <DefaultText>[EN] Explore the North Wing
+[ZH] 探索北厢房</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>5</ID>
+      <DefaultText>[EN] Speak with Uscgrim.
+[ZH] 与厄格利姆说话。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>6</ID>
+      <DefaultText>[EN] Speak with Headmaster Ethelmoer about the Leaden Key Assassin. 
+[ZH] 与艾瑟莫尔院长谈谈灰钥社刺客。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>10000</ID>
+      <DefaultText>[EN] Summary of Events leading up to this Quest Start State and any other key information pertinent to the start state of this quest.
+[ZH] 任务开始状态的事件总结和任何其他与任务开始状态相关的关键消息。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>10001</ID>
+      <DefaultText>[EN] Description of Brackenbury Sanitarium's location and previous quest information.
+[ZH] 蕨堡区疗养院的位置和之前任务消息的描述。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>10002</ID>
+      <DefaultText>[EN] Description of the location of various Animancers the player must speak to progress to the next objective.
+[ZH] 玩家找到下一个目标所需对话的铸魂师的位置描述。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>10003</ID>
+      <DefaultText>[EN] Description of information gained from previous objective, and where to find Headmaster Ethelmoer.
+[ZH] 之前任务获得的消息与艾瑟莫尔院长位置的描述。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>10004</ID>
+      <DefaultText>[EN] Description of key information pertinent to entering the North Wing and hooks to help players find patients pointing to the next key npc.
+[ZH] 和进入北厢房相关的关键消息与帮助玩家找到下一个关键NPC线索的描述</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>10005</ID>
+      <DefaultText>[EN] 
+[ZH] </DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>10006</ID>
+      <DefaultText>[EN] 
+[ZH] </DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>20000</ID>
+      <DefaultText>[EN] Reactivity of patient information, this addendum should trigger once the player knows Uscgrim's significance narratively and point the player towards The Hall.
+[ZH] 根据消息，这个附录应该在玩家知道厄格利姆的重要故事后触发，并指引玩家前往大厅。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>20001</ID>
+      <DefaultText>[EN] Cafden conversation reactivity.
+[ZH] 卡夫登对话反应。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>20002</ID>
+      <DefaultText>[EN] Riply conversation reactivity
+[ZH] 瑞普莱对话反应</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>20003</ID>
+      <DefaultText>[EN] Moedred conversation reactivity
+[ZH] 莫德雷德对话反应</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>20004</ID>
+      <DefaultText>[EN] Azo conversation reactivity
+[ZH] 亚佐对话反应</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>30000</ID>
+      <DefaultText>[EN] End State Description after encounter with Leaden Key Assassin
+[ZH] 遭遇灰钥社刺客后的结束状态描述</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+  </Entries>
+</StringTableFile>

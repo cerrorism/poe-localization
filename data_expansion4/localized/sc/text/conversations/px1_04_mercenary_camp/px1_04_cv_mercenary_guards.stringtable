@@ -1,0 +1,193 @@
+<?xml version="1.0" encoding="utf-8"?>
+<StringTableFile xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+	<Name>conversations\px1_04_mercenary_camp\px1_04_cv_mercenary_guards</Name>
+	<NextEntryID>1</NextEntryID>
+	<EntryCount>32</EntryCount>
+	<Entries>
+
+		<Entry>
+			<ID>1</ID>
+			<DefaultText>​“站住！你想去哪？”
+
+其中一个守卫往前站了一步。她冷笑着打量了你一番。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>2</ID>
+			<DefaultText>​“这里发生了什么？”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>3</ID>
+			<DefaultText>​[攻击]“我们就会看到了。”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>4</ID>
+			<DefaultText>​[离开]“那么我要走了。”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		
+		
+		<Entry>
+			<ID>7</ID>
+			<DefaultText>​“首先，我接到了命令，如果你不掉头回家的话，就把剑插在你的内脏上。”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>8</ID>
+			<DefaultText>​“你有没有意识到你正在和努亚堡的领主说话？”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>9</ID>
+			<DefaultText>​“等一下……努亚堡？你就是宣称那个被诅咒的要塞是自己的人？”
+
+那守卫又打量了你一番。这一次她看上去有些担忧。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>10</ID>
+			<DefaultText>​“够了！”另一个守卫挥舞着手中的长矛站了出来。
+
+“指挥官说了无人例外！我可不想因为你被这条狗吓破了胆而被插在长矛上！”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>11</ID>
+			<DefaultText>​“对不起，领主大人。我很确信指挥官会替你好好照顾努亚堡的。”</DefaultText>
+			<FemaleText>“对不起，我的女士。我很确信指挥官会替你好好照顾努亚堡的。”</FemaleText>
+		</Entry>
+		
+		
+		<Entry>
+			<ID>14</ID>
+			<DefaultText>​“给过你机会了！”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		
+		
+		<Entry>
+			<ID>17</ID>
+			<DefaultText>​“这片区域是受裂旗团掌控的。其它任何人闯进来，就别想再离开。”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>18</ID>
+			<DefaultText>​“我们有麻烦了！”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>19</ID>
+			<DefaultText>​“我想也是。走开吧，不然我可就不得不把你刺穿了。”
+
+守卫们在你离开时谨慎的监视着你。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		
+		
+		
+		<Entry>
+			<ID>23</ID>
+			<DefaultText>​“让我过去。我是努亚堡的领主。”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>24</ID>
+			<DefaultText>​“什么，那堆旧石头？”守卫笑了。“如果你不从那条路回去的话，就只会成为鱼饵。”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>25</ID>
+			<DefaultText>​“让我过去。我是努亚堡的女领主。”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>26</ID>
+			<DefaultText>​“你有没有意识到你正在和努亚堡的女领主说话？”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>27</ID>
+			<DefaultText>​“我击败过一条龙。是什么让你觉得你吓到了我？”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>28</ID>
+			<DefaultText>​“去问十二人众。你可以发现我们无所不在。”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>29</ID>
+			<DefaultText>​“也许你该把这番话也用来评价坩埚骑士。”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>30</ID>
+			<DefaultText>​“我确信多伊门内会帮你把事情理顺。”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>31</ID>
+			<DefaultText>​“咳，等一下。我们先别……”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>32</ID>
+			<DefaultText>​“你也许听过我是怎么突袭瑞德利克堡的。”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>33</ID>
+			<DefaultText>​“努亚堡是个不错的要塞。你应该回去继续当你的领主，等着我们拜访你的那一天。”</DefaultText>
+			<FemaleText>“努亚堡是个不错的要塞。你应该回去继续当你的女主人，等着我们拜访你的那一天。”</FemaleText>
+		</Entry>
+		<Entry>
+			<ID>34</ID>
+			<DefaultText>​“等一下……努亚堡？你是说你就是所有人都在讨论的那个人？拯救孤儿，打击强盗等等？”
+
+守卫微微一笑，但是她脸上漏出了些许紧张。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>35</ID>
+			<DefaultText>​“等一下……努亚堡？你的意思是你就是所有人都在讨论的那个人？他们说你从来不会从一场战斗中撤退。”
+
+守卫微微一笑，但是她脸上漏出了些许紧张。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>36</ID>
+			<DefaultText>​“我很怀疑裂旗团会想跟遁亚路发生冲突吧。”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>37</ID>
+			<DefaultText>​“一场别瓦寇都杀不了我。你也不行。”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>38</ID>
+			<DefaultText>​“等一下……你就是所有人都在讨论的那个人？我们中的一些小伙子都被你激励了。绝不留情，等等等等……”
+
+守卫笑了起来，但是声音尴尬的减弱了。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		
+		<Entry>
+			<ID>40</ID>
+			<DefaultText>​“让我过去。我是努亚堡的领主。”</DefaultText>
+			<FemaleText>“让我过去。我是努亚堡的女主人。”</FemaleText>
+		</Entry>
+		<Entry>
+			<ID>41</ID>
+			<DefaultText>​“你有没有意识到你正在和努亚堡的领主说话？”</DefaultText>
+			<FemaleText>“你有没有意识到你正在和努亚堡的女主人说话？”</FemaleText>
+		</Entry>
+		<Entry>
+			<ID>42</ID>
+			<DefaultText>​测试convo。</DefaultText>
+			<FemaleText/>
+		</Entry>
+	</Entries>
+</StringTableFile>

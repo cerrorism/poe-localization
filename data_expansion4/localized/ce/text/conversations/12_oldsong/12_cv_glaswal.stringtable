@@ -1,0 +1,527 @@
+<?xml version="1.0" encoding="utf-8"?>
+<StringTableFile xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <Name>conversations\12_oldsong\12_cv_glaswal</Name>
+  <EntryCount>61</EntryCount>
+  <Entries>
+    <Entry>
+      <ID>1</ID>
+      <DefaultText>[EN] As you near the platform, the temperature drops sharply. Something saps every last bit of warmth from the air, leaving the breath of your lungs cold as it escapes your lips. 
+
+You see a doorway filled in with glowing ice. Silhouetted against it is an elven man, his arms outstretched.
+[ZH] ​当你靠近平台时，空气温度骤降。似乎有什么吸取了空气中全部热量，让你吐出的气息都结了霜。
+
+你看见一道被冰封住的门扉，冰面泛着诡异的光。门前站着一名精灵男子，双臂张开。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>3</ID>
+      <DefaultText>[EN] Glasvahl darts toward the Frost-Hewn Breach, suddenly enlivened by the dulling of the ice. "No! What have you done?"
+
+He turns to you, a snarl on his white lips. "We'll make you suffer for this, [Player Race]. And we've got nothing to fear from death."
+[ZH] ​格拉斯法尔冲向霜削裂隙，被冻结的坚冰激怒了。“不！你都做了什么？”
+
+他转向你，咆哮声从他白色的双唇中发出。“我们要让你为此吃苦头，[Player Race]。即使死亡也无法阻止我们这样做。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>4</ID>
+      <DefaultText>[EN] "May the gods that govern your course grant you peace."
+[ZH] ​“愿你的神赐予你平安。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>5</ID>
+      <DefaultText>[EN] "May the gods that govern your course grant you peace."
+[ZH] ​“愿你的神赐予你平安。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>6</ID>
+      <DefaultText>[EN] "Rymrgand sent me to close the Frost-Hewn Breach."
+[ZH] ​“睿姆冈派我来关闭霜削裂隙。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>7</ID>
+      <DefaultText>[EN] "The White Void?"
+[ZH] ​“白茫虚空？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>8</ID>
+      <DefaultText>[EN] [Attack] "You're leaving this place for good."
+[ZH] ​[攻击]“不想死的话你最好离开。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>10</ID>
+      <DefaultText>[EN] His red eyes widen. "And trap us here another hundred lifetimes?"
+
+He shakes his head, weariness creeping back into his eyes. "We can't continue like this. We've got to find a way into the White Void."
+[ZH] ​他红色的双眼睁大。“把我们困在这里，再受百世之苦？”
+
+他摇摇头，眼中的疲态又重了几分。“我们不能再这样下去。我们必须找到通往白茫虚空的办法。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>18</ID>
+      <DefaultText>[EN] [Give him the glowing ice crystal.] "I have something that may get you through the Breach. It's yours if you release Alwah."
+[ZH] ​[把发光的冰晶给他]“我有件东西，也许它能帮你穿过裂口。如果你放了阿尔瓦，这件东西就是你的了。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>19</ID>
+      <DefaultText>[EN] [Give him the glowing ice crystal.] "Rymrgand gave me this ice shard to close the Breach. Perhaps it will let you through."
+[ZH] ​[把发光的冰晶给他]“睿姆冈给我这块冰晶关闭裂口。也许你能用它穿过裂口。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>20</ID>
+      <DefaultText>[EN] He glances at the ice-filled doorway. "The Frost-Hewn Breach is a weak spot in the barrier between us and the White Void. Thin ice on a frozen lake.
+
+"We've come from the White that Wends to find it."
+[ZH] ​他的目光回到那扇封冻的大门。“霜削裂隙就是通往白茫虚空的屏障上最薄弱的一点。就像冰湖上即将破裂的薄冰。
+
+“我们从若移冰地远道而来，只为了找到它。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>21</ID>
+      <DefaultText>[EN] "And you want to open the Breach?"
+[ZH] ​“你要打开裂隙吗？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>22</ID>
+      <DefaultText>[EN] "So that we can die. Permanently. We've lived more lifetimes than any mortal should."
+
+He shakes his head. "We've been faithful followers of Rymrgand since our earliest incarnations. He's the god of entropy. Why would he force us to be reborn again and again?"
+[ZH] ​“为了让我们真正死去。永远地。我们活过的生命比任何凡人应有的都要多。”
+
+他摇摇头。“我们自最初的几世起便是睿姆冈的虔信者。祂是熵之神。祂为何还要让我们一遍又一遍地重生？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>24</ID>
+      <DefaultText>[EN] "Tell me about you and your people."
+[ZH] ​“告诉我关于你和你的族人的事。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>25</ID>
+      <DefaultText>[EN] "We call ourselves Glamfellen. Most here know us as pale elves. We hail from the White that Wends, a glacial continent at the southernmost edge of Eora."
+[ZH] ​“我们称自己为格兰费伦。这里人都叫我们苍精灵。我们来自若移冰地，那是艾欧拉最南方的冰封大陆。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>28</ID>
+      <DefaultText>[EN] "You can't oppose the will of a god."
+[ZH] ​“你不能违逆神明的意志。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>30</ID>
+      <DefaultText>[EN] [Attack] "Fine. You want to die? I can help with that."
+[ZH] ​[攻击]“好吧。你想找死么？这事儿我能帮你。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>31</ID>
+      <DefaultText>[EN] "We bear her no ill will. Once we're free of this place, she can go."
+[ZH] ​“我们对她没有恶意。一旦我们离开这个地方，会放她走的。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>32</ID>
+      <DefaultText>[EN] He laughs, but his eyes do not. "You think that because Rymrgand spoke to you in a dream, you can march in here and tell us about his will? We've followed him - and suffered by him - for almost as long as this temple has stood. Now, we seek the very end that he promises. Do not lecture me about my duties to my god."
+[ZH] ​他笑了，但他的眼神却一片冰冷。“就因为睿姆冈在梦中对你低语过几句，你便以为能闯进这里，声明祂的意志？我们侍奉祂，也为祂受苦的时间，比这座神殿还要久。现在，我们只求祂曾许诺的结束。别来对我说教，别来指责我如何忠诚。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>33</ID>
+      <DefaultText>[EN] "If Rymrgand wished for your souls to enter the White Void, wouldn't he make it so? I don't pretend to understand his will, and neither should you."
+[ZH] ​“如果睿姆冈真想让你们的灵魂进入白茫虚空，祂不会早就让那成真了吗？我不妄自揣测祂的意志——你也不该如此。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>34</ID>
+      <DefaultText>[EN] The pale elf turns to look at you, exhaustion written on his elegant face. He rubs one red eye with the heel of his hand, and you notice that his little finger has shriveled to a blackened nub.
+
+"Gods, it's gotten hard to concentrate." He sighs. "You shouldn't be here, traveler, and the others of my clan won't be so lenient if they find you sneaking around."
+[ZH] ​苍精灵转身看向你，他优雅的脸上写满了疲惫。他用手掌根揉着一只红眼，你注意到他的小指已经萎缩成焦黑的残肢。
+
+“天啊，越来越难集中。”他叹了口气。“你不该来这里，旅行者。如果我氏族的其他人发现你鬼鬼祟祟的，就不会像我这样仁慈了。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>35</ID>
+      <DefaultText>[EN] Bank Node 35
+[ZH] </DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>36</ID>
+      <DefaultText>[EN] Sagani nods. "They're nomads. Hardy lot. Some of the tribes occasionally spend a season in southern Naasitaq."
+[ZH] ​萨佳妮点点头。“他们是游牧民族。吃苦耐劳的人。一些游牧部落偶尔会在纳斯塔寇南部度过几个月。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>37</ID>
+      <DefaultText>[EN] "We received a Watcher in our lands a season ago and paid her to tell us of the origins of our souls. We wanted to contemplate the essence that fills us and consider how Rymrgand might shatter and sow us once our days are spent."
+
+He bows his head and presses his bloodless lips together. "We were not prepared for what we learned."
+[ZH] ​“上一季节，我们迎来一位灵视者，并给了她报酬，请她追溯我们灵魂的源头。我们想沉思那填满我们体内的精粹，也想理解睿姆冈在我们生命终结后将如何粉碎并播撒我们。”
+
+他低下头，苍白的嘴唇紧紧抿住。“但我们并没有准备好面对她带来的答案。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>38</ID>
+      <DefaultText>[EN] "Our island cousins trade with the pale elves from time to time. For twelve thousand years, they've inhabited those frozen wastes. Not very fond of change, I suppose." 
+[ZH] ​“我们岛上的兄弟部落经常与苍精灵做交易。他们在那些冰冻的荒地上已经居住了一万二千年了。我想他们一定已安于现状不思改变了。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>39</ID>
+      <DefaultText>[EN] "I don't think the Watcher was, either. She explained that every one of us had been reborn whole into the clan over centuries. Generations spanning back to the first days our people set foot on the White that Wends. We had all been cut off from the mercy our god promises."
+[ZH] ​“我想那位灵视者也没料到。她说，我们每一个人，几个世代以来，都不断转生于自己的氏族之中。从我们的先祖首次踏上若移冰地起，这样的轮回就从未间断。我们的灵魂，一直与我们神所承诺的慈悲隔绝。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>40</ID>
+      <DefaultText>[EN] "We want to die. We want Rymrgand to scatter our souls into the ether, that their million fragments might join with the White Void."
+
+He looks at his hands and the single frostbitten finger. "My magic hasn't found a way through the Frost-Hewn Breach yet, but there must be one."
+[ZH] ​“我们只想死去。我们想让睿姆冈将我们的灵魂粉碎，让那百万碎片飞入白茫虚空，与以太中为一。”
+
+他看着自己的手，以及那根冻疮坏死的指。“我的法术还无法穿透霜削裂隙，但那方法一定存。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>41</ID>
+      <DefaultText>[EN] Bank Node 41
+[ZH] </DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>42</ID>
+      <DefaultText>[EN] Aloth's lips are pressed together, thin and bloodless. A dark expression hangs in his eyes.
+[ZH] ​亚洛斯抿着唇，脸色阴沉，眼神深锁着不安的阴影。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>43</ID>
+      <DefaultText>[EN] "How did he conclude those lives were pointless?" Hiravias ponders aloud behind you.
+
+"Maybe Rymrgand showed them exactly what they asked and they can't see the answer in front of them! I suppose when one seeks when they ought to listen, a leap of reasoning is to be expected."
+[ZH] ​“他怎能认定这些生命是无价值的呢？”席拉维亚斯在你身后大声说出他所想的。
+
+“也可能睿姆冈已经做出了回答，只是他们当局者迷而已。我想当人专注于等待回答时，需要有顿悟。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>44</ID>
+      <DefaultText>[EN] Glasvahl reaches toward the ice-filled passage, letting the waves of cold wash over him. "But if anything could pass through the Frost-Hewn Breach, it would enter directly into the White Void. This death is overdue for us. We just have to find a way through."
+[ZH] ​格拉斯法尔将手伸向那堵冰墙，让寒气淹没他的手臂。“如果能穿越霜削裂隙，就能直入白茫虚空。那是真正的终焉。这场死亡，我们早就该迎来了。我们只差一个信道。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>45</ID>
+      <DefaultText>[EN] Bank Node 45
+[ZH] </DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>46</ID>
+      <DefaultText>[EN] Hiravias looks at Glasvahl solemnly, and then looks to you. "That rage sounds painfully familiar - why did the god of seekers punish me for asking a question?"
+
+"Still... I wish I could give him the peace Wael has shown me. The gods act in ways that are unknowable to us - to ascribe them motivations is to assume them to be folk, not gods. Better to accept and advance than to lament and stay stuck in one place."
+[ZH] ​席拉维亚斯庄重地看着格拉斯法尔，然后又转眼看着你。“那狂怒的声音听起来非常熟悉——为什么探求者之神会仅仅因为问了一个问题而惩罚我？
+
+“不过……我希望能给他平和，就像沃艾珥给我的那样。神的行为方式对我们来说是无法理解的——说他们有动机那是用人类的行为方式揣测他们。对待他们最好是接受并前进而不是徒劳地悲叹，困在一个地方。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>48</ID>
+      <DefaultText>[EN] "What's going on here?"
+[ZH] ​“这儿发生什么了？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>49</ID>
+      <DefaultText>[EN] "I'll go, then."
+[ZH] ​“那么，我要走了。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>50</ID>
+      <DefaultText>[EN] "We're reaching out to Rymrgand. The last way we know how." He turns back to the frozen arch. "Please. I must concentrate."
+[ZH] ​“我们在向睿姆冈祈祷。这是我们唯一的办法了。”他转向冻结的拱门。“拜托。我必须集中注意力。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>51</ID>
+      <DefaultText>[EN] Glasvahl cups his hands around the shard, his face lit by its frozen glow. "A token from the Beast of Winter himself."
+
+He closes his hands around the frozen crystal. "You've given us a gift that's been denied to us for centuries. Thank you."
+
+He summons the rest of the pale elves, and they gather around the Frost-Hewn Breach.
+[ZH] ​格拉斯法尔双手捧着晶体，他的脸被冷冷的光照亮了。“来自寒冬之兽本人的信物。”
+
+他双手握住了冻结的水晶。“你给了我们几个世纪以来求之不得的礼物。谢谢你。”
+
+他召集来其余的苍精灵，他们聚集在霜削裂隙之前。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>53</ID>
+      <DefaultText>[EN] "So we should live another hundred lifetimes of toil? In devotion to a god who will not even deign to give us a reason?"
+
+He heaves a sigh, clouding the air between you. "We've been faithful to Rymrgand all these generations, and even now, it's his mercy we seek. And these centuries are but the blink of an eye to one who is eternal."
+[ZH] ​“我们愿意再经历上百个轮回的劳苦吗？就为了一个甚至没打算给我们任何解释的神？”
+
+他长长地叹了口气，气氛阴沉下来。“这么多世代以来，我们一直忠诚于睿姆冈，现在我们依然如此，我们仍在寻求他的仁慈。对那些不朽者来说，这些世代不过是一眨眼的事，虽然对我们并非如此。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>54</ID>
+      <DefaultText>[EN] He looks at the drawn, haggard faces of his people. "If it's Rymrgand's will, we'll go back to the White that Wends. Perhaps one day he'll reward our endurance."
+
+They turn to leave, shuffling through Noonfrost's ice-slick halls.
+[ZH] ​他看着他的同胞那些憔悴、疲惫的面孔。“如果回到若移冰地是睿姆冈的意志，那我们就回去。也许会有一天他将奖励我们的忍耐。”
+
+他们转身离去了，慢吞吞地穿过午霜那滑溜溜的大厅。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>56</ID>
+      <DefaultText>[EN] He runs a hand over his neat beard, the frostbitten finger black against his pale hair. "Again? I must focus. Please leave. Quietly, if you don't mind."
+[ZH] ​他用手捋了下整洁的胡须，那节冻坏的黑色小指与他雪白的毛发形成鲜明对比。“又一次了。我必须集中精神。请离开。安静点，如果你不介意的话。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>57</ID>
+      <DefaultText>[EN] "We've come a long way to be here, and many of my clan won't be kind if they catch you here."
+[ZH] ​“我们氏族长途跋涉才来到这里，如果被其他人发现你的话，他们会对你不客气的。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>58</ID>
+      <DefaultText>[EN] "That night, we began Awakening. Experiencing fragments of our past lives - old hatreds, dead passions, tangled memories. It illuminated nothing but the realization that we're doomed to live a thousand pointless lives, never closer to Rymrgand's salvation."
+[ZH] ​“就在那天夜里，我们开始觉醒。回忆起了过去那些轮回中的事——前世的片段浮现而出：旧日的仇怨、逝去的情感、混乱的记忆。我们惊觉不过是度过了上千次毫无意义的轮回，从没一丝会得到睿姆冈救赎的迹象。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>59</ID>
+      <DefaultText>[EN] "Rymrgand's domain. A place where all things are mingled like snowflakes in a blizzard. It's a vortex of such chaos that even the Beast of Winter himself could not calculate the trajectory of the infinite particles of essence there.
+
+"As souls are broken down over successive reincarnations, they become part of the White Void. It is a place where all things find perfect unity and freedom."
+[ZH] ​“睿姆冈的领域。那是万物如雪中乱舞之片般交融的地方。一个浑沌的漩涡，连冬兽本尊都无法计算那里无限肖粹粒子的轨迹。
+
+“随着轮回的重复，灵魂会逐渐分解，最终成为白茫虚空的一部分。在那里，一切达到完美的统一与自由。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>60</ID>
+      <DefaultText>[EN] "Rymrgand, open your way to us..."
+[ZH] ​“睿姆冈，赐予我们道路吧……”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>64</ID>
+      <DefaultText>[EN] The pale elf turns to you, exhaustion written on his elegant face. He rubs one red eye with the heel of his hand, and you notice that his little finger has shriveled to a blackened nub.
+
+"Gods, it's gotten so hard to concentrate." He blinks. "You... you're not one of us. The others won't be fooled if they find you sneaking around."
+[ZH] ​苍精灵转向你，优雅的面孔上写满了倦怠。他用掌根擦了擦红色的眼，你发现他的小指皱缩成了黑黑的一段残根。
+
+“天啊，集中注意力真是件难事。”他眨眨眼。“你……你不是我们中的一员。其他人发现你这样鬼鬼祟祟的，才不会上你的当。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>65</ID>
+      <DefaultText>[EN] "Release your captive, Alwah."
+[ZH] ​“放了俘虏，阿尔瓦。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>66</ID>
+      <DefaultText>[EN] Glasvahl tugs on his beard. "She would bring the Fangs down upon us. She can't leave. Not until our business here is done."
+[ZH] ​格拉斯法尔用力扯了扯胡须。“她会把尖牙带来的。还不能放她走。在我们做完事之前不会放她走的。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>67</ID>
+      <DefaultText>[EN] "As a Shieldbearer of St. Elcga, I've sworn an oath to prevent conflict, not start it. Alwah must know by now that killing you will solve nothing."
+[ZH] ​“作为圣伊尔佳的持盾者，我曾起誓要避免冲突，而不是引发冲突。阿尔瓦现在一定明白，杀了你也解决不了任何问题。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>68</ID>
+      <DefaultText>[EN] "You couldn't have traveled this far without the aid of the Kind Wayfarers. Repay the deed and let me escort her to safety."
+[ZH] ​“你得到善行旅者的帮助了吧，否则走不了这么远。报答他们吧，让我来护送她到安全的地方。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>69</ID>
+      <DefaultText>[EN] "Never mind."
+[ZH] ​“算了。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>70</ID>
+      <DefaultText>[EN] "Then go. Please."
+[ZH] ​“那就走吧。请。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>71</ID>
+      <DefaultText>[EN] "She's not equipped to handle this cold like you and I. She'll die here."
+[ZH] ​“她不像你我那样有齐全的装备，她会被冻死在这里的。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>72</ID>
+      <DefaultText>[EN] "Trust me, they'll certainly come if you keep her here."
+[ZH] ​“相信我，只要她在这儿，他们肯定会来的。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>73</ID>
+      <DefaultText>[EN] The pale elf sorcerer stares at you without blinking. "I see your point. I'll see that the rest of my clan lets you - and the Glanfathan - leave in peace."
+[ZH] ​苍精灵目不转睛地盯着你。“我明白你的意思。我将看着氏族的其他人送你——和那些格兰芬瑟人安静地离去。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>74</ID>
+      <DefaultText>[EN] The pale elf turns to look at you, exhaustion written on his elegant face. He rubs one red eye with the heel of his hand, and you notice that his little finger has shriveled to a blackened nub.
+
+His eyes rise to the carnage around you. "What have you done? This useless slaughter, I..." He looks back at the wall of ice. "Please, just let me finish what we came here to do."
+[ZH] ​苍精灵转身看向你，他优雅的脸上写满了疲惫。他用手掌根揉着一只红眼，你注意到他的小指已经萎缩成焦黑的残肢。
+
+他的目光扫向你周围的血腥场面。“你都做了什么？这毫无意义的屠杀，我……”他望回那堵冰墙。“拜托，就让我完成我们来这里的目的吧。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>75</ID>
+      <DefaultText>[EN] The pale elf turns to look at you, exhaustion written on his elegant face. He rubs one red eye with the heel of his hand, and you notice that his little finger has shriveled to a blackened nub. "What are you doing here? You're not..."
+
+His eyes rise to the carnage around you. "What have you done? This useless slaughter, I..." He looks back at the wall of ice. "Please, just let me finish what we came here to do."
+[ZH] ​苍精灵转身看向你，他优雅的脸上写满了疲惫。他用手掌根揉着一只红眼，你注意到他的小指已经萎缩成焦黑的残肢。“你来这里做什么？你不是……”
+
+他的目光扫向你周围的血腥场面。“你都做了什么？这毫无意义的屠杀，我……”他望回那堵冰墙。“拜托，就让我完成我们来这里的目的吧。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>76</ID>
+      <DefaultText>[EN] His red eyes widen. "You are a man of compassion. Would you trap us here another hundred lifetimes?"
+
+He shakes his head, weariness creeping back into his eyes. "We can't continue like this. We've got to find a way into the White Void."
+[ZH] ​他红色的双眼睁大。“你是有怜悯之心的人。你忍心把我们困在这里，再受百世之苦？”
+
+他摇摇头，眼中的疲态又重了几分。“我们不能再这样下去。我们必须找到通往白茫虚空的办法。”</DefaultText>
+      <FemaleText>[EN] His red eyes widen. "You are a woman of compassion. Would you trap us here another hundred lifetimes?"
+
+He shakes his head, weariness creeping back into his eyes. "We can't continue like this. We've got to find a way into the White Void."
+[ZH] 他红色的双眼睁大。“你是有怜悯之心的人。你忍心把我们困在这里，再受百世之苦？”
+
+他摇摇头，眼中的疲态又重了几分。“我们不能再这样下去。我们必须找到通往白茫虚空的办法。”</FemaleText>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>77</ID>
+      <DefaultText>[EN] His red eyes widen. "Even one as pitiless as you would not trap us here another hundred lifetimes."
+
+He shakes his head, weariness creeping back into his eyes. "We can't continue like this. We've got to find a way into the White Void."
+[ZH] ​他红色的双眼睁大。“即使像你这样无情的人，也不会忍心再把我们困在这里经受上百个无意义的轮回。”
+
+他摇摇头，眼中的疲态又重了几分。“我们不能再这样下去。我们必须找到通往白茫虚空的办法。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>78</ID>
+      <DefaultText>[EN] His red eyes widen. "And trap us here another hundred lifetimes? Even one as impassive as you must see the agony in this existence."
+
+He shakes his head, weariness creeping back into his eyes. "We can't continue like this. We've got to find a way into the White Void."
+[ZH] ​他红色的双眼睁大。“再把我们困在这里受百世之苦？即使像你这样冷漠的人也能体会到这种无意义重复存在的极度痛苦。”
+
+他摇摇头，眼中的疲态又重了几分。“我们不能再这样下去。我们必须找到通往白茫虚空的办法。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>79</ID>
+      <DefaultText>[EN] He laughs, but his eyes do not. "You think that because Rymrgand spoke to you in a dream, you can march in here and tell us about his will? Or that your elegant words will direct our faith? We've followed him - and suffered by him - for almost as long as this temple has stood. Now, we seek the very end that he promises. Do not lecture me about my duties to my god."
+[ZH] ​他露出笑容，但眼里并没有笑意。“你觉得因为睿姆冈在梦里跟你说过话，所以你就能来这里告诉我们他的意志吗？或者用你优雅的言辞给予我们信心？从神殿创建起，我们就已经跟从他——并为他受苦了。现在，我们正在争取他答应过的最终解脱。别跟我长篇大论地谈我对神的责任。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>80</ID>
+      <DefaultText>[EN] "In a way, the White Void is what the Nalpazca seek as well. But for us it is a state of mind. 
+
+"These elves lack imagination. Freedom cannot be enjoyed in oblivion."
+[ZH] ​“在某种程度上，这种白茫虚空也是灵现所寻求的。但对我们来说，这是头脑的一个阶段。
+
+“这些精灵缺乏想像力。在遗忘中是无法找到自由的。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+  </Entries>
+</StringTableFile>

@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="utf-8"?>
+<StringTableFile xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+	<Name>conversations\px1_02_durgans_battery\px1_02_cv_grimoire_vision</Name>
+	<NextEntryID>1</NextEntryID>
+	<EntryCount>12</EntryCount>
+	<Entries>
+
+		<Entry>
+			<ID>1</ID>
+			<DefaultText>​这跟断裂的木杖几乎要被冰雪所掩埋。在你的感应中，这聚集起来的灵魂精粹犹如灯塔一般闪耀。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>2</ID>
+			<DefaultText>​一根断裂的木杖一半掩埋在雪里。你仍然能感应到其周围所聚集的灵魂精粹，它好像是被固定在这里一般。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>3</ID>
+			<DefaultText>​[触碰那根破损的木杖]</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>4</ID>
+			<DefaultText>​[离开]</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>5</ID>
+			<DefaultText>​你使用灵视者的感知来进行探索，这飘荡的灵魂立刻迎了上来，它似乎渴望有人能倾听它的话语。
+
+一股急迫而又恐惧的感觉向你袭来。你的眼前出现了另一番景象，仿佛你进入了另一个时空之中……</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>6</ID>
+			<DefaultText>​[检查该区域]</DefaultText>
+			<FemaleText/>
+		</Entry>
+		
+		<Entry>
+			<ID>8</ID>
+			<DefaultText>​这个营地已经废弃很久了，残存的物体都已被埋在了冰雪之下。这跟木杖似乎是唯一比较显眼的东西。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>9</ID>
+			<DefaultText>​“你觉得爬过一座山就能逃脱我？你就算是漂洋过海我也要抓到你，小偷。”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>10</ID>
+			<DefaultText>​“等等！不！”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		
+		
+		<Entry>
+			<ID>13</ID>
+			<DefaultText>​“求你了，大师，发发慈悲吧！我把魔典藏在了一个安全的地方，我可以直接带你去找它！”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>14</ID>
+			<DefaultText>​“那本书不算什么。如果你学习得再久一点，那你或许就已经理解那一点了。但任何一个敢从我这里偷东西的学徒都休想活着。”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>15</ID>
+			<DefaultText>​“耐高司！大师，我——”</DefaultText>
+			<FemaleText/>
+		</Entry>
+	</Entries>
+</StringTableFile>

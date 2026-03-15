@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="utf-8"?>
+<StringTableFile xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+	<Name>conversations\px2_05_wildernesses\px2_05_cv_sleeping_mercenaries</Name>
+	<NextEntryID>1</NextEntryID>
+	<EntryCount>12</EntryCount>
+	<Entries>
+
+		<Entry>
+			<ID>1</ID>
+			<DefaultText>​一小群苍精灵在床上睡觉。尽管空气很冷，他们看起来睡得很沉，胸膛此起彼伏。
+
+其中一个大声的打着呼噜。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>2</ID>
+			<DefaultText>​[安静的割开他们的喉咙]</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>3</ID>
+			<DefaultText>​[不管他们]</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>4</ID>
+			<DefaultText>​你用手遮住第一个精灵的嘴巴，然后将刀刃刺进他的喉咙，流畅的拉过。他迅速虚弱下去的挣扎几乎没有发出什么声音。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>5</ID>
+			<DefaultText>​你悄悄的向前移动，手中匕首紧握……在最后一刻，精灵的眼睛突然睁开，看见了你。
+
+你迅速的将刀刃刺进他的喉咙——但他警告的尖叫响彻整个营地。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>6</ID>
+			<DefaultText>​你友好的对待其他的精灵佣兵，安静的走过熟睡的精灵。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>7</ID>
+			<DefaultText>​你的同伴倣傚你的动作，在熟睡的佣兵能够叫喊之前结束了他们的生命。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>8</ID>
+			<DefaultText>​剩下的佣兵们乱成一团。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>9</ID>
+			<DefaultText>​[迅速击杀其中一个熟睡的人]</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>10</ID>
+			<DefaultText>​你走向前，抓住最近一个精灵的耳朵，然后拧——
+
+一道尖锐，折断的叫喊和令人不适的嘎吱声之后。精灵在你手中完全松弛下去。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>11</ID>
+			<DefaultText>​你走向前，瞄准，狠狠的挥下你的武器。你听见了武器击中肉里的嘎吱声——佣兵的同伴也听到了。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>12</ID>
+			<DefaultText>​你走向前，抓住最近一个精灵的耳朵，然后试着拧——
+
+他在你手中本能的蠕动，喊叫着警告其他人，然后从你手中挣脱。</DefaultText>
+			<FemaleText/>
+		</Entry>
+	</Entries>
+</StringTableFile>

@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="utf-8"?>
+<StringTableFile xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <Name>quests\px1_00_stalwart_village\px1_00_qst_yduran</Name>
+  <EntryCount>10</EntryCount>
+  <Entries>
+    <Entry>
+      <ID>0</ID>
+      <DefaultText>[EN] Garodh's Chorus
+[ZH] 加洛德的合唱</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>1</ID>
+      <DefaultText>[EN] Find the other pieces of Garodh's helm.
+[ZH] 找到加洛德头盔的剩余部分。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>10000</ID>
+      <DefaultText>[EN] I picked up a piece of a helm and relived part of the childhood of someone named Garodh. For some reason, his soul is unable to return to the Wheel to be reborn, and he thinks that by recovering the rest of his helm and remembering the rest of his tale that he'll be released from his existence.
+[ZH] 我捡起了一个头盔的一部分，并重新体验了某位名叫加洛德的人的童年记忆。由于某些原因，他的灵魂无法返回神轮重生。他相信，只要找回头盔的其余部分并回想起自己完整的过去，他便能从这段存在中获得解脱。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>10001</ID>
+      <DefaultText>[EN] I've located one part of Garodh's helm so far. The other parts are somewhere in the region.
+[ZH] 我已经找到加洛德头盔的一部分。剩余的部分仍散落在这片区域中。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>20000</ID>
+      <DefaultText>[EN] One of the parts of Garodh's helm is somewhere in Stalwart Village. I should ask around about it.
+[ZH] 加洛德头盔的其中一部分位于坚忍村。我应该向当地人打听消息。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>20001</ID>
+      <DefaultText>[EN] A part of Garodh's helm is present somewhere in the lower reaches of the cavern held by the Flames-That-Whisper ogre clan.
+[ZH] 加洛德头盔的一部分据说藏在细语之焰巨魔部族占据的洞窟下层。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>20002</ID>
+      <DefaultText>[EN] I should search the Great Hall of Durgan's Battery for a part of Garodh's helm.
+[ZH] 我应该前往锻钢要塞的主厅寻找加洛德头盔的一部分。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>20003</ID>
+      <DefaultText>[EN] I've recovered two parts of Garodh's Chorus. Only one part still remains.
+[ZH] 我已回收了加洛德的合唱中的两个部件，仅剩最后一部分尚未取得。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>20004</ID>
+      <DefaultText>[EN] Yduran in Stalwart Village has one of the horns of Garodh's helm for sale.
+[ZH] 坚忍村的依德兰拥有加洛德头盔上的一支角，目前正出售中。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>30000</ID>
+      <DefaultText>[EN] I recovered all the parts of Garodh's Chorus and reforged the helm.
+[ZH] 我已集齐加洛德的合唱的所有部分，并成功将这顶头盔重新锻造完成。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+  </Entries>
+</StringTableFile>

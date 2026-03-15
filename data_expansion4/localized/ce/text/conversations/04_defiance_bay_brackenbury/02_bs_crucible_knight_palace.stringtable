@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<StringTableFile xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <Name>conversations\04_defiance_bay_brackenbury\02_bs_crucible_knight_palace</Name>
+  <EntryCount>4</EntryCount>
+  <Entries>
+    <Entry>
+      <ID>1</ID>
+      <DefaultText>[EN] "Captain's furious. Half the watch deserted their posts last night to see that minstrel."
+[ZH] ​“队长很生气。昨晚，一半守卫都擅离职守跑去看卖艺的。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>2</ID>
+      <DefaultText>[EN] "Captain Wenfeld, murdered right in the Palace. Higher-ups suspect the Doemenels, but no one saw a thing."
+[ZH] ​“温菲徳正法官在宫殿内被人杀害。要员怀疑是多伊门内家族干的，但没有人目睹事情经过。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>3</ID>
+      <DefaultText>[EN] "So many refugees come here fleeing the Legacy. I doubt they realize that it's struck us, too."
+[ZH] ​“许多难民为了逃离遗祸，来到这里。也许他们没意识到我们也受遗祸影响。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>4</ID>
+      <DefaultText>[EN] "No matter what goes on out there, the palace is a symbol of local pride for Defiance Bay."
+[ZH] ​“无论外面有什么情况，这宫殿依旧是反抗湾引以为豪的象征。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+  </Entries>
+</StringTableFile>

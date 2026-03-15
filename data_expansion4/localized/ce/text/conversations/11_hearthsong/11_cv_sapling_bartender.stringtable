@@ -1,0 +1,144 @@
+<?xml version="1.0" encoding="utf-8"?>
+<StringTableFile xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <Name>conversations\11_hearthsong\11_cv_sapling_bartender</Name>
+  <EntryCount>19</EntryCount>
+  <Entries>
+    <Entry>
+      <ID>1</ID>
+      <DefaultText>[EN] A middle-aged elven man stands behind the counter of the inn. He has a warm, open face, and smiles pleasantly in greeting as you approach.
+
+"Welcome, welcome." 
+[ZH] ​一个中年精灵站在旅店的柜台后。当你走近时，他露出了开朗善意的笑容，热情地向你打着招呼。
+
+“欢迎，欢迎。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>2</ID>
+      <DefaultText>[EN] "Welcome back. Is there anything I can do for you?" 
+[ZH] ​“欢迎回来。需要我做些什么吗？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>3</ID>
+      <DefaultText>[EN] "I am always glad to see a new face. Take a seat where you like, my friend. It seems to me you've walked a long road. All are welcome here, and those with interesting stories most welcome of all." 
+[ZH] ​“我喜欢看到新面孔。随便坐，我的朋友。看来你走了不短的路。这里欢迎任何人，尤其是那些会说有趣故事的人。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>5</ID>
+      <DefaultText>[EN] "Can I see what you have for sale?" 
+[ZH] ​“你有什么东西出售吗？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>6</ID>
+      <DefaultText>[EN] "I'd like a room, please." 
+[ZH] ​“我想住间房。谢了。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>7</ID>
+      <DefaultText>[EN] [Leave.]
+[ZH] ​[离开]</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>8</ID>
+      <DefaultText>[EN] "Of course. Something with a nice view, yes?" 
+[ZH] ​“当然。看上去很不错，是吗？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>9</ID>
+      <DefaultText>[EN] "I'd like to hire on some help." 
+[ZH] ​“我想雇些人帮忙。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>10</ID>
+      <DefaultText>[EN] "Tell me about this place." 
+[ZH] ​“跟我谈谈这个地方。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>11</ID>
+      <DefaultText>[EN] "Who are you?" 
+[ZH] ​“你是谁？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>12</ID>
+      <DefaultText>[EN] "My name is Ellitherion. They call me 'Haggard Shoes', for all the walking I used to do, and all the boots I wore down. But those days are well behind me. My eyes have seen a great deal, and now my ears get their fill from the travelers who come through here." 
+[ZH] ​“我名叫艾利瑟利昂。有人称我‘烂鞋’，因为我以前漫游过好多地方，磨破了无数双鞋。但那些都是往事了。我已经见识过很多东西了，现在我就在这儿，听过往的客人讲述他们的经历和见识。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>13</ID>
+      <DefaultText>[EN] "Of course." Ellitherion's face brightens. "I founded the inn many years ago, but in many ways its tale begins much earlier. It was while I was returning from a long journey south that I first heard the story of the tree upon which this inn rests." 
+[ZH] ​“当然。”艾利瑟利昂的面孔亮了起来。“很多年以前我建了这个旅店，但与它相关的故事更要早的多。在我从南方的一次漫长旅行中归来时，我第一次听到有关这棵树的故事，而现在旅店就坐落在它里面。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>14</ID>
+      <DefaultText>[EN] "A fine way to spend one's days, to my thinking."
+[ZH] ​“我想那是消磨时光的好办法。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>15</ID>
+      <DefaultText>[EN] "Hundreds of years ago, a strange event occurred. The sky was troubled that night, with many stars falling across the sky, and one of those same stars began to plummet, instead, towards Eora. It fell here - striking a young tree and burying itself within it like a fiery heart." 
+[ZH] ​“数百年前，一件奇怪的事发生了。那是一个夜晚，天空中布满了拖着长长轨迹的流星，不知何故，其中一颗直直地向着艾欧拉飞了过来。它就陨落在了这里——击中了一颗小树，深深地埋在了树干中，就像一颗燃烧的心。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>16</ID>
+      <DefaultText>[EN] "But the tree survived. And over the years, it grew - and grew, and grew, twice as big as its fellows in half the time. Until it reached the size you see now, and grew no more."
+[ZH] ​“但树并没有死去。它不但没有枯萎，反而不停地长啊长——一直长个不停，很短时间就长得比其它同种的树高大两倍。一直长到现在这么大小才停止了生长。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>17</ID>
+      <DefaultText>[EN] "Hearing the tale, I knew I must find the truth. And you see it there - " He gestures towards the large stone at the center of the room. "Around the tree's heart, I built this inn - to welcome all travelers who might look upon it." 
+[ZH] ​“听说了这个故事后，我决定亲自去验证下它是否属实。你看到那块石头了吧——”他朝房间中央一块巨大的石头做了个手势。“环绕着树的心脏，我建起了这间旅店——欢迎游客们来参观它。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>18</ID>
+      <DefaultText>[EN] Kana looks over at the stone, and grins. "A fine story. I'll carry that one home." 
+[ZH] ​卡纳看了看那块石头，咧开嘴笑了。“故事不错。等我回家了可以讲给别人听听。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>19</ID>
+      <DefaultText>[EN] "Many kith come through here seeking work. Here - I will introduce you." 
+[ZH] ​“许多人来这里找工作。嘿——我帮你也介绍个怎么样。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>20</ID>
+      <DefaultText>[EN] "Of course. We offer meals and some supplies. Have a look." 
+[ZH] ​“当然。我们提供饭菜，还有补给品。看看吧。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+  </Entries>
+</StringTableFile>

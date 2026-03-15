@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<StringTableFile xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <Name>conversations\06_stronghold\06_cv_craft_shopkeeper</Name>
+  <EntryCount>4</EntryCount>
+  <Entries>
+    <Entry>
+      <ID>1</ID>
+      <DefaultText>[EN] "Good tidings, my lord! Might I interest you in anything? I offer supplies for the road. I'm sure you'll find many things of use to a hardy traveler such as yourself."
+[ZH] ​“贵安，大人！我的货物有你感兴趣的吗？我提供补给品。我敢肯定像你这种勇敢的冒险家会觉得这里有不少东西能派上用场的。”</DefaultText>
+      <FemaleText>[EN] "Good tidings, my lady! Might I interest you in anything? I offer supplies for the road. I'm sure you'll find many things of use to a hardy traveler such as yourself. One can never be too prepared."
+[ZH] “贵安，女士！我的货物有你感兴趣的吗？我提供补给品。我敢肯定像你这种勇敢的冒险家会觉得这里有不少东西能派上用场的。”</FemaleText>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>4</ID>
+      <DefaultText>[EN] "Let me see what you have." 
+[ZH] ​“我看看你有什么。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>5</ID>
+      <DefaultText>[EN] "Farewell."
+[ZH] ​“再会吧。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>6</ID>
+      <DefaultText>[EN] "Are you in need of supplies, my lord? One can never be too prepared."
+[ZH] ​“你需要补给品吗，大人？做足准备才是王道。”</DefaultText>
+      <FemaleText>[EN] "Are you in need of supplies, my lady? One can never be too prepared."
+[ZH] “你需要补给品吗，女士？做足准备才是王道。”</FemaleText>
+      <GenderNeutralText/>
+    </Entry>
+  </Entries>
+</StringTableFile>

@@ -1,0 +1,712 @@
+<?xml version="1.0" encoding="utf-8"?>
+<StringTableFile xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <Name>conversations\02_defiance_bay_first_fires\02_cv_fyrga</Name>
+  <EntryCount>91</EntryCount>
+  <Entries>
+    <Entry>
+      <ID>1</ID>
+      <DefaultText>[EN] The woman's head is bowed as her lips move in prayer. Just as you approach, you catch her glimpsing at the statue near her. 
+
+She notices you and forces a smile. "Praise be to Magran, and welcome to her temple. How may I be of service?"
+[ZH] 女子低着头，嘴唇微动，虔诚地祷告着。当你走近时，你注意到她瞥了她身旁的雕像一眼。
+
+她注意到你，勉强挤出笑容。“赞美玛珈岚，欢迎来到她的神殿。有什么我可以效劳的吗？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>2</ID>
+      <DefaultText>[EN] Her lips form a rigid grin. "What brings you back to the temple?"
+[ZH] 她的嘴唇形成一个僵硬的笑容。“什么风把你吹回神殿来了？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>3</ID>
+      <DefaultText>[EN] Fyrga nods. "May you be guided and tempered by the Flame."
+[ZH] 菲尔加点点头。“愿你受到火焰的指引和磨练。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>4</ID>
+      <DefaultText>[EN] "Thanks to you, the sacred fires continue to burn around the city."
+[ZH] “多亏了你，圣火能在城市周围灼烧。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>5</ID>
+      <DefaultText>[EN] "Even though I'll be abdicating my role soon, there's plenty of work to do. Finding a successor is no small task."
+[ZH] “尽管我很快会辞去我的职位，但目前还有大量工作要做。找个合适的继任者不是那么容易的。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>6</ID>
+      <DefaultText>[EN] "You seem upset. What's wrong?"
+[ZH] “你好像很心烦。怎么了？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>7</ID>
+      <DefaultText>[EN] "Temple? I thought this was a palace."
+[ZH] “神殿？这里不是宫殿吗？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>8</ID>
+      <DefaultText>[EN] "Goodbye."
+[ZH] “再见。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>9</ID>
+      <DefaultText>[EN] DEBUG: Set Conditions for Quest Resolution = True.
+[ZH] </DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>10</ID>
+      <DefaultText>[EN] Her shoulders slump. "This is about the fires, isn't it?" She puts a hand on your shoulder. "They're just symbols. You can't put your faith in them."
+[ZH] 她耸了耸肩膀。“你是为了圣火而来的，对吧？”她把一只手搭在你的肩上。“那些只是象征。不要把你的信仰寄托在它们上面。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>11</ID>
+      <DefaultText>[EN] "The fires?"
+[ZH] “圣火？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>12</ID>
+      <DefaultText>[EN] "It's both, really. It's the palace from which Duc Aevar governs, but it's also a place of honor and worship for Magran, the goddess who led us to independence and who has always watched over our city..." Her smile falters.
+[ZH] “其实都对。这是德艾瓦公爵治理城市的地方，也是供奉玛珈岚的圣地。女神带领我们赢得了独立，一直眷顾着我们城市……”她的微笑渐渐淡去。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>13</ID>
+      <DefaultText>[EN] [Present the burning stone.] "I journeyed to Searing Falls myself. This is what I found there."
+[ZH] [拿出燃烧的石头]“我去了趟陨星泉。这是我在那里找到的。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>21</ID>
+      <DefaultText>[EN] "Most bright Magran, transform us with your flame..."
+[ZH] “最睿智的玛珈岚，用你的火焰转变我们……”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>22</ID>
+      <DefaultText>[EN] "I've kept them burning steadily for fifteen years, but I haven't been able to conjure them for months now. And people need to see them more than ever these days."
+[ZH] “我让它们稳定燃烧了十五年，但最近几个月我都无法祈祷召唤出火焰了。而人们现在却比以往任何时候都需要看到它们。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>23</ID>
+      <DefaultText>[EN] "This will likely sound so far-fetched to someone like you..."
+[ZH] “这听上去可能会太牵强，尤其对你这样的人……”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>24</ID>
+      <DefaultText>[EN] "There are some things you can know without quite understanding them. If I'm not mistaken, you seem to know what I mean."
+[ZH] “有些事情即便不是很了解也能明白个大概。如果我没弄错，你似乎明白我的意思。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>25</ID>
+      <DefaultText>[EN] "Slow down and tell me what this is about."
+[ZH] “慢点，告诉我这到底怎么回事。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>26</ID>
+      <DefaultText>[EN] "Only symbols? Is that why you're so distressed?"
+[ZH] “只是象征？那你还这么忧虑干嘛？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>27</ID>
+      <DefaultText>[EN] She sighs. "The sacred pyres all around town. You must have seen the statues of the goddess around the city, holding up empty braziers."
+[ZH] 她叹了口气。“是城镇周围的神圣柴堆。你肯定在镇子周围看到过举着空火盆的女神雕像。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>28</ID>
+      <DefaultText>[EN] "No! I just-" She sighs with a hiss like a release of steam.
+[ZH] “不！只是——”她烦躁地叹了口气，像是泄气般地说道。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>29</ID>
+      <DefaultText>[EN] "What does that mean?"
+[ZH] “那是什么意思？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>30</ID>
+      <DefaultText>[EN] "So go light them again. I see plenty of flames here."
+[ZH] “那再去点燃它们啊。这里有这么多火焰。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>31</ID>
+      <DefaultText>[EN] [Shrug.]
+[ZH] [耸肩]</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>32</ID>
+      <DefaultText>[EN] "They don't work that way. They're holy fires."
+[ZH] “不是光点着就行了。那些是神圣之火。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>33</ID>
+      <DefaultText>[EN] "It's my devotions and prayers that keep them lit. But lately, when I try to pray, all I can think about are the Hollowborn all over the city. The grieving families. The refugees."
+
+She shakes her head. "How could Magran allow us to suffer like this? What strength do we gain from a soulless child?"
+[ZH] “是我的奉献和祈祷才使它们一直燃烧。但最近每当我试图祈祷时，我脑子里都是城市中的那些空婴、难民……以及悲伤的家庭。”
+
+她摇摇头。“玛珈岚怎么会让我们受这样的苦？从空婴身上我们能看到什么希望？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>34</ID>
+      <DefaultText>[EN] "And this has shaken your faith?"
+[ZH] “这动摇了你的信念？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>35</ID>
+      <DefaultText>[EN] "Take heart, and don't abandon your faith too easily."
+[ZH] “打起精神，不要太轻易抛弃你的信念。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>36</ID>
+      <DefaultText>[EN] She nods, running her hands through her hair. "But I believe Magran may be speaking to me again." She frowns and casts a quick glance in your direction.
+[ZH] 她点点头，用双手缕了缕头发。“但我相信玛珈岚会再次对我倾述。”她皱了皱眉头，然后朝你瞥了一眼。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>37</ID>
+      <DefaultText>[EN] "You don't seem like the type who has much use for the mysteries of faith, but I can't think of any other way to explain this."
+[ZH] “你似乎是那种对信念的奥秘不太感冒的类型，但我想不出任何其他方式来解释。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>38</ID>
+      <DefaultText>[EN] "You're also devout, aren't you? Surely you can understand what I'm about to tell you."
+[ZH] “你也是虔诚的人，不是吗？你定然能明白我下面要说的话。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>39</ID>
+      <DefaultText>[EN] "Lately, I've been seeing visions. A place in the wilderness with pools filled with sunbursts of color. Strange falls that seem to rise to the heavens even while they splash into the earth."
+
+She raises her hands as if framing an image of her vision. "And behind the falls is a cave. Filled with fire and heat and danger... and some token of my goddess."
+[ZH] “最近，我经常看到幻景。在一片有五彩斑斓的水塘的荒野中的某个地方。瀑布虽然冲进地底，却奇怪地让人感觉是喷上天堂。”
+
+她抬起手，仿佛在描绘幻景的样子。“瀑布后有一个山洞。里面充满了火焰、炽热、危险……还有女神的某个信物。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>40</ID>
+      <DefaultText>[EN] "Well, I can't afford to be so nonchalant. But I believe Magran may be speaking to me again." She frowns and casts a quick glance in your direction.
+[ZH] “好吧，我不能这么灰心，但我相信玛珈岚会再对我倾述。”她皱了皱眉头，然后朝你瞥了一眼。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>41</ID>
+      <DefaultText>[EN] She nods hopefully, her hands clasped together. "You're right. And, fortunately, I believe Magran's been speaking to me again." She casts a quick glance in your direction.
+[ZH] 她怀着希望点点头，双手紧握在一起。“你说得对。幸运的话，我相信玛珈岚很快会再对我倾述的。”她朝你瞥了一眼。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>42</ID>
+      <DefaultText>[EN] "I'd like to know more about the temple here."
+[ZH] “我想知道更多关于神殿的事。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>43</ID>
+      <DefaultText>[EN] "Magran is the most revered goddess among us Dyrwoodans, so it's no surprise that her temple is part of the ducal palace. Her fires symbolize trials, revolutions, and the blazing of new paths, all of which are important to us."
+
+She gestures to the statue. "This is the first of the sacred pyres. When this is lit, so are the rest around the city."
+[ZH] “玛珈岚是我们鹿林人当中最受人尊敬的女神，所以这一点不奇怪，她的神殿是公爵宫的一部分。她的火焰象征着试炼，革命以及通往新道路的荣耀，这些都对我们弥足珍贵。”
+
+她指了指雕像。“这是第一神圣柴堆。只要点燃它，城市中的其他的柴堆都会燃起。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>44</ID>
+      <DefaultText>[EN] "What's the significance of the sacred pyres?"
+[ZH] “神圣柴堆有什么重要意义？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>45</ID>
+      <DefaultText>[EN] "They symbolize Magran's power and guidance. And right now, the people of Defiance Bay need to be assured of her presence." She crosses her arms, staring at the statue.
+
+"Our neighbors in the Vailian Republics see us as superstitious, but we're just sensitive to the signs and warnings of the gods."
+[ZH] “它们象征玛珈岚的力量和指引。眼下反抗湾的人民急需确信她的存在。”她叉起胳膊，盯着雕像。
+
+“我们瓦利亚共和国的邻居认为我们迷信，但我们只是善于体会神的预兆和警示。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>46</ID>
+      <DefaultText>[EN] "They symbolize Magran's power and guidance. And right now, the people of Defiance Bay need to be assured of her presence." She crosses her arms, staring at the statue.
+
+"You Vailians see us as superstitious, but we're just sensitive to the signs and warnings of the gods."
+[ZH] “它们象征玛珈岚的力量和领导力。眼下反抗湾的人民需要确信她的存在。”她叉起胳膊，盯着雕像。
+
+“你们瓦利亚人认为我们迷信，但我们只是善于体会神的预兆和警示。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>47</ID>
+      <DefaultText>[EN] "Something else?"
+[ZH] “还有别的吗？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>48</ID>
+      <DefaultText>[EN] "Are you still having the visions of the falls?"
+[ZH] “你仍然有瀑布的幻景？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>49</ID>
+      <DefaultText>[EN] Her voice is low and quiet. "Yes, and of the cave and... something within. Some small, bright ember of faith guarded by a terrible danger. I only wish I could go myself." She turns a guilty gaze on the statue.
+[ZH] 她的声音低沉而安静。“是的，在山洞……里面的什么。可怕的危险围绕着那微小而明亮的余烬，我真希望我能亲自去那里。”她转身，愧疚地看着雕像。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>50</ID>
+      <DefaultText>[EN] She takes the stone in her hands and gasps. "By the Flame! Do you know what this is?"
+[ZH] 她用双手捧起了石头，呼吸开始变得急促。“圣火在上！你知道这是什么吗？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>51</ID>
+      <DefaultText>[EN] "It's a fragment of the Godhammer bomb."
+[ZH] “这是神锤炸弹的碎片。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>52</ID>
+      <DefaultText>[EN] "No."
+[ZH] “不。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>53</ID>
+      <DefaultText>[EN] "Whatever it is, it sounds like I should have kept it."
+[ZH] “不管是什么，听起来感觉我当初就该把它给私吞了。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>54</ID>
+      <DefaultText>[EN] She turns it in her hands. "This is a piece of the Godhammer bomb. The very weapon that Magran herself helped us build to defeat Waidwen in the Saint's War."
+
+She turns the stone in her hands, gazing into its bright glow.
+[ZH] 她在手中翻弄着它。“这是神锤炸弹的碎片。在圣战中，玛珈岚亲自帮助我们造出的，正是个武器，击败了维德温。”
+
+她端详着手中的石头，凝视着它明亮的光芒。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>55</ID>
+      <DefaultText>[EN] "Yes." She turns it in her hands. "The very weapon that Magran herself helped us build to defeat Waidwen in the Saint's War."
+
+She turns the stone in her hands, gazing into its bright glow.
+[ZH] “对的……是它。”她将手中的石头翻了过来。“这正是圣战时期玛珈岚亲自锻造并帮助我们击败了维德温的武器。”
+
+她端详着手中的石头，凝视着它明亮的光芒。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>56</ID>
+      <DefaultText>[EN] Yet her mouth twists into a frown, and the orange light carves deep shadows across her face. "So why don't I feel any differently? What good does this do?"
+
+Her knuckles whiten as she tightens her fingers around the stone.
+[ZH] 她撇着嘴，脸上的阴影在橙光的照耀下更加浓重。“我怎么不觉得有什么区别？而这又有什么用呢？”
+
+她紧握着石头，指节发白。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>57</ID>
+      <DefaultText>[EN] "You hold part of a weapon designed by a god. The very existence of such a thing should fill you with awe."
+[ZH] “你拥有神所设计的武器的一部分。有了这样一个东西的存在，就足以让人们对你充满敬畏。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>58</ID>
+      <DefaultText>[EN] "Magran is the goddess of trials, and yet you sent me to pursue the vision she gave to you. You proved yourself faithless."
+[ZH] “玛珈岚是掌管试炼的女神，但你却派我去寻找她赐予你的幻景。你证明了自己的信仰毫不坚定。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>59</ID>
+      <DefaultText>[EN] "I don't know what to tell you."
+[ZH] “我不知道该怎么跟你说。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>60</ID>
+      <DefaultText>[EN] Her face relaxes, and her eyes drink in the glowing thing in her hands. "So it does. It's not an answer... but it has meaning." She closes her hands around the stone and tucks it away. "I'd forgotten how important that is."
+[ZH] 她的脸松弛下来，但她的双眼痴痴地望着手中发光的石头。“原来如此。它并不是答案……而是另有深意。”她紧握手中的石头，然后收了起来。“我居然忘记了它有多重要了。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>61</ID>
+      <DefaultText>[EN] "She entrusted the Godhammer to her followers. Perhaps she's trusting them again to end the Legacy."
+[ZH] “她曾经将神锤托付给了她的追随者。也许她还会再次信任他们能终结遗祸。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>62</ID>
+      <DefaultText>[EN] "Transformation through trial." She turns the stone in her hands. "It isn't an easy answer. But I would expect no less from my goddess."
+[ZH] “通过试炼得以浴火重生。”她将手中的石头翻了个身。“这不是个简单的答案，但我不应该不对女神抱有期望。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>63</ID>
+      <DefaultText>[EN] Her expression cracks in anguish. "Was it a test? Or just evidence of what Magran already knew?" She tucks the rock away. "I think I suspected... but I kept hoping for a different answer."
+[ZH] 她的表情因痛苦而崩坏。“那是一次测试？亦或只是玛珈岚已经知道了的证据？”她收起石头。“我觉得我早就猜测到了……但我一直希望能有个不同的答案。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>64</ID>
+      <DefaultText>[EN] "Perhaps there are no answers. None for us mortals, anyhow." She closes her fingers around the stone.
+[ZH] “也许根本没有答案。反正，没有给我们凡人的答案。”她紧紧抓住石头。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>65</ID>
+      <DefaultText>[EN] She looks sadly at the empty-handed statue. "This is the true burden of faith. Not a goddess' challenge, but her absence. Her silence. Or the answer that reveals your own hollow conviction."
+
+She folds her hands in front of her. "It will take weeks still to appoint a suitable successor. In the meantime, I'll serve the people as best I can."
+[ZH] 她伤心地看着两手空空的雕像。“这就是信仰的真正负担。不是因为女神的挑战，而是因为她的缺席。她的沉默。又或者是以一个回应来戳破你空洞的信仰。”
+
+她在她把双手叠在身前。“任命一位合适的继承人还需要几周时间。但在此期间，我会尽我所能为人民服务。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>66</ID>
+      <DefaultText>[EN] As she looks at the statue, a flame springs from its raised hand. "One of the things I have always loved about Magran is her affinity for fire. How it grows and spreads." You feel the warmth from the fire rippling across the room.
+
+"You've given me what I need. I'll make sure to give the people of Defiance Bay the support they need."
+[ZH] 当她看着雕像时，火焰已经在雕像举起的手中翩翩起舞。“我一直深爱玛珈岚着的一点就是她与火的亲和力。使火焰壮大、扩散。”你能从房间里闪耀的火焰中感到温暖。
+
+“你给予了我所需要的帮助。而我也将给予反抗湾的人民所需要的帮助。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>67</ID>
+      <DefaultText>[EN] Bank Node 67
+[ZH] </DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>68</ID>
+      <DefaultText>[EN] Durance grunts with disdain. "What strength do we gain from adversity? From trial and test?
+
+"The fires don't wither because she lacks in faith, they wither because she does not understand how to be faithful to a whore.
+
+"A whore wants neither praise nor devotion. A whore wants to be compensated for her services, and Magran is paid and pleasured in sweat and struggle and pain. This... mewling imbecile is unworthy of Magran's womanly heat."
+[ZH] 杜兰斯不屑地嘟哝着。“逆境和考验？你以为这些东西能带给我们什么力量？
+
+“火焰熄灭不是因为她缺乏信仰，而是因为她不知道该如何对一个婊子忠诚。
+
+“那些赞美和奉献对个婊子有什么意义？婊子要的是她服务的报酬，而玛珈岚要的就是你的汗水、你的奋斗、你的痛苦。而这个……哭哭啼啼的白痴根本不配玛珈岚的青睐。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>69</ID>
+      <DefaultText>[EN] Bank Node 69
+[ZH] </DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>70</ID>
+      <DefaultText>[EN] "Hnh. Worthless, like so many of Magran's flock. Afraid of her god's tests. If Magran speaks to her, it is to hasten an end to a hypocrite's life, and this vision is surely a deathtrap for the weak."
+[ZH] “哼。一文不值，就像许多玛珈岚的教徒一样。他们害怕神的考验。如果玛珈岚找她倾述，那定然是为了加速终结某些虚伪者的生命，而这幻景无疑是对弱者的死亡陷阱。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>71</ID>
+      <DefaultText>[EN] "Not sure how fulfilling it'd be for her if someone else follows her dreams. But the roads aren't safe for anyone these days. Maybe it's better if we do it."
+[ZH] “要是还有其他人跟能随她的梦想，不知道她会陶醉成什么样。但这些天路上确实很不太平。或许我们去会更好。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>72</ID>
+      <DefaultText>[EN] Sagani's painted brow furrows. "An uncertain mission with no clear outcome. I can understand her confusion. Still, it seems odd that she would send us when the vision is clearly hers."
+[ZH] 萨佳妮皱起画过的眉毛。“一个没有结果也没有原因的任务，我能理解她的困惑。不过，既然是她看见的幻景为何又要派我们去，这有点奇怪。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>73</ID>
+      <DefaultText>[EN] "I place no great faith in visions, I'll admit, but this one intrigues me." Kana bares his teeth in a wide grin. "Perhaps we can find this boon. I'm sure Fyrga would be pleased, and perhaps Magran will look favorably upon our own trials." 
+[ZH] “通常我对幻景不会抱太大的希望，但我承认这次的行动令我非常着迷。”卡纳露出牙咧大嘴笑着。“也许我们能找到这个宝贝。我相信菲尔加会很高兴，没准玛珈岚会在我们自己的试炼中给与恩宠。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>74</ID>
+      <DefaultText>[EN] Bank Node 74
+[ZH] </DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>75</ID>
+      <DefaultText>[EN] "It's weird, seeing it right in front of you like that. Before it was... just stories. Never seemed real."
+[ZH] “看到它就这样出现在你的面前，感觉怪怪的。原本它……只是故事而已，从来都没有真实感。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>76</ID>
+      <DefaultText>[EN] "The work of gods and kith, both. " Kana regards the stone thoughtfully. "No meager relic." 
+[ZH] “众神和人类共同的杰作。”卡纳若有所思地看着石头。“不凡的遗物。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>77</ID>
+      <DefaultText>[EN] Bank Node 77
+[ZH] </DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>78</ID>
+      <DefaultText>[EN] "It's weird, seeing it right in front of you like that. Before it was... just stories. Never seemed real."
+[ZH] “看到它就这样出现在你的面前，感觉怪怪的。原本它……只是故事而已，从来都没有真实感。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>79</ID>
+      <DefaultText>[EN] "In Rauatai we have cannon, explosives, bombs... but this is a work of a different kind." Kana regards the stone thoughtfully. "A piece of history. Is this not the sign you sought?"
+[ZH] “在努瓦泰我们有大炮，炸药，炸弹……但这是不同风格的作品。”卡纳若有所思地看着石头。“历史的片段……这不正是你所追寻的吗？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>80</ID>
+      <DefaultText>[EN] Bank Node 80
+[ZH] </DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>81</ID>
+      <DefaultText>[EN] "Hnh. Meaning. She has no idea what it means. What it represents. What went into it."
+[ZH] “哈。含意？她根本不知道这意味着什么，代表什么，有什么来头。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>82</ID>
+      <DefaultText>[EN] Bank Node 82
+[ZH] </DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>83</ID>
+      <DefaultText>[EN] "Everyone's trial comes. There is no avoiding it. To avoid it is to fail it. Her weakness shows plain as the relic's glow. She may have worn the robes of Magran, but she never followed her.
+
+"Lost in the darkness, this one. Do not forget what it looks like."
+[ZH] “每个人都有自己的试炼，回避不了，回避就等于失败。她的软弱在遗物的光芒下暴露无遗。或许她确实是穿着玛珈岚的长袍，但她从来都不是玛珈岚的信徒。
+
+“这个人已经迷失在了黑暗中，不要忘记她是怎么迷失自我的。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>84</ID>
+      <DefaultText>[EN] Bank Node 84
+[ZH] </DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>85</ID>
+      <DefaultText>[EN] "This woman hasn't been tried at all! Would that we were alone, I would take it upon myself to instill REAL transformation."
+[ZH] “这个女人根本没被考验！假如就只有我们自己，我会亲自为灌输*真正*的转变而接受考验。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>86</ID>
+      <DefaultText>[EN] Bank Node 86
+[ZH] </DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>87</ID>
+      <DefaultText>[EN] "None for those who do not freely submit to the trial, nor have the good fortune to have it forced upon them.
+
+"She is an empty mantle, rejected by a god that DEMANDS of her followers. If Magran has any pity she will put this one down like a frothing mongrel."
+[ZH] “除了那些不愿屈服于试炼的人，还有就是走运到没有被强迫参与的人。
+
+“她是个空壳，为了那些所谓的追随者们的要求而被神拒绝。如果玛珈岚还有一丝怜惜，她就会像对付虚伪的杂种一样消灭她。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>88</ID>
+      <DefaultText>[EN] "Now, let me give you something you might need." She disappears, returning quickly with something in her hands. "A weapon worthy of the goddess herself. Please accept it as thanks for your service to Magran. And to me."
+[ZH] “等等，有件东西你或许能用上。”她离开了一会，很快又拿着什么回来了。“这是一把和女神相称的武器，作为帮助玛珈岚以及我的感谢，请务必收下。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>89</ID>
+      <DefaultText>[EN] She sighs again. "Wait here a moment." She disappears and quickly returns with something in her hands. "I'm no longer fit to wield this, but perhaps it can serve you. Besides, I do owe you some thanks for the service you've performed."
+[ZH] 她又叹了口气。“在这里稍等。”她离开了，然后很快又拿着什么东西回来了。“我已不配再拥有这件武器，但它也许能为你所用。再说，你为这里作出的贡献确实值得奖赏。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>90</ID>
+      <DefaultText>[EN] "Thankfully, no. Now that my faith has been restored, my dreams have been peaceful."
+[ZH] “幸好不用。既然我的信仰已经恢复了，我的梦想一直很平静。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>91</ID>
+      <DefaultText>[EN] "I've thought about it often and wondered at the things I should have done differently. But no, I fear Magran has stopped speaking to me all together."
+[ZH] “我经常回想，纠结自己做过却不该这么做的事。但不，我怕玛珈岚不会再找我倾述了。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>92</ID>
+      <DefaultText>[EN] "Thank you. Farewell."
+[ZH] “谢谢。再会吧。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>93</ID>
+      <DefaultText>[EN] "I know there's something there. But where it is, or how I'd get there..." She shakes her head.
+
+"I've been meaning to ask around at the expedition hall to see if anyone recognizes the description. To be honest, though, I don't know what I'd do even if I found the place."
+[ZH] “我知道，那里有什么东西。但它在哪里，或我如何到那……”她摇摇头。
+
+“我一直在探险大厅到处打听，看是否有人认识出我描述的地方。但说实话，即使我找到了那地方，我也不知道该做什么。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>94</ID>
+      <DefaultText>[EN] "I place no great faith in visions, but... Perhaps we could help her, [Player Name]. I would give much to have an answer to my own doubts." 
+[ZH] “我对幻景不抱太大希望，但是……也许我们可以帮助她，[Player Name]。为了我自己的疑惑能得到答案，我也会愿意付出许多。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>95</ID>
+      <DefaultText>[EN] Her hair is unkempt, and her eyes are hollow with sleeplessness. "I'm afraid we're out of bandages and ointments, but the doors will remain open for any who seek guidance or sanctuary."
+[ZH] 她的头发蓬乱，双眼空心一副失眠的样子。“我们已经没绷带和药膏了，但大门还继续为寻求指引和庇护所的人敞开着。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>96</ID>
+      <DefaultText>[EN] She gives you a hollow laugh. "Where should I begin? Rioters nearly burn down the city, and now people turn to me for answers. As if I know anything about politics. Or enforcing the peace. Just because there were fires..."
+
+She shakes her head. "And on top of that, the sacred fires are still out. I try to tell people they're just a symbol, but that hardly seems to make a difference."
+[ZH] 她朝你干笑了一下。“那我该从哪里着手？现在暴徒们几乎烧毁了整个城市，而人们都来找我寻求答案。搞得好像我懂政治，能采取措施维持和平一样。就因为玛珈岚是火焰的女神……”
+
+她摇摇头。“但问题是，圣火始终没有复燃。我试图告诉他们这只是一个象征，但似乎很难扭转他们的观念。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>97</ID>
+      <DefaultText>[EN] "Transformation through trial." She turns the stone in her hands. "We've certainly seen the beginnings of that in recent days."
+[ZH] “通过试炼以得到转变。”她将手中的石头翻了个身。“现在我们无疑看到开端了。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>98</ID>
+      <DefaultText>[EN] "You follow the deeper mysteries of the world, don't you? Perhaps you can understand what I'm about to tell you."
+[ZH] “你一直关注着这个世界中更深层次的奥秘，不是吗？那你应该能明白我下面说的话。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+  </Entries>
+</StringTableFile>

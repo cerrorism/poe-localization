@@ -1,0 +1,235 @@
+<?xml version="1.0" encoding="utf-8"?>
+<StringTableFile xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <Name>conversations\15_yenwood\15_cv_mob</Name>
+  <EntryCount>32</EntryCount>
+  <Entries>
+    <Entry>
+      <ID>1</ID>
+      <DefaultText>[EN] "I wouldn't pay, so they set my crops on fire. When my boy tried to stop 'em, they knocked him over the head. He's alive, but he can't think straight no more."
+[ZH] “我不肯交钱，他们就烧了我的田。我的孩子想阻止他们，结果被打到脑袋开花。虽然还活着，可脑子就不对了。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>2</ID>
+      <DefaultText>[EN] "Your boy got lucky. My guards - good men both - got put to the sword after they'd surrendered. I paid those thugs what they wanted, but they still took everything I had!"
+[ZH] “你那孩子还算走运。我的两位守卫——都是忠诚好人——投降后还是被乱刀砍死。我给了那些恶棍他们要的钱，可他们还是把我家洗劫一空！”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>3</ID>
+      <DefaultText>[EN] "There he is!" A woman points at you, and all eyes in the crowd turn their hostile gazes upon you.
+[ZH] “他来了！”有个女人指着你，全场人立刻转头，满眼怒意地盯着你。</DefaultText>
+      <FemaleText>[EN] "There she is!" A woman points at you, and all eyes in the crowd turn their hostile gazes upon you.
+[ZH] “她来了！”有个女人指着你，全场人立刻转头，满眼怒意地盯着你。</FemaleText>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>4</ID>
+      <DefaultText>[EN] "What's going on here?"
+[ZH] “这儿发生什么了？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>5</ID>
+      <DefaultText>[EN] "Can I help you people with something?"
+[ZH] “我能帮你们什么忙吗？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>6</ID>
+      <DefaultText>[EN] "We want justice! You've been terrorizing us, and we won't stand for it any longer."
+[ZH] “我们要的是公道！你的人一直在欺压我们，我们忍无可忍了！”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>7</ID>
+      <DefaultText>[EN] "We don't need help, we just want you to leave us alone! We want justice!"
+[ZH] “我们不需要帮忙！我们只想你别再来折磨我们！”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>8</ID>
+      <DefaultText>[EN] "Go on."
+[ZH] “继续。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>9</ID>
+      <DefaultText>[EN] "You sent your men to my farm to collect a 'crop tax', saying we was overdue."
+[ZH] “你派你的人到我农场来，说什么欠了‘田税’。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>10</ID>
+      <DefaultText>[EN] "For me, it was a road toll. I've been traveling up and down this way for years, and this was the first I've heard of such a thing."
+[ZH] “我这边是路税。我这条路走了几十年，头一次听说要收什么路税！”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>11</ID>
+      <DefaultText>[EN] "What makes you think I sent these men?"
+[ZH] “你们为什么认为他们是我的手下？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>12</ID>
+      <DefaultText>[EN] Other people in the crowd chime in with similar stories.
+[ZH] 其他人也七嘴八舌地喊着类似的遭遇。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>13</ID>
+      <DefaultText>[EN] "Those weren't my men."
+[ZH] “那些不是我的人。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>14</ID>
+      <DefaultText>[EN] "They said they were acting on orders from the lord of Caed Nua. That's you!"
+[ZH] “他们说自己是努亚堡领主领主派来的——那不就是你吗！”</DefaultText>
+      <FemaleText>[EN] "They said they were acting on orders from the lady of Caed Nua. That's you!"
+[ZH] “他们说自己是努亚堡女主人派来的——那不就是你吗！”</FemaleText>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>15</ID>
+      <DefaultText>[EN] "Then who were they? They weren't no common bandits."
+[ZH] “那他们是谁？看样子不像是普通的盗贼。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>16</ID>
+      <DefaultText>[EN] [Give 500 cp.] "Here, for all of you."
+[ZH] [付500铜币]“这是给你们所有人的。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>17</ID>
+      <DefaultText>[EN] "If this happens again, it's not on my orders. You heard it directly from me."
+[ZH] “我要你们听清楚：若这种事再发生，绝不是奉我的命令。这话我亲口说的。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>18</ID>
+      <DefaultText>[EN] "Say we believe you - what about what we've lost? What about my crops?"
+[ZH] “就算我们信你——那我们的损失怎么办？我的田怎么办？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>19</ID>
+      <DefaultText>[EN] "And my goods? And the families of my guards?"
+[ZH] “还有我的货物？还有我的守卫的家人？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>20</ID>
+      <DefaultText>[EN] [Give 100 cp.] "Take this."
+[ZH] [付100铜币]“拿上这些。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>21</ID>
+      <DefaultText>[EN] "Thank you, milord." The coins are quickly distributed among the villagers. The villagers bow to you, then disperse.
+[ZH] “谢谢你，大人。”钱币很快就被村民们分发了。村民向你鞠躬，然后离开了。</DefaultText>
+      <FemaleText>[EN] "Thank you, milady." The coins are quickly distributed among the villagers. The villagers bow to you, then disperse.
+[ZH] “谢谢你，女士。”钱币很快就被村民们分发了。村民向你鞠躬，然后离开了。</FemaleText>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>22</ID>
+      <DefaultText>[EN] [Give 1000 cp.] "Share this amongst yourselves."
+[ZH] [付1000铜币]“你们分了这些。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>23</ID>
+      <DefaultText>[EN] "Leave before I hang the lot of you from Caed Nua's walls."
+[ZH] “趁我还没把你们挂在努亚堡墙上赶紧离开。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>24</ID>
+      <DefaultText>[EN] "I'll make these men face justice - you can count on it."
+[ZH] “我会让那些人受到制裁的——我说话算话。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>25</ID>
+      <DefaultText>[EN] The crowd mutters but avoids meeting your eyes as they disperse.
+[ZH] 人们小声抱怨着，不过散开的时候躲过了和你眼神接触。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>26</ID>
+      <DefaultText>[EN] "I don't care about your idiot son or your trade goods. Get out of my keep."
+[ZH] “我才不在乎你那个愚蠢的儿子，以及你的交易货物。滚出我的要塞。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>27</ID>
+      <DefaultText>[EN] "Most generous of you, milord." The villagers nod and smile at you, uttering thanks as they distribute the coins between them.
+[ZH] “哎呀，领主大人您真是仁厚。”村民们点头致谢，脸上露出些微笑意，开始将铜板分发给彼此。</DefaultText>
+      <FemaleText>[EN] "Most generous of you, milady." The villagers nod and smile at you, uttering thanks as they distribute the coins between them.
+[ZH] “哎呀，领主夫人您真是仁厚。”村民们点头致谢，脸上露出些微笑意，开始将铜板分发给彼此。</FemaleText>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>28</ID>
+      <DefaultText>[EN] [Walk away.]
+[ZH] [走开]</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>29</ID>
+      <DefaultText>[EN] He looks like he's about to say something, but thinks better of it and settles for a curt bow instead. The coins are quickly distributed among the crowd and they disperse without another word.
+[ZH] 他似乎想说点什么，不过稍作思考后仅仅鞠了一躬。人群很快就把钱币分完了，然后他们便消失了，一句话也没有说。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>30</ID>
+      <DefaultText>[EN] "We appreciate that, but... can you offer us any compensation? Just a little to help us get by, of course." He clears his throat and looks at you expectantly.
+[ZH] “我们十分感激，可是……你能给我们一些补偿吗？只要一点点，过得去就行。”他清了清嗓子，期待地看着你。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>32</ID>
+      <DefaultText>[EN] "Choose your next words carefully."
+[ZH] “你说话要小心些。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>33</ID>
+      <DefaultText>[EN] The group eyes you warily. After a few moments one man in the group elbows another. The second man takes a deep breath and straightens his stance before speaking.
+[ZH] 人们警惕地看着你，一会儿之后，一个人用手肘戳了戳另一个。第二个人深吸一口气，站了出来开始说话。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+  </Entries>
+</StringTableFile>

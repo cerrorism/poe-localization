@@ -1,0 +1,706 @@
+<?xml version="1.0" encoding="utf-8"?>
+<StringTableFile xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+	<Name>conversations\px1_01_ogre_camp\px1_01_si_chute</Name>
+	<NextEntryID>1</NextEntryID>
+	<EntryCount>104</EntryCount>
+	<Entries>
+		<Entry>
+			<ID>1</ID>
+			<DefaultText>​一道宽阔的竖井蜿蜒深入地下。井口周围散落着垃圾和啃剩的尸骸，但井壁深处闪烁着微弱的光点。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>2</ID>
+			<DefaultText>[固定爪钩]</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>3</ID>
+			<DefaultText>[离开]</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>4</ID>
+			<DefaultText>[从绳子上爬下]</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>5</ID>
+			<DefaultText>​抵御了宝藏的诱惑之后，你继续顺着斜道而下。开阔的洞穴再次收窄，变成一条倾斜的隧道。
+
+下方传来的光线将冰层映照成海蓝色。你快要到出口了。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>6</ID>
+			<DefaultText>​在接近出口时，斜道的墙壁也渐渐向你围拢。脚下的立足点再次变得光滑而稀落。
+
+[SkillCheck 0]勉强抓着绳索，在脱离隧道进入开阔洞穴前，扭伤了一边肩膀。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>7</ID>
+			<DefaultText>​你将爪钩牢牢系在那根坚实的石笋上，反复拉紧确认稳固无虞。
+
+它稳稳地固定住了，你将绳索的另一端甩入滑道的黑暗深处。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>8</ID>
+			<DefaultText>[试图徒手下到斜道]</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>9</ID>
+			<DefaultText>​你在冰上找到了足够多的裂痕和支点让你能够挑选下降的路线，并且安全地到达了底部。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>10</ID>
+			<DefaultText>​你继续顺着斜道而下。宽广的洞穴再一次缩小成了倾斜的地道。
+
+下方传来的光线将冰层映照成海蓝色。你快要到出口了。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>12</ID>
+			<DefaultText>​然而斜道消失在了黑暗之中。朝着深处窥视，你能看到的只有零散的枯骨和结冰的污泥。
+
+从斜道飘来了一股腐肉的恶臭。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>13</ID>
+			<DefaultText>[检查周遭环境]</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>14</ID>
+			<DefaultText>​冰层覆盖着竖井内壁，光滑而湿冷，难以抓稳。深处传来微弱的回音，显示井底极为深远。
+
+然而，你注意到附近有一根粗壮的石笋。它看起来足够坚固，可以固定住绳索和爪钩。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>15</ID>
+			<DefaultText>​你抓住绳索，双脚试图踩稳滑不留足的冰面，小心翼翼地往下移动，寻找冰壁上粗糙或凹凸的地方落脚。
+
+几分钟后，井口已完全消失在头顶之上。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>16</ID>
+			<DefaultText>​这趟下行考验的不是体力，而是耐心，你必须精挑细选每一步落脚处。
+
+直到竖井逐渐敞开为一座宽广的洞窟，你依然一寸寸往下移动，半麻木的手指紧紧缠绕着绳索。你仍然看不到底部。
+
+但当你环顾四周时，一道微光从你侧边闪过，引起你的注意。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>17</ID>
+			<DefaultText>[爬回斜道缺口]</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>18</ID>
+			<DefaultText>[荡绳抓住岩棚]</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>19</ID>
+			<DefaultText>[从绳子上爬下]</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>20</ID>
+			<DefaultText>​你决定爬回绳索。
+
+头顶的亮光指引着你，并且你在回去的路上找到了稳定的立足点。
+
+几分钟后，你回到了洞穴，脚下是安稳的地面，身后则是斜道。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>21</ID>
+			<DefaultText>​你左右摆动身体，积蓄动量。绳索在不断增大的压力下嘎吱作响，但岩棚几乎触手可及。
+
+你再次荡出。
+
+当你的手指刷过突出岩架时，一声巨响沿着滑道回荡而下，绳索在你的体重下松脱了。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>22</ID>
+			<DefaultText>​你望向井壁，发现一处突出的岩棚隐匿于侧壁，几具骸骨堆积于其上，骨缝间有什么东西在闪光。
+
+那岩棚的边缘与你相距不远，你或许可以荡过去。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>23</ID>
+			<DefaultText>[再次尝试够到岩架]</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>24</ID>
+			<DefaultText>​在确信绳索足够坚固之后，你蹬起脚让绳索再次摆荡起来。
+
+你加快了速度，并且不一会凸起部分就到了差不多够得着的范围。
+
+最后你抓住了边缘把自己拉了起来，就在一堆骷髅旁边。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>25</ID>
+			<DefaultText>​尽管有风险，你还是决定再次尝试够到岩架。你用力摆动双腿，让绳索再次荡起来。
+
+你迅速加快速度，准备伸手去抓突出岩架。
+
+上方传来一声金属碰撞的巨响。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>26</ID>
+			<DefaultText>​[小心地爬上绳索并重新固定钩子]</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>27</ID>
+			<DefaultText>​你决定将钩子固定到一个新的支撑点上。
+
+从这里你无法判断绳索是否牢固，但你怀疑任何突然的重心变化或摸索都可能让绳索松脱，让你坠落下去。
+
+你会派谁去爬绳索并固定爪钩？</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>28</ID>
+			<DefaultText>[亲自爬上去固定爪钩]</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>29</ID>
+			<DefaultText>[派遣[Slot 0]]</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>30</ID>
+			<DefaultText>[派遣[Slot 1]]</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>31</ID>
+			<DefaultText>[派遣[Slot 2]]</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>32</ID>
+			<DefaultText>[派遣[Slot 3]]</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>33</ID>
+			<DefaultText>[派遣[Slot 4]]</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>34</ID>
+			<DefaultText>[派遣[Slot 5]]</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>35</ID>
+			<DefaultText>[干别的事]</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>36</ID>
+			<DefaultText>​你开始沿着绳索向上攀爬。
+
+绳索在每一次拉动下都嘎吱作响，但你灵巧的双手和敏捷的动作使其保持稳定。
+
+经过巨大的努力，你到达了滑道顶部。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>37</ID>
+			<DefaultText>​石笋的顶端已经断裂，你的爪钩勉强挂在残余部分上。
+
+你小心地将钩子放低，插入石笋厚实的底部，将其牢固地楔入到位。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>38</ID>
+			<DefaultText>​你开始沿着绳索向上攀爬。
+
+绳索在每一次拉动下都嘎吱作响。你尽力保持绳索稳定，但当你奋力向上爬时，仍感觉它在晃动和移位。
+
+突然，绳索从上方的固定点滑脱了。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>39</ID>
+			<DefaultText>​[Slot 0]开始沿着绳索向上攀爬。
+
+绳索在每一次拉动下都嘎吱作响，但[Slot 0]灵巧的双手和敏捷的动作使其保持稳定。
+
+经过巨大的努力，[Slot 0]到达了斜道的顶部。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>40</ID>
+			<DefaultText>​石笋的顶端已经断裂，爪钩勉强挂在残余部分上。
+
+[Slot 0]小心地将钩子放低，插入石笋厚实的底部，将其牢固地楔入到位。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>41</ID>
+			<DefaultText>​钩子从你上方的固定点脱落。
+            
+你速度越来越快，风声在耳边呼啸，一声尖叫从喉咙里撕裂而出。
+
+你猛烈撞上锯齿状的岩石和坚硬的冰层，在狭窄的隧道中翻滚下坠，周围的世界天旋地转。随着最后一声巨响，滑道将你甩进了一个开阔的洞穴。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>42</ID>
+			<DefaultText>​你看着[Slot 0]沿着绳索向上爬。
+
+绳索在每一次拉动下都嘎吱作响。[Slot 0]试图保持绳索稳定，但它剧烈地晃动着。
+
+突然，绳索滑脱了。你听到[Slot 0]咒骂了一声。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>43</ID>
+			<DefaultText>​[Slot 1]开始沿着绳索向上攀爬。
+
+它每次拉扯都会嘎吱作响，但[Slot 1]灵巧的双手和敏捷的动作使其保持稳定。
+
+经过巨大的努力，[Slot 1]到达了斜道的顶部。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>44</ID>
+			<DefaultText>​石笋的顶端已经断裂，爪钩勉强挂在残余部分上。
+
+[Slot 1]小心地将钩子放低，插入石笋厚实的底部，将其牢固地楔入到位。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>45</ID>
+			<DefaultText>​你看着[Slot 1]沿着绳索向上爬。
+
+绳索在每一次拉动下都嘎吱作响。[Slot 1]试图保持绳索稳定，但它剧烈地晃动着。
+
+突然，绳索滑脱了。你听到[Slot 1]咒骂了一声。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>46</ID>
+			<DefaultText>​[Slot 2]开始沿着绳索向上攀爬。
+
+它每次拉扯都会嘎吱作响，但[Slot 2]灵巧的双手和敏捷的动作使其保持稳定。
+
+经过巨大的努力，[Slot 2]到达了斜道的顶部。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>47</ID>
+			<DefaultText>​石笋的顶端已经断裂，爪钩勉强挂在残余部分上。
+
+[Slot 2]小心地将钩子放低，插入石笋厚实的底部，将其牢固地楔入到位。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>48</ID>
+			<DefaultText>​你看着[Slot 2]沿着绳索向上爬。
+
+绳索在每一次拉动下都嘎吱作响。[Slot 2]试图保持绳索稳定，但它剧烈地晃动着。
+
+突然，绳索滑脱了。你听到[Slot 2]咒骂了一声。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>49</ID>
+			<DefaultText>​[Slot 3]开始沿着绳索向上攀爬。
+
+它每次拉扯都会嘎吱作响，但[Slot 3]灵巧的双手和敏捷的动作使其保持稳定。
+
+经过巨大的努力，[Slot 3]到达了斜道的顶部。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>50</ID>
+			<DefaultText>​石笋的顶端已经断裂，爪钩勉强挂在残余部分上。
+
+[Slot 3]小心地将钩子放低，插入石笋厚实的底部，将其牢固地楔入到位。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>51</ID>
+			<DefaultText>​你看着[Slot 3]沿着绳索向上爬。
+
+绳索在每一次拉动下都嘎吱作响。[Slot 3]试图保持绳索稳定，但它剧烈地晃动着。
+
+突然，绳索滑脱了。你听到[Slot 3]咒骂了一声。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>52</ID>
+			<DefaultText>​[Slot 4]开始沿着绳索向上攀爬。
+
+它每次拉扯都会嘎吱作响，但[Slot 4]灵巧的双手和敏捷的动作使其保持稳定。
+
+经过巨大的努力，[Slot 4]到达了斜道的顶部。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>53</ID>
+			<DefaultText>​石笋的顶端已经断裂，爪钩勉强挂在残余部分上。
+
+[Slot 4]小心地将钩子放低，插入石笋厚实的底部，将其牢固地楔入到位。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>54</ID>
+			<DefaultText>​你看着[Slot 4]沿着绳索向上爬。
+
+绳索在每一次拉动下都嘎吱作响。[Slot 4]试图保持绳索稳定，但它剧烈地晃动着。
+
+突然，绳索滑脱了。你听到[Slot 4]咒骂了一声。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>55</ID>
+			<DefaultText>​[Slot 5]开始沿着绳索向上攀爬。
+
+它每次拉扯都会嘎吱作响，但[Slot 5]灵巧的双手和敏捷的动作使其保持稳定。
+
+经过巨大的努力，[Slot 5]到达了斜道的顶部。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>56</ID>
+			<DefaultText>​石笋的顶端已经断裂，爪钩勉强挂在残余部分上。
+
+[Slot 5]小心地将钩子放低，插入石笋厚实的底部，将其牢固地楔入到位。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>57</ID>
+			<DefaultText>​你看着[Slot 5]沿着绳索向上爬。
+
+绳索在每一次拉动下都嘎吱作响。[Slot 5]试图保持绳索稳定，但它剧烈地晃动着。
+
+突然，绳索滑脱了。你听到[Slot 5]咒骂了一声。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>58</ID>
+			<DefaultText>​你不确定绳索还能撑多久，决定将所有人带出井口。
+
+当你的队伍攀爬时，绳索晃动着并嘎吱作响。突然，你感觉它猛地一抖。
+
+绳索下滑了几寸。它再次固定住了，但你认为如果你们同时尝试爬出去，它将无法承受。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>59</ID>
+			<DefaultText>​你不确定绳索还能撑多久，决定爬回上面。
+
+当你攀爬时，绳索晃动着并嘎吱作响。突然，你感觉它猛地一抖。
+
+绳索下滑了几寸。它再次固定住了，但你不认为它能承受一次笨拙的攀爬。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>60</ID>
+			<DefaultText>​[小心地爬升并离开斜道]</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>61</ID>
+			<DefaultText>​你开始沿着绳索向上攀爬。
+
+绳索在每一次拉动下都嘎吱作响，但是你灵巧的双手和敏捷的动作使其保持稳定。
+
+经过巨大的努力，你到达了斜道的顶部。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>62</ID>
+			<DefaultText>​你经历了一段惊慌失措的自由落体，随后绳索再次被卡住。
+
+你看不到井口顶部，但你猜测你的爪钩刚好钩住了上方冰层的某处边缘。
+
+它撑住了。至少现在是。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>63</ID>
+			<DefaultText>​鉴于你的爪钩在上方的冰层上抓得不牢，你决定尽快下降。
+
+你小心翼翼地沿着绳索滑下，同时努力保持稳定。绳索似乎撑住了。开阔的洞穴再次收窄，变成一条倾斜的隧道。
+
+下方传来的光线将冰层映照成海蓝色。你快要到出口了。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>64</ID>
+			<DefaultText>​当你接近出口时，滑道墙壁再次在你周围收拢。落脚点再次变得湿滑而稀疏。
+
+[SkillCheck 0]在冰上滑了一跤。突如其来的动作猛地拉扯了绳索。绳索嘎吱作响，上方远处传来一声金属巨响。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>65</ID>
+			<DefaultText>​钩子松脱了。
+
+你向下坠落，风声在耳边呼啸，一声尖叫从喉咙里撕裂而出。
+
+你猛烈撞上锯齿状的岩石和坚硬的冰层，在狭窄的隧道中翻滚下坠，周围的世界天旋地转。随着最后一声巨响，滑道将你甩进了一个开阔的洞穴。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>66</ID>
+			<DefaultText>​你向洞穴尽头的斜道靠近。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>67</ID>
+			<DefaultText>​你向洞穴尽头的斜道靠近。你取出的只有一些石笋粗糙的剩余部分，并且附近也没有合适的支点。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>68</ID>
+			<DefaultText>​你握紧绳索，思考着对策，同时头顶的绳索微微作响。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>69</ID>
+			<DefaultText>​骨头下半埋着一个皮袋，里面有东西正在发光。
+
+你捡起它并收好。
+
+珍宝到手后，你轻轻拉了拉绳索，再次爬了上去。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>70</ID>
+			<DefaultText>​爪钩固定好后，你沿着绳索爬回到滑道最宽阔的地方，也就是你看到突出岩棚的地方。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>71</ID>
+			<DefaultText>​爪钩固定好后，[Slot 0]与你会合。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>72</ID>
+			<DefaultText>​爪钩固定好后，[Slot 1]与你会合。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>73</ID>
+			<DefaultText>​爪钩固定好后，[Slot 2]与你会合。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>74</ID>
+			<DefaultText>​爪钩固定好后，[Slot 3]与你会合。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>75</ID>
+			<DefaultText>​爪钩固定好后，[Slot 4]与你会合。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>76</ID>
+			<DefaultText>​爪钩固定好后，[Slot 5]与你会合。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>77</ID>
+			<DefaultText>​你开始了攀爬绳索。
+
+绳索在你的体重下嘎吱作响，但是因为你的敏捷与反应能力你成功地稳住了绳索。
+
+经过巨大的努力，你到达了斜道的顶部。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>78</ID>
+			<DefaultText>​你开始了攀爬绳索。
+
+绳索在你的体重下嘎吱作响，但是因为你较轻的体重和灵活的动作你成功地稳住了绳索。
+
+经过一段快速的爬升之后，你到达了斜道的顶部。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>79</ID>
+			<DefaultText>​你开始了攀爬绳索。
+
+绳索在你的体重下嘎吱作响，但是因为你较轻的体重和灵活的动作你成功地稳住了绳索。
+
+经过一段快速的爬升之后，你到达了斜道的顶部。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>80</ID>
+			<DefaultText>​你开始了攀爬绳索。
+
+绳索在你的体重下嘎吱作响，但是因为你的敏捷与反应能力你成功地稳住了绳索。
+
+经过巨大的努力，你到达了斜道的顶部。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>81</ID>
+			<DefaultText>​你熟悉下降路线上的立脚点，很快便到了露出地表的洞穴下方。
+
+在那里，你停了下来，考虑你的选择。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>82</ID>
+			<DefaultText>​[把爪钩固定在损坏的石笋上]</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>83</ID>
+			<DefaultText>​爪钩勉强的固定在石笋上，石笋的顶部由于你下降时的重量而开始破碎。你把爪钩推下石阵形成的竖井，成功的把它稳定的固定在石阵基层上。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>84</ID>
+			<DefaultText>​当你开始急速坠落时，脑中闪过一丝清明，并有机会采取果断行动。
+
+你要怎么做？</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>85</ID>
+			<DefaultText>[施放信念护甲]</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>86</ID>
+			<DefaultText>[召唤[Slot 0]施放信念护甲保护队伍]</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>87</ID>
+			<DefaultText>[召唤[Slot 1]施放信念护甲保护队伍]</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>88</ID>
+			<DefaultText>[召唤[Slot 2]施放信念护甲保护队伍]</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>89</ID>
+			<DefaultText>[召唤[Slot 3]施放信念护甲保护队伍]</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>90</ID>
+			<DefaultText>[召唤[Slot 4]施放信念护甲保护队伍]</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>91</ID>
+			<DefaultText>[召唤[Slot 5]施放信念护甲保护队伍]</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>92</ID>
+			<DefaultText>[做好撞击准备]</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>93</ID>
+			<DefaultText>​下落过程中，你召唤出你的神圣力量来施放信念护甲。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>94</ID>
+			<DefaultText>​下落过程中，[Slot 0]施放出信念护甲来保护队伍。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>95</ID>
+			<DefaultText>​下落过程中，[Slot 1]施放出信念护甲来保护队伍。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>96</ID>
+			<DefaultText>​下落过程中，[Slot 2]施放出信念护甲来保护队伍。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>97</ID>
+			<DefaultText>​下落过程中，[Slot 3]施放出信念护甲来保护队伍。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>98</ID>
+			<DefaultText>​下落过程中，[Slot 4]施放出信念护甲来保护队伍。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>99</ID>
+			<DefaultText>​下落过程中，[Slot 5]施放出信念护甲来保护队伍。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>100</ID>
+			<DefaultText>​爪钩从你上方的固定点脱落。
+
+你速度越来越快，风声在耳边呼啸，一声尖叫从喉咙里撕裂而出。
+
+你猛烈撞上锯齿状的岩石和坚硬的冰层，在狭窄的隧道中翻滚下坠，周围的世界天旋地转。随着最后一声巨响，滑道将你甩进了一个开阔的洞穴。幸运的是，你的神圣防护吸收了大部分的伤害。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>101</ID>
+			<DefaultText>[施放龙跃以自救]</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>102</ID>
+			<DefaultText>​当你坠落时，血液加速流动，肌肉因超自然的力量而紧绷。
+
+你蜷缩成着地姿势，自信你的力量将能吸收这次坠落的冲击。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>103</ID>
+			<DefaultText>​爪钩从你上方的固定点脱落。
+
+你速度越来越快，风声在耳边呼啸，一声尖叫从喉咙里撕裂而出。
+
+你猛烈撞上锯齿状的岩石和坚硬的冰层，在狭窄的隧道中翻滚下坠，周围的世界天旋地转。随着最后一声巨响，滑道将你甩进了一个开阔的洞穴。幸运的是，你的力量吸收了大部分的伤害。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>104</ID>
+			<DefaultText>​你开始沿着绳索向上攀爬。
+
+绳索在你沉重的体重下嘎吱作响，你奋力攀爬却又手足无措地晃动着。
+
+突然，绳索从上方的固定点滑脱了。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>105</ID>
+			<DefaultText>​你安然无恙的抵达了下方洞穴。</DefaultText>
+			<FemaleText/>
+		</Entry>
+	</Entries>
+</StringTableFile>

@@ -1,0 +1,150 @@
+<?xml version="1.0" encoding="utf-8"?>
+<StringTableFile xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <Name>conversations\px1_00_stalwart_village\px1_00_cv_taena_spirit</Name>
+  <EntryCount>18</EntryCount>
+  <Entries>
+    <Entry>
+      <ID>1</ID>
+      <DefaultText>[EN] You sense a soul idling in the shadows of the old house. As you probe its essence, you recognize Taena, the old woman who lived here.
+
+Yet folded within her is an even older identity and a lifetime of memories.
+[ZH] ​你感觉到一个灵魂藏在这个老房子的暗处。当你探索它的灵魂精粹，你认出了泰娜，那个曾经住在这里的老女人。
+
+但和她在一起的，还有一个更老的个性和记忆。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>2</ID>
+      <DefaultText>[EN] [Leave.]
+[ZH] [离开]</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>3</ID>
+      <DefaultText>[EN] [Read Taena's soul.]
+[ZH] [探索泰娜的灵魂]</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>4</ID>
+      <DefaultText>[EN] You reach past Taena and into Zenove, a dwarf whose memories show you the towers and mines of Durgan's Battery.
+
+You already know what you're looking for, so it isn't hard to find. You dive past memories of battle, the biting cold of blizzards, and the sweltering heat of mine shafts, and find three verses that are etched all over Zenove's essence.
+[ZH] ​你通过泰娜进入了芝诺薇，这是一个矮人的记忆，在这里你看到了锻钢要塞的矿井和塔楼。
+
+你已经知道自己要找什么，所以一切都很轻松。你穿过了战争的记忆，风雪的刺骨寒冷，还有矿井中的闷热，在芝诺薇的灵魂精粹中你找到了三组颂词。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>5</ID>
+      <DefaultText>[EN] [Leave.]
+[ZH] [离开]</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>6</ID>
+      <DefaultText>[EN] "Hammers of Durgan, ring loud! May the anvil's deep music resound.
+
+"Walls of the Battery safeguard our works from marauder and wilder alike.
+
+"Abydon's faithful travail by the Forge and the fires that brighten the ore."
+[ZH] ​“锻钢之锤，轰然作响！铁砧之音，回荡深长。
+
+“砲台之墙，护我等造作，免于掠人与野者之害。
+
+“信仰亚拜登者，操铸于熔炉与烁火之间。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>7</ID>
+      <DefaultText>[EN] You pull back, committing the words to memory.
+[ZH] 你退回来，记住了那些词句。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>8</ID>
+      <DefaultText>[EN] "You got the look of someone with his teeth around a secret." Her cold fingers are locked around your arm. Her black eyes search you.
+[ZH] “你看上去在努力保守着什么秘密。”她冰冷的手指搭在你的肩膀上。她黑色的眼睛打量着你。</DefaultText>
+      <FemaleText>[EN] "You got the look of someone with her teeth around a secret." Her cold fingers are locked around your arm. Her black eyes search you.
+[ZH] “你看上去在努力保守着什么秘密。”她冰冷的手指搭在你的肩膀上。她黑色的眼睛打量着你。</FemaleText>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>20</ID>
+      <DefaultText>[EN] Random Node 59
+[ZH] </DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>21</ID>
+      <DefaultText>[EN] "Careful. She's looking at you the way I've seen Itumaak look at your pig."
+[ZH] “小心，她看你的眼光跟伊图马克看你的宠物猪的眼光一模一样。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>22</ID>
+      <DefaultText>[EN] "Careful. She's looking at you the way I've seen Itumaak look at your cat."
+[ZH] ​“小心，她看你的眼光跟伊图马克看你的宠物猫的眼光一模一样。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>23</ID>
+      <DefaultText>[EN] "Her mind fills with questions... with calculations..."
+[ZH] ​“她脑袋里全是问题……以及解决方法……”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>24</ID>
+      <DefaultText>[EN] "My, but it's gotten warm in here!" He laughs awkwardly.
+[ZH] ​“啊，天气好像变热了！”他尴尬地大笑起来。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>25</ID>
+      <DefaultText>[EN] "That's enough." Pallegina places a feathered hand on the Devil's shoulder, like a mother attempting to pull away an overly intrusive child.
+[ZH] ​“够了。”帕蕾吉娜拍了拍魔鬼的肩膀，犹如母亲安抚自己的孩子一样。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>26</ID>
+      <DefaultText>[EN] "I wouldn't call it a secret. It's more like a mysterious thing he doesn't like to talk about."
+[ZH] ​“这不算秘密。顶多只是个他不想公开的事。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>27</ID>
+      <DefaultText>[EN] "Glad I'm not the only one who knows not to trust your kind, Watcher. You'd do well not to trust hers."
+[ZH] ​“看来我不是唯一知道不该信任你这种人的人，灵视者。你要是聪明的话，就最好别相信她。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>28</ID>
+      <DefaultText>[EN] "She's looking at you the way attractive female lions look at me."
+[ZH] ​“她看你的眼光就跟母狮看我的眼光一样。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>29</ID>
+      <DefaultText>[EN] "Yes, well, if we could all keep our teeth to ourselves..."
+[ZH] ​“要是大家都能守口如瓶就好了……”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+  </Entries>
+</StringTableFile>

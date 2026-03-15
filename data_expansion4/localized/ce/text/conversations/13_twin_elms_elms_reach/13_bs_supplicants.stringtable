@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<StringTableFile xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <Name>conversations\13_twin_elms_elms_reach\13_bs_supplicants</Name>
+  <EntryCount>4</EntryCount>
+  <Entries>
+    <Entry>
+      <ID>1</ID>
+      <DefaultText>[EN] "There is no greater honor than dying for one's tribe. If some fall in battle, how is this different?"
+[ZH] ​“没有比为部落而死更大的荣誉了。如果有人在战斗中倒下，这还有什么不一样？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>2</ID>
+      <DefaultText>[EN] "All of the anamfatha have called upon the Ethik Nôl for war paint at some point."
+[ZH] ​“所有安纳法沙都会在某个节骨眼上为了战彩召唤无伦会。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>3</ID>
+      <DefaultText>[EN] "They say the Ethik Nôl first learned to make war paint in the White March and were banished for it."
+[ZH] ​“据说无伦会先学会了在白际山制作战彩，随后因此被放逐。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>4</ID>
+      <DefaultText>[EN] "Don't worry, estramor. All who make sacrifices here do so willingly."
+[ZH] ​“别担心，外族人。所有在这做出牺牲的人都是心甘情愿的。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+  </Entries>
+</StringTableFile>

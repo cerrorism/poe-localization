@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<StringTableFile xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <Name>conversations\px2_05_wildernesses\px2_05_bs_llengrath_cultists</Name>
+  <EntryCount>6</EntryCount>
+  <Entries>
+    <Entry>
+      <ID>1</ID>
+      <DefaultText>[EN] "Llengrath saw something in you that earned her trust. Don't abuse it."
+[ZH] ​“郎歌世看到了你的潜力，从而信任了你。可不要滥用这份信任。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>2</ID>
+      <DefaultText>[EN] "None of us leave this bog unchanged. You're no exception."
+[ZH] ​“我们中没人能毫不变化地离开这个泥沼。你也不例外。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>3</ID>
+      <DefaultText>[EN] "Each day is a struggle, and life itself the victory."
+[ZH] ​“每天都是在挣扎，活着就是胜利。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>4</ID>
+      <DefaultText>[EN] "Those who fear death tend to meet it all the quicker."
+[ZH] ​“那些害怕死亡的人死的更快。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>5</ID>
+      <DefaultText>[EN] "You would have made a worthy opponent. Better to have a worthy ally."
+[ZH] ​“你会是个合格的对手。最好要有个合格的盟友。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>6</ID>
+      <DefaultText>[EN] "Llengrath says we're to move on from the bog soon. I'm not too sorry about it."
+[ZH] ​“郎歌世说我们很快就会从泥沼出发了。对此我一点也不遗憾。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+  </Entries>
+</StringTableFile>

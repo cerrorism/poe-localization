@@ -1,0 +1,173 @@
+<?xml version="1.0" encoding="utf-8"?>
+<StringTableFile xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <Name>quests\03_defiance_bay_ondras_gift\03_qst_the_taint</Name>
+  <EntryCount>23</EntryCount>
+  <Entries>
+    <Entry>
+      <ID>0</ID>
+      <DefaultText>[EN] Supply and Demand
+[ZH] 供给和需求</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>1</ID>
+      <DefaultText>[EN] Find and confront the thugs.
+[ZH] 找到并对质暴徒。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>2</ID>
+      <DefaultText>[EN] Deal with the instigator behind the attacks.
+[ZH] 处理袭击的幕后主使人。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>3</ID>
+      <DefaultText>[EN] Report to Maea at the brothel in Ondra's Gift.
+[ZH] 向昂德拉福地妓院里的梅娅报告。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>8</ID>
+      <DefaultText>[EN] Confront Maea at the brothel in Ondra's Gift.
+[ZH] 对质昂德拉福地妓院里的梅娅。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>9</ID>
+      <DefaultText>[EN] Report to Maea at the brothel in Ondra's Gift.
+[ZH] 向昂德拉福地妓院里的梅娅报告。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>10000</ID>
+      <DefaultText>[EN] Street thugs are harassing prostitutes and clients at the Salty Mast. Maea, the proprietress, would like to put an end to it, but the agitators may have their own grievances.
+[ZH] 街头暴徒在骚扰咸桅杆的妓女和客人。老鸨梅娅想要结束它，但是鼓动者也可能有他们自己的委屈。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>10001</ID>
+      <DefaultText>[EN] Maea, the owner of the Salty Mast, wants me to stop the thugs that harass her clients and courtesans. She suspects that someone is organizing them.
+[ZH] 咸桅杆的女主人梅娅，想让我阻止骚扰她客人和妓女的暴徒。她怀疑有人在组织他们。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>10002</ID>
+      <DefaultText>[EN] I've located the ringleader of the thugs. I may be able to put an end to the harassment around the brothel.
+
+[ZH] 我找到了那些暴徒的头目。我或许能够终结在妓院附近的骚扰。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>10003</ID>
+      <DefaultText>[EN] Maea will be relieved to hear that I've dealt with Aefre, the person who had orchestrated the attacks. 
+[ZH] 听到我已经摆平了曾策划袭击的艾弗莉，梅娅将会如释重负的。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>10008</ID>
+      <DefaultText>[EN] Aefre explained that Maea has been profiting from Waidwen's Legacy by raising her prices so high that only the rich can afford her establishment.
+
+I've agreed to convince Maea to lower her prices.
+[ZH] 艾弗莉解释说，梅娅从维德温的遗祸中获利颇丰，她的价格之高只有富人才能付得起她的暴利。
+
+我同意会说服梅娅降低她的价格。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>10009</ID>
+      <DefaultText>[EN] Bricanta Doemenel agreed to lower the price of bitter squash. Maea can now lower her prices for everyone else.
+[ZH] 布瑞坎达·多伊门内同意降低苦瓜的价格。梅娅现在可以为所有人降低她的价格。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>20000</ID>
+      <DefaultText>[EN] One of the thugs dropped a key that looks like it belongs to a house in Ondra's Gift.
+[ZH] 有个暴徒丢下了一把看起来像是昂德拉福地某栋房子的钥匙。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>20005</ID>
+      <DefaultText>[EN] Maea told me she had to raise her prices because the price of bitter squash has gone up. She suggested that I talk to Bricanta Doemenel, her supplier, at the Doemenel manor in Brackenbury.
+[ZH] 梅娅告诉我，她不得不提高她的价格，因为苦瓜的价格已经上涨了。她建议我跟，在蕨堡区的多伊门内庄园的布瑞坎达·多伊门内，谈谈。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>20006</ID>
+      <DefaultText>[EN] I was attacked by the thugs who are harassing the brothel patrons. If Maea's theory is correct, one of them may have evidence of a larger plot.
+[ZH] 我被骚扰妓院嫖客的暴徒攻击了。如果梅娅的理论是正确的，他们其中一个人身上可能会藏着更大阴谋的证据。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>20007</ID>
+      <DefaultText>[EN] Maea told me she had to raise her prices because the price of bitter squash has gone up. She suggested that I talk to Bricanta Doemenel, her supplier, at the Doemenel manor in Brackenbury.
+[ZH] 梅娅告诉我，她不得不提高她的价格，因为苦瓜的价格已经上涨了。她建议我跟她的供应商，在蕨堡区的多伊门内庄园的布瑞坎达·多伊门内，谈谈。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>30000</ID>
+      <DefaultText>[EN] I killed Aefre. Maea was so pleased to know that the mobs won't trouble her any more that she gave me a deep discount at the brothel.
+[ZH] 我杀了艾弗莉。梅娅很高兴地知道这些暴徒不会再给她添麻烦了，于是便给了我逛妓院的折扣。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>30001</ID>
+      <DefaultText>[EN] I persuaded Aefre to end the harassment. Maea was surprised but pleased, and she gave me a deep discount at the brothel.
+[ZH] 我说服了艾弗莉停止他的骚扰。梅娅又惊又喜，给了我在妓院的折扣。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>30002</ID>
+      <DefaultText>[EN] I told Maea that she'd have to lower her prices if she didn't want things to get worse. She agreed, but not happily.
+[ZH] 我告诉梅娅，如果她不想让事情变得更糟的话，她将不得不降低她的价格。她恼火地同意了。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>30003</ID>
+      <DefaultText>[EN] I persuaded Maea that she'd be better off if she lowered prices at the brothel. She agreed with my logic.
+[ZH] 我说服梅娅，如果她在妓院降价的话，她会受益更多。她赞同了我的逻辑。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>30004</ID>
+      <DefaultText>[EN] I spoke to Bricanta Doemenel about lowering the price of bitter squash for Maea. After my help, Bricanta was happy to oblige.
+[ZH] 我跟布瑞坎达·多伊门内谈了苦瓜降价的问题。在我帮了他之后，布瑞坎达很乐意效劳的。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>30005</ID>
+      <DefaultText>[EN] I locked Aefre in my dungeon. Maea was surprised but pleased, and she gave me a deep discount at the brothel.
+[ZH] 我把艾弗莉锁在我的地牢里。梅娅又惊又喜，给了我妓院的折扣。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>30006</ID>
+      <DefaultText>[EN] I killed Maea, so I will not get a reward from her.
+[ZH] 我杀了梅娅，所以我不会从她那里得到奖励。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+  </Entries>
+</StringTableFile>

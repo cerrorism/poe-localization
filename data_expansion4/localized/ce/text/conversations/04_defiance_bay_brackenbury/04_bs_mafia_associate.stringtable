@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<StringTableFile xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <Name>conversations\04_defiance_bay_brackenbury\04_bs_mafia_associate</Name>
+  <EntryCount>6</EntryCount>
+  <Entries>
+    <Entry>
+      <ID>1</ID>
+      <DefaultText>[EN] "It's usually pretty quiet down here. That's what the boss likes about it."
+[ZH] ​“这里一直很安静。老大就喜欢这样。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>2</ID>
+      <DefaultText>[EN] "Even with Dunryd Row down the street, people don't ask too many questions here."
+[ZH] ​“虽然街边就有遁亚路，但这里的人不会问太多问题。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>3</ID>
+      <DefaultText>[EN] "For Brackenbury, this place is pretty low-key."
+[ZH] ​“对蕨堡区来说，这地方很低调，十分不起眼。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>4</ID>
+      <DefaultText>[EN] "I like rubbing elbows with all those fancy types upstairs."
+[ZH] ​“我喜欢和楼上的那些个花哨家伙们挤眉弄眼。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>5</ID>
+      <DefaultText>[EN] "We're just here for a drink. No mischief."
+[ZH] ​“我们只来过来喝一杯的。不捣乱。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>6</ID>
+      <DefaultText>[EN] "You're not here to report on us to Clyver, are you?"
+[ZH] ​“你不会是来向克莱维检举揭发我们的吧？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+  </Entries>
+</StringTableFile>

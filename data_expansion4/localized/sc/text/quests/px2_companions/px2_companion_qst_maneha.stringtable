@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="utf-8"?>
+<StringTableFile xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+	<Name>quests\px2_companions\px2_companion_qst_maneha</Name>
+	<NextEntryID>1</NextEntryID>
+	<EntryCount>11</EntryCount>
+	<Entries>
+		<Entry>
+			<ID>0</ID>
+			<DefaultText>回忆的负担</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>1</ID>
+			<DefaultText>通往陨月修道院的旅程。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>2</ID>
+			<DefaultText>找到盐之井。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>10000</ID>
+			<DefaultText>玛奈哈，昂德拉的一名巡礼者，正在寻找一座隐藏的修道院，在那昂德拉教徒们丢弃所要被遗忘的各种东西。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>10001</ID>
+			<DefaultText>我遇见了一名叫做玛奈哈的巡礼者。她正在寻找陨月修道院。玛奈哈受令去这座秘密的昂德拉神殿里处理掉若干个信物。
+
+她加入了我们，希望我们可以在旅程中访问这个地方。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>10002</ID>
+			<DefaultText>我们已经到达陨月修道院。玛奈哈相信盐之井就在这里的某处。
+
+当我们找到它时，她就能洗去纠缠着她的回忆。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>20000</ID>
+			<DefaultText>玛奈哈坦白，她寻求修道院是为了处理她自己的痛苦回忆。在修道院中有一口井，信徒们可以用它净化自己的过去。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>20001</ID>
+			<DefaultText>当我醒来时发现，玛奈哈正在做噩梦。有必要问问她这个梦的情况。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>30000</ID>
+			<DefaultText>玛奈哈死了，而她还没有找到自己寻求的解脱。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>30001</ID>
+			<DefaultText>我们找到了盐之井，而玛奈哈向昂德拉交出了她的痛苦回忆。要了解这对她的真正影响如何，目前还为时尚早。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>30002</ID>
+			<DefaultText>我们找到了盐之井，但是玛奈哈最后决定带着大屠杀的回忆活下去。</DefaultText>
+			<FemaleText/>
+		</Entry>
+	</Entries>
+</StringTableFile>

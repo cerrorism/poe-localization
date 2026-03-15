@@ -1,0 +1,374 @@
+<?xml version="1.0" encoding="utf-8"?>
+<StringTableFile xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <Name>conversations\06_stronghold\06_cv_visitor_slaver</Name>
+  <EntryCount>49</EntryCount>
+  <Entries>
+    <Entry>
+      <ID>1</ID>
+      <DefaultText>[EN] "At last! I'm glad you're here, my Lord. My name is Solmar. I've a matter of some importance to discuss, if you have the time."
+[ZH] ​“你终于来了，谢天谢地，大人。我的名字叫索尔玛。如果您有时间的话，我有一件挺重要的事要跟你商量。”</DefaultText>
+      <FemaleText>[EN] "At last! I'm glad you're here, my Lady. My name is Solmar. I've a matter of some importance to discuss, if you have the time."
+[ZH] “你终于来了，谢天谢地，女士。我的名字叫索尔玛。如果您有时间的话，我有一件挺重要的事要跟你商量。”</FemaleText>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>2</ID>
+      <DefaultText>[EN] "I'll cut to the meat of it. I have a dozen orlan slaves in port at Girrara. Good, healthy stock that will fetch a fine price in Ixamitl, if I can get a ship up the coast."
+[ZH] ​“我就直切主题吧。我在吉尔拉拉港口有十多位绒精奴隶，都是健康无病的。要是能够运到以撒密陀去卖绝对能赚大钱。问题是我无法找到船只出海。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>3</ID>
+      <DefaultText>[EN] Trigger Conv Node 3
+[ZH] </DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>4</ID>
+      <DefaultText>[EN] "Very well. Let's hear it."
+[ZH] ​“那好吧。说来听听吧。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>5</ID>
+      <DefaultText>[EN] [Leave] "Farewell."
+[ZH] ​[离开]“再会吧。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>6</ID>
+      <DefaultText>[EN] You gesture for your allies to join you, and take your place upon your throne.
+[ZH] ​你示意你的盟友加入对话，随后坐上自己的宝座。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>7</ID>
+      <DefaultText>[EN] "I hoped you could be of some assistance. You're not originally from the Dyrwood, I hear. So surely you understand."
+[ZH] ​“我希望能得到你的帮助。听说你不是鹿林出生的，你定然能了解我的，对吧？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>8</ID>
+      <DefaultText>[EN] "I think you should continue up the coast."
+[ZH] ​“我觉得你应该继续出海。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>9</ID>
+      <DefaultText>[EN] "I'll help you sell those slaves."
+[ZH] ​“我可以帮你出售一些奴隶。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>10</ID>
+      <DefaultText>[EN] "I'd like a moment to discuss this with my people."
+[ZH] ​“我需要先跟我的人商量商量。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>11</ID>
+      <DefaultText>[EN] "I cannot help you with this at the moment."
+[ZH] ​“我当前无法帮助你。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>12</ID>
+      <DefaultText>[EN] Script Node 12
+[ZH] </DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>13</ID>
+      <DefaultText>[EN] Script Node 13
+[ZH] </DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>14</ID>
+      <DefaultText>[EN] "Continue as before? That seems... unwise, I'm afraid. We've taken care to avoid foul weather, but we can do little about any meddling officials at the port."
+[ZH] ​“继续出海？那个……有点不智吧。我们可以应付得来恶劣的天气，但是我们无法解决港口上的海关人员。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>15</ID>
+      <DefaultText>[EN] "That's much appreciated! What did you have in mind?"
+[ZH] ​“太感谢你了！你有什么想法？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>16</ID>
+      <DefaultText>[EN] "Of course, of course." 
+
+Solmar inclines his head politely and steps out of earshot.
+[ZH] ​“当然，当然。”
+
+索尔玛礼貌地点头并往后退出听力所及范围。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>17</ID>
+      <DefaultText>[EN] "Trust me. You won't have any trouble."
+[ZH] ​“相信我，不会给你带来麻烦的。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>18</ID>
+      <DefaultText>[EN] "You'll find they're less inquisitive in New Heomar. Dock there and you'll have no trouble."
+[ZH] ​“新锡玛的人没那么好管闲事。在那里靠岸就不会遇到任何麻烦。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>19</ID>
+      <DefaultText>[EN] "On second thought, perhaps not."
+[ZH] ​“仔细一想，还是算了。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>20</ID>
+      <DefaultText>[EN] "Indeed. Perhaps there's some other way?"
+[ZH] ​“那是。有没有其他的方法呢？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>21</ID>
+      <DefaultText>[EN] "Hiravias, I want you to head down to Girrara and see if you can free these slaves."
+[ZH] ​“席拉维亚斯，我需要你前往吉尔拉拉想办法释放那些奴隶。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>22</ID>
+      <DefaultText>[EN] [Motion for your guest to return.]
+[ZH] ​[示意你的客人回来]</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>23</ID>
+      <DefaultText>[EN] "I would love to. It gives me something to do with my hands while I plot this man's painful death."
+[ZH] ​“乐意之极。至少我能一边策划如何给这男子痛苦地死亡一边能打发下时间。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>24</ID>
+      <DefaultText>[EN] "I hope your discussion was productive?" Solmar steps closer, smiling pleasantly. 
+[ZH] ​“你们的讨论有结果了吗？”索尔玛重新踏上前来，温和地笑问。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>25</ID>
+      <DefaultText>[EN] [Motion for your guest to return.]
+[ZH] ​[示意你的客人回来]</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>26</ID>
+      <DefaultText>[EN] "Have you come to a decision?"
+[ZH] ​“你做出决定了吗？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>27</ID>
+      <DefaultText>[EN] [Lie] "I need some time to look into the matter. Return to Girrara, and I will send word."
+[ZH] ​[说谎]“我需要点时间查看下这件事。你先回去吉尔拉拉，我会派人去通知你。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>28</ID>
+      <DefaultText>[EN] "Of course. I appreciate you taking the time! I'll await your letter."
+
+Pleased, Solmar bows slightly and turns to stride from the hall.
+[ZH] ​“好的。谢谢你的时间！我会静候佳音。”
+
+索尔玛满意地微微鞠躬，转身踏出大厅。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>29</ID>
+      <DefaultText>[EN] "I'll put a good word in with the Crucible Knights. Your ship can dock at Fleetbreaker Castle."
+[ZH] ​“我会跟坩埚骑士美言几句。你的船只可以停靠在沉舟堡。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>30</ID>
+      <DefaultText>[EN] "I'll call in a favor with the Doemenels. A boat will meet you off the coast by Geiran's Grasp with supplies."
+[ZH] ​“我会找多伊门内帮忙。你去戈兰之握的海岸，那里会有一艘载满补给的船只等你。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>31</ID>
+      <DefaultText>[EN] "I'll talk to contacts in the Dozens. You'll have no trouble at Road's End."
+[ZH] ​“我会跟十二人众谈谈。你在终途镇不会遇到麻烦。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>32</ID>
+      <DefaultText>[EN] "Very well! There's little profit to be made without some risk, hm? Thank you for the advice, my Lord! This is quite a relief."
+[ZH] ​“那好吧！风险越大利益越大，对吧？”谢谢你的建议，大人！我可算松了一口气。</DefaultText>
+      <FemaleText>[EN] "Very well! There's little profit to be made without some risk, hm? Thank you for the advice, my Lady! This is quite a relief."
+[ZH] “那好吧！风险越大利益越大，对吧？”谢谢你的建议，女士！我可算松了一口气。</FemaleText>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>33</ID>
+      <DefaultText>[EN] "Truly? Then I was right to come here! Your advice has saved me much time and money, my Lord. Thank you!"
+[ZH] ​“真的吗？那我算来对了！你的建议真的为我省下了时间和金钱，大人。谢谢你！”</DefaultText>
+      <FemaleText>[EN] "Truly? Then I was right to come here! Your advice has saved me much time and money, my Lady. Thank you!"
+[ZH] “真的吗？那我算来对了！你的建议真的为我省下了时间和金钱，女士。谢谢你！”</FemaleText>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>34</ID>
+      <DefaultText>[EN] "The Dozens? That's... Well, that is, I'm grateful, of course! Thank you, my Lord!"
+[ZH] ​“十二人众？那是……那个是，太感激你了，哈哈！谢谢你，大人！”</DefaultText>
+      <FemaleText>[EN] "The Dozens? That's... Well, that is, I'm grateful, of course! Thank you, my Lady!"
+[ZH] “十二人众？那是……那个是，太感激你了，哈哈！谢谢你，女士！”</FemaleText>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>35</ID>
+      <DefaultText>[EN] "Knew I could count on you, my Lord. Thank you! Give my thanks to the, ah, Doemenels, too, of course!"
+[ZH] ​“就知道你靠得住，大人。谢谢你！也请代我致谢，呃，多伊门内！”</DefaultText>
+      <FemaleText>[EN] "Knew I could count on you, my Lady. Thank you! Give my thanks to the, ah, Doemenels, too, of course!"
+[ZH] “就知道你靠得住，女士。谢谢你！也请代我致谢，呃，多伊门内！”</FemaleText>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>36</ID>
+      <DefaultText>[EN] "The Knights? Well! I wouldn't have expected it of them, but... I'm very grateful, my Lord! I'll set off at once!"
+[ZH] ​“骑士们？没想到他们也，不管怎么说……我很感激你，大人！我马上就出发！”</DefaultText>
+      <FemaleText>[EN] "The Knights? Well! I wouldn't have expected it of them, but... I'm very grateful, my Lady! I'll set off at once!"
+[ZH] “骑士们？没想到他们也，不管怎么说……我很感激你，女士！我马上就出发！”</FemaleText>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>37</ID>
+      <DefaultText>[EN] "My Lord! I have urgent business."
+[ZH] ​“大人！紧急事件啊。”</DefaultText>
+      <FemaleText>[EN] "My Lady! I have urgent business."
+[ZH] “女士！紧急事件啊。”</FemaleText>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>38</ID>
+      <DefaultText>[EN] "Yes. I've decided to hang you. Guards, take him away."
+[ZH] ​“是的。我决定吊死你。护卫，拿下他。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>39</ID>
+      <DefaultText>[EN] "What? You can't be-! This is madness! Stop! You can't do this to me!" 
+
+Solmar's cries continue even as he is dragged out of the hall.
+[ZH] ​“什么？你疯了吗？住手！你不能这样对我！”
+
+索尔玛一边哭喊着，一边被拖出大厅。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>40</ID>
+      <DefaultText>[EN] [Give 5000cp] "Sell them to me. I'll take them off your hands."
+[ZH] ​[给予5000铜币]“把他们卖给我。我来接手。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>41</ID>
+      <DefaultText>[EN] "Wonderful! That settles the matter entirely! Perhaps I can keep you in mind for future transactions, yes?"
+[ZH] ​“太好了！问题迎刃而解了！也许我们可以保持长期的合作？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>42</ID>
+      <DefaultText>[EN] "My Lord? What is it you plan to do with these orlans?"
+[ZH] ​“大人？你打算怎么处理这些绒精们？”</DefaultText>
+      <FemaleText>[EN] "My Lord? What is it you plan to do with these orlans?"
+[ZH] “女士？你打算怎么处理这些羽精们？”</FemaleText>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>43</ID>
+      <DefaultText>[EN] "Free them."
+[ZH] ​“释放他们。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>44</ID>
+      <DefaultText>[EN] "I'll sell them for more in Spirento."
+[ZH] ​“把他们运到斯庇伦托能卖出更高的价格。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>45</ID>
+      <DefaultText>[EN] "It is our great fortune that a kind soul sits upon the throne. Would that more followed in your stead."
+[ZH] ​“我们能有一位如此善良的灵魂位居宝座，实在三生有幸。希望更多的人会效仿您。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>46</ID>
+      <DefaultText>[EN] "I see. Of course. I'll make the arrangements. There will be no shortage of interested parties, I'm sure."
+[ZH] ​“原来如此。好的。我会去安排。有钱能使鬼推磨，肯定不缺乏有兴趣的人。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>47</ID>
+      <DefaultText>[EN] "That's the, ah, tricky part. I haven't got the coin to stock a ship for the whole journey. Not without docking at a Dyrwood port along the way, and running the risk of having my goods seized."
+[ZH] ​“这就是，呃，出问题的地方。我没有足够的资金购买整个旅程的补给。所以必须在路上停靠在一处鹿林港口，但问题是靠岸的话就可能被海关人员查封我的商品。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>48</ID>
+      <DefaultText>[EN] "Really, these Dyrwood laws are completely impractical for any honest merchant traveling outside of Defiance Bay."
+[ZH] ​“那些鹿林法律对我们这种活动在反抗湾外的坦诚商人简直就是一种灾难。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>49</ID>
+      <DefaultText>[EN] "Hm. I suppose you've had more experience with the locals. Lax enforcement, is it?" 
+
+Solmar strokes his moustache thoughtfully. 
+[ZH] ​“嗯。你一定跟当地人打过不少交道。执行法律，对吧？”
+
+索尔玛若有所思地抚摸着胡须。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+  </Entries>
+</StringTableFile>

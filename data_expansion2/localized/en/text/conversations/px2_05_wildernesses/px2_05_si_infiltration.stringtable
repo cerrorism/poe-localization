@@ -1,0 +1,335 @@
+<?xml version="1.0" encoding="utf-8"?>
+<StringTableFile xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <Name>conversations\px2_05_wildernesses\px2_05_si_infiltration</Name>
+  <NextEntryID>1</NextEntryID>
+  <EntryCount>57</EntryCount>
+  <Entries>
+    <Entry>
+      <ID>1</ID>
+      <DefaultText>Observing it from below, you notice that the watchtower at the side gate appears to be unmanned. You find no hostile faces peering over the fence, either.
+
+The roof of the tower crosses over the fort walls. Climbing it may provide a means of getting inside.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>2</ID>
+      <DefaultText>The grappling hook strikes the wooden beam with a disquieting thud. No cries of alarm follow.
+
+A few tugs on the rope suggest the hook holds fast.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>3</ID>
+      <DefaultText>You can make out voices past the gate, engaged in scattered conversation. In the bright light of day, the camp bustles with activity. 
+
+A discreet individual could try to open the gate before the alarm is sounded, but it will be risky in broad daylight.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>4</ID>
+      <DefaultText>At this hour of night, with the chill rolling in, most of the noise within the camp is concentrated by the campfires.
+
+A discreet individual could take the opportunity to climb over and open the gate without raising the alarm.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>5</ID>
+      <DefaultText>[Send someone over the wall.]</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>6</ID>
+      <DefaultText>[Leave.]</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>7</ID>
+      <DefaultText>Who will go?</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>8</ID>
+      <DefaultText>[Do it yourself.]</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>9</ID>
+      <DefaultText>You get your first glimpse of the bustling camp - and of the guard, posted some short distance away. 
+
+As you drop to the ground, your movement catches his attention, and he turns in your direction.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>10</ID>
+      <DefaultText>You get your first glimpse of the camp, shrouded in the evening's gloom - and of the guard, posted some short distance away. 
+
+A moment's observation reveals the man is snoring, deep asleep. You creep forward to unbar the gate.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>11</ID>
+      <DefaultText>[Throw a grappling hook up onto the roof.]</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>12</ID>
+      <DefaultText>You get your first glimpse of the camp, shrouded in the evening's gloom - and of the guard, posted some short distance away. 
+
+A moment's observation reveals the man is snoring, deep asleep. You creep forward to unbar the gate.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>13</ID>
+      <DefaultText>You draw back into the shadow of the watchtower, and go perfectly still. The guard gives the gate a cursory glance, then looks away.
+
+You creep forward to unbar the gate.  </DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>15</ID>
+      <DefaultText>You grip the rope and begin the climb, making your way up and into the watchtower.
+
+From there, it's a matter of descending the far wall to the ground once more.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>16</ID>
+      <DefaultText>[Send [Slot 0].]</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>17</ID>
+      <DefaultText>[Send [Slot 1].]</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>18</ID>
+      <DefaultText>[Send [Slot 2].]</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>19</ID>
+      <DefaultText>[Send [Slot 3].]</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>20</ID>
+      <DefaultText>[Send [Slot 4].]</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>21</ID>
+      <DefaultText>[Send [Slot 5].]</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>22</ID>
+      <DefaultText>[Specified 0] grips the rope and begins the climb, clambering up and into the watchtower.
+
+Soon, [Specified 0] is maneuvering down the other side of the wall, inside the fort.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>23</ID>
+      <DefaultText>From there, [Specified 0] has a glimpse of the bustling camp - and of the guard, posted some short distance away. 
+
+As [Specified 0] drops to a crouch, the movement catches the guard's attention, and he turns in [Specified 0]'s direction.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>25</ID>
+      <DefaultText>From there, [Specified 0] can see the camp, shrouded in the evening's gloom - and the guard, posted some short distance away.
+
+The man is snoring, fast asleep. [Specified 0] creeps forward to unbar the gate.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>26</ID>
+      <DefaultText>From there, [Specified 0] can see the camp, shrouded in the evening's gloom - and the guard, posted some short distance away.
+
+The man is snoring, fast asleep. [Specified 0] creeps forward to unbar the gate.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>27</ID>
+      <DefaultText>[Squeeze through the gap.] </DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>28</ID>
+      <DefaultText>You draw back towards the shadow of the watchtower, but the guard spots you at once. 
+
+You rush to unbar the gate as he shouts for reinforcements behind you.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>31</ID>
+      <DefaultText>[Examine the gate.] </DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>32</ID>
+      <DefaultText>Looking over the outer wall, you notice two posts which have come a little loose from their moorings, forming a gap. 
+
+While the gap would be too small for larger kith, you suspect that you might just be able to squeeze past.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>33</ID>
+      <DefaultText>The gate appears to be heavily reinforced. Through the few narrow gaps in the outer wall, you can see supports set against the inside.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>34</ID>
+      <DefaultText>You clamber up towards the gap in the posts.
+
+After a good deal of squirming, you manage to get your torso past, and the rest follows.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>35</ID>
+      <DefaultText>But your footsteps are loud against the quiet of the evening, and after a handful of seconds you hear the guard jerk awake.
+
+You rush to unbar the gate as he shouts for reinforcements behind you.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>36</ID>
+      <DefaultText>[Specified 0] steps back into the shadow of the watchtower, and goes perfectly still. The guard gives the gate a cursory glance, then looks away.
+
+[Specified 0] creeps forward to unbar the gate.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>37</ID>
+      <DefaultText>[Specified 0] steps back towards the shadow of the watchtower, but it's too late.
+
+[Specified 0] rushes to unbar the gate as the guard shouts for reinforcements.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>38</ID>
+      <DefaultText>But [Specified 0]'s footsteps are loud against the quiet of the night, and after scant few seconds the guard jerks awake. 
+
+[Specified 0] rushes to unbar the gate as the guard shouts for reinforcements.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>39</ID>
+      <DefaultText>Looking over the outer wall, you notice a gap beneath two of the posts. While it's far too small for kith, a small animal might make it through.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>40</ID>
+      <DefaultText>[Cast Form of the Helpless Beast on someone.]</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>41</ID>
+      <DefaultText>Who will undergo the transformation?</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>42</ID>
+      <DefaultText>Consider who will cast it.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>43</ID>
+      <DefaultText>[Slot 0].</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>44</ID>
+      <DefaultText>[Slot 1].</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>45</ID>
+      <DefaultText>[Slot 2].</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>46</ID>
+      <DefaultText>[Slot 3].</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>47</ID>
+      <DefaultText>[Slot 4].</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>48</ID>
+      <DefaultText>[Slot 5].</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>49</ID>
+      <DefaultText>[Try something else.]</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>50</ID>
+      <DefaultText>[Do it yourself.]</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>51</ID>
+      <DefaultText>[Do it yourself.]</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>52</ID>
+      <DefaultText>[Send [Slot 0].]</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>53</ID>
+      <DefaultText>[Send [Slot 1].]</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>54</ID>
+      <DefaultText>[Send [Slot 2].]</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>55</ID>
+      <DefaultText>[Send [Slot 3].]</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>56</ID>
+      <DefaultText>[Send [Slot 4].]</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>57</ID>
+      <DefaultText>[Send [Slot 5].]</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>58</ID>
+      <DefaultText>From one moment to the next, you find your perspective shifting dramatically. The gate looms up above you, titanic in proportion.
+
+The gap underneath is similarly large, and your little hooves carry you under and past easily enough.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>59</ID>
+      <DefaultText>With a burst of light and a whiff of smoke, [Specified 0] disappears - replaced by a small pig. The pig sniffs the air, then heads straight for the gap beneath the posts, wriggling under and past.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>60</ID>
+      <DefaultText>The transformation doesn't last long, and you come back to your own shape in an undignified sprawl in the snow. </DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>61</ID>
+      <DefaultText>Nobody seems to take notice of a pig at the gate. But it's not long before the spell wears off, leaving [Specified 0] sprawled awkwardly in the snow.</DefaultText>
+      <FemaleText />
+    </Entry>
+  </Entries>
+</StringTableFile>

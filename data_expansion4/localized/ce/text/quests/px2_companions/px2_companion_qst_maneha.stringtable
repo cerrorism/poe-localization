@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="utf-8"?>
+<StringTableFile xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <Name>quests\px2_companions\px2_companion_qst_maneha</Name>
+  <EntryCount>11</EntryCount>
+  <Entries>
+    <Entry>
+      <ID>0</ID>
+      <DefaultText>[EN] The Burden of Memory
+[ZH] 回忆的负担</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>1</ID>
+      <DefaultText>[EN] Journey to the Abbey of the Fallen Moon.
+[ZH] 通往陨月修道院的旅程。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>2</ID>
+      <DefaultText>[EN] Find the Salt Well.
+[ZH] 找到盐之井。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>10000</ID>
+      <DefaultText>[EN] Maneha, a Giftbearer of Ondra, seeks a hidden abbey where Ondrites leave things to be forgotten.
+[ZH] 玛奈哈，昂德拉的一名巡礼者，正在寻找一座隐藏的修道院，在那昂德拉教徒们丢弃所要被遗忘的各种东西。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>10001</ID>
+      <DefaultText>[EN] I've met a Giftbearer named Maneha. She's looking for the Abbey of the Fallen Moon, a secret Ondrite temple where Maneha has been ordered to dispose of several tokens.
+
+She's joined me in the hopes that we'll visit this place during our travels.
+[ZH] 我遇见了一名叫做玛奈哈的巡礼者。她正在寻找陨月修道院。玛奈哈受令去这座秘密的昂德拉神殿里处理掉若干个信物。
+
+她加入了我们，希望我们可以在旅程中访问这个地方。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>10002</ID>
+      <DefaultText>[EN] We've reached the Abbey of the Fallen Moon. Maneha believes the Salt Well is here somewhere.
+
+When we find it, she'll be able to wash away the memory that haunts her.
+[ZH] 我们已经到达陨月修道院。玛奈哈相信盐之井就在这里的某处。
+
+当我们找到它时，她就能洗去纠缠着她的回忆。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>20000</ID>
+      <DefaultText>[EN] Maneha confessed that she's seeking the abbey to dispose of her own painful memory. The abbey has a well in which the faithful can cleanse themselves of their pasts.
+[ZH] 玛奈哈坦白，她寻求修道院是为了处理她自己的痛苦回忆。在修道院中有一口井，信徒们可以用它净化自己的过去。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>20001</ID>
+      <DefaultText>[EN] I awoke to find Maneha in the midst of a bad dream. It would be worthwhile to ask her about it.
+[ZH] 当我醒来时发现，玛奈哈正在做噩梦。有必要问问她这个梦的情况。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>30000</ID>
+      <DefaultText>[EN] Maneha has died without finding the resolution she sought.
+[ZH] 玛奈哈死了，而她还没有找到自己寻求的解脱。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>30001</ID>
+      <DefaultText>[EN] We found the Salt Well, and Maneha surrendered her painful past to Ondra. It may be too early to understand how this truly affects her.
+[ZH] 我们找到了盐之井，而玛奈哈向昂德拉交出了她的痛苦回忆。要了解这对她的真正影响如何，目前还为时尚早。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>30002</ID>
+      <DefaultText>[EN] We found the Salt Well, but Maneha ultimately decided to live with the memory of the massacre.
+[ZH] 我们找到了盐之井，但是玛奈哈最后决定带着大屠杀的回忆活下去。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+  </Entries>
+</StringTableFile>

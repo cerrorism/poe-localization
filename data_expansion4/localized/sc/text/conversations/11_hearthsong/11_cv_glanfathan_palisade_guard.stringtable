@@ -1,0 +1,167 @@
+<?xml version="1.0" encoding="utf-8"?>
+<StringTableFile xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+	<Name>conversations\11_hearthsong\11_cv_glanfathan_palisade_guard</Name>
+	<NextEntryID>1</NextEntryID>
+	<EntryCount>29</EntryCount>
+	<Entries>
+		<Entry>
+			<ID>1</ID>
+			<DefaultText>战士大摇大摆地走了过来，脸上涂着战纹，但底下的怀疑神色仍清晰可见。他扫了你一眼的装备，随后以一种审视的眼神上下打量你。
+
+“又一个来自那座烧成灰的城市的难民……”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>2</ID>
+			<DefaultText>“艾尔·格兰芬瑟的六大部落欢迎你来到双榆城。你眼前的是炉歌区。你可以在这里自由走动，但切记——不要踏入其他区域。那些地方对外族人而言，是禁地。”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>3</ID>
+			<DefaultText>“你能告诉我关于双榆城的事吗？”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>4</ID>
+			<DefaultText>“为什么不允许进入双榆城的其他区域？”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>5</ID>
+			<DefaultText>“我会记住你的话的。”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>6</ID>
+			<DefaultText>“站住！外族人。”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>7</ID>
+			<DefaultText>“这座神圣之城分为四个区域，炉歌区是民居之所；遗颂区是我们的神庙之地；榆林地住着树妖与德鲁伊；最后是葬仪岛，那是城中最神圣之地。”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>8</ID>
+			<DefaultText>“双榆城是座神圣的城市，，正是在这里，最早的守石部与筑者初次相遇。此地与筑者的遗迹共存——而整个艾尔·格兰芬瑟，也只有这里被允许踏足那些神圣之所。”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>9</ID>
+			<DefaultText>“我没听说过守石部。”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>10</ID>
+			<DefaultText>“筑者是谁？”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>11</ID>
+			<DefaultText>“那是我们六大部落中最古老的一支。”他用剑尖指了指他身后的一座长屋。“沿着阶梯上去，那里是六部长廊，我们的安纳法沙在那里集会。引途部的安纳法沙会告诉你更多。”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>12</ID>
+			<DefaultText>“你们称他们为英格维仙人。对我们来说，他们是筑者，那些神圣之地的缔造者，直到今天我们仍守护着他们留下的遗迹。”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>13</ID>
+			<DefaultText>“我想知道炉歌区的事。”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>14</ID>
+			<DefaultText>“遗颂区里有哪些神殿？”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>15</ID>
+			<DefaultText>“跟我说说榆林地。”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>16</ID>
+			<DefaultText>“你知道葬仪岛的事吗？”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>17</ID>
+			<DefaultText>“这里就是炉歌区，是格兰芬瑟人与外族人能共聚一堂的地方。这里也是六部长廊的所在地——我们的部族领袖，安纳法沙，便在那里集会。”
+
+他指向区域另一端的一座圆形大建筑。“那边是市集——顾好你的钱袋，没有人能在讨价还价上赢过格兰芬瑟人。如果你需要落脚之处，顺着东边的篱笆走，会看到通往神树幼苗的路。”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>18</ID>
+			<DefaultText>“那是我们的安纳法沙长眠之地，他们被葬于筑者亲手竖立的石冢之间。据说，有些安纳法沙的灵魂至今仍盘桓不去。
+
+“前往那里的路要穿过遗颂区。那是整座双榆城中最神圣的所在。”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>19</ID>
+			<DefaultText>“关于这座城我只需知道这么多。”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>20</ID>
+			<DefaultText>“有午霜，那是献给睿姆冈的神殿。不久前，一群来自冰封南境的苍精灵前来掌管那里。
+
+“还有‘鸟巢’，是海丽娅的神殿；伽拉温兽喉，那是献给猎神的野兽之窟。通往葬仪岛的路也在那边。”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>21</ID>
+			<DefaultText>“那里有泰尔埃弗隆，是目前唯一仍保有完好状态的筑者高塔之一。两棵巨大的榆树盘绕着塔身——即便是诸神的最强之作，也守护着筑者的遗迹。如今，两位树妖姐妹居住于此。
+
+“在区域的另一端是勇者之殿。有传言说，三牙狮尾虎的安纳法沙塞莫克目前就在那里。”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>22</ID>
+			<DefaultText>“你还想听什么吗？”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>23</ID>
+			<DefaultText>“但外族人并不懂得对这些石头怀有应有的敬意。”
+
+他说的话在你脑中激起一段模糊的记忆。你眼前闪过一块完美立方体的魂珀石像。转瞬即逝，那画面便消失了。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>25</ID>
+			<DefaultText>“我的灵视者朋友，”席拉维亚斯从你身后插嘴说道，“若能陪你一同前往榆林地拜会那些德鲁伊，我将深感荣幸——不过那群以献祭闻名的德鲁伊圈子，我还是有点心里发毛就是了。”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>26</ID>
+			<DefaultText>“你还有其他关于双榆城的问题吗？”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>27</ID>
+			<DefaultText>“若你想进入其他区域，必须获得一位部族领袖的许可。目前，只有安纳法沙贝瑟尔在六部长廊，但她自身也有难处要处理。”他用下巴示意你看向区域中央的一间长屋。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>28</ID>
+			<DefaultText>“榆林地也是德鲁伊们的据点。他们有金林众贤和血沙的无伦会。不少人对无伦会残酷的献祭仪式感到不寒而栗，但大榆贤者艾罗娜也同样拥有强大的力量，只是方式不同。”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>29</ID>
+			<DefaultText>“这座城对所有格兰芬瑟人而言都神圣无比，因为我们的祖先正是在这里第一次与筑者相遇。那场命定的相遇，让我们结束了世代漂泊的日子，从此定居在筑者留下的遗迹之中。
+
+“筑者命令我们在此定居，并赐予我们特殊的恩典——允许我们在他们的建筑中生活。整个艾尔·格兰芬瑟，唯有这里享有此等殊荣。”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>30</ID>
+			<DefaultText>“你最好别长期逗留。据说暴动已经结束，反抗湾的大门又一次打开了。”</DefaultText>
+			<FemaleText/>
+		</Entry>
+	</Entries>
+</StringTableFile>

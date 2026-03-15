@@ -1,0 +1,372 @@
+<?xml version="1.0" encoding="utf-8"?>
+<StringTableFile xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <Name>conversations\08_wilderness\08_cv_downwind_mercenary_leader</Name>
+  <EntryCount>45</EntryCount>
+  <Entries>
+    <Entry>
+      <ID>1</ID>
+      <DefaultText>[EN] "Stop! Friend or foe?!" The man in blood-soaked armor points his blade at you as his wounded and weary comrades flock into position behind him.
+[ZH] ​“站住！来者是敌是友？”一个穿着染血的护甲男人，正用剑指着你，他伤痕累累的同伴在身后作好了战斗的准备。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>2</ID>
+      <DefaultText>[EN] "As soon as a way is cleared, just give us the word. We're ready... wounded or not, we'll run as fast as our legs can carry us."
+[ZH] ​“一旦清出了道路，就给我们发信号。我们准备好了……无论有没受伤，都会竭尽所能地逃跑。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>3</ID>
+      <DefaultText>[EN] "Let's go! No time to waste!"
+[ZH] ​“我们走吧！没时间可浪费了！”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>4</ID>
+      <DefaultText>[EN] A trickle of blood runs from a cut on his brow down to his neck, staining a locket worn on a gold chain. "You're not Glanfathan..." He tightens the grip on the sword's handle. "By Magran, friend or foe I said!"
+[ZH] ​鲜血从他额上的伤口中流出，顺着脖子滴在一条金链吊坠上。“你不是格兰芬瑟一伙的……”他握紧了剑把。“以玛珈岚的名义，我问你是朋友还是敌人！”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>5</ID>
+      <DefaultText>[EN] "Maybe I can help you get out of here alive."
+[ZH] ​“我或许可以让你们活着离开这里。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>6</ID>
+      <DefaultText>[EN] "Cwineth sent me. What happened?"
+[ZH] ​“席纹尼丝派我来的。发生了什么事情？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>7</ID>
+      <DefaultText>[EN] [Attack] "Sorry, "friend," I'm with the Glanfathans!"
+[ZH] ​[攻击]“抱歉，‘朋友’，我站在格兰芬瑟人那边！”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>8</ID>
+      <DefaultText>[EN] Esmar's face turns flush and you see the hint of a smile come across his face. "We'll take any help we can get. We're pinned between the stelgaers to the north and the Fangs to the south. If you can scatter either group, that'll clear an escape route for us."
+
+
+[ZH] ​艾斯玛的脸有了血色，嘴角露出了微笑。“我们接受任何帮助。我们北有狮尾虎，南有尖牙，现在进退两难。如果你能击溃其中一边，就能帮我们清出一条逃走的路线。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>9</ID>
+      <DefaultText>[EN] "Resourceful girl!" The captain huffs a chuckle before returning to his humorless frown. "We assumed the Glanfathans killed her before coming upon us. I'm relieved she's alive - doubly relieved she brought help."
+[ZH] ​“好机灵的姑娘！”队长猛地笑叹了一声，然后又板起脸。“我们都以为格兰芬瑟人在攻击我们前就把她杀了。看见她还活着我松了口气——更高兴的是她还带着援兵。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>10</ID>
+      <DefaultText>[EN] "I've dealt with the Glanfathans."
+[ZH] ​“我把格兰芬瑟人给解决了。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>11</ID>
+      <DefaultText>[EN] "I've cleared the northern woods. Those stelgaers won't trouble you."
+[ZH] ​“我已经清理了北边的树林。那些狮尾虎不会再麻烦你了。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>12</ID>
+      <DefaultText>[EN] [Attack] "I've decided to help the Glanfathans. Defend yourself!"
+[ZH] ​[攻击]“我决定帮助格兰芬瑟人。拔剑吧！”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>13</ID>
+      <DefaultText>[EN] "I'll see what I can do."
+[ZH] ​“我看看我能为你做什么。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>14</ID>
+      <DefaultText>[EN] Esmar blinks and arches his eyebrows in surprise. "All of them?" The creases around his eyes deepen as his smile grows. The mercenary captain turns to his company. "Hear that boys? Looks like we've got a way out. Get to it!"
+[ZH] ​艾斯玛惊讶地眨了眨眼，拱起眉毛。“它们全部？”他眼角的笑纹随着他的微笑逐渐加深。这位佣兵队长转身朝他的同伴说道：“大伙儿都听到了吧？看来我们有活路了。出发！”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>15</ID>
+      <DefaultText>[EN] "I must take my leave for now. Goodbye"
+[ZH] ​“我必须离开了。再见。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>16</ID>
+      <DefaultText>[EN] "Calm down. I'm a friend."
+[ZH] ​“镇定点。我是朋友。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>17</ID>
+      <DefaultText>[EN] [Lie] "Friend, of course."
+[ZH] ​[说谎]“当然是朋友。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>18</ID>
+      <DefaultText>[EN] [Attack] "Foe."
+[ZH] ​[攻击]“敌人。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>19</ID>
+      <DefaultText>[EN] Sword still pointing at you, the man gives a sideways glance to his companions and nods. The mercenaries lower their weapons. "A rare and welcome sight - friends this far from home." He lets the weight of his sword lower his arm.
+[ZH] ​那人依然拿剑指着你，并点头给同伴使了个眼色。佣兵们都放下了武器。“难得啊，离家这么远还能遇到朋友。”他慢慢放下了持剑的手臂。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>20</ID>
+      <DefaultText>[EN] The man brings his fist to his lips and kisses the locket. "Saretta... raise him strong." He grips his blade with both hands and fixes his eyes on you.
+[ZH] ​男人把拳头举到唇边，亲了亲吊坠。“萨雷塔……好好地抚养他。”他双手握剑，凝视着你。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>21</ID>
+      <DefaultText>[EN] He gives a concerned look to his mercenary company. "Look at us... hiding in the rocks and holding in our guts." He points south. "The Fangs... they've bloodied us and now we're trapped."
+[ZH] ​他担心地看了看佣兵同伴们“看看我们……提心吊胆地躲在乱石里。”他指着南方，“尖牙……他们重创了我们，现在我们被困在这儿了。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>22</ID>
+      <DefaultText>[EN] "At least you didn't lose your locket in the scuffle."
+[ZH] ​“至少你没在混战中丢了你的吊坠。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>23</ID>
+      <DefaultText>[EN] He rests his sword, still caked with blood, across his shoulders. "The tribesmen ambushed us just as we made camp. The fight was a... lopsided slaughter." Esmar stares at his feet as he finishes his thought.
+
+"In the melee, someone tripped through the campfire. We were 'lucky' in that regard... the stench of burning flesh and the choking smoke obscured the scene and a few of us managed to withdraw."
+[ZH] ​他把沾满血的剑靠在肩上。“部落成员在我们扎营时发动偷袭，简直是……一场屠杀。”艾斯玛低头说道，仿佛陷入了回忆。
+
+“在混战中，有人绊倒了营火。这却是我们的‘幸运’……烧焦人肉的恶臭和令人窒息的浓烟掩蔽了战场，让少数人得以逃脱。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>24</ID>
+      <DefaultText>[EN] "We ran to these ruins to regroup, but now we're trapped. The facepainters are just south of our position and they have us cornered. No doubt they're happy to let us starve while they rest and rebuild their strength before attacking anew."
+
+His left hand idly toys with a locket worn around his neck. "Seems this is where we will be making our last stand," he mutters as he clenches the gold ornament.
+
+[ZH] ​“我们逃到这片遗迹重整队伍，但现在被困住了。那些彩面者就在南面，把我们逼入了绝境。毫无疑问他们非常乐意看着我们挨饿，休息过后恢复了体力就会发起新的攻击。”
+
+他的左手轻轻地把玩着脖子上的吊坠。“这似乎就是我们的最后一战了，”他握紧了金色的吊坠，喃喃道。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>25</ID>
+      <DefaultText>[EN] "If the hunters are to the south, can you flee to the north?"
+[ZH] ​“如果那些狩猎者从南方来，你能往北跑吗？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>26</ID>
+      <DefaultText>[EN] "We could run that way, maybe evade the Glanfathans if we're quick, but..." The captain looks over his shoulder and shakes his head. "We've spotted a pack of stelgaers up there. Given the options, I'd rather some facepainter kill me right quick than die slowly, bite by bite, to a feral cat."
+[ZH] ​“我们可以往那边走，甚至还能避开格兰芬瑟人，但……”队长回头看了看，摇了摇头。“我们发现那儿有一群狮尾虎。如果可以选择，我宁愿让彩面者给我们个痛快，也不愿被那些野猫慢慢折磨至死。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>27</ID>
+      <DefaultText>[EN] He glances northward. "If I didn't know better, I'd wager those beasts are working with the tribesmen. But I'm sure they're just here following their stomachs. Just look at us, limping on our injuries and covered in blood. We must smell like butcher's shop."
+ 
+[ZH] ​他看了看北方。“如果我对它不够了解，还会以为这些野兽跟部落的人是一伙的。但我肯定它们只是闻到了血腥味。看看我们，全身都沾满了鲜血。这里闻起来肯定像是肉店。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>28</ID>
+      <DefaultText>[EN] "Focusing on the positive?" he asks with a laugh as he flips the locket between his calloused fingers.
+
+"This is for my son - for when he's old enough to be trusted with such things. Born a few months ago. Not hollow... Hylea be praised."
+[ZH] ​“凡事都看积极的一面？”他长满老茧的手翻了翻吊坠，大笑着问道。
+
+“我孩子才几个月大，赞美海丽娅，不是空婴。等他年纪足够大时，我就把这个给他……”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>29</ID>
+      <DefaultText>[EN] "Told my beloved the child would want for nothing." He looks you in the eye with an embarrassed smile. "Probably should have also promised her I wouldn't throw my life away treasure hunting in Eir Glanfath. Here's hoping the boy gets his smarts from the mother's side of the family."
+[ZH] ​“我跟老婆说，孩子会衣食无忧”他看着你的眼睛，难为情地笑道。“或许我还该向她保证不会为了寻宝而在艾尔·格兰芬瑟丢了性命。但愿孩子别像他父亲那么傻吧。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>30</ID>
+      <DefaultText>[EN] He turns to address his soldiers. "Gents, gather up your gear and lace up your boots - looks like we have a chance at going home!"
+
+He hoists his backpack over his shoulder. "When a path is clear - north or south - give us word and we'll beat a hasty retreat back to the Dyrwood."
+[ZH] ​他转身跟他的士兵说。“伙计们，收拾行装，系紧鞋带——我们有机会回家了！”
+
+他把包背上肩头。“一旦清出了道路——无论南北——就给我信号，我们将毫不迟疑地撤退到鹿林。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>31</ID>
+      <DefaultText>[EN] They cheer, their voices kindled with purpose, and spring into march. Esmar raises his fist and shakes it. The locket dances as if jerked into life. The captain nods and gives you one last look before joining his companions.
+[ZH] ​回家的希望让他们欢呼雀跃，纷纷出发。艾斯玛举起拳头晃了晃，那吊坠飘舞着，仿佛有了生命。队长看了你最后一眼，点了点头，回到了队伍中。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>32</ID>
+      <DefaultText>[EN] "I've convinced the Fangs to let you go, but you must bear the punishment for trespassing and be taken prisoner."
+[ZH] ​“我说服了尖牙放过你们，但你仍犯了擅闯之罪，必须接受囚禁以示惩罚。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>33</ID>
+      <DefaultText>[EN] Esmar blinks and arches his eyebrows in surprise. "You've... convinced them?"
+
+Creases around his eyes deepen with his growing frown. He looks at his locket and then lifts his eyes back to you. "Prisoner? If it's the only way to save my men... I'll endure it. But whose prisoner?"
+[ZH] ​艾斯玛惊讶地眨了眨眼，拱起眉毛。“你……说服了他们？”
+
+他紧锁的眉头加深了眼角的皱纹。他看了看吊坠，又抬头看着你“囚禁？如果只能这样才能救我的人……那我不会逃避。但囚禁我的人是谁呢？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>34</ID>
+      <DefaultText>[EN] The captain turns to his company, each of his soldiers stare back, pale with fear.
+
+Esmar takes a deep breath, then raises his fist in the air. "New orders - you are to fall back. The expedition is over. Stow your gear and make for Defiance Bay at once!"
+
+The mercenaries exchange glances with each other, waiting for the first one to obey the command.
+[ZH] ​队长转身看着他的同伴，每个士兵也看着他，惊恐失色。
+
+艾斯玛深吸了一口气，举起他的拳头。“新的命令——撤退。这次探险结束了。整理好你们的装备，迅速撤退到反抗湾！”
+
+佣兵们彼此交换着眼神，都不想第一个服从命令。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>35</ID>
+      <DefaultText>[EN] "Are you deaf? I won't tell you again. Time to go! NOW!" Esmar's booming voice springs the reluctant mercenaries into action. Wounds are dressed one last time, camping gear is secured, and within minutes, the men set off on their march, nodding at their leader in acknowledgment as they pass.
+[ZH] ​“你们都聋了？我不会说第二遍。该出发了！马上！”艾斯玛震耳的声音勉强让佣兵们行动了起来。再一次包扎伤口，收好露营的装备，在一分钟之内，佣兵们就出发了，每个人在经过他们首领时，都点头致意。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>36</ID>
+      <DefaultText>[EN] "It's my duty to see my men returned home. If that means enduring prison... so be it."
+[ZH] ​“让我的人安全回家是我的责任。就算我要受牢狱之苦……也毫无怨言。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>37</ID>
+      <DefaultText>[EN] "Speak with Cwineth. I'll be ready to follow."
+[ZH] ​“跟席纹尼丝说下。我准备好了。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>38</ID>
+      <DefaultText>[EN] The mercenary nods at your presence, his eyes glued south, watching. "You shouldn't linger here, friend, when the Fangs come, they'll assume your with us and you won't be spared."
+[ZH] ​这佣兵向你点了点，他紧紧盯着南方，遥望着。“你不该再逗留了，朋友，尖牙一旦看见你，他们会认为你跟我们是一伙的，不会放过你的。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>48</ID>
+      <DefaultText>[EN] As the last man clears out, Esmar turns to you with a nod. "I started this, I should finish this." He draws a knife from his belt and slides it under his left glove and into his wrist with a yelp.
+
+"Go tell... go tell the Fangs I honored the bargain," he says as he settles down on a ruined rock wall and slides the blade into his other glove. He closes his eyes and slumps over into a slow-breathing heap as blood pools about him.
+
+
+[ZH] ​最后一名佣兵离开后，艾斯玛向你点了点头。“一切因我而起，也应该由我了结。”他拔出腰间的匕首，割在手套下的手腕上，发出一声痛叫。
+
+“去告诉……告诉尖牙说我履行了承诺，”他倚着一块残桓坐了下来，在另外一只手也割了一刀。他的呼吸逐渐微弱，闭上了眼睛，血流如注。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>57</ID>
+      <DefaultText>[EN] "I have room in my stronghold to take you on as a prisoner - you will be treated well."
+[ZH] ​“我的要塞里有地方囚禁你——你会被妥善地对待的。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>58</ID>
+      <DefaultText>[EN] "The Fangs will hold you captive but in return, your men will be free."
+[ZH] ​“尖牙会俘虏你，但作为回报，你的人将会自由。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>59</ID>
+      <DefaultText>[EN] "Rotting in a Glanfathan cage? Half wondering if death is a better option."
+
+He pulls the chain and locket off his neck and hands it to a nearby soldier. "You know where this needs to go." The two men nod at each other.
+[ZH] ​“在格兰芬瑟把牢底坐穿吗？还不如一死了之呢。”
+
+他扯下脖子上的吊坠，递给旁边的一个士兵。“你知道这东西应该回到哪儿。”两人互相点了点头。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>60</ID>
+      <DefaultText>[EN] "YOU will hold me prisoner and that will satisfy them?" He takes a half-stride back and looks you up and down.
+
+"So be it, I am more than willing to be held hostage if it means we all get home safe. I'm sure you will have to keep me as a proper captive to honor the arrangement, but I understand. It's far better than being the Fang's prisoner..."
+[ZH] ​“你把我关起来就能让那帮人满意？”他后退了半步，上下打量着你。
+
+“那好吧，如果能安全回家，那我愿意当人质。我肯定你会履行协议妥善地对待我的。总比当尖牙的囚犯好多了……”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>61</ID>
+      <DefaultText>[EN] Sword still pointing at you, the man gives a sideways glance to his companions and nods. The mercenaries lower their weapons. "By the Flame, the hero of Defiance Bay. A rare and welcome sight - friends this far from home." He lets the weight of his sword lower his arm.
+[ZH] ​那人依然拿剑指着你，并点头给同伴使了个眼色。佣兵们都放下了武器。“圣火在上，这不是反抗湾的英雄吗。在离家这么远的地方遇到你实属难得。”他把剑慢慢放下。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>62</ID>
+      <DefaultText>[EN] Esmar blinks and arches his eyebrows in surprise. "Well, if anyone could have, I supposed it would be you. But..."
+
+Creases around his eyes deepen with his growing frown. He looks at his locket and then lifts his eyes back to you. "Prisoner? If it's the only way to save my men... I'll endure it. But whose prisoner?"
+[ZH] ​艾斯玛惊讶地眨了眨眼，拱起眉毛。“唔，如果这可能的话，我想也只有你能做到了。但……”
+
+他眼角的笑纹随着他的微笑逐渐在加深。他看了眼他的吊坠后抬头看着你。“囚犯？如果只能这样才能救我的人……我不会逃避的。但是谁的囚犯？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+  </Entries>
+</StringTableFile>

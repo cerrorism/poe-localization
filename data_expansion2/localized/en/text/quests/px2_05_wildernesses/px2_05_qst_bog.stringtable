@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="utf-8"?>
+<StringTableFile xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <Name>quests\px2_05_wildernesses\px2_05_qst_bog</Name>
+  <NextEntryID>1</NextEntryID>
+  <EntryCount>14</EntryCount>
+  <Entries>
+    <Entry>
+      <ID>0</ID>
+      <DefaultText>The Phylactery's Promise</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>1</ID>
+      <DefaultText>Examine the assassin.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>2</ID>
+      <DefaultText>Explore the wilds to the southwest of Stalwart.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>3</ID>
+      <DefaultText>Seek out your enemy.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>4</ID>
+      <DefaultText>Defeat Llengrath.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>10000</ID>
+      <DefaultText>In Stalwart, a violent scout was brought down by the town guards - but not before she was observed demanding information as to my whereabouts.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>10001</ID>
+      <DefaultText>The assassin has been killed - but that's no deterrent to a Watcher. Perhaps I can find some clue as to why this person was sent after me.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>10002</ID>
+      <DefaultText>Prior to Stalwart, the scout traveled through a bog on the edge of Eir Glanfath, to the southwest of the White March. I expect I will find her employer thereabouts.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>10003</ID>
+      <DefaultText>I have reached a boggy expanse of wilderness that matches the area I saw in the scout's memory. It is a desolate place, and hardly seems like the site for an outpost.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>10004</ID>
+      <DefaultText>Llengrath is set on taking my life. I must now contend with her and her draconic allies.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>20000</ID>
+      <DefaultText>I have come across some kind of settlement in the bog. This must be the right place.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>30000</ID>
+      <DefaultText>The architect of the siege on Concelhaut's tower was revealed to be an heir of the archmage Llengrath, inheritor of his name and title. Her death, and that of the two dragons she called allies, puts an end to her machinations- and secures my own legacy.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>30001</ID>
+      <DefaultText>The architect of the siege on Concelhaut's tower was revealed to be an heir of the archmage Llengrath, inheritor of his name and title. After some deliberation, we came to terms rather than blows. Llengrath has shared with me some portion of her collected wisdom.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>40001</ID>
+      <DefaultText>In Stalwart, a violent would-be assassin was brought down by the guards before reaching her target- none other than the master of Caed Nua.</DefaultText>
+      <FemaleText />
+    </Entry>
+  </Entries>
+</StringTableFile>

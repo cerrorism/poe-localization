@@ -1,0 +1,96 @@
+<?xml version="1.0" encoding="utf-8"?>
+<StringTableFile xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <Name>conversations\03_defiance_bay_ondra_gift\03_cv_dodwyna</Name>
+  <EntryCount>11</EntryCount>
+  <Entries>
+    <Entry>
+      <ID>1</ID>
+      <DefaultText>[EN] As you enter the room, you see several figures huddled together. They stand at attention - armed, but not in matched gear like the Crucible Knights. At the center of the group, one woman looms over another, holding a flail. She snarls at the cowering figure.
+
+"You've got pages of research here. You expect me to believe this was just your scratchwork?"
+[ZH] 你一走进房间，就看见几个人围成一圈。他们手持武器站得笔直，但装备五花八门，显然不是坩埚骑士那种整齐划一的军队。在人群中间，站着一个拿着链枷的女人。她朝另一个瑟瑟发抖的女人咆哮着。
+
+“这么多研究资料，你想让我信这只是你乱写的笔记？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>2</ID>
+      <DefaultText>[EN] [Attack] "This ends now."
+[ZH] [攻击]“到此为止了。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>4</ID>
+      <DefaultText>[EN] "I should leave."
+[ZH] “我该离开了。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>10</ID>
+      <DefaultText>[EN] "It's nothing, I promise! Just my notes..."
+[ZH] “真的没什么，我发誓！只是些随手记的东西……”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>11</ID>
+      <DefaultText>[EN] You hear a painful smack as the woman backhands her captive. "We know you were meeting with the Crucible Knights. You think they're the only ones with power in this city? They call us the Dozens for a reason. Now, I won't ask you again..."
+
+At a nudge from one of her men, the woman turns and sees you watching.
+
+Her eyes narrow. "You shouldn't be here."
+[ZH] 话还没说完，那女子一巴掌打了过去，清脆响亮。“我们知道你跟坩埚骑士有过接触。你以为这城里只有他们有权势？我们会叫十二人众不是没来由的。我不会再问第二次……”
+
+她身边一个手下朝她点了点头，她转过身，发现你正站在那里。
+
+她瞇起双眼。“你不该来这里。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>12</ID>
+      <DefaultText>[EN] "Let her go and I'll pretend I never saw this."
+[ZH] “放她走我就当做自己没看到这些。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>13</ID>
+      <DefaultText>[EN] "Leave her alone!"
+[ZH] “放开她！”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>14</ID>
+      <DefaultText>[EN] "What's going on here?"
+[ZH] “这儿发生什么了？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>15</ID>
+      <DefaultText>[EN] "It's too late for that."
+[ZH] “晚了。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>16</ID>
+      <DefaultText>[EN] She raises her flail and rushes at you.
+[ZH] 她举起链枷冲向你。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>17</ID>
+      <DefaultText>[EN] She tightens her grip on her flail. "Nothing you need to know about."
+[ZH] 她紧了紧手中的连枷。“不关你的事。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+  </Entries>
+</StringTableFile>

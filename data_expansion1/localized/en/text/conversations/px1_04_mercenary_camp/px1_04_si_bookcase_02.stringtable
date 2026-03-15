@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="utf-8"?>
+<StringTableFile xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <Name>conversations\px1_04_mercenary_camp\px1_04_si_bookcase_02</Name>
+  <NextEntryID>1</NextEntryID>
+  <EntryCount>12</EntryCount>
+  <Entries>
+    <Entry>
+      <ID>1</ID>
+      <DefaultText>[Search the bookcase.]</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>2</ID>
+      <DefaultText>Random Node 9</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>3</ID>
+      <DefaultText>Near the back of one shelf you find a tome covered in strange symbols. It doesn't look like much at first, but you eventually recognize the symbols as incantations and the book and a grimoire.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>4</ID>
+      <DefaultText>You notice the edge of a scroll sandwiched between two heavy books. It's creased but still usable.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>5</ID>
+      <DefaultText>You find an old book on one of the top shelves. It's covered in dust, so you almost miss it. But as you brush it off and flip through the pages, you recognize it as an early copy of "The Iroccian Calendar."</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>6</ID>
+      <DefaultText>One of the books is especially heavy. Pulling it out, you see that it's a book on coinage with an assortment of actual coins pasted to the pages.
+
+You peel the coins away and take them.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>7</ID>
+      <DefaultText>You find a bag in a pile at the bottom of the shelf. It rips and spills gems into your hand as you pick it up.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>8</ID>
+      <DefaultText>A book is stuck to the shelf at an odd angle, and you notice that it's pinned in place by a stiletto. You take the weapon and leave the ruined book.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>9</ID>
+      <DefaultText>A chain glitters from a middle shelf. You pull it and find an amulet in your hand.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>10</ID>
+      <DefaultText>Hours of searching leave your back aching and your eyes sore.
+
+You don't find anything else of value.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>11</ID>
+      <DefaultText>[Leave.]</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>12</ID>
+      <DefaultText>The shelves of this bookcase overflow with books, loose pages, and miscellaneous artifacts. Many of the spines you can see are scrawled with indecipherable glyphs, and more are completely blank.
+
+A proper search of this mess would probably take hours.</DefaultText>
+      <FemaleText />
+    </Entry>
+  </Entries>
+</StringTableFile>

@@ -1,0 +1,621 @@
+<?xml version="1.0" encoding="utf-8"?>
+<StringTableFile xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+	<Name>conversations\companions\companion_cv_eder_quest</Name>
+	<NextEntryID>1</NextEntryID>
+	<EntryCount>104</EntryCount>
+	<Entries>
+
+		<Entry>
+			<ID>1</ID>
+			<DefaultText>“那个老灵视者……”他摇了摇头咯咯的笑了。“我不知道我在期待什么，但是肯定不是那样的。”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>2</ID>
+			<DefaultText>“你说你有话要问他。”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>3</ID>
+			<DefaultText>“不，它……好吧现在确实有点尴尬。我脑子里突然冒出一个很蠢的想法，就这样。搞不懂我怎么会觉得它管用。
+
+“说来好笑，这可能是……我不知道，多年来我第一次抱有希望。至少我明白了这一点。”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		
+		<Entry>
+			<ID>5</ID>
+			<DefaultText>“那是什么？”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>6</ID>
+			<DefaultText>“快点吧，我不喜欢拖拖拉拉的！”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>7</ID>
+			<DefaultText>“根本不用不好意思。我又不会说你的。”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>8</ID>
+			<DefaultText>“反正你都要当着我的面问他，不如现在就告诉我好了。”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>9</ID>
+			<DefaultText>他叹了口气。“好吧。凡事要讲公平，而你也确实带我去见他了。
+
+“在饰金谷流传的关于我哥哥沃登的传言。那些说他背叛了我们，为维德温而战的传言。我一直耿耿于怀。”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>10</ID>
+			<DefaultText>“你为什么不找我帮忙？”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>11</ID>
+			<DefaultText>“我不认为那样会有用。”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>12</ID>
+			<DefaultText>“你说得对，你应该觉得尴尬。”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>13</ID>
+			<DefaultText>“大概是因为那时候我跟你还不太熟吧。要相信一个自称是灵视者的人不太容易。”</DefaultText>
+			<FemaleText>“大概是因为那时候我跟你还不太熟吧。要相信一个自称是灵视者的人不太容易。”</FemaleText>
+		</Entry>
+		<Entry>
+			<ID>14</ID>
+			<DefaultText>“当然，我心里其实明白，灵视者并不是通灵师。
+
+“我想我只是有了这个念头，这个念头让我感觉很安心，我不想失去它。”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>15</ID>
+			<DefaultText>“说真的……如果我想查我哥的事，应该从记录开始查，而不是找灵视者。”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		
+		<Entry>
+			<ID>17</ID>
+			<DefaultText>“我以为……这个老灵视者可能知道我哥哥是怎么死的，这样我就能明白那件事是不是真的了。就像他可以——我不知道，读取我的灵魂或者什么的。利用我们之间的连接。
+
+“早就说过很蠢了。”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>18</ID>
+			<DefaultText>“沃登那家伙，他总知道什么才是对的，然后就去做。所以他为了鹿林挺身而出，对抗与一个自称是我们的神的人。所以我知道我也得这么做，那才是正确的选择。
+
+“可听说他为了瑞德赛拉斯战死，这可把我愁坏了。不是说他选错边了，而是我是不是选错了。维德温那套玩盘算怎样看都不对劲儿，可要是他真是俄撒斯的话……”他摇摇头。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>19</ID>
+			<DefaultText>“所以为什么不呢？”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>20</ID>
+			<DefaultText>“你花了十五年才琢磨出这个？”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>21</ID>
+			<DefaultText>“你要有心理准备，或许没有你哥哥死亡的记录。”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>23</ID>
+			<DefaultText>他咧嘴一笑。“我从来没想过要去查啊，直到你把一些关于灵视者的疯狂想法灌输到我脑海里。”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>24</ID>
+			<DefaultText>“反正也不会更糟糕了。我说的对吧？”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>25</ID>
+			<DefaultText>艾德尔思考了一下，嘴角微微一扬。他挑了挑眉毛。“如果真有什么关于这件事的记载，那肯定会在反抗湾找到。宫殿里有个档案馆。”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>26</ID>
+			<DefaultText>“你已经帮我很多了，但如果你能陪我去档案馆一趟，唔……你懂的。
+
+“以我的运气，记录管理员没准会发疯并要杀我。在那里有你在身边的话，我会感觉好得多。”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>27</ID>
+			<DefaultText>“就是这个地方了。我那大哥哥最后的战场。”
+
+艾德尔默不作声地把这块草木繁茂的地方四处查看了一遍。
+
+“真希望我能知道我们要找的到底是什么。”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>28</ID>
+			<DefaultText>“我想是和那场战役有关的东西吧。任何没有被十五年的岁月湮灭的东西。”
+
+他看着你。“如果你看到了我哥哥的幽灵，就喊我一声，好吗？”他眨了下眼。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>29</ID>
+			<DefaultText>“嘿，那边地上有像金属样的东西，就在小船旁边。”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>30</ID>
+			<DefaultText>“这里没什么。”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>31</ID>
+			<DefaultText>“我想我看到了——不。没啥。”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>32</ID>
+			<DefaultText>“这儿什么也没有。他们战场打扫的真不错。这……真尴尬啊。”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>33</ID>
+			<DefaultText>“呵呵。这个太新了。”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>34</ID>
+			<DefaultText>“他们说的对，这事‘确实’容易。”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>35</ID>
+			<DefaultText>一截金属物的尖端从一堆河泥中露出。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>36</ID>
+			<DefaultText>你握住它，从湿润的泥土里拉出来。
+
+那是一件钢铁制的半圆形构件，约莫拳头大小。在半圆的等距位置上，锯齿状的尖刺向外伸展，宛如火舌、如初升的太阳光芒。
+
+在这太阳的中心，雕刻着一株紫金草的剪影。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>37</ID>
+			<DefaultText>“我以前见过这玩意。他们会把这种标志装在瑞德赛拉斯的军旗顶上——至少维德温还活着那会儿是这样的。”
+
+他从你手中接过来，反复端详着。“嗯，也算找到点东西。只是不知道这对我有什么用。”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>38</ID>
+			<DefaultText>“我擅长解读物品。我能弄清它是什么。”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>39</ID>
+			<DefaultText>“我们应该拿给内行人看看。”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>40</ID>
+			<DefaultText>“遁亚路也许能弄清楚它是什么。”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>41</ID>
+			<DefaultText>“译灵使也许能弄清楚它是什么。”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>42</ID>
+			<DefaultText>他耸耸肩。“可以试试。碰过这玩意的人应该不少。扛旗手在大多数地方都是种荣誉职，但我听说瑞德赛拉斯的人是抢着去当的，还真是认真。
+
+“这东西未必能给我们什么答案……但能找到这点线索已经算运气不错了。”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>43</ID>
+			<DefaultText>他把饰品递给我。
+
+“你试试能看出点什么。
+
+“最好别瞎编，不然某天醒来你会发现被窝里有蛇。”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>44</ID>
+			<DefaultText>“这么说又回到反抗湾去了？如果回去的路上找到我哥哥的尸骨，那就不用去了。”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>45</ID>
+			<DefaultText>“当然，如果你的朋友撒奥斯还没走，而且已经杀掉了我们所知的所有译灵使的话，事情就更容易了……
+
+“不过，双榆城还有些译灵使。据说那里是译灵使的起源。”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>46</ID>
+			<DefaultText>你一只手拿着金属太阳，另一只手握了握艾德尔的手，无视他狐疑的眼神。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>47</ID>
+			<DefaultText>在那片喧嚣的灵魂之声中，有一道声音格外清晰：明亮而真挚，比艾德尔的语调来得高昂些许，但结构与本质却如出一辙。
+
+你看不见那声音主人的面容，但他的行迹深刻地烙印在这枚钢铁太阳的棱角与弧线之中，而那段旅途，如今在你心中展开。一条从南方延伸至饰金谷，又往北通向连接鹿林与瑞德赛拉斯的崎岖之路。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>53</ID>
+			<DefaultText>你循着这条路径一路向回追溯，越过原野与丘陵，回到饰金谷的一间茅草屋中，那是个只有一间房的简陋住处，地上铺着泥土。此地的记忆模糊难辨——时间的距离让影像斑驳不清。
+
+从饰金谷开始，那条路沿着通往梅德慕桥的大道前行，到了反抗湾的城门前却猛然一转，笔直地北上，直奔瑞德赛拉斯。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>54</ID>
+			<DefaultText>路径来到一座瑞德赛拉斯城市，建筑端庄冷峻，保留着聚鹿帝国时代的风格。它穿过街道，沿着一段宏伟的阶梯向上，进入一座庄严的大楼，穿越尖拱长廊，来到类似王座厅的所在。
+
+王座上端坐着一人，他的头是一团纯粹、耀眼的光。当他的目光转向你，那光芒吞噬了一切。他的声音如雷贯耳，但在这记忆印痕中已无法分辨字句，只剩下回音的回音。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>55</ID>
+			<DefaultText>光与声一同消散，路径也转了个方向，把你引向一处军营，再度向南，穿越鹿林，一路征战。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>56</ID>
+			<DefaultText>在一处战场上，那记忆印痕异常鲜明：你看见一面瑞德赛拉斯军旗，上方正是这枚钢铁太阳，紧握在一名倒下的士兵手中。
+
+你看见一个穿着瑞德赛拉斯军甲的年轻人冲向那面旗帜——他有着与艾德尔一样的稻草色发色。他捡起旗帜，而你追随的路径就在他脚下清晰可见。当他的手触碰到钢铁尖端时，你听见他心中思绪纷飞，全是关于他的神、他的国家、以及他那希望永远远离战场的弟弟。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>57</ID>
+			<DefaultText>下一瞬间，那些念头与他本人一同消散，旗帜传到了另一位士兵手中。你重新拾起这条路径，一路蜿蜒向南，最终在卡利班·里格的阴影下崩解消失。
+
+你睁开双眼。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>58</ID>
+			<DefaultText>“有什么结果吗？刚才你看起来像是进入了忘我状态啊。”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>59</ID>
+			<DefaultText>“你哥哥一路到了反抗湾，却转向去了瑞德赛拉斯。他在那里见到了维德温，然后从军了。”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>60</ID>
+			<DefaultText>艾德尔睁大了眼。“他和维德温都说了什么？”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>61</ID>
+			<DefaultText>“维德温的头是一团光。”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>62</ID>
+			<DefaultText>“不知道。”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>63</ID>
+			<DefaultText>[说谎]“维德温说要信仰他。你的哥哥同意了。”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>65</ID>
+			<DefaultText>“我就知道。那时候我跟沃登听过太多关于他起义的传闻，就知道不全是胡扯。可那也不代表他就是俄撒斯，也可能是什么法师搞的把戏。
+
+“但关键是他们谈了什么。他到底说了些什么？”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>66</ID>
+			<DefaultText>“不。这说不通。他没有理由按维德温的话去做。
+
+“发生了什么事？他到底说了什么？”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>67</ID>
+			<DefaultText>艾德尔皱起眉头。“别闹了，这不好笑。拜托，那个钢铁太阳，我哥哥碰过的。你看见他去了哪里。那他和维德温说了什么？他为什么要替瑞德赛拉斯而战？”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>69</ID>
+			<DefaultText>“我真的不知道。”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>70</ID>
+			<DefaultText>“我也希望我能给你更好的答案。”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>71</ID>
+			<DefaultText>“你聋了吗？我说我不知道！”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>72</ID>
+			<DefaultText>艾德尔张着嘴，眼神空洞，眉心深锁，咬紧下唇。
+
+他的声音几乎听不见。
+
+“那这就是了吧……”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>73</ID>
+			<DefaultText>“我们会再想办法弄清楚他为什么那么做的。”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>74</ID>
+			<DefaultText>“本来希望就不大。”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>75</ID>
+			<DefaultText>“我知道这是浪费时间。”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>76</ID>
+			<DefaultText>“我不觉得我们找得到了。”艾德尔的神情变了，像灰烬般死灰般无光。
+
+“我们还能做什么？去找更多战场遗物？连这个我们都只是碰运气才找到的。
+
+“他的战友们早就死光了。那场仗根本是一场屠杀。而不管俄撒斯知不知道答案，祂现在谁也不理了。”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>77</ID>
+			<DefaultText>他慢慢点头，眼神呆滞，像是在看着什么不存在的东西。他的神情变了，像灰烬一样黯淡、死寂。
+
+“真是讽刺。你心里可以有上百种说法来安慰自己，可到头来也没什么差别。”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>78</ID>
+			<DefaultText>“我们现在可以走了。我已经看到了我想看的东西。”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>79</ID>
+			<DefaultText>“希望在战场上那会儿我没让你觉得我忘恩负义。你已经做了很多帮助。”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>80</ID>
+			<DefaultText>“我没觉得。”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>81</ID>
+			<DefaultText>“你心事重重。”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>82</ID>
+			<DefaultText>“这才像话。”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>83</ID>
+			<DefaultText>“这对你很重要。”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>84</ID>
+			<DefaultText>他懊恼地笑了。“没想到只差一步。
+
+“我还以为我终于能找到答案了。”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>85</ID>
+			<DefaultText>“当然很愚蠢。为什么就我能得到答案？天下还有那么多的俄撒斯信徒，不知道他们的神已经被炸飞了。
+
+“不过，人总是会不禁回顾往事。”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>86</ID>
+			<DefaultText>艾德尔呆呆地，看着远处无形无名的东西。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>87</ID>
+			<DefaultText>“你哥哥会怎么说呢？”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>88</ID>
+			<DefaultText>“你做了你该做的。即使维德温就是俄撒斯，他的行动也是破坏性的。”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>89</ID>
+			<DefaultText>“看起来你的信仰确实误入歧途。他带来了团结，即使是在武力之下。”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>90</ID>
+			<DefaultText>“你错就错在等着别人来告诉你什么是对的。”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>91</ID>
+			<DefaultText>艾德尔眨眨眼，考虑着什么。
+
+“他会告诉我要相信他。”
+
+他扬起眉毛，嘴角上翘。“当然如果我知道他是怎么想的就容易多了。不过也许我不用知道。”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>92</ID>
+			<DefaultText>“作为神而言祂的行为并不算正义。所以我和沃登才认为维德温是冒牌货。
+
+“我不相信我的神会故意伤害祂的子民。”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>93</ID>
+			<DefaultText>“我想如果祂赢了很多事都会更好。大肃清就不会发生。饰金谷也会变得……不像现在这样的。至少树木会更好看。我的家人也会留在这。
+
+“也许不会有遗祸。如果他们知道接下来会发生什么，鹿林人会排着队投降。”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>94</ID>
+			<DefaultText>想到这里，他的眼睛瞇了起来。
+
+他笑着说。“我想既然我也不会知道什么会比较#好，那不如做些自己想做的事。
+
+“信一个已死的神的好处就是不会受到神罚。”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>95</ID>
+			<DefaultText>“是该好好想想。”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>96</ID>
+			<DefaultText>他拍拍你的肩膀。“我想你会一样很清楚。”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>97</ID>
+			<DefaultText>“那个老灵视者……你见过他了？”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>98</ID>
+			<DefaultText>“他疯了。”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>99</ID>
+			<DefaultText>“就这些？”他半带希望地看着你笑着说。
+
+没有得到回答，他点了点头表示理解。“难怪我们没有他的消息。”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>100</ID>
+			<DefaultText>你和艾德尔两手并用，在泥中挖掘，直到那东西被松动出来。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>101</ID>
+			<DefaultText>你两手并用，在泥中挖掘，直到那东西被松动出来。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>102</ID>
+			<DefaultText>你握住它，从湿润的泥土里拉出来。
+
+那是一件钢铁制的半圆形构件，约莫拳头大小。在半圆的等距位置上，锯齿状的尖刺向外伸展，宛如火舌、如初升的太阳光芒。
+
+在这太阳的中心，雕刻着一株紫金草的剪影。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>103</ID>
+			<DefaultText>[给哀悼之母看]“妳能帮忙看看吗？”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>104</ID>
+			<DefaultText>“我知道你主动提这事是为了帮我，不过说真的，我不认为这位亲切的陌生女士会刚好是个译灵使。”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>105</ID>
+			<DefaultText>哀悼之母看向你。“我会尽我所能。但我需要一位灵视者的技艺来辅助……帮我辨认那个灵魂的残痕。”
+
+她转向艾德尔，伸出手来。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>106</ID>
+			<DefaultText>艾德尔把那枚钢铁太阳交给她，动作机械，几乎是无意识的。
+
+哀悼之母一手握着那枚太阳，另一手握住你的手。你感受到她进入你的意识，她的念头引导你放松。“集中思想。”她说，这声音仿佛从无尽深渊中传来，回荡不绝。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>107</ID>
+			<DefaultText>你闭上双眼，开始专注。太阳在你心眼中闪耀，温暖、充满集体经验的脉动，过往的思绪在其中喧嚣——有战争，有信仰，有家的回忆。
+
+你在一道又一道声音之间飘浮，在一个又一个思念之中游移，而艾德尔那鲜明的灵魂，正是你寻找他哥哥的锚点。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>109</ID>
+			<DefaultText>“我们不用再等了，我已经得到了我需要的东西。”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>111</ID>
+			<DefaultText>他看着韦伯夫人。“这就够了。抱歉浪费你的时间。”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>112</ID>
+			<DefaultText>韦伯夫人什么也没说。她轻轻点头，嘴唇撅起，但并不是愤怒。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>113</ID>
+			<DefaultText>“我……希望能帮你更多。我很同情你。往往一件东西会给我们想知道的答案，但结果常常令人失望。
+
+“我的档案里有很多没有了结的案子。不顺的日子里，我常想过离开。把我的能力用于其它……不那么有挫败感的事。”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>114</ID>
+			<DefaultText>“若是有语言能填满那样的空虚……或者更好，能将他的怀疑与困惑一并抹除。
+
+“我遗憾，我的答案只让他的痛更加深了。”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>115</ID>
+			<DefaultText>“在我的神需要我时，我却背弃了他。这就是我知道的。”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>116</ID>
+			<DefaultText>“我……希望能帮你更多。我很同情你。往往一件东西会给我们想知道的答案，但结果常常令人失望。
+
+“我的档案里有很多没有了结的案子。不顺的日子里，我常想过离开。把我的能力用于其它……不那么有挫败感的事。”</DefaultText>
+			<FemaleText/>
+		</Entry>
+	</Entries>
+</StringTableFile>

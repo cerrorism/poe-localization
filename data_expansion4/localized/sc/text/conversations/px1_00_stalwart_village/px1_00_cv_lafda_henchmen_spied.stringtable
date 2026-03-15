@@ -1,0 +1,253 @@
+<?xml version="1.0" encoding="utf-8"?>
+<StringTableFile xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+	<Name>conversations\px1_00_stalwart_village\px1_00_cv_lafda_henchmen_spied</Name>
+	<NextEntryID>1</NextEntryID>
+	<EntryCount>36</EntryCount>
+	<Entries>
+
+		<Entry>
+			<ID>1</ID>
+			<DefaultText>​“神殿的木质百叶窗紧紧地关着，从房间内传来阵阵低音。”
+
+你没法从这些低声讲话中摸到头绪，但是撞开百叶窗能帮你听得更清楚。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>2</ID>
+			<DefaultText>​一把锈铁窗栓关着窗户。你也许可以在不被留意的情况下小心翼翼地把它松下来。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>3</ID>
+			<DefaultText>​[松开窗栓]</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>4</ID>
+			<DefaultText>​[紧贴百叶窗偷听]</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>5</ID>
+			<DefaultText>​[离开]</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>6</ID>
+			<DefaultText>​你小心翼翼地开始从金属挂钩拉起窗栓。正拉到一半，生锈的铁栓发出刺耳的声音，你停了下来。
+
+你吓坏了，侧耳倾听希望那女牧师没听见。他们的对话仍在继续。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>7</ID>
+			<DefaultText>​[拉开窗栓]</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>8</ID>
+			<DefaultText>​谁正打算悄悄拉开窗栓？</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>9</ID>
+			<DefaultText>​[在窗栓上倒些油]</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>10</ID>
+			<DefaultText>​[你自己做]</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>11</ID>
+			<DefaultText>​[Slot 0]。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>12</ID>
+			<DefaultText>​[Slot 1]。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>13</ID>
+			<DefaultText>​[Slot 2]。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>14</ID>
+			<DefaultText>​[Slot 3]。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>15</ID>
+			<DefaultText>​[Slot 4]。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>16</ID>
+			<DefaultText>​[Slot 5]。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>17</ID>
+			<DefaultText>​[考虑其它办法]</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>18</ID>
+			<DefaultText>​你抓住窗栓并适度使劲直到没有声音地拉开。
+
+你小心翼翼地拉开百叶窗直到能听见屋里的声音。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>19</ID>
+			<DefaultText>​你抓住窗栓并使劲，试着把窗栓从铁锈中拉出来。窗栓开始发出声响，随着一声刺耳的声音，窗栓被拉开了。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>20</ID>
+			<DefaultText>​[Specified 0]抓住窗栓并适当使劲，慢慢拉出铁锈并不要发出一点声音。
+
+小心翼翼地，[Specified 0]拉开窗户直到能听清里面的声音。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>21</ID>
+			<DefaultText>​[Specified 0]抓住窗栓并使劲，试图把窗栓从铁锈中拉开。窗栓开始发出噪音。随着一声尖锐的声音，窗栓拉开了。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		<Entry>
+			<ID>32</ID>
+			<DefaultText>​窗户后面的声音戛然而止，并且你听见有人示意大家不要出声。接着一片寂静。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>33</ID>
+			<DefaultText>​你听见一个男人焦虑地说。
+
+“……你做什么？指望群山来搞定？假如伊什——”
+
+他的话断断续续，似乎他正向整个屋子的各个方向说着话。
+
+“——假如相反，他告诉了他们。然后怎么办？！”</DefaultText>
+			<FemaleText>你听见一个男人焦虑地说。
+
+“……你做什么？指望群山来搞定？假如伊什——”
+
+他的话断断续续，似乎他正向整个屋子的各个方向说着话。
+
+“——假如相反，她告诉了他们。然后怎么办？！”</FemaleText>
+		</Entry>
+		<Entry>
+			<ID>34</ID>
+			<DefaultText>​你听出拉芙达的声音回答到。
+
+“他怎么会呢？要塞附近如此凶险，我们的巡礼者不会耽误的。我期望——”
+
+那个男人打断她。</DefaultText>
+			<FemaleText>你听出拉芙达的声音回答到。
+
+“她怎么会呢？要塞附近如此凶险，我们的巡礼者不会耽误的。我期望——”
+
+那个男人打断她。</FemaleText>
+		</Entry>
+		<Entry>
+			<ID>35</ID>
+			<DefaultText>​“你总是期望！瞧瞧这把我们带到了什么地方！一个快死的村子。巨魔都打到墙边来了！伊什特利还没回来，而我现在只好替他——”
+
+他的声音低了下来，剩下的话听不清。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>36</ID>
+			<DefaultText>​等一下，拉芙达回答说。
+
+“你以为我想这样啊？我又不能先知先觉！”
+
+随后是片刻的停顿，气氛越发紧张，直到女牧师的声音再次打破沉默。
+
+“我们不能再等他了。我们要尽快地收网这最后一笔。在那之后，我们再决定。”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>37</ID>
+			<DefaultText>​男人用沙哑的嗓音答复，几乎听不清。你只抓住了最后几个字。
+
+“……在那褐叶林池塘……我会去。”
+
+他们的交流似乎结束了。你谨慎地从昂德拉的神殿窗户边离开。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>38</ID>
+			<DefaultText>​你抓住窗栓并倒上一些油，试着拉开窗栓直到它无声地被拉开。
+
+你小心翼翼地拉开窗户直到能听清窗里面的话。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>39</ID>
+			<DefaultText>​你用耳朵紧贴着粗木窗倾听。神殿中谈话声时高时低。
+
+想听请他们说些什么实在是太难了，但你觉得也许能发现点什么，假如你继续听下去的话。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>40</ID>
+			<DefaultText>​[继续通过关闭的窗户倾听]</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>41</ID>
+			<DefaultText>​你十分专注地解读你听到的声音。这些低声的震动慢慢地变得连贯起来。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>42</ID>
+			<DefaultText>​你尽力去听，可是没听到什么合理的内容。你现在只好打开窗户了。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>43</ID>
+			<DefaultText>​拉芙达和她的助祭之间的谈话已经没什么可听的了。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>44</ID>
+			<DefaultText>​你听见一个男人焦虑地说。
+
+“……太危险了！谁还会……”
+
+他的话断断续续，似乎他正向整个屋子的各个方向说着话。
+
+“……关于我们在这儿的所作所为？然后怎么办？！”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>48</ID>
+			<DefaultText>​男人用沙哑的嗓音答复，几乎听不清。你只听清了最后几个字。
+
+“……我会去。”
+
+他们的交流似乎结束了。你谨慎地从昂德拉的神殿窗户边离开。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>49</ID>
+			<DefaultText>​一把锈铁窗栓关着窗户。你也许可以在不被留意的情况下小心翼翼地把它松下来。</DefaultText>
+			<FemaleText/>
+		</Entry>
+	</Entries>
+</StringTableFile>

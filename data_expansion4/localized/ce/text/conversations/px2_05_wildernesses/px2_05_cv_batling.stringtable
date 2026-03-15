@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<StringTableFile xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <Name>conversations\px2_05_wildernesses\px2_05_cv_batling</Name>
+  <EntryCount>4</EntryCount>
+  <Entries>
+    <Entry>
+      <ID>1</ID>
+      <DefaultText>[EN] You notice movement amidst the mud and debris. Inside one of the broken crates, a young bat flaps feebly, pinned in place by a fallen plank.
+[ZH] 你注意到泥泞和残骸之间有些动静。在一个破损的木箱里，一只幼小的蝙蝠无力地拍动着翅膀，被一根掉落的木板压住。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>2</ID>
+      <DefaultText>[EN] [Pick it up.]
+[ZH] [将它拾起]</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>3</ID>
+      <DefaultText>[EN] [Leave it where it is.]
+[ZH] [把它放回原地]</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>4</ID>
+      <DefaultText>[EN] You gently lift the plank out of the way, and pick up the young bat. It squeaks once, but seems otherwise content to peer out at the world from the relative safety of your hand.
+[ZH] 你轻轻地移开木板，然后将幼蝠拾起。它吱吱叫了一声，但似乎对从你手掌相对安全的环境中观察世界感到满足。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+  </Entries>
+</StringTableFile>

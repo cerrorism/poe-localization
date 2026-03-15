@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="utf-8"?>
+<StringTableFile xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <Name>conversations\01_defiance_bay_copperlane\01_bs_priest_wael</Name>
+  <EntryCount>7</EntryCount>
+  <Entries>
+    <Entry>
+      <ID>1</ID>
+      <DefaultText>[EN] "Grimda's been furious ever since that scroll went missing."
+[ZH] ​“自从卷轴丢失后葛琳达就变得躁狂了。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>2</ID>
+      <DefaultText>[EN] "We're all grateful that you found the scroll. And appeased Grimda."
+[ZH] ​“我们很高兴你找到了卷轴。还有安抚了葛琳达。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>3</ID>
+      <DefaultText>[EN] "Greetings, brother."
+[ZH] ​“你好，兄弟。”</DefaultText>
+      <FemaleText>[EN] "Greetings, sister."
+[ZH] “你好，姐妹。”</FemaleText>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>4</ID>
+      <DefaultText>[EN] "Handle the books gently, please."
+[ZH] ​“慢慢地拿起这本书。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>5</ID>
+      <DefaultText>[EN] "Rumor has it you actually heard the voice of the Obscured..."
+[ZH] ​“传言说你真的听到了胧纱者的声音……”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>6</ID>
+      <DefaultText>[EN] "May the Hundred Visions be revealed to you."
+[ZH] ​“愿万千幻景向你启示。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>7</ID>
+      <DefaultText>[EN] "What did you do to make Grimda so angry?"
+[ZH] ​“你做了什么让葛琳达这么愤怒？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+  </Entries>
+</StringTableFile>

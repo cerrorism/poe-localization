@@ -1,0 +1,462 @@
+<?xml version="1.0" encoding="utf-8"?>
+<StringTableFile xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <Name>conversations\11_hearthsong\11_cv_ridai</Name>
+  <EntryCount>62</EntryCount>
+  <Entries>
+    <Entry>
+      <ID>1</ID>
+      <DefaultText>[EN] Sensing your approach, an agitated elven hunter suddenly drops his conversation and turns to face you. "What kind of courtesy have you learned in your filthy homeland?" A red stripe of paint gleams, pearly with sweat, from cheekbone to cheekbone. "We speak of Glanfathan matters. Begone!"
+[ZH] 似乎是感觉到你过来了，一位情绪激动的精灵猎人立刻打断原本的谈话，转身面对你。“你那污秽的家乡是怎么教你礼节的？”他从颧骨延伸至颧骨的红色彩绘，在汗水中泛着珍珠般的光泽。“这里讨论的是格兰芬瑟的事。滚开！”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>2</ID>
+      <DefaultText>[EN] Rîdaî turns to face you, his blood-red stripe of paint twisted in a permanent scowl. "Yes, estramor... We're still discussing my brother's fate."
+[ZH] 瑞岱转脸看向你，他那画着红漆道的脸怒气冲冲。“很好，外族人……我们还在讨论我弟弟的下落。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>3</ID>
+      <DefaultText>[EN] "You've returned." He glances at the huntress in the group. "We hope you've found the truth about my brother's fate."
+[ZH] “你已经回来了。”他直勾勾盯着人群中的女猎人。“希望你已经找到我弟弟命运的真相。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>4</ID>
+      <DefaultText>[EN] "I'm ready to face the truth. Don't keep the anamenfath waiting."
+[ZH] “我已经准备好面对真相。可别让安纳法沙一直等着。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>5</ID>
+      <DefaultText>[EN] "Estramor, I have words to share with you."
+[ZH] “外族人，我有话要和你说。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>6</ID>
+      <DefaultText>[EN] "What happened to your brother?"
+[ZH] “你弟弟怎么了？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>7</ID>
+      <DefaultText>[EN] "Tell me about your tribe."
+[ZH] “和我说说你部落的事。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>8</ID>
+      <DefaultText>[EN] Goodbye.
+[ZH] 再见。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>10</ID>
+      <DefaultText>[EN] "My brother." The hunter's heavy breathing pauses for a moment. "My brother Fîorm is the greatest hunter of our tribe. He set out on a blood-hunt but hasn't returned. And now, Arthwn, that puny liar! He claims that my brother..." Rîdaî clenches his fists.
+[ZH] “我的弟弟。”猎人的沉重呼吸短暂停顿。“我弟弟费奥姆是我们部落最厉害的猎手。他去了血猎仪式后就没再回来。结果那个弱不禁风的骗子阿瑟恩！竟说我弟弟……”瑞岱紧握拳头。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>11</ID>
+      <DefaultText>[EN] "No promises, but if I find anything then I'll let you know."
+[ZH] “不打包票，但是如果我找到什么有用的线索，那么一定会告诉你的。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>12</ID>
+      <DefaultText>[EN] "I've concluded my task - it's time to speak with the anamenfath."
+[ZH] “我总结了一下我的任务——是时候跟安纳法沙谈谈了。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>13</ID>
+      <DefaultText>[EN] Rîdaî hesitates for a moment. He wipes the sweat off his face, leaving traces of red paint on his hands. "I'm ready to share the truth with the anamenfath." He looks up. "And I'll make sure that so is Arthwn."
+[ZH] 瑞岱那一瞬间犹豫了。他擦掉脸颊上的汗珠，那道油漆蹭在了手上。“我已经做好准备向安纳法沙分享真相。”他抬起头。“而且我会确保阿瑟恩同样做好准备。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>14</ID>
+      <DefaultText>[EN] "I've got nothing to share with you, estramor. Your truth was enough..."
+[ZH] “我没什么好跟你说的，外族人。你那所谓的真相我听够了……”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>15</ID>
+      <DefaultText>[EN] "...My brother, fleeing in shame? I don't believe any of it." 
+[ZH] “……我的好兄弟，感到羞愧了么？我一点都不信。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>16</ID>
+      <DefaultText>[EN] "Arthwn is lying! This, I claim."
+[ZH] “阿瑟恩在说谎！我敢肯定。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>17</ID>
+      <DefaultText>[EN] Rîdaî scowls. His stripe of paint curves like an angry wound. "Exiled! In shame! For losing to him during the blood-hunt! Can you believe this... liar?!"
+[ZH] 瑞岱脸上那道红漆如怒伤般扭曲。“放逐！因为羞耻！因为在血猎仪式中输给他！你信得过那个……骗子？！”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>18</ID>
+      <DefaultText>[EN] Rîdaî stares into nothingness. He breaks the silence in a grave voice. "I'll remain here and wait for the anamfatha to summon us."
+[ZH] 瑞岱眼神空洞地看着你。他沉着嗓子打破这片寂静。“我要呆在这里等待安纳法沙的召唤。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>19</ID>
+      <DefaultText>[EN] "As an estramor, I can look into this without risking tension between your tribes."
+[ZH] “作为一个外族人，只要不会让你们部落关系紧张我就可以去调查一下。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>20</ID>
+      <DefaultText>[EN] "I will find what happened to your brother, and get to the truth of it."
+[ZH] “我会搞明白你的兄弟发生了什么事情，然后查明真相。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>21</ID>
+      <DefaultText>[EN] "What do I care about your petty troubles? I've got more important things to resolve in this city."
+[ZH] “对你的无聊麻烦，我有什么好关心呢？我在这个城市还有很多重要的事情需要解决。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>22</ID>
+      <DefaultText>[EN] Rîdaî fixes his eyes on you, two glowing embers over the blood-red stripe painted across his face. "Estramor, I don't expect help... but I'll do anything to know of my brother's fate and to clean the stain that Arthwn has spilled on our tribe." He throws his chin back. "Anything... This, I claim."
+[ZH] 瑞岱死死盯着你，他的脸上横着两道闪着红光的漆痕。“外族人，我并不指望能得到什么帮助……但是我会不惜一切代价了解我兄弟下落，洗涮掉阿瑟恩往我们部落抹的污点。”他扭过来脸颊。“一切代价……对此，我敢表态。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>23</ID>
+      <DefaultText>[EN] Rîdaî turns to face you, his hard features betraying no emotion, and nods. "You're right in claiming this. The anamfatha would agree to listen. There's no union between you and our tribes."
+[ZH] 瑞岱转脸看着你，脸上面无表情地点了点头。“你说的没错。安纳法沙应该会乐意听听的。你和我们的部落没什么交集。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>24</ID>
+      <DefaultText>[EN] Rîdaî's hard features soften in surprise. "You speak with the spirit of a Glanfathan hunter." He nods. "The anamfatha would agree to listen. There's no union between you and our tribes."
+[ZH] 瑞岱脸上现出一丝惊异之色。“你讲话时有着格兰芬瑟的猎人之魂。”他点了点头。“安纳法沙应该会乐意听听的。你和我们的部落没什么交集。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>25</ID>
+      <DefaultText>[EN] Rîdaî's smirk bends the straight red stripe under his eyes. "How typical of estramorwn, to think of themselves so lofty and beyond reproach." He flares his nostrils in a deep breath. "If you're so important, discovering my brother's fate should prove a simple challenge."
+[ZH] 瑞岱得意地笑着，眼角下面的红道也跟着弯了。“多么狂妄的外族人，觉得他们多么了不起多么完美。”他愤怒地深吸了一口气。“如果你有那么厉害，那么晚帮我把弟弟得命数发送过去不过是个小小的挑战。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>26</ID>
+      <DefaultText>[EN] Rîdaî looks away and fumes in a restrained breath. "The ancestors will forgive me, and my brother, when I clean the shame away from his name." He looks at the huntress. "... and from the taint it has brought to our tribe." 
+[ZH] 瑞岱抿着气，撇开视线。“当我洗清他名下的耻辱时，祖灵会原谅我，也会原谅我弟弟。”他直盯着那个女猎人。“……还有洗去这羞辱带给我们部族的污点。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>27</ID>
+      <DefaultText>[EN] Rîdaî's voice swells with pride, for a moment holding his anger at bay. "We're the Keepers of the Stone." He lets the name reverberate in the hall. "We're the first tribe. Our history runs across the ages, to the time of the Builders."
+[ZH] 瑞岱声音刚刚还充满着骄傲，这一瞬间又满是怒气。“我们是守石部。”说出这个名字后，声音在大厅中回响着。“我们是先祖部落。我们的历史流传了好多年，一直到建筑时代。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>28</ID>
+      <DefaultText>[EN] Rîdaî, head lowered between hunched shoulders, glances up. Thin trails of paint bleed down from the stripe under his sorrowful eyes. "My brother... wherever he is-" The hunter clears his throat. "He'd have proudly called you friend and kin to our tribe."
+[ZH] 瑞岱哀伤地低下头，低过肩膀，看着地面。他瞇起眼睛，两行痛苦的清泪从他的眼角滑了下来。“我的弟弟……不管他在哪儿——”猎人清了清嗓子。“他一直都骄傲地管您称做好朋友，并成为了我们部落的族人。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>29</ID>
+      <DefaultText>[EN] The huntress in the group raises her calloused hand. "Still your heart, Rîdaî. Do not forget where you stand." She parts the fine strands of golden hair that float before her face and acknowledges you with a nod. "In the house of our ancestors, and the Six Tribes, we commune as one people."
+[ZH] 人群中的女猎人举起她长茧的手掌。“冷静点，瑞岱。别忘了你身在何处。”她拨开飘在脸前的金色发丝，对你点了点头。“在我们祖灵与六大部族的殿堂里，我们是同一个民族的子民。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>30</ID>
+      <DefaultText>[EN] Rîdaî stares away. The huntress looks at him and then turns to face you. "We wish you well, estramor. If you decide to commune with us again..." She glances back at the proud hunter. "Know that we would welcome your help."
+[ZH] 瑞岱的目光移向一边。女猎手看了他一会儿然后把脸转向了你。“我们希望你一切顺利，外族人。如果你有意与我们再次联合……”她回头望望那个让她骄傲的猎手。“记住我们很欢迎你能来帮助我们。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>31</ID>
+      <DefaultText>[EN] The elven huntress fills in the silence. "Arthwn belongs to another tribe. He is the hunter that competed against Fîorm during their blood-hunt." She gives a glancing look to Rîdaî. "Arthwn claims that Fîorm has exiled himself, deciding to not return to Twin Elms."
+[ZH] 女猎人接过话头。“阿瑟恩是另一个部族的人。他是在血猎中与费奥姆竞争的猎人。”她斜眼瞥了瑞岱一下。“阿瑟恩说费奥姆是自我放逐，决定不回双榆城了。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>32</ID>
+      <DefaultText>[EN] The huntress nods. "We are one with the past, with our traditions and history. The best crafts and hunts come from our kin. Other tribes look up to our prowess."
+[ZH] 女猎手点点头。“我们都是有过去的人，我们有我们自己的传统和历史。我们族人有最好的工艺品和猎物。其他部落只能对我们高山仰止。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>33</ID>
+      <DefaultText>[EN] "They're consumed by envy." Rîdaî frowns. "That's why Arthwn lies about my brother! His tribe has no history, no glory. But now he claims it for the Twice-split Arrows while we're left to bear a false shame!"
+[ZH] “他们嫉妒。”瑞岱皱起了眉。“那就是阿瑟恩在我弟弟的事上撒谎的原因！他的部落没有历史，没有荣耀。但是现在他声明给裂矢部，却留给我们捏造的耻辱！”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>34</ID>
+      <DefaultText>[EN] "How do you plan to clear Fîorm's name?"
+[ZH] “你打算如何给费奥姆正名？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>35</ID>
+      <DefaultText>[EN] A bead of sweat rolls down Rîdaî's forehead and hangs from his red-painted cheekbone like a drop of blood. It quivers as the hunter's muscles twitch."I can't tarry here while my brother's fate remains unknown. The anamfatha must let me go!"
+[ZH] 一串汗水从瑞岱的额头滚落，挂在他画着红色纹道的脸颊上，就像一滴血。猎人的肌肉扭曲着，那纹路跟着弯曲。“我的弟弟生死未卜，我不能在这儿耗着。安纳法沙必须得放我走！”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>36</ID>
+      <DefaultText>[EN] "Even though Arthwn returned with the giant stelgaer's fang as proof, it's hard to believe that Fîorm would have failed to kill the prey first." The huntress digs her heel on the dark soil. "But you cannot claim that yet, Rîdaî. Not until the anamfatha judge the truth."
+[ZH] “虽然阿瑟恩带回了巨型狮尾虎的獠牙作为证明，我们还是很难相信费奥姆没先杀死猎物。”女猎手在黑土上跺了一下脚。“但瑞岱，你还不能这样指控。真相得由安纳法沙来裁决。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>37</ID>
+      <DefaultText>[EN] "Arthwn's weak! From a lower tribe!" Rîdaî bares his teeth. "He lies! I'll find the truth and clean my brother's name."
+[ZH] “阿瑟恩是弱者！出身下等部族！”瑞岱露出牙齿。“他在撒谎！我会找出真相，洗脱我弟弟污名。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>38</ID>
+      <DefaultText>[EN] "My brother disappeared after journeying on a blood-hunt with Arthwn. That weakling hunter returned alone, claiming that Fîorm exiled himself in shame after losing to him during the hunt. Lies!"
+[ZH] “我的弟弟是在加入与阿瑟恩的血猎仪式后消失的。那个无能的猎手独自一个人回来，声称是费奥姆自己要离开，因为在那场猎杀中输了，没脸见人。说谎！”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>39</ID>
+      <DefaultText>[EN] "To judge Arthwn, and to clean our tribe's name, they cannot listen only to your truth." The huntress lowers her head, glancing at you. "Before the anamfatha, only an impartial voice can speak for what happened." 
+[ZH] “为了审判阿瑟恩，为了洗脱我们部落的名声，他们不能只听你的片面之词。”女猎手低着头，看着你。“在安纳法沙面前，只有公正的人才能不偏不倚说明究竟发生了什么。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>40</ID>
+      <DefaultText>[EN] Rîdaî whips his neck, and the drop of sweat lingering on his cheekbone flies in your direction. "You mean to involve this one? An estramor?!"
+[ZH] 瑞岱擦了擦脖子，他脸颊上滴下的汗珠冲着你的方向飞去。“你是说要解决这件事？一个外族人？！”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>41</ID>
+      <DefaultText>[EN] She points at him, her calloused finger curved like a claw. "Listen to me now. Arthwn returned. With proof! Your brother did not even come back." The huntress blows against the fine hairs floating down over her face. "The tribes are split. Something must be done."
+[ZH] 她指着他，她骨节突起的手指弯曲地像一只爪子。“现在认真听我说。阿瑟恩回来了。他有证据！你的弟弟还是没有回来。”女猎手拂了拂垂在脸颊前的头发。“这个部落要分裂了。有一些事一定要了结。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>42</ID>
+      <DefaultText>[EN] "You mentioned a blood-hunt. What is it?"
+[ZH] “你刚才提到血猎，那是什么？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>43</ID>
+      <DefaultText>[EN] "We prove our worth in a blood-hunt. We set out to stalk and prey, always a dangerous creature. And only one kills it first..."
+[ZH] “我们以血猎证明自身价值。我们出发追踪猎物，总是凶猛的野兽。只有一人能先将它杀死……”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>44</ID>
+      <DefaultText>[EN] The elven huntress interrupts with an exasperated sigh. "Yes, but we hunt as pairs, to bond, as Glanfathan, as one, not as enemies. Two hunters, two tribes, one spirit. That is our way."
+[ZH] 精灵女猎人打断他，语气中带着无奈的叹息。“是，但我们是成对出猎——是为了联结彼此，作为格兰芬瑟的一体，不是为了相互争斗。两位猎人，来自两族，共一灵魂。这才是我们的方式。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>45</ID>
+      <DefaultText>[EN] Rîdaî glowers in response. "Our way isn't to lie! We don't betray our brothers and sisters for our own gain!"
+[ZH] 瑞岱怒视回应。“我们的方式可不是用谎言包装！我们不会为了自身利益背叛兄弟姊妹！”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>46</ID>
+      <DefaultText>[EN] "The blood-hunt between your brother and Arthwn has broken the communion of our tribes, Rîdaî. Do not dig in this wound until you can claim the truth" She turns again to face you. "Perhaps our customs appear strange to you but, despite what you now see, we Glanfathans hold our bonds sacred."
+[ZH] “你弟弟与阿瑟恩的血猎，撕裂了两族间的联结，瑞岱。在真相水落石出之前，别再反复挑这伤口了。”她回望他。“也许在你看来，我们的风俗难以理解。但无论你现在看到的是什么，我们格兰芬瑟人的联结，是神圣的。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>47</ID>
+      <DefaultText>[EN] The huntress nods at you. "Fîorm and Arthwn went to the Northweald forest, beyond the Oldsong pass, to hunt a giant stelgaer. Search there and return to us with the truth if you can, but be aware. Stelgaer of such size, many times over their lesser kin, usually gather a big pride that follows them closely."
+[ZH] 女猎手朝你点了点头。“费奥姆和阿瑟恩进了北旷野森林，穿过遗颂区去狩猎一头巨大的狮尾虎。若你能办到，请前往那里寻找真相，然后回来告诉我们。但要小心，如此庞大的狮尾虎，往往比它们的同类大上数倍，而且身边总跟着一整群族群同行。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>48</ID>
+      <DefaultText>[EN] The elven huntress nods. The fine strands of gold covering her face like a veil blow lightly as she speaks. "You have washed away the stain from our name. Our history will remember your deed." She turns to face Rîdaî. "But you will have more than our memory."
+[ZH] 那位精灵女猎人点了点头。她面上的金发如轻纱微微飘动，伴随着她开口。“你已为我们洗清了耻辱。我们的历史会记住你的功劳。”她转身看向瑞岱。“但你所获得的，将不止我们的记忆。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>49</ID>
+      <DefaultText>[EN] He unwraps a bundle of leathers covering a long spear. Its wooden shaft reflects light as if it were polished stone. A serrated blade crowns its top with an iridescent glow. "It has always belonged among the Keepers of the Stone. Now, your hand wields it."
+[ZH] 他打开一捆皮包，里面放着一根短矛。木头做的柄反射着亮光，好像抛过光的石头。一个锯齿状的刀片在尖端闪着彩虹般的光芒。“它曾经是守石部的东西。现在呢，到你手里了。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>50</ID>
+      <DefaultText>[EN] "Thank you, friend. Walk with sure stride, that we may meet again." The group of hunters bow before walking away, their poise strengthened and their pride renewed. The weight and craftsmanship of the spear in your hand leaves no doubt - a gift fit for the best of Eir Glanfath.
+[ZH] “谢谢，朋友。放心地大步走吧，我们或许会再见面的。”这群猎人在走之前深深地鞠了一躬，并骄傲地保持这个姿势弯了一会儿。你手里这柄短矛的重量和样式巧夺天工——简直是给艾尔·格兰芬瑟最好的礼物。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>51</ID>
+      <DefaultText>[EN] "I may have some information already. I'll let you know."
+[ZH] “我之前就得到很多消息了。我得告诉你。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>52</ID>
+      <DefaultText>[EN] "Why would Arthwn lie about your brother?"
+[ZH] “为什么阿瑟恩会在你弟弟的事情上撒谎？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>53</ID>
+      <DefaultText>[EN] Rîdaî throws his arms in the air. "Why?!" He looks at you as if the answer were obvious.
+[ZH] 瑞岱冲着空气猛挥了一下胳膊。“为什么？”他盯着你似乎能从你脸上找到答案似得。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>54</ID>
+      <DefaultText>[EN] "Rîdaî, please, still your anger. He does not know our customs." The huntress turns to you and nods. "Arthwn stands much to gain from claiming a victory over Fîorm. It brings renown and glory to his kin, a lesser tribe, the Twice-split Arrows."
+[ZH] “瑞岱，拜托，别这么生气。他不懂我们的习俗。”女猎手转头看着你点点头。“阿瑟恩声称自己完胜费奥姆。这样才能给他的族人、他那下等的部落——裂矢部，带来荣誉。”</DefaultText>
+      <FemaleText>[EN] "Rîdaî, please, still your anger. She does not know our customs." The huntress turns to you and nods. "Arthwn stands much to gain from claiming a victory over Fîorm. It brings renown and glory to his kin, a lesser tribe, the Twice-split Arrows."
+[ZH] “瑞岱，拜托，别这么生气。她不懂我们的习俗。”女猎手转头看着你点点头。“阿瑟恩声称自己完胜费奥姆。这样才能给他的族人、他那下等的部落——裂矢部，带来荣誉。”</FemaleText>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>55</ID>
+      <DefaultText>[EN] "Arthwn has no history, no name. And now he returns a hero while my brother..." Rîdaî's face twists in ire. "Tricked, perhaps worse!"
+[ZH] “阿瑟恩本是一个没有历史的无名之辈。现在他回来成了英雄，而我的弟弟却……”瑞岱愤愤地说。“被骗了，可能更糟！”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>56</ID>
+      <DefaultText>[EN] "What did you see? Where's Fîorm?" Rîdaî takes a step forward. "Tell me!"
+[ZH] “你说什么？费奥姆在哪儿？”瑞岱前进了一步。“告诉我！”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>57</ID>
+      <DefaultText>[EN] "Rîdaî!" The huntress thrusts her palm between you and her companion. "The truth belongs to all of us, even Arthwn. You know this."
+[ZH] “瑞岱！”女猎手伸出手拦在了你和她的同伴之间。“真相属于我们每一个人，即便是阿瑟恩。你知道的。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>58</ID>
+      <DefaultText>[EN] She points at him, her calloused finger curved like a claw. "Listen to me now. Arthwn returned. With proof! Your brother did not even come back." The huntress blows against the fine hairs floating down over her face. "The tribes are split. Something must be done."
+
+She looks at you. "And this one is known to speak the truth."
+[ZH] 她指着他，她骨节突起的手指弯曲地像一只爪子。“现在听我说。阿瑟恩回来了。带着证据！而你的弟弟没有回来。”女猎手拂了拂垂在脸颊前的头发。“部落要分裂了。必须做点什么。”
+
+她看着你。“这一位有着总说真话的名气。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>59</ID>
+      <DefaultText>[EN] She points at him, her calloused finger curved like a claw. "Listen to me now. Arthwn returned. With proof! Your brother did not even come back." The huntress blows against the fine hairs floating down over her face. "The tribes are split. Something must be done."
+
+She looks at you. "But this one's words move even stone."
+[ZH] 她指着他，她骨节突起的手指弯曲地像一只爪子。“现在听我说。阿瑟恩回来了。带着证据！而你的弟弟没有回来。”女猎手拂了拂垂在脸颊前的头发。“部落要分裂了。必须做点什么。”
+
+她看着你。“但是这一位的话，连石头都能打动。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>60</ID>
+      <DefaultText>[EN] She points at him, her calloused finger curved like a claw. "Listen to me now. Arthwn returned. With proof! Your brother did not even come back." The huntress blows against the fine hairs floating down over her face. "The tribes are split. Something must be done."
+
+She looks at you. "And this one is known for zeal and fervor. Such a voice could bring truth to even the anamfatha."
+[ZH] 她指着他，她骨节突起的手指弯曲地像一只爪子。“现在听我说。阿瑟恩回来了。带着证据！而你的弟弟没有回来。”女猎手拂了拂垂在脸颊前的头发。“部落要分裂了。必须做点什么。”
+
+她一脸期待地看着你。“而这一位有着热诚和激情的名气。这样的声音可以给我们，哪怕安纳法沙，带来事情真相。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>61</ID>
+      <DefaultText>[EN] She points at him, her calloused finger curved like a claw. "Listen to me now. Arthwn returned. With proof! Your brother did not even come back." The huntress blows against the fine hairs floating down over her face. "The tribes are split. Something must be done."
+
+She looks at you. "And this one is known and respected among all of our people here."
+[ZH] 她指着他，她骨节突起的手指弯曲地像一只爪子。“现在听我说。阿瑟恩回来了。带着证据！而你的弟弟没有回来。”女猎手拂了拂垂在脸颊前的头发。“部落要分裂了。必须做点什么。”
+
+她一脸期待地看着你。“而这一位是我们所有族人所熟知且尊敬的人。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>62</ID>
+      <DefaultText>[EN] She points at him, her calloused finger curved like a claw. "Listen to me now. Arthwn returned. With proof! Your brother did not even come back." The huntress blows against the fine hairs floating down over her face. "The tribes are split. Something must be done."
+
+She looks at you. "And this one is known for a quick and clever mind. Such an estramor could bring truth to even the anamfatha."
+[ZH] 她指着他，她骨节突起的手指弯曲地像一只爪子。“现在听我说。阿瑟恩回来了。带着证据！而你的弟弟没有回来。”女猎手拂了拂垂在脸颊前的头发。“部落要分裂了。必须做点什么。”
+
+她一脸期待地看着你。“而这一位有着才思敏捷的名声。这样的外族人可以给我们，哪怕安纳法沙，带来事情真相。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>63</ID>
+      <DefaultText>[EN] The hunter looks away, scorn bubbling under his cold disregard.
+[ZH] 猎人把目光移开，一脸漠然和不屑。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+  </Entries>
+</StringTableFile>

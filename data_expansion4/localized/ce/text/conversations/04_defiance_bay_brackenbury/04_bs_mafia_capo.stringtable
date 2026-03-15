@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<StringTableFile xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <Name>conversations\04_defiance_bay_brackenbury\04_bs_mafia_capo</Name>
+  <EntryCount>5</EntryCount>
+  <Entries>
+    <Entry>
+      <ID>1</ID>
+      <DefaultText>[EN] "Just having a little chat with my 'associates.'"
+[ZH] ​“只是跟我的‘合伙人’聊下天。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>2</ID>
+      <DefaultText>[EN] "Word is you're in with the Doemenels. I've got nothing but respect for them."
+[ZH] ​“听说你和多伊门内家族关系不错。我很尊重他们。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>3</ID>
+      <DefaultText>[EN] "Friend of the Knights, are you? Don't worry, we're minding our own business."
+[ZH] ​“你是坩埚骑士的朋友，对不？别担心，我们不管闲事。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>4</ID>
+      <DefaultText>[EN] "The Dozens aren't much for subtlety, are they?"
+[ZH] ​“十二人众就喜欢高调行事，对吧？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>5</ID>
+      <DefaultText>[EN] "Skerrion has an excellent Vailian red on the rack over there."
+[ZH] ​“斯科瑞昂有一瓶鲜美的瓦利亚红葡萄酒，就放在那里。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+  </Entries>
+</StringTableFile>

@@ -1,0 +1,552 @@
+<?xml version="1.0" encoding="utf-8"?>
+<StringTableFile xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <Name>conversations\01_defiance_bay_copperlane\01_cv_osric</Name>
+  <EntryCount>75</EntryCount>
+  <Entries>
+    <Entry>
+      <ID>1</ID>
+      <DefaultText>[EN] This man watches the training adventurers with the disinterested contempt of someone whose skills are wasted in this setting. He barks at one of them. "For the last time Eadwig, keep your fucking blade up! If that dummy was armed it'd have your head off."
+[ZH] 这男人用兴致寥寥的轻蔑眼神看着正在训练的冒险者们，就像自己在这里纯属浪费本领一样。他对其中一人吼道：“伊德威格，我说最后一次，把你妈的刀举高点！如果那人偶有武器，早就把你脑袋砍了！”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>3</ID>
+      <DefaultText>[EN] "Tell me about the expedition hall."
+[ZH] “跟我说说探险大厅的事。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>4</ID>
+      <DefaultText>[EN] "I need to hire an adventurer."
+[ZH] “我需要招募一名冒险者。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>5</ID>
+      <DefaultText>[EN] "I'm looking for work."
+[ZH] “我正在找份差事做。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>6</ID>
+      <DefaultText>[EN] "Farewell."
+[ZH] “再会吧。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>7</ID>
+      <DefaultText>[EN] He grunts. "Maybe more than one, by the look of you."
+[ZH] 他咕哝着说。“或许不止找一个，就你这个样子来看。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>9</ID>
+      <DefaultText>[EN] "Got business with me?"
+[ZH] “和我一起做这笔生意吗？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>10</ID>
+      <DefaultText>[EN] "You want an expedition, talk to Wenan. I just handle these mercenary shit shovelers." Wenan clears his throat in the background, and Osric's mouth puckers. "Adventurers, I mean."
+[ZH] “你想要探险，找威南谈去。我只负责这帮三脚猫的雇佣兵。”威南在后面咳嗽了一声，于是奥斯尼克一撇嘴。“我是说，冒险者。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>11</ID>
+      <DefaultText>[EN] "It's treasure hunting, plain and simple. Sponsors put up money, hire adventurers to explore the wilds, looking for ruins mostly. If they come back alive, they split the spoils. If not, it's because they handle their weapons like this lot in front of me who might as well be digging their own graves right now."
+[ZH] “寻宝嘛，稀松平常。赞助者筹备资金，雇佣冒险者探索野外，一般都是去寻找遗迹。如果他们能活着回来，就能瓜分战利品。如果没能活着回来，那就是因为他们像我面前这群自掘坟墓的家伙一样、根本不会耍武器。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>12</ID>
+      <DefaultText>[EN] "Although..." He sizes you up. "I do have something I need done. Something that requires..." He glances sidelong at an adventurer flailing away helplessly at a dummy. "...competence."
+[ZH] “不过嘛……”他打量着你。“我确实有一些事要完成。需要……”他斜着眼看着一个冒险者笨拙地向假人乱挥而不中。“……有本事。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>13</ID>
+      <DefaultText>[EN] "What do you need done?"
+[ZH] “有什么需要做的？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>14</ID>
+      <DefaultText>[EN] "I was more looking for an expedition. I'll talk to Wenan about it."
+[ZH] “我更想去探险。我会把这话告诉威南。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>15</ID>
+      <DefaultText>[EN] "I was... formerly... one of the Knights of the Crucible. When I left, they kept my arms and armor. The arms they can have, but the armor belonged to my family. I'd like it back."
+[ZH] “我……以前是……坩埚骑士的一员。我离开时，他们拿走了我的武器和护甲。武器随便他们，但护甲是我家传的。我想把它拿回来。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>16</ID>
+      <DefaultText>[EN] "I'll see what I can do."
+[ZH] “我看看我能为你做什么。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>17</ID>
+      <DefaultText>[EN] "I'd like to help you get your heirloom back."
+[ZH] “我乐意帮你拿回你的传家宝。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>18</ID>
+      <DefaultText>[EN] He nods with a trace of gratitude. "Then it's Penhelm you're looking for. A low, snake of a man. If he was to die choking on his own black tongue it'd be too kind a fate. He kept it when he had me kicked out."
+[ZH] 他感激地点了点头。“所以你要找的人就是潘赫姆。一个卑鄙小人。如果他被自己多嘴的舌头噎死，那都算是便宜他了。他把我驱逐后就霸占了我的盔甲。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>19</ID>
+      <DefaultText>[EN] "Is this the armor you wanted?"
+[ZH] “这是你要找回的护甲吗？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>20</ID>
+      <DefaultText>[EN] "Let me know how it goes with the Knights."
+[ZH] “我想知道骑士团怎么样了。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>22</ID>
+      <DefaultText>[EN] Osric wavers a moment in disbelief. He looks at you, then back at the breastplate. He reaches for it slowly, as if expecting it to disappear before he can touch it. "How did you manage this?"
+[ZH] 奥斯尼克犹豫了一会，不敢相信。他看了看你，又看了看胸甲。他慢慢伸过手去，似乎觉得那胸甲会在自己碰到它前一刻消失似的。“你是怎么做到的？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>23</ID>
+      <DefaultText>[EN] "Penhelm listened to reason."
+[ZH] “潘赫姆还是听到进去道理的。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>24</ID>
+      <DefaultText>[EN] [Lie] "Penhelm just let me have it."
+[ZH] [说谎]“潘赫姆把它给了我。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>25</ID>
+      <DefaultText>[EN] He glowers. "FOR THIS?! You killed somebody for a worn-out piece of fucking METAL?! Are you psychotic?"
+[ZH] 他瞪着眼。“*为了这个*？！你他妈就为这块*破铜烂铁*杀了人？！你是疯子吗？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>26</ID>
+      <DefaultText>[EN] Osric shakes his head. "The only reason I've known him to listen to is spite."
+[ZH] 奥斯尼克摇了摇头。“他能唯一听得进去的‘道理’，据我所知只有蛮横。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>27</ID>
+      <DefaultText>[EN] "I have that already."
+[ZH] “我已经拿到了。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>29</ID>
+      <DefaultText>[EN] "I may have had to kill a few people."
+[ZH] “我或许不得不杀了些人。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>30</ID>
+      <DefaultText>[EN] "Keep your guard up or I'll give you something to guard, damn you!"
+[ZH] “保持防御姿势，不然我就给你两下让你防御，混账！”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>31</ID>
+      <DefaultText>[EN] "That stance is gonna get you killed."
+[ZH] “你这姿势会让你送命的。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>32</ID>
+      <DefaultText>[EN] "HAVE YOU EVEN HELD A WEAPON BEFORE?!"
+[ZH] “*你以前究竟摸过武器吗？！*”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>33</ID>
+      <DefaultText>[EN] "Put some weight into that swing!"
+[ZH] “在摆动时再加大力气！”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>34</ID>
+      <DefaultText>[EN] "I'll show you who's available."
+[ZH] “我会让你知道谁有能耐。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>35</ID>
+      <DefaultText>[EN] "Why don't you just go ask for it back?"
+[ZH] “你为什么不去直接要回来？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>36</ID>
+      <DefaultText>[EN] Osric looks away from you, his jaw protruding. "No. No, they'd like that, I'm sure. But I won't be going. Sooner be torn apart by dogs than give them the satisfaction."
+[ZH] 奥斯尼克把目光从你身上移开，下巴突出。“不。不，他们肯定会喜欢那样。但我不会去。宁愿被狗撕碎也不给他们那份满足感。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>38</ID>
+      <DefaultText>[EN] "Doesn't sound like leaving the Crucible Knights was your choice."
+[ZH] “你离开坩埚骑士不像是你自己的选择吧。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>39</ID>
+      <DefaultText>[EN] He stares off a moment. "You don't choose to leave knighthood. The Crucible Knights, they may not be a real knighthood, but the oaths you swear are just as true."
+[ZH] 他愣了一下：“离开骑士团并不是你可以选择的。坩埚骑士并非真正的骑士，不过你所发的誓言却是千真万确的。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>40</ID>
+      <DefaultText>[EN] "Still, turns out that even unofficial knighthoods have politics. You cross the wrong man, suddenly all kinds of accusations are thrown your way, and nobody believes you."
+[ZH] “然而，结果就连非正式的骑士组织也搞政治。如果你得罪了不该得罪的人，那么突然之间各种罪名都会加到你头上，而没有人相信你。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>42</ID>
+      <DefaultText>[EN] "What's this armor?"
+[ZH] “这是什么护甲？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>43</ID>
+      <DefaultText>[EN] "It's a breastplate. Not much to look at, and it's seen far too much use, but it's been in my family since the Liberation."
+[ZH] “这是一具胸甲。外表看起来不怎样，而且已经用旧了，但是自从解放后它就一直属于我们家族了。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>44</ID>
+      <DefaultText>[EN] "But you've recovered it just the same. Here." He reaches into his pocket. "I think you'll find it more than fair.
+
+"When you get the chance, stop by Sonild's shop on the other side of the hall. She sells some of the best gear in the city, and I'll see that she opens her inventory to you."
+[ZH] “但你还是拿到它了。给。”他伸手进口袋。“我想你会觉得这些报酬相当公道。
+
+“有空的话，到大厅另一头的索奈德商店去看看。她卖的是全城最好的装备之一，我会吩咐她让你看看她的货。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>45</ID>
+      <DefaultText>[EN] Osric scans your face for a moment. "Then you are either a liar or the man you spoke to was not Penhelm."
+[ZH] 奥斯尼克打量了你的脸片刻。“那么，要么你在说谎，要么和你说话的人并不是潘赫姆。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>46</ID>
+      <DefaultText>[EN] "What is this armor to you, anyway?"
+[ZH] “这副护甲对你来说到底有什么意义？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>48</ID>
+      <DefaultText>[EN] "There's something else I wanted to discuss."
+[ZH] “我还有其它事要和你讨论下。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>49</ID>
+      <DefaultText>[EN] Osric looks around, trying to appear casual. "Ah, it's nothing really, just a keepsake."
+[ZH] 奥斯尼克环顾四周，试图装作轻松。“啊，没什么啦，只是一件纪念品。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>50</ID>
+      <DefaultText>[EN] He tries to look you in the eye, but when he does he appears to reconsider. He sighs. "It commemorates the Order of Magran. Highest order of valor. Awarded to the dead, never the living. Us Dyrwoodans - REAL Dyrwoodans - we don't have nobility or birthrights... unless you're some copperfucker from Aedyr. All we got's the honor we bring to our family name."
+[ZH] 他试着直视你，但当他真那么做了，又像是改变了主意，叹了口气。“这是玛珈岚教团的勋章——最高的英勇荣誉。只颁给战死者，活人没份。我们鹿林人——*真正的*鹿林人——没什么贵族血统，也没什么世袭头衔……除非你是哪个聚鹿来的死财迷。我们唯一拥有的，就是能为家族争光的名誉。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>51</ID>
+      <DefaultText>[EN] "So this," he pauses, considering the weathered metal - a pale image of its former self, but still catching the light, "is something to live up to."
+[ZH] “所以这个，”他停顿片刻，望着那副斑驳的铠甲——虽已失去昔日光彩，却仍能折射些微阳光，“是我得拿命去撑起的东西。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>53</ID>
+      <DefaultText>[EN] "You keep it now. It no longer represents ANYTHING I would be associated with. We will never speak of this matter again."
+[ZH] “你留着它吧。它和我再也没有*任何*关系了。我们以后不要再提起这事。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>54</ID>
+      <DefaultText>[EN] "What might that be?"
+[ZH] “那会是什么？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>56</ID>
+      <DefaultText>[EN] "You were right about the affidavit. Unfortunately, Penhelm forced me into a fight."
+[ZH] “关于宣证书你说得对。不幸的是，潘赫姆逼我打了一架。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>58</ID>
+      <DefaultText>[EN] "A shame it ended like that. But he's the lying weasel who started this. You did all I asked, and you are owed much." He withdraws a leather coinpurse from his pocket and hands it to you.
+
+"Stop by Sonild's shop on the other side of the hall. She sells some of the best gear in the city, and I'll see that she opens her inventory to you."
+[ZH] “结果变成这样真遗憾。但他就是引起这事端的骗子。你按我说的做了，我欠你的。”他从口袋里拿出一个皮革钱包并交给了你。
+
+“在大厅另一边的索奈德商店那停住。她店里有一些好装备，我会叫她把货卖给你的。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>60</ID>
+      <DefaultText>[EN] Seeing his breastplate strapped to your torso, Osric regards you as one who is suddenly strange to him.
+[ZH] 看着他的胸甲穿在你的身体，奥斯尼克突然觉得你陌生起来。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>61</ID>
+      <DefaultText>[EN] "Pity. I think it looks better on me. Seems I'll have to keep it."
+[ZH] “真可惜。我想我穿起来更好看。看来我要把它留下了。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>62</ID>
+      <DefaultText>[EN] [Remove armor.] "I just wanted to try it on. It's yours, of course."
+[ZH] [拿走护甲]“我只想把它穿上。它是你的，当然可以。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>63</ID>
+      <DefaultText>[EN] Osric's body tenses, but he does not lash out. His voice is low and crackles with menace, like a pit of embers. "You would do all this to trample the memories of a stranger?"
+[ZH] 奥斯尼克绷紧身体，但他并没有动手。他的声音低沉，充满威慑力，就像一坑的火苗。“你这么做就是为了破坏一个陌生人的美好回忆吗？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>64</ID>
+      <DefaultText>[EN] Osric stares straight through you, betraying no hint that he sees you at all.
+[ZH] 奥斯尼克凶狠的目光直冲你而来，似乎把你看透。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>65</ID>
+      <DefaultText>[EN] He fumes. "May whoever you pick drive a knife in your back."
+[ZH] 他发怒了。“或许换做别人也会在你背后捅上一刀。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>66</ID>
+      <DefaultText>[EN] "You've done nothing that hasn't already been done to me a thousand times worse. Keep the fucking armor. Wear it to your grave. Sooner the better."
+[ZH] “你对我干的事早就已经糟得不能再糟了。留着你那该死的护甲。把它一同带到你的坟墓里吧。越早越好。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>88</ID>
+      <DefaultText>[EN] "Having his soul lineage read?"
+[ZH] “看了他的灵魂血统？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>89</ID>
+      <DefaultText>[EN] "It's a requirement to join the Knights. They have to ensure a novitiate doesn't have a 'subversive lineage.' If Penhelm's superiors found out his affidavit was a fake, his career would be over.
+
+"Every novitiate gets an affidavit from Dunryd Row, and those are stored at Crucible Keep. If you find Penhelm's, one of those ciphers could tell you if it's real."
+[ZH] “这是加入骑士的必要条件。他们必须确保见习骑士不会有一个‘危险血统’。如果潘赫姆的上级发现他的宣证书是假的，他的生涯就结束了。
+
+“每个见习骑士都会在遁亚路那得到一份宣证书，这些宣证书都被存放在坩埚堡里。如果你找到潘赫姆的宣证书，那些译灵使就能判断出它是真是假。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>90</ID>
+      <DefaultText>[EN] "Any way I could get access to Sonild's merchandise?"
+[ZH] “有没有办法让我能买到索奈德的商品？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>91</ID>
+      <DefaultText>[EN] "She only sells to friends of the Dozens."
+[ZH] “她只跟她的朋友十二人众做生意。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>92</ID>
+      <DefaultText>[EN] He leans in closer. "I got word from a reliable source that Penhelm visited a forger in Ondra's Gift right after having his soul lineage read by a cipher in Dunryd Row.
+
+"Should you have it in your heart to find a way to ruin his life while you're there, well... drinks on me."
+[ZH] 他向你靠过来：“据可靠消息说，潘赫姆请遁亚路的译灵使看了他的灵魂血统之后，就去昂德拉福地拜访了一名造假工。
+
+“你心里不是想着如何毁掉他的生活嘛，好吧……陪我喝一杯。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>94</ID>
+      <DefaultText>[EN] Sagani scratches the back of her neck. "If generations of Massuk's traditions are any indication, this Penhelm probably doesn't remember it.
+
+"Still, a past like that has to count for something..."
+[ZH] 萨佳妮抓着后颈。“如果马苏克世代相传的传统有什么参考价值的话，这个潘赫姆不会记得任何事的。
+
+“不过，这样的过去总该有些意义……”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>95</ID>
+      <DefaultText>[EN] Bank Node 95
+[ZH] </DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>96</ID>
+      <DefaultText>[EN] "Nothing more destructive than a crowd with the wrong idea."
+[ZH] “一群有种错误想法的人破坏力是相当大的。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>97</ID>
+      <DefaultText>[EN] "When one walks among the powerful, one must always watch where one steps."
+[ZH] “当你的周围全是强者，那你走的每一步都得小心谨慎。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>98</ID>
+      <DefaultText>[EN] Bank Node 98
+[ZH] </DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>99</ID>
+      <DefaultText>[EN] "Ah, 'copperfucker.' There's a new one."
+[ZH] “啊，‘死财迷’。又一个新词儿。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>100</ID>
+      <DefaultText>[EN] "The Order of Magran is... well, they don't give it out too much. Not often you see a member of the Dozens whose revolutionary ties are as good as he says they are."
+[ZH] “玛珈岚教团是……好吧，他们很少会提起这。十二人众成员的革命友谊一般来说并不像他们声称的那么好。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>101</ID>
+      <DefaultText>[EN] "You survived it, eh? Got too close to the fires myself." A bright burn mark on his right arm oozes pus. "Still, it's a better emblem than anything those Knights wear."
+[ZH] “你活下来了，是吧？我离那大火太近了。”他的右臂有处明显的烧伤痕迹，伤口渗出脓汁。“不过，这个纹章比那些骑士们所佩戴的独特多了。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>103</ID>
+      <DefaultText>[EN] "Although..." He sizes you up. "I do have something I need done. Something that requires..." He glances sidelong at an adventurer flailing away helplessly at a dummy. "...competence. And deviousness. Which is your specialty, I hear."
+[ZH] “不过嘛……”他打量着你。“我确实有一些事要完成。需要……”他斜着眼看着一个冒险者笨拙地向假人乱挥而不中。“……有本事。还要狡诈。据我听说，这正是你的特长。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>104</ID>
+      <DefaultText>[EN] "Although..." He sizes you up. "I do have something I need done. Something that requires..." He glances sidelong at an adventurer flailing away helplessly at a dummy. "...competence. And ruthlessness. Which is your specialty, I hear."
+[ZH] “不过嘛……”他打量着你。“我确实有一些事要完成。需要……”他斜着眼看着一个冒险者笨拙地向假人乱挥而不中。“……有本事。还要够狠。据我听说，这正是你的特长。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>106</ID>
+      <DefaultText>[EN] Osric scans your face for a moment. "Either your persuasiveness is the stuff of legend or the man you spoke to was not Penhelm."
+[ZH] 奥斯尼克打量了你的脸片刻。“要么是你的口才出众，要么和你说话的那个人并不是潘赫姆。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>107</ID>
+      <DefaultText>[EN] Osric shakes his head. "I've never known Penhelm to listen to reason. Even from one as persuasive as you."
+[ZH] 奥斯尼克摇了摇头。“我从不知道潘赫姆还会听人讲道理。即使是像你这么能说会道的人也不行。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>108</ID>
+      <DefaultText>[EN] Osric shakes his head. "I've never known Penhelm to listen to reason. Even from one as rational as you."
+[ZH] 奥斯尼克摇了摇头。“我从不知道潘赫姆还会听人讲道理。即使是像你这么理性的人也不行。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>109</ID>
+      <DefaultText>[EN] "I gave the affidavit back to Penhelm. I won't blackmail him."
+[ZH] “我把宣证书拿给了潘赫姆。我不会勒索他的。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>110</ID>
+      <DefaultText>[EN] "But you'll let that ass-kisser keep my family's armor?" He glowers. "Or maybe he won you over with smooth talk and a few coppers, that it?" He grunts, shaking his head. "No matter. You've chosen your side now."
+[ZH] “但你让那马屁精留着我家族的护甲？”他瞪着眼。“或者他用两句好话和几个铜板就说服你了，是这样吗？”他咕哝着，摇了摇头。“算了。你现在已经选边站了。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+  </Entries>
+</StringTableFile>

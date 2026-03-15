@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="utf-8"?>
+<StringTableFile xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <Name>conversations\04_defiance_bay_brackenbury\04_si_two_story_job_02</Name>
+  <EntryCount>8</EntryCount>
+  <Entries>
+    <Entry>
+      <ID>1</ID>
+      <DefaultText>[EN] A gust of cool air hits your face as you peer out the window. The vine-covered wall beneath you overlooks a cobblestone pavement two stories below. A fall from this height could be dangerous.
+[ZH] ​你探出窗外，一股清凉的风迎面吹来。你俯瞰着下方的鹅卵石路面，它被两层楼高的藤蔓覆盖的墙壁隔开。从这个高度摔下去，后果将不堪设想。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>2</ID>
+      <DefaultText>[EN] [Climb down the rope.]
+[ZH] ​[利用绳子爬下]</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>3</ID>
+      <DefaultText>[EN] [Climb down the vines.]
+[ZH] ​[利用籐蔓爬下]</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>4</ID>
+      <DefaultText>[EN] [Leave.]
+[ZH] ​[离开]</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>5</ID>
+      <DefaultText>[EN] The vines groan and strain, but you pick your way to the bottom before they collapse under you.
+[ZH] ​籐蔓在你的重量下嘎吱作响，但你还是设法在它们在你身下坍塌之前爬到了底部。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>7</ID>
+      <DefaultText>[EN] You climb out the window. Gripping the rope, you ease yourself down the wall and to the safety of the ground.
+[ZH] ​你爬出窗户。抓紧绳子，你爬下墙回到安全的地面。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>8</ID>
+      <DefaultText>[EN] [Secure a grappling hook.]
+[ZH] ​[固定抓钩]</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>9</ID>
+      <DefaultText>[EN] You embed the hook in the fine, dark wood of the windowsill. The connection feels strong, and the hook doesn't loosen when you nudge it.
+[ZH] ​你把钩子牢牢的挂在窗台精美的黑木头上。感觉连接的很紧，你使劲推这个钩子也不会松开。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+  </Entries>
+</StringTableFile>

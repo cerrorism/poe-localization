@@ -1,0 +1,455 @@
+<?xml version="1.0" encoding="utf-8"?>
+<StringTableFile xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <Name>conversations\10_od_nua\1012_cv_scouts</Name>
+  <EntryCount>64</EntryCount>
+  <Entries>
+    <Entry>
+      <ID>1</ID>
+      <DefaultText>[EN] You feel a sharp and sudden pain in your head, immediately followed by a harsh and alien voice. 
+[ZH] 你感到脑中传来一阵尖锐剧痛，紧接着，一道尖厉而陌生的声音响起。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>4</ID>
+      <DefaultText>[EN] "Your leader asked us to collect some adra samples to help the colony."
+[ZH] “你们的首领让我们收集一些魂珀样本，帮助你们的族群。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>5</ID>
+      <DefaultText>[EN] "Nice spider."
+[ZH] “不错的蜘蛛。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>6</ID>
+      <DefaultText>[EN] "I fought my way down here from the surface. Do you really think you're going to be the thing that stops me? Get out of my way before you regret every decision you've made in your life to this point." 
+[ZH] “我是一路从地表奋战到这里的。你真的觉得这种玩意儿能拦得住我吗？别挡我的路，不然你这辈子都会后悔没有听我的话。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>8</ID>
+      <DefaultText>[EN] "...Tcharek asks this?" The vithrack hisses quietly. "Of... this?" You feel a muted wave of thwarted anger. "Go, then. The Adra men will crush it like a squirming hare, and Tcharek will send us once more." 
+[ZH] “……查瑞克要求这件事？”蛛人压低声音轻嘶一声。“对……这种存在？”你感受到一股被压抑的怒火从它意识中渗出来。“那就去。魂珀人会把它碾得像挣扎的野兔一样，然后查瑞克还会再派我们去。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>9</ID>
+      <DefaultText>[EN] "It is having good eyes." The creature looks over at the great ivory beast beside it, and lets out a short, sharp whistle. "She likes flattery. Sweet words to flavor blood." 
+[ZH] “它的眼睛不错。”那生物看了看它旁边那头巨大的象牙蜘蛛，发出短促锐利的口哨声。“她喜欢好听话。甜言是血的佐料。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>10</ID>
+      <DefaultText>[EN] The vithrack hesitates, mouthparts twitching. Behind it, the others look at one another. "...It is passing," the creature says at last, moving aside. They watch you warily as you go. 
+[ZH] 蛛人犹豫了一下，口器微微抽动。在它身后，其余的同族互相看了一眼。“……它可以通过。”那生物终于开口，侧身让出道路。它们全都警惕地注视着你通过。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>11</ID>
+      <DefaultText>[EN] "Hsst! Trouble us no further, [Player Race]."
+[ZH] “嘶！别再来打扰我们了，[Player Race]。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>12</ID>
+      <DefaultText>[EN] "Tch. It tarries overlong. It finds what Tcharek seeks?" 
+[ZH] “切……它留不了太久的。它搞明白查瑞克在研究什么了么？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>13</ID>
+      <DefaultText>[EN] [Leave] "Not yet. I'll keep looking."
+[ZH] [离开]“还没。我还在找。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>14</ID>
+      <DefaultText>[EN] "It lives. And it stinks of dust and old souls. Does it have the adra Tcharek wants?" 
+[ZH] “它还活着。还带着尘土与古老灵魂的气味。它带回了查瑞克想要的魂珀？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>15</ID>
+      <DefaultText>[EN] "I found all the samples. I'll take them back to your leader now." 
+[ZH] “样本我都找齐了。我现在要回去交给你们首领。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>16</ID>
+      <DefaultText>[EN] [Lie.] "Not yet. I have to ask Tcharek about one of the objects."
+[ZH] [说谎]“还没。我得跟查瑞克要一个这物体。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>17</ID>
+      <DefaultText>[EN] "Get out of my way."
+[ZH] “别挡路。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>19</ID>
+      <DefaultText>[EN] "Nae, Lingerer." It steps forward, claws outstretched. "Give us what Tcharek demands. This is not for an outsider. A crawling worm among giants." It hisses. "Give it here." 
+[ZH] “不，徘徊者。”它踏前一步，利爪张开。“把查瑞克所求的东西交出来。这不是给外族的。巨人之间匍匐而行的蛆虫。”它嘶声低鸣。“交出来。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>20</ID>
+      <DefaultText>[EN] The vithrack scout growls ominously, but stays put. "It speaks Tcharek's name too freely. Go then. Ask your questions." It lets out a rattling, unpleasant laugh. "Kestorik waits."
+[ZH] 蛛人斥候咆哮着，听着十分不友好，但是站在原地没动。“竟敢如此随意地称呼查瑞克的名字。来吧。问你几个问题。”它发出卡塔卡塔令人十分不舒服的笑声。“科丝卓克等着呢。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>21</ID>
+      <DefaultText>[EN] "You think you frighten me? Tcharek asked me to do this because you couldn't."
+[ZH] “你觉得凭你能打败我吗？查瑞克让我做这件事，是因为你做不到。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>22</ID>
+      <DefaultText>[EN] "Your leader will know you're lying." 
+[ZH] “你们的首领会知道你在撒谎。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>23</ID>
+      <DefaultText>[EN] [Hold up the refined adra crystal.] "Then maybe I should smash this, and you can find your own." 
+[ZH] [拿起精炼的魂珀水晶]“那么或许我应该把这个粉碎掉，而你去找到你自己的吧。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>24</ID>
+      <DefaultText>[EN] [Give the items.] "Fine. Take them." 
+[ZH] [交出东西]“好吧。拿上吧。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>25</ID>
+      <DefaultText>[EN] [Attack.] "I've had enough of you."
+[ZH] [攻击]“我已经受够你了。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>26</ID>
+      <DefaultText>[EN] The vithrack pauses warily, before gliding forward. "It is finding sense at last." As it reaches out for the adra samples, however, it hesitates. Its mandibles twitch. "...But it will not live to speak with Tcharek again." It lets out a sharp whistle, and its fellows surge forward. "Kill it." 
+[ZH] 蛛人小心翼翼地顿了一下，接着前移。“它终于明白事理。”待它伸手去够魂珀样本时，突然犹豫了。它的下腭抽动着。“……不过它不会活着再跟查瑞克交谈。”它发出一声尖厉的口哨，和同伴一起往上移。“杀了它！”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>27</ID>
+      <DefaultText>[EN] You feel a sudden, pulsing wave of anger from the vithrack. "It is so clever-tongued, the trespasser. I will feed it to the spiders. Let them drain the juice from its eyes." 
+[ZH] 刹那间你突然感到来自蛛人的厌恶波动。“还真是巧舌啊，侵入者。我要把它拿去喂蜘蛛。让它们从它的眼睛里把汁液吸出来。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>28</ID>
+      <DefaultText>[EN] You hear a low laugh in your mind. "What does Tcharek care of such things? All that matters is Sstravek'narith. Our people. I will bring him our future. I will lay my crimes beside, and they will seem small. I will go home at last." The vithrack lets out a sharp, whistling noise, and its fellows move forward. "But the trespasser... it has no future." 
+[ZH] 你在脑中听见一声低低的笑声。“查瑞克会在乎这种事吗？重要的是Sstravek'narith，是我们的族群。我会把未来带回给他。我会把我的罪行摊开在他面前——与那未来相比，它们将显得微不足道。我终将回到家乡。”它发出一声尖锐的哨音，其余同族也跟着上前。“但这个入侵者……它没有未来。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>29</ID>
+      <DefaultText>[EN] "I did this for the sake of your people. Are you so selfish you'd risk that just so you can take credit?" 
+[ZH] “我这么做都是为了拯救你的人民。你真的会牺牲掉你们人民的生命来换取你自己的利益？为何如此自私？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>30</ID>
+      <DefaultText>[EN] The vithrack hisses. "It knows nothing. It speaks nothing. Give me the adra."
+[ZH] 蛛人嘶嘶着。“它啥也不懂。它说啥也没用。给我魂珀。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>31</ID>
+      <DefaultText>[EN] "Nae!" You feel a sharp, but foreign sense of alarm in your mind. "...Nae." The vithrack clenches its clawed fist. "Take them, then, to Tcharek. It has its victory." It growls. "I will not forget." 
+[ZH] “不！”你似乎听到了一声尖厉的警告。“……不。”蛛人把爪牙伸展开来。“那就拿走吧，给查瑞克。它获胜了。”它喃喃地说。“我不会忘记。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>32</ID>
+      <DefaultText>[EN] "Schemer. Liar. Day is yours. Tomorrow, mine." 
+[ZH] “阴谋家。骗子。今天是你赢了。明天，我会赢。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>33</ID>
+      <DefaultText>[EN] "Hssst. Go fetch, then. We wait." 
+[ZH] “嘶嘶。拿去找吧。我们等着。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>34</ID>
+      <DefaultText>[EN] "Shhkt. Go, then."
+[ZH] “嘶嘶。去吧。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>35</ID>
+      <DefaultText>[EN] "Praise. Reward. ...Tarry not in victory, [Player Race]." 
+[ZH] “赞赏。奖励。……胜利可不是等出来的，[Player Race]。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>36</ID>
+      <DefaultText>[EN] "Ajik! Kalethua ar- ...Nae. [Player Race]. Aedyr vasti." The creature makes a peculiar clacking sound, before its voice speaks in your mind once more. "I name it trespasser. Killer. Lingerer in the bright places. Where is it going?" 
+[ZH] “Ajik! Kalethua ar- ...不。[Player Race]。聚鹿vasti.”那生物发出一声怪异的咔哒声，然后它的声音再度在你脑中响起。“我称它为侵入者、杀戮者、留在光明之地的徘徊者。它要往哪里去？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>37</ID>
+      <DefaultText>[EN] "You speak a little better than your leader."
+[ZH] “你讲话比你们头领更流利点儿。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>38</ID>
+      <DefaultText>[EN] "Get out of my way or you can start calling me Spider-kicker, too." 
+[ZH] “别挡我的路，不然你还得给我起个新称号叫做蜘蛛毁灭者。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>39</ID>
+      <DefaultText>[EN] "I'm searching for the Master Below." 
+[ZH] “我正在找下域之主。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>40</ID>
+      <DefaultText>[EN] "I'm just exploring. I don't want any trouble. Let me pass, and I'll be on my way." 
+[ZH] “我只是来看看。我不想惹任何麻烦。让我过去，我不会打扰你们的。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>41</ID>
+      <DefaultText>[EN] "Nae. It is not passing. It is remaining here a time." The creature lets out a high, piercing whistle, and its fellows move towards you. "Farewell, trespasser." 
+[ZH] “不。我不会放它过去。他得在这待着。”那家伙发出一声尖利刺耳的口哨声，它的同伴向你步步逼近。“永别了，入侵者。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>42</ID>
+      <DefaultText>[EN] "It insults us. I will tear the memory of this place from its - it... It speaks to our leader? It visits the nest?" You feel an echo of the vithrack's alarm in your head. "...To what purpose?" 
+[ZH] “它侮辱我们。我会撕碎它脑中关于此地的记忆——它……它曾与我们的首领说话？它拜访过巢穴？”你感受到它心中那股惊惶的余波在你脑中回荡。“……出于什么目的？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>43</ID>
+      <DefaultText>[EN] "It's none of your business." 
+[ZH] “不关你的事。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>45</ID>
+      <DefaultText>[EN] "It seeks servitude?" The creature lets out a rattling hiss, perhaps laughing. "There is no master. All is dead, below. ...You too, now." 
+[ZH] “它是在寻求奴役么？”那家伙发出嘎啦嘎啦的声音，听起来好像在笑。“这没什么主人。下面的都死了。……你也要死了。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>46</ID>
+      <DefaultText>[EN] "Hsst! Trouble us no further, [Player Race]."
+[ZH] “嘿！别再来烦我们了，[Player Race]。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>47</ID>
+      <DefaultText>[EN] "Then it has no purpose of worth." The creature lets out a high, piercing whistle, and its fellows move towards you. "Farewell, trespasser." 
+[ZH] “它也没有什么活着的价值。”那家伙发出一声尖利刺耳的口哨声，它的同伴向你步步逼近。“永别了，入侵者。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>48</ID>
+      <DefaultText>[EN] "How is it you speak Aedyran?" 
+[ZH] “你是怎么学会聚鹿语的？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>49</ID>
+      <DefaultText>[EN] The creature makes a peculiar hissing noise. "It thinks itself a rare treasure, this trespasser. This scavenger. I, too, can scavenge, and take what words I like." An itchy feeling assaults your mind. "Its tongue is..." It pauses. "...abhorrent," it says, with relish. 
+[ZH] 这生物发出一声特殊的嘶嘶声。“把自己当成多稀有的宝物呢，这个侵入者。这个拾荒者。我也能拾荒，并且拿取我喜欢的词语。”你脑中有种麻酥酥的感觉。“它的语言……”它顿了一下。“……令人痛恨，”它舔着舌头说道。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>50</ID>
+      <DefaultText>[EN] The vithrack lets out an irritated growl, mandibles clacking.
+[ZH] 蛛人发出一声愤怒的咆哮，上腭发出嘎啦嘎啦的声音。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>51</ID>
+      <DefaultText>[EN] One of the other scouts suddenly speaks, hesitant. "Kestorik... animal speaks sense." 
+[ZH] 其他的斥候之一突然开口讲话了。“科丝卓克……动物说的有道理。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>52</ID>
+      <DefaultText>[EN] "What does it know of the Endless Paths?" The vithrack growls. "It walks them but a little while." It growls. "...It uses trickery to pass the adra men." 
+[ZH] “关于无终古径它知道些什么？”蛛人咆哮着。“走了没一会儿。”它咆哮着。“……它妄图耍鬼花招通过那边的魂珀人。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>53</ID>
+      <DefaultText>[EN] "What? It mewls like a skuldr whelpling." 
+[ZH] “什么？它就像蝠魔幼崽一样呜呜叫。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>54</ID>
+      <DefaultText>[EN] "Why fight me? I give these to Tcharek, and we both get what we want." 
+[ZH] “为什么要打我？我把这个给了查瑞克，我们都能拿到我们想要的东西。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>55</ID>
+      <DefaultText>[EN] [Attack] "Enough. You want a fight, you've got one." 
+[ZH] [攻击]“够了。想打架是吧，那就成全你。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>56</ID>
+      <DefaultText>[EN] [Brandish your weapons.] "Are you certain?" 
+[ZH] [挥舞你的武器]“你确定吗？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>57</ID>
+      <DefaultText>[EN] "I am very tricky." 
+[ZH] “我可是很机智的。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>58</ID>
+      <DefaultText>[EN] The vithrack only stares at you for a moment, growling in the back of its throat. 
+[ZH] 蛛人盯着你看了一会，从喉咙里发出一声低低的吼叫。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>59</ID>
+      <DefaultText>[EN] You sense anxiety from the scouts. "Kestorik-" 
+[ZH] 你感觉到斥候们的紧张。“科丝卓克——”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>60</ID>
+      <DefaultText>[EN] "Nae. Enough. It has what it wishes." The vithrack makes a violent gesture with one clawed hand. "It returns to Tcharek. It leaves us in peace. Go." 
+[ZH] “不。够了。它已经拿到它想要的东西了。”蛛人举起爪子来做了一个十分粗鲁的手势。“它回去找查瑞克。它安静地离开我们。去吧。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>61</ID>
+      <DefaultText>[EN] The vithrack studies you for a long, silent moment, black eyes gleaming. At last it lets out a rattling hiss, frustrated. "I name it poorly. It is pestilence, not trespasser." 
+[ZH] 蛛人打量了你很久，黑色的小眼睛眨巴着，沉默了一会儿。它们发出迷惑的嘎嘎声。“我给它的称呼很难听。那是一种瘟疫，不是简单地入侵。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>62</ID>
+      <DefaultText>[EN] "Go, then. Take these things to Tcharek. It is a vile thing and I do not wish to look at it. It has its victory. When the Endless Paths swallow it up in darkness, I have mine." 
+[ZH] “去吧。把东西带给查瑞克。这是个卑鄙的玩意儿，我不想看到。它会获胜的。等到无终古径把它吞入海岸中，我就能找到属于自己的东西了。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>63</ID>
+      <DefaultText>[EN] "Wait! Your leader asked us to collect some adra samples for the colony." 
+[ZH] “等等……你的头领要我们给群落收集一些魂珀样本。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>64</ID>
+      <DefaultText>[EN] [Attack.] "If you want a fight, so be it." 
+[ZH] [攻击]“如果你想打架，那就来吧。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>65</ID>
+      <DefaultText>[EN] The vithrack sinks to one knee, a hissing, gurgling rattle in its throat. "It is... a vile, scheming thing. I curse its eggs, its family. May it go stumbling into the dark to die."
+[ZH] 蛛人跪下一只膝盖，发出嘶嘶声，从喉咙里挤出咕咕的声音。“它……太邪恶、阴险了。我诅咒它的卵，他的家族。但愿它会跌跌撞撞走进黑暗迎接死亡。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>66</ID>
+      <DefaultText>[EN] [Take prisoner.] "You won't get away so easily. I'm taking you back to Caed Nua." 
+[ZH] [俘虏为囚犯]“你休想这么轻易就逃掉……我要把你带到努亚堡。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>67</ID>
+      <DefaultText>[EN] "As you wish." 
+[ZH] “如你所愿。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>68</ID>
+      <DefaultText>[EN] "Finish it, worm." 
+[ZH] “结束这一切吧，小爬虫。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>69</ID>
+      <DefaultText>[EN] [Take prisoner.] "You won't get away so easily. I'm taking you back to Caed Nua." 
+[ZH] [俘虏为囚犯]“你休想这么轻易就逃掉……我要把你带到努亚堡。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+  </Entries>
+</StringTableFile>

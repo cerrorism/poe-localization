@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="utf-8"?>
+<StringTableFile xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <Name>conversations\01_defiance_bay_copperlane\01_cv_guard_captain_furly</Name>
+  <EntryCount>10</EntryCount>
+  <Entries>
+    <Entry>
+      <ID>1</ID>
+      <DefaultText>[EN] "Welcome to Defiance Bay, but watch yourself in our city, understand?"
+[ZH] “欢迎来到反抗湾，但是在我们城市你要自己当心，懂吗？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>2</ID>
+      <DefaultText>[EN] "What can I do for you?"
+[ZH] “我能为你做些什么？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>3</ID>
+      <DefaultText>[EN] "What can you tell me about Defiance Bay?"
+[ZH] “关于反抗湾你知道些什么？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>4</ID>
+      <DefaultText>[EN] "Goodbye."
+[ZH] “再见。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>5</ID>
+      <DefaultText>[EN] "Sorry, but I don't have time right now. But it sounds like that Dozens crackpot, Rowan, is stirring up trouble again." He jerks his head at the gate. 
+
+"He'd be all too happy to give you a rundown of the city. Liberally flavored with Dozens propaganda, of course."
+[ZH] “对不起，但是我现在没时间。因为听起来十二人众疯子洛万又在生事端。”他急转了下头，看着大门。
+
+“他会很非常乐意给你一份对城市的口头简述。当然，刻意掺杂着十二人众的洗脑宣传。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>18</ID>
+      <DefaultText>[EN] "I'm looking for the temple of Woedica."
+[ZH] “我在寻找娥狄卡神庙。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>19</ID>
+      <DefaultText>[EN] "You seem to be on edge. What's the problem?"
+[ZH] “你看起来很紧张。有什么问题吗？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>20</ID>
+      <DefaultText>[EN] He scratches his beard. "Not sure why you'd want to go there." He shrugs. "It's in First Fires if you really want to see it."
+[ZH] 他挠了挠胡须。“我不清楚你为什么想去那儿。”他耸了耸肩。“就在火源区，如果你真想看看的话。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>22</ID>
+      <DefaultText>[EN] "Thousands of 'em, truth be told. We've got refugees coming in from all parts, under some misguided notion that things are actually better here. That the Legacy somehow passed us over. So they show up with no prospects and little money and just end up making a worse mess of things."
+
+He looks you up and down. "No offense."
+[ZH] “说实话，有数千个。我们这儿四面八方都有难民前来，因为他们误以为其实这边生活更好点。他们以为遗祸不知怎的放过了我们。所以他们来了，没有前途，也没有多少钱，只是让事情变得更糟。”
+
+他打量着你。“无意冒犯。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>23</ID>
+      <DefaultText>[EN] He grunts. "And good luck to you."
+[ZH] 他咕哝着说。“祝你好运。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+  </Entries>
+</StringTableFile>

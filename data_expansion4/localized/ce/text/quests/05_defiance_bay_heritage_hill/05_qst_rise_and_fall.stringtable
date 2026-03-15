@@ -1,0 +1,207 @@
+<?xml version="1.0" encoding="utf-8"?>
+<StringTableFile xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <Name>quests\05_defiance_bay_heritage_hill\05_qst_rise_and_fall</Name>
+  <EntryCount>28</EntryCount>
+  <Entries>
+    <Entry>
+      <ID>0</ID>
+      <DefaultText>[EN] Rise and Fall
+[ZH] 崛起与衰落</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>1</ID>
+      <DefaultText>[EN] Search Heritage Hill for Icantha.
+[ZH] 在古迹岭搜索凯珊。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>2</ID>
+      <DefaultText>[EN] Return to Teir Nowneth with the command words.
+[ZH] 带着指令密语返回高风之殿。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>3</ID>
+      <DefaultText>[EN] Find a sacrifice for Aldhelm.
+[ZH] 为亚亥姆寻找一份祭品。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>4</ID>
+      <DefaultText>[EN] End Teir Nowneth's curse.
+[ZH] 结束高风之殿的诅咒。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>5</ID>
+      <DefaultText>[EN] Lure Saeda out of the Valtas Manor.
+[ZH] 将席达引诱出瓦塔司府邸。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>6</ID>
+      <DefaultText>[EN] Obtain a Fragment of the Godhammer bomb.
+[ZH] 获得一份神锤炸弹的碎片。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>7</ID>
+      <DefaultText>[EN] Put the Fragment of Magran's Eternal Stone into Teir Nowneth's Soul Machine
+[ZH] 将玛珈岚的永恒之石碎片扔进高风之殿的灵魂机器</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>8</ID>
+      <DefaultText>[EN] Take Saeda to Aldhelm inside Teir Nowneth.
+[ZH] 把席达带到高风之殿里面，交给亚亥姆。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>9</ID>
+      <DefaultText>[EN] Operate the ancient machine atop Teir Nowneth.
+[ZH] 操作高风之殿的古老机器。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>11</ID>
+      <DefaultText>[EN] Unravel the mystery of Heritage Hill's curse.
+[ZH] 解开神秘的古迹岭诅咒。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>12</ID>
+      <DefaultText>[EN] Escape from Teir Nowneth's Explosion
+[ZH] 逃离高风之殿的爆炸</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>10000</ID>
+      <DefaultText>[EN] An ancient Engwithan tower in Heritage Hill has wreaked havoc on the district, transforming its residents into bloodthirsty monsters. I may be able to restore the district to normal, but I'll have to get help from someone who's familiar with the tower and the ancient processes that govern it.
+[ZH] 一座在古迹岭上的古代英格维仙高塔对该地区造成了巨大破坏，将居民转变为嗜血的怪物。我可以将这里恢复正常，但我必须得向熟悉高塔和古老操作流程的人寻求帮助。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>10001</ID>
+      <DefaultText>[EN] Icantha seems to have known about both the tower and the Engwithan language. Perhaps I can convince her to tell me how to disrupt the tower's magic.
+[ZH] 凯珊似乎知道高塔和英格维仙语言。也许我可以说服她来告诉我怎样破坏塔的魔法。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>10002</ID>
+      <DefaultText>[EN] Now that I understand the Engwithan language and the ancient words that command Teir Nowneth, I can return and see about ending the curse.
+[ZH] 现在我明白了英格维仙语言和命令高风之殿的古代咒语，我可以返回并结束诅咒了。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>10003</ID>
+      <DefaultText>[EN] The animancer has degenerated further. If I want him to retain his abilities long enough to help me with Teir Nowneth, I'll have to sacrifice a victim to his unnatural hunger. 
+[ZH] 铸魂师已经进一步退化。如果我想让他有足够长的时间保留能力来帮我搞定高风之殿，我只能牺牲一个受害者来满足他非自然的饥饿。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>10004</ID>
+      <DefaultText>[EN] Aldhelm Graeg is dead. I'll have to find a way to end the curse without his help.
+[ZH] 亚亥姆·葛瑞格死了。我必须想办法不依靠他的帮助来结束诅咒。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>10005</ID>
+      <DefaultText>[EN] I met a young girl named Saeda Valtas. If I could find a way to get her out of her family's house, I could probably feed her to Aldhelm.
+[ZH] 我遇到了一个小女孩名叫席达·瓦塔司。如果我能想办法把她弄出她家族的房子，我就可以用她来喂亚亥姆。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>10006</ID>
+      <DefaultText>[EN] Icantha explained that an artifact containing massive amounts of essence could destroy the tower, preventing someone from triggering the curse in the future.
+
+She told me that the Temple of Magran in Defiance Bay has a fragment of the Godhammer bomb, the weapon that ended the Saint's War.
+[ZH] 凯珊解释说有一件含有大量灵魂精粹的制品可以破坏高塔，防止将来有人再触发诅咒。
+
+她告诉我的反抗湾的玛珈岚神殿有一片神锤炸弹碎片，就是这种武器结束了圣战。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>10007</ID>
+      <DefaultText>[EN] The tower itself is a giant machine built to re-animate ancient Engwithans into eternal warriors. I can disrupt this power's hold on Heritage Hill by placing a fragment of Magran's Eternal Stone at the altar atop Teir Nowneth.
+[ZH] 高塔本身就是一个巨大机器，让古代英格维仙人复生为永恒的武士。只要将玛珈岚的永恒之石碎片放在高风之殿的祭坛之上，我就可以破坏古迹岭上的这股力量。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>10008</ID>
+      <DefaultText>[EN] Saeda's with me now. If I sacrifice her to Aldhelm, he should be able to help me control Teir Nowneth.
+[ZH] 席达现在和我在一起了。如果我将她牺牲给亚亥姆，他应该就能够帮助我控制高风之殿。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>10009</ID>
+      <DefaultText>[EN] Aldhelm has recovered enough to help me control the tower's machinery.
+[ZH] 亚亥姆已经有足够力气帮助我控制高塔机械。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>10011</ID>
+      <DefaultText>[EN] It seems an explanation for the curse - and how to stop it - may lie with an animancer named Icantha. She's somewhere in Heritage Hill.
+[ZH] 看起来诅咒的解释——以及如何阻止它——都和一个叫凯珊的铸魂师有关。她就在古迹岭的什么地方。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>10012</ID>
+      <DefaultText>[EN] The fragment of Magran's Eternal Stone reacted with the immense soul energy accumulated at the top of Teir Nowneth - an explosion is imminent. I must get to safety before the blast destroys everything around me.
+[ZH] 玛珈岚的永恒之石碎片与高风之殿顶部积累的巨大灵魂能量产生了反应——一场大爆炸已迫在眉睫。在爆炸摧毁一切之前我必须到达安全地点。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>30000</ID>
+      <DefaultText>[EN] I used the machines atop Teir Nowneth to dispel the magic binding the souls to the district. Heritage Hill is now freed from the curse of the undead.
+[ZH] 我使用了高风之殿上的机器来驱散将灵魂与该地区绑定的魔法。古迹岭现在脱离了亡灵的诅咒。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>30001</ID>
+      <DefaultText>[EN] I used the fragment of the Godhammer bomb to destroy Teir Nowneth. The curse of Heritage Hill is now lifted, and I've ensured that no one else can abuse the tower's magic ever again.
+[ZH] 我使用了神锤炸弹碎片摧毁高风之殿。古迹岭现在解除了诅咒，我保证没有人可以再滥用高塔的魔法了。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>30002</ID>
+      <DefaultText>[EN] I used the machines atop Teir Nowneth to channel the magic of the ancient Engwithan tower to Caed Nua.
+[ZH] 我使用了高风之殿上的机器将古代英格维仙高塔的魔力导向了努亚堡。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>30003</ID>
+      <DefaultText>[EN] 
+[ZH] </DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+  </Entries>
+</StringTableFile>

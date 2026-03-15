@@ -1,0 +1,112 @@
+<?xml version="1.0" encoding="utf-8"?>
+<StringTableFile xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <Name>conversations\01_defiance_bay_copperlane\01_cv_alghul_02</Name>
+  <EntryCount>15</EntryCount>
+  <Entries>
+    <Entry>
+      <ID>1</ID>
+      <DefaultText>[EN] The left side of this creature's skull has been caved in. Its burial shroud has since tangled about its torso and neck. It stares blankly forward, mindless of your presence.
+[ZH] ​生物的左侧头骨凹陷下去，裹尸布早已缠绕在它的躯干和颈部。它茫然地直视前方，对你的存在浑然不觉。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>2</ID>
+      <DefaultText>[EN] "Hello?"
+[ZH] “哈啰？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>3</ID>
+      <DefaultText>[EN] [Leave the creature be.]
+[ZH] [不去理会]</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>4</ID>
+      <DefaultText>[EN] The creature does not respond.
+[ZH] ​这个生物没有做出反应。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>5</ID>
+      <DefaultText>[EN] [Poke the creature in the head.]
+[ZH] [戳生物的脑袋]</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>6</ID>
+      <DefaultText>[EN] You get a grotesque squishing noise for your efforts. The creature does not respond. 
+[ZH] ​你只得到一声令人作呕的压扁声。这个生物没有做出反应。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>7</ID>
+      <DefaultText>[EN] "Stop that! ...I need those sorry wretches for menial chores." 
+[ZH] “住手！……我需要那些可怜虫做些杂活。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>8</ID>
+      <DefaultText>[EN] After a few moments, the creature suddenly turns its head towards you. It makes a low, wheezing sound, and reaches towards you - towards the locket you carry. 
+[ZH] ​刹那间，那生物突然把头转向你。它发出一声低沉的喘息声，伸出手来——朝着你脖子上挂着的那枚吊坠。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>9</ID>
+      <DefaultText>[EN] [Give it the locket.] "Is this yours?" 
+[ZH] [把吊坠给它]“这是你的？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>10</ID>
+      <DefaultText>[EN] "Get away from me!" 
+[ZH] “离我远点！”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>11</ID>
+      <DefaultText>[EN] "Come no closer, creature." 
+[ZH] “别再靠近了，怪物。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>12</ID>
+      <DefaultText>[EN] The creature takes the locket loosely between its broken, half-rotted fingers. It wheezes out another reeking gust of air, and then goes still once more.
+[ZH] ​那生物用它那断裂、半腐烂的手指轻轻地握住吊坠。它再次喘出一股恶臭的气息，然后又静止不动了。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>13</ID>
+      <DefaultText>[EN] "Pfah. It'll be useless now, until it drops the damn thing again. No sense in pining after things long lost, I say - but then, it has lost half its mind, eh? Heheh." 
+[ZH] “呸！这下废了，除非它又丢下那个该死的东西。我一向不主张念念不忘失去的东西，不过……它也确实疯了一半了吧？呵呵。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>14</ID>
+      <DefaultText>[EN] This creature seems particularly unresponsive. It stares blankly forward, unmoving. 
+[ZH] 这个生物似乎反应特别迟钝。它茫然地看着前方，一动不动。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>15</ID>
+      <DefaultText>[EN] The creature reaches for a moment longer, then seems to lose strength. It lowers its arm, turning away once more.
+[ZH] 这个生物伸出手臂，试图再抓住些什么，但很快便力竭。它垂下手臂，再次转身背离。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+  </Entries>
+</StringTableFile>

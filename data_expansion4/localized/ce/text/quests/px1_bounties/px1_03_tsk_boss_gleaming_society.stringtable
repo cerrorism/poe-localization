@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="utf-8"?>
+<StringTableFile xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <Name>quests\px1_bounties\px1_03_tsk_boss_gleaming_society</Name>
+  <EntryCount>8</EntryCount>
+  <Entries>
+    <Entry>
+      <ID>0</ID>
+      <DefaultText>[EN] Bounty: The Gleaming Society
+[ZH] 悬赏：微光会</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>1</ID>
+      <DefaultText>[EN] Kill Ulmar and take his head.
+[ZH] 杀了乌尔玛并带回他的头颅。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>2</ID>
+      <DefaultText>[EN] Return Ulmar's head to Tealdor.
+[ZH] 把乌尔玛的头颅带给提尔铎。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>10000</ID>
+      <DefaultText>[EN] A group of radicals calling themselves the Gleaming Society have been targeting and assassinating political figures in both the Dyrwood and Readceras. A bounty has been put on the head of their leader, Ulmar.
+[ZH] 有一群自称为‘微光会’的激进分子以瑞德赛拉斯和鹿林的政治人物为目标并进行暗杀行动。他们的首领，乌尔玛，已被设立悬赏。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>10001</ID>
+      <DefaultText>[EN] There are rumors that the Gleaming Society has taken refuge in the White March to lay low before their next attack. Some say that they can be found around Longwatch Falls, east of Stalwart.
+[ZH] 有传言称微光会隐藏在白际山，秘密策划着下次的袭击。有人认为在坚忍村的东部，远望瀑布附近就能找到他们。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>10002</ID>
+      <DefaultText>[EN] Ulmar has been slain. I can return his head to Tealdor for a reward.
+[ZH] 乌尔玛已被杀死。我可以拿着他的头颅回去向提尔铎邀赏了。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>30000</ID>
+      <DefaultText>[EN] I claimed the bounty on Ulmar.
+[ZH] 我领取了乌尔玛的悬赏。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>30001</ID>
+      <DefaultText>[EN] 
+[ZH] </DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+  </Entries>
+</StringTableFile>

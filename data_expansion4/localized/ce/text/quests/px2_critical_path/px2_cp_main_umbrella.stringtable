@@ -1,0 +1,207 @@
+<?xml version="1.0" encoding="utf-8"?>
+<StringTableFile xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <Name>quests\px2_critical_path\px2_cp_main_umbrella</Name>
+  <EntryCount>24</EntryCount>
+  <Entries>
+    <Entry>
+      <ID>0</ID>
+      <DefaultText>[EN] The Forgotten Army
+[ZH] 被遗忘的军队</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>1</ID>
+      <DefaultText>[EN] Seek information about the army in Stalwart.
+[ZH] 寻求有关在坚忍村军队的消息。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>2</ID>
+      <DefaultText>[EN] Investigate the fort.
+[ZH] 调查城堡。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>3</ID>
+      <DefaultText>[EN] Find out how to call off the army.
+[ZH] 查明如何叫停那支军队。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>4</ID>
+      <DefaultText>[EN] Reforge Abydon's hammer.
+[ZH] 重造亚拜登之锤。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>5</ID>
+      <DefaultText>[EN] Reach Cayron's Scar.
+[ZH] 到达星痕谷。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>6</ID>
+      <DefaultText>[EN] Destroy the Eyeless.
+[ZH] 消灭无眼使徒。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>7</ID>
+      <DefaultText>[EN] Rest beyond the boundaries of the White March.
+[ZH] 在白际山边界外休息。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>10000</ID>
+      <DefaultText>[EN] The White Forge has been restored thanks to your efforts in the White March.
+[ZH] 多亏了你在白际山做出的努力，白铸炉已经被恢复了。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>10001</ID>
+      <DefaultText>[EN] In my dream, the army came from the White March, near Stalwart. Perhaps the residents will know of it.
+[ZH] 在我的梦中，那支军队来自白际山，靠近坚忍村。也许当地居民会了解一些情况。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>10002</ID>
+      <DefaultText>[EN] A fort has been built to the east of Stalwart. It may house the army I seek.
+[ZH] 在坚忍村的东边，有一座城寨被建造了起来。那也许就是我在寻找的军队。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>10003</ID>
+      <DefaultText>[EN] One of the Stalwart delegates was a fanatical worshipper of Ondra, who killed herself before she could provide answers.
+
+I learned from her soul that she came from the Abbey of the Fallen Moon, and that the abbot there knows of the army and is able to call it off from a place he called a reliquary.
+
+If I can reach the room, I may be able to stop an invasion before it begins.
+[ZH] 坚忍村的代表之一是昂德拉的狂热崇拜者。在她提供答案之前，她就自杀了。
+
+我从她的灵魂中了解到，她来自于“陨月修道院”，而那里的院长知道这支军队，并且能够从他叫做“圣物区”的地方叫停军队。
+
+如果我能进入这个房间，我也许可以在一场入侵开始之前就阻止它。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>10004</ID>
+      <DefaultText>[EN] I communed with Ondra, who advised me that the Eyeless will not relent until everyone with specific knowledge of the White Forge has been killed. That includes a great many people, including me.
+
+She believes that if I were to reforge the hammer of their creator, Abydon, from a piece of the original tool, that it could be used to destroy them.
+
+The White Forge will enable me to shape the fragment into a likeness of the original.
+[ZH] 我与昂德拉交流了一番，她告诉我无眼使徒不会罢休，除非拥有对白铸炉这一特定知识的每个人都死掉。而那包括很多很多人，也包括我。
+
+她相信，如果我能重新锻造出他们的创造者亚拜登的锤子，那么应该就可以使用它来消灭它们。
+
+白铸炉能够让我把原版的碎片重塑成它的一个相似品。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>10005</ID>
+      <DefaultText>[EN] Ondra divulged that the Eyeless remain hidden when inactive, gathered together in a place known as Cayron's Scar.
+[ZH] 昂德拉透露说，无眼使徒在不活跃时会保持隐蔽，而聚集在一个被叫做“星痕谷”的地方。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>10006</ID>
+      <DefaultText>[EN] I have found where the Eyeless are based. I must find a way to destroy them before they come after me with their full strength.
+
+Ondra has assured me that when the time comes, she will tell me what I must do. She has said that I need to be in the heart of their stronghold in order to execute her plan.
+[ZH] 我已经找到了无眼使徒聚集的地方。我必须在它们全力追杀我之前，找到办法消灭他们。
+
+昂德拉向我保证说，当时机成熟，她会告诉我，我必须要做什么。她说我必须前往它们的要塞的中心，以执行她的计划。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>10007</ID>
+      <DefaultText>[EN] I should depart the White March and rest. In time, Stalwart should begin to mend.
+[ZH] 我需要离开白际山并休息休息。用不了多久，坚忍村应该会开始恢复。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>20000</ID>
+      <DefaultText>[EN] The fort was built by Readcerans with an interest in capturing Durgan's Battery.
+[ZH] 瑞德赛拉斯人建造这营寨，意图占据锻钢要塞。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>20001</ID>
+      <DefaultText>[EN] Stalwart sent a group of delegates from among their residents to try and parley with the Readcerans, but the delegates never returned.
+[ZH] 坚忍村人从他们的居民中选出了一队代表，试图与瑞德赛拉斯人进行谈判，但是代表们再也没有返回。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>20002</ID>
+      <DefaultText>[EN] The abbot also mentioned that someone called a "Tidebringer" would be coming to replace him. That information could prove useful in infiltrating the place.
+[ZH] 院长还提到了某个叫“潮引使”的人会来接替他。在潜入这个地方时，这个消息也许会发挥作用。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>20003</ID>
+      <DefaultText>[EN] Ondra appeared to me and let me know that I would have to strike at a crystal in the center of the cavern where the Eyeless rest using the fragment of Abydon's hammer.
+
+She believes the Eyeless will come to the sound of their master's hammer and strike at the same spot until the entire cavern collapses. They will be crushed.
+
+However, this means that the person using the hammer will likely share their fate.
+[ZH] 昂德拉出现了并告知我，我可以使用亚拜登之锤，敲击在无眼使徒休眠的洞穴中央的水晶。
+
+她相信无眼使徒会被它们主人锤子的声音吸引，并击打相同的那个点，直到整个洞穴倒塌。它们将会被压死。
+
+然而，这也意味着，使用锤子的人可能要跟它们分享相同的命运。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>30000</ID>
+      <DefaultText>[EN] I escaped the lair of the Eyeless and as they died, their souls left their bodies. I was able to speak with them. They are fragments of the soul of Abydon himself. I decided to disperse the souls so that they never reach their master, and he remains ignorant of his past and his previous role as god of preservation.
+[ZH] 我逃出了无眼使徒的洞穴，而随着它们死亡，它们的灵魂离开了它们的身体。我成功地与它们进行了对话。它们都是亚拜登本人灵魂的碎片。我决定驱散这些灵魂，这样它们将永远无法到达他们的主人，而他将继续对他的过去以及他之前作为保存之神的角色一无所知。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>30001</ID>
+      <DefaultText>[EN] I escaped the lair of the Eyeless and as they died, their souls left their bodies. I was able to speak with them. They are fragments of the soul of Abydon himself. I decided to allow them to return to their master, so that he might remember the past, and that he was once the god of preservation.
+[ZH] 我逃出了无眼使徒的洞穴，而随着它们死亡，它们的灵魂离开了它们的身体。我成功地与它们进行了对话。它们都是亚拜登本人灵魂的碎片。我决定允许它们回到它们主人体内，这样他也许能想起他曾是保存之神的过去。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>30002</ID>
+      <DefaultText>[EN] I escaped the lair of the Eyeless and as they died, their souls left their bodies. I was able to speak with them. They are fragments of the soul of Abydon himself. We agreed that if I allowed them to return to their master, and he was to become god of preservation once more, that he must in the future temper his actions with context, and allow some things to fade.
+[ZH] 我逃出了无眼使徒的洞穴，而随着它们死亡，它们的灵魂离开了它们的身体。我成功地与它们进行了对话。它们都是亚拜登本人灵魂的碎片。我们达成一致，如果我允许它们回归到它们的主人体内，而他可以再次成为保存之神，那么他必须在将来根据具体情况适当地收敛自己的行为，而允许一些东西消逝掉。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>40001</ID>
+      <DefaultText>[EN] I dreamed of an army that poured over the White March and came to destroy me. It found me wherever I fled, and left my fortress in ruins. It felt somehow more than a dream.
+
+I must discover the identity of this army and see what can be done to stop it before it's too late.
+[ZH] 我梦到一支军队漫过白际山并来摧毁我。无论我逃到哪儿，它都能找到我，并让我的堡垒变成废墟。那感觉不仅仅像是一场梦而已。
+
+我必须发现这支军队的真实身份，并在一切太迟之前，看看能够做什么以阻止它。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+  </Entries>
+</StringTableFile>

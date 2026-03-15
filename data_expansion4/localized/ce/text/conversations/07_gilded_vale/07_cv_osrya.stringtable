@@ -1,0 +1,677 @@
+<?xml version="1.0" encoding="utf-8"?>
+<StringTableFile xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <Name>conversations\07_gilded_vale\07_cv_osrya</Name>
+  <EntryCount>95</EntryCount>
+  <Entries>
+    <Entry>
+      <ID>1</ID>
+      <DefaultText>[EN] A woman, caught mid-step across the room, turns her head to face you. Long curls of black hair frame her face, one side of which is flecked with some green liquid. The gaze she sets upon you holds an eerie intensity. 
+[ZH] 在房间中间的一个女人转过头来看着你。黑色长卷发垂在脸的两边，其中一边沾有一些绿色的液体。她看你的眼神极其怪异。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>3</ID>
+      <DefaultText>[EN] "And how fares my newest assistant? I trust Nedmar is in poor health?" 
+[ZH] “我的最新助理，进展如何啊？我相信耐德玛老命快完了吧？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>4</ID>
+      <DefaultText>[EN] "My champion returns, I see. And how can I help you?"
+[ZH] “我看到我的大英雄回来了。需要我帮什么忙？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>5</ID>
+      <DefaultText>[EN] "I take it I have you to thank for this change in regime? Pfah. You have set my research back by years. And for what? The whims of a half-witted aristocrat." 
+[ZH] “我觉得我该谢谢你对制度的改变做出的贡献？哈。你让我的研究推迟了好几年。而为了什么？为了一个愚蠢至极的贵族的任性。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>6</ID>
+      <DefaultText>[EN] "What do you want me to do?" 
+[ZH] “你想让我做什么？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>7</ID>
+      <DefaultText>[EN] "What caused Waidwen's Legacy?" 
+[ZH] “维德温的遗祸是怎么引起的？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>8</ID>
+      <DefaultText>[EN] "I'll be going. Farewell."
+[ZH] “我走了。再会吧。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>11</ID>
+      <DefaultText>[EN] "I'll deal with Nedmar and return here." 
+[ZH] “我会去对付耐德玛的，然后回来。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>12</ID>
+      <DefaultText>[EN] "I've dealt with Nedmar."
+[ZH] “我摆平耐德玛了。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>13</ID>
+      <DefaultText>[EN] "Marvelous. I'd ask you to describe the act in meticulous detail, but I suppose we haven't the time to be so self-indulgent. Well done, all the same. You have done me a great favor." 
+[ZH] “太不可思议了！我真想让你把所有的细节都描述给我听听，但是我猜我们没有那么多时间。依然做得很不错。你帮了我很大的忙。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>14</ID>
+      <DefaultText>[EN] "Ah - I should have asked you to retrieve his body! Imagine, he could have contributed to my research after all. Missed opportunities."
+[ZH] “啊——我应该和你说了把他的尸体带回来！想像一下，毕竟他本来可以对我的研究做出贡献的。错过的机会。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>15</ID>
+      <DefaultText>[EN] "Oh, I think not. I can't have you threatening Lord Raedric's life. How would I continue my research, if he were gone?" She frowns. "Still, perhaps we need not be enemies." 
+[ZH] “哦，我觉得不会。我不能让你威胁到瑞德利克领主的生命。如果他死了，我该怎么继续我的研究呢？”她皱了下眉。“但是，或许我们不需要互相为敌。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>16</ID>
+      <DefaultText>[EN] "More interruptions." The woman sets down the book she holds, smiling faintly. "What an interesting time we've been having of late. So many uninvited guests." 
+[ZH] “又有打扰了。”那个女人放下手中的书，微微一笑。“最近这段时间还真有趣啊。这么多不速之客。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>18</ID>
+      <DefaultText>[EN] She sizes you up with a quick series of glances. "Well? Just what is it you're doing here?" 
+[ZH] 她上下打量着你。“哦？那你在这里做什么？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>19</ID>
+      <DefaultText>[EN] "Lord Raedric sent me to check on your progress." 
+[ZH] “瑞德利克领主派我来看看你的进展。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>20</ID>
+      <DefaultText>[EN] "I took a wrong turn. I'm checking on a prisoner for Nedmar."
+[ZH] “我拐错了弯。我在帮耐德玛照看一个犯人。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>22</ID>
+      <DefaultText>[EN] "I've come to see Lord Raedric." 
+[ZH] “我已经见过瑞德利克领主了。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>24</ID>
+      <DefaultText>[EN] Osrya narrows her eyes, smile widening. "Aren't we the bold one?" 
+[ZH] 奥瑟亚眯起眼睛，笑容加深。“胆子不小嘛？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>25</ID>
+      <DefaultText>[EN] "You must be another of Kolsc's little rebels." Osrya chuckles. "Does he recruit you all out of the Black Hound? Ply you with drink? Ask you to ignore the consequences of your actions?"
+[ZH] “你肯定是寇沙的小小叛乱的另一个成员。”奥瑟亚笑着说。“他把所有黑猎犬的人都招募过来了吗？灌你们酒？让你们无视自己的行为后果”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>26</ID>
+      <DefaultText>[EN] "No matter. What concerns me is the curse upon Gilded Vale's people. I am on the cusp of a great discovery, and it is not Kolsc who undermines me." She eyes you. "You might have chosen more powerful allies." 
+[ZH] “不管怎样，我关心的是饰金谷人民身上的诅咒。我即将取得重大发现，阻挠我的人也不是寇沙。”她盯着你看。“你本可以选择更强大的盟友。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>27</ID>
+      <DefaultText>[EN] Osrya regards you coldly for a long moment. At last, she throws her arms up in the air in frustration. "Of course he did. I thought I'd have a few days, at least, before he resumed his growling." 
+[ZH] 奥瑟亚冷冷地看了你好久。最后，她沮丧地举起双臂。“他当然这么做了。我还以为至少能消停几天，没想到他又开始咆哮了。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>28</ID>
+      <DefaultText>[EN] "If Lord Raedric wishes to see swifter progress, then perhaps he might deign to provide the materials I need. Does he think he is the only one growing impatient? I am 'gifted' with this..." She gestures to the room. "...pitiful little 'laboratory', and he expects miracles."
+[ZH] “如果瑞德利克领主想快点看到成果，那么或许他应该屈尊把我需要的材料提供给我。他以为只有他自己心急吗？他‘恩赐’给我这么一个……”她示意了一下房间。“……可怜兮兮的小‘实验室’，他却指望我变出奇迹。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>29</ID>
+      <DefaultText>[EN] "And meanwhile that old wretch, that useless priest, has the whole of the upper keep to himself. What does he provide? Superstition and useless advice!" She lets out an angry gust of air. "Very well, then. Look upon my progress. I have made what use of Kolsc's filthy cohorts I was able."
+[ZH] “更可笑的是那老不死的神棍，那个没用的牧师，倒是一个人霸占着整座上层堡垒。他提供了什么？迷信和无用的建议！”她吐出一口怒气。“那好啊，那你就看看我的成果吧。至少我还能稍微利用一下寇沙那群恶心的手下。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>30</ID>
+      <DefaultText>[EN] "You..." Osrya's face darkens with anger. "That pompous old fool. He dares send some errand boy down here into my laboratory? To save his little protege?" 
+[ZH] “你……”奥瑟亚生气了，脸色阴沉。“那个自以为是的老糊涂。他竟敢派个跑腿来我的实验室？想救他的小门生？”</DefaultText>
+      <FemaleText>[EN] "You..." Osrya's face darkens with anger. "That pompous old fool. He dares send some errand girl down here into my laboratory? To save his little protege?" 
+[ZH] “你……”奥瑟亚生气了，脸色阴沉。“那个自以为是的老糊涂。他竟敢派个跑腿丫头来我的实验室？想救他的小门生？”</FemaleText>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>31</ID>
+      <DefaultText>[EN] "He'll see you both soon enough - and then that mindless bag of bones will have some matching company." 
+[ZH] “他很快就会见到你们俩——然后那个没脑子的瘦皮猴就会得到几个合适的同伴了。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>39</ID>
+      <DefaultText>[EN] "Why haven't you been able to find a cure yet?"
+[ZH] “为什么你还没有找到治愈的方法？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>40</ID>
+      <DefaultText>[EN] "It isn't the superstitions of senile old men, I can tell you that." Osrya snorts. "The Legacy is an affliction of the soul, and I have dedicated my life, alongside my peers, to understanding the fabric of souls. The essence of life."
+[ZH] “这可不是那老糊涂口中的迷信鬼话，我跟你保证。”奥瑟亚嗤之以鼻。“遗祸是一种灵魂上的疾病，我和我的同僚毕生致力于研究灵魂的结构，也就是生命的本质。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>41</ID>
+      <DefaultText>[EN] "I consider myself the foremost student of Pandgram's famed Theorems. It wasn't by chance that I was called here to assist in determining the true cause of this blight." 
+[ZH] “我自认是潘哲拉姆经典定理的首席研究者。我被召唤到这里，协助调查这次灾难的真正原因，可不是偶然的。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>42</ID>
+      <DefaultText>[EN] "This 'curse' is not a parting gift from the Scattered God. Nor a punishment for petty sins. It must be a localized effect. Something which strips the soul from a body, as the bîaŵacs are known to do."
+[ZH] “这个‘诅咒’并不是破碎之神的分手礼，也不是对什么鸡毛蒜皮的小罪的惩罚。它肯定是个局部地区性的效应。就像别瓦寇一样，将灵魂从身上剥离出来。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>43</ID>
+      <DefaultText>[EN] "I have detected, even so, lingering traces of essence upon the bodies of so-called Hollowborn. This suggests that the soul itself has not been wholly destroyed. It remains, I think, intact somewhere. And so it can be retrieved - sutured, if you will, back into its mortal flesh." 
+[ZH] “即使这样，我还是在那些被叫做空婴的孩子身上发现了灵魂精粹的残余。这表明灵魂本身并没有被完全摧毁。我认为它仍然完好地存在于某个地方。所以它们可以被重新取回——或者说，缝合回它的凡人肉体中。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>44</ID>
+      <DefaultText>[EN] Osrya's expression goes cold. "It's that fool priest, Nedmar. The Berathian." She sneers. "That old man has woven a tidy little tapestry of lies and fables. Lord Raedric is a pious man, and Nedmar holds power over him - especially now, after this business with Ygrid... as if that Hollowborn child was my doing... In any case, my efforts are increasingly hobbled by ignorance."
+[ZH] 奥瑟亚变得冷酷。“是那个白痴牧师，耐德玛。贝拉斯的牧师。”她冷笑了一声。“那个老头编织了一堆谎言和寓言。瑞德利克大人是个虔诚的人，耐德玛对他很有影响力，尤其是在和茵格莉德的事情之后……就好像空婴是我造成的似的……总而言之，我的努力越来越受到无知的阻碍。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>45</ID>
+      <DefaultText>[EN] "The priest has focused Lord Raedric's attentions upon the ruins of the Scattered God's temple. If it is consecrated anew, rededicated to Berath, then the curse will be lifted." Osrya rolls her eyes. 
+[ZH] “那个牧师把瑞德利克领主的注意力集中到了破碎之神神殿的倒塌这件事情上面。如果它可以被重新神圣化，并献给贝拉斯，那么诅咒将会被解除。”奥瑟亚翻了翻白眼。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>46</ID>
+      <DefaultText>[EN] "Raedric believes him, of course. In any case he has supplied a vast amount of gold towards the effort. You will note that I am bereft of such generous support." She gestures to her lab with a sweep of her arm. "I am left to scrounge for answers in these dismal conditions." 
+[ZH] “瑞德利克当然相信他。无论如何，他已经为这项努力提供了大量的金钱。你会注意到，我可没有幸收到如此慷慨的支援。”她挥手示意她的实验室。“我只能在这些悲惨的条件下寻找答案。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>47</ID>
+      <DefaultText>[EN] "If your true purpose is indeed, as Kolsc claims, to help Gilded Vale, then we are of one mind. And you may well be of use to me." 
+[ZH] “如果你真正的目的就像寇沙宣称的一样，是为了帮助饰金谷，那么我们的目的是一样的。而且你会对我很有用。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>48</ID>
+      <DefaultText>[EN] "I stand at the very brink of revelation - but Nedmar's interference has gone too far." 
+[ZH] “我都站在揭开的边儿上了——但耐德玛的干扰实在太过分。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>49</ID>
+      <DefaultText>[EN] "I want you to deal with the High Priest, of course. With him gone, Raedric will have nobody to distract him. We can focus our efforts upon resolving this crisis - and we will have the resources to do so."
+[ZH] “当然，我希望你去对付大祭司。如果他死了，就没有人干扰瑞德利克了。我们就可以专心解决这个危机——而我们也会得到与之匹配的资源。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>50</ID>
+      <DefaultText>[EN] "Kill him - and in return I will give you the means to speak with Raedric. A secret way, by which you can avoid the guards." Osrya smiles crookedly. "They are not as patient as I, you see. Nor do they ask many questions before attacking." She raises a finger. "All this, with the condition that you do not harm Lord Raedric." 
+[ZH] “杀了他——作为回报，我就告诉你怎么跟瑞德利克见面。一条秘密信道，可以让你避开守卫。”奥瑟亚歪嘴笑了下。“他们可不像我这么有耐心。在动手之前也不问多少问题。”她伸出了一根手指。“所有这些，都有一个条件：你不许伤害瑞德利克大人。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>51</ID>
+      <DefaultText>[EN] Osrya smiles warmly. "Excellent. How much easier things might be, if such enlightened and brave individuals were commonplace."
+[ZH] 奥瑟亚笑了下。“好极了。要是这样开明而勇敢的人能随处可见的话，事情就会简单得多咯。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>52</ID>
+      <DefaultText>[EN] "I would not take up arms against the paladins unless absolutely necessary. Discretion would carry you further." 
+[ZH] “除非有这个必要，否则我不会和圣武士对抗。小心一点，你会进展的更顺利。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>53</ID>
+      <DefaultText>[EN] "There are stairs up to the kitchens in the northwest corner of the dungeons. Follow those up further and you will reach the Berathian priests' quarters. You will find Nedmar there, within his chambers. The old man hardly ever leaves, these days." 
+[ZH] “这些楼梯通往地牢西北角的厨房。跟着这些你会达到贝拉斯牧师的住处。你会在那里找到耐德玛，他在自己的房间里。这个老人最近都很少离开房间。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>55</ID>
+      <DefaultText>[EN] "No deals. I'm leaving now." 
+[ZH] “没门。我现在就走。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>56</ID>
+      <DefaultText>[EN] Osrya's smile fades swiftly. "Very well. If it's battle you long for, I'm happy to indulge you. Perhaps Lord Raedric will show me greater favor if I bring him your corpse as well."
+[ZH] 奥瑟亚的笑容迅速地消失了。“那好吧。如果这是你渴望已久的战斗的话，我很高兴能满足你。如果我把你的尸体带给他的话，或许瑞德利克领主会更加感激我。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>57</ID>
+      <DefaultText>[EN] "But now it is time that I hold up my end of the bargain. In the time leading up to Lady Ygrid's... untimely death, Raedric had my predecessor doting upon her at all hours. There is a secret passage into those chambers. One that I have the means to open - if you will assure me that you will not bring harm to Lord Raedric." 
+[ZH] “但是现在是时候延长我的协议了。在茵格莉德……早逝之前，瑞德利克让我的前任时刻照料着她。这里有一条通往那些房间的秘密信道。我有办法打开这个信道——如果你可以向我证明你不会伤害瑞德利克领主。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>58</ID>
+      <DefaultText>[EN] "I will not start a fight - you have my word."
+[ZH] “我不会挑起事端的——我向你保证。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>59</ID>
+      <DefaultText>[EN] [Lie.] "I wouldn't dream of it."
+[ZH] [说谎]“我从没这么想过。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>61</ID>
+      <DefaultText>[EN] "I'll do my best. Show me the way."
+[ZH] “我会尽力的。给我带路。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>62</ID>
+      <DefaultText>[EN] "Remember, the fate of Gilded Vale rests upon my research. There are few in these parts that are kindly disposed towards animancy, and Lord Raedric's demise would, to put it mildly, be a considerable set-back." 
+[ZH] “记住，饰金谷的命运依赖于我的研究。那个地区的人几乎都不赞成铸魂学，瑞德利克领主的死或许可以以一种温和的方式大大的挫败这种情形。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>63</ID>
+      <DefaultText>[EN] Osrya moves towards a nearby table, and bends to touch something. You hear a rattling click, and then a low rumbling, as a nearby wall begins to slide into a recession in the floor. Osrya smiles thinly, gesturing to the newly revealed hall with a flourish.
+[ZH] 奥瑟亚走到附近的一个桌子旁，弯腰碰到了某样东西。你听到了清脆的滴答声，接着是低沉的隆隆声，附近的一堵墙开始往地板上的一个低洼处滑落。奥瑟亚轻轻的笑着，缓缓地用手指向一个新近显露的大厅。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>64</ID>
+      <DefaultText>[EN] Osrya studies you for a long moment, eyes narrowed. At last, she nods. "Good enough." 
+[ZH] 奥瑟亚瞇着眼睛打量了你很久。最后，她点了点头。“很好。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>65</ID>
+      <DefaultText>[EN] "Hm. Well, we shall see. It may be that Raedric throws you in the dungeons, in the end." She smiles. "And then, I'm afraid, our interactions will be far less pleasant."
+[ZH] “嗯。唔，让我们拭目以待。最后有可能是那个瑞德利克把你扔到地牢里去。”她微笑着。“那时候，恐怕我们的关系就不会特别友好了。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>67</ID>
+      <DefaultText>[EN] "I could use some rest."
+[ZH] “我想要休息一下。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>68</ID>
+      <DefaultText>[EN] "And you mean to do it here?" Osrya glances about the laboratory, smirking. "Very well. I suppose I can't expect you to defeat a frail old man at anything less than your full strength."
+[ZH] “你是说在这里？”奥瑟亚扫视了一下这个实验室，坏笑着。“那好吧。我猜，你不使出全力的话，都打不过一个孱弱的老人咯。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>69</ID>
+      <DefaultText>[EN] "Rest, then. I'll ensure you wake with all your parts intact." 
+[ZH] “那就去休息吧。我会在你睡着时保证你的人身安全。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>70</ID>
+      <DefaultText>[EN] "Goodbye."
+[ZH] “再见。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>71</ID>
+      <DefaultText>[EN] "Ah, yes, Raedric's champion. Please, do keep your hands off my work." 
+[ZH] “哦，是的，瑞德利克的大英雄。拜托，不要插手我的事情。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>72</ID>
+      <DefaultText>[EN] Osrya watches you approach, a rather typical expression of mild interest on her face. "So - you've come wandering back after all. I take it you received Lord Raedric's little missives?" She sighs. "He's retained his flair for the dramatic. I suppose that's of scientific note. The lasting power of character flaws." 
+[ZH] 奥瑟亚看见你走过来了，她表现出了一种适度的感兴趣的模式化的表情。“那么——你终究还是又跑回这儿来了。我猜你收到了瑞德利克领主的信函。”她叹了口气。“他依然保留着对戏剧性的热爱。我猜那是因为科学笔记吧。性格缺陷的持久力真大。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>73</ID>
+      <DefaultText>[EN] "I, of course, have been permitted to remain. Alive, at that. I was rather surprised." Osrya glances around the throne room, sighing once more. "Things aren't quite the same, of course. Lord Raedric has survived his own death, but his scientific curiosity has not. I am left to create feeble creatures so that he might inflict them upon his enemies. That would be you, if that's unclear. Truly inspiring work, you can imagine." 
+[ZH] “我么，当然，被准许留下来了。活着，也就这样了。我倒是挺惊讶的。”奥瑟亚扫了一眼王座大殿，又叹了一口气。“当然，事情跟以前不一样了。瑞德利克领主逃过一劫，但是却丧失了本来的实验精神。他留着我来制造低能的生物，以便用来对付自己的敌人。也就是你，如果我没说清楚的话。你可以想像得出，这是好一个激动人心的活儿哦。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>74</ID>
+      <DefaultText>[EN] "Now's your chance to be free of him. I mean to end Raedric for good." 
+[ZH] “现在你解救他的机会到了。我的意思是一举杀死瑞德利克。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>75</ID>
+      <DefaultText>[EN] [Attack.] "Your work ends here." 
+[ZH] [攻击]“你的工作就在这里结束了。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>76</ID>
+      <DefaultText>[EN] Osrya considers you a moment. "Hm. I do believe I've gleaned what information I can from this place. Perhaps it's time to return home and continue my research under more pleasant circumstances." She nods, and aims a slender finger towards the door to the northwest. "You'll find him at the topmost point of the keep. The siege platform. As I said - flair for the dramatic."
+[ZH] 奥瑟亚考虑了一下你的话。“嗯。我的确认为我已经把所有在这里我能收集的消息都搜刮干净了。或许是时候回家并找一个更好的环境继续我的研究了。”她点了点头，用细长的手指指向西北方向的一扇门。“你会在堡垒的最顶层找到他。围攻平台。就像我说的那样——对戏剧性的嗜好。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>77</ID>
+      <DefaultText>[EN] Osrya snorts. "I have survived far too much to fall here at your hands. But if you mean to die before you ever have opportunity to face Lord Raedric, who am I to deny you?" 
+[ZH] 奥瑟亚冷哼一声。“我都已经幸存这么久了，可不会栽在你的手里。但是如果你在见有机会面对瑞德利克领主之前就想找死的话，我又干嘛要拒绝你呢？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>78</ID>
+      <DefaultText>[EN] "Fight well. You will find Raedric a dangerous foe." 
+[ZH] “好好打一场吧。你会发现瑞德利克是个危险的对手。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>79</ID>
+      <DefaultText>[EN] "Raedric has given me leave to move about the castle. He has tasked me with killing Kolsc." 
+[ZH] “瑞德利克允许我在城堡附近活动。他让我去杀了寇沙。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>80</ID>
+      <DefaultText>[EN] "Kolsc was not, as you might imagine, terribly appreciative of my work. I suppose I'm to be eternally grateful that my life was spared?" She rolls her eyes. "Go meddle in someone else's affairs. I have no further use for you." 
+[ZH] “或许你会猜到，寇沙可不大赏识我的工作。我猜我要永久地感激你放过了我一命咯？”她翻了翻白眼。“去掺和别人的事吧。我对你来说也没什么用了。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>81</ID>
+      <DefaultText>[EN] "All those fresh supplies, wasted..." 
+[ZH] “所有这些新鲜的供给啊，都被浪费了……”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>82</ID>
+      <DefaultText>[EN] "I see. So he's pulled himself out of his grief, then." Osrya studies you a moment, then seems to immediately lose interest, looking away. "To your work, then. These feeble efforts on Raedric's life have grown tiresome." 
+[ZH] “我懂了。他把自己从他的悲痛中解脱出来了。”奥瑟亚打量了你一会，随即就似乎失去了兴趣，看向了别处。“那么，向你的成就致敬。为了维持瑞德利克的生命而做的这些无力的努力早就变得令人疲惫了。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>83</ID>
+      <DefaultText>[EN] "Though I do have Kolsc to thank for my new materials. Do tell him as much, will you? When you meet him, that is." 
+[ZH] “虽然我确实应该为我的新材料而谢谢寇沙。请将这些话转达给他，可以吗？也就是说，当你遇见他的时候。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>84</ID>
+      <DefaultText>[EN] "Do move along. Raedric's a demanding fellow, and I have much to do." 
+[ZH] “继续向前走。瑞德利克是一个非常苛刻的人，我也是。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>85</ID>
+      <DefaultText>[EN] "Your friend Kolsc didn't survive Lord Raedric's return, as you might imagine. Frankly, I think rule was rather beyond him. It's one thing to pine after it, and quite another to do it. But then, he only had a short time to try his hand at it." 
+[ZH] “或许你能猜到，瑞德利克领主回来时，你的朋友寇沙没能逃过一劫。坦白讲，我觉得他不是统治的那块料。谋求它是一回事，行使它则是另外一回事。但说起来，他只有相当短暂的时间来尝试掌握权力。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>86</ID>
+      <DefaultText>[EN] "We were in something of a bad spot, left without a thayn. I admit I entertained certain... unlikely possibilities. I thought we'd be waiting a long time for some new lord or lady to be gifted the title. It seems Lord Raedric was fundamentally opposed to the notion." 
+[ZH] “我们在一个比较糟糕的地方，连一个子爵都没有。我承认我更喜欢确定性……而不是可能性。我原以为等到一位新的大人或者夫人来继承爵位需要很长时间。看来瑞德利克领主是从根本上反对这个想法。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>88</ID>
+      <DefaultText>[EN] "Seek him out there, and he'll oblige your challenge, I'm sure." She pauses. "Best of luck. I can't say I like the prospect of a dead thayn upon the throne." She inclines her head, and starts down the steps.
+[ZH] “在这里找到他，我确信他会对你的挑战有所帮助。”她停顿了一下。“祝你好运。我只能说我不希望一个子爵死在王座上。”她侧了一下头，向楼下走去。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>89</ID>
+      <DefaultText>[EN] "You! Do you know what you have cost me? I might have been famed across the Dyrwood! Across the continent!" Osrya turns to face you. "I'll take my payment in what I can carry out of this wretched keep - and satisfaction from your death." 
+[ZH] “你！你知道你让我损失了什么吗？我有可能在整个鹿林声名鹊起！在整个大陆！”奥瑟亚将头转向你。“我要从这个破烂城堡里拿多少算多少，当做我的酬劳——还有宰了你以解我心头之恨。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>90</ID>
+      <DefaultText>[EN] "Who are you?" 
+[ZH] “你是谁？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>91</ID>
+      <DefaultText>[EN] "Someone who doesn't take kindly to interruptions." She smirks. "You must be one of Kolsc's little rebels. Does he recruit you all out of the Black Hound? Ply you with drink? Ask you to ignore the consequences of your actions?" 
+[ZH] “不喜欢被打扰的人啊。”她冷笑。“你肯定是寇沙的小小叛乱的一员。他把所有黑猎犬的人都招募过来了吗？灌你们酒？让你们无视自己的行为后果？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>92</ID>
+      <DefaultText>[EN] "Tell Raedric that I will have more useful information for him once I have been given adequate time for study." She snorts. "If you're lucky he won't hang you in my place." 
+[ZH] “告诉瑞德利克如果我有足够的时间来研究的话，我会找到更多有用的消息给他。”她冷哼一声。“如果你很幸运，他不会把你吊在我的地盘上。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>93</ID>
+      <DefaultText>[EN] "I suppose I have you to thank for all the damage to my work. It took time to get those people back on their feet, you know." Osrya frowns. "What is it you're doing here?" 
+[ZH] “我猜你就是那个破坏了我的杰作的人吧。你知道吗，我花了好多时间才让那些人重新活过来。”奥瑟亚皱了下眉。“你到底来这里干什么？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>94</ID>
+      <DefaultText>[EN] "Were those yours? I prefer cats, myself." 
+[ZH] “他们是你养的吗？我比较喜欢猫。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>95</ID>
+      <DefaultText>[EN] "I've one of those as well." Osrya studies you, mouth crooking upwards in a small smile. "You're one of Kolsc's little rebels, I take it. Come to fulfill his ambitions? Put an end to his departed allies?" 
+[ZH] “我这也有一只。”奥瑟亚在研究你，嘴角微微上扬，露出一个小小的微笑。“我猜你是寇沙的叛军之一吧？来实现他的野心？还是要来终结他那些死去的盟友？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>96</ID>
+      <DefaultText>[EN] [Attack] " You're as monstrous as the creatures you make." 
+[ZH] [攻击]“你和你制造的生物一样吓人。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>97</ID>
+      <DefaultText>[EN] "Nedmar's already dead." 
+[ZH] “耐德玛已经死了。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>98</ID>
+      <DefaultText>[EN] Osrya blinks slowly, surprised. She watches you silently for a few moments, perhaps searching for signs of deception. "Well. That would explain why I've gone so long without hearing from the old fool." 
+[ZH] 奥瑟亚缓慢的眨着眼睛，非常震惊。她安静的看了你一会儿，或许是想找到你在伪装的痕迹。“呃。这就可以解释为什么我这么久都没有听到那个老傻瓜的消息了。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>99</ID>
+      <DefaultText>[EN] "Well, you've been so terribly efficient about this I suppose I really must reward you. Here: In the time leading up to Lady Ygrid's... untimely death, Raedric had my predecessor doting upon her at all hours. There is a secret passage into those chambers. One that I have the means to open - if you will assure me that you will not bring harm to Lord Raedric." 
+[ZH] “唔，在这件事上面你真的很能干，我觉得我真的应该奖励你。听好：在茵格莉德夫人……早逝之前，瑞德利克让我的前任时刻照料着她。这里有一条通往那些房间的秘密信道。我有办法打开这个信道——如果你向我保证你不会伤害瑞德利克领主。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>100</ID>
+      <DefaultText>[EN] "With any luck, she'll hang on that tree alongside her peers, too." Aloth's voice is cold.
+[ZH] “如果幸运的话，她也会和她的同伴一样被吊死在那棵树上。”亚洛斯声音冷酷。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>105</ID>
+      <DefaultText>[EN] "Don't tell my town that. They might get real embarrassed about trying to have me hanged."
+[ZH] “别跟镇上人说这件事。他们会因为想要绞死我而感到好尴尬的。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>106</ID>
+      <DefaultText>[EN] "If that's true, it would be a miraculous discovery, but small mercy for the countless parents whose children have already died."
+[ZH] “如果那是真的，这将是个神奇的发现，不过对于难以计数的死了孩子的父母来说，这算不上多大的慈悲。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>107</ID>
+      <DefaultText>[EN] Bank Node 107
+[ZH] </DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>108</ID>
+      <DefaultText>[EN] "This priest may be superstitious and unreasonable, but killing him seems... it's too much."
+[ZH] “那个牧师或许有些迷信和不可理喻，但是杀了他似乎……太过了。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>109</ID>
+      <DefaultText>[EN] Edér's eyes light up. "Hey, let's take the deal and then double cross her!"
+
+"Sorry, I said that louder than I meant to. Got excited."
+[ZH] 艾德尔的眼睛一亮。“嘿，咱们先答应下来，然后再反手卖了她！
+
+“对不起，我说的太大声了。太兴奋。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>110</ID>
+      <DefaultText>[EN] Aloth speaks between his teeth. "I do hope you're not considering a deal with her."
+[ZH] 亚洛斯咬着牙说。“我真的希望你不要考虑和她做交易。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>111</ID>
+      <DefaultText>[EN] "I'll admit I share her doubts that the Hollowborn are Waidwen's doing - but should we really murder a priest just for being a distraction?" 
+[ZH] “我承认我和她都不大相信空婴是维德温造成的，但是我们真的应该仅仅因为一个牧师误导了领主就杀掉他吗？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>112</ID>
+      <DefaultText>[EN] "I think you'd have more luck countering these superstitions if your methods weren't so grim." Kana eyes one of the undead warily. 
+[ZH] “我觉得如果你的方法不是这么糟糕的话，或许你可以对抗这些迷信。”卡纳警惕的注视着一只不死生物。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>113</ID>
+      <DefaultText>[EN] "Oh, and a parting gift." Osrya bends to seize a small, ragged little cat, and shoves it towards you. "Take the cat, if you like. A little sample, to show you what can be done with a little knowledge and effort. And it'll keep the place clear of mice as well as a living one." 
+[ZH] “哦，一个道别礼物。”奥瑟亚弯下腰抓住一只瘦弱的小猫，朝你扔过来。“如果你喜欢的话，留下这只猫吧。一个小小样例，表明我用一点知识和努力能够做出什么。而它就跟活着的猫一样会把老鼠抓得精光。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>114</ID>
+      <DefaultText>[EN] "Take the cat, if you like. I don't have much use for it." 
+[ZH] “如果你喜欢的话，留下那只猫吧。它对我来说没什么用。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>115</ID>
+      <DefaultText>[EN] "Could I help somehow?" 
+[ZH] “我可以帮忙吗？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>116</ID>
+      <DefaultText>[EN] Osrya angles a curious look your way. "An interesting proposal. I certainly can't leave you threatening Lord Raedric's life. How would I continue my research, if he were gone?" She frowns. "Still, perhaps we need not be enemies." 
+[ZH] 奥瑟亚朝你的方向好奇的看过来。“一个有趣的提议。我不能让你威胁到瑞德利克领主的生命。如果他死了，我该怎么继续我的研究呢？”她皱了下眉。“但是，或许我们不需要互相为敌。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+  </Entries>
+</StringTableFile>

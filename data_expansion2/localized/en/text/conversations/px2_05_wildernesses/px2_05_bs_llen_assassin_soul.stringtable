@@ -1,0 +1,91 @@
+<?xml version="1.0" encoding="utf-8"?>
+<StringTableFile xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <Name>conversations\px2_05_wildernesses\px2_05_bs_llen_assassin_soul</Name>
+  <NextEntryID>1</NextEntryID>
+  <EntryCount>15</EntryCount>
+  <Entries>
+    <Entry>
+      <ID>1</ID>
+      <DefaultText>A woman's cooling corpse lies half-buried in the snow. The cause of death is clear- a narrow wound under her throat. 
+
+The essence here is already faint, and fading fast.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>2</ID>
+      <DefaultText>[Reach out.]</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>3</ID>
+      <DefaultText>[Walk away.]</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>4</ID>
+      <DefaultText>You plunge into a cold darkness, scattered images sliding past before you can grasp more than an echo.
+
+And then, light -</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>5</ID>
+      <DefaultText>Sunlight filters down through gaps in the canopy, illuminating short stretches of the bog. Mud and knee-deep water foul each step. Your legs are already tired, and you've barely started.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>6</ID>
+      <DefaultText>The memory slips away, returning you to the familiar sight of Stalwart village. Perhaps stirred into flight by your perusal, the soul essence begins to dissipate, fading from your sight.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>7</ID>
+      <DefaultText>Script Node 7</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>8</ID>
+      <DefaultText>Script Node 8</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>9</ID>
+      <DefaultText>The memory slips away, returning you to the familiar sight of Stalwart village. Perhaps stirred into flight by your perusal, the soul essence begins to dissipate, fading from your sight.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>12</ID>
+      <DefaultText>You must resign yourself to discomfort. You'll come to the river soon enough, follow it as it bends north.
+
+It is a mantra in your thoughts: Reach Stalwart. Find the Watcher. Follow him. Retrieve the phylactery.</DefaultText>
+      <FemaleText>You must resign yourself to discomfort. You'll come to the river soon enough, follow it as it bends north.
+
+It is a mantra in your thoughts: Reach Stalwart. Find the Watcher. Follow her. Retrieve the phylactery.</FemaleText>
+    </Entry>
+    <Entry>
+      <ID>13</ID>
+      <DefaultText>Concelhaut's killer will not fall easily. But if you are careful, that task will not fall to you alone. Your master will deal with the Watcher. It is only a matter of time.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>14</ID>
+      <DefaultText>The memory of the dead woman's journey lingers with you, however. To the southwest, beyond the White March, there lies a bog - and an enemy awaits you there.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>15</ID>
+      <DefaultText>The memory of the dead woman's journey lingers with you, however. To the southwest, beyond the White March, there lies a bog - and an enemy awaits you there.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>16</ID>
+      <DefaultText>[Search her pockets.]</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>17</ID>
+      <DefaultText>Your search turns up only a small, unassuming vial, full of a dark liquid. </DefaultText>
+      <FemaleText />
+    </Entry>
+  </Entries>
+</StringTableFile>

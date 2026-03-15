@@ -1,0 +1,327 @@
+<?xml version="1.0" encoding="utf-8"?>
+<StringTableFile xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+	<Name>conversations\prototype_2\p2_cv_aeldin</Name>
+	<NextEntryID>1</NextEntryID>
+	<EntryCount>58</EntryCount>
+	<Entries>
+		<Entry>
+			<ID>1</ID>
+			<DefaultText>一个肩膀宽阔的健壮男人在裤子上擦了擦手。他身上弥漫着一股染料的恶心气味，胳膊上还沾着染料。
+
+“你想买些皮革么？”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>5</ID>
+			<DefaultText>“你能给我讲讲伊莱丝·哈伦德的事情么？”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>6</ID>
+			<DefaultText>他拿衣服下摆擦了擦手肘处沾上的斑点。“有什么需要的么？”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>7</ID>
+			<DefaultText>“让我看看你卖的是些什么东西。”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>9</ID>
+			<DefaultText>[离开]</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>10</ID>
+			<DefaultText>他耸了耸肩。“只有她父亲的手下经常来挑衅般的砸门来寻找她。我自己从来没见过她。”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>12</ID>
+			<DefaultText>“我问问你别的事吧。”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>13</ID>
+			<DefaultText>“嗯。亨黛娜说你们两个见过。”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>14</ID>
+			<DefaultText>“真是奇怪。邓格勒告诉我你们两个认识。”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>15</ID>
+			<DefaultText>“再问多少次也改变不了事实。我对她仍然什么都不知道。”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>16</ID>
+			<DefaultText>他看着你缓缓地笑了。“他总不会错过各种事儿。
+
+“他到底跟你说了些什么？”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>17</ID>
+			<DefaultText>他把胳膊交叉起来，身体上散发着一股动物和粪便混合的气味。“她说了么？她还说了些什么？”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>20</ID>
+			<DefaultText>“他说她在寻找机会逃跑。”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>21</ID>
+			<DefaultText>“只说你们两个认识。”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>22</ID>
+			<DefaultText>“她的父亲逼她和一个远房贵族联姻。她想逃跑，而我……也很乐意能帮她一把。”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		
+		<Entry>
+			<ID>24</ID>
+			<DefaultText>“我们几天前的晚上偷偷渡河幽会想要过一点亲密时光，当时我们都沉溺在激情中，完全没有注意到从树林里面蹿出来的巨魔，甚至连它靠近了我们都没察觉到。”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>25</ID>
+			<DefaultText>“它抓住了伊莱丝，我都没来得及穿好裤子，它就消失在夜色中。”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		
+		<Entry>
+			<ID>27</ID>
+			<DefaultText>“朗博德曾经提到了什么巨魔。”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>28</ID>
+			<DefaultText>“你为什么没有把这个告诉她爸爸？”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>29</ID>
+			<DefaultText>“所以你就丢下她不管了？懦夫！”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		
+		<Entry>
+			<ID>31</ID>
+			<DefaultText>“他领着一帮护卫挨家挨户地砸门，搜索那个女孩。我可不想他们对我的头也砸这么一下。”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>32</ID>
+			<DefaultText>他用眼神上上下下来回打量了你一下。“可能她还活着。但我不会去找她，不过看样子哈伦德会给找到她的人报酬。”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>33</ID>
+			<DefaultText>他用沾满黄红色的手指擦过了他的脸。“这附近的人看到巨魔往镇子的东边去了。前几天，带着朗博德的猪。如果你能找到它，鹿滩的村民会对你感激不尽的。”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		
+		<Entry>
+			<ID>35</ID>
+			<DefaultText>“寇格拉克发誓他从没见过艾利丝。”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		
+		<Entry>
+			<ID>37</ID>
+			<DefaultText>他回避了问题。“寇格——那个巨魔？那玩意儿还有名字？”他大笑着。“我都说不清哪个更逗：是你居然相信了那个怪物的话，还是你居然敢回来告诉我这件事。”他举起了斧头。“不管怎样，我已经受够了。”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		
+		
+		<Entry>
+			<ID>40</ID>
+			<DefaultText>“自从他那些的猪被掳走后，他就不再说别的了。整个镇子都很害怕那头怪物。人们在夜里经常会在窗户上看到奇怪的影子，听到它吞咽的口水声。如果能彻底摆脱那头怪物，大家会安心不少。”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>41</ID>
+			<DefaultText>他咧嘴一笑。“我有个办法。”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		
+		
+		<Entry>
+			<ID>44</ID>
+			<DefaultText>“你觉得我应该拿着我仅有的那根破棍子追在巨魔屁股后面打么？那样做对我们俩都没好处。”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>45</ID>
+			<DefaultText>“离我的私人住所远点——你们这些哈伦德的马屁精。”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>46</ID>
+			<DefaultText>“我明白你为什么会把这个给自己留着了。”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>47</ID>
+			<DefaultText>“我并不为此自豪，但是已经发生了。”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		
+		
+		
+		
+		<Entry>
+			<ID>52</ID>
+			<DefaultText>“不是我说坏话啊，但这间商店闻着就跟公厕一样。你觉得我真的会相信你那些和领主的女儿在林子幽会的瞎话么？”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>53</ID>
+			<DefaultText>提吉尔的脸沉了下来。“恐怕你说的就是坏话吧，陌生人。”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>54</ID>
+			<DefaultText>“我无意冒犯。我只是想找到她。”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>55</ID>
+			<DefaultText>“告诉我发生了什么事。”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>56</ID>
+			<DefaultText>[往他脚下吐口水]“你再这么说一句话，那就会是你的最后一句了。”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		
+		<Entry>
+			<ID>58</ID>
+			<DefaultText>“我有一封信，是关于一个神秘神殿的。那上面沾着染料，标记着一个‘T’……知道那代表着什么吗？”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>59</ID>
+			<DefaultText>“我想知道我们……村子里发生了什么事。多谢你找到这个——你可帮我不小的忙。”
+
+他举起了斧子。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>60</ID>
+			<DefaultText>他不住地挥舞着斧子。“我只希望事态不会至此。”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		
+		
+		<Entry>
+			<ID>63</ID>
+			<DefaultText>“你那是什么——化神之眼啊！萨柏韩，拦住他！”他举起斧子，眼睛迸发着怒火。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>64</ID>
+			<DefaultText>他的眼睛瞇了起来。“我说过了，巨魔带走了她。或许是把她带到了它的巢穴里，不知道是个怎样的地方。”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>65</ID>
+			<DefaultText>“我不会再说第二遍，不管是对你，还是其他狗腿子。”
+
+他在裤子上擦了擦手，然后转过身去继续干活。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>66</ID>
+			<DefaultText>提吉尔举起了他的斧子。
+
+“我们走着瞧。”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>67</ID>
+			<DefaultText>“我找到了巨魔的巢穴，但是没看到伊莱丝的踪迹。”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		
+		<Entry>
+			<ID>69</ID>
+			<DefaultText>“伊莱丝怀孕了。”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>70</ID>
+			<DefaultText>“什么都没！”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>71</ID>
+			<DefaultText>“那个年轻女孩被你……迷住了？”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>72</ID>
+			<DefaultText>“真的吗？那就说明了很多问题。”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>73</ID>
+			<DefaultText>他大笑着。“你是在拍马屁，别糊弄我。”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>74</ID>
+			<DefaultText>提吉尔放下了他的斧头。“小心。我第一次听说绒精还会抱怨人们的气味。”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>75</ID>
+			<DefaultText>他刮擦掉指缝里的红色染料。“听着，为了收集染料的成分有时我会涉足荒野。我看到了这里往东的有踪迹，在河附近，那不可能是别的东西了。”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>76</ID>
+			<DefaultText>“那座坍塌的塔里有啥？”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>77</ID>
+			<DefaultText>“全都塌了。什么都没。”他转了转眼珠，耸了耸肩。“就这些架子还能搭些有味道的毛皮，那种邓格勒特别不喜欢那个味道。剩下的部分躺在灰尘中，就像那徒劳的支撑的顽固女子爵。旅馆里有一个吟游诗人，只要你想听，他会给你讲述该死的整个故事。”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>78</ID>
+			<DefaultText>“你见过奈芙薇么？一个来自反抗湾的绒精？”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>79</ID>
+			<DefaultText>“我很小心不去掺和别人的事。”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>80</ID>
+			<DefaultText>“她看到你们两个说话了。说了些什么？”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>81</ID>
+			<DefaultText>提吉尔的脸沉了下来。“少给我油嘴滑舌的。恐怕你说的就是坏话吧，陌生人。”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>82</ID>
+			<DefaultText>一个肩膀宽阔的健壮男人在裤子上擦了擦手。他身上弥漫着一股染料的恶心气味，胳膊上还沾着染料。
+
+他看了看你布满老茧的手，赞许地点了点头。“来做买卖？虽然我不想这么说，但是在这里你找不到多少工作。”</DefaultText>
+			<FemaleText/>
+		</Entry>
+	</Entries>
+</StringTableFile>

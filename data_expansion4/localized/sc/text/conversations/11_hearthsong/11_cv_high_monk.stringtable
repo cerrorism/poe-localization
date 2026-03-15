@@ -1,0 +1,203 @@
+<?xml version="1.0" encoding="utf-8"?>
+<StringTableFile xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+	<Name>conversations\11_hearthsong\11_cv_high_monk</Name>
+	<NextEntryID>1</NextEntryID>
+	<EntryCount>32</EntryCount>
+	<Entries>
+
+		<Entry>
+			<ID>1</ID>
+			<DefaultText>​这个武僧用手揉着自己的太阳穴，而手掌遮住了自己的脸，他看上去很焦虑。当你靠近时他抬起头看了你一眼，嘟囔道“这房间需要一扇门”。
+
+“我们为了在异国他乡能有点私人空间才租了这地方……你得去再找间房。”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>2</ID>
+			<DefaultText>​“拿来！”武僧大喊的同时抢过你手中的信函。他的脸几乎立刻变得通红，“对不起，我的意思是——这很重要！”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>3</ID>
+			<DefaultText>​他将信函翻过来，剥落破掉的封印。他怒视着你并皱起眉头。“你弄坏了封印！你侵犯了我们教团的隐私！”
+
+武僧将信函扔到地上，摆出一副要打架的姿势。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>4</ID>
+			<DefaultText>​“谢谢你转传我们兄弟倒下的详情。如果没别的事，请离开吧……”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>5</ID>
+			<DefaultText>​“什么风把你的教团吹到这里来了？”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>6</ID>
+			<DefaultText>​“你们是谁？”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>7</ID>
+			<DefaultText>​他刚张嘴，但话到嘴边又咽了下去。随后仔细打量了你一番。“我们弟兄需要点空间来进行私密会谈。拜托，整个酒馆有的是人愿意跟你打趣。”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>8</ID>
+			<DefaultText>​“我遇到过一个穿着跟你一样长袍的武僧。我遇见他时他已经快死了。”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>9</ID>
+			<DefaultText>​武僧的眼睁得很大，紧握的拳头上都能看到凸起的骨节。“你是说他跟我们穿着一样的长袍？他有带什么东西吗？他跟你说了什么——给了你什么吗？求你了，我们一直在等着在这儿遇见另一条命令，如果你找到了……”
+
+在武僧们开始为他们陷落的朋友轻吟圣歌，一致地将视线落到地面上。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>10</ID>
+			<DefaultText>​[给他看信函]“他给了我这份信函。”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>11</ID>
+			<DefaultText>​“我不记得了。”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		
+		<Entry>
+			<ID>13</ID>
+			<DefaultText>​“我们跟随教义的指引，”武僧喃喃自语，他的话慢而从容，“不过跟你没什么关系。”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		
+		
+		<Entry>
+			<ID>16</ID>
+			<DefaultText>​武僧在你靠近时弯下腰。他用加重的语气说道，没能掩盖住不耐烦的情绪。
+
+“如果你有什么需要，请快说——不然请离开。我们不会闹事，我们有权呆在这里。”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>17</ID>
+			<DefaultText>​“再次感谢你带给我们的消息。我的兄弟选择你来完成他的遗愿是明智之举。”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		
+		<Entry>
+			<ID>19</ID>
+			<DefaultText>​“再见。”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		
+		<Entry>
+			<ID>21</ID>
+			<DefaultText>​[说谎]“他什么都没说，也没给我任何东西。”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>22</ID>
+			<DefaultText>​打碎封印后，武僧打开放在里面的卷轴并快速看了遍内容，他急促而小声地读着文字。
+
+他转身对兄弟们说，“我的兄弟们，大殉道者传话来了！我们终于找到我们要找的东西了。”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>23</ID>
+			<DefaultText>​“谢谢，陌生人，”武僧说道，并在他面前叠起双臂深深鞠了个躬。“你坦诚的灵魂值得赞扬。我承认我很吃惊……当你给我消息的时候，我以为封印被弄碎了。”
+
+武僧的脸变得通红，第一次露出笑容，“我很高兴看到应有的礼貌还没从这个世界消失。”
+
+他伸手摸了摸长袍的交叠处。“来，你的坦诚必须得到奖励。”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>24</ID>
+			<DefaultText>​“等等！！”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>25</ID>
+			<DefaultText>​[自卫]</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>26</ID>
+			<DefaultText>​武僧捏紧拳头准备出击，他的兄弟们立刻在他身后做好准备姿势。当你喊他等等时，他犹豫了。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>27</ID>
+			<DefaultText>​[说谎]“你的兄弟被揍得很惨，卷轴盒上一层薄薄的蜡很显然会在冲突中破裂。”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>28</ID>
+			<DefaultText>​[说谎]“你难道看不见卷轴盒有多破旧吗？封印无疑会在打斗中碎裂。”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>29</ID>
+			<DefaultText>​[说谎]“封印在我发现时就碎了！”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>30</ID>
+			<DefaultText>​武僧摇摇头怒视着你。他和兄弟们朝你冲来。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>31</ID>
+			<DefaultText>​武僧的拳头几乎一直处于紧握准备出击的状态。最终，武僧的领头人放下了拳头。“我……为我的武断向你道歉。”
+
+武僧伸手摸了摸挎包。“请允许我补偿你把这份信函带给我们。”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>32</ID>
+			<DefaultText>​武僧盯着你，惊奇地睁大双眼。“你不记得了？你偶遇一个将死之人，然后……忘记发生了什么？”
+
+他将手臂交叉过胸口，立眉怒视着你。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>33</ID>
+			<DefaultText>​[给他看公函]“我差点忘记了——他给了我这份公函。”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>34</ID>
+			<DefaultText>​[说谎]“他试图告诉我些什么，但当时他已奄奄一息——他的话含糊不清。”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		
+		<Entry>
+			<ID>36</ID>
+			<DefaultText>​武僧叹了口气，他的目光落到地下。“看来他的差事办砸了，”他轻轻说道。
+
+“旅行者，我感谢你把这消息传达给我们。我们等待兄弟的消息很久了——至少我们知道了他的命运。如果没什么事的话，我和兄弟们还有很多事要讨论。”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>37</ID>
+			<DefaultText>​“谢谢，陌生人，”武僧说道，并在他面前叠起双臂深深鞠了个躬。“你诚恳的灵魂值得赞扬。我承认我很惊讶……但你转交消息时，我以为封印被弄碎了。”
+
+武僧的脸变得通红，第一次露出笑容，“我很高兴看到应有的礼貌还没从这个世界消失。”
+
+他伸手摸了摸长袍的交叠处。“来，你的坦诚必须得到奖励。”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>38</ID>
+			<DefaultText>​扎奥华悄悄对你说：
+
+“他手上的纹身，还有那个断了的匕首。他们是‘仇弑’的兄弟们。他们很容易被激怒，而且这种狂怒带给他们力量。”
+
+他暂停了一下，然后继续说，“很多伟大的组织都把他们当作眼中钉。”</DefaultText>
+			<FemaleText/>
+		</Entry>
+	</Entries>
+</StringTableFile>

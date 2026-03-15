@@ -1,0 +1,117 @@
+<?xml version="1.0" encoding="utf-8"?>
+<StringTableFile xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <Name>conversations\px4\px4_cv_ponamu</Name>
+  <EntryCount>14</EntryCount>
+  <Entries>
+    <Entry>
+      <ID>1</ID>
+      <DefaultText>[EN] "Kind of you to stop and speak, my western friend." 
+
+An aumaua stands before you, his hair matted and once-bright clothes in ruins. Equally ruined is his face, a hatching of thin scars crossed by broader wounds.
+[ZH] “请借一步说话，我的西方朋友。”
+
+一个海裔站在你的面前，他的头发蓬乱，曾经光鲜的衣服也破烂不堪。他的脸上也同样伤痕累累，细密的伤疤交错着更宽的伤口。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>2</ID>
+      <DefaultText>[EN] "Welcome back, my western friend! Have you come to peruse my wares?"
+[ZH] “欢迎回来，我的西方朋友！来看看我这儿有什么好货吧？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>3</ID>
+      <DefaultText>[EN] "Ahoy there! Ahoy!"
+[ZH] “嗨！看这边！嗨！”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>4</ID>
+      <DefaultText>[EN] "Haven't seen another kith since my ship went down. I do not suppose you are looking to lighten your purse?"
+[ZH] “自从我的船沉了，已经很久没有见过其他基斯了。你要不要让你的钱包减轻一点？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>5</ID>
+      <DefaultText>[EN] "Who are you?"
+[ZH] “你是谁？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>6</ID>
+      <DefaultText>[EN] "You were shipwrecked?"
+[ZH] “你遇到船难了？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>7</ID>
+      <DefaultText>[EN] "What are you selling?"
+[ZH] “你都卖些什么？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>8</ID>
+      <DefaultText>[EN] "Let me see your wares." 
+[ZH] “让我看看你的货物。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>9</ID>
+      <DefaultText>[EN] [Leave] "Farewell."
+[ZH] [离开]“再会吧。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>10</ID>
+      <DefaultText>[EN] "I am called Ponamu Bird-Scorned, chronicler of the Huana people. Strange, I know, but we do not choose our names, do we?"
+
+He chuckles, running a hand across his scarred visage. 
+[ZH] “我叫坡拿姆·鸟讥，是胡亚纳人的编年史家。我知道这名字很奇怪，但我们不能选择自己的名字，不是吗？”
+
+他笑了笑，用手抚摸着自己那布满伤痕的脸庞。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>11</ID>
+      <DefaultText>[EN] "Aye. We were transporting goods from the Deadfire to Defiance Bay when a storm took us off course and ran us aground here. Only I survived."
+
+He frowns for a moment, but then shakes his head, clearing the expression.
+[ZH] “是哦。我们当时从亡焰运货去反抗湾，结果碰上暴风雨偏离了航道，搁浅在这里。只有我活了下来。”
+
+他皱了皱眉，但很快就摇了摇头，抹去了脸上的表情。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>12</ID>
+      <DefaultText>[EN] "You should consider sailing the islands of the Deadfire, friend. No more beautiful a realm exists in the whole of the world!"
+[ZH] “你真该去亡焰那些列岛转转，朋友。那里可是全世界最美丽的地方啊！”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>13</ID>
+      <DefaultText>[EN] "The ship's cargo, goods from the Deadfire, a few personal trinkets, all of the highest quality. I wouldn't sell them, but without coin, how am I to return to my homeland?"
+[ZH] “船上的货物，来自亡焰列岛的商品，还有一些个人小玩意儿，都是品质上乘的。要不是缺钱，我还真舍不得卖呢。可是，没有钱，我怎么才能回到我的家乡呢？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>14</ID>
+      <DefaultText>[EN] "Of course."
+[ZH] “当然。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+  </Entries>
+</StringTableFile>

@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="utf-8"?>
+<StringTableFile xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+	<Name>quests\companions\companion_qst_aloth_and_iselmyr</Name>
+	<NextEntryID>1</NextEntryID>
+	<EntryCount>11</EntryCount>
+	<Entries>
+		<Entry>
+			<ID>0</ID>
+			<DefaultText>双面灵魂</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>1</ID>
+			<DefaultText>在反抗湾找到一位觉醒方面的专家</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>10000</ID>
+			<DefaultText>亚洛斯说他体内寄住着一个觉醒的灵魂，伊莎弥儿。他求助于我去帮他找一位了解这种问题的专家。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>10001</ID>
+			<DefaultText>亚洛斯提到反抗湾有一个致力于研究灵魂疾病的完整机构。肯定就是我在侍祭幻景里看到的那个地方。
+
+在那里我也许能找到对觉醒的灵魂有所了解的人。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>20000</ID>
+			<DefaultText>我被告知去找一个叫贝拉瑟吉的人。她在疗养院的下层工作。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>20001</ID>
+			<DefaultText>看起来要想帮助亚洛斯，蕨堡区疗养院是最有希望的地方。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>20002</ID>
+			<DefaultText>我准备参加公爵对铸魂学的听证会。要想帮亚洛斯解决伊莎弥儿的问题，我得先带着他找到这个疗养院里的专家。现在还不知道这次听证会会对反抗湾里的铸魂学产生什么影响。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>30000</ID>
+			<DefaultText>在得知伊莎弥儿是如何和亚洛斯脾气暴躁的父亲直接对抗之后，我认为他可能还没有意识到伊莎弥儿有多有用。他看起来有些怀疑，不过我相信他会考虑考虑的。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>30001</ID>
+			<DefaultText>每当亚洛斯进退两难时，伊莎弥儿就会得到控制权。在得知这一点之后，我建议亚洛斯最好提防着她。他不该把控制权让给任何人，即使是自己灵魂的一部分也不行。他看起来同意了。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>30002</ID>
+			<DefaultText>看起来伊莎弥儿对亚洛斯来说是把双刃剑。一方面来说，当亚洛斯面临困难的时候她会帮忙，但是另一方面，他有时候并不满意她的处理方式。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>30003</ID>
+			<DefaultText>我们没找到亚洛斯需要的铸魂师。他不得不独自面对这个问题。</DefaultText>
+			<FemaleText/>
+		</Entry>
+	</Entries>
+</StringTableFile>

@@ -1,0 +1,89 @@
+<?xml version="1.0" encoding="utf-8"?>
+<StringTableFile xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+	<Name>conversations\04_defiance_bay_brackenbury\04_si_sanitarium_wicht_chest</Name>
+	<NextEntryID>1</NextEntryID>
+	<EntryCount>14</EntryCount>
+	<Entries>
+
+		<Entry>
+			<ID>1</ID>
+			<DefaultText>​在莫德雷德实验室的角落里摆放着一个大大的褪色的箱子。单从其尺寸来看，它似乎就装着某种重要的东西。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		
+		
+		
+		
+		<Entry>
+			<ID>6</ID>
+			<DefaultText>​[更仔细地检查箱子]</DefaultText>
+			<FemaleText/>
+		</Entry>
+		
+		<Entry>
+			<ID>8</ID>
+			<DefaultText>​[打开箱子]</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>9</ID>
+			<DefaultText>​[不管箱子]</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>10</ID>
+			<DefaultText>​[给箱子开锁]</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>11</ID>
+			<DefaultText>​除了箱子正面的那把大锁之外，没有什么能引起你的注意。这个铸魂师究竟将什么藏在里面，谁也不得而知。但可以肯定的是，他绝不希望任何人拥有或看到它。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>12</ID>
+			<DefaultText>​箱子表面没有灰尘，瓷砖地板上长长的划痕表明，尽管箱子体积庞大，但它仍然在实验室里频繁使用和移动。
+
+箱子边缘的木头上刻着深而窄的凹痕。它们看起来像是爪痕。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		
+		
+		
+		<Entry>
+			<ID>16</ID>
+			<DefaultText>​箱子敞开着，里面空无一物。只留下几片碎布和一根老鼠啃过的骨头在箱底。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>17</ID>
+			<DefaultText>​[离开]</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>18</ID>
+			<DefaultText>​一把沉重的锁将箱子锁住。想要打破太难了，其机械原理太复杂难以撬开。你得找到钥匙。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>19</ID>
+			<DefaultText>​你到赫里格那里拿到需要的钥匙，然后将之放进锁里。钥匙完美地与锁契合，随着一声金属闷响，锁开了。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>20</ID>
+			<DefaultText>​箱子里没有魔典或是珍宝。相反，映入眼帘的是一个扭曲的、狰狞的生物的狂野目光和尖牙利嘴。其人的形状被骨骼般的尖角和可怕的爪子所掩盖。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>21</ID>
+			<DefaultText>​你猛然认出，在这纤细瘦长的骨头以及浅灰色的肌肤下，是一个模糊的年轻女孩外形。它发出一声低吼，从箱子里跃起，不是朝向你，而是朝向莫德雷德。莫德雷德还没来得及发出一声尖叫，喉咙就被扯断了。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>22</ID>
+			<DefaultText>​你猛然认出，在这纤细瘦长的骨头以及浅灰色的肌肤下，是一个模糊的年轻女孩外形。它发出一声低吼，从箱子里跃起，爪子朝你伸过来。</DefaultText>
+			<FemaleText/>
+		</Entry>
+	</Entries>
+</StringTableFile>

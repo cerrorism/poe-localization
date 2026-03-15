@@ -1,0 +1,301 @@
+<?xml version="1.0" encoding="utf-8"?>
+<StringTableFile xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <Name>quests\px1_00_stalwart_village\px1_00_qst_thyrsc</Name>
+  <EntryCount>42</EntryCount>
+  <Entries>
+    <Entry>
+      <ID>0</ID>
+      <DefaultText>[EN] The Hunter's Favor
+[ZH] 猎人的心愿</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>1</ID>
+      <DefaultText>[EN] Hunt down the wolf.
+[ZH] 猎杀那头狼</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>2</ID>
+      <DefaultText>[EN] Bring down your quarry.
+[ZH] 干掉你的猎物</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>3</ID>
+      <DefaultText>[EN] Return to Thyrsc.
+[ZH] 回去见希尔斯</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>4</ID>
+      <DefaultText>[EN] Return to Thyrsc
+[ZH] 回去见希尔斯</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>5</ID>
+      <DefaultText>[EN] Return to Thyrsc
+[ZH] 回去见希尔斯</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>6</ID>
+      <DefaultText>[EN] Return to Thyrsc
+[ZH] 回去见希尔斯</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>7</ID>
+      <DefaultText>[EN] Return to the Cave
+[ZH] 返回山洞</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>8</ID>
+      <DefaultText>[EN] Confront the beast.
+[ZH] 对质这头猛兽</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>10</ID>
+      <DefaultText>[EN] Find Thyrsc in Stalwart.
+[ZH] 在坚忍村找到希尔斯</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>11</ID>
+      <DefaultText>[EN] Find Thyrsc in Stalwart.
+[ZH] 在坚忍村找到希尔斯</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>10000</ID>
+      <DefaultText>[EN] One of Stalwart's best hunters, Thyrsc, has found his match in a cunning wolf that has repeatedly eluded his efforts to trap and kill it. While his most recent injuries prevent him from making another attempt himself, Thyrsc hopes that the beast can be dealt with before it preys upon more villagers.
+[ZH] 坚忍村最优秀的猎人之一——希尔斯这次遇上了劲敌：一只狡猾又凶残的巨狼，屡次从他的陷阱中脱身，并袭击村民。他因最近的伤势无法再次亲自出猎，希望这头野兽能尽快被解决，以免更多村民受害。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>10001</ID>
+      <DefaultText>[EN] Thyrsc has described his hunt for a dangerous - and very large - wolf that is preying on villagers within the Russetwood. According to Thyrsc, the wolf makes its lair in the area, though he has not been able to determine the den's location.
+[ZH] 希尔斯描述了他对这头狼的追猎过程：凶猛、巨大，盘踞于褐叶林一带。他尚未找到狼巢的具体位置。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>10002</ID>
+      <DefaultText>[EN] I have tracked the wolf to its lair, and must now confront it within. 
+[ZH] 我追踪那头狼来到了它的巢穴，而现在必须进去正面较量它。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>10003</ID>
+      <DefaultText>[EN] The wolf that Thyrsc hunted was more than a mere beast - it was a druid, so wholly consumed by his animal spirit that he could no longer engage rationally with kith. He gave me little choice but to slay him. Thyrsc may appreciate an update on the situation. 
+[ZH] 希尔斯所猎杀的狼不仅仅是一头野兽——它是一个德鲁伊，由于已经完全被他自己的动物精神吞噬，他无法再理性地与人类相处。我别无选择，只能消灭他。希尔斯或许会感激得知情况的新消息。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>10004</ID>
+      <DefaultText>[EN] With the totem returned to the shrine of Galawain, Suldrun was able to change back from his druid shape. He was shaken from his ordeal, and decided to return to Thyrsc. Doubtless the old hunter will be surprised to see him.
+[ZH] 我将图腾归还至伽拉温的祭坛后，萨德朗终于恢复人形。他脱离了自己的磨难，并决定回到希尔斯身边。老猎人见到他时，毫无疑问会非常吃惊。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>10005</ID>
+      <DefaultText>[EN] With the totem returned to the shrine of Galawain, Suldrun was able to change back from his druid shape. He was ashamed of all the foul deeds he performed while under Galawain's curse, and decided to leave Stalwart rather than face his father again. Thyrsc will doubtless want to know what became of my efforts.
+[ZH] 我将图腾归还至伽拉温的祭坛后，萨德朗终于恢复人形。他为自己在伽拉温的诅咒下做出的所有那些恶行感到羞耻，决定离开坚忍村而不是再次面对他的父亲。希尔斯毫无疑问地会想知道我努力的取得了什么结果。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>10006</ID>
+      <DefaultText>[EN] Suldrun is dead, and the 'beast' that threatened the hunters of Stalwart dies with him. Thyrsc may be interested in hearing the outcome of my hunt.
+[ZH] 萨德朗已经死了，而威胁着坚忍村猎人们的“野兽”也随之死去。希尔斯或许会对我的打猎成果感兴趣的。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>10007</ID>
+      <DefaultText>[EN] I returned the carved totem to the shrine of Galawain in the Russetwood, and received a vision. It seems that something has changed within these woods.
+[ZH] 我回到位于褐叶林里，伽拉温圣坛的雕刻图腾那里，并得到了一个预示。看来在这些森林里有些东西已经发生了改变。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>10008</ID>
+      <DefaultText>[EN] I have encountered a strange, feral creature within an icy cavern in the Russetwood. Judging by the collection of bones in the cavern, it has been feasting on kith for some time.
+[ZH] 我在褐叶林的冰洞穴里遇到了一个奇怪而凶猛的野兽。根据洞穴里收集的骨头来看，它已经以基斯为食有些日子了。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>10010</ID>
+      <DefaultText>[EN] With the totem returned to the shrine of Galawain, Suldrun was able to change back from his druid shape. He was shaken from his ordeal, and decided to return to his father, Thyrsc. No doubt Thyrsc will be much surprised by the news.
+[ZH] 我将图腾归还至伽拉温的祭坛后，萨德朗终于恢复人形。他脱离了自己的磨难，并决定回到他的父亲希尔斯身边。希尔斯听到这个消息毫无疑问会非常吃惊。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>10011</ID>
+      <DefaultText>[EN] With the totem returned to the shrine of Galawain, Suldrun was able to change back from his druid shape. He was ashamed of all the foul deeds he performed while under Galawain's curse, and decided to leave Stalwart rather than face his father, Thyrsc, again. Thyrsc will doubtless want to know what became of my efforts.
+[ZH] 我将图腾归还至伽拉温的祭坛后，萨德朗终于恢复人形。他为自己在伽拉温的诅咒下做出的所有那些恶行感到羞耻，决定离开坚忍村而不是再次面对他的父亲希尔斯。希尔斯毫无疑问地会想知道我努力的取得了什么结果。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>20000</ID>
+      <DefaultText>[EN] I found a half-eaten deer carcass out in the wilderness, just south of the frozen lake. It looks like the work of a large predator, and I found nearby prints leading away to the north. 
+[ZH] 我在荒野之中发现了一只被吃了一半鹿的遗体，就在冻湖的南边。看上去这像是大型食肉动物做出来的，我还发现附近的脚印指向北方。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>20001</ID>
+      <DefaultText>[EN] I found a tuft of wolf hair snagged on a bramble, just east of the frozen lake. The wolf must have come through the area recently. 
+[ZH] 在冰湖东侧的一处荆棘上，我发现一撮狼毛。看来它最近曾经路过这里。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>20002</ID>
+      <DefaultText>[EN] I found a trail leading through a dense group of bowed trees and into a clearing coated in bones. I believe I have found the wolf's den. 
+[ZH] 我追踪到一条穿过低垂树林的踪迹，最终来到一片遍布白骨的空地。我相信这里就是狼的巢穴。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>20003</ID>
+      <DefaultText>[EN] The 'wolf' I found in the cavern bears more resemblance to a spiritshifter - though it appears incapable of communicating. 
+[ZH] 但我在洞穴中找到的“狼”，更像是一名陷于兽形的灵化者——但是它看上去没办法交流。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>20004</ID>
+      <DefaultText>[EN] My Watcher abilities granted me a vision from what appears to have been the druid's past. In the vision, a young man took a totem from a shrine of Galawain. His subsequent attempt to shift into his druid form seems to have resulted in his becoming 'trapped' in that other skin. Perhaps the totem has something to do with all this - it may still be at the old campsite where it was dropped.
+[ZH] 我的灵视者能力让我看见一段过去的幻象：一名年轻男子从一座属于伽拉温的祭坛取走了一件图腾。他随后尝试变形为德鲁伊形态，却似乎因此“困”在兽躯之中。也许那件图腾正是关键——也许它仍遗留在当初他们的营地里里。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>20005</ID>
+      <DefaultText>[EN] Thyrsc confirmed that the wolf he chased is not a common beast, but a druid - more specifically, his son. Suldrun took on his wolf-shape to fight off an ogre that stumbled upon their camp - and subsequently attacked his own father before running into the wilds. Thyrsc has lost hope of having his son returned to him, and urged me to ensure the safety of Stalwart's people. 
+[ZH] 希尔斯确认这头狼并非野兽，而是一位德鲁伊，更具体是他的儿子：萨德朗。当时萨德朗为了驱逐一头闯入营地的巨魔而变身为狼，却在混乱中撕咬了自己的父亲，然后逃入林中。希尔斯已不再抱有寻回儿子的希望，只求我确保坚忍村村民的安全。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>20006</ID>
+      <DefaultText>[EN] There is a shrine of Galawain within the Russetwood. It appears that an item which once adorned the shrine has been removed - an act which has incurred great wrath...
+[ZH] 在褐叶林里有一座伽拉温祭坛。看起来有人取走了祭坛上的一件神圣饰品，这引发了神的怒火……</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>20007</ID>
+      <DefaultText>[EN] There is a shrine of Galawain within the Russetwood. It appears that an item which once adorned the shrine has been removed - an act which has incurred great wrath...
+[ZH] 在褐叶林里有一座伽拉温祭坛。看起来有人取走了祭坛上的一件神圣饰品，这引发了神的怒火……</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>20008</ID>
+      <DefaultText>[EN] The 'wolf' I found in the cavern bears more resemblance to a spiritshifter - though it appears incapable of communicating. 
+[ZH] 我在洞穴里发现的那头“狼”像是在忍受着变身——但是它看上去没办法交流。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>20009</ID>
+      <DefaultText>[EN] My Watcher abilities granted me a vision from what appears to have been the druid's past. In the vision, a young man took a totem from a shrine of Galawain. His subsequent attempt to shift into his druid form seems to have resulted in his becoming 'trapped' in that other skin. Perhaps the totem has something to do with all this - it may still be at the old campsite where it was dropped.
+[ZH] 我的灵视者能力让我看见一段过去的幻象：一名年轻男子从一座属于伽拉温的祭坛取走了一件图腾。他随后尝试变形为德鲁伊形态，却似乎因此“困”在兽躯之中。也许那件图腾正是关键——也许它仍遗留在当初他们的营地里里。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>20010</ID>
+      <DefaultText>[EN] I found a bear totem by a long-abandoned camp. This seems to be the same one I saw in the vision, which was removed from a shrine of Galawain.
+[ZH] 我在一个被遗弃已久的营地里发现了一个熊图腾。这个图腾似乎和我在预示中看到的那个图腾一样，都是从伽拉温的圣坛中移走的。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>30000</ID>
+      <DefaultText>[EN] Someone critical to this quest has died.
+[ZH] 这个任务的某个关键人物已经死了。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>30001</ID>
+      <DefaultText>[EN] I slew the beast as Thyrsc requested. He was thankful for my actions, though he grieves still for the loss of his son. Perhaps the western forest will be a little safer now. 
+[ZH] 我按照希尔斯的要求杀死了这个野兽。他对我的行为表示感谢，不过他还是为失去自己的儿子感到痛心。或许西部森林现在会比较安全。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>30002</ID>
+      <DefaultText>[EN] I slew the spiritshifted druid, putting an end to his predations upon Stalwart's hunters. Thyrsc was thankful for my actions, though he grieves still for the loss of his son. Perhaps the western forest will be a little safer now. 
+[ZH] 我杀死了变身的德鲁伊，终结了他对坚忍村猎人的捕杀。希尔斯对我的行为表示感谢，不过他还是为失去自己的儿子感到痛心。或许西部森林现在会比较安全。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>30003</ID>
+      <DefaultText>[EN] With the totem returned to the shrine of Galawain, Suldrun was able to change back into his normal form. He joined his father in Stalwart. It may take some time, but perhaps they can find some peace. 
+[ZH] 我将图腾归还至伽拉温的祭坛后，萨德朗终于恢复人形。他回到了坚忍村，与父亲重聚。这对父子是否能和解尚不得而知，但他们至少拥有了重新开始的机会。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>30004</ID>
+      <DefaultText>[EN] With the totem returned to the shrine of Galawain, Suldrun was able to change back into his normal form. Ashamed of his deeds, he decided to flee Stalwart, and seek what life he can make for himself far from the site of his crimes. For now, the beast is gone - and Thyrsc can give up his hunt. 
+[ZH] 我将图腾归还至伽拉温的祭坛后，萨德朗终于恢复人形。由于对自己的行为感到羞愧，他决定逃离坚忍村，他想看看远离了自己的罪行之后他能过上一种怎样的生活。暂且——野兽已经不见了——希尔斯也可以放弃追捕了。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>30005</ID>
+      <DefaultText>[EN] With the totem returned to the shrine of Galawain, Suldrun was able to change back into his normal form. However, he was distraught to hear of Thyrsc' death, and attacked me, forcing me to kill him.
+[ZH] 我将图腾归还至伽拉温的祭坛后，萨德朗终于恢复人形。然而，听到希尔斯死亡的消息令他心烦意乱，他攻击我，迫使我杀了他。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>30006</ID>
+      <DefaultText>[EN] With the totem returned to the shrine of Galawain, Suldrun was able to change back into his normal form. I slew him once he was back in his own skin, and put an end to Thyrsc' hunt. 
+[ZH] 我将图腾归还至伽拉温的祭坛后，萨德朗终于恢复人形。他一回到他自己的样子后，我就把他杀死了，也因此终结了希尔斯的追捕。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>40001</ID>
+      <DefaultText>[EN] There is a shrine of Galawain within the Russetwood. It appears that an item which once adorned the shrine has been removed - an act which has incurred great wrath...
+[ZH] 在褐叶林里有一座伽拉温祭坛。看起来有人取走了祭坛上的一件神圣饰品，这引发了神的怒火……</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>40002</ID>
+      <DefaultText>[EN] A spiritshifter has taken up residence within a cavern in the Russetwood, becoming a menace to local hunters.
+[ZH] 有一个变身者居住在褐叶林的洞穴中，成为当地猎人们的一大威胁。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+  </Entries>
+</StringTableFile>

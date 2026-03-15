@@ -1,0 +1,145 @@
+<?xml version="1.0" encoding="utf-8"?>
+<StringTableFile xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <Name>quests\critical_path\act_4\cp_qst_earn_gods_favor</Name>
+  <EntryCount>18</EntryCount>
+  <Entries>
+    <Entry>
+      <ID>0</ID>
+      <DefaultText>[EN] Council of Stars
+[ZH] 群星议会</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>1</ID>
+      <DefaultText>[EN] Pray to the gods in Teir Evron.
+[ZH] 在泰尔埃弗隆向神祈祷。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>2</ID>
+      <DefaultText>[EN] Earn divine favor.
+[ZH] 获得神恩的帮助。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>3</ID>
+      <DefaultText>[EN] Descend the pit in the Burial Isle to Breith Eaman.
+[ZH] 进入葬仪岛的深坑前往布雷斯·伊曼</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>10000</ID>
+      <DefaultText>[EN] Sîdha and Rîhenwn, the delemgan of Elms' Reach, told me that Thaos has destroyed the route from Teir Evron to Breith Eaman. To reach him, I will have to descend through the pit in the Burial Isle.
+
+That requires the aid of the gods.
+[ZH] 玺撒和瑞茵，榆林地的树妖，告诉我撒奥斯摧毁了从泰尔埃弗隆去布雷斯·伊曼的路。为了找到他，我必须进入葬仪岛的深坑里。
+
+这需要诸神的帮助。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>10001</ID>
+      <DefaultText>[EN] The delemgan sisters explained that no mortal can survive the descent to Breith Eaman. The gods, however, can grant me safe passage.
+
+To ask for their favor, I'll need to pray to them in Teir Evron, where they are said to commune with mortals.
+[ZH] 树妖姐妹说没有人下到布雷斯·伊曼的深坑里还能活下来。不过，神可以保证我的安全。
+
+为了得到他们的帮助，我得在泰尔埃弗隆向他们祈祷，据说在那里他们可以与凡人交流。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>10002</ID>
+      <DefaultText>[EN] It seems the gods want something from me, as well. To earn favor, I'll have to complete the task given to me in the vision.
+[ZH] 神也想从我这里得到什么东西。为了得到帮助，我得完成在幻景里交给我的任务。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>10003</ID>
+      <DefaultText>[EN] Now that I have divine favor, I can travel to the Burial Isle and pursue Thaos.
+
+It seems, however, that the gods are willing to offer great power in exchange for a promise to deal with the stolen souls in the manner of their choosing. There would, however, be a price for betrayal.
+[ZH] 我现在得到了神之青睐，可以去葬仪岛去寻找撒奥斯了。
+
+然而，诸神愿意用巨大的力量来换取我的一个承诺，按照他们所选择的方式来解决被偷走灵魂。不过，背叛的代价可不小。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>20000</ID>
+      <DefaultText>[EN] Berath gave me a vision of a dwarf and an elf on an eerie road. Both perished at my touch.
+[ZH] 贝拉斯的幻景让我看到，在一条可怕的道路上，有一个矮人和一个精灵。在我的碰触下，两人都消亡了。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>20001</ID>
+      <DefaultText>[EN] Galawain showed me a battle between a great lion and a mighty bear.
+[ZH] 伽拉温让我看到，一只巨大的狮子和一个强壮的熊之间的战斗。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>20002</ID>
+      <DefaultText>[EN] Hylea revealed a mountaintop temple beset by a terrible menace.
+[ZH] 海丽娅让我看到，有个山顶神殿受到了一个极大的威胁。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>20003</ID>
+      <DefaultText>[EN] At Rymrgand's shrine, I saw a procession of pale elves perish before a wall of ice.
+[ZH] 在睿姆冈的圣坛里，我看到一群苍精灵在一堵冰墙前消逝了。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>20004</ID>
+      <DefaultText>[EN] I promised to return the souls to the cycle in exchange for Berath's power.
+[ZH] 我保证让那些灵魂回归循环，以换取贝拉斯的力量。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>20005</ID>
+      <DefaultText>[EN] I agreed to use the souls to strengthen the Dyrwood in exchange for Galawain's power.
+[ZH] 我同意用灵魂来加强鹿林，以换取伽拉温的力量。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>20006</ID>
+      <DefaultText>[EN] I swore to Hylea that I would return the souls to Hollowborn children. She gave me her power.
+[ZH] 我跟海丽娅保证我会把灵魂还给空婴。而她要给我力量。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>20007</ID>
+      <DefaultText>[EN] I vowed to give the souls over to Rymrgand's entropy in exchange for his power.
+[ZH] 我同意把灵魂交给睿姆冈的熵，以换取他的力量。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>20008</ID>
+      <DefaultText>[EN] I have learned that the Burial Isle can be reached from Oldsong.
+[ZH] 我了解到可以从遗颂区前往葬仪岛。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>30000</ID>
+      <DefaultText>[EN] I've chased Thaos into Breith Eaman. There's no turning back now.
+[ZH] 我为了寻找撒奥斯进入了布雷斯·伊曼。现在没有退路了。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+  </Entries>
+</StringTableFile>

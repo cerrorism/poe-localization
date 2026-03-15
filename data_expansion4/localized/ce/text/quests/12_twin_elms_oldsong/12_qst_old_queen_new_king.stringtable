@@ -1,0 +1,205 @@
+<?xml version="1.0" encoding="utf-8"?>
+<StringTableFile xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <Name>quests\12_twin_elms_oldsong\12_qst_old_queen_new_king</Name>
+  <EntryCount>26</EntryCount>
+  <Entries>
+    <Entry>
+      <ID>0</ID>
+      <DefaultText>[EN] The Old Queen and the New King
+[ZH] 旧女王和新国王</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>1</ID>
+      <DefaultText>[EN] Travel to the stone maw in Galawain's vision.
+[ZH] 前往伽拉温幻景中的石头兽喉。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>2</ID>
+      <DefaultText>[EN] Find the old lioness in Galawain's Maw.
+[ZH] 在伽拉温兽喉里找到老母狮。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>3</ID>
+      <DefaultText>[EN] End the stalemate between Sul and Oernos in Galawain's Maw.
+[ZH] 结束在伽拉温兽喉里苏尔和欧诺斯之间的僵持局面。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>4</ID>
+      <DefaultText>[EN] Return to Galawain at Teir Evron in Elms' Reach.
+[ZH] 返回位于榆林地的泰尔埃弗隆，去见伽拉温。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>5</ID>
+      <DefaultText>[EN] Return to Desthwn at the front of Galawain's Maw.
+[ZH] 返回伽拉温兽喉前，去见戴斯汶。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>6</ID>
+      <DefaultText>[EN] Find a way to petition Galawain.
+[ZH] 设法向伽拉温祈求。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>10000</ID>
+      <DefaultText>[EN] Two mighty hunters - a lioness and a bear - wait in a deadlock. They face off but do not fight. It falls to me to resolve this stale conflict one way or another.
+[ZH] 两个强大的猎手——一只母狮和一只熊——正相持不下。他们对屹着，但并没打起来。化解这场争端的重任落在了我的肩上。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>10001</ID>
+      <DefaultText>[EN] Galawain showed me a vision of a stalled fight between a lioness who lies in wait and the bear who circles her. 
+
+He also revealed a cave shaped like a wolf's maw in an area that looks like a temple district. I can probably learn more there.
+[ZH] 伽拉温向我展示了一幕幻景：两只野兽正在僵持着，一只母狮蓄势待发，而一只熊在围着她不停打转。
+
+他还揭示了在一个像是神殿区域的地方，有一个巨狼大嘴形状的洞穴。在那儿我有可能获知更多情况。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>10002</ID>
+      <DefaultText>[EN] The greatest predator in Eir Glanfath has traditionally lived in the Maw as Galawain's favored. Sul, a lioness, has held that position for decades. Oernos, a bear, has come to challenge her, but Sul has refused to meet him.
+
+Without a fight to resolve the matter, the Fangs are split over which beast is the rightful champion. Desthwn, their leader, hopes that I can coax Sul into open combat. 
+[ZH] 艾尔·格兰芬瑟最强大的捕食者可得到伽拉温的青睐，传统上居住在“兽喉”里。母狮苏尔已经占据那个位置几十年了。一头熊欧诺斯前来挑战她，但苏尔拒绝与他见面。
+
+由于无法通过战斗来分个高下，尖牙们就谁是冠军这个问题分成了两派。他们的头领戴斯汶希望我能想办法让苏尔接受公开的决斗。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>10003</ID>
+      <DefaultText>[EN] Irensî explained that Sul's advantage in the Maw is one she has earned and one that no huntress of her cunning would concede. If Oernos wishes to seize her position, he should confront her in her lair.
+
+Furthermore, Sul has given birth to cubs that could one day be mightier than either beast if allowed to mature.
+
+If neither beast will approach the other, then I will have to settle matters on my own.
+[ZH] 伊伦希解释说，苏尔在兽喉里的巢穴的主场优势，是她自己赢得的，而像她这样精明的女猎手自然不会白白放弃它。如果欧诺斯想有夺取她的地位，就应该去她的巢穴里与她正面较量。
+
+此外，苏尔已经生育了一些幼仔，如果能养大的话，也将会比这目前两个野兽更加强大。
+
+鉴于两只野兽都不愿主动攻击，我只好用自己的办法解决争端了。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>10004</ID>
+      <DefaultText>[EN] I've resolved the stalemate between the beasts. I may now receive my blessing from the Seeker God himself.
+[ZH] 我已经解决了两只野兽之间的僵持局面。现在，我应该能够获得寻觅之神的赐福。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>10005</ID>
+      <DefaultText>[EN] I've resolved the stalemate between the beasts. Desthwn will want to know the outcome.
+[ZH] 我已经解决了两只野兽之间的僵持局面。戴斯汶需要得知结果。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>10006</ID>
+      <DefaultText>[EN] I've resolved the stalemate between the beasts. Desthwn is dead, but it seems as though my actions ultimately served Galawain. There may yet be a way to claim the Seeker God's favor.
+[ZH] 我已经解决了两只野兽之间的僵持局面。戴斯汶死了，但似乎我的行为歪打正着地满足了伽拉温。或许赢得寻觅之神的欢心的办法不止一条。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>20000</ID>
+      <DefaultText>[EN] Einden, a barbarian in support of Oernos, explained that Sul's skulking violates Galawain's tenets. He believes she must be removed by any means necessary. A lack of conflict results in stagnation.
+[ZH] 艾因登，一位支援欧诺斯的野蛮人，谴责苏尔怯战、违背了伽拉温的信条。他认为应该动用任何必要的手段剥夺她的权位。回避战斗导致了僵持局面。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>20001</ID>
+      <DefaultText>[EN] Einden believes that Sul must be eliminated if she won't face Oernos in open combat.
+[ZH] 艾因登的看法是，如果苏尔不敢和欧诺斯公开决斗的话，就应该被消灭。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>20002</ID>
+      <DefaultText>[EN] Irensî believes that Sul and her cubs will leave the best legacy for Galawain's Maw. If Oernos isn't strong enough to attack Sul where she is, then she doesn't think he's the true champion. She wants to see him eliminated by any means necessary.
+[ZH] 伊伦希认为留下苏尔和她幼仔将给伽拉温兽喉以最好的传承。如果欧诺斯不敢去苏尔所在的地方攻击苏尔，那么他就不是一个真正的冠军。她希望动用一切必要的手段消灭他。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>20003</ID>
+      <DefaultText>[EN] Desthwn suggested that I petition the Seeker God for a boon.
+[ZH] 戴斯汶建议我向寻觅之神祈求恩惠。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>20004</ID>
+      <DefaultText>[EN] It sounds like both sides would be willing to fight under certain terms. Irensî explained that Sul's pride would leave if her cubs were allowed safe passage with the rest of the lions. Oernos could then fight Sul one-on-one at the back of the Maw.
+[ZH] 听起来像是双方都愿意在某些条件下战斗。伊伦希解释说，假如苏尔的幼崽被允许与其余狮子一起安全脱离的话，苏尔的狮群才会离开。欧诺斯之后就可以在兽喉的后部与苏尔一对一战斗了。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>20005</ID>
+      <DefaultText>[EN] The place in the vision is a temple in Oldsong known as "the Maw."
+[ZH] 幻景中的地方是遗颂区的一座神殿，人称“兽喉”。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>20006</ID>
+      <DefaultText>[EN] I've reached the Maw. These beasts shouldn't be too hard to find.
+[ZH] 我已经到达了兽喉。这些野兽应该不难找。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>20007</ID>
+      <DefaultText>[EN] Desthwn has given me his blessing to slay one of the beasts. The Fangs will accept the other as champion.
+[ZH] 戴斯汶已经祝福了我去杀死野兽之一。尖牙将接受另一个为冠军。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>30000</ID>
+      <DefaultText>[EN] I supported Sul as Galawain's established champion.
+[ZH] 我支援苏尔继续担任伽拉温的冠军。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>30001</ID>
+      <DefaultText>[EN] I supported Oernos as Galawain's new champion.
+[ZH] 我支援欧诺斯成为伽拉温的新冠军。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>30002</ID>
+      <DefaultText>[EN] I killed both Sul and Oernos. Now, any beast in Eir Glanfath may claim the lair in Galawain's Maw.
+[ZH] 我把苏尔和欧诺斯都杀了。现在，任何在艾尔·格兰芬瑟的野兽都可以在伽拉温兽喉占领巢穴。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>30003</ID>
+      <DefaultText>[EN] I convinced both sides to allow a fight between the two great beasts. It was the only way to determine the true champion.
+[ZH] 我说服了双方允许两个大族群之间的斗争。这是唯一的办法来确定真正的冠军。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+  </Entries>
+</StringTableFile>

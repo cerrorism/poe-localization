@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="utf-8"?>
+<StringTableFile xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <Name>quests\px2_bounties\px2_00_tsk_boss_barbarian</Name>
+  <EntryCount>7</EntryCount>
+  <Entries>
+    <Entry>
+      <ID>0</ID>
+      <DefaultText>[EN] Bounty: Magran's Faithful
+[ZH] 悬赏：玛珈岚之忠信徒</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>1</ID>
+      <DefaultText>[EN] Kill Roedwith at Searing Falls and take her head.
+[ZH] 杀死陨星泉的罗德维茨并砍下她的头。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>2</ID>
+      <DefaultText>[EN] Bring Roedwith's head to Asca in Stalwart.
+[ZH] 将罗德维茨的头带给坚忍村的阿丝卡。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>10000</ID>
+      <DefaultText>[EN] Brigands calling themselves "Magran's Faithful" have been pillaging small towns throughout Dyrwood. Given Stalwart's recent influx of wealth, they worry they may be the band's next target.
+[ZH] 一群自称“玛珈岚之忠信徒”的强盗正在掠夺鹿林的各个小镇。考虑到坚忍村近期的大量财富，他们担心他们可能会是这群团伙的下一个目标。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>10001</ID>
+      <DefaultText>[EN] Magran's Faithful have been heading north and were last seen at Searing Falls. They're led by a woman named Roedwith.
+[ZH] 玛珈岚之忠信徒正在向北进发，而最后一次被看到是在陨星泉。他们由一个名叫罗德维茨的女人领导。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>10002</ID>
+      <DefaultText>[EN] I've defeated Magran's Faithful and taken Roedwith's head as proof.
+[ZH] 我已经打败了玛珈岚之忠信徒并带回了罗德维茨的头作为证明。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>30000</ID>
+      <DefaultText>[EN] I claimed the bounty on Magran's Faithful.
+[ZH] 我领取了玛珈岚之忠信徒的悬赏。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+  </Entries>
+</StringTableFile>

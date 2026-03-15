@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="utf-8"?>
+<StringTableFile xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <Name>conversations\companions\poi\poi_bs_raedrics_hold</Name>
+  <EntryCount>7</EntryCount>
+  <Entries>
+    <Entry>
+      <ID>1</ID>
+      <DefaultText>[EN] Bank Node 1
+[ZH] </DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>2</ID>
+      <DefaultText>[EN] "This is the home of the man responsible for those hanging corpses. You don't plan on knocking, do you?"
+[ZH] “这就是那个吊死这么多人的元凶的老巢。你不会打算敲门吧？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>3</ID>
+      <DefaultText>[EN] "Those are some high walls... but they don't look secure from here."
+[ZH] “那些墙真高啊……不过看样子不太牢靠。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>4</ID>
+      <DefaultText>[EN] "An impressive keep! But I doubt we'll be welcome inside." 
+[ZH] “这座堡垒真是壮观！不过，我猜我们大概不会受到欢迎。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>5</ID>
+      <DefaultText>[EN] "The only one I'd watch here is you, Watcher... be on your guard."
+[ZH] “这里唯一值得我关注的只有你，灵视者……小心点。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>6</ID>
+      <DefaultText>[EN] "This place is soaked in blood of the spirits."
+[ZH] “这个地方浸泡在灵体的鲜血中。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>7</ID>
+      <DefaultText>[EN] "Wouldn't mind having a word with our esteemed Lord while we're here. Got some suggestions for him."
+[ZH] “既然我们都来了，不介意跟我们那位尊敬的领主说几句话。我有一些建议要给他。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+  </Entries>
+</StringTableFile>

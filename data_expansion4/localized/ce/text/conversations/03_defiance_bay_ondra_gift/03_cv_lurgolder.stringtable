@@ -1,0 +1,133 @@
+<?xml version="1.0" encoding="utf-8"?>
+<StringTableFile xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <Name>conversations\03_defiance_bay_ondra_gift\03_cv_lurgolder</Name>
+  <EntryCount>18</EntryCount>
+  <Entries>
+    <Entry>
+      <ID>1</ID>
+      <DefaultText>[EN] Lurgolder's bald head is crisscrossed with pale, jagged scars. He crosses his arms and squares his shoulders at you. "Yeah? What do you want?"
+[ZH] ​勒高德的秃头上布满了参差不齐的，苍白的疤痕。他交叉双臂挺着胸面对着你。“是么？你想要什么？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>3</ID>
+      <DefaultText>[EN] "What was that trouble at the brothel about?"
+[ZH] ​“妓院里又出什么问题了？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>4</ID>
+      <DefaultText>[EN] "Maea says you've been roughing people up at The Salty Mast."
+[ZH] ​“梅娅说你在咸桅杆对大家动粗。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>5</ID>
+      <DefaultText>[EN] [Leave.]
+[ZH] ​[离开]</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>6</ID>
+      <DefaultText>[EN] "That aumaua wench has been jacking up prices ever since people started having buoys for babies." He points across the docks. "Right here in the middle of the Gift, but the only ones that can afford to go there now are those snots from Brackenbury."
+[ZH] ​“自从人们开始有婴儿成了‘浮标’，那个海裔荡妇就抬高了价格。”他指着码头。“就此时此刻，就福地，只有蕨堡区来的那些臭小子才有去那地方的钱。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>8</ID>
+      <DefaultText>[EN] "We're going to drive them out, just like we drove out those Aedyran bullies two centuries ago."
+[ZH] ​“我们要把他们驱赶出去，就像两个世纪前我们把聚鹿人恶棍赶走一样。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>9</ID>
+      <DefaultText>[EN] "'Aedyran bullies'? Who gave you that idea?"
+[ZH] ​“‘聚鹿人恶棍’？谁给你们的主意？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>10</ID>
+      <DefaultText>[EN] [Intimidate] "Give it up, or I'll show you what a real bully is."
+[ZH] ​[威胁]“劝你放弃那想法，不然我会让你们知道什么才算真正的恶棍。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>11</ID>
+      <DefaultText>[EN] "Someone who's finally seeing that corrupt aumaua and her silk skivvy customers for what they really are."
+[ZH] ​“终于有人看清了那堕落的海裔和她的顾客们的真实面目。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>12</ID>
+      <DefaultText>[EN] [Pay 50 cp.] "Go have a few drinks on me. Just tell me who your ringleader is."
+[ZH] ​[付50铜币]“喝酒去，我请客。告诉我你的头目是谁。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>13</ID>
+      <DefaultText>[EN] [Persuade] "That's a good point. I'd like to know more."
+[ZH] ​[劝说]“很有道理。我还想知道更多。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>14</ID>
+      <DefaultText>[EN] [Intimidate] "Tell me about this 'someone' or I'll beat it out of you."
+[ZH] ​[威胁]“告诉我‘这个人’是谁不然我会打得你全都供出来。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>15</ID>
+      <DefaultText>[EN] Lurgolder pockets your coppers quickly. "Not that I'd ever sell the Lieutenant out, but if you really want to see her, I won't stop you."
+[ZH] ​勒高德把你的铜币迅速放进自己的口袋。“并不是说我会出卖中尉，但是如果你真的想见她，我不会阻止你的。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>16</ID>
+      <DefaultText>[EN] "All I want at the end of the day is a warm bed and a cold pint. Is that so much to ask?"
+[ZH] ​“忙完回家后我不过想要一张温暖的床和一瓶冰爽的酒。那要求算高吗？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>17</ID>
+      <DefaultText>[EN] He grunts. "Glad someone's starting to see sense."
+[ZH] ​他咕哝着说。“很高兴有人开始明白事理。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>18</ID>
+      <DefaultText>[EN] {DEBUG: Lurgolder explains location once a setting is determined and gives missive}
+[ZH] </DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>19</ID>
+      <DefaultText>[EN] Lurgolder and his men back away from you. "Look, none of this was our idea, we've just been following orders. Seemed like a good idea at the time."
+[ZH] ​勒高德和他的人从你身旁后退。“咳，这不是我们的主意，我们只是在服从命令。那时候听起来是个不错的主意。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>20</ID>
+      <DefaultText>[EN] "Nothing I love more than a good fight."
+[ZH] ​“在我的眼里战斗胜过一切。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+  </Entries>
+</StringTableFile>

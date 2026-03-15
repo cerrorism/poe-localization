@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="utf-8"?>
+<StringTableFile xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+	<Name>conversations\01_defiance_bay_copperlane\01_bs_crucible_knight_guide</Name>
+	<NextEntryID>1</NextEntryID>
+	<EntryCount>9</EntryCount>
+	<Entries>
+		<Entry>
+			<ID>1</ID>
+			<DefaultText>“什么事？”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>2</ID>
+			<DefaultText>“我在找一个有塔的街区，附近应该有座墓园。”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>3</ID>
+			<DefaultText>“疯子在反抗湾都关在哪里？”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>4</ID>
+			<DefaultText>“这附近唯一会收这种人的，就是蕨堡区疗养院了。。我听说那地方能治愈灵魂，把疯病给治好。不过外头流的传闻也不少，听了能让你后脊梁发冷。
+
+“那里有个人——如果你还能把他叫做人——叫艾瑟莫尔，是那里的院长。不管你是去探人还是自愿入院，找他就对了。”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>5</ID>
+			<DefaultText>“再会吧。”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>6</ID>
+			<DefaultText>“那你还是别找了，你在找的那地方应该是古迹岭——你看，那边，越过那道区域围墙就能看到那座塔了。”正法士指了指西北方。
+
+“但是那里发生了……一些事。现在已经不准人进去了。连骑士团都没人愿意驻守那边。要是你想活得久，就离那地方远点。”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>7</ID>
+			<DefaultText>“我在找娥狄卡神庙。”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>8</ID>
+			<DefaultText>“你要是真的要去……也行。就在火源区，坩埚堡的西边。”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>9</ID>
+			<DefaultText>“你要是真的要去……也行。就在那边，坩埚堡的西边。不过就剩个破残骸了。”</DefaultText>
+			<FemaleText/>
+		</Entry>
+	</Entries>
+</StringTableFile>

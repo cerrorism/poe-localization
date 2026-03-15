@@ -1,0 +1,219 @@
+<?xml version="1.0" encoding="utf-8"?>
+<StringTableFile xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <Name>conversations\px1_00_stalwart_village\px1_00_cv_teanlecg_dice_game</Name>
+  <EntryCount>26</EntryCount>
+  <Entries>
+    <Entry>
+      <ID>1</ID>
+      <DefaultText>[EN] "Right, here we go. Coins on the table."
+[ZH] ​“是的，这里。放下钱币。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>2</ID>
+      <DefaultText>[EN] [Pay the 50p.] 
+[ZH] ​[付50铜币]</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>3</ID>
+      <DefaultText>[EN] [Leave] "Actually, I changed my mind." 
+[ZH] ​[离开]“事实上，我改变主意了。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>4</ID>
+      <DefaultText>[EN] "I'll let you go first, since you're new." Teanleycg chuckles.
+[ZH] ​“谅你是新手，我让你先来。”汀利哲笑着说。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>5</ID>
+      <DefaultText>[EN] [Roll the dice.]
+[ZH] ​[投骰子]</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>6</ID>
+      <DefaultText>[EN] You cast the dice... 
+[DozensGame_LastPlayerRollNums]
+[DozensGame_LastPlayerRollDesc]
+[ZH] ​你投骰子……
+[DozensGame_LastPlayerRollNums]
+[DozensGame_LastPlayerRollDesc]</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>7</ID>
+      <DefaultText>[EN] You cast the dice...
+[DozensGame_LastPlayerRollNums]
+[DozensGame_LastPlayerRollDesc]!
+[ZH] ​你投骰子……
+[DozensGame_LastPlayerRollNums]
+[DozensGame_LastPlayerRollDesc]！</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>8</ID>
+      <DefaultText>[EN] "Your turn."
+[ZH] ​“到你了。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>9</ID>
+      <DefaultText>[EN] Teanleycg rolls his dice...
+[DozensGame_LastOpponentRollNums]
+[DozensGame_LastOpponentRollDesc] 
+
+[ZH] ​汀利哲投骰子……
+[DozensGame_LastOpponentRollNums]
+[DozensGame_LastOpponentRollDesc]</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>10</ID>
+      <DefaultText>[EN] Teanleycg rolls the dice...
+[DozensGame_LastOpponentRollNums]
+[DozensGame_LastOpponentRollDesc].
+[ZH] ​汀利哲投骰子……
+[DozensGame_LastOpponentRollNums]
+[DozensGame_LastOpponentRollDesc]。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>12</ID>
+      <DefaultText>[EN] "Damn. Your [DozensGame_PlayerFinalDesc] beats my [DozensGame_OpponentFinalDesc]. The round's yours."
+[ZH] ​“该死！到你了。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>13</ID>
+      <DefaultText>[EN] "Hah. My [DozensGame_OpponentFinalDesc] beats your [DozensGame_PlayerFinalDesc]. Looks like I win." 
+[ZH] ​“哈。我的[DozensGame_OpponentFinalDesc]战胜了你的[DozensGame_PlayerFinalDesc]。看上去我赢了。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>14</ID>
+      <DefaultText>[EN] "Looks like we're evenly matched. Let's go it again." 
+[ZH] ​“看来我们打平了。再来一遍。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>15</ID>
+      <DefaultText>[EN] "Ready?" 
+[ZH] ​“真的？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>16</ID>
+      <DefaultText>[EN] "This is it, now... You go first." 
+[ZH] ​“就是这样，现在……你先来。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>17</ID>
+      <DefaultText>[EN] "Even so far... Go on, then." 
+[ZH] ​“即使这种情况……那么，继续吧。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>18</ID>
+      <DefaultText>[EN] Teanleycg reaches forward to gather up his dice. 
+[ZH] ​汀利哲探出身子去拿骰子。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>19</ID>
+      <DefaultText>[EN] [Leave] "I forfeit." 
+[ZH] ​[离开]“我弃权。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>20</ID>
+      <DefaultText>[EN] Teanleycg shrugs, grinning. 
+
+"Shame. Come on back if you get cold out there." 
+[ZH] ​汀利哲耸耸肩，笑了笑。
+
+“真可惜。在外头觉得冷就回来吧。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>21</ID>
+      <DefaultText>[EN] "That's my coin all gone, then." 
+
+Teanleycg pulls a face.
+[ZH] ​“我的钱币都没了。”
+
+汀利哲拉长了脸。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>22</ID>
+      <DefaultText>[EN] "Should have known - you have the face of a lucky man. Go on, then, take your fortune elsewhere." 
+[ZH] ​“我早该知道——你看上去就是个幸运的家伙。继续吧，到别处去赚钱。”</DefaultText>
+      <FemaleText>[EN] "Should have known - you have the face of a lucky woman. Go on, then, take your fortune elsewhere." 
+[ZH] “我早该知道——你看上去就是个幸运的家伙。继续吧，到别处去赚钱。”</FemaleText>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>23</ID>
+      <DefaultText>[EN] Teanleycg grumbles and picks up his dice again. 
+[ZH] ​汀利哲发着牢骚，拿起了自己的骰子。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>24</ID>
+      <DefaultText>[EN] "And the game is mine! Don't take it too hard, friend. You can always try again." 
+
+Teanleycg reaches forward to pull his winnings in toward himself. 
+[ZH] ​“这一局是我赢了！别太难过，朋友。你总是能再次尝试的。”
+
+汀利哲伸出手去拿走自己赢得的钱。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>25</ID>
+      <DefaultText>[EN] "Ah. Well, I'll be here if you change it back again." 
+[ZH] ​“啊。唔，如果你回来了，我会在这里等你的。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>26</ID>
+      <DefaultText>[EN] "Ha! Well done. The game's yours. Prize, too. Here you are." 
+[ZH] ​“哈！干得不错。这一局是你赢了。奖励也是。给你。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>27</ID>
+      <DefaultText>[EN] "Don't get too smug, now. I'll best you next time." 
+[ZH] ​“别太得意。我下次会打败你的。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+  </Entries>
+</StringTableFile>

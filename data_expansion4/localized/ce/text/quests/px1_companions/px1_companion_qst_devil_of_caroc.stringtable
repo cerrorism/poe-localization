@@ -1,0 +1,124 @@
+<?xml version="1.0" encoding="utf-8"?>
+<StringTableFile xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <Name>quests\px1_companions\px1_companion_qst_devil_of_caroc</Name>
+  <EntryCount>15</EntryCount>
+  <Entries>
+    <Entry>
+      <ID>0</ID>
+      <DefaultText>[EN] The One that Got Away
+[ZH] 逃离之人</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>1</ID>
+      <DefaultText>[EN] Find Harmke.
+[ZH] 找到哈姆克。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>3</ID>
+      <DefaultText>[EN] Keep an eye on the Devil of Caroc.
+[ZH] 密切注意卡洛克恶魔。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>10000</ID>
+      <DefaultText>[EN] I've met a strange new ally in the White March - a golem with the soul of a murderer. She asked to accompany me shortly after I met her and her "master."
+[ZH] 我在白际山遇见了一位奇特的队友——一个附着谋杀者灵魂的魔像。在我遇见她和她的“主人”不久之后，她就提出了与我一起旅行的要求。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>10001</ID>
+      <DefaultText>[EN] The Devil of Caroc wants to find - and kill - a woodcutter named Harmke. She believes that he was directly responsible for the death of her family, but she wants to know for sure.
+
+She thinks I, as a Watcher, could find out.
+
+First, we need to find him. Someone around Stalwart could probably tell us where he is.
+[ZH] 卡洛克恶魔想要找到——并杀死——名叫哈姆克的樵夫。她认为那个人要为她全家的死亡负责，但在此之前她想确认无误。
+
+她觉得我，作为一位灵视者，应该能够查清楚。
+
+首先，我们得找到他。坚忍村附近的人或许能告诉我们他现在的位置。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>10003</ID>
+      <DefaultText>[EN] The Devil of Caroc asked to travel with me... after I mentioned that I'm a Watcher and that I'm returning to the village where she was captured.
+
+I'm not sure what she's after, but I'll be sure to keep a close watch on her.
+[ZH] 当我提到我是一位灵视者并打算返回她所被捕获的那个村庄之后，卡洛克恶魔提出要和我一同旅行。
+
+我不清楚她的目的是什么，但我会牢牢看住她的。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>20000</ID>
+      <DefaultText>[EN] I refused to help her for now. Still, if we run into this Harmke, she may not wait for my aid.
+[ZH] 我暂且拒绝了帮助她。然而，如果我们不巧遇到了这个哈姆克，她可能就会自己动手了。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>20001</ID>
+      <DefaultText>[EN] I told the Devil I'd help her locate Harmke. Still, I haven't made any promises about what we'll do when we find him.
+[ZH] 我告诉魔鬼，我会帮她找到哈姆克的位置。然而，对于找到他后我们会做什么，我还没有做出任何的承诺。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>20002</ID>
+      <DefaultText>[EN] She denied killing anyone in Stalwart, but I'm not sure if I can trust her answer.
+[ZH] 她否则自己在坚忍村杀害过任何人，但我不确定她的回答是否可信。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>20003</ID>
+      <DefaultText>[EN] Someone told me that Harmke is working in a clearing in the Russetwood, west of town.
+[ZH] 有人告诉我哈姆克正在城镇西部的褐叶林的一片空地那工作。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>30000</ID>
+      <DefaultText>[EN] Someone critically important to this quest has died.
+[ZH] 此任务中的某个重要人物已死亡。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>30001</ID>
+      <DefaultText>[EN] I looked into Harmke's soul and saw him torch the Devil of Caroc's house. I told her about it, and we killed him.
+[ZH] 我窥视了哈姆克的灵魂，发现是他点燃了卡洛克恶魔的房子。我告诉了她这件事，并且一起杀了他。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>30002</ID>
+      <DefaultText>[EN] Harmke died before I could read his soul. The Devil of Caroc will never know if he was responsible for her family's fate.
+[ZH] 在我能读取哈姆克的灵魂前他就死了。卡洛克恶魔永远不会知道他是否对她家庭的命运负责。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>30003</ID>
+      <DefaultText>[EN] I looked into Harmke's soul and saw his reluctance to burn the Devil of Caroc's house. I decided that he wasn't ultimately responsible and told her as much. She let him go.
+[ZH] 我窥视了哈姆克的灵魂，发现他并不愿意点燃卡洛克恶魔的房子。我决定认为他不该负最终的责任，并且告诉了她这番话。她放走了他。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>40001</ID>
+      <DefaultText>[EN] The Devil of Caroc wants revenge on one of the men who destroyed her village. She believes he's somewhere near Stalwart.
+[ZH] 卡洛克恶魔想要向摧毁她村庄的人复仇。她相信他就在坚忍村附近。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+  </Entries>
+</StringTableFile>

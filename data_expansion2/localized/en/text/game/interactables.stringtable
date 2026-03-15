@@ -1,0 +1,697 @@
+<?xml version="1.0" encoding="utf-8"?>
+<StringTableFile xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <Name>game\interactables</Name>
+  <NextEntryID>1</NextEntryID>
+  <EntryCount>135</EntryCount>
+  <Entries>
+    <Entry>
+      <ID>891</ID>
+      <DefaultText>This crystal glows with a smoky amber light. It gives off a faint warmth.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>896</ID>
+      <DefaultText>Hollow Log</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>898</ID>
+      <DefaultText>The inside of this minecart is caked with blackened grease. It smells of burnt fat.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>899</ID>
+      <DefaultText>A note pasted to the door reads: "Busy. Return later. If you must. - Galvino"</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>902</ID>
+      <DefaultText>In the trampled, bloody slush around this toppled wagon, you spy tracks leading back south along the path. </DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>911</ID>
+      <DefaultText>Francesca</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>921</ID>
+      <DefaultText>Something burns beneath you, but you can't see what.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>922</ID>
+      <DefaultText>A bronze statue of Abydon stands over incense ash and rusted metal tokens.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>923</ID>
+      <DefaultText>The surface of the anvil hums with power. It's warm to the touch.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>924</ID>
+      <DefaultText>The interior of the forge is crusted with dark, rippled stone.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>925</ID>
+      <DefaultText>Eye-watering heat wafts from the mouth of the White Forge.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>926</ID>
+      <DefaultText>This globe is marked with the various Pargrunen settlements around Eora.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>929</ID>
+      <DefaultText>Frozen Corpse</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>930</ID>
+      <DefaultText>Pool of Water</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>931</ID>
+      <DefaultText>Pile of Snow</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>932</ID>
+      <DefaultText>Shrubbery</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>933</ID>
+      <DefaultText>Hollow Tree</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>934</ID>
+      <DefaultText>Snowy Mound</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>935</ID>
+      <DefaultText>Pile of Rocks</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>936</ID>
+      <DefaultText>Rocky Cluster</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>937</ID>
+      <DefaultText>Pile of Bones</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>938</ID>
+      <DefaultText>Mushroom Cluster</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>939</ID>
+      <DefaultText>Ore Vein</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>940</ID>
+      <DefaultText>Minecart</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>942</ID>
+      <DefaultText>Display Case</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>946</ID>
+      <DefaultText>A body lies beneath a blood-soaked shroud. It reeks of rot and infection.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>947</ID>
+      <DefaultText>A cold wind from the south</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>948</ID>
+      <DefaultText>Reached Old Vailia in the west</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>949</ID>
+      <DefaultText>And bore our parents east</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>950</ID>
+      <DefaultText>To seek the White Forge in the north.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>951</ID>
+      <DefaultText>The creature in the tank remains still, but its eyes follow you as you get close.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>953</ID>
+      <DefaultText>This tower looks like it was carved from the stone of the cliff. The entrance is collapsed and sealed with ice, but you imagine that it commands an impressive view of the valley below.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>954</ID>
+      <DefaultText>The cliffside plunges for a thousand feet to the valley below. Stalwart is barely a speck amongst the trees in the distance.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>957</ID>
+      <DefaultText>Grating</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>961</ID>
+      <DefaultText>A scattered pile of mechanical finger joints lies strewn across this desk.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>966</ID>
+      <DefaultText>A gelatinous green film has congealed along the bottom of this shattered machine.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>967</ID>
+      <DefaultText>This platter has gone entirely untouched, leaving the tantalizing meal to the flies.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>968</ID>
+      <DefaultText>An impressive assortment of wine bottles lines these shelves. Most appear to be Vailian vintages.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>971</ID>
+      <DefaultText>An aumaua-sized creature floats in this tank. Its flesh is shriveled and gray.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>975</ID>
+      <DefaultText>Water trickles down glistening pillars and spears of ice. A few rocks peek out from between them.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>976</ID>
+      <DefaultText>A pungent, sulfuric odor rises with the steam.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>978</ID>
+      <DefaultText>The iron and copper deposits are spattered with blood. </DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>979</ID>
+      <DefaultText>The woman's rigid fingers still dig into the earth. Her battered armor squeezes her bloat-swollen limbs. Maggots squirm from a ragged wound in her back.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>980</ID>
+      <DefaultText>A bloody hammer rests where this corpse's head should be. Bone fragments and dried chunks of brain matter are stuck to the grass.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>981</ID>
+      <DefaultText>The corpse's remaining hand clutches at its own trailing innards. The stench of decay is almost unbearable.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>982</ID>
+      <DefaultText>This trebuchet smells of fresh pine and hemp. Its beams are still sticky with sap.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>983</ID>
+      <DefaultText>Gnats buzz over a film of murky, algae-choked water. Something glints just beneath the surface.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>984</ID>
+      <DefaultText>Coal</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>985</ID>
+      <DefaultText>The book contains a list of names, most of which are crossed off. You recognize the four names which haven't been touched yet: Sabel, Pelden, Tanoss, and Uariki.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>986</ID>
+      <DefaultText>The clay tablet is ancient, and most of the symbols inscribed upon it are indecipherable.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>987</ID>
+      <DefaultText>This is a map of the mines, but various tunnels and choke points have been marked off with arrows and X's. It looks like a hasty battle plan.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>988</ID>
+      <DefaultText>Every bone in this skeleton has been snapped in two - or more - places.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>989</ID>
+      <DefaultText>Shattered skeletons lie prostrate before the shrine.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>990</ID>
+      <DefaultText>Swords and helms have been laid at the feet of this statue.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>991</ID>
+      <DefaultText>Something heavy broke through the railing and gouged a chunk out of the bridge.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>993</ID>
+      <DefaultText>The wall has been smashed into great, jagged shards.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>994</ID>
+      <DefaultText>These stone slabs have shattered like pottery.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>995</ID>
+      <DefaultText>The breastplates and cuisses are all smashed or bent beyond further use.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>996</ID>
+      <DefaultText>A heavy bronze suit appears to have been ripped apart, its pieces scattered across the floor.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>997</ID>
+      <DefaultText>Rocks choke the tunnel mouth as if it caved in - or was purposefully collapsed - some time ago.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>998</ID>
+      <DefaultText>Many of these bones have been ground into grit.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>999</ID>
+      <DefaultText>This skeleton's ribcage has been smashed into fragments.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>1000</ID>
+      <DefaultText>Dented minecarts and heaps of rubble block this tunnel.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>1001</ID>
+      <DefaultText>Most of these crates and barrels are empty, and several are overturned. It looks as if they were cleared out in a hurry.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>1002</ID>
+      <DefaultText>The surface of this large, square anvil is completely smooth. The adra pillar in the middle seems to tug at your essence.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>1003</ID>
+      <DefaultText>Ancient scrolls have been yanked out of the shelves and left on the floor.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>1004</ID>
+      <DefaultText>Pargrunen histories lie open and abandoned. Some are missing pages.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>1005</ID>
+      <DefaultText>Something pulled this construct apart like a child's toy.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>1006</ID>
+      <DefaultText>This wall was a yard thick and solid stone, yet something broke through it.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>1007</ID>
+      <DefaultText>Boulders and stone blocks tumble from the broken wall. It would require at least a dozen aumaua to move even one of them.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>1008</ID>
+      <DefaultText>These pliers, picks, and awls were made for shaping metal. Dried blood flakes off of them like rust.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>1009</ID>
+      <DefaultText>A star-patterned crack radiates from the center of this table, as if a hammer or mace smashed it. A pair of skeletal hands protrudes from beneath it.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>1010</ID>
+      <DefaultText>Torn scrolls and books with broken spines litter the floor below the shelves.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>1011</ID>
+      <DefaultText>Cracked skulls and splintered bones lie in a jumble. Most of the remains have been ground into dust.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>1012</ID>
+      <DefaultText>Bones, chipped but whole, have been swept into a pile.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>1013</ID>
+      <DefaultText>It looks as if these skeletons were once stacked, but they've fallen apart as their connective tissue has rotted away.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>1014</ID>
+      <DefaultText>A few tokens - filthy coins and tattered ribbons - have been scattered in this bone pile.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>1015</ID>
+      <DefaultText>Several skeletons have been laid alongside one another. Their legs and ribs are broken, but a dented Abydon statuette has been left amongst them.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>1016</ID>
+      <DefaultText>This boulder appears to have crashed through the tower, taking a section of the wall with it.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>1017</ID>
+      <DefaultText>This fading banner depicts two linked circles above a snowy mountain peak.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>1019</ID>
+      <DefaultText>You trace fading outline and shapes in these panels. It looks like they were once a sequence of reliefs, but the images have worn away.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>1020</ID>
+      <DefaultText>These panels have been worn smooth. In one, you can just detect the shape of a sword, and in another, the stocky body of a dwarf.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>1021</ID>
+      <DefaultText>This shelf has been nicked and notched all along its length.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>1022</ID>
+      <DefaultText>Liquid metal drips from the dangling skeleton.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>1023</ID>
+      <DefaultText>Something bubbles and hisses within this vat. Its metal sides are hot enough to scald.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>1024</ID>
+      <DefaultText>This book burns your hands when you touch it.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>1025</ID>
+      <DefaultText>The rich fabric is as smooth as lambskin and softer than most beds.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>1026</ID>
+      <DefaultText>As you draw close, the words on this scroll fade and disappear.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>1027</ID>
+      <DefaultText>The rust-red figures on this scroll look as though they were written in blood.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>1028</ID>
+      <DefaultText>Despite the years of weathering, where the helmets on the other armors in the room are plain and lusterless, this one is brighter and more reflective.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>1029</ID>
+      <DefaultText>This armor has been posed bracing behind a broad shield, thick and sturdy as a city gate.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>1030</ID>
+      <DefaultText>The sword wielded by this suit of armor is covered in fine detail work, far more intricate than that of the armor itself.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>1031</ID>
+      <DefaultText>The pungent stench of some type of preservative emanates from these shelves.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>1032</ID>
+      <DefaultText>"Meditate on those who came before you
+And those who go beyond you.
+Remember first your father
+And last your younger brother,
+But know all Pargrunen as kin."</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>1033</ID>
+      <DefaultText>Cracks snake across this stone tablet. The edges have been worn smooth over centuries of handling. It reads:
+
+"We who stand shoulder to shoulder alongside the oldest of kith empires send you forth.
+Honor us as we remember you."</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>1034</ID>
+      <DefaultText>The corners of this tablet are chipped, but it's otherwise in good condition. It reads:
+
+"We plant ourselves in a strange and wild land but remember well our roots.
+Though we are distant, know us still as kin."</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>1035</ID>
+      <DefaultText>The letters on this tablet are crisp and deep, as if chiseled recently. They read:
+
+"Though our towers of stone are surrounded by gates of coral
+We are Pargrunen still. Write our names in your halls and your hearts."</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>1036</ID>
+      <DefaultText>Surgery Table
+</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>1037</ID>
+      <DefaultText>Journal</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>1038</ID>
+      <DefaultText />
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>1039</ID>
+      <DefaultText>Sparks crawl over the wires and plates of this machine, illuminating the innards with each burst of light.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>1040</ID>
+      <DefaultText>Tufts of hair are still stuck to the metal slats of this helmet. You spy dark smudges along the edges of the manacles.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>1041</ID>
+      <DefaultText>Viscous green liquid seeps from a crack in this glass tank. It exudes a strong chemical odor that is almost painful to inhale. </DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>1042</ID>
+      <DefaultText>Charred Remains</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>1043</ID>
+      <DefaultText>Arranged from top to bottom, these boxes boast increasingly intricate locks. A few broken lockpicks lie discarded on the shelves.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>1044</ID>
+      <DefaultText>Bones, stripped of flesh and gouged with tooth-marks, are piled beneath the snow.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>1045</ID>
+      <DefaultText>This statue of Abydon is mottled and tarnished, but each bolt and rivet appears crafted with meticulous detail.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>1046</ID>
+      <DefaultText>You think you glimpse flickers of movement in this tarnished, clouded mirror.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>1106</ID>
+      <DefaultText>Despite the icy sheen that covers these webs, their threads gently vibrate at the slightest disturbance.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>1107</ID>
+      <DefaultText>Skeletons draped in tattered blue clothes lie encased under layers of ice.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>1108</ID>
+      <DefaultText>Clumps of moss, frozen under a layer of slick and green slime, build up between the cut stones.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>1109</ID>
+      <DefaultText>Beyond the door, you catch glimpses of shapes in the darkness. Wails and whispers, faint and erratic, echo from within the sealed halls.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>1110</ID>
+      <DefaultText>A turbulent murmur echoes faintly from the depths of this chasm.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>1114</ID>
+      <DefaultText>Pile of Straw</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>1116</ID>
+      <DefaultText>Minecart</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>1118</ID>
+      <DefaultText>Embers still smolder in these blackened ruins.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>1119</ID>
+      <DefaultText>There are an assortment of maps showing the nearby passes leading to Durgan's Battery on the table. You can see faded circles of ink around choke points and open terrain.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>1120</ID>
+      <DefaultText>This pale, rough stone doesn't resemble any other formation in the area.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>1121</ID>
+      <DefaultText>The shallow reserves of water in this trough have frozen over.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>1122</ID>
+      <DefaultText>"Wymarc Homestead - No Trespassing!"</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>1123</ID>
+      <DefaultText>"To Longwatch Falls and Stalwart"</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>1124</ID>
+      <DefaultText>Sameth's body is laid out cleanly. You can see that his throat has been torn out and his face has deep scratches in it. His hands are stained a light yellow.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>1125</ID>
+      <DefaultText>Sameth's body is laid out cleanly. You can see that his throat has been torn out and his face has deep scratches in it. His hands are stained a light yellow.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>1126</ID>
+      <DefaultText>These stone formations are strangely warm to the touch.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>1127</ID>
+      <DefaultText>Hollow Pedestal</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>1128</ID>
+      <DefaultText>The upper edge of this engraved slab has been worn smooth by the hands of travelers eager for some good luck.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>1129</ID>
+      <DefaultText>Patch of Snow</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>1130</ID>
+      <DefaultText>The Radiant Spore's roots have grown into and over this burrow, blocking access. </DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>1136</ID>
+      <DefaultText>Small pods dangle from the thin spire, tethered by strands of webbing. You can pick out a few dark shapes curled up inside.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>1137</ID>
+      <DefaultText>As large as these mushrooms are, you see far vaster forms dotting the swamp beyond the treeline.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>1138</ID>
+      <DefaultText>Gaps between the stones reveal a hollow space, lined with birds' nests.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>1139</ID>
+      <DefaultText>Beneath the water's murky surface lie worn engravings and ancient stones, buried in the silt.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>1140</ID>
+      <DefaultText>Simply but sturdily constructed, these platforms and shacks appear to be connected by rope ladders.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>1156</ID>
+      <DefaultText>Undisturbed by the high winds above, a mist hides the depths of this chasm.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>1164</ID>
+      <DefaultText>The structure behind this giant ribcage appears to have been built around it.</DefaultText>
+      <FemaleText />
+    </Entry>
+  </Entries>
+</StringTableFile>

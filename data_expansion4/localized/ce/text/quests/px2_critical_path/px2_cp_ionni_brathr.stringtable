@@ -1,0 +1,120 @@
+<?xml version="1.0" encoding="utf-8"?>
+<StringTableFile xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <Name>quests\px2_critical_path\px2_cp_ionni_brathr</Name>
+  <EntryCount>15</EntryCount>
+  <Entries>
+    <Entry>
+      <ID>0</ID>
+      <DefaultText>[EN] Lair of the Eyeless
+[ZH] 无眼使徒的巢穴</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>1</ID>
+      <DefaultText>[EN] Recreate Abydon's Hammer.
+[ZH] 重造亚拜登之锤。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>2</ID>
+      <DefaultText>[EN] Travel to Cayron's Scar.
+[ZH] 前往星痕谷。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>3</ID>
+      <DefaultText>[EN] Make your way to the fragment of Ionni Brathr.
+[ZH] 设法到达伊奥尼·布拉瑟的碎片。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>4</ID>
+      <DefaultText>[EN] Get to the crystal at the bottom of Ionni Brathr.
+[ZH] 获得伊奥尼·布拉瑟底部的水晶。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>5</ID>
+      <DefaultText>[EN] Defeat the kraken.
+[ZH] 击败海妖。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>6</ID>
+      <DefaultText>[EN] Strike the crystal in Ionni Brathr with Abydon's Hammer.
+[ZH] 用亚拜登之锤击打伊奥尼·布拉瑟的水晶。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>10000</ID>
+      <DefaultText>[EN] Ondra has said that the Eyeless are gathered together in a fragment of Ionni Brathr that lies in Cayron's Scar, and that there may be a way to stop them if I can reach this place.
+
+However, Ondra has advised me that I'll need to recreate Abydon's Hammer first in order to be able to summon them to their deaths.
+[ZH] 昂德拉说，无眼使徒聚集在位于星痕谷的、伊奥尼·布拉瑟的一个碎块中，而如果我能到达这个地方，也许有办法阻止他们。
+
+但是，昂德拉建议我先去重造亚拜登之锤，以便能够召唤他们来走向自己的死亡。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>10001</ID>
+      <DefaultText>[EN] With the fragment of Abydon's hammer I retrieved from the abbey, I have enough metal to make a kith-sized version of the original. 
+
+Ondra believes this will be adequate to be able to hold sway over the Eyeless.
+[ZH] 用我从修道院取得的亚拜登之锤的碎片，我有足够的金属来制造与原版相似的一个人类尺寸的版本。
+
+昂德拉相信这足以影响无眼使徒的行动。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>10002</ID>
+      <DefaultText>[EN]  A large fragment of Ionni Brathr lies in Cayron's Scar. It is there I must go to destroy the army of Eyeless.
+[ZH] 在星痕谷有伊奥尼·布拉瑟的巨大碎片。我必须去那摧毁无眼使徒的军队。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>10003</ID>
+      <DefaultText>[EN] Lying near the center of the frozen lake in Cayron's Scar is a fragment of Ionni Brathr, the fallen moon. Within it is the means to put an end to the Eyeless.
+[ZH] 位于星痕谷里的冻湖的中央附近，就是陨月“伊奥尼·布拉瑟”的碎片。在它里面有终结无眼使徒的办法。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>10004</ID>
+      <DefaultText>[EN] There is a large crystal that runs through the core of Ionni Brathr. I need to reach it and strike it with Abydon's Hammer, and it should bring the entire cavern down.
+[ZH] 这里有大型的水晶贯穿着伊奥尼·布拉瑟的内核。我需要到那去并使用亚拜登之锤攻击它，而它应该可以让整个洞穴倒塌。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>10005</ID>
+      <DefaultText>[EN] Ondra left a kraken in Cayron's Scar long ago to protect the place where her Eyeless lie dormant. It now stands between me and the crystal I need to strike.
+[ZH] 昂德拉很久以前在星痕谷留下了一只海妖，以保护她的无眼使徒所休眠的这个地方。而现在，它挡在了我和我需要敲击的水晶之间。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>10006</ID>
+      <DefaultText>[EN] I must strike the crystal in the center of Ionni Brathr with Abydon's Hammer to bring down the cavern and end the Eyeless threat once and for all.
+[ZH] 我必须使用亚拜登之锤，敲击在伊奥尼·布拉瑟中央的水晶，使洞穴倒塌并且彻底终结无眼使徒的威胁。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>30000</ID>
+      <DefaultText>[EN] I reached the crystal at the bottom of the Ionni Brathr fragment and struck it with Abydon's Hammer.
+[ZH] 我到达了伊奥尼·布拉瑟碎片底部的水晶处，然后使用亚拜登之锤敲打了它。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+  </Entries>
+</StringTableFile>

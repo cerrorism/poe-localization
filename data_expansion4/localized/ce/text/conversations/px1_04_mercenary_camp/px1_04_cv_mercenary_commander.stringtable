@@ -1,0 +1,458 @@
+<?xml version="1.0" encoding="utf-8"?>
+<StringTableFile xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <Name>conversations\px1_04_mercenary_camp\px1_04_cv_mercenary_commander</Name>
+  <EntryCount>51</EntryCount>
+  <Entries>
+    <Entry>
+      <ID>1</ID>
+      <DefaultText>[EN] "Commander Baelorin, leader of the Torn Bannermen. You've been a right pain in the balls, whoever you are. What do I call you?"
+[ZH] “指挥官橘欧林，裂旗团的领导者。无论你是谁，你都已经成了一个眼中钉。我该怎么称呼你？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>2</ID>
+      <DefaultText>[EN] "[Player Name]." 
+[ZH] “[Player Name]。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>3</ID>
+      <DefaultText>[EN] "Does it matter?" 
+[ZH] “有关系吗？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>4</ID>
+      <DefaultText>[EN] "Call me whatever you like. This won't last very long." 
+[ZH] “怎么称呼都行。不会持续很久的。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>5</ID>
+      <DefaultText>[EN] "Well met, Commander. My name is [Player Name]." 
+[ZH] “很高兴见到你，指挥官。我的名字是[Player Name]。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>6</ID>
+      <DefaultText>[EN] "I've lost a lot of fucking men out there. Concelhaut's one thing, but why are you here, cutting down my soldiers?"
+[ZH] “我们在外面失去了很多人。康赛豪就算了，你为什么要杀我的人？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>7</ID>
+      <DefaultText>[EN] "Not sure how you managed to get through our fucking lines without having to cut your way through. Clearly I've been soft on the lads. I'm sure they appreciate your being gentle."
+[ZH] “我不确定你是怎么不动干戈通过我们的防御的。很明显我对手下不够严格。我相信他们很感激你手下留情。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>8</ID>
+      <DefaultText>[EN] Baelorin inclines his head politely. 
+
+"Well, [Player Name]. On behalf of the Torn Bannermen, welcome to our camp." 
+
+His men glance at each other, smirking.
+[ZH] 橘欧林礼貌地点点头。
+
+“很好，[Player Name]。我代表裂旗团，欢迎你的到来。”
+
+他的人互相看了一眼，傻笑起来。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>9</ID>
+      <DefaultText>[EN] "Only if you'd like to be remembered as something other than 'the fool that wandered into our camp'."
+
+"But that's all right. I'm sure we'll have it out of you soon enough." 
+[ZH] “只要你不是‘冲进我们营地的傻瓜’就行。
+
+“没有关系。我相信我们很快就会妥善处理这件事的。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>10</ID>
+      <DefaultText>[EN] Baelorin smiles thinly.
+
+"No sense making this more unpleasant than it has to be. Even a few minutes can be made to feel like eternity." 
+[ZH] 橘欧林淡淡一笑。
+
+“没必要把事情弄得不愉快。不然，即便几分钟也会觉得像是很久。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>11</ID>
+      <DefaultText>[EN] "Hah. Leagues from the city and here's a civil tongue. Good man."  
+[ZH] “哈。距离城市的这么远，居然来了一个有礼貌的。不错的男人。”</DefaultText>
+      <FemaleText>[EN] "Hah. Leagues from the city and here's a civil tongue. Good woman."  
+[ZH] “哈。距离城市的这么远，居然来了一个有礼貌的。不错的女人。”</FemaleText>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>12</ID>
+      <DefaultText>[EN] "I figure I can guess. But please- let's hear it from the man himself."
+[ZH] “我想应该是这样。但——让我们从他本人这里再听一遍吧。”</DefaultText>
+      <FemaleText>[EN] "I figure I can guess. But please- let's hear it from the woman herself."
+[ZH] “我想应该是这样。但——让我们从她本人这里再听一遍吧。”</FemaleText>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>13</ID>
+      <DefaultText>[EN] "I've heard that there is an artifact of great power within the tower." 
+[ZH] “我听说高塔里有件威力强大的神器。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>14</ID>
+      <DefaultText>[EN] "Your mercenaries attacked me without cause."
+[ZH] “你的雇佣兵无缘无故攻击了我。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>15</ID>
+      <DefaultText>[EN] "I'm here to fight for Concelhaut."
+[ZH] “我来这里是为康赛豪而战。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>16</ID>
+      <DefaultText>[EN] "I won't allow Concelhaut's work to fall into the hands of mercenaries."
+[ZH] “我不允许康赛豪的成果落入雇佣兵的手中。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>17</ID>
+      <DefaultText>[EN] Baelorin nods slowly, unsurprised. 
+
+"You and half the Dyrwood. Makes a tempting prize for lords and bandits alike." 
+[ZH] 橘欧林缓慢地点点头，毫不惊讶。
+
+“你和鹿林一半的人。都被悬赏了，而且价钱很高。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>18</ID>
+      <DefaultText>[EN] "I mean to find the Engwithan Phylactery."
+[ZH] “我要找到英格维仙经匣。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>19</ID>
+      <DefaultText>[EN] "But the artifact is ours. Whoever set their tongue to wagging about it, they did you a great wrong. Nobody comes into our camp and lives." 
+
+He gestures to the guards. 
+"Think that's about the end of it. You ready? I'll make it quick for you." 
+[ZH] “但神器是我们的。如果有人不这么认为，那么他错了。没人能来到我们的营地还能活下来。”
+
+他对守卫举手示意。
+
+“看来就要结束了。你准备好了吗？我下手会利落一点的。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>20</ID>
+      <DefaultText>[EN] A flicker of surprise crosses Baelorin's features.
+
+"Well, fuck me sideways. Didn't think there were too many people outside this camp that knew just what we're after."
+[ZH] 橘欧林露出一丝惊讶。
+
+“好吧，真是该死。没想到外面有这么多人知道我们的目的。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>21</ID>
+      <DefaultText>[EN] Baelorin's expression sours. 
+
+"My men had orders to warn off any intruders, without unnecessary bloodshed. Every one of them knows I expect my commands followed to the fucking letter, and gods help the man that slips." 
+[ZH] 橘欧林的表情变得很难看。
+
+“我的手下奉命警告入侵者，不想造成不必要的流血。每个人都知道我想让他们严格遵守命令，愿神保佑那些犯错的人。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>22</ID>
+      <DefaultText>[EN] "No, I'd say you're here for the same reason as the rest of us. A powerful artifact, hidden within the keep... That's bait to tempt any beast."
+[ZH] “不，我会说你来这里的理由和我们其他人一样。一件隐藏在要塞里的强大神器……这对所有人来说都很有吸引力……”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>23</ID>
+      <DefaultText>[EN] "Ah. You're, what, rushing to the defense of an old man?" 
+
+Baelorin chuckles. "Concelhaut's got any number of treasures in that tower of his. But he never got the hang of making allies." 
+[ZH] “啊。你要，什么，攻击一个老人？”
+
+橘欧林大笑。“康赛豪在塔楼中有很多宝藏。但他不知如何与他人联盟。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>24</ID>
+      <DefaultText>[EN] "That so? Real noble of you. Coming down  here to risk death at the hands of the Torn Bannermen for... what? Concelhaut's books? His alembics? A fucking mortar and pestle?"
+[ZH] “那又如何？你真是高尚。你冒着生命危险替裂旗团来到这下面……为了什么？康赛豪的书？他的蒸馏器？研钵和杵？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>25</ID>
+      <DefaultText>[EN] "Wait- I have some questions, before we begin." 
+[ZH] “等等——我们开始之前我有点问题要问。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>26</ID>
+      <DefaultText>[EN] "I'm ready." 
+[ZH] “我准备好了。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>29</ID>
+      <DefaultText>[EN] Baelorin considers you for a few long moments. Then he shrugs a shoulders. 
+
+"Suppose there's no harm in that.  I don't promise I'll answer."
+
+He motions for you to continue.
+[ZH] 橘欧林考虑着你的观点。然后他耸了耸肩。
+
+“那样也应该没什么坏处。我不保证我能提供答案。”
+
+他示意你继续。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>30</ID>
+      <DefaultText>[EN] "Who do you work for?"
+[ZH] “你为谁工作？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>31</ID>
+      <DefaultText>[EN] "We don't have to be enemies. I could help you."
+[ZH] “我们没必要成为敌人。我可以帮助你。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>32</ID>
+      <DefaultText>[EN] "What do you know about the Engwithan Phylactery?"
+[ZH] “关于英格维仙经匣，你知道些什么？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>33</ID>
+      <DefaultText>[EN] "What do you know about this artifact?"
+[ZH] “关于这个神器，你知道些什么？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>34</ID>
+      <DefaultText>[EN] "How goes the siege?" 
+[ZH] “围攻进展如何？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>35</ID>
+      <DefaultText>[EN] "Only that the Phylactery's worth a fucking fortune. More than your usual piece of Engwithan history, I mean." 
+[ZH] “只知道经匣值很多钱。比普通的英格维仙遗物还值钱。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>36</ID>
+      <DefaultText>[EN] "No idea what it does. Don't much care. Our employer wants it found, and delivering it's going to see us paid enough coin to buy one of the Republics." 
+[ZH] “不知道那能做什么。也不在乎。我们的雇主希望我们能找到它，并带回去。他给出的价格甚至够买一个国家了。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>37</ID>
+      <DefaultText>[EN] "After tactical advice?" 
+
+Baelorin grunts. "Was going well enough at first. But the moment we cracked open the outer wall, Concelhaut's pets started clawing their way out of the ruins."
+[ZH] “想讨战术建议吗？”
+
+橘欧林哼了一声。“一开始进展还算顺利。但我们刚攻破外墙，康赛豪的那些畜牲就从废墟里爬出来了。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>38</ID>
+      <DefaultText>[EN] "Once the reinforcements arrive, we will storm the keep in force. Just a matter of time." 
+
+"Could prop your corpse up somewhere, after. You could scare off the looters." 
+[ZH] “等援军一到，我们就会强攻这个要塞。只是时间问题。
+
+“之后，可以把你的尸体运到上面的某个地方。用来吓跑别的劫掠者。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>39</ID>
+      <DefaultText>[EN] "You slaughter my fucking men, and then come begging after work? They'd have my guts for bowstrings if I took you on, and I'd deserve it."
+
+"You came ready to kill. Don't lose your nerve now." 
+[ZH] “你杀了我的人，然后来讨要工作？如果我接纳了你，他们杀掉我就是罪有应得。
+
+“你来这儿就是为了杀戮。那现在就别怂。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>40</ID>
+      <DefaultText>[EN] "Shame of it is, I might have welcomed you under the banner, under different circumstances. But the contract's clear- no outside elements. You understand." 
+[ZH] “真是遗憾，如果情况不同，我说不定会接受你。但合同写得很清楚——不能节外生枝。你明白的。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>41</ID>
+      <DefaultText>[EN] Baelorin chuckles quietly.
+
+"Someone without much love for Concelhaut, eh? Let's just say they have a lot of coin to throw around, and high standards. Thing is, discretion's included in the service."
+[ZH] 橘欧林轻笑道。
+
+“一个不喜欢康赛豪的人，是吧？这么说吧，他们愿意出很多钱，同时要求也很高。而现场作出决定也是服务的一项。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>42</ID>
+      <DefaultText>[EN] "What of Concelhaut? Does he live?"
+[ZH] “康赛豪情况怎样？他活下来了么？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>43</ID>
+      <DefaultText>[EN] "Good question. No one's got a clear sense of that. We haven't seen him on the field of battle."
+[ZH] “问的好。没人清楚他的情况。我们没在战场上见到他。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>44</ID>
+      <DefaultText>[EN] "The old fuck may have gotten himself eaten by the dead men. He could be controlling them."
+
+"Or the first volley of stones left him crushed under his own keep." 
+[ZH] “或者那个老混账可能已经被死人给吃了。他有可能正在控制他们。
+
+“又或者被石头压在了他自己的要塞下面。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>46</ID>
+      <DefaultText>[EN] Baelorin shrugs.
+
+"Won't know until we get in there and see for ourselves."
+[ZH] 橘欧林耸了耸肩。
+
+“除非我们自己进去看看，不然我们什么也不会知道。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>48</ID>
+      <DefaultText>[EN] "What were these creatures?"
+[ZH] “这些生物是什么？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>49</ID>
+      <DefaultText>[EN] "Dead men, walking and fighting like the living. They've armor thick enough to foul our arrows, and they can conjure spells to burn a man alive."
+
+He looks out toward the nearby hill.
+[ZH] “死人，却像活着一样行走战斗。他们身上的盔甲厚得连我们的箭都射不穿，而且还能施放法术把人活活烧死。”
+
+他望向附近的小山。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>50</ID>
+      <DefaultText>[EN] "At night you can see them on the bluff, like a line of torches. Their eyes, burning..." 
+
+Baelorin clears his throat. "They don't come down into our camp. They wait up there, for us to come to them." 
+[ZH] “到了晚上你能看见他们像一排火炬一样站在悬崖上。眼睛燃烧着……”
+
+橘欧林清了清嗓子。“他们不会下来我们的营地。他们就在那里等着，等我们过去找他们。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>51</ID>
+      <DefaultText>[EN] Baelorin raises his blade in a quick salute. 
+
+"I'll give Concelhaut your regards."
+[ZH] 橘欧林举刀致意了一下。
+
+“我会代你向康赛豪致意的。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>52</ID>
+      <DefaultText>[EN] "You're going to regret this, Commander."
+[ZH] “你会后悔的，指挥官。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>53</ID>
+      <DefaultText>[EN] "Hold, hold. He's got this far, I ought to have a look at him at least." 
+
+The man before you has the bearing of authority, and his casual command has the guards immediately lowering their weapons. Even so, they continue to watch you warily. 
+[ZH] “打住，打住。他已经走了这么远，我至少应该看他一眼。”
+
+在你面前的那个人有着权威的派头，而他随便一个命令便让守卫立刻放低了手里的兵器。即使这样，他们依然警惕地看着你。</DefaultText>
+      <FemaleText>[EN] "Hold, hold. She's got this far, I ought to have a look at her at least." 
+
+The man before you has the bearing of authority, and his casual command has the guards immediately lowering their weapons. Even so, they continue to watch you warily. 
+[ZH] “打住，打住。他已经走了这么远，我至少应该看她一眼。”
+
+在你面前的那个人有着权威的派头，而他随便一个命令便让守卫立刻放低了手里的兵器。即使这样，他们依然警惕地看着你。</FemaleText>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>54</ID>
+      <DefaultText>[EN] "Caught the first wave off guard, and carved them to gobbets. We've pressed them back to the keep for the time being, but it's delayed our victory."
+[ZH] “第一波部队被打了个措手不及，活生生被撕成了肉块。虽然我们暂时把它们逼回了主堡，但胜利也因此被拖延了。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>55</ID>
+      <DefaultText>[EN] "You'll just have to make do with me."
+[ZH] “在这儿你必须跟我打交道。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+  </Entries>
+</StringTableFile>

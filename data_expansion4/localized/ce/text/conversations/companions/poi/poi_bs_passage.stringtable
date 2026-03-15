@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<StringTableFile xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <Name>conversations\companions\poi\poi_bs_passage</Name>
+  <EntryCount>2</EntryCount>
+  <Entries>
+    <Entry>
+      <ID>1</ID>
+      <DefaultText>[EN] Bank Node 1
+[ZH] </DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>2</ID>
+      <DefaultText>[EN] "Keepers, Compass, Crane, Stelgaers, Arrows, and Brambles - in this hall, all six Glanfathan tribes come together as one people. Or at least, tradition suggests we TRY to behave as one..."
+[ZH] “守石部、引途部、渔鹤部、三牙狮尾虎、裂矢部和石荆部——在这个大厅里，所有六个格兰芬瑟部落团结一心。或者至少，传统建议我们*试着*团结一心……”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+  </Entries>
+</StringTableFile>

@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<StringTableFile xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <Name>conversations\06_stronghold\06_cv_food_merchant</Name>
+  <EntryCount>5</EntryCount>
+  <Entries>
+    <Entry>
+      <ID>1</ID>
+      <DefaultText>[EN] "Hello, sir. Could I interest you in some new recipes or ingredients? Something to, erm, spice up the long journey ahead?" 
+[ZH] “你好，先生。需要什么新的配方或材料吗？消磨漫漫长路的东西？”</DefaultText>
+      <FemaleText>[EN] "Hello, madam. Could I interest you in some new recipes? Ingredients? Something to, erm, spice up the long journey ahead?" 
+[ZH] “你好，女士。需要什么新的配方或材料吗？消磨漫漫长路的东西？”</FemaleText>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>2</ID>
+      <DefaultText>[EN] "Hello again, sir. Would you like to have a look at the new stock?" 
+[ZH] “又见面了，先生。你想看看我的新存货吗？”</DefaultText>
+      <FemaleText>[EN] "Hello again, my lady. Would you like to have a look at the new stock?" 
+[ZH] “又见面了，女士。你想看看我的新存货吗？”</FemaleText>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>3</ID>
+      <DefaultText>[EN] "I'd like to see your wares."
+[ZH] “我想看看你的货物。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>4</ID>
+      <DefaultText>[EN] [Leave.]
+[ZH] [离开]</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>5</ID>
+      <DefaultText>[EN] "There's something here for even the most discriminating palate." 
+[ZH] “我这里有能满足眼光最挑剔的人的东西。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+  </Entries>
+</StringTableFile>

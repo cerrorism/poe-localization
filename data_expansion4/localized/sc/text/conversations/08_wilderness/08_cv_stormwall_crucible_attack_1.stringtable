@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<StringTableFile xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+	<Name>conversations\08_wilderness\08_cv_stormwall_crucible_attack_1</Name>
+	<NextEntryID>1</NextEntryID>
+	<EntryCount>2</EntryCount>
+	<Entries>
+		<Entry>
+			<ID>1</ID>
+			<DefaultText>当你从遗迹中走出来时，几个身影包围了你。从他们整齐划一、完齐无缺的盔甲，你认出他们是坩埚骑士。
+
+他们的队长朝你走来，嘴角带着一丝介于冷笑与怒吼之间的表情。“破坏者和劫掠者。你们这些人就是不听从公爵的命令、不理会彩面者的威胁，也缺乏常识。”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>2</ID>
+			<DefaultText>他摇了摇头。“我们可承受不起另一场碎石战争。”
+
+他拔出武器。“希望你在里面找到的东西值得你付出这代价。”</DefaultText>
+			<FemaleText/>
+		</Entry>
+	</Entries>
+</StringTableFile>

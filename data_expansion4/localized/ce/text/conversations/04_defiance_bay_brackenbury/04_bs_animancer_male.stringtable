@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<StringTableFile xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <Name>conversations\04_defiance_bay_brackenbury\04_bs_animancer_male</Name>
+  <EntryCount>5</EntryCount>
+  <Entries>
+    <Entry>
+      <ID>1</ID>
+      <DefaultText>[EN] "Speak with Head Warden Ethelmoer if you wish to make an appointment with one of our animancers."
+[ZH] ​“如果你想跟我们的铸魂师谈谈，你得先和艾瑟莫尔院长说好。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>2</ID>
+      <DefaultText>[EN] "Animancy means progress and experimentation. Unfortunately, that makes some people uncomfortable."
+[ZH] ​“铸魂学意味着进步和实验。不幸的是，很多人对此感到不适。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>3</ID>
+      <DefaultText>[EN] The animancer straightens his robes and gives you a nod.
+[ZH] ​铸魂师整了整长袍，朝你点了下头。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>4</ID>
+      <DefaultText>[EN] "We see quite a few Brackenbury locals for treatment. It helps fund our research."
+[ZH] ​“很多蕨堡区当地人来这里接受治疗。这有助于给我们的研究提供资金。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>6</ID>
+      <DefaultText>[EN] "The animancy hearings should be over any day now. Our future is in the hands of the duc."
+[ZH] ​“铸魂学听证会很快就结束了。我们的未来掌握在公爵手中。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+  </Entries>
+</StringTableFile>

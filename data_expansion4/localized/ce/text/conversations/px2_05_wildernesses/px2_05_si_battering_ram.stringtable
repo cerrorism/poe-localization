@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="utf-8"?>
+<StringTableFile xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <Name>conversations\px2_05_wildernesses\px2_05_si_battering_ram</Name>
+  <EntryCount>7</EntryCount>
+  <Entries>
+    <Entry>
+      <ID>1</ID>
+      <DefaultText>[EN] These logs seem recently cut, and from their size they once numbered amongst the older trees surrounding the pass. 
+[ZH] ​这些采伐的原木像是刚砍下不久，从尺寸看就来自于渡口周围的古树林中。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>2</ID>
+      <DefaultText>[EN] The logs piled here appear to have been left behind as the fort's forces pulled back into the keep. They are large, solid pieces of timber, suitable for construction.
+[ZH] ​原木堆在这里，似乎是城堡的士兵在把它们拉回城堡时留在了这里。都是些巨大，坚固的木材，很适合建筑用。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>3</ID>
+      <DefaultText>[EN] Just ahead of you, the gates to the fort remain shut fast. You spy archers moving along the tops of the watch-towers, scanning the surroundings, and the chill breeze carries the scent of burning pitch.
+[ZH] ​在你面前，城堡的大门紧紧关着。你窥见弓箭手们在沿着瞭望塔边走动，巡视着四周，冷风带来烧沥青的气息。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>4</ID>
+      <DefaultText>[EN] [Launch an assault on the fort with a battering ram.]
+[ZH] ​[使用原木对城堡发起进攻]</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>5</ID>
+      <DefaultText>[EN] [Leave it for now.]
+[ZH] ​[暂且不动它]</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>6</ID>
+      <DefaultText>[EN] Flush with ambition, you stride forward to set your hands around the nearest log and pull. It does not budge. Clambering up for a better angle only threatens to leave you buried under a pile of timber.
+
+You decide to try something else.
+[ZH] ​你满怀激情地大步迈向前，抱紧了离你最近的原木，用力拖着。原木却一动不动。你爬到另一个位置，想找好角度，结果差点被埋在原木堆。
+
+你决定再试试别的办法。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>7</ID>
+      <DefaultText>[EN] Each taking up some section of the burden, you and your companions are able to haul one of the logs up and away from the rest. 
+
+Improvised battering ram in tow, you march for the gates ahead...
+[ZH] ​每个人承担一段重量，这样你和你的伙伴们就能把原木拖出来了。
+
+匆忙排成一行抬着原木，你们冲向了前面的大门……</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+  </Entries>
+</StringTableFile>

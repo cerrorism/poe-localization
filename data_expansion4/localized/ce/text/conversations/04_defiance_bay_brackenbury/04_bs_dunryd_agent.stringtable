@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<StringTableFile xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <Name>conversations\04_defiance_bay_brackenbury\04_bs_dunryd_agent</Name>
+  <EntryCount>5</EntryCount>
+  <Entries>
+    <Entry>
+      <ID>1</ID>
+      <DefaultText>[EN] "Kurren's wasting his time with those disappearances."
+[ZH] ​“库伦在调查这些失踪案件，这属于浪费时间。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>2</ID>
+      <DefaultText>[EN] "It's hard to believe that a respectable man like Lord Gaderman could be involved in such crimes."
+[ZH] ​“很难相信受人尊敬的盖德曼领主居然会参与这种可怕罪行。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>3</ID>
+      <DefaultText>[EN] "Well done on bringing Lumdala to justice."
+[ZH] ​“你将纳达拉绳之以法，做得漂亮。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>4</ID>
+      <DefaultText>[EN] "Lady Webb is in charge of Hadret House, but she rarely deals with anyone personally."
+[ZH] ​“韦伯夫人管理着哈德莱特大宅，但她很少亲自与别人打交道。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>5</ID>
+      <DefaultText>[EN] "There are no secrets in Defiance Bay, not while we're around."
+[ZH] ​“只要有我们在，反抗湾就没有秘密可言。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+  </Entries>
+</StringTableFile>

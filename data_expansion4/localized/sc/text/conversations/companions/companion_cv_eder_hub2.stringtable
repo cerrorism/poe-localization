@@ -1,0 +1,496 @@
+<?xml version="1.0" encoding="utf-8"?>
+<StringTableFile xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+	<Name>conversations\companions\companion_cv_eder_hub2</Name>
+	<NextEntryID>1</NextEntryID>
+	<EntryCount>83</EntryCount>
+	<Entries>
+		<Entry>
+			<ID>2</ID>
+			<DefaultText>“你想问啥？”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>3</ID>
+			<DefaultText>“你想问努亚堡的灵视者什么？”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>4</ID>
+			<DefaultText>“我想问你一些关于你的事情。”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>5</ID>
+			<DefaultText>“行啊，你问吧。”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>6</ID>
+			<DefaultText>“你以前做什么的？”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>7</ID>
+			<DefaultText>“喔，除了打仗之外，我没离开过你找到我的地方。大多数时间都在种田。我对城市没兴趣，也没有学过一技之长。”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>8</ID>
+			<DefaultText>“饰金谷的人真的想杀了你？”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>9</ID>
+			<DefaultText>“他们，呃……呵，是啊。
+
+“时机很奇怪，那时候我们才刚打赢战争。我回家时他们还庆祝了一番，到处都是音乐和舞蹈。塔贝尔用他一半的谷物做了个大大的蜂蜜蛋糕。我至今还会梦到那个蛋糕，就像拥有了你一生中最爱的人，但只有一晚。
+
+“他们听到我哥哥的消息后都很难过。”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>10</ID>
+			<DefaultText>“为什么你要在一个讨厌你的镇子里待这么久？”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>11</ID>
+			<DefaultText>“我敢肯定我父母还在想同样的问题。
+
+“对俄撒斯信仰者的大肃清，把整个镇子都感染了疯狂，就像一种疾病。
+
+“好像看到这种事，人的本能就想等它过去，就算知道它可能永远不会过去。”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>12</ID>
+			<DefaultText>“你有家人吗？”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>13</ID>
+			<DefaultText>“现在只剩下我父母了。大肃清开始的时候，他们乘船回聚鹿了。他们想我也一起走，但我看待事情和他们不大一样。”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>14</ID>
+			<DefaultText>“跟我说说你的哥哥吧。”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>15</ID>
+			<DefaultText>“沃登是个……各方面都符合你对长子期待的人。尽职尽责，诚实正直，做事三思而后行。”
+
+他笑道。“他真是让我头疼。他总是有办法让我出丑，虽然他并不是故意的，但这当然让事情更糟。”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>16</ID>
+			<DefaultText>“我在想俄撒斯的事。”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>17</ID>
+			<DefaultText>“真巧啊。”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>18</ID>
+			<DefaultText>“你对俄撒斯有什么看法？”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>19</ID>
+			<DefaultText>“你想找个宗教信仰的话，最好还是找个没被烧成灰烬的神比较好，不过我也不拦你。”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>20</ID>
+			<DefaultText>“你还信奉俄撒斯吗？”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>21</ID>
+			<DefaultText>“以我的方式。我想祂应该不会指望我现在还去祂的神殿吧。
+
+“除了让他活在我们心中，并继续希望这十五年来他只是在跟我们开玩笑之外，我们也没什么可为他做的了。”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>22</ID>
+			<DefaultText>“你一开始为什么选择信仰俄撒斯？”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>23</ID>
+			<DefaultText>“从小就信这个啊，我的家人都是俄撒斯信徒，我想一开始也没什么好选择的。
+
+“我也不知道我家人为什么开始信奉祂。大概是因为冈恩会照顾我们这种人吧。”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>24</ID>
+			<DefaultText>“为什么你觉得维德温不是俄撒斯的传话者？”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>25</ID>
+			<DefaultText>“看他做的那些事啊。他起义的时候，占领瑞德赛拉斯的时候，都没有让我感到奇怪。但当他派遣军队进入鹿林？我就开始怀疑了。”</DefaultText>
+			<FemaleText/>
+		</Entry>    
+		<Entry>
+			<ID>26</ID>
+			<DefaultText>“我想问你一些别的事情。”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>27</ID>
+			<DefaultText>“我们继续前进吧。”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>28</ID>
+			<DefaultText>“等我们摆脱了这些拿着火把的暴徒再来聊吧！”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>29</ID>
+			<DefaultText>“这……呃，实在有点难消化。那个幽灵女士说的东西，感觉不太真实。”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>30</ID>
+			<DefaultText>“你会以为一座永恒监狱里应该会有更多囚犯吧。”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>31</ID>
+			<DefaultText>“这麻烦可真不小。你确定不干脆待在原地，等着撒奥斯自己跑来杀你？”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>32</ID>
+			<DefaultText>“如果你杀了撒奥斯，我认为他们应该让你成为公爵。反正，我投你一票。”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>33</ID>
+			<DefaultText>“为什么这些铸魂学听证会上允许参加的，不是狂热分子就是坏蛋？这种情况最好的结果会是什么？”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>34</ID>
+			<DefaultText>“我一直在想，如果我是鹿林里的一个凶恶秘密结社的成员，我会做什么？不过我的点子好像都不怎么样。”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>35</ID>
+			<DefaultText>“反抗湾啊……嗯，说实话跟我想的不一样。饰金谷怎么说都好啊，至少他们都一致认同要吊死我。”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>36</ID>
+			<DefaultText>艾德尔挠了挠头，笑道。“唔，我想一个疯狂的灵视者总比没有好。”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>37</ID>
+			<DefaultText>“我希望那个老灵视者还在那里。我已经好多年没有听到他的消息了。”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>38</ID>
+			<DefaultText>“只是一些关于过去的事情，关于那场战争的。”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>39</ID>
+			<DefaultText>“我一直以为我错过了了解真相的机会。不过，那个老灵视者，他给我开辟了某种新的可能性。”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>40</ID>
+			<DefaultText>“小时候，我还以为自己会去传教，宣扬俄撒斯的圣言。就在我们村里的神殿。
+
+“我父母也鼓励我这么做。我小时候给他们惹了不少麻烦，他们经常说，我最好跟救赎之神搞好关系。”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>41</ID>
+			<DefaultText>“当然，我们把祂炸了这件事，恐怕对我没什么帮助。不过，要是真有人能原谅你把他炸了，那也只有俄撒斯了。”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>42</ID>
+			<DefaultText>“大肃清的传闻，过了一阵子才传到了我们这里。俄撒斯信徒正被当众谋杀。寒晓镇或者类似的地方。
+
+“他们才不会让这样的事发生在饰金谷呢。他们都这么说。”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>43</ID>
+			<DefaultText>“让我吃了一惊——在那么大肆庆贺之后。”
+
+他笑道。“裁缝说要给我做几件新衣服，但我应该早点看出端倪的，他想要的只是我脖子的尺寸。”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>44</ID>
+			<DefaultText>“但很快几周都过去了，大肃清不断蔓延。很快他们就不确定我哥哥是否为鹿林而战，然后他们也不确定我是否也一样了。”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>45</ID>
+			<DefaultText>艾德尔停顿了一下，陷入沉思。“我以前工作的农场里，有个小女孩是个空婴。当他们听说铸魂师们有了治疗方法，叫做‘救恩’，他们急不可耐地跑去。”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>46</ID>
+			<DefaultText>“这个‘救恩’，就是把动物的灵魂塞进孩子体内。你可能听说过。这样能让他们有足够的人格来照顾自己。
+
+“你可以猜出结果如何。没过多久，孩子们都崩溃了，变得野性十足。成了怪物。”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>47</ID>
+			<DefaultText>“总之，这些农民把他们家狗的灵魂放进了他们的小女儿体内。一开始，小女孩会和人对视，自己吃饭，虽然吃得有点狼狈。
+
+“后来有一天，她突然发疯了。他们发现她在啃她弟弟的骨头。不得不把她锁起来，关在牛棚里。”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>48</ID>
+			<DefaultText>他摇了摇头，闭上眼睛，陷入沉思。“他只是在等着他的女儿有一天抬起头来，认出自己的爸爸。
+
+“他只是在等着她好起来。
+
+“当然了，当时我并不能理解他。但这些天我总是想起他的事。”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>49</ID>
+			<DefaultText>“那之后，她母亲再也不想跟她女儿有任何瓜葛。但那老头，天天去看望。给她喂些鸡吃，时不时打水洗去她身上的泥土。
+
+“村里的街坊邻居都在背后议论他。‘可怜的男人，’他们说，‘伤心成病了。’”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>50</ID>
+			<DefaultText>“给我说说大肃清的事情。”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>51</ID>
+			<DefaultText>“很久没有见到他们了。我真的应该去看看，但不知什么原因，我始终没有觉得想要离家。
+
+“幸好他们把我赶了出来，否则我永远都不会离开的。”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>52</ID>
+			<DefaultText>“我的父母，他总是告诉我们做自己。他们从未让我向他学习，或做类似的事情。”他笑着说，“那是一件好事，因为我从没有打算向他学习。”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>53</ID>
+			<DefaultText>“并不是说他不闯祸，而是他总能在闯祸后及时悔改。
+
+“我们家附近有个农夫，希尔沃德。总是一直在谈论自己把鸡照顾得很好。说他家的鸡的鸡毛是镇子上最白的。并说服了屠夫以双倍的价格去买他家的鸡。”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>54</ID>
+			<DefaultText>“我和沃登都听到烦了。那时候我大概是十一、十二岁。”
+
+艾德尔想到什么事，咧嘴大笑了起来。“我们晚上从染工那里，呃，‘借’了六种不同的染料，把他家的鸡染成了除了白色之外的各种颜色。”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>55</ID>
+			<DefaultText>“第二天，屠夫来敲门，找他要六只最白的鸡。”艾德尔咯咯地笑，展露出调皮的骄傲。
+
+“我们感到棒极了，一直到希尔沃德看到我们的成果。他跪了下来并放声痛哭，而他周围的五颜六色的那些鸡还不明白是怎么回事。”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>56</ID>
+			<DefaultText>“我觉得是他活该，但我看得出来沃登有别的想法。如我所料，第二天，所有鸡身上的颜色都被洗掉了。尽管不是很白，但是，沃登的确尽了最大努力。他对此只字未提，但我心里清楚。就是沃登做的。”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>57</ID>
+			<DefaultText>“俄撒斯，是个带著白银皇冠的年轻人，他总是带着一根蜡烛。”
+
+他发出一声好笑的哼哼声。“听起来我好像在这里说一篇烂透的悼词。”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>58</ID>
+			<DefaultText>“祂……呃，祂对不同的人来说，是不同的存在吧。重生、救赎、光明。
+
+“在乡下，祂是农夫冈恩，帮助万物轮回，无论是季节或人。”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>59</ID>
+			<DefaultText>“冈恩会照顾弱者，让失衡得到纠正。你可以理解，为什么这里那些没钱的穷鬼会喜欢他。他在这里一度真的很受欢迎。”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>60</ID>
+			<DefaultText>“这年头，已经很少有人公开信仰俄撒斯了。很难说还有谁在暗地里偷偷相信，又有谁已经放弃了。有时候我觉得自己都快是最后一个了。”
+
+他得意地笑着说。“如果真是这样，那祂的确值得人悼念。”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>61</ID>
+			<DefaultText>“就我所知，自从神锤引爆后，祂就没对任何人说过一句话。”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>62</ID>
+			<DefaultText>“那你为什么还要信仰祂呢？”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>63</ID>
+			<DefaultText>“我对俄撒斯还有个问题。”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>64</ID>
+			<DefaultText>“好吧。”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>65</ID>
+			<DefaultText>“其实也不完全是因为这个——至少不是全部原因。”他斜着眼睛说。
+
+“我想我还是相信祂曾经相信的东西。
+
+“我只是希望祂的死不会让那些东西也跟着死掉。有些时候看上去是那样的。”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>66</ID>
+			<DefaultText>他做出一个鬼脸，“如果最终证明祂*没有*死掉，而我放弃了祂，我就等于背叛了自己的神两次。即使是救赎之神，也是有底限的。
+
+“我下辈子八成会变成肥海裔的一头马。”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>67</ID>
+			<DefaultText>他看着你的眼睛，出神地说。“这样也好，我的祖先做了很多错事，只有俄撒斯才能原谅。
+
+“这很好地解释了我身上那些不太令人尊敬的特点到底是怎么来的。”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>68</ID>
+			<DefaultText>他摇了摇头。“嗯，俄撒斯身上有一些特点让我非常喜欢，一直是。比如祂能比其他神更好地了解人民，知道我们所有的缺点和弱点，然后还能接受我们。
+
+“人们在害怕的时候总是会表现出最差劲的一面。而俄撒斯这样的神会让你意识到没什么好怕的，然后你会因此变成一个更好的人。”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>69</ID>
+			<DefaultText>“你信仰他只是因为成长环境吗？”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>70</ID>
+			<DefaultText>“当然了，他才走了几年，看看现在发生的事情吧。”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>71</ID>
+			<DefaultText>“在那之前，他一直在为他的子民挺身而出。这就是俄撒斯会做的事，至少是冈恩的那一面。那些农民都快要饿死了，政府却袖手旁观。我心想就算他不是俄撒斯的化身，至少他做的是正确的事。”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>72</ID>
+			<DefaultText>“但是，他后来竟然派军队越过边境，甚至亲自出马。
+
+“据说他是在追捕那些从叛乱中逃脱的人。想要惩罚他们，也惩罚我们收留他们。
+
+“这……这让我无法接受。这分明是复仇之神的行为，比如司坎，或者娥狄卡。”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>73</ID>
+			<DefaultText>“或者，只是一个失去理智的人。
+
+“我仍然难以相信。但已经没有人可以问个究竟了。”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>74</ID>
+			<DefaultText>艾德尔就像直视太阳那样看着你。“你真不想聊点别的开心点儿的吗，比如焦木之战或者是遗祸什么的？”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>75</ID>
+			<DefaultText>“真的？”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		
+		<Entry>
+			<ID>77</ID>
+			<DefaultText>艾德尔耸了耸肩，“嗯，最后那句话倒不是。但你也会忍不住去想，这说明了这个我这么多年称为家乡的地方是什么样子。”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>78</ID>
+			<DefaultText>“让我问点别的关于你的问题。”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>79</ID>
+			<DefaultText>“当你没了神庇佑，赤裸裸地暴露在外头，那感觉可真是让人大开眼界。
+
+“圣战对于鹿林来说是一段艰难的时期。人们都以为那是世界末日了。他们会大谈阔论我们要如何打败神，可我估计从这儿到白际山的人，没有一个不觉得自己会死翘翘。”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>80</ID>
+			<DefaultText>“你满脑子想着自己死在别人手里，那滋味可真不好受，会让人愤怒，会让人愤慨。
+
+“想像一下，整个国家都充斥着这种情绪。”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>81</ID>
+			<DefaultText>“整件事可能就是从寒晓镇开始的。那是个靠近边境的小镇，他们让维德温的军队长驱直入。整个鹿林人都诅咒他们到战争结束。
+
+“有些人说，是那里的俄撒斯信徒劝说镇子不要反抗军队。另一些人则说，那纯粹是胆怯。”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>82</ID>
+			<DefaultText>“在这一点上它就像遗祸——没人知道真正的原因，所以他们就挑自己爱信的版本去信。
+
+“不管怎么说，在俄撒斯的余烬还没落到地上之前，那个镇子就已经被烧成平地了。对这儿的人来说，这让他们觉得扬眉吐气，在经历了那么久的无助之后，总算能掌控点什么了。于是火势燎原，我们很多俄撒斯信徒也步了我们的神的后尘。”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>83</ID>
+			<DefaultText>“玛珈岚教派宣称，说是玛珈岚女神下令进行大肃清的。我对此表示怀疑，听起来更像是人们想做什么就做什么，然后把他们的神当成件披风披在身上。
+
+“不过话说回来，我对维德温也是这么想的。”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>84</ID>
+			<DefaultText>“我在卡利班·里格外面找到了这个。可能是圣战留下来的。”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		
+		
+		<Entry>
+			<ID>87</ID>
+			<DefaultText>“鹿林的信徒是怎么对待俄撒斯的？”</DefaultText>
+			<FemaleText/>
+		</Entry>
+	</Entries>
+</StringTableFile>

@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="utf-8"?>
+<StringTableFile xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <Name>conversations\01_defiance_bay_copperlane\01_cv_mercenary</Name>
+  <EntryCount>8</EntryCount>
+  <Entries>
+    <Entry>
+      <ID>1</ID>
+      <DefaultText>[EN] "If you're lookin' to hire somebody, go talk to Osric."
+[ZH] ​“如果你想招募什么人，去找奥斯尼克谈谈。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>2</ID>
+      <DefaultText>[EN] "I don't care where the Dozens send me as long as they pay up front."
+[ZH] ​“只要十二人众没有提前支付酬劳，我是不会在乎他们把我送到什么地方去的。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>3</ID>
+      <DefaultText>[EN] "Keep moving." 
+[ZH] ​“不要停下。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>4</ID>
+      <DefaultText>[EN] "Got my eyes on a real good contract at the Den. Would set me up for weeks." 
+[ZH] ​“在巢穴我留意到一份很好的契约。足以供我花费好几个星期的。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>5</ID>
+      <DefaultText>[EN] "Like whatcha see?"
+[ZH] ​“你看到的是什么？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>7</ID>
+      <DefaultText>[EN] "How'd it feel to pull one over on those cocky bastards in the Knights?"
+[ZH] ​“戏耍这些自大的混蛋骑士感觉怎么样？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>8</ID>
+      <DefaultText>[EN] "You're that bastard who murdered Osric!"
+[ZH] ​“你就是杀了奥斯尼克的混蛋！”</DefaultText>
+      <FemaleText>[EN] "You're that bitch who murdered Osric!"
+[ZH] “你就是杀了奥斯尼克的贱人！”</FemaleText>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>9</ID>
+      <DefaultText>[EN] "You're even lower than Penhelm, that piece of shit."
+[ZH] ​“你甚至比潘赫姆还低级，狗屎。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+  </Entries>
+</StringTableFile>

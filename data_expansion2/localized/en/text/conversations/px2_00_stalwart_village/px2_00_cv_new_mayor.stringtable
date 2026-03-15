@@ -1,0 +1,243 @@
+<?xml version="1.0" encoding="utf-8"?>
+<StringTableFile xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <Name>conversations\px2_00_stalwart_village\px2_00_cv_new_mayor</Name>
+  <NextEntryID>1</NextEntryID>
+  <EntryCount>47</EntryCount>
+  <Entries>
+    <Entry>
+      <ID>1</ID>
+      <DefaultText>"Run for mayor, they said. It's an easy job, they said. I should've stayed in the mines." He notices you approach, and his eyes widen.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>2</ID>
+      <DefaultText>"Yes?" Tarfos looks as frazzled as ever.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>3</ID>
+      <DefaultText>"Farewell."</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>4</ID>
+      <DefaultText>"Renengild never said negotiating trade agreements was part of the job!"</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>5</ID>
+      <DefaultText>"What was that about a negotiation?"</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>6</ID>
+      <DefaultText>"There's a group of merchants from Defiance Bay interested in a trade agreement with Stalwart. Their representative, Nesta, is staying at the Gref's Rest."</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>7</ID>
+      <DefaultText>"I've been avoiding her because I have zero experience with treaties and contracts and all that - I was a miner, not a diplomat."</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>8</ID>
+      <DefaultText>"Maybe you could talk to her on my behalf?" He looks at you hopefully. "As mayor, I'll give you full authority to negotiate on Stalwart's behalf."</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>9</ID>
+      <DefaultText>"[Player Name]! Nesta presented me with the terms of the trade agreement."</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>10</ID>
+      <DefaultText>"[Player Name]! What brings you back to Stalwart? You're always welcome here." He beams at you.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>11</ID>
+      <DefaultText>"Ah, [Player Name]. Hopefully you're not going to cause any more trouble for us. After all, you did reclaim the White Forge for Stalwart." He laughs nervously.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>12</ID>
+      <DefaultText>"We, uh, still appreciate everything you've done for Stalwart. So what brings you back to town?" He looks down, avoiding looking you in the eye.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>13</ID>
+      <DefaultText>"So, you're back. Why?"</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>14</ID>
+      <DefaultText>"How's Stalwart doing these days?"</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>15</ID>
+      <DefaultText>"We've rebuilt. The western palisade is fixed, and some fancy merchant set up shop where Keydy's house used to be." He gestures at the temple. "We've also got a proper temple to Abydon again - never understood why the Ondrites stuck around Stalwart in the first place."</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>16</ID>
+      <DefaultText>"I'm pretty busy, so unless there's something else..."</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>17</ID>
+      <DefaultText>"Why isn't Renengild mayor any more?"</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>18</ID>
+      <DefaultText>"That old fox stepped down not long after you activated the White Forge. I thought she was just tired of running the town, but now I'm pretty sure she just wanted to leave an untarnished legacy."</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>19</ID>
+      <DefaultText>"I've heard you're great at negotiations. Maybe you can show Nesta around, minimize the damage to the town?"</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>20</ID>
+      <DefaultText>"Talk to Nesta, show her around town. I'm not saying you should threaten her. Just, uh, be yourself. Maybe she'll go easy on Stalwart."</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>21</ID>
+      <DefaultText>"You're a practical sort. Surely you can convince Nesta that now isn't the time to burden Stalwart with this, especially when we're still rebuilding."</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>22</ID>
+      <DefaultText>"Tax collectors are good at seeing through liars, but you might be able to fool him. Maybe convince him that the town isn't as valuable as it seems."</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>23</ID>
+      <DefaultText>"Help Stalwart out one more time, will you? Talk to Nesta, show her around, and convince her it's not the best time for Stalwart to deal with another financial burden."</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>24</ID>
+      <DefaultText>High Taxes: Tarfos is unhappy about having to raise taxes, but takes comfort in the idea that the town is valuable and will likely attract investors.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>25</ID>
+      <DefaultText>Moderate Taxes: Tarfos is okay with this. Taxes will go up slightly, but the town is prospering and people will be mostly okay with that.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>26</ID>
+      <DefaultText>Low Taxes: Tarfos is thrilled, but a little worried that it could paint Stalwart in a bad light and drive away investors.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>27</ID>
+      <DefaultText>"Are there any terms or conditions I should watch out for?"</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>28</ID>
+      <DefaultText>"Well, I'll still need to be the one to sign the final agreement</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>29</ID>
+      <DefaultText>"I'll go talk to Nesta, then."</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>30</ID>
+      <DefaultText>"What makes you think I'd do any better than you in a negotiation?"</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>31</ID>
+      <DefaultText>"You're the hero of Stalwart, the man who reclaimed the White Forge! Of course you'd do better than me."</DefaultText>
+      <FemaleText>"You're the hero of Stalwart, the woman who reclaimed the White Forge! Of course you'd do better than me."</FemaleText>
+    </Entry>
+    <Entry>
+      <ID>32</ID>
+      <DefaultText>"How did Nesta manage to die under your watch? Do you realize how much that trade agreement could've done for Stalwart?"</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>33</ID>
+      <DefaultText>"How did we end up with Crucible Knights guarding the mines? And this condition is non-negotiable, too! The militia's not going to stop grumbling about this."</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>34</ID>
+      <DefaultText>"The town's not going to be happy when the fishery is closed. Just between you and me, though, I agree with Nesta. Stalwart's future is in steel, not fish."</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>35</ID>
+      <DefaultText>"I guess we're going to have some Defiance Bay smiths taking over the White Forge. That's going to make a lot of people very unhappy. Local smiths aren't good enough, is that it?"</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>36</ID>
+      <DefaultText>"As much as I hate the idea of Defiance Bay smiths butting into Forge operations, we could benefit from their expertise. Everyone will be happy just as long as they stay in their place."</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>37</ID>
+      <DefaultText>"Do you have a problem with me?"</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>38</ID>
+      <DefaultText>"Oh, no. Well... maybe a little. It's just that things are always so chaotic, and as mayor, everyone's always coming to me for everything." He clears his throat. "And now you're here, which probably means something terrible is about to happen to us."</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>39</ID>
+      <DefaultText>"'Stalwart was way better off when Renengild was mayor! She got the White Forge back! Not like Tarfos who couldn't fix anything! Booo!'" He clears his throat. "Okay, things are not that bad, but you get the idea."</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>40</ID>
+      <DefaultText>"Thank you! As I said earlier, you can find her in the Gref's Rest."</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>41</ID>
+      <DefaultText>"I guess we're keeping the fishery open, after all. Funny - Nesta had mentioned something earlier about the investors wanting to shut it down. Can't say I disagree with them, either."</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>42</ID>
+      <DefaultText>"Looks like she didn't have much else to say about the mines beyond what we'd already discussed. Good."</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>43</ID>
+      <DefaultText>"She didn't mention any changes to the White Forge portion. Strange - she'd been hinting that she didn't think our local smiths were all that skilled. I guess you convinced her otherwise, huh?"</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>44</ID>
+      <DefaultText>"All things considered, the trade agreement is better than anything I could have negotiated. I'll sign this and have it set off to Defiance Bay first thing."</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>45</ID>
+      <DefaultText>"Oh, Nesta left this for you - she said it had helped her in a previous line of work." He hands you a bundle of cloth.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>46</ID>
+      <DefaultText>"Thanks again, [Player Name]."</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>47</ID>
+      <DefaultText>"I think you've done enough. Go away."</DefaultText>
+      <FemaleText />
+    </Entry>
+  </Entries>
+</StringTableFile>

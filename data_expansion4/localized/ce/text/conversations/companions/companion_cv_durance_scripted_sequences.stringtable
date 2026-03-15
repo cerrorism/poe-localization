@@ -1,0 +1,845 @@
+<?xml version="1.0" encoding="utf-8"?>
+<StringTableFile xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <Name>conversations\companions\companion_cv_durance_scripted_sequences</Name>
+  <EntryCount>103</EntryCount>
+  <Entries>
+    <Entry>
+      <ID>9</ID>
+      <DefaultText>[EN] You awake to see Durance, his staff held in both of his hands before him. A flame flickers at its top end, casting long shadows across his face as he stares in contemplation. 
+
+Still, for all the light of the fire, your eyes can't focus on him... perhaps it is awakening from sleep, or a trick of the light, but he seems... indistinct, blurred around the edges, everything except for the staff. 
+[ZH] 你醒来时，看见杜兰斯，他双手把法杖拿在身前。杖顶的火焰跳跃着，在他沉思凝视时，将长长的阴影投在他脸上。
+
+然而，尽管火焰发出光亮，你的目光却无法聚焦在他身上……或许是因为刚从睡梦中醒来，又或许是光线的把戏，但是他看起来……模糊不清，边缘晕开，除了法杖之外的一切都朦胧着。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>10</ID>
+      <DefaultText>[EN] The staff... he seems to be studying its engravings. As you watch, the engravings glow thinly red, like through the cracks of heat-suffused wood. 
+
+The lines stream like molten metal, burning along the edges of his staff, then branch out in an intricate series of fiery veins, bunching thickly where his hands clutch the wood, pulsing as if a heartbeat.
+[ZH] 那根法杖……他似乎正在研究上面的雕刻。在你注视时，雕刻发出微弱的红光，像是烧红的木柴裂纹。
+
+线条像熔化的金属般流动，沿着法杖边缘燃烧，然后分岔开来，形成一系列复杂的火焰纹路，在他双手紧握木头的地方密集地聚集着，如同心跳般跳动。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>11</ID>
+      <DefaultText>[EN] As you watch, the veins spiral into a dozen, separate circles... circles that spiral again until they are arranged in a circle of their own. They pulse, wait, and all is strangely silent... and...
+[ZH] 在你注视时，这些纹路盘旋成十二个独立的圆圈……然后继续盘旋，直到排列成一个圆形。它们跳动着，等待着，一切都诡异地寂静……然后……</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>12</ID>
+      <DefaultText>[EN] And then, suddenly, there is a great light from the fire, a rushing of air, a great flash... and you awaken again, to see Durance in the same place, still holding his staff, but he is solid, real. 
+
+He doesn't seem to have noticed you... or reacted to what occurred.
+[ZH] 然后，突然间，火焰发出强烈的光芒，伴随着气流的呼啸声，一道巨大的闪光……然后你再次醒来，看见杜兰斯仍旧在同样的地方，依然握着他的法杖，但他变得结实、真实。
+
+他似乎没有注意到你……也没有对刚才发生的事做出反应。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>15</ID>
+      <DefaultText>[EN] Durance is silent, staring at you, locking gazes. "Tell me what you saw."
+[ZH] 杜兰斯沉默不语，盯着你，目光锁定。“告诉我你看到了什么。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>16</ID>
+      <DefaultText>[EN] "It was a flash like an explosion... a rushing of air, incredibly bright."
+[ZH] “那像爆炸一样闪了一下……还有气流的呼啸声，非常地刺眼。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>17</ID>
+      <DefaultText>[EN] Durance takes in each word. He is strangely silent for a moment, and when he speaks, his voice is low.
+
+"It is the light of the Godhammer you saw."
+[ZH] 杜兰斯咀嚼着每一个字。他诡异地沉默了片刻，当他开口时，声音压得很低。
+
+“你看到的，是‘神锤’的光。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>18</ID>
+      <DefaultText>[EN] "The Godhammer?"
+[ZH] “神锤？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>19</ID>
+      <DefaultText>[EN] "The Godhammer? What about it?"
+[ZH] “神锤？那是什么？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>20</ID>
+      <DefaultText>[EN] "It was a weapon of Dyrwood's people. A symbol of their independence. It saved the Dyrwood."
+[ZH] “那是鹿林人民的武器。是他们独立的象征。它拯救了鹿林。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>21</ID>
+      <DefaultText>[EN] "What do you know about it?"
+[ZH] “你都知道什么？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>22</ID>
+      <DefaultText>[EN] "You said there were twelve of you to match the twelve on the bridge?"
+[ZH] “你说你们总共有十二的人，与桥上的十二个相符？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>23</ID>
+      <DefaultText>[EN] "What happened on the bridge when the Godhammer fell?"
+[ZH] “神锤落下时都发生了什么？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>24</ID>
+      <DefaultText>[EN] "You said it felt like you and the Godhammer priests shared the fate of the twelve."
+[ZH] “你说过你感觉，你和神锤牧师们的命运，跟十二人的命运，有相似的地方。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>25</ID>
+      <DefaultText>[EN] "What did you do after?"
+[ZH] “在那之后你做了什么？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>26</ID>
+      <DefaultText>[EN] "In the vision I saw of your staff, you looked... indistinct, blurred."
+[ZH] “在幻景中我看到了你的法杖，你看起来……模模糊糊的。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>27</ID>
+      <DefaultText>[EN] "I want to ask about something different."
+[ZH] “我想问些别的事。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>28</ID>
+      <DefaultText>[EN] "Goodbye."
+[ZH] “再见。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>29</ID>
+      <DefaultText>[EN] Trigger Conv Node 30
+[ZH] </DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>30</ID>
+      <DefaultText>[EN] Durance's voice remains low, steady, as if repeating something he's said many times before - either out loud or to himself. "It brought the Saint's War to an end... knocked a god from his perch."
+
+Durance's face becomes stone. "There are few that would deny Eothas... overstepped. The Godhammer reminded Eothas of it."
+[ZH] 杜兰斯的声音保持低沉、稳定，仿佛正在重复他之前说过很多次的话——可能是对别人说的，也可能是对自己说的。“它结束了圣战……把一个神从他的宝座上拽了下来。”
+
+杜兰斯的表情变得坚定。“没有多少人会否认俄撒斯……越界了。‘神锤’提醒了俄撒斯这点。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>32</ID>
+      <DefaultText>[EN] "You saw its light because I helped shape it, give it life... and release it into the world." Durance swallows, nods. "Once seen... its glory is almost too bright to be believed - and too bright to be forgotten."
+[ZH] “你看到了它的光芒，是因为我帮忙制造了它，赋予它生命……并将它释放到这个世界。”杜兰斯咽了口口水，点点头。“一旦见过……它的荣光几乎璀璨得令人难以置信——也璀璨得令人无法忘怀。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>33</ID>
+      <DefaultText>[EN] "You helped build the Godhammer?"
+[ZH] “你帮忙制造了神锤？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>35</ID>
+      <DefaultText>[EN] "There were twelve of us." Durance nods. "We fashioned the weapon, drafted plans for it, prayed for guidance at Ashfall, and it came to me there... each of us were given a staff made from the forest of Black Trees around us, glowing with embers and fire far greater than this... branch you see now."
+[ZH] “我们一共十二个人。”杜兰斯点点头。“我们打造了这件武器，草拟了它的计划，在尘落郡祈求指引，然后在那里……我们每个人都得到了一根法杖，由四周黑树林的树木制成，闪耀着火苗，其光芒和火焰远比你现在看到的这根……树枝多了。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>36</ID>
+      <DefaultText>[EN] "It felt as if the staff was Magran's own finger - guiding my hand, guiding the other eleven, the shadows of the twelve who would come to stand on the bridge to stop Eothas."
+[ZH] “法杖感觉就像是玛珈岚的手指一样——引导着我的手、引导着其他十一个人的手，引导着那十二个后来会站在桥上阻止俄撒斯的人的影子。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>37</ID>
+      <DefaultText>[EN] "Shadows of the twelve?"
+[ZH] “那十二个人的影子？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>38</ID>
+      <DefaultText>[EN] "I also saw a dozen bright circles, emerging from your staff as well."
+[ZH] “我还看见了十二个明亮的圆环出现在你的法杖上。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>39</ID>
+      <DefaultText>[EN] "Tell me about the bridge."
+[ZH] “给我讲讲那座桥。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>40</ID>
+      <DefaultText>[EN] "I have other questions about the Godhammer."
+[ZH] “关于神锤，我还有个问题。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>41</ID>
+      <DefaultText>[EN] "Durance frowns. What of it?"
+[ZH] “杜兰斯皱着眉头。怎么了？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>42</ID>
+      <DefaultText>[EN] "Even in that stand, there was a ritual to it. For the twelve that stood on the bridge, there were a dozen shadows cast, a dozen faithful of Magran - her fiercest supporters and shapers of the Godhammer."
+[ZH] “就连哪么一站，那也是一种仪式。站在桥上的那十二个人，他们投射出十二个影子，十二个玛珈岚的忠诚信徒——她最狂热的支持者，以及‘神锤’的制造者。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>43</ID>
+      <DefaultText>[EN] Durance rests the staff in front of him, and the flame atop it... curls for a moment, the light flaring slightly... it splits into a ring of flames, one after the other... until a dozen is met...
+[ZH] 杜兰斯将法杖立在身前，杖顶的火焰……盘旋了一会儿，光芒稍微闪耀……它分裂成一个火环，一个接一个……直到十二个火焰出现……</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>44</ID>
+      <DefaultText>[EN] "Shadows cast by the fire of the Godhammer, perhaps..." The flame suddenly winks out, smokeless. "...and we shared their fate as well, in time. Now the spine of the Dyrwood is marked by the Godhammer. Marked by Magran." Durance frowns, and moves his gaze from the staff.
+[ZH] “也许是‘神锤’的火焰投射出的影子吧……”火焰突然熄灭了，一点烟也没有。“……不久我们也会重复他们的命运。如今鹿林的脊梁被神锤标记了。被玛珈岚标记了。”杜兰斯皱着眉头，然后从法杖上移开了目光。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>45</ID>
+      <DefaultText>[EN] "What do you mean 'shared their fates'?"
+[ZH] “你说重复他们的命运是什么意思？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>46</ID>
+      <DefaultText>[EN] "Not all deaths come with stilled breath and stilled heart." Durance grunts, adjusts the cord of his robe. "Or other stilled passions beneath the waist. Some deaths come from silence."
+[ZH] “并非所有死亡都伴随着气绝心停。”杜兰斯咕哝一声，调整着长袍的绳结。“或胯下其他静止的欲望。有些死亡，来自寂静。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>47</ID>
+      <DefaultText>[EN] "The connection we once shared with Magran... after the light of the Godhammer, it was not the same. 
+
+"It was as if we had lost our senses... and sense of purpose as well. Instead of victory... being welcomed, there was silence - within and without."
+[ZH] “我们曾与玛珈岚共有的链接……在‘神锤’的光芒闪现后，一切都不同了。
+
+“仿佛我们失去了感官……连目标感也一同失去。本应迎来胜利……受到欢迎，但只有寂静——充斥内外。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>48</ID>
+      <DefaultText>[EN] "Not many can claim to have killed a god. It is less... a heroic tale than you would think. And such a death, it changed our faith. All faiths, I expect."
+
+Durance returns his gaze to the dead tip of the staff. "Doubt followed. And the world changed... I do not believe Magran was pleased by what we had done."
+[ZH] “没有多少人能宣称杀死过一位神。那不像……你以为的英雄传说那样。而这样一位神的陨落，改变了我们的信仰。改变了所有信仰，我想。”
+
+杜兰斯将目光移回法杖那熄灭的尖端。“随之而来的是疑虑。而世界也变了……我不认为玛珈岚对我们的所作所为感到高兴。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>49</ID>
+      <DefaultText>[EN] "Why is that?"
+[ZH] “为什么？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>50</ID>
+      <DefaultText>[EN] "The world is broken, the Wheel stilled." Durance scratches at his pox scar, then stops, and withdraws his hand, studying it, frowning. "There is sickness in the world's heart, perhaps the price of crossing a god."
+[ZH] “世界残缺破碎，神轮也停止了。”杜兰斯挠了挠脸上的痘疤，然后停下，收回手，盯着手，皱着眉头。“世界的心得病了，大概就是得罪神的代价吧。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>51</ID>
+      <DefaultText>[EN] He grunts. "Crossing two gods... even as Magran shaped our hands, perhaps we carried her will farther than was allowed." He pauses, staring at his staff. "Just as Waidwen did. 'Saint' Waidwen." Durance spits. "Mortal arrogance to match mortal arrogance."
+[ZH] 他咕噜着。“得罪两个神……即便是玛珈岚塑造了我们的双手，或许我们将她的意志推得比允许的更远了。”他顿了顿，盯着法杖。“就像维德温做的一样。‘圣徒’维德温。”杜兰斯吐了口唾沫。“凡人的傲慢，对上凡人的傲慢。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>52</ID>
+      <DefaultText>[EN] "Yet if the world had changed... then I sought to change with it. If I had forgotten some of Magran's teachings, I would find them again. I would make her see me again."
+[ZH] “然而如果世界变了……那我也试着随之改变。如果我忘记了玛珈岚的一些教诲，我就会找回来。我会让她再次看见我。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>54</ID>
+      <DefaultText>[EN] "What did you do?"
+[ZH] “你做了什么？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>55</ID>
+      <DefaultText>[EN] "I remembered Magran's teachings - how reminders on the flesh were more important than the death of a vessel." Durance frowns. "And I wondered if killing Eothas... if that simply had set him free. Had it allowed him to escape his punishment and be taken on the Wheel?" 
+
+Durance's voice takes an odd upturn... for once, it feels like he is genuinely asking a question. "Like a mortal?" He shakes his head.
+[ZH] “我记得玛珈岚的教诲——在肉体上的提醒比躯壳的死亡更加重要。”杜兰斯皱着眉头。“而我怀疑，杀死俄撒斯……是不是只是把他解放了。是不是让他逃脱了惩罚，去了神轮？”
+
+杜兰斯的声音带着一种奇怪的上扬……这一次，感觉他是在真诚地问一个问题。“像个凡人一样？”他摇摇头。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>56</ID>
+      <DefaultText>[EN] "As I stepped from the now-blessed Godhammer bridge, I thought of Ashfall, I thought of the War of Black Trees, wondered if I needed to be burned to find myself again. That is Magran at her heart.
+
+"At least that is my hope." Durance frowns. "These are the doubts that befall me."
+[ZH] “当我从那座如今被祝福的‘神锤’的桥走下时，我想起了尘落郡，我想起了焦木之战，我怀疑自己是否需要被烧毁才能再次找到自我。那是玛珈岚的内核。
+
+“至少，那是我的希望。”杜兰斯皱着眉头。“这些就是困扰我的疑虑。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>57</ID>
+      <DefaultText>[EN] "What happened when you returned to Ashfall?"
+[ZH] “你回到尘落郡后发生了什么事？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>58</ID>
+      <DefaultText>[EN] "The road to Ashfall is long, gives one time to think." His hand tightens on his staff. "And if you think long enough, you do not go home. 
+
+"I left without telling anyone, with only the robes I wore at Halgot, my staff, and my name... which is long buried."
+[ZH] “回到尘落郡的路途很长，给人很多思考的时间。”他的手紧握着法杖。“而如果你想得够久，你就不会回家了。
+
+“我没告诉任何人就离开了，只带着我在哈尔格特城堡时穿的长袍、我的法杖，还有我的……早已尘封的名字。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>59</ID>
+      <DefaultText>[EN] "Of my fellow eleven craftsmen, disciples... I know not what happened to them. If they suffered the same doubt as I did. But... it was undeserved. It was wrong. We had done all that... whore had asked, grabbed victory from defeat, and..."
+[ZH] “至于我那十一个同伴、门徒……我不知道他们最后怎么了。他们是否和我一样感到疑惑。但是……这是不应得的。这是不对的。我们做了所有那……婊子所要求的，向战败者手中抢夺了胜利，还有……”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>60</ID>
+      <DefaultText>[EN] "You feel as if your god has betrayed you."
+[ZH] “你感觉你的神抛弃了你。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>61</ID>
+      <DefaultText>[EN] "Do you feel as if you betrayed your god?"
+[ZH] “你觉得你背叛了你的神吗？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>62</ID>
+      <DefaultText>[EN] "Tell me what happened on the bridge."
+[ZH] “告诉我桥上发生了什么。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>63</ID>
+      <DefaultText>[EN] "There is something... about being used and cast aside." Durance's eyes narrow, as if focusing on some inner thought. 
+
+"Perhaps Waidwen himself felt it, there at the end when the hammer struck. To be the proof that your god is hollow as the vessel it inhabits."
+[ZH] “有那么一些……被利用完就被扔掉的滋味。”杜兰斯瞇起眼睛，仿佛内心正紧抓着某个念头。
+
+“大概维德温他自己都感受到了，就在最后一刻，当‘神锤’击中时。感受到自己不过是个证据，证明你信仰的神祇，就跟祂所寄宿的容器一样，内里空空如也。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>64</ID>
+      <DefaultText>[EN] "I tried to find purpose... and avoided all contact with other Magranic priests, did not seek the walls of Ashfall... and sought to make amends to my god through actions."
+[ZH] “我试着找到意义……避开了和其他玛珈岚牧师的任何接触，不再寻找尘落郡的城墙……而是试着通过行动来挽回我的神。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>65</ID>
+      <DefaultText>[EN] "I joined with the Purges for a time... and not long after, came the first signs of the Hollowborn." He frowned. "So many crimes... trespasses, violations..." He spits. "'The Salvation.' Animancers were another sickness born of the Saint's War... a relapse of innovation, of desperation to heal what we had caused. 
+
+"All seemed worse than before the bridge, not better. And as years passed... the world became even worse still for the victory."
+[ZH] “我参与了大肃清一段时间……不久之后，出现了第一个空婴。”他皱着眉头。“如此多的罪恶……侵犯、污辱……”他吐了口痰。“还有所谓的‘救恩’。铸魂师是圣战的另一个畸形产物……是一种旧病复发，出于创新，出于想要治愈我们所造成的破坏的绝望心理。
+
+“一切看起来比桥上的那件事发生前还要糟糕，并没更好。一年年过去了……世界由于那场胜利而居然变得更坏了。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>66</ID>
+      <DefaultText>[EN] "We chose the bridge because we could control it." Durance's hands tighten at the top of the staff, as if holding it by the neck. "It was a place where we could choke Eothas in his own footsteps, where we knew his feet would fall - a narrow neck of stone."
+[ZH] “我们选择那座桥是因为我们能够控制它。”杜兰斯的手紧握着法杖的上端，就像是握着它的脖子一样。“那是一个我们可以在俄撒斯迈步前进时掐死他的地方，一个我们知道他定会落脚的地方——一个石制的细脖颈。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>67</ID>
+      <DefaultText>[EN] "But it was more than that - it was a spine of the Dyrwood, symbolic of its backbone. Such symbols are important in the construction of a weapon..." Durance studies his staff, his eyes traveling along the etchings. "Any weapon."
+[ZH] “但是不仅如此——那是鹿林的脊梁、决心的象征。这样的象征对于一个武器的构造十分重要……”杜兰斯研究着他的法杖，他的眼睛验证雕纹移动。“任何武器。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>68</ID>
+      <DefaultText>[EN] Durance's face hardens, and his eyes burn, his eyebrows narrowing. "I suspect Eothas knew that as well... and so did his vessel, in its... arrogance." His hand tightens on the staff. "He intended to walk upon the bridge as if walking on the backs of the Dyrwood. 
+
+"And we intended to burn him with the light of our faith - and his. Twelve on the bridge, twelve in the shadow, and gave ourselves to it."
+[ZH] 杜兰斯表情严肃，他的眼睛放佛在灼烧，他的眉毛皱在一起。“我怀疑俄撒斯也知道……他的躯壳也知道，但他太……傲慢自大。”他的手紧握法杖。“他打算像踩过鹿林的脊背上一样走过桥。
+
+“我们打算用我们信仰的光芒——还有他的，烧死他。桥上十二人，十二人的影子，并把我们自己也舍身其中。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>69</ID>
+      <DefaultText>[EN] "Gave yourselves to it?"
+[ZH] “你们自己也舍身其中？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>70</ID>
+      <DefaultText>[EN] "We put much of... ourselves into the Godhammer. 
+
+"Such a device is not simply a machine. There are elements of the spirit in it." Durance frowns. "Even Waidwen's spirit."
+[ZH] “我们把绝大部分的……自己，放入到神锤。
+
+“这样的设备可不单单是个机器。在它里面有精神的元素。”杜兰斯皱着眉头。“甚至包括维德温的精神。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>71</ID>
+      <DefaultText>[EN] "Elements of the spirit?"
+[ZH] “精神的元素？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>72</ID>
+      <DefaultText>[EN] "Waidwen? Why?"
+[ZH] “维德温？为什么？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>73</ID>
+      <DefaultText>[EN] "Each of the twelve who brought the Godhammer forth would have done anything to save the Dyrwood, save its people. It is why we were chosen.
+
+"Each of us..." Durance's face twists into a snarl. "Each of us hated this pretender. That rage, that spirit, that rebellion, went into our work. 
+
+"And it went into studying him as well."
+[ZH] “神锤的十二缔造者中的任何一人，都愿意做任何事情来拯救鹿林，拯救它的人民。这也就是我们被选中的原因。
+
+“我们中的每一个人……”杜兰斯的脸因咆哮而扭曲。“我们中的每一个人都痛恨这个冒牌货。那种愤怒、那种精神、那种反抗，带入到了我们的作品中。
+
+“而这些情感也进入到了对他的研究中。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>74</ID>
+      <DefaultText>[EN] "We all studied Waidwen - he was our enemy, and he had provided the flesh the god wore as a cloak. That flesh made him vulnerable.
+
+"I knew what fields his hands had tilled, his family. What he had harvested. Where he had been born. We sought to know him, what had led him to fight us."
+[ZH] “我们都研究了维德温——他是我们的敌人，而且他给神提供了像斗篷一样使用的肉体。那样的肉体使他变得脆弱。
+
+“我知道他耕过哪一块地，他的家庭。他收获了什么。他在哪里出生。我们需要了解他，知道是什么引导着他与我们战斗。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>76</ID>
+      <DefaultText>[EN] "Why was that important?"
+[ZH] “那为什么这么重要？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>77</ID>
+      <DefaultText>[EN] "You don't kill the god, you kill the man it inhabits. And you leave that man a ruin, burn him to ash.
+
+"The weapon was meant to not only burn his flesh, but it would burn his soul. And it did, at the cost of our own, and the cost of our goddess' favor... that whore be damned."
+[ZH] “你杀不死神，你只能杀死神所附身的那个人。所以你把那个人烧做灰烬。
+
+“我们要制造的武器不光烧他的肉体，还烧他的灵魂。而且它做到了，赔上了我们自己，并且赔上了我们女神的垂青……那个可恶的婊子。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>78</ID>
+      <DefaultText>[EN] "It sounds as if you fell victim to your own weapon."
+[ZH] “听起来好像你成了你自己武器的受害者。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>79</ID>
+      <DefaultText>[EN] "Is that why your image was blurred in the dream?"
+[ZH] “所以你的形象在我的梦中才是模糊的么？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>80</ID>
+      <DefaultText>[EN] Durance frowns, glances at you with a sharp look. "Perhaps your eyes were blinded by the truth of the Godhammer, Watcher." He snorts. "I may feel half a man at times, but even that is twice that of most others."
+[ZH] 杜兰斯皱起眉头，用锐利的目光盯着你。“也许你的眼睛被神锤的真相蒙蔽了，灵视者。”他冷哼一声。“我时常感到自己只是半个人了，但即使这样，也是其他大多数人的两倍。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>83</ID>
+      <DefaultText>[EN] Durance frowns, glances at you with a sharp look. "Perhaps your eyes were blinded by the Godhammer's light, Watcher." He snorts. "I may feel half a man at times, but even that is twice that of most others."
+[ZH] 杜兰斯皱起眉头，用锐利的目光盯着你。“也许你的眼睛被神锤的光芒蒙蔽了，灵视者。”他不屑的说道。“我有时会感到自己只是半个人，但即使是这样，也是其他大多数人的两倍了。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>84</ID>
+      <DefaultText>[EN] Durance shakes his head, but there is a tension in it, he's flushing red. "If you fear for my spirit, your fears are baseless. The Godhammer... seeing its light only fueled my anger, and made me stronger, made me re-examine the teachings of Magran... put them in a new light."
+[ZH] 杜兰斯摇摇头，但脸因为紧张而涨红了。“如果你担心我的灵体，你的恐惧是毫无根据的。神锤……看到它的光芒只会点燃我的愤怒，让我更强大，让我重新审视玛珈岚的教诲……用新的眼光来看待它们。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>85</ID>
+      <DefaultText>[EN] "It looked as if there was only part of you, as if your spirit had been... sheared in half."
+[ZH] “看起来好像只是你的一部分，好像你的灵体……被剪成了两半。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>86</ID>
+      <DefaultText>[EN] "Is that when you sought the teachings of Durance?"
+[ZH] “是在你寻求杜兰斯教义的时候吗？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>87</ID>
+      <DefaultText>[EN] Durance snarls, his face a feverish red. "I do not need you to cast any more questions on me, Watcher... nor did I ask you to look upon me without my leave. Get gone, and leave me be."
+[ZH] 杜兰斯语塞了，脸变得通红。“我不需要你再问我什么问题，灵视者……我也没有要你不经我允许就这样盯着我看。走开，别来打扰我。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>88</ID>
+      <DefaultText>[EN] Durance is about to snap at you, then stops, nods. "It seemed time to find the teachings I had lost. And to carry out the goddess' will in the Purges... Eothas' faith still remained."
+[ZH] 杜兰斯正准备大声斥责你，然后却停下来，点了点头。“那时，似乎该寻回我所失去的教导。以及在大肃清之中贯彻女神的意志……俄撒斯的信仰仍然存在。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>115</ID>
+      <DefaultText>[EN] "Maybe the Purges weren't what Magran wanted, either."
+[ZH] “也许大肃清也不是玛珈岚想要的。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>116</ID>
+      <DefaultText>[EN] Sweat collects in the sooty creases of his forehead and runs down his ruddy cheeks. It drips from the tip of his nose.
+
+His mouth moves, but his utterances make no sound. He is, for once, at a loss. Feeling your gaze, he quickly composes himself, wiping his forehead with the back of a dirty hand.
+[ZH] 汗水从他漆黑的前额流向涨红的脸颊，最后从鼻尖上滴落下来。
+
+他的嘴在蠕动，但没有发出声音。这一次，他若有所失。感觉到你的目光，他迅速回过神来，用脏手背擦拭着额头。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>117</ID>
+      <DefaultText>[EN] His voice is choppy, hurried. "Hnh. Worship the whims of some fickle bitch and you'll never be more than the dirt beneath her feet.
+
+"Worship what she worships, on the other hand, take her fire for your own, and her esteem comes on its own. 
+
+"Of course, by that time you no longer need it. Trial and transformation, sure as Durance taught."
+[ZH] 他的声音急促而不连贯。“哼……崇拜这种反复无常的贱人，结果你顶多算是她脚下的尘土。
+
+“反之则是：崇拜她所崇拜的，夺取她的火焰为你所用，她的尊重自会到来。
+
+“当然，到那时你也就不再需要它了。考验和蜕变，就像杜兰斯所教的一样。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>118</ID>
+      <DefaultText>[EN] Durance glares at you, and staring into his eyes gives you the feeling of peering over the edge of a great cliff.
+[ZH] 杜兰斯瞪着你，凝视他的眼睛让你感觉在悬崖的边缘张望。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>119</ID>
+      <DefaultText>[EN] "Now I see why you call your goddess a whore. She jilted you and you still pine for her."
+[ZH] “现在我明白为什么你把你的女神叫做婊子了。她甩了你，而你仍然渴望她。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>120</ID>
+      <DefaultText>[EN] "You committed atrocities and your goddess has shut you out for it. Who says justice doesn't belong to Magran?"
+[ZH] “你犯下了暴行，女神因此拒你于门外。谁说玛珈岚不讲正义？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>121</ID>
+      <DefaultText>[EN] "Perhaps Durance was as in the dark as you are about how to serve Magran."
+[ZH] “也许杜兰斯在侍奉玛珈岚上和你一样两眼一抹黑。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>122</ID>
+      <DefaultText>[EN] "It doesn't sound like your goddess will ever forgive you."
+[ZH] “听起来你的女神永远不会原谅你。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>123</ID>
+      <DefaultText>[EN] "It would seem Magran's silence is your trial."
+[ZH] “似乎玛珈岚的沉默就是对你的审判。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>125</ID>
+      <DefaultText>[EN] "You committed atrocities and your goddess has shut you out for it. Exactly what you deserve."
+[ZH] “你犯下了暴行，女神因此拒你于门外。这完全是你自找的。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>126</ID>
+      <DefaultText>[EN] Your eyes open to a familiar scene. Durance sits with his staff laid across his lap, a malignant flame sprouting from one end.
+
+He is difficult to make out, his features soft, bleeding together. But the staff you can see clearly, its etchings aglow in molten orange. Though Durance's face is difficult to distinguish, there is no mistaking the hardened expression, the furrowed brow. His voice hisses and sputters, low and unintelligible, as though having a private argument with the staff. Traces of spittle catch the firelight as they fly from his lips like sparks.
+[ZH] 你的双眼张开，眼前是熟悉的景象。杜兰斯坐着，法杖横放在膝上，一团恶毒的火焰从法杖一端冒出。
+
+他很难分辨清楚，五官柔和，模糊成一片。但那根法杖你却能清楚看见，上面的刻纹发出熔化的橘色光芒。尽管杜兰斯的脸难以辨认，但那冷峻的表情和紧锁的眉头却无从错认。他的声音嘶哑不清，低沉且难以理解，仿佛正在与法杖进行一场私密的争论。飞溅的唾沫映着火光，像火花一样从他唇边飞出。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>127</ID>
+      <DefaultText>[EN] There is something odd about one of the symbols. A circle of twelve smaller circles. One of the small circles glows brightly, but the other eleven give off little light. They flicker and fade like dying embers.
+
+Between his hissing curses, Durance lowers his face close to the staff and blows on the fading circles with panicked rapidity, coaxing light from them, but they do not ignite. One by one, the light of the circles dies, and smoke rises from their ashes. Only one still burns.
+[ZH] 其中一个符号有些异样。一个由十二个较小圆圈组成的圆圈。其中一个小圆圈闪耀着明亮的光芒，但其他十一个却几乎不发光。它们闪烁着，然后逐渐黯淡，像垂死的余烬一般。
+
+在他嘶哑的咒骂声中，杜兰斯将脸凑近法杖，惊慌地向那些黯淡的圆圈快速吹气，试图吹旺它们的光芒，但它们没有复燃。那些圆圈的光一个接一个熄灭了，烟从它们的灰烬中升起。只剩下一个仍在燃烧。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>128</ID>
+      <DefaultText>[EN] Durance hurls his staff at his feet, and it clatters to the ground. Its edges have become soft, difficult to find. Like its owner, the staff has become a blur.
+[ZH] 杜兰斯将法杖猛地摔向脚边，它滚落到了地上。它的边缘变得模糊了，难以辨识。就像它的主人一样，这根法杖也变得模糊不清了。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>129</ID>
+      <DefaultText>[EN] You close your eyes and reopen them, and Durance is there, picking up his staff from the ground, but the blur is gone, and you are awake.
+[ZH] 你闭上眼睛，然后再次睁开，杜兰斯从地上拾起他的法杖，但模糊的幻影不见了，而你醒了过来。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>130</ID>
+      <DefaultText>[EN] Durance looks at you, challenging. "You see many things that aren't there, Watcher. Perhaps the symbol was for your disappearing sanity, and we are to bid it farewell while you still have the wits to grieve for it."
+[ZH] 杜兰斯看向我，带着挑战的意味。“你总看到很多不存在的东西，灵视者。也许那标志代表你那正在消失的神智，我们趁你还有脑子为此悲伤的时候，赶紧跟它告别吧。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>131</ID>
+      <DefaultText>[EN] "It was the Godhammer symbol. I saw twelve circles. Eleven faded away."
+[ZH] “那是神锤的标志。我看见了十二个圆圈。十一个黯淡了。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>132</ID>
+      <DefaultText>[EN] "I saw a symbol with twelve circles. What does it represent?"
+[ZH] “我看到一个标志与十二个圆圈。它代表什么？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>133</ID>
+      <DefaultText>[EN] Trigger Conv Node 133
+[ZH] </DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>134</ID>
+      <DefaultText>[EN] "Hnh, no riddle there, Watcher. It took twelve of us to build the Godhammer. Afterward I took my leave of all of them to see what Magran had in store for me. I've seen none of them since."
+[ZH] “哼，这没什么好猜的，灵视者。打造‘神锤’需要我们十二个人。事后我离开了他们所有人，去看看玛珈岚给我准备了什么。从那以后，我再没见过他们任何一个。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>135</ID>
+      <DefaultText>[EN] "Are you sure there isn't more to that story?"
+[ZH] “你确定这故事没有更多内情吗？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>136</ID>
+      <DefaultText>[EN] "If you say so."
+[ZH] “如果你这么说的话。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>137</ID>
+      <DefaultText>[EN] Durance locks eyes with you. 
+
+"Your kind has a way of interpreting its visions to fit the version of the truth you like best. But Magran's flame leaves no room for interpretation.
+
+"Waste the time of others with your distortions and your fever-dreams."
+
+[ZH] 杜兰斯的眼睛死盯着你。
+
+“你们这种人总能把看到的幻景解读成你们最喜欢的那种真相。但玛珈岚的火焰容不下任何解释。
+
+“拿着你烧坏脑子时做的梦和歪理去浪费别人的时间吧。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>138</ID>
+      <DefaultText>[EN] "I know what I saw."
+[ZH] “我知道我看见了什么。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>139</ID>
+      <DefaultText>[EN] "Flames distort all that lies around them. And you never seem to be far from a flame."
+[ZH] “火焰扭曲了所有的谎言。而且你从未似乎远离火焰。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>140</ID>
+      <DefaultText>[EN] "Flames may leave no doubt as to what or where they are. But WHY they are is anyone's guess."
+[ZH] “火焰是什么或者在哪里可能毫无疑问。但并没有人知道它们为什么这样。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>141</ID>
+      <DefaultText>[EN] "No shame in that when my truth is more interesting."
+[ZH] “这没什么可耻的，我的真相就是比较有趣。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>142</ID>
+      <DefaultText>[EN] "It's always the way of the mad to try to convince others of a reality only they can see. But when your doctrine's the truth, it requires no convincing - only an opening of the eyes.
+
+"I would purify you, Watcher, if I thought it would help."
+[ZH] “疯子的惯常做法，就是试图说服别人相信只有他们看得到的现实。但当你的教义是真理时，它无需说服——只需睁开眼睛。
+
+“我会净化你，灵视者，只要我觉得它会有所帮助。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>143</ID>
+      <DefaultText>[EN] [Examine the staff.]
+[ZH] [检查法杖]</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>144</ID>
+      <DefaultText>[EN] ...and to your surprise, there is a female figure behind him. You are about to call out a warning, when you realize it is the Magran statue where you met Durance at the Fork... 
+
+Yet... she seemed almost... alive for a moment... her cast shadow seemed as if it was moving, cloaked, then it is still, frozen with the night at its back.
+[ZH] ……接着，出乎你的意料，他身后出现一个女性的身影。我正准备发出警告，却意识到那是我和杜兰斯在叉路遇见时，那尊玛珈岚的雕像……
+
+然而……她似乎有那么一刻……几乎是活着的……她投下的影子仿佛在移动，笼罩着什么，然后又静止不动，与身后的夜色一同凝结。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>145</ID>
+      <DefaultText>[EN] "As Twelve held Eothas fast, we twelve unleashed our prayers and let the Godhammer fall."
+
+...then it blossoms brightly, once, and resumes its candle intensity. In the aftermath, the shadows seem sharper in the vicinity, as if they have edges, and you blink to clear your vision... Durance is still staring at the tiny candle-like flame, intently.
+[ZH] “在十二人紧紧抓住俄撒斯时，我们十二人齐诵祷语，让神锤落下。”
+
+……接着它猛烈地绽放光芒，就那么一下子，然后恢复到蜡烛般的强度。在这之后，附附近区域的阴影显得更为鲜明，仿佛它们拥有边缘，你眨了眨眼，试图让视线清晰……杜兰斯依然凝视着那微小的、蜡烛般的火焰，目光专注。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>146</ID>
+      <DefaultText>[EN]  "You think to put the coals to my feet, but what's burned once will never burn again.
+
+"These talks are YOUR trial, Watcher. You cannot deflect the truth to one who has already been purified by it."
+[ZH] “你想把煤堆在我的脚上，但已灼烧殆尽的东西永远不会再烧一次。
+
+“这番谈话是给*你*的考验，灵视者。你不能把真相转手给一个已经被它所净化过的人。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+  </Entries>
+</StringTableFile>

@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<StringTableFile xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <Name>conversations\00_dyrwood\00_bs_pace</Name>
+  <EntryCount>4</EntryCount>
+  <Entries>
+    <Entry>
+      <ID>1</ID>
+      <DefaultText>[EN] "What're you doing in the kitchen? Dengler'll get you sorted out with food and drink."
+[ZH] ​“你在厨房做什么？邓格勒会把你从食物和饮品中区分出来。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>2</ID>
+      <DefaultText>[EN] "That lord still here? At the rate his soldiers are going through my ale, it's a wonder they haven't drowned in it."
+[ZH] ​“那领主还在这里？以他们喝我的酒的速度，真奇怪他们没有醉死在里面。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>3</ID>
+      <DefaultText>[EN] "Mind that you stay back from the oven."
+[ZH] ​“注意退后，离烤炉远点。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>4</ID>
+      <DefaultText>[EN] "Patience! The pies will be out in a minute."
+[ZH] ​“耐心等待！馅饼会在一分钟内烤好。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+  </Entries>
+</StringTableFile>

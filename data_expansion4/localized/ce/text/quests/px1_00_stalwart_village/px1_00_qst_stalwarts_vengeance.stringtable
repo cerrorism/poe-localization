@@ -1,0 +1,126 @@
+<?xml version="1.0" encoding="utf-8"?>
+<StringTableFile xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <Name>quests\px1_00_stalwart_village\px1_00_qst_stalwarts_vengeance</Name>
+  <EntryCount>17</EntryCount>
+  <Entries>
+    <Entry>
+      <ID>0</ID>
+      <DefaultText>[EN] A Good Haul
+[ZH] 一大笔收获</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>1</ID>
+      <DefaultText>[EN] Travel up the mountain toward Durgan's Battery.
+[ZH] 朝着锻钢要塞爬上山</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>2</ID>
+      <DefaultText>[EN] Find the lagufaeth and Feara's artifacts.
+[ZH] 寻找鱼人和费阿的文物</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>3</ID>
+      <DefaultText>[EN] Return to Feara at the Gréf's Rest.
+[ZH] 返回总督居里，去见菲娅菈</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>10000</ID>
+      <DefaultText>[EN] Feara, a traveling skald and expeditioner, was attacked by lagufaeth near Durgan's Battery. She lost her companions and their artifacts. She'd like the former avenged and the latter retrieved.
+[ZH] 费阿，一位旅行吟唱诗人兼远征队员，在锻钢要塞附近被鱼人攻击了。她失去了同伴和文物。她想要替前者复仇并拿回后者。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>10001</ID>
+      <DefaultText>[EN] Feara told me that her party was ambushed near Durgan's Battery, where they were collecting artifacts. I'll have to head that way to start looking for the remains of her expedition.
+[ZH] 菲娅菈告诉我，她的队伍在锻钢要塞附近受到了伏击，那是他们收集文物的地方。我必须前往那条路来开始寻找她探险队的残骸。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>10002</ID>
+      <DefaultText>[EN] According to Feara, she lost her artifacts - and her companions - when she was attacked by lagufaeth. When I find these creatures, I'll know her goods are nearby.
+[ZH] 根据费阿所说，她失去了文物——和同伴——就在他们受到鱼人攻击的时候。当我找到这些人的时候，我会知道她的东西就在附近。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>10003</ID>
+      <DefaultText>[EN] I found Feara's haul. She promised me a reward for returning it to her.
+[ZH] 我找到了菲娅菈的物品。她答应过我还回去就会给我回报。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>20000</ID>
+      <DefaultText>[EN] On closer inspection, I learned that Feara's "haul" is svef. I could see what she has to say for herself. Or I could turn her in to Renengild.
+[ZH] 仔细检查之后，我知道了费阿的“收获”是幻叶果。我可以看看她会怎么解释。或者我可以向睿娜吉德举报她。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>30000</ID>
+      <DefaultText>[EN] Quest Failed
+[ZH] 任务失败</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>30001</ID>
+      <DefaultText>[EN] I returned Feara's packages to her, and we concluded our business.
+[ZH] 我把费阿的包裹还给了她，于是我们完成了我们的生意。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>30002</ID>
+      <DefaultText>[EN] I returned the svef to Feara in exchange for a cut of her spoils. She said she'd put in a good word for me with her supplier.
+[ZH] 我把幻叶果还给了费阿，以换取从中分赃。她说她会向她的供应商替我美言几句。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>30003</ID>
+      <DefaultText>[EN] I returned the svef to Feara, in exchange for more coin.
+[ZH] 我把幻叶果还给了菲娅菈，以换取更多的钱币。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>30004</ID>
+      <DefaultText>[EN] I convinced Feara to give up the svef trade. She's stuck in Stalwart now, and she isn't happy about it.
+[ZH] 我说服费阿放弃了幻叶果贸易。她现在被困在坚忍村了，而对此很不开心。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>30005</ID>
+      <DefaultText>[EN] I killed Feara after discovering that she was smuggling svef.
+[ZH] 发现菲娅菈在走私幻叶果之后，我杀死了她。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>30006</ID>
+      <DefaultText>[EN] I turned Feara in to Renengild. Renengild was grateful for my part in squashing the smuggling trade up in the mountains.
+[ZH] 我把费阿告发给了睿娜吉德。睿娜吉德十分感激我参与打击山脉上的走私交易。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>30007</ID>
+      <DefaultText>[EN] I retrieved Feara's shipment, but decided to end her life before we resolved anything.
+[ZH] 我夺回了菲娅菈的运货，但在我们达成任何决断前，我决定先结果了她。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+  </Entries>
+</StringTableFile>

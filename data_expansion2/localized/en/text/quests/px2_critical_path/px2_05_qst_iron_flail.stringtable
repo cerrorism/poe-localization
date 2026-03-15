@@ -1,0 +1,150 @@
+<?xml version="1.0" encoding="utf-8"?>
+<StringTableFile xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <Name>quests\px2_critical_path\px2_05_qst_iron_flail</Name>
+  <NextEntryID>1</NextEntryID>
+  <EntryCount>28</EntryCount>
+  <Entries>
+    <Entry>
+      <ID>0</ID>
+      <DefaultText>The Iron Flail</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>1</ID>
+      <DefaultText>Reach the Readceran fort.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>2</ID>
+      <DefaultText>Find the Iron Flail commander.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>3</ID>
+      <DefaultText>Search the fort.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>4</ID>
+      <DefaultText>Deal with Commander Adaryc.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>5</ID>
+      <DefaultText>Free the prisoners.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>6</ID>
+      <DefaultText>Survive the ambush.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>8</ID>
+      <DefaultText>Investigate the commotion.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>9</ID>
+      <DefaultText>Investigate the fort.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>10000</ID>
+      <DefaultText>The villagers of Stalwart are concerned about a band of Readcerans, known as The Iron Flail, which has come to the mountain with the intention of claiming the Battery for themselves. A group of delegates was dispatched to negotiate, but they have not returned.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>10001</ID>
+      <DefaultText>The Iron Flail has erected a fort in the mountain pass to the northwest. Any answers as to the fate of the Stalwart delegates will lie there. Deryan asked me to deal with their Commander, Adaryc Cendamyr.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>10002</ID>
+      <DefaultText>The Iron Flail isn't amenable to visitors, but I've managed to find a way inside the fort. Adaryc is probably somewhere nearby.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>10003</ID>
+      <DefaultText>This Readceran band is organized and well-equipped. Perhaps I can find some clues as to their motivations within the fort- or else snuff this threat before it grows.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>10004</ID>
+      <DefaultText>I have come face to face with the fort's commander. He has the Stalwart delegates in captivity- and it's unlikely he'll take my intrusion well.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>10005</ID>
+      <DefaultText>Adaryc imprisoned the Stalwart delegation in a cell built into the earth floor of his cabin. With the commander out of the way, they can be released.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>10006</ID>
+      <DefaultText>Giant, towering creatures have attacked the Iron Flail fort, and all its inhabitants. That includes me.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>10008</ID>
+      <DefaultText>It turns out that one of the delegates sabotaged the negotiations. She took her own life before she could be questioned in the usual way. From her memories, I have gleaned knowledge of the temple complex she was sent from. 
+Any further investigation will have to wait- I've been interrupted by the sounds of conflict just outside.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>10009</ID>
+      <DefaultText>A sizable fort has been erected at the base of the mountain pass that leads to Stalwart and the Battery. It may be worth investigating whether this is the army I saw in my vision. It could pose a serious threat to the White March and Dyrwood.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>20000</ID>
+      <DefaultText>Though it appears that the delegates did arrive at the fort, I was met with hostility at the gate, and turned away. The doors look like they could withstand anything short of a battering ram. Perhaps I can find another way inside.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>20002</ID>
+      <DefaultText>The fort appears to be manned by Readcerans. I was met with hostility at the fort gates, and turned away. It seems I won't be welcomed inside.
+The doors look like they'd withstand anything short of a battering ram. Perhaps I can find another way inside.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>20003</ID>
+      <DefaultText>I ran into a pair of lovebirds outside the fort, one of them a Readceran soldier. He mentioned that the guard on duty at the side gate tends to doze during his watch.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>20004</ID>
+      <DefaultText>I ran into a pair of lovebirds outside the fort, one of them a Readceran soldier. He mentioned that the guard on duty at the side gate tends to doze during his watch.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>20005</ID>
+      <DefaultText>The guards posted outside the fort walls were forthcoming with their reasons for being here. Apparently their Commander was guided to the White March by some kind of vision.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>20006</ID>
+      <DefaultText>The guards posted outside the fort walls were forthcoming with their reasons for being here. Apparently their Commander was guided to the White March by some kind of vision.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>30000</ID>
+      <DefaultText>I was able to defuse the precarious situation with the Iron Flail, and gain a potential ally in the process: Commander Adaryc, a fellow Watcher. Stalwart is safe from the Readcerans for the time being, but the real threat has emerged: an army of towering creatures known as the Eyeless. </DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>30001</ID>
+      <DefaultText>I confronted Commander Adaryc, leader of the Iron Flail and evidently a fellow Watcher. With his death, the Readceran threat to Stalwart has been eliminated. However, the true enemy has surfaced: an army of towering creatures known as the Eyeless.  </DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>30002</ID>
+      <DefaultText />
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>40001</ID>
+      <DefaultText>While traveling northwest of Stalwart, I came upon a fort flying foreign banners. Whatever the intentions of those within, it seems that they have come in force.</DefaultText>
+      <FemaleText />
+    </Entry>
+  </Entries>
+</StringTableFile>

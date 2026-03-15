@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8"?>
+<StringTableFile xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <Name>quests\critical_path\act_4\cp_qst_confront_lka</Name>
+  <EntryCount>7</EntryCount>
+  <Entries>
+    <Entry>
+      <ID>0</ID>
+      <DefaultText>[EN] Memories of the Ancients
+[ZH] 古老的记忆</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>4</ID>
+      <DefaultText>[EN] Enter Sun in Shadow.
+[ZH] 进入影中阳</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>5</ID>
+      <DefaultText>[EN] Search for Thaos.
+[ZH] 寻找撒奥斯</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>10000</ID>
+      <DefaultText>[EN] I have done as the delemgan advised - I have been carried safely into the depths of Breith Eaman with the blessing of the gods, who would have me stop Thaos before he sends the souls of Dyrwood's Hollowborn to be consumed by his goddess, Woedica. 
+
+Whether or not that happens, we would seem to have unfinished business, and I need to find him as soon as I can. The whispers in my mind are louder now, and no amount of rest is any relief. By the time I reach him I may be as lost as Maerwald was.
+[ZH] 遵从树妖的指引，我被安全地带到了布雷斯·伊曼的深处，得到了诸神的祝福。神派我阻止撒奥斯，以免鹿林的空婴灵魂灵魂被他的女神娥狄卡吞噬。
+
+无论成败与否，我和他之间似乎都还有未尽的事宜。我脑海中的低语声愈发清晰，纵使休息也无法缓解。当我找到他时，也许我早已像梅沃德一样迷失自我。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>10004</ID>
+      <DefaultText>[EN] I have survived the fall from the top of the Court of the Penitents. The path before me leads through the Engwithans' eternal prison, and, if the delemgan sisters spoke true, to this "Sun in Shadow" where Thaos is bound.
+[ZH] 我从忏悔之庭顶部落了下来而没死。眼前的道路通往英格维仙的永恒监狱。如果树妖姐妹所言不虚，这条路将把我带到那个“影中阳”，也就是撒奥斯所在的地方。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>10005</ID>
+      <DefaultText>[EN] The souls given to me by the gods have illuminated a path through the darkness of this place. Thaos lies somewhere ahead.
+[ZH] 神给我的灵魂们照亮了一条黑暗中的道路。撒奥斯就在前方的某个地方。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>30000</ID>
+      <DefaultText>[EN] I have reached the Engwithan machine I saw in my dreams. Thousands of Dyrwoodan souls have been drawn to it. Thaos cannot be far.
+[ZH] 我找到了梦里见到的英格维仙机器。数千个鹿林人的灵魂都被吸到这儿来了。撒奥斯应该就在不远处。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+  </Entries>
+</StringTableFile>

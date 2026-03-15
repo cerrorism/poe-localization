@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<StringTableFile xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <Name>game\loadingtips</Name>
+  <NextEntryID>1</NextEntryID>
+  <EntryCount>7</EntryCount>
+  <Entries>
+    <Entry>
+      <ID>94</ID>
+      <DefaultText>You can automate your party members' actions in combat with AI settings accessed through their character sheets.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>95</ID>
+      <DefaultText>You can change the portraits of your main character and adventurers through the current portrait on their character sheet.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>96</ID>
+      <DefaultText>Individual characters can enter Scouting Mode separately from the rest of the party. A dashed selection circle indicates which characters are currently scouting.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>97</ID>
+      <DefaultText>You can retrain a character from 1st level through any inn interface. The cost to retrain the character increases with level.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>98</ID>
+      <DefaultText>Soulbound items gain additional powers as the wielder meets specific requirements. The item's description always lists the next requirement.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>99</ID>
+      <DefaultText>When targeting attacks, spells, and other abilities, the dotted ring around the character indicates the maximum range of that action. Selecting a target outside of the ring will require the character to move.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>100</ID>
+      <DefaultText>When targeting an attack, the percentage listed next to potential targets indicates your chance of scoring a Hit or Crit. If the chance is low, consider attacking a different defense or using Afflictions to increase your odds.</DefaultText>
+      <FemaleText />
+    </Entry>
+  </Entries>
+</StringTableFile>

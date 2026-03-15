@@ -1,0 +1,306 @@
+<?xml version="1.0" encoding="utf-8"?>
+<StringTableFile xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <Name>conversations\06_stronghold\06_cv_visitor_town_drunk</Name>
+  <EntryCount>37</EntryCount>
+  <Entries>
+    <Entry>
+      <ID>1</ID>
+      <DefaultText>[EN] "Hello. Uh, greetings, Lord [Player Name], I mean. I was hoping to talk to you. I'm in a spot of trouble."
+
+This man's breath stinks of ale.
+[ZH] “你好。呃，赞美你，[Player Name]大人。我有事想找你一下。我遇到麻烦了。”
+
+此男子满嘴酒气。</DefaultText>
+      <FemaleText>[EN] "Hello. Uh, greetings, Lady [Player Name], I mean. I was hoping to talk to you. I'm in a spot of trouble."
+
+This man's breath stinks of ale.
+[ZH] “你好。呃，赞美你，[Player Name]女士。我有事想找你一下。我遇到麻烦了。”
+
+此男子满嘴酒气。</FemaleText>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>2</ID>
+      <DefaultText>[EN] "Thing is, I've worked up a few debts in Dyrford. And a few other places. More than a few." 
+[ZH] “是这样的，我在鹿滩欠下了数笔债务。还有其他的一些地方也是。加起来挺多的。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>3</ID>
+      <DefaultText>[EN] Trigger Conv Node 3
+[ZH] </DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>4</ID>
+      <DefaultText>[EN] "Very well. Let's hear it."
+[ZH] “那好吧。说来听听吧。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>5</ID>
+      <DefaultText>[EN] [Leave] "Farewell."
+[ZH] [离开]“再会吧。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>6</ID>
+      <DefaultText>[EN] You call your allies together, and motion for the petitioner to step forward.
+[ZH] 你聚集起你的队友们，然后示意请愿者走上前来。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>7</ID>
+      <DefaultText>[EN] "I was thinking... Maybe you'd know of someone looking to hire on, or something. I'm willing to work!"
+[ZH] “我在想……不知道你认不认识有谁需要雇佣人什么的。我想要工作！”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>8</ID>
+      <DefaultText>[EN] Script Node 8
+[ZH] </DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>9</ID>
+      <DefaultText>[EN] "Don't worry. I can settle this."
+[ZH] “别担心。让我来处理。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>10</ID>
+      <DefaultText>[EN] "I know a way you can pay off your debt."
+[ZH] “我知道一个办法可以让你还清债务。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>11</ID>
+      <DefaultText>[EN] "Why should I trouble myself with a shiftless vagabond? You're wasting my time."
+[ZH] “我有病啊？为什么要帮一位无业游民？别浪费我时间。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>12</ID>
+      <DefaultText>[EN] "I-I didn't mean to, my Lord! I just- I thought... Forgive me!" 
+[ZH] “我、我不是那个意思，大人！我只是——我以为……对不起！”</DefaultText>
+      <FemaleText>[EN] "I-I didn't mean to, my Lady! I just- I thought... Forgive me!" 
+[ZH] “我、我不是那个意思，女士！我只是——我以为……对不起！”</FemaleText>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>13</ID>
+      <DefaultText>[EN] "Guards, get this creature out of my sight."
+[ZH] “护卫，给我轰走这个垃圾。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>14</ID>
+      <DefaultText>[EN] "Guards, hang this wastrel." 
+[ZH] “来人啊，给我吊死这个废物。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>15</ID>
+      <DefaultText>[EN] "Thank you, my Lord. I wasn't sure anybody would care, really."
+[ZH] “谢谢你，大人。我还以为没人会帮我了。”</DefaultText>
+      <FemaleText>[EN] "Thank you, my Lady. I wasn't sure anybody would care, really."
+[ZH] “谢谢你，女士。我还以为没人会帮我了。”</FemaleText>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>16</ID>
+      <DefaultText>[EN] [Give him 1200cp.] "This ought to be enough to settle your debts."
+[ZH] [给他1200铜币]“这应该足以还清你的债务。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>17</ID>
+      <DefaultText>[EN] "Material goods, debts - these things aren't important. Zahua can tell you more."
+[ZH] “物质商品、债务——这一切都不重要。扎奥华会解释给你听。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>18</ID>
+      <DefaultText>[EN] "I'll have the Dozens harry you from town to town, all the way to the harbor. I'll see you on a ship to the Living Lands!"
+[ZH] “我会让十二人众不断地骚扰你，直到你前往港口。我会安排你一艘前往盎然之地的船只！”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>19</ID>
+      <DefaultText>[EN] "I never did learn much of a trade. What'd you have in mind?"
+
+Gafol fidgets nervously.
+[ZH] “我这人没有一技之长。你有何想法？”
+
+加弗尔坐立不安。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>20</ID>
+      <DefaultText>[EN] "Pallegina can put you in contact with researchers in the Vailian Republics. You'll have work as an assistant."
+[ZH] “帕蕾吉娜可以为你联系上瓦利亚共和国的研究者。你可以去当他们的助理。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>21</ID>
+      <DefaultText>[EN] "I'll talk to Bellasege at the Brackenbury sanitarium. You can help her with her research."
+[ZH] “我会跟蕨堡区疗养院的贝拉瑟吉说说。你可以帮忙她的研究。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>22</ID>
+      <DefaultText>[EN] "I cannot help you with this at the moment."
+[ZH] “我当前无法帮助你。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>23</ID>
+      <DefaultText>[EN] Script Node 23
+[ZH] </DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>24</ID>
+      <DefaultText>[EN] Gafol's eyes widen. 
+"It sure is! Gods keep you, my Lord! I'll set out to Eina's Rest, see about paying out what I owe. Won't they be surprised!"
+[ZH] 加弗尔两眼放光。
+
+“太好了！愿主保佑你，大人！我马上出发到艾娜之息去偿还干净我的债务。他们一定惊讶死了！”</DefaultText>
+      <FemaleText>[EN] Gafol's eyes widen. 
+"It sure is! Gods keep you, my Lady! I'll set out to Eina's Rest, see about paying out what I owe. Won't they be surprised!"
+[ZH] 加弗尔两眼放光。
+
+“太好了！愿主保佑你，女士！我马上出发到艾娜之息去偿还干净我的债务。他们一定惊讶死了！”</FemaleText>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>25</ID>
+      <DefaultText>[EN] "On second thought, perhaps not."
+[ZH] “仔细一想，还是算了。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>26</ID>
+      <DefaultText>[EN] "Oh. Well... Did you have any other ideas?"
+[ZH] “哦。那么……你有其他的主意吗？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>27</ID>
+      <DefaultText>[EN] "These are snares that tie you to the world. The solution is to burn all your possessions, and to pay your creditors with acts of self-mutilation."
+[ZH] “这些都是羁绊着你的世俗之物。解决方法就是烧掉你所有的财物，然后以自残来偿还你的债主。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>28</ID>
+      <DefaultText>[EN] "Uh. Like in tests, you mean? Suppose that ought to pay well, at least, right?"
+
+He bows, awkwardly. "Thank you! I'll head out there soon as I can."
+[ZH] “呃。你的意思是，成为实验对象？唔，至少薪水不会低，对吧？”
+
+他笨拙地躬了躬身。“谢谢你，我会尽快前往那里。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>29</ID>
+      <DefaultText>[EN] "The Vailian Republics? But that's so far away... Then again, maybe a change of scenery will do me some good."
+
+He bows, awkwardly. "Thank you! I'll work hard, I promise!"
+[ZH] “瓦利亚共和国？但是那是很遥远的……不过，有时候换换口味也挺不错的。”
+
+他笨拙地躬了躬身。“谢谢你！我会努力工作的，我发誓！”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>30</ID>
+      <DefaultText>[EN] "Wait, I didn't-! Ahh!" 
+
+Gafol ducks to avoid a guard's reach. He runs whimpering from the hall.
+[ZH] “等等，我不是——！啊！”
+
+加弗尔蹲下避开了一位护卫的擒拿。他啜泣着跑出了大厅。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>31</ID>
+      <DefaultText>[EN] With a fearful yelp, Gafol runs whimpering from the hall.
+[ZH] 加弗尔惊恐地啜泣着跑出了大厅。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>32</ID>
+      <DefaultText>[EN] "No, wait! Wait! I'm sorry!" 
+
+The guards seize Gafol by the arms, dragging him from the hall.
+[ZH] “不要，等等！别动手！我道歉！”
+
+护卫们抓住加弗尔，拖着他出了大厅。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>33</ID>
+      <DefaultText>[EN] "Sounds uh, interesting. Thanks, Lord [Player Name]! I knew you could help!"
+[ZH] “听起来呃，挺有趣的。谢谢你，[Player Name]大人！就知道你能帮忙！”</DefaultText>
+      <FemaleText>[EN] "Sounds uh, interesting. Thanks, Lady [Player Name]! I knew you could help!"
+[ZH] “听起来呃，挺有趣的。谢谢你，[Player Name]女士！就知道你能帮忙！”</FemaleText>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>34</ID>
+      <DefaultText>[EN] "Oh, very well." 
+[ZH] “哦，那好吧。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>35</ID>
+      <DefaultText>[EN] Gafol cringes anxiously, sweat beading on his brow. He waits for you to speak.
+[ZH] 加弗尔不安地卑躬屈膝，眉头上满头大汗。他等待着你的发言。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>36</ID>
+      <DefaultText>[EN] "H-hey! I just need a second of your time..."
+[ZH] “嘿！就只打扰你一下子……”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>37</ID>
+      <DefaultText>[EN] "I haven't got the coin, my Lord. I'd pay it off if I could!" 
+[ZH] “我现在没那么多钱啊，大人。有钱的话我一定会还的！”</DefaultText>
+      <FemaleText>[EN] "I haven't got the coin, my Lady. I'd pay it off if I could!" 
+[ZH] “我现在没那么多钱啊，女士。有钱的话我一定会还的！”</FemaleText>
+      <GenderNeutralText/>
+    </Entry>
+  </Entries>
+</StringTableFile>

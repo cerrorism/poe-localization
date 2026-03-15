@@ -1,0 +1,394 @@
+<?xml version="1.0" encoding="utf-8"?>
+<StringTableFile xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <Name>conversations\06_stronghold\06_cv_visitor_animancer</Name>
+  <EntryCount>53</EntryCount>
+  <Entries>
+    <Entry>
+      <ID>1</ID>
+      <DefaultText>[EN] "I'm Geyda. I'm a researcher in the field of animancy. I could use some assistance, if you're willing to hear me out."
+[ZH] ​“我叫吉妲。我是铸魂学领域的研究者。如果可以的话，希望能找你帮个忙。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>2</ID>
+      <DefaultText>[EN] "I'm looking into the bîaŵac problem. That is, forces that can 'unhouse' souls from their vessels. I'm trying to develop some kind of defense to protect people against these forces."
+[ZH] ​“我正在研究别瓦寇这个课题。也就是可以将灵魂从它的躯壳中分离出来的那种力量。我正在研究一种能够保护人类不受这种力量影响的防御措施。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>3</ID>
+      <DefaultText>[EN] Trigger Conv Node 3
+[ZH] </DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>4</ID>
+      <DefaultText>[EN] "Very well. Let's hear it."
+[ZH] ​“那好吧。说来听听吧。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>5</ID>
+      <DefaultText>[EN] [Leave] "Farewell."
+[ZH] ​[离开]“再会吧。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>6</ID>
+      <DefaultText>[EN] You call your allies together, and motion for the petitioner to step forward.
+[ZH] ​你聚集起你的队友们，然后示意请愿者走上前来。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>7</ID>
+      <DefaultText>[EN] "I need your help. We've lost so many people to these bîaŵacs already. Imagine if we could prevent such things from ever happening again." 
+[ZH] ​“我需要你帮忙。已经很多人葬身这股别瓦寇了。我们得想办法阻止这种悲剧再次发生。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>8</ID>
+      <DefaultText>[EN] "Perhaps you can use something other than kith for these tests."
+[ZH] ​“也许你可以使用人形生物之外的东西来做实验。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>9</ID>
+      <DefaultText>[EN] "I have a dungeon full of prisoners. You're welcome to them."
+[ZH] ​“我的监牢中关满了囚犯。你可以随意使用他们。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>10</ID>
+      <DefaultText>[EN] "I'd like a moment to discuss this with my people."
+[ZH] ​“我需要先跟我的人商量商量。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>11</ID>
+      <DefaultText>[EN] "I cannot help you with this at the moment."
+[ZH] ​“我当前无法帮助你。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>12</ID>
+      <DefaultText>[EN] Script Node 12
+[ZH] </DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>13</ID>
+      <DefaultText>[EN] Script Node 13
+[ZH] </DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>14</ID>
+      <DefaultText>[EN] "I'd be willing to try using alternate subjects, if you have a suggestion."
+[ZH] ​“我打算使用其他的实验对象，你有什么建议吗？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>15</ID>
+      <DefaultText>[EN] "Oh! Well, I suppose that would work... What kind of recompense did you want for these... subjects?" 
+[ZH] ​“哦！那应该也可以……你想要用这些……实验对象……来换取什么补偿？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>16</ID>
+      <DefaultText>[EN] "Oh, of course! Don't mind me."
+
+Geyda steps back politely out of hearing range.
+[ZH] ​“哦，好吧！当我没说。”
+
+吉妲往后退出一段距离，离开了你们交谈的范围。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>17</ID>
+      <DefaultText>[EN] "Devil, I'd like you to head back with Geyda. Once you're at the lab, kill her and destroy her research."
+[ZH] ​“魔鬼，我需要你跟着吉妲回去。一旦抵达实验室，你就杀了她并摧毁她的研究。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>18</ID>
+      <DefaultText>[EN] "Aloth, follow Geyda to the lab. See to it the research is destroyed - but don't hurt her."
+[ZH] ​“亚洛斯，跟踪吉妲回去实验室。确保摧毁她的研究——但决不能伤害她。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>19</ID>
+      <DefaultText>[EN] [Motion for your guest to return.]
+[ZH] ​[示意你的客人回来]</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>20</ID>
+      <DefaultText>[EN] "There are vessels in the Esternwood. Can't you use them?"
+[ZH] ​“东林地有很多魂躯。你就不能使用他们吗？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>21</ID>
+      <DefaultText>[EN] "Animals will work just as well. Try Magran's Fork, or the Black Meadow."
+[ZH] ​“动物也没问题的。试试去玛珈岚岔路或者黑草甸找找吧。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>22</ID>
+      <DefaultText>[EN] "On second thought, perhaps not."
+[ZH] ​“仔细一想，还是算了。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>23</ID>
+      <DefaultText>[EN] "That didn't take very long. Did you come to a decision?"
+[ZH] ​“考虑得挺快的嘛。你做好决定了？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>24</ID>
+      <DefaultText>[EN] "A prudent choice, [Player Name]."
+[ZH] ​“明智的选择，[Player Name]。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>25</ID>
+      <DefaultText>[EN] "I gotcha covered." She departs.
+[ZH] ​“我办事，你放心。”她随后离开。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>26</ID>
+      <DefaultText>[EN] [Motion for your guest to return.]
+[ZH] ​[示意你的客人回来]</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>27</ID>
+      <DefaultText>[EN] "Did you come to a decision?"
+[ZH] ​“决定好了吗？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>28</ID>
+      <DefaultText>[EN] "The Devil of Caroc will accompany you. I'm sure she can help you find some test subjects."
+[ZH] ​“卡洛克恶魔会随你同行。她会帮你找到适用的实验对象的。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>29</ID>
+      <DefaultText>[EN] "Aloth will accompany you. I'm sure he can help you find some test subjects."
+[ZH] ​“亚洛斯会陪伴你。他会帮你找到适用的实验对象的。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>30</ID>
+      <DefaultText>[EN] "Excellent! With your help, I'm sure we'll be on track to develop a cure in no time! Thank you so much for this!"
+[ZH] ​“好极了！有你帮忙，我们肯定很快就能研究出应对方法！谢谢你！”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>32</ID>
+      <DefaultText>[EN] "Yes, but... Working with vessels can be dangerous."
+
+She wrings her hands anxiously.
+[ZH] ​“话是这么说，但是……以魂躯作对象是很危险的。”
+
+她不安地拧着双手。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>33</ID>
+      <DefaultText>[EN] "With animals, the trouble tends to be... well, wrangling the things."
+[ZH] ​“对象是动物，问题主要是……如何看管它们。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>34</ID>
+      <DefaultText>[EN] [Give 2000cp] "Hire some muscle. That ought to help."
+[ZH] ​[给予2000铜币]“雇佣些保镖，那就没问题了。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>35</ID>
+      <DefaultText>[EN] "Edér can help. He's good at this sort of thing."
+[ZH] ​“艾德尔可以帮上你忙，他很擅长这类东西。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>36</ID>
+      <DefaultText>[EN] "Another idea, perhaps?"
+[ZH] ​“有别的主意吗？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>37</ID>
+      <DefaultText>[EN] [Give 2000cp] "Here. Hire some trappers. That ought to help."
+[ZH] ​[给予2000铜币]“给你。雇佣一些捕兽人，那就没问题了。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>38</ID>
+      <DefaultText>[EN] "Research is for the bold. You'll be fine."
+[ZH] ​“胆子大才能搞研究嘛。你能行的。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>39</ID>
+      <DefaultText>[EN] "My parents are very proud."
+[ZH] ​“我的父母都对此很自豪。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>40</ID>
+      <DefaultText>[EN] "Y-you're right, of course. It's certainly a kinder option than the alternative... I'll see what I can find. Thank you, Lord! You've been a great help." 
+[ZH] ​“你、你说得对。这的确比另一个方法更加人道……我会尽力去找的。谢谢你，大人！你帮了很大的忙。”</DefaultText>
+      <FemaleText>[EN] "Y-you're right, of course. It's certainly a kinder option than the alternative... I'll see what I can find. Thank you, Lady! You've been a great help." 
+[ZH] “你、你说得对。这的确比另一个方法更加人道……我会尽力去找的。谢谢你，大人！你帮了很大的忙。”</FemaleText>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>41</ID>
+      <DefaultText>[EN] "It certainly will! Thank you! I'll put the money to good use. With a good team, I'm sure we can gather a few subjects. A cure can't be far away!" 
+[ZH] ​“肯定会的！谢谢你！我会善用这笔钱的。拉上一个好的团队，我确定我们能收集到不少实验对象的。而根治对策也不会远了！”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>42</ID>
+      <DefaultText>[EN] "Excellent! With your help, I'm sure we'll be on track to develop a cure in no time! Thank you so much for this!"
+[ZH] ​“好极了！有你帮忙，我们肯定很快就能研究出应对方法！谢谢你！”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>43</ID>
+      <DefaultText>[EN] "A thousand pands ought to do it."
+[ZH] ​“一千铜板应该够了吧。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>44</ID>
+      <DefaultText>[EN] "Five hundred pands will suffice."
+[ZH] ​“五百铜板就足够了。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>45</ID>
+      <DefaultText>[EN] "Just take them off my hands."
+[ZH] ​“拿去吧。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>46</ID>
+      <DefaultText>[EN] "Then I accept! You've been a tremendous help. I can't thank you enough." 
+
+She bites her lip. "Now to transport these... dangerous prisoners to the lab, I suppose."
+[ZH] ​“那就恭敬不如从命了！谢谢你。你真的帮了很大的忙。”
+
+她咬了咬唇。“现在应该是时候运输这些……危险的囚犯到实验室去了。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>47</ID>
+      <DefaultText>[EN] "Th-that's a little steeper than I was expecting. Perhaps we could negotiate?"
+[ZH] ​“这、这有点超出了我所预期的数额。要不我们再商量下吧？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>48</ID>
+      <DefaultText>[EN] "I can manage that. Thank you, Lord! You've been a tremendous help. I'll get back to work right away!"
+[ZH] ​“没问题。谢谢你，大人！你真的帮了很大的忙。我马上开始工作！”</DefaultText>
+      <FemaleText>[EN] "I can manage that. Thank you, Lady! You've been a tremendous help. I'll get back to work right away!"
+[ZH] “没问题。谢谢你，大人！你真的帮了很大的忙。我马上开始工作！”</FemaleText>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>49</ID>
+      <DefaultText>[EN] "That's my final offer."
+[ZH] ​“这是我最后的出价。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>51</ID>
+      <DefaultText>[EN] "I suppose I've little choice. I do need subjects. And I do appreciate the gesture, my Lord! I'll make good use of this opportunity. ...Once I figure out how to transport these prisoners..."
+[ZH] ​“看来我别无选择了。我的确需要实验对象。很感激你的出手援助，大人。我会好好利用这个机会的……一旦我想出怎么运输这批囚犯……”</DefaultText>
+      <FemaleText>[EN] "I suppose I've little choice. I do need subjects. And I do appreciate the gesture, my Lady! I'll make good use of this opportunity. ...Once I figure out how to transport these prisoners..."
+[ZH] “看来我别无选择了。我的确需要实验对象。很感激你的出手援助，大人。我会好好利用这个机会的……一旦我想出怎么运输这批囚犯……”</FemaleText>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>52</ID>
+      <DefaultText>[EN] "[Player Name]? I could use your assistance."
+[ZH] ​“[Player Name]？也许你能帮忙我。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>53</ID>
+      <DefaultText>[EN] "The trouble is, investigating what unhouses souls in the first place requires... well, souls. I haven't been able to arrange any test subjects."
+[ZH] ​“问题是，想要调查是什么原因导致这些灵魂被分离出躯壳需要……唔，灵魂。我到现在尚未有任何可供实验的对象。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>54</ID>
+      <DefaultText>[EN] "There are vessels all over Heritage Hill. I'm sure the people of Defiance Bay would appreciate you thinning them out a little."
+[ZH] ​“古迹岭上到处都是魂躯。反抗湾的居民一定会很感激你为他们消灭一些敌人的。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>56</ID>
+      <DefaultText>[EN] "I can manage that. Thank you, Lord! You've been a tremendous help. I'll get back to work right away!"
+[ZH] ​“没问题。谢谢你，大人！你真的帮了很大的忙。我马上开始工作！”</DefaultText>
+      <FemaleText>[EN] "I can manage that. Thank you, Lady! You've been a tremendous help. I'll get back to work right away!"
+[ZH] “没问题。谢谢你，大人！你真的帮了很大的忙。我马上开始工作！”</FemaleText>
+      <GenderNeutralText/>
+    </Entry>
+  </Entries>
+</StringTableFile>

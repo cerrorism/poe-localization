@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="utf-8"?>
+<StringTableFile xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <Name>quests\06_stronghold\06_tsk_boss_xaurip</Name>
+  <EntryCount>7</EntryCount>
+  <Entries>
+    <Entry>
+      <ID>0</ID>
+      <DefaultText>[EN] Bounty: Warchief Iklak
+[ZH] 悬赏：艾克拉克酋长</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>1</ID>
+      <DefaultText>[EN] Kill Warchief Iklak and take his head.
+[ZH] 杀死艾克拉克酋长，把他的头带回来。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>2</ID>
+      <DefaultText>[EN] Bring Warchief Iklak's head to Warden Fyrgen in Caed Nua.
+[ZH] 把艾克拉克酋长的头交给努亚堡的看守人费迩艮。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>10000</ID>
+      <DefaultText>[EN] Warchief Iklak is a xaurip leader who has taken to roaming the Valewood. The locals have offered up a bounty in hopes of seeing him permanently removed from the region. 
+[ZH] 艾克拉克酋长是一个在谷林地徘徊的蜥人头目。当地人提供了赏金，希望他从该地区永远消失。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>10001</ID>
+      <DefaultText>[EN] Warchief Iklak has set up camp in the Valewood. There's a bounty in it for me if I can kill him and bring back his head. 
+[ZH] 艾克拉克酋长在谷林地创建了营地。如果我可以杀了他并带回他的头，我就能拿到赏金。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>10002</ID>
+      <DefaultText>[EN] I have killed Warchief Iklak. Now I just need to bring back his head to Warden Fyrgen if I want to claim the bounty.
+[ZH] 我已经杀了艾克拉克酋长。现在我只需要把他的头带给看守人费迩艮，以换取赏金。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>30000</ID>
+      <DefaultText>[EN] I claimed the bounty on Warchief Iklak.
+[ZH] 我领取了艾克拉克酋长的赏金。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+  </Entries>
+</StringTableFile>

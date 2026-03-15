@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="utf-8"?>
+<StringTableFile xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <Name>quests\10_od_nua\10_tsk_overseers</Name>
+  <EntryCount>11</EntryCount>
+  <Entries>
+    <Entry>
+      <ID>0</ID>
+      <DefaultText>[EN] Seals of the Endless Paths
+[ZH] 无终古径的封印</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>1</ID>
+      <DefaultText>[EN] Find a way to open the sealed door
+[ZH] 找到方法打开被封印的门</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>2</ID>
+      <DefaultText>[EN] Open the door
+[ZH] 打开门</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>3</ID>
+      <DefaultText>[EN] Investigate the mysterious seal
+[ZH] 调查这个神秘的封印</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>4</ID>
+      <DefaultText>[EN] Find a use for the three seals
+[ZH] 找到这三个封印的用法</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>10000</ID>
+      <DefaultText>[EN] Within the Endless Paths of Od Nua lie, scattered, mysterious seals, inscribed with forgotten runes and symbols. 
+[ZH] 在奥德·努亚的无终古径里面藏着散落的神秘封印，上面刻有已经被遗忘的符号和文字。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>10001</ID>
+      <DefaultText>[EN] On the sixth level of the Endless Paths, I have found a large, sealed door, too heavy to be forced open. There are three depressions within the door that seem to have once held something, for they are surrounded by strange symbols. In any case, I will have to find a means of opening the door if I am to continue. 
+[ZH] 在无终古径的第六层，我找到了一个巨大的密封的门，用蛮力无法打开。门上有三个洞，似乎曾经装有什么东西，因为周围都是奇怪的符号。不管怎样，要想继续走下去就必须想办法打开这扇门。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>10002</ID>
+      <DefaultText>[EN] I have found three inscribed seals, matching the three depressions in the door I found. If I replace them, perhaps the way forward will be open to me. 
+[ZH] 我找到了三个雕刻的封印，分别对应着门上的三个凹槽。如果我把它们替换掉，或许前进之路会被打开。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>10003</ID>
+      <DefaultText>[EN] While exploring the Endless Paths, I found a heavy, engraved seal. Its purpose is not clear, though there are worn inscriptions upon it that appear to be Engwithan. Perhaps I can find more information as I explore further.
+[ZH] 在探索无终古径的时候，我找到了一个沉重的雕刻封印。虽然上面有已经磨损的用英格维仙语写的描述，但是还是不清楚它的作用。也许我再多找找就能找到一些消息。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>10004</ID>
+      <DefaultText>[EN] I have encountered three seals, each bearing a different gem: sapphire, peridot, and bloodstone. The characters inscribed on the seals seem to be in Engwithan, which suggests that these seals must have served some purpose in this place, long ago. With luck, they aren't merely decorative.
+[ZH] 我遇到了三个封印，每一个封印上都有一个不同的宝石：蓝宝石、橄榄石和血石。刻在封印上的文字似乎是英格维仙语，说明很久之前这些封印肯定是有某种用途的。运气好的话，它们可能不只是装饰。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>30000</ID>
+      <DefaultText>[EN] I was able to open the sealed door.
+[ZH] 我成功地打开了被封印的门。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+  </Entries>
+</StringTableFile>

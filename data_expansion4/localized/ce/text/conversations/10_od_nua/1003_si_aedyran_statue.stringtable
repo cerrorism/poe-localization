@@ -1,0 +1,91 @@
+<?xml version="1.0" encoding="utf-8"?>
+<StringTableFile xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <Name>conversations\10_od_nua\1003_si_aedyran_statue</Name>
+  <EntryCount>12</EntryCount>
+  <Entries>
+    <Entry>
+      <ID>1</ID>
+      <DefaultText>[EN] Housed within a quiet alcove, this stone figure strides boldly forward, one arm held high. 
+[ZH] 这尊石像座落在一个静谧的壁龛内，阔步前行，一只手臂高高举起。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>2</ID>
+      <DefaultText>[EN] [Inspect the statue.]
+[ZH] [仔细查看雕像]</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>3</ID>
+      <DefaultText>[EN] Judging by the style of clothing, and the cracked remnants of a beard upon the statue, [SkillCheck 0] suspects that this is the Erl of Yenwood. A lauded warrior, he was known to lead his men into battle, wielding a gleaming sabre.
+[ZH] 根据雕像的衣着样式，以及石像上胡须残破的部分，[SkillCheck 0]猜测这很可能就是望林郡伯爵。他是一位备受赞誉的战士，以带领手下冲锋陷阵闻名，总是挥舞着一把闪亮的弯刀。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>4</ID>
+      <DefaultText>[EN] Though old, the statue does not appear to have decayed as badly as some of the other objects in this place. The figure's attire is Aedyran in style, suggesting that the statue is a remnant from the Aedyran colonization.
+[ZH] 虽然年代久远，这尊石像看起来损坏得没那么严重，不像此处其他一些物品一样。这尊石像的服装是聚鹿风格，这暗示着这尊雕像是在聚鹿殖民时期遗留下来的。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>5</ID>
+      <DefaultText>[EN] [Place the sabre Resolution in the statue's grip.]
+[ZH] [把弯刀放在雕像的手里]</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>6</ID>
+      <DefaultText>[EN] [Leave.]
+[ZH] [离开]</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>7</ID>
+      <DefaultText>[EN] You hear the rattling grind of some mechanism behind the walls at the statue's back. Closer by, the sound of scraping stone precedes a nearby wall shifting out of place to reveal a doorway. 
+[ZH] 我听到在雕像后方墙壁里传来某个机关嘎嘎作响的声音。靠近处传来石块刮擦的声音，伴随着附近一堵墙移开，露出一道门口。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>8</ID>
+      <DefaultText>[EN] The statue stands in a posture of imminent action, sabre held aloft. 
+[ZH] 雕像摆出一副随时准备出击的姿势，弯刀高高举着。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>10</ID>
+      <DefaultText>[EN] [Remove the sabre.]
+[ZH] [移除弯刀]</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>11</ID>
+      <DefaultText>[EN] You pull on the sabre, but it appears to be firmly lodged in the statue's grip. Further efforts risk damage to the blade - or cuts to your palm.
+[ZH] 你想把弯刀抽出来，但它似乎已经牢牢固定在雕像的手中。进一步尝试可能导致刀刃损坏，或你的手掌被割伤。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>12</ID>
+      <DefaultText>[EN] The stone figure is covered in fading scraps of its gilded coating. It seems to have once held something in its grip. From its stance, it was likely a weapon. 
+[ZH] 这尊石像表面覆盖着斑驳褪色的镀金层。这尊雕像似乎曾经握着什么在它手中。从它的姿势来看，那很可能是武器。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>13</ID>
+      <DefaultText>[EN] The sabre slides easily into place at first, but for the last short space you find yourself having to push. You hear a hollow clunk as the statue's forearm suddenly shifts and rotates. 
+[ZH] 弯刀一开始很顺利地滑入到位，但最后那一点你费了好大劲才推进去。随着雕像的前臂突然移动并转动，你听到一个空洞的喀啦声。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+  </Entries>
+</StringTableFile>

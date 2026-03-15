@@ -1,0 +1,147 @@
+<?xml version="1.0" encoding="utf-8"?>
+<StringTableFile xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <Name>quests\companions\companion_qst_eder</Name>
+  <EntryCount>20</EntryCount>
+  <Entries>
+    <Entry>
+      <ID>0</ID>
+      <DefaultText>[EN] Fragments of a Scattered Faith
+[ZH] 信仰的碎片</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>1</ID>
+      <DefaultText>[EN] Bring Edér to speak with Maerwald.
+[ZH] 带艾德尔去和梅沃德谈谈</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>2</ID>
+      <DefaultText>[EN] Travel with Edér to the records archive.
+[ZH] 和艾德尔去看看档案记录</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>3</ID>
+      <DefaultText>[EN] Seek out the Saint's War battlefield with Edér.
+[ZH] 和艾德尔找出圣战战场</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>4</ID>
+      <DefaultText>[EN] Search the battlefield for signs of the Saint's War.
+[ZH] 在战场上寻找圣战的痕迹</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>5</ID>
+      <DefaultText>[EN] Bring the battle artifact to a cipher.
+[ZH] 把战争文物带给译灵使</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>10000</ID>
+      <DefaultText>[EN] Edér has agreed to travel with me. He seemed to have some questions he thought a Watcher might be able to answer.
+[ZH] 艾德尔同意和我一起旅行。他似乎有一些问题，觉得灵视者或许能给他解答。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>10001</ID>
+      <DefaultText>[EN] After telling Edér that I was headed for Caed Nua to see its lord, an old Watcher named Maerwald, he expressed that there were things he'd like to ask Maerwald as well.
+[ZH] 我告诉艾德尔我要去努亚堡找那儿的领主，一位叫梅沃德的老灵视者。他一听到，也表示想去问问梅沃德一些事。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>10002</ID>
+      <DefaultText>[EN] Edér believes he may be able to find more about the circumstances of his brother's death in Defiance Bay. He suggested there might be records of the Saint's War in an archive in the ducal palace.
+[ZH] 艾德尔觉得或许能在反抗湾公爵宫的档案室里找到关于圣战的纪录，从而了解更多他哥哥战死的情况。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>10003</ID>
+      <DefaultText>[EN] Edér's brother Woden fought for Readceras and died in a battle at Clîaban Rilag. He wants to see the battlefield.
+[ZH] 艾德尔的哥哥沃登为瑞德赛拉斯效力，并在卡利班·里格一役中阵亡。他想亲眼看看那片战场。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>10004</ID>
+      <DefaultText>[EN] Edér admits he isn't sure what he is looking for here. He is hoping for some sign of his brother's presence here that might provide a clue as to why he fought for Readceras.
+[ZH] 艾德尔承认他不知道自己在这里找什么。他希望找到一些他哥哥曾经在这里的迹象，也许可以提供一些他为什么为瑞德赛拉斯而战的线索。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>10005</ID>
+      <DefaultText>[EN] I found a steel ornament that once capped a standard of Readceras during the Saint's War. The object is useless by itself, but it is possible that in the hands of a cipher it could be more telling.
+[ZH] 我找到了一个为在圣战期间曾经作瑞德赛拉斯旗帜顶端的钢制装饰品。这件物品本身毫无用处，但是在译灵使手里就说不准了。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>20000</ID>
+      <DefaultText>[EN] The records keeper was unwilling to show us records from the Saint's War, citing concerns about vengeful Dyrwoodans hunting down Readceran refugees. He said things might be different were my reputation in the city stronger.
+[ZH] 档案管理员不愿意给我们看有关圣战的记录，提出担心那些想要报复的鹿林人会追杀瑞德赛拉斯难民。他说，如果我在城里的声誉更高，事情可能会有所不同。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>20001</ID>
+      <DefaultText>[EN] Dunryd Row would seem to be a promising place to go, as its cipher agents specialize in this sort of work.
+[ZH] 遁亚路看起来是个好去处，因为那里的译灵使密探的专长就在于这类事务。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>20002</ID>
+      <DefaultText>[EN] With Dunryd Row no longer an option, I may have to look to Twin Elms for the help I need.
+[ZH] 不再考虑遁亚路之后，我可能需要向双榆城寻求帮助。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>20003</ID>
+      <DefaultText>[EN] Maerwald was not in any condition to answer questions when we found him. Edér will have to decide how to proceed from here.
+[ZH] 我们找到他的时候，梅沃德的状态令其无法回答问题。艾德尔需要决定接下来怎么做。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>20004</ID>
+      <DefaultText>[EN] I approached the records keeper, but the rioting just outside the palace had him preoccupied. I will have to wait for a better time.
+[ZH] 我走近档案管理员，但宫殿外此起彼落的骚乱声让他无暇顾及我。我只好等更好的时机再来。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>30000</ID>
+      <DefaultText>[EN] We were able to confirm that Edér's brother Woden fought for Readceras, and had even met Waidwen himself prior to enlisting. But his actual reasons for doing so were lost. Edér will likely never know what inspired his brother to change his allegiance.
+[ZH] 经由查证，艾德尔的哥哥沃登曾效力于瑞德赛拉斯，甚至在入伍前还亲自见过维德温本人。但他的真正动机已经无从知晓了。艾德尔可能永远也不会知道，是什么促使他的哥哥改变了效忠对象。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>30001</ID>
+      <DefaultText>[EN] Edér has died, and his concerns will be pursued no further.
+[ZH] 艾德尔死了，他的担心也不会再继续下去了。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>30002</ID>
+      <DefaultText>[EN] It is unlikely we will be able to find a cipher capable of reading the standard piece we found in Clîaban Rilag.
+[ZH] 看起来我们是找不到译灵使来读懂我们在卡利班·里格遗迹找到的碎片了。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+  </Entries>
+</StringTableFile>

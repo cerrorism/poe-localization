@@ -1,0 +1,396 @@
+<?xml version="1.0" encoding="utf-8"?>
+<StringTableFile xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <Name>conversations\px1_00_stalwart_village\px1_00_steward_intro</Name>
+  <EntryCount>52</EntryCount>
+  <Entries>
+    <Entry>
+      <ID>1</ID>
+      <DefaultText>[EN] "My lord, you've received a letter. Delivered with some urgency, as it happens. I thought the messenger might swoon, poor dear."
+[ZH] “大人，您收到了一封信。送信的人看来相当着急，那模样我都担心她会当场昏倒，可怜的家伙。”</DefaultText>
+      <FemaleText>[EN] "My lady, you've received a letter. Delivered with some urgency, as it happens. I thought the messenger might swoon, poor dear."
+[ZH] “夫人，您收到了一封信。送信的人看来相当着急，那模样我都担心她会当场昏倒，可怜的家伙。”</FemaleText>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>2</ID>
+      <DefaultText>[EN] "It's from Stalwart. Apparently the mayor, Renengild, has heard of your success here at Caed Nua, and hopes you can be of aid to her people as well."
+[ZH] “是来自坚忍村的，看来是村长睿娜吉德听闻您在努亚堡的事迹，希望您也能帮帮她那边的百姓。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>3</ID>
+      <DefaultText>[EN] "What does Renengild want?"
+[ZH] “睿娜吉德想要什么？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>4</ID>
+      <DefaultText>[EN] "Where is Stalwart?"
+[ZH] “坚忍村在哪里？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>5</ID>
+      <DefaultText>[EN] "That's a long way for a letter."
+[ZH] “一封信跑这么远，路可真长啊。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>6</ID>
+      <DefaultText>[EN] "Stalwart is a mining community, and at one time they enjoyed a great deal of influence. Renengild hopes to reclaim old glories, I expect."
+[ZH] “坚忍村是个矿业聚落，曾经也风光一时。睿娜吉德大概是想重振当年的荣景，我想是这样。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>7</ID>
+      <DefaultText>[EN] "It seems she's intent on gaining access to Durgan's Battery. And she's offering quite the reward to anyone who can get inside." 
+[ZH] “看来她决心要进入锻钢要塞。还说谁能进去，她会给一笔可观的酬劳。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>8</ID>
+      <DefaultText>[EN] "A reward, she says! For getting into the Battery? That's a reward of its own, surely." 
+[ZH] “她说什么奖励！为了进入那个要塞？那本身就是大赏了。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>9</ID>
+      <DefaultText>[EN] Bank Node 9
+[ZH] </DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>10</ID>
+      <DefaultText>[EN] "Let us hope there are no mad Watchers, at least."
+[ZH] “只望那里没有疯掉的灵视者。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>11</ID>
+      <DefaultText>[EN] "How would I do that?" 
+[ZH] “我怎么才能做到进去？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>12</ID>
+      <DefaultText>[EN] "What is 'Durgan's Battery'?"
+[ZH] “什么是‘‘锻钢要塞’？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>13</ID>
+      <DefaultText>[EN] "Durgan's Battery? As in, the source of Durgan Steel?"
+[ZH] “锻钢要塞？就是锻钢制造的地方？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>14</ID>
+      <DefaultText>[EN] "I couldn't say, my Lord. I do know that Renengild expects that anyone entering the Battery will likely encounter spirits, much like those you were faced with here at the stronghold." 
+[ZH] “这我也说不上来，大人。不过我知道，睿娜吉德认为进入堡垒的人很可能会遭遇那些与您在这据点里对抗过的类似灵体。”</DefaultText>
+      <FemaleText>[EN] "I couldn't say, my Lady. I do know that Renengild expects that anyone entering the Battery will likely encounter spirits, much like those you were faced with here at the stronghold." 
+[ZH] “这我也说不上来，夫人。不过我知道，睿娜吉德认为进入堡垒的人很可能会遭遇那些与您在这据点里对抗过的类似灵体。”</FemaleText>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>15</ID>
+      <DefaultText>[EN] "The dwarves of the Battery fashioned Durgan Steel, and with it they crafted the finest arms and armor the Dyrwood has ever known.
+
+"But the keep has been abandoned for centuries, and none remain that know their secrets."
+[ZH] “要塞的矮人铸造了锻钢。用那钢，他们锻出鹿林历来最顶尖的武器与盔甲。
+
+“但那座要塞早就荒废几百年了，矮人的技艺也跟着失传了。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>16</ID>
+      <DefaultText>[EN] "There are many legends concerning the Battery. As the erl told it, the dwarves fought amongst themselves, each seeking to use the Battery to further his or her own ambitions." 
+[ZH] “有关要塞的传说不少。据说那时的矮人彼此争斗，人人都想利用要塞达成自己的野心──这是当时伯爵说的话。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>17</ID>
+      <DefaultText>[EN] "So not the nice kind that only you can see, but the mean kind that like to sneak up behind us."
+[ZH] “所以不仅仅是您看到他的那友善的一面，还有在我们身后潜伏着的狡诈的一面。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>18</ID>
+      <DefaultText>[EN] "Perhaps I'll pay Stalwart a visit."
+[ZH] “也许我会去坚忍村一趟。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>19</ID>
+      <DefaultText>[EN] "Sounds like this is all Stalwart's problem, not mine."
+[ZH] “听起来这整件事是坚忍村自己的问题，跟我没什么关系。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>20</ID>
+      <DefaultText>[EN] "I do enjoy vast amounts of wealth..."
+[ZH] “我确实喜欢满钵盆的感觉……”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>21</ID>
+      <DefaultText>[EN] "Entirely your decision, My Lord. And it does get very cold up there. But there is something else." 
+[ZH] “完全由您决定，大人。那地方确实冷得很，不过──还有一件事。”</DefaultText>
+      <FemaleText>[EN] "Entirely your decision, My Lady. And it does get very cold up there. But there is something else." 
+[ZH] “完全由您决定，夫人。那地方确实冷得很，不过──还有一件事。”</FemaleText>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>22</ID>
+      <DefaultText>[EN] "I should mention that, among those rumored to have answered Renengild's summons is a certain group I believe you may have an interest in." 
+[ZH] “我应该提一下，在应了睿娜吉德号召的传闻对象当中，有个某个团体，我想您或许会感兴趣。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>23</ID>
+      <DefaultText>[EN] Bank Node 23
+[ZH] </DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>24</ID>
+      <DefaultText>[EN] "I'm sure the wonders of the Battery are a marvel to behold, but if the passes through White March were to open again, it would be boon to merchants of the Republics... and the Dyrwood, of course."
+[ZH] “我相信要塞里头必然奇观处处，但若是白际山的山道能重开，对共和国那边的商人来说，那可是一大好事……当然，对鹿林也是。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>25</ID>
+      <DefaultText>[EN] "Just think- the greatest of the dwarven strongholds, ours to explore!" 
+[ZH] “想想看——矮人最伟大的要塞，就等着我们去探索！”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>26</ID>
+      <DefaultText>[EN] "Knew a fella who claimed to have a Durgan Steel axe once. We swapped it for a rusty one and he accused his wife of stealing it.
+
+"She ended up trying to cut off his manhood with the rusty axe, but looking back I bet he'd think it was funny."
+
+"I probably owe that fella an axe."
+[ZH] “我认识一个家伙，说他有一把用锻钢做的斧头做的斧头。我们偷偷把它换成一把生锈的，他还以为是他老婆偷了。
+
+“结果她拿那把生锈的斧头想要把他的命根子给剁了……不过回头想想，他大概也会觉得挺好笑的。
+
+“我大概还欠那家伙一把斧头吧。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>27</ID>
+      <DefaultText>[EN] "Be a treat to see what these northern dwarves have built. And to enjoy some good weather for a change."
+[ZH] “真想看看北方矮人造出了什么好东西。顺便也能享受一下好天气。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>28</ID>
+      <DefaultText>[EN] "Whatever happened, the Battery has been impenetrable ever since. A shame. I don't doubt that there are great treasures still within those halls."
+[ZH] “不管当年发生了什么，从此就没人能再踏进要塞里一步。真可惜。我敢说，那里头肯定还藏着不少惊人宝藏。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>29</ID>
+      <DefaultText>[EN] Bank Node 29
+[ZH] </DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>32</ID>
+      <DefaultText>[EN] "Yes, of course we'll- wait, what? But... but it's Durgan's Battery! Never mind the mines- think of the artifacts we could find!"
+[ZH] “是的，我们当然会……等等，什么？但那……那可是锻钢要塞啊！别管什么矿场了！想想我们能找到什么古物！”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>34</ID>
+      <DefaultText>[EN] "Followers of Woedica, intent on reaching Stalwart and the Battery. I do not know what they seek there, but I thought it worth mentioning, given your interest in the ruins at Defiance Bay." 
+[ZH] “娥狄卡的信徒，想要进入坚忍村和要塞。我不知道在那里他们要找些什么，但我认为这值得一提，考虑到您对反抗湾那废墟的兴趣。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>35</ID>
+      <DefaultText>[EN] "The very same! All manner of people have been trying to infiltrate the keep for years. Our own erl was much taken with the story of the Battery's fall." 
+[ZH] “就是它！各式各样的人很久以后都在尝试渗入要塞。我们的伯爵知道更多关于要塞陷落的故事。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>36</ID>
+      <DefaultText>[EN] "Go on." 
+[ZH] “继续。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>38</ID>
+      <DefaultText>[EN] "Stalwart is located within the mountain range known as the White March, which puts it several days' journey northeast of here. You'll want to wear something warm." 
+[ZH] “坚忍村位于白际山的山脉之中，从这里东北方约有几天路程。您最好穿暖点。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>39</ID>
+      <DefaultText>[EN] "People like you come few and far between. And in this case I believe Renengild is correct in suggesting that your experiences here may give you an edge." 
+[ZH] “像您这样的人，世上本就少见。这件事上，我认为睿娜吉德说得没错──您在这里的经验，或许真能派上用场。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>41</ID>
+      <DefaultText>[EN] "Now that I've delivered Renengild's message, there is also a local matter of some concern, my Lord." 
+[ZH] “既然我已经转达了睿娜吉德的请托，大人，也有一件本地的要事需要禀报。”</DefaultText>
+      <FemaleText>[EN] "Now that I've delivered Renengild's message, there is also a local matter of some concern, my Lady." 
+[ZH] “既然我已经转达了睿娜吉德的请托，夫人，也有一件本地的要事需要禀报。”</FemaleText>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>42</ID>
+      <DefaultText>[EN] Bank Node 42
+[ZH] </DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>43</ID>
+      <DefaultText>[EN] "The Torn Bannermen are a deadly fighting force, and Concelhaut himself has sent many travelers to their graves. I would caution you to stay clear of the region, if you do travel to the White March."
+[ZH] “裂旗团战力强悍，而康赛尔豪特本人也曾送不少旅人进了坟墓。如果您确实前往去白际山的话，我建议您务必避开那片区域。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>44</ID>
+      <DefaultText>[EN] "If the Torn Bannermen succeed in claiming Concelhaut's lands, they may find Caed Nua a tempting target. I fear you may have to deal with them eventually, one way or another." 
+[ZH] “但若裂旗团成功占领了康赛豪的土地，他们的下一个目标，很可能是努亚堡。我恐怕你迟早要跟他们对决的。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>45</ID>
+      <DefaultText>[EN] "Who is Concelhaut?" 
+[ZH] “康赛豪是谁？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>46</ID>
+      <DefaultText>[EN] "Do you know anything else about these mercenaries?" 
+[ZH] “你还知道其他有关这些雇佣兵的事吗？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>48</ID>
+      <DefaultText>[EN] [Leave] "Farewell."
+[ZH] [离开]“再会吧。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>49</ID>
+      <DefaultText>[EN] "Safe travels, my Lord." 
+[ZH] “大人，旅途小心。”</DefaultText>
+      <FemaleText>[EN] "Safe travels, my Lady."
+[ZH] “夫人，旅途小心。”</FemaleText>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>51</ID>
+      <DefaultText>[EN] "Greed and cruelty brought down the Battery, and now the spirits of those same dwarves roam the halls." 
+
+
+[ZH] “是贪婪与残忍毁了要塞。如今，那些矮人的魂魄还在要塞内游荡。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>52</ID>
+      <DefaultText>[EN] "A mercenary band has been sighted to the northeast. I believe they mean to take Concelhaut's tower, and I don't expect the archmage will go quietly." 
+[ZH] “有人看见，一支佣兵队正前往东北。我怀疑他们打算攻占康赛豪的塔楼，而我不认为那位大法师会坐以待毙。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>53</ID>
+      <DefaultText>[EN] "If the Bannermen succeed in their efforts, I fear they may turn their attention to Caed Nua. I will keep you apprised of the situation, my Lord." 
+[ZH] “但若裂旗团真能得手，我担心他们下一步就会盯上努亚堡。大人，我会密切关注事态发展，随时向您回报。”</DefaultText>
+      <FemaleText>[EN] "If the Bannermen succeed in their efforts, I fear they may turn their attention to Caed Nua. I will keep you apprised of the situation, my Lady." 
+[ZH] “但若裂旗团真能得手，我担心他们下一步就会盯上努亚堡。夫人，我会密切关注事态发展，随时向您回报。”</FemaleText>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>54</ID>
+      <DefaultText>[EN] "A famed archmage. I am given to understand that the Brackenbury Sanitarium puts much stock in his work, as regards the manipulation of the soul. His spells are widely circulated." 
+[ZH] “著名的大法师。我听说蕨堡区疗养院对他的研究推崇备至，尤其是在灵魂操控方面。他的法术也广为流传。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>55</ID>
+      <DefaultText>[EN] "But he is poorly regarded in many circles. Some call him a madman, or else cruel and barbarous." 
+
+The Steward pauses. "He must be very old by now. Perhaps that is why the Torn Bannermen believe they can best him."
+[ZH] “但在许多圈子里，他的名声并不怎么好。有人说他是疯子，也有人说他残忍、野蛮。”
+
+总管停顿了一下。“他如今应该年事已高。也许裂旗团正是因此才认为自己有机会胜过他。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>56</ID>
+      <DefaultText>[EN] "Concelhaut's one of the greatest wizards of our generation!" Aloth fidgets and flutters, vacillating between anxiety and excitement. He appears to be at a loss for words.
+[ZH] “康赛豪可是我们这一代最伟大的法师之一！”亚洛斯激动地搓着手，神情游移不定，既忐忑又兴奋，仿佛话都不知道该从哪句开始说起。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>57</ID>
+      <DefaultText>[EN] "Little enough, I'm afraid. The Torn Bannermen are well-supplied and well-organized, and there are rumors that they are backed by an unknown benefactor." 
+[ZH] “恐怕很少。裂旗团装备精良、组织严密，据说背后还有不知名的金主撑腰。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>58</ID>
+      <DefaultText>[EN] "They have proved remarkably effective in the past, and they are certainly a threat now." 
+[ZH] “他们过去战绩斐然，如今也无疑是一股不容忽视的威胁。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>59</ID>
+      <DefaultText>[EN] "It is not that I doubt your courage, my Lord, but Concelhaut alone boasts power of a different scale altogether to those foes you have faced thus far. Given more time, perhaps, you will match him." 
+[ZH] “大人，我并非质疑您的勇气，只是康赛豪的力量，跟您之前遇过的敌人完全不是一个层级的。或许再多一些时间，您也能与那等人物匹敌。”</DefaultText>
+      <FemaleText>[EN] "It is not that I doubt your courage, my Lady, but Concelhaut alone boasts power of a different scale altogether to those foes you have faced thus far. Given more time, perhaps, you will match him." 
+[ZH] “夫人，我并非质疑您的勇气，只是康赛豪的力量，跟您之前遇过的敌人完全不是一个层级的。或许再多一些时间，您也能与那等人物匹敌。”</FemaleText>
+      <GenderNeutralText/>
+    </Entry>
+  </Entries>
+</StringTableFile>

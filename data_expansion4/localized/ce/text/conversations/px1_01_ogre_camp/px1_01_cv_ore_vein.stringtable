@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<StringTableFile xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <Name>conversations\px1_01_ogre_camp\px1_01_cv_ore_vein</Name>
+  <EntryCount>5</EntryCount>
+  <Entries>
+    <Entry>
+      <ID>1</ID>
+      <DefaultText>[EN] Gemstones glitter between the veins of iron ore. They're deeply embedded within the cave wall, and extracting them all intact would require a hammer and chisel as well as a deft touch.
+[ZH] ​宝石在铁矿的贴图之中闪闪发光。它们深深的嵌在山洞璧里，而且如果要完整把它们取下需要锤子，凿子以及熟练的技艺。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>2</ID>
+      <DefaultText>[EN] [Use a hammer and chisel to carve the gemstones out of the wall.]
+[ZH] ​[使用锤子和凿子将宝石从墙上切下]</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>3</ID>
+      <DefaultText>[EN] [Leave.]
+[ZH] ​[离开]</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>4</ID>
+      <DefaultText>[EN] You manage to retrieve all of the gemstones without damaging any of them.
+[ZH] ​你成功的并且毫发无损的取得了所有宝石。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>5</ID>
+      <DefaultText>[EN] The chisel keeps slipping from your grip, and your careless hammer blows destroy some of the more valuable gems.
+
+Fortunately, you're able to retrieve the rest without any trouble.
+[ZH] ​你难以握紧凿子，而且在锤击时不小心毁坏了一些珍贵的宝石。
+
+幸运的是你成功的取得了剩余的宝石。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+  </Entries>
+</StringTableFile>

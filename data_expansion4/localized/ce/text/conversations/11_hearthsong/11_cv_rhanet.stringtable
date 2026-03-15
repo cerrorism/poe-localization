@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<StringTableFile xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <Name>conversations\11_hearthsong\11_cv_rhanet</Name>
+  <EntryCount>5</EntryCount>
+  <Entries>
+    <Entry>
+      <ID>1</ID>
+      <DefaultText>[EN] "You have the look of a hunter, estramor. Derwn's weapons may protect the man who seeks out misfortune - but my supplies will help you to survive out in the wilds." 
+[ZH] ​“外族人，你看起来是个猎手吧。德伦的武器或许能保护好那些总是遭遇不幸的人——但是我的东西，可以帮助你独自在野外存活下来。”</DefaultText>
+      <FemaleText>[EN] "You have the look of a hunter, estramor. Derwn's weapons may protect the woman who seeks out misfortune - but my supplies will help you to survive out in the wilds." 
+[ZH] “外族人，你看起来是个猎手吧。德伦的武器或许能保护好那些总是遭遇不幸的人——但是我的东西，可以帮助你独自在野外存活下来。”</FemaleText>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>2</ID>
+      <DefaultText>[EN] "A well-placed trap can turn the tide of any hunt. This I know well." 
+[ZH] ​“陷阱设置得好在狩猎中就可以化劣为优了。我非常清楚。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>3</ID>
+      <DefaultText>[EN] "May I see your wares?"
+[ZH] ​“我能看看你的货物吗？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>4</ID>
+      <DefaultText>[EN] "Farewell."
+[ZH] ​“再会吧。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>5</ID>
+      <DefaultText>[EN] Rhanet nods, gesturing to his goods with a sweep of his arm.
+[ZH] ​拉内特点点头，挥了挥胳膊露出他的货物。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+  </Entries>
+</StringTableFile>

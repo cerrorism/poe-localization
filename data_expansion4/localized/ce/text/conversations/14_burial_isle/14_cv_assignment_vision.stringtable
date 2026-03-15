@@ -1,0 +1,89 @@
+<?xml version="1.0" encoding="utf-8"?>
+<StringTableFile xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <Name>conversations\14_burial_isle\14_cv_assignment_vision</Name>
+  <EntryCount>10</EntryCount>
+  <Entries>
+    <Entry>
+      <ID>2</ID>
+      <DefaultText>[EN] "You have stayed true to our cause, Inquisitor, when so many others have not. For every heretic we confess, for every betrayer that burns on our pyres, new sheep continue to flock to Iovara ix Ensios. But not you. I underestimated you in the beginning, but no longer."
+[ZH] ​“当其他人的信念动摇时，你始终对我们的事业坚定不移，审判官。对于每一个忏悔的异教徒，每一个烧死的背叛者，仍会有新人蜂拥向爱欧瓦拉·伊克斯·恩希欧斯。但并不是你。我一开始低估了你，但现在再也不会了。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>4</ID>
+      <DefaultText>[EN] "You honor me, Grand Inquisitor."
+[ZH] ​“我很荣幸，大审判官。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>5</ID>
+      <DefaultText>[EN] "It is not for honor that I summoned you today, but for duty.
+
+"Too many of our own have confessed upon the wheel and the rack and the flame. Too many of our faithful have had their minds poisoned by the Creitum witch. The tide is against us now."
+[ZH] ​“我今天召唤你不是为了荣誉，而是为了使命。
+
+“我们有太多人在命运之轮上忏悔，或随风而去，或焚烧殆尽。有太多信徒的心灵被卡瑞图巫婆所毒害。现在的情势对我们不利。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>6</ID>
+      <DefaultText>[EN] "We have but one option. Iovara's following must see her exposed for what she is. She must confess her heresy before my court."
+[ZH] ​“我们只有一个选择。爱欧瓦拉的追随者们必须要看到她暴露出的本性。她必须在我的法庭上坦白其邪说。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>7</ID>
+      <DefaultText>[EN] "How would we reach her?"
+[ZH] ​“我们怎么能逮到她？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>8</ID>
+      <DefaultText>[EN] "Not in Creitum, surely. Their lord has embraced her heathen faith and protects her with his army. But in Ossionus, things would be different. 
+
+"The king of Ossionus is a sinful man. We have helped him to see the error of his ways, and now he fears for his soul. He would pay any price for absolution."
+[ZH] ​“定然不能在卡瑞图。他们的主子接受了她的异教信仰，还用军队来保护她。但是在奥希努斯，事情就不一样了。
+
+“奥希努斯的国王是个有罪的人。我们曾经帮助他看清自己方式的错误，现在他非常担心自己的灵魂的安危。为了获得赦免，他愿意付出任何价码。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>9</ID>
+      <DefaultText>[EN] "But how would we get Iovara to move to Ossionus?"
+[ZH] ​“但是我们要怎么把爱欧瓦拉带到奥希努斯去？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>10</ID>
+      <DefaultText>[EN] Thaos puts his hand on your shoulder. "You have already done much for the Inquisition. I wouldn't ask this were there any other choice..."
+[ZH] ​撒奥斯把手放在你的肩膀上。“你为了宗教法庭已经做了非常多。要是还有任何别的选择，我就不会请你这样做了……”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>11</ID>
+      <DefaultText>[EN] "You told me once that you had never met Iovara. Now you will tell me the truth."
+
+Thaos stares into your eyes. He seems never to blink. A rush of panic spreads through your body and you can feel the sweat beginning to seep through your skin.
+[ZH] ​“你以前告诉我你从来没见过爱欧瓦拉。现在你要告诉我实话。”
+
+撒奥斯盯着你的眼睛。他好像永远不会眨眼。一股恐惧的寒流迅速在你体内流窜，你能感觉到冷汗正在从你体内慢慢分泌出来。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>17</ID>
+      <DefaultText>[EN] Trigger Conv Node 17
+[ZH] </DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+  </Entries>
+</StringTableFile>

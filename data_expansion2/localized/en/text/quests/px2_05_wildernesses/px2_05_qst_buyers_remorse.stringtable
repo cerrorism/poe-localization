@@ -1,0 +1,158 @@
+<?xml version="1.0" encoding="utf-8"?>
+<StringTableFile xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <Name>quests\px2_05_wildernesses\px2_05_qst_buyers_remorse</Name>
+  <NextEntryID>1</NextEntryID>
+  <EntryCount>30</EntryCount>
+  <Entries>
+    <Entry>
+      <ID>0</ID>
+      <DefaultText>Bleak Oath</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>1</ID>
+      <DefaultText>Travel to Haddi's house.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>2</ID>
+      <DefaultText>Search the house.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>3</ID>
+      <DefaultText>Find Eska.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>4</ID>
+      <DefaultText>Confront the paladins.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>5</ID>
+      <DefaultText>Check up on Haddi.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>6</ID>
+      <DefaultText>Return to Kern.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>10000</ID>
+      <DefaultText>Angry and more than a little drunk, a Stalwart villager by the name of Kern managed to inadvertently hire a Bleak Walker paladin to resolve a long-standing feud. The matter has now escalated beyond his control.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>10001</ID>
+      <DefaultText>I met a dwarf named Kern in the Gréf's Rest. He begged me to find and stop Cevestin, a Bleak Walker paladin, before he can harm Haddi and his family. Haddi's house can be found to the east of Stalwart in Whitestone Hollow, close to a trade road. </DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>10002</ID>
+      <DefaultText>In Whitestone Hollow, I came across the scene of an apparent raid. The inhabitants' neighbors were too afraid to come inside. Perhaps I can make some sense of the remains.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>10003</ID>
+      <DefaultText>By reading Haddi's soul, I learned of the circumstances leading to his death. The trio behind the killing are intent on tracking down Haddi's son, Eska, at the mill in Dyrford and finishing the job.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>10004</ID>
+      <DefaultText>I've reached Dyrford Mill- and found Eska facing off against the Bleak Walkers inside. I doubt the paladins will appreciate the interruption.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>10005</ID>
+      <DefaultText>According to the neighbors, Haddi was recently visited by a group of heavily armed and dangerous-looking individuals. They're afraid to go inside, and have turned to me for help.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>10006</ID>
+      <DefaultText>The paladins have been dealt with. Kern will be waiting back at the Gréf's Rest in Stalwart. I'm sure he'll want an update on the situation.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>20000</ID>
+      <DefaultText>In Stalwart I spoke to Kern, a local man who confessed to having inadvertently hired a Bleak Walker to resolve a long-standing feud between himself and Haddi. Clearly things have escalated beyond his control. He begged me to resolve the matter.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>20001</ID>
+      <DefaultText>Haddi and his wife have been killed. The Bleak Walker is nowhere to be seen. There may be hints within the house as to where they've gone.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>20002</ID>
+      <DefaultText>Eska has been killed.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>30000</ID>
+      <DefaultText>Someone critical to this quest has died.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>30001</ID>
+      <DefaultText>With the paladins and Eska all dead, this matter has come to a bloody close.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>30002</ID>
+      <DefaultText>I told Kern the outcome of the battle with the Bleak Walker paladins. He was distraught at what his actions brought upon Haddi's family, and resolved to redeem himself if possible. For now, he thanked me for enacting some degree of justice.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>30003</ID>
+      <DefaultText>I told Kern the outcome of the encounter with the Bleak Walker paladins. He was very grateful to me for saving Eska's life, though he doubts the lad will ever forgive him for what befell his family.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>30004</ID>
+      <DefaultText>I decided that Bleak Walker associates could be useful, and convinced two of their number to turn on their leader. Eska hasn't survived the encounter- but I've come out of it with new allies.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>30005</ID>
+      <DefaultText>Kern was more than a little displeased to hear that I hired on the Bleak Walkers at the expense of Eska's life.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>30006</ID>
+      <DefaultText>I decided that Bleak Walker associates could be useful, and convinced two of their number to turn on their leader. Kern was pleased to hear that Eska survived the encounter.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>30007</ID>
+      <DefaultText>I slew the Bleak Walker paladins, saving Eska in the process. He was pleased to hear that Kern had paid for bringing so much death upon Eska's family- and very grateful for my intervention.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>30008</ID>
+      <DefaultText>I decided that Bleak Walker associates could be useful, and convinced two of their number to turn on their leader - much to Eska's consternation. The lad escaped unharmed, and I now have a paladin in my employ.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>30009</ID>
+      <DefaultText>Kern was more than a little displeased to hear that I hired on the Bleak Walkers at the expense of Eska's life. He even refused to pay. He came around.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>30010</ID>
+      <DefaultText>I slew the Bleak Walker paladins, saving Eska in the process. He was grateful for the rescue, though the death of his family weighed heavily on him.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>40001</ID>
+      <DefaultText>One of the locals in Whitestone Hollow was visited by ominous, armed strangers, and has not been seen since. His neighbors assume the worst.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>40002</ID>
+      <DefaultText>A home in Whitestone Hollow has become the site of a massacre. The perpetrators are long gone.</DefaultText>
+      <FemaleText />
+    </Entry>
+  </Entries>
+</StringTableFile>

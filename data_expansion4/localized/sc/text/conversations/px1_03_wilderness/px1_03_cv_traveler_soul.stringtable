@@ -1,0 +1,98 @@
+<?xml version="1.0" encoding="utf-8"?>
+<StringTableFile xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+	<Name>conversations\px1_03_wilderness\px1_03_cv_traveler_soul</Name>
+	<NextEntryID>1</NextEntryID>
+	<EntryCount>14</EntryCount>
+	<Entries>
+		<Entry>
+			<ID>1</ID>
+			<DefaultText>小径边散落着几样杂物，似乎曾经发生过一场挣扎，但现场的痕迹已被薄雪半掩。
+
+一缕灵魂精粹悬浮在寒风中。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>2</ID>
+			<DefaultText>[探出并触及灵魂精粹]</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>4</ID>
+			<DefaultText>[仔细查看区域]</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>5</ID>
+			<DefaultText>一个空背包躺在雪里，被刀刃——或是利爪——撕裂。
+
+泥泞的足迹搅乱地面，印痕呈三趾且有蹼，你数了一下，至少有十几对，皆往北方延伸。
+
+这些痕迹看来很新。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>6</ID>
+			<DefaultText>>一个空背包躺在雪里，几乎被撕成两半。
+
+泥泞踩得乱七八糟，形状与数量难辨，但足迹皆朝向北方。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>9</ID>
+			<DefaultText>灵魂碎片将你拉入一段记忆。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>11</ID>
+			<DefaultText>你叫伊伽德，从未离家超过二十哩，更遑论来到白际山这等地方——但你已一路向高处攀登了整整一周。
+
+空气太稀薄，衣物太单薄，手上粮食也只够撑三天。
+
+可你从未感觉如此良好。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>12</ID>
+			<DefaultText>自踏上旅程以来，你只昏厥过几次——而在过去，这样的发作有时一天能有好几次。
+
+但最美的，是那些梦。尽管地面冰冷坚硬，狂风尖啸难眠，每晚你仍能安然入睡，梦见雪覆群峰，那些梦境中壮丽的山峦仿佛在呼唤你。寒冷只是骨子里一种甘甜的酸痛。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>13</ID>
+			<DefaultText>而当你迎着风行走，那股酸痛渐渐蔓延，伴随着一股确信——你正在靠近他，或她。
+
+你的灵魂双胞胎。
+
+一位和你拥有同样灵魂的陌生人。是在艾欧拉少数能理解灵魂分裂之苦的人，唯一能解你折磨之人。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>14</ID>
+			<DefaultText>雪雾中，有什么东西靠近。
+
+你感到那存在宛如隔着布料传来的心跳——你知道——</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>15</ID>
+			<DefaultText>幻象骤然中断。你回过神来，只见伊伽德散落一地的行李，而他方才那份狂喜仍残留在你血液里，渐渐褪去。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>16</ID>
+			<DefaultText>[离开]</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>17</ID>
+			<DefaultText>幻象骤然中断。你回过神来，只见伊伽德散落一地的行李，而他方才那份狂喜仍残留在你血液里，渐渐褪去。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>18</ID>
+			<DefaultText>当他残余的灵魂精粹从你身上消散，他的渴望也随之溃散，最后只剩下毫无意义的死亡。</DefaultText>
+			<FemaleText/>
+		</Entry>
+	</Entries>
+</StringTableFile>

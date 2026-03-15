@@ -1,0 +1,553 @@
+<?xml version="1.0" encoding="utf-8"?>
+<StringTableFile xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <Name>conversations\prototype_2\p2_si_cliff</Name>
+  <EntryCount>78</EntryCount>
+  <Entries>
+    <Entry>
+      <ID>1</ID>
+      <DefaultText>[EN] The cliff face is blackened and melted like candle wax. There's a small outcropping overhead with what appears to be a crude nest. It looks like a challenging climb.
+[ZH] ​悬崖表面如蜡烛融化般焦黑扭曲。在高处有一块突出的岩台，上头似乎筑着个简陋的巢，看来攀上去并不容易。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>2</ID>
+      <DefaultText>[EN] [Scale the cliff.]
+[ZH] [攀爬悬崖]</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>3</ID>
+      <DefaultText>[EN] [Hurl a grappling hook to the outcropping.]
+[ZH] [抛出绳钩勾住突岩]</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>5</ID>
+      <DefaultText>[EN] [Leave.]
+[ZH] [离开]</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>6</ID>
+      <DefaultText>[EN] You take another look at the cliff. There may only be space for one person at the top.
+[ZH] ​你再看了一眼那面岩壁。上头恐怕只有一人能立足的空间。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>7</ID>
+      <DefaultText>[EN] You toss the grappling hook over the ledge, holding the attached rope with one hand. The hook lands with a satisfying clang, and you secure the line with a firm tug.
+[ZH] ​你将绳钩抛向岩台边缘，一手握住系着的绳索。钩子清脆地“当”地一声卡住，你拉了拉确认固定稳妥。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>8</ID>
+      <DefaultText>[EN] [Climb the rope.]
+[ZH] [攀绳而上]</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>23</ID>
+      <DefaultText>[EN] [Slot 0] begins climbing the smooth cliff face. The handholds, however, are few, and progress soon slows. After nearly missing a step, [Slot 0] is forced to return to the base of the cliff.
+[ZH] ​[Slot 0]开始攀爬这面光滑的悬崖，但可用的着力点极少，很快就进展迟缓。差点踏空后，[Slot 0]只得退回崖底。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>24</ID>
+      <DefaultText>[EN] [Slot 0] slowly ascends the cliff, taking advantage of crevices and spurs in the rock, and reaches the nest.
+[ZH] ​[Slot 0]慢慢沿着悬崖往上爬，善用岩缝与突起的棱角，最终登上巢穴所在的位置。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>25</ID>
+      <DefaultText>[EN] [Slot 2] slowly ascends the cliff, taking advantage of crevices and spurs in the rock, and reaches the nest.
+[ZH] ​[Slot 2]慢慢沿着悬崖往上爬，善用岩缝与突起的棱角，最终登上巢穴所在的位置。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>26</ID>
+      <DefaultText>[EN] The rope makes for a quick ascent. [Slot 2] climbs to the nest in the cliff with ease.
+[ZH] ​有了绳索辅助，攀登变得轻而易举。[Slot 2]迅速爬上悬崖边的巢穴。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>27</ID>
+      <DefaultText>[EN] [Slot 1] begins climbing the smooth cliff face. The handholds, however, are few, and progress soon slows. After nearly missing a step, [Slot 1] is forced to return to the base of the cliff.
+[ZH] ​[Slot 1]开始攀爬这面光滑的悬崖，但可用的着力点极少，很快就进展迟缓。差点踏空后，[Slot 1]只得退回崖底。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>28</ID>
+      <DefaultText>[EN] The rope makes for a quick ascent. [Slot 1] climbs to the nest in the cliff with ease.
+[ZH] ​有了绳索辅助，攀登变得轻而易举。[Slot 1]迅速爬上悬崖边的巢穴。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>29</ID>
+      <DefaultText>[EN] [Slot 1] slowly ascends the cliff, taking advantage of crevices and spurs in the rock, and reaches the nest.
+[ZH] ​[Slot 1]慢慢沿着悬崖往上爬，善用岩缝与突起的棱角，最终登上巢穴所在的位置。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>30</ID>
+      <DefaultText>[EN] The rope makes for a quick ascent. [Slot 0] climbs to the nest in the cliff with ease.
+[ZH] ​有了绳索辅助，攀登变得轻而易举。[Slot 0]迅速爬上悬崖边的巢穴。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>31</ID>
+      <DefaultText>[EN] Back at the base of the cliff, the melted rock and blackened ledge loom overhead.
+[ZH] ​你回到悬崖底下，熔蚀焦黑的岩壁与巢穴平台再次映入眼帘。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>32</ID>
+      <DefaultText>[EN] The nest is surrounded by glowing embers. Twigs and bones litter the area. An egg the size of a small keg is nestled among the detritus. It looks heavy and awkward to carry.
+[ZH] ​巢穴四周堆着炽红的余烬，杂乱地散落着树枝与骨头。巢中央有颗如小桶般巨大的蛋安稳地躺在巢材之中，模样沉重且不易携带。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>33</ID>
+      <DefaultText>[EN] [Climb back down.]
+[ZH] [向下爬]</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>34</ID>
+      <DefaultText>[EN] [Send [Slot 4].]
+[ZH] [派遣[Slot 4]]</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>35</ID>
+      <DefaultText>[EN] [Secure the egg with a rope and lower it.]
+[ZH] [用绳索绑住龙蛋并将其放下]</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>36</ID>
+      <DefaultText>[EN] [Send [Slot 0].]
+[ZH] [派遣[Slot 0]]</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>37</ID>
+      <DefaultText>[EN] [Slot 5] slowly ascends the cliff, taking advantage of crevices and spurs in the rock, and reaches the nest.
+[ZH] ​[Slot 5]慢慢沿着悬崖往上爬，善用岩缝与突起的棱角，最终登上巢穴所在的位置。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>38</ID>
+      <DefaultText>[EN] The cliff is as difficult to climb down as it was to climb up.
+[ZH] ​悬崖向下和向上都同样难爬。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>39</ID>
+      <DefaultText>[EN] [Slot 4] slowly ascends the cliff, taking advantage of crevices and spurs in the rock, and reaches the nest.
+[ZH] ​[Slot 4]慢慢沿着悬崖往上爬，善用岩缝与突起的棱角，最终登上巢穴所在的位置。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>41</ID>
+      <DefaultText>[EN] [Take the egg and climb down the cliff.]
+[ZH] [抱着蛋爬下悬崖]</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>42</ID>
+      <DefaultText>[EN] [Slot 5] ties a rope around the egg.
+[ZH] ​[Slot 5]将绳子牢牢绑在蛋上。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>43</ID>
+      <DefaultText>[EN] [Slot 1] lowers the egg with slow, steady motions. Once the prize has reached the bottom and settled into the dirt, [Slot 1] safely climbs down the cliff.
+[ZH] ​[Slot 1]一点一点慢慢放绳，稳稳地将蛋降至地面。等龙蛋稳稳落在地上后，[Slot 1]也安全地从悬崖爬了下来。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>44</ID>
+      <DefaultText>[EN] [Slot 0] ties a rope around the egg.
+[ZH] ​[Slot 0]将绳子牢牢绑在蛋上。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>45</ID>
+      <DefaultText>[EN] [Slot 0] tucks the egg under an arm and, in an amazing display of tenacity and skill, climbs to the ground safely.
+[ZH] ​[Slot 0]将蛋夹在腋下，展现出惊人的意志与技巧，稳稳地一路爬下悬崖。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>46</ID>
+      <DefaultText>[EN] The rope makes for a quick ascent. [Slot 4] climbs to the nest in the cliff with ease.
+[ZH] ​有了绳索辅助，攀登变得轻而易举。[Slot 4]迅速爬上悬崖边的巢穴。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>47</ID>
+      <DefaultText>[EN] [Send [Slot 1].]
+[ZH] [派遣[Slot 1]]</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>48</ID>
+      <DefaultText>[EN] [Send [Slot 2].]
+[ZH] [派遣[Slot 2]]</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>49</ID>
+      <DefaultText>[EN] [Slot 4] begins climbing the smooth cliff face. The handholds, however, are few, and progress soon slows. After nearly missing a step, [Slot 4] is forced to return to the base of the cliff.
+[ZH] ​[Slot 4]开始攀爬这面光滑的悬崖，但可用的着力点极少，很快就进展迟缓。差点踏空后，[Slot 4]只得退回崖底。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>51</ID>
+      <DefaultText>[EN] [Send [Slot 3].]
+[ZH] ​[派遣[Slot 3]]</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>52</ID>
+      <DefaultText>[EN] [Slot 1] ties a rope around the egg.
+[ZH] ​[Slot 1]将绳子牢牢绑在蛋上。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>53</ID>
+      <DefaultText>[EN] [Slot 2] ties a rope around the egg.
+[ZH] ​[Slot 2]将绳子牢牢绑在蛋上。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>57</ID>
+      <DefaultText>[EN] [Slot 3] ties a rope around the egg.
+[ZH] ​[Slot 3]将绳子牢牢绑在蛋上。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>58</ID>
+      <DefaultText>[EN] [Slot 5] begins climbing the smooth cliff face. The handholds, however, are few, and progress soon slows. After nearly missing a step, [Slot 5] is forced to return to the base of the cliff.
+[ZH] ​[Slot 5]开始攀爬这面光滑的悬崖，但可用的着力点极少，很快就进展迟缓。差点踏空后，[Slot 5]只得退回崖底。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>61</ID>
+      <DefaultText>[EN] The rope makes for a quick ascent. [Slot 3] climbs to the nest in the cliff with ease.
+[ZH] ​有了绳索辅助，攀登变得轻而易举。[Slot 3]迅速爬上悬崖边的巢穴。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>62</ID>
+      <DefaultText>[EN] [Slot 3] slowly ascends the cliff, taking advantage of crevices and spurs in the rock, and reaches the nest.
+[ZH] ​[Slot 3]慢慢沿着悬崖往上爬，善用岩缝与突起的棱角，最终登上巢穴所在的位置。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>63</ID>
+      <DefaultText>[EN] [Slot 4] ties a rope around the egg.
+[ZH] ​[Slot 4]将绳子牢牢绑在蛋上。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>64</ID>
+      <DefaultText>[EN] [Slot 2] begins climbing the smooth cliff face. The handholds, however, are few, and progress soon slows. After nearly missing a step, [Slot 2] is forced to return to the base of the cliff.
+[ZH] ​[Slot 2]开始攀爬这面光滑的悬崖，但可用的着力点极少，很快就进展迟缓。差点踏空后，[Slot 2]只得退回崖底。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>65</ID>
+      <DefaultText>[EN] [Slot 0] lowers the egg with slow, steady motions. Once the prize has reached the bottom and settled into the dirt, [Slot 0] safely climbs down the cliff.
+[ZH] ​[Slot 0]一点一点慢慢放绳，稳稳地将蛋降至地面。等龙蛋稳稳落在地上后，[Slot 0]也安全地从悬崖爬了下来。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>66</ID>
+      <DefaultText>[EN] [Slot 3] begins climbing the smooth cliff face. The handholds, however, are few, and progress soon slows. After nearly missing a step, [Slot 3] is forced to return to the base of the cliff.
+[ZH] ​[Slot 3]开始攀爬这面光滑的悬崖，但可用的着力点极少，很快就进展迟缓。差点踏空后，[Slot 3]只得退回崖底。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>67</ID>
+      <DefaultText>[EN] [Send [Slot 5].]
+[ZH] ​[派遣[Slot 5]]</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>68</ID>
+      <DefaultText>[EN] [Slot 0] tucks the egg under an arm and climbs down the rope to safety.
+[ZH] ​[Slot 0]将蛋夹在腋下，沿着绳子稳稳地爬下悬崖。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>69</ID>
+      <DefaultText>[EN] The descent has barely begun when [Slot 0]'s grip slips. The egg falls from [Slot 0]'s grasp, and [Slot 0] falls from the cliff. Both plummet, but the egg hits the ground first, cracking open with a wet thud. [Slot 0] lands a short distance away, groaning and getting up slowly.
+[ZH] ​才刚开始下攀，[Slot 0]就不慎手一滑。龙蛋从[Slot 0]怀中跌落，在[Slot 0]之前撞上地面，发出湿濡闷响的碎裂声。[Slot 0]也跟着坠下不远处，痛哼一声慢慢爬起来。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>70</ID>
+      <DefaultText>[EN] The rope makes for a quick ascent. [Slot 5] climbs to the nest in the cliff with ease.
+[ZH] ​有了绳索辅助，攀登变得轻而易举。[Slot 5]迅速爬上悬崖边的巢穴。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>71</ID>
+      <DefaultText>[EN] [Slot 2] lowers the egg with slow, steady motions. Once the prize has reached the bottom and settled into the dirt, [Slot 2] safely climbs down the cliff.
+[ZH] ​[Slot 2]一点一点慢慢放绳，稳稳地将蛋降至地面。等龙蛋稳稳落在地上后，[Slot 2]也安全地从悬崖爬了下来。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>72</ID>
+      <DefaultText>[EN] [Slot 3] lowers the egg with slow, steady motions. Once the prize has reached the bottom and settled into the dirt, [Slot 3] safely climbs down the cliff.
+[ZH] ​[Slot 3]一点一点慢慢放绳，稳稳地将蛋降至地面。等龙蛋稳稳落在地上后，[Slot 3]也安全地从悬崖爬了下来。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>73</ID>
+      <DefaultText>[EN] [Slot 4] lowers the egg with slow, steady motions. Once the prize has reached the bottom and settled into the dirt, [Slot 4] safely climbs down the cliff.
+[ZH] ​[Slot 4]一点一点慢慢放绳，稳稳地将蛋降至地面。等龙蛋稳稳落在地上后，[Slot 4]也安全地从悬崖爬了下来。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>74</ID>
+      <DefaultText>[EN] [Slot 5] lowers the egg with slow, steady motions. Once the prize has reached the bottom and settled into the dirt, [Slot 5] safely climbs down the cliff.
+[ZH] ​[Slot 5]一点一点慢慢放绳，稳稳地将蛋降至地面。等龙蛋稳稳落在地上后，[Slot 5]也安全地从悬崖爬了下来。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>75</ID>
+      <DefaultText>[EN] [Slot 1] tucks the egg under an arm and, in an amazing display of tenacity and skill, climbs to the ground safely.
+[ZH] ​[Slot 1]将蛋夹在腋下，展现出惊人的意志与技巧，稳稳地一路爬下悬崖。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>76</ID>
+      <DefaultText>[EN] [Slot 1] tucks the egg under an arm and climbs down the rope to safety.
+[ZH] ​[Slot 1]将蛋夹在腋下，沿着绳子稳稳地爬下悬崖。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>77</ID>
+      <DefaultText>[EN] The descent has barely begun when [Slot 1]'s grip slips. The egg falls from [Slot 1]'s grasp, and [Slot 1] falls from the cliff. Both plummet, but the egg hits the ground first, cracking open with a wet thud. [Slot 1] lands a short distance away, groaning and getting up slowly.
+[ZH] ​才刚开始下攀，[Slot 1]就不慎手一滑。龙蛋从[Slot 1]怀中跌落，在[Slot 1]之前撞上地面，发出湿濡闷响的碎裂声。[Slot 1]也跟着坠下不远处，痛哼一声慢慢爬起来。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>78</ID>
+      <DefaultText>[EN] [Slot 2] tucks the egg under an arm and, in an amazing display of tenacity and skill, climbs to the ground safely.
+[ZH] ​[Slot 2]将蛋夹在腋下，展现出惊人的意志与技巧，稳稳地一路爬下悬崖。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>79</ID>
+      <DefaultText>[EN] [Slot 2] tucks the egg under an arm and climbs down the rope to safety.
+[ZH] ​[Slot 2]将蛋夹在腋下，沿着绳子稳稳地爬下悬崖。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>80</ID>
+      <DefaultText>[EN] The descent has barely begun when [Slot 2]'s grip slips. The egg falls from [Slot 2]'s grasp, and [Slot 2] falls from the cliff. Both plummet, but the egg hits the ground first, cracking open with a wet thud. [Slot 2] lands a short distance away, groaning and getting up slowly.
+[ZH] ​才刚开始下攀，[Slot 2]就不慎手一滑。龙蛋从[Slot 2]怀中跌落，在[Slot 2]之前撞上地面，发出湿濡闷响的碎裂声。[Slot 2]也跟着坠下不远处，痛哼一声慢慢爬起来。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>81</ID>
+      <DefaultText>[EN] [Slot 3] tucks the egg under an arm and, in an amazing display of tenacity and skill, climbs to the ground safely.
+[ZH] ​[Slot 3]将蛋夹在腋下，展现出惊人的意志与技巧，稳稳地一路爬下悬崖。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>82</ID>
+      <DefaultText>[EN] [Slot 3] tucks the egg under an arm and climbs down the rope to safety.
+[ZH] ​[Slot 3]将蛋夹在腋下，沿着绳子稳稳地爬下悬崖。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>83</ID>
+      <DefaultText>[EN] The descent has barely begun when [Slot 3]'s grip slips. The egg falls from [Slot 3]'s grasp, and [Slot 3] falls from the cliff. Both plummet, but the egg hits the ground first, cracking open with a wet thud. [Slot 3] lands a short distance away, groaning and getting up slowly.
+[ZH] ​才刚开始下攀，[Slot 3]就不慎手一滑。龙蛋从[Slot 3]怀中跌落，在[Slot 3]之前撞上地面，发出湿濡闷响的碎裂声。[Slot 3]也跟着坠下不远处，痛哼一声慢慢爬起来。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>84</ID>
+      <DefaultText>[EN] [Slot 4] tucks the egg under an arm and, in an amazing display of tenacity and skill, climbs to the ground safely.
+[ZH] ​[Slot 4]将蛋夹在腋下，展现出惊人的意志与技巧，稳稳地一路爬下悬崖。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>85</ID>
+      <DefaultText>[EN] [Slot 4] tucks the egg under an arm and climbs down the rope to safety.
+[ZH] ​[Slot 4]将蛋夹在腋下，沿着绳子稳稳地爬下悬崖。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>86</ID>
+      <DefaultText>[EN] The descent has barely begun when [Slot 4]'s grip slips. The egg falls from [Slot 4]'s grasp, and [Slot 4] falls from the cliff. Both plummet, but the egg hits the ground first, cracking open with a wet thud. [Slot 4] lands a short distance away, groaning and getting up slowly.
+[ZH] ​才刚开始下攀，[Slot 4]就不慎手一滑。龙蛋从[Slot 4]怀中跌落，在[Slot 4]之前撞上地面，发出湿濡闷响的碎裂声。[Slot 4]也跟着坠下不远处，痛哼一声慢慢爬起来。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>87</ID>
+      <DefaultText>[EN] [Slot 5] tucks the egg under an arm and, in an amazing display of tenacity and skill, climbs to the ground safely.
+[ZH] ​[Slot 5]将蛋夹在腋下，展现出惊人的意志与技巧，稳稳地一路爬下悬崖。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>88</ID>
+      <DefaultText>[EN] [Slot 5] tucks the egg under an arm and climbs down the rope to safety.
+[ZH] ​[Slot 5]将蛋夹在腋下，沿着绳子稳稳地爬下悬崖。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>89</ID>
+      <DefaultText>[EN] The descent has barely begun when [Slot 5]'s grip slips. The egg falls from [Slot 5]'s grasp, and [Slot 5] falls from the cliff. Both plummet, but the egg hits the ground first, cracking open with a wet thud. [Slot 5] lands a short distance away, groaning and getting up slowly.
+[ZH] ​才刚开始下攀，[Slot 5]就不慎手一滑。龙蛋从[Slot 5]怀中跌落，在[Slot 5]之前撞上地面，发出湿濡闷响的碎裂声。[Slot 5]也跟着坠下不远处，痛哼一声慢慢爬起来。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>90</ID>
+      <DefaultText>[EN] [Send no one.]
+[ZH] ​[谁也不派]</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>91</ID>
+      <DefaultText>[EN] You step back and reevaluate your plan.
+[ZH] ​你后退并重新评估计划。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>92</ID>
+      <DefaultText>[EN] [Climb it yourself.]
+[ZH] ​[自己攀爬]</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>93</ID>
+      <DefaultText>[EN] The rope makes for a quick ascent. You climb to the nest in the cliff with ease.
+[ZH] ​有了绳索辅助，攀登变得轻而易举。你迅速爬上悬崖边的巢穴。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>94</ID>
+      <DefaultText>[EN] You slowly ascend the cliff, taking advantage of crevices and spurs in the rock, and reach the nest.
+[ZH] ​你慢慢沿着悬崖往上爬，善用岩缝与突起的棱角，最终登上巢穴所在的位置。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>95</ID>
+      <DefaultText>[EN] You begin climbing the smooth cliff face. The handholds, however, are few, and progress soon slows. After nearly missing a step, you are forced to return to the base of the cliff.
+[ZH] ​你开始攀爬这面光滑的悬崖，但可用的着力点极少，很快就进展迟缓。差点踏空后，你只得退回崖底。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>96</ID>
+      <DefaultText>[EN] You tie a rope around the egg.
+[ZH] ​你将绳子牢牢绑在蛋上。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>97</ID>
+      <DefaultText>[EN] You lower the egg with slow, steady motions. Once the prize has reached the bottom and settled into the dirt, You safely climb down the cliff.
+[ZH] ​你一点一点慢慢放绳，稳稳地将蛋降至地面。等龙蛋稳稳落在地上后，你也安全地从悬崖爬了下来。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>98</ID>
+      <DefaultText>[EN] You tuck the egg under an arm and climb down the rope to safety.
+[ZH] ​你将蛋夹在腋下，沿着绳子稳稳地爬下悬崖。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>99</ID>
+      <DefaultText>[EN] You tuck the egg under your arm and, in an amazing display of tenacity and skill, climb to the ground safely.
+[ZH] ​你将蛋夹在腋下，展现出惊人的意志与技巧，稳稳地一路爬下悬崖。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>100</ID>
+      <DefaultText>[EN] The descent has barely begun when your grip slips. The egg falls from your grasp, and you fall from the cliff. The egg hits the ground first, cracking open with a wet thud. You land a short distance away, groaning and getting up slowly.
+[ZH] ​你才刚开始下攀，就不慎手一滑。龙蛋从你怀中跌落，在你之前撞上地面，发出湿濡闷响的碎裂声。你也跟着坠下不远处，痛哼一声慢慢爬起来。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+  </Entries>
+</StringTableFile>

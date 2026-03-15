@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<StringTableFile xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+	<Name>conversations\px2_00_stalwart_village\px2_00_cv_magran_shrine</Name>
+	<NextEntryID>1</NextEntryID>
+	<EntryCount>7</EntryCount>
+	<Entries>
+
+		<Entry>
+			<ID>1</ID>
+			<DefaultText>​被灰尘覆盖的玛珈岚圣坛就在你的面前，木头烧焦的气味仍然音萦绕在空气之中。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>2</ID>
+			<DefaultText>​[把玛斯卡的锻锤放在圣坛之上]</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>3</ID>
+			<DefaultText>​[离开]</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>4</ID>
+			<DefaultText>​你周围的温度开始上升，不一会儿你就觉得好像站在一个打开的锻炉前面一样。玛斯卡的锤子开始发出红光和热。
+
+突然，圣坛周围的土地爆发出一列列的有生命的火焰——火魂怪。在天空中，有翅膀的形状们俯冲向你，从它们大张的下腭中拖出烟雾的轨迹。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>5</ID>
+			<DefaultText>​“火焰生物，退散！玛珈岚的忠诚侍从在命令你们！”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>6</ID>
+			<DefaultText>​[战斗]</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>7</ID>
+			<DefaultText>​火焰魂怪迅速化为一团灰烬，地上除了一些烧焦的痕迹外什么也没留下。然而，亚龙继续着它们的攻击。</DefaultText>
+			<FemaleText/>
+		</Entry>
+	</Entries>
+</StringTableFile>

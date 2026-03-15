@@ -1,0 +1,129 @@
+<?xml version="1.0" encoding="utf-8"?>
+<StringTableFile xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <Name>conversations\px2_05_wildernesses\px2_05_si_bog_stone_wall</Name>
+  <NextEntryID>1</NextEntryID>
+  <EntryCount>23</EntryCount>
+  <Entries>
+    <Entry>
+      <ID>1</ID>
+      <DefaultText>These sinking walls are coated in grime and vegetation. Age and muck have pried the stones apart. 
+
+Thick vines are coiled all about the lower section of the wall, bristling with thorns. But there is a section, just here, where the vines are less dense.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>2</ID>
+      <DefaultText>[Climb down.]</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>3</ID>
+      <DefaultText>[Leave.]</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>4</ID>
+      <DefaultText>You pick your way down the wall. Here and there the slick bricks threaten to foul your progress, but you're able to keep your grip long enough to reach the bottom. </DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>5</ID>
+      <DefaultText>The climb starts well enough. But a short way down, a slick stone fouls [SkillCheck 0]'s grip, sending them plummeting to the ground.
+
+With a sharp cry, [SkillCheck 0] lands in an ungainly heap atop a mass of thorny brambles.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>6</ID>
+      <DefaultText>[Use a rope for assistance.]</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>7</ID>
+      <DefaultText>You pick your way down the wall. Here and there the slick bricks threaten to foul your progress, but you're able to keep your grip long enough to reach the bottom. </DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>8</ID>
+      <DefaultText>The climb starts well enough. But a short way down, a slick stone fouls [SkillCheck 0]'s grip, sending them plummeting to the ground.
+
+With a sharp cry, [SkillCheck 0] lands in an ungainly heap atop a mass of thorny brambles.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>9</ID>
+      <DefaultText>[Hack away some of the vines.] </DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>10</ID>
+      <DefaultText>You work at dislodging the worst of the vines from the upper wall. While it contributes somewhat to the prickly carpet of vegetation waiting for you at the bottom, the path is much clearer.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>11</ID>
+      <DefaultText>The vines are firmly entrenched in and around the walls, their thorns serving to hook them in place. Try as you might, you can't muster the strength to knock them clear. </DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>12</ID>
+      <DefaultText>[Aim for a clear spot and jump down.]</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>13</ID>
+      <DefaultText>You choose a clean patch of stone, brace yourself, and leap. You land hard, but absorb the force by rolling clear.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>14</ID>
+      <DefaultText>You choose a clean patch of stone, brace yourself, and leap. You seem to have misjudged the force of your leap, however, as you come short of your target and land hard in a tangle of vines.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>15</ID>
+      <DefaultText>Your companions follow suit, joining you at the bottom with no worse than a few minor scratches.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>16</ID>
+      <DefaultText>Your companions follow suit, or at least attempt to. [SkillCheck 0] lands poorly, rolling an ankle, and falls over in a painful sprawl. </DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>17</ID>
+      <DefaultText>You make your way down without incident.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>18</ID>
+      <DefaultText>You find yourself before a large, rounded chamber, flooded with water.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>19</ID>
+      <DefaultText>This crumbling wall leads back to the upper walkway.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>20</ID>
+      <DefaultText>[Climb up.]</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>21</ID>
+      <DefaultText>You make your way up the damp, uneven stones. </DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>22</ID>
+      <DefaultText>You find yourself before a large, rounded chamber, flooded with water.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>23</ID>
+      <DefaultText>Your companions follow suit, or at least attempt to. [SkillCheck 1] lands poorly, rolling an ankle, and falls over in a painful sprawl. </DefaultText>
+      <FemaleText />
+    </Entry>
+  </Entries>
+</StringTableFile>

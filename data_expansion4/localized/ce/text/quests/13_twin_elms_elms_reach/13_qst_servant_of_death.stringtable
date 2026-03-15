@@ -1,0 +1,109 @@
+<?xml version="1.0" encoding="utf-8"?>
+<StringTableFile xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <Name>quests\13_twin_elms_elms_reach\13_qst_servant_of_death</Name>
+  <EntryCount>14</EntryCount>
+  <Entries>
+    <Entry>
+      <ID>0</ID>
+      <DefaultText>[EN] A Servant of Death
+[ZH] 死神仆从</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>1</ID>
+      <DefaultText>[EN] End the lives of the two figures from Berath's vision.
+[ZH] 终结贝拉斯幻景中的两个人的生命。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>2</ID>
+      <DefaultText>[EN] Return to Berath at Teir Evron.
+[ZH] 返回泰尔埃弗隆，去见贝拉斯。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>10000</ID>
+      <DefaultText>[EN] Berath tires of mortals evading the natural cycle of death and rebirth. He showed me two individuals in particular - a dwarven man and an elven woman - who have extended their lives for centuries.
+[ZH] 贝拉斯厌倦了凡人逃避死亡和再生的自然循环。他特别向我展示了两个人——一个矮人男人和一个精灵女人——他们都给自己延长了几个世纪的生命。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>10001</ID>
+      <DefaultText>[EN] Berath, the god of death and rebirth, showed me a vision of an elven woman and a dwarven man stopped on a road. My touch slew them, and only then was I able to continue along the path.
+
+I think this is the god's way of telling me that these two individuals have cheated death for too long. Ending their lives would no doubt please Berath.
+[ZH] 贝拉斯，死亡和重生之神，你向我展示了一个精灵女人和一个矮人男子在一条道路上停下来的幻景。我的触摸杀死了他们，而我只有这样才能沿着路径继续走下去。
+
+我认为这是神在用他的方式告诉我，这两个人骗过了死神太长时间了。毫无疑问，结束他们的生命会取悦贝拉斯。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>10002</ID>
+      <DefaultText>[EN] Archdruid Rehstin and High Ovate Erona are both dead. I can pray to Berath at Teir Evron to receive my reward.
+[ZH] 大德鲁睿斯汀和大榆贤者艾罗娜都死了。我可以在泰尔埃弗隆向贝拉斯祈祷以获得我的赏赐。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>20000</ID>
+      <DefaultText>[EN] The dwarf in the vision had an eerily ageless face and he seemed to renew himself with the blood of others. He said something about the "Ethik Nôl." When I learn who (or what) this is, he will no doubt be nearby. 
+[ZH] 幻景中面色苍老的矮人似乎在用他人的血液更新自己。他说了一些关于“无伦会”的事。如果我得知这是谁，那么他无疑就会在附近。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>20002</ID>
+      <DefaultText>[EN] The elven woman was strangely tree-like in the vision. She mentioned a place called the "Golden Grove."
+[ZH] 幻景中的这个精灵女人很奇怪地像是树的样子。她提到了一个叫“金林”的地方。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>20003</ID>
+      <DefaultText>[EN] I have killed Archdruid Rehstin, the dwarf from Berath's vision.
+[ZH] 我杀了贝拉斯幻景中的矮人大德鲁睿斯汀。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>20004</ID>
+      <DefaultText>[EN] The elf, High Ovate Erona, is now dead.
+[ZH] 精灵大榆贤者艾罗娜现在已经死了。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>20005</ID>
+      <DefaultText>[EN] The druids of the Golden Grove told me that High Ovate Erona often ventures to Elmshore in search of remedies to prolong her life. I suspect that Erona is the elven woman from the vision.
+[ZH] 金林的德鲁伊告诉我大榆贤者艾罗娜常常会冒险去榆树滨寻求补救措施以延长她的生命。我怀疑艾罗娜是幻景中的精灵女人。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>20006</ID>
+      <DefaultText>[EN] I learned that the Golden Grove is a cluster of trees at the southern end of Elms' Reach.
+[ZH] 我了解到了金林是在榆林地南部末端的一片树林。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>20007</ID>
+      <DefaultText>[EN] The Ethik Nôl reside in a cave known as "Blood Sands." It's in northern Elms' Reach, not far from the giant trees.
+[ZH] 无伦会驻留在一个被称为“血沙”的山洞里。它在榆林地区北部，离巨树不远的地方。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>30000</ID>
+      <DefaultText>[EN] Berath is pleased that both druid leaders have returned to the cycle. The god has promised me safe passage to Sun in Shadow and support in my pursuit of Thaos.
+[ZH] 贝拉斯感到高兴的是这两个德鲁伊的领导人又回到了生死轮回中。神答应我在我穿过影中阳时保我安全，并且支援我追击撒奥斯。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+  </Entries>
+</StringTableFile>

@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<StringTableFile xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <Name>conversations\07_gilded_vale\07_si_ruined_wall_down</Name>
+  <EntryCount>6</EntryCount>
+  <Entries>
+    <Entry>
+      <ID>1</ID>
+      <DefaultText>[EN] From the edge of the wall you can see an old cobblestone road turning south and the patchy trees of the Valewood. Your grappling hook and rope are still here, allowing for a relatively easy descent. 
+[ZH] ​从墙边望去，可以看到一条古老的鹅卵石路向南蜿蜒，以及谷林地稀疏的树木。你的抓钩和绳索还在这，可以让你轻松地爬下去。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>2</ID>
+      <DefaultText>[EN] Climb down.
+[ZH] 爬下去。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>3</ID>
+      <DefaultText>[EN] Stay put.
+[ZH] 留在原地。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>4</ID>
+      <DefaultText>[EN] You swing yourself over the side and pick your way back down to ground level. 
+[ZH] ​你翻过墙边，小心翼翼地往回爬到地面上。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>5</ID>
+      <DefaultText>[EN] From the edge of the wall you can see an old cobblestone road turning south and the patchy trees of the Valewood. 
+[ZH] ​从墙边望去，可以看到一条古老的鹅卵石路向南蜿蜒，以及谷林地稀疏的树木。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>6</ID>
+      <DefaultText>[EN] You swing yourself over the side and pick your way back down to ground level.
+[ZH] ​你翻过墙边，小心翼翼地往回爬到地面上。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+  </Entries>
+</StringTableFile>

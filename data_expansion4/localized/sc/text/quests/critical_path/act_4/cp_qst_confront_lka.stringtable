@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<StringTableFile xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+	<Name>quests\critical_path\act_4\cp_qst_confront_lka</Name>
+	<NextEntryID>1</NextEntryID>
+	<EntryCount>7</EntryCount>
+	<Entries>
+		<Entry>
+			<ID>0</ID>
+			<DefaultText>古老的记忆</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>4</ID>
+			<DefaultText>进入影中阳</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>5</ID>
+			<DefaultText>寻找撒奥斯</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>10000</ID>
+			<DefaultText>遵从树妖的指引，我被安全地带到了布雷斯·伊曼的深处，得到了诸神的祝福。神派我阻止撒奥斯，以免鹿林的空婴灵魂灵魂被他的女神娥狄卡吞噬。
+
+无论成败与否，我和他之间似乎都还有未尽的事宜。我脑海中的低语声愈发清晰，纵使休息也无法缓解。当我找到他时，也许我早已像梅沃德一样迷失自我。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>10004</ID>
+			<DefaultText>我从忏悔之庭顶部落了下来而没死。眼前的道路通往英格维仙的永恒监狱。如果树妖姐妹所言不虚，这条路将把我带到那个“影中阳”，也就是撒奥斯所在的地方。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>10005</ID>
+			<DefaultText>神给我的灵魂们照亮了一条黑暗中的道路。撒奥斯就在前方的某个地方。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>30000</ID>
+			<DefaultText>我找到了梦里见到的英格维仙机器。数千个鹿林人的灵魂都被吸到这儿来了。撒奥斯应该就在不远处。</DefaultText>
+			<FemaleText/>
+		</Entry>
+	</Entries>
+</StringTableFile>

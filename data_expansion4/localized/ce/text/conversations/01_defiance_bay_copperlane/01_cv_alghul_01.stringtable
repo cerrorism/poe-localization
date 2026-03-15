@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="utf-8"?>
+<StringTableFile xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <Name>conversations\01_defiance_bay_copperlane\01_cv_alghul_01</Name>
+  <EntryCount>8</EntryCount>
+  <Entries>
+    <Entry>
+      <ID>1</ID>
+      <DefaultText>[EN] This creature appears to have suffered horrific burns. Its skin is blackened, and its limbs have melted and fused. It plods stubbornly across the room. 
+[ZH] ​这个生物似乎经历了可怕的烧伤。它的皮肤被熏黑，四肢融化并扭曲在一起。它顽强地拖着残躯穿越房间。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>6</ID>
+      <DefaultText>[EN] "Hello?" 
+[ZH] “哈啰？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>7</ID>
+      <DefaultText>[EN] [Leave the creature be.]
+[ZH] [不去理会]</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>8</ID>
+      <DefaultText>[EN] The creature does not seem to register your words. 
+[ZH] ​这个生物似乎不在意你的话。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>10</ID>
+      <DefaultText>[EN] [Leave the creature be.]
+[ZH] [不去理会]</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>11</ID>
+      <DefaultText>[EN] [Shove the creature.]
+[ZH] [推挤生物]</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>12</ID>
+      <DefaultText>[EN] The creature's skin is unpleasantly yielding. It rocks slightly on its feet, and then continues on its path. 
+[ZH] ​这个生物皮肤的变形让人很不舒服。它轻轻摇了摇脚，然后继续走它的路。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>13</ID>
+      <DefaultText>[EN] "Stop that! ...I need those poor wretches for menial chores." 
+[ZH] ​“住手！……我需要那些可怜虫做些杂活。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+  </Entries>
+</StringTableFile>

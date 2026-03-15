@@ -1,0 +1,123 @@
+<?xml version="1.0" encoding="utf-8"?>
+<StringTableFile xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <Name>quests\px1_companions\px2_companion_qst_zahua</Name>
+  <NextEntryID>1</NextEntryID>
+  <EntryCount>21</EntryCount>
+  <Entries>
+    <Entry>
+      <ID>0</ID>
+      <DefaultText>Secrets of the Tacan</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>1</ID>
+      <DefaultText>Search for and pursue the spirit lion.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>3</ID>
+      <DefaultText>Retrieve the spirit's gem.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>4</ID>
+      <DefaultText>Draw sap to help protect the antelope.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>5</ID>
+      <DefaultText>Fill the waterskin with water from the waterfall.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>9</ID>
+      <DefaultText>Explore the island.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>11</ID>
+      <DefaultText>Travel to Whitestone Hollow.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>10000</ID>
+      <DefaultText>Zahua has requested that we consume some "special herbs" together in Whitestone Hollow so that we can pursue a spirit lion he believes may represent his dead master Ixepillo.
+
+The secret of becoming an enlightened Nalpazca warrior, the anitlei, died with Ixepillo. If Zahua can recover this knowledge, he may yet be able to free his people from slavery.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>10001</ID>
+      <DefaultText>The lion seems to be leading us somewhere. We must catch up with it if we are to find answers.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>10003</ID>
+      <DefaultText>The lion led us to a spirit that is trying to retrieve a gem it left on a pedestal nearby. 
+
+The bodies around the pedestal, which would seem to all belong to the spirit, may indicate the retrieval is less simple than it appears.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>10004</ID>
+      <DefaultText>We encountered a wounded antelope that would make an easy target for predators.
+
+There is a great tree to the north whose sap gives off a smell that supposedly keeps other animals at bay. 
+
+Coated with this sap, the antelope stands a better chance at surviving until its wounds heal.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>10005</ID>
+      <DefaultText>A man suffering from great thirst begged us to bring him water from a nearby waterfall, claiming that no other water will slake his thirst.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>10009</ID>
+      <DefaultText>The pond at the center of Whitestone Hollow drained, revealing a small island in its center. We should see what lies in store for Zahua there.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>10011</ID>
+      <DefaultText>Zahua mentioned a place called Whitestone Hollow east of Stalwart that he felt had some spiritual significance to him.
+
+He requested that we explore it.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>20000</ID>
+      <DefaultText>I have recovered the gem from the pedestal.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>20001</ID>
+      <DefaultText>I was able to draw the sap that the antelope requested.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>20002</ID>
+      <DefaultText>The waterfall appeared to boil my flesh as I attempted to fill the waterskin, but later proved to be an illusion. I have the water the man asked me for.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>30000</ID>
+      <DefaultText>Zahua seems to have freed himself from the grips of a past he has denied for many years.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>30001</ID>
+      <DefaultText>Zahua has left the party in pursuit of his quest, and I can no longer help him.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>30002</ID>
+      <DefaultText>Zahua has died with his journey unfulfilled.</DefaultText>
+      <FemaleText />
+    </Entry>
+    <Entry>
+      <ID>40001</ID>
+      <DefaultText>Zahua has asked that we travel into the wilderness east of Stalwart, where he encountered a place that resonated with his soul. He hopes there might be answers there that might help him fulfill his vow to free his peopel from slavery.</DefaultText>
+      <FemaleText />
+    </Entry>
+  </Entries>
+</StringTableFile>

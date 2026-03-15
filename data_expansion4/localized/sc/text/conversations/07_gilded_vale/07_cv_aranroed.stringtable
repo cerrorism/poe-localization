@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="utf-8"?>
+<StringTableFile xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+	<Name>conversations\07_gilded_vale\07_cv_aranroed</Name>
+	<NextEntryID>1</NextEntryID>
+	<EntryCount>12</EntryCount>
+	<Entries>
+		<Entry>
+			<ID>1</ID>
+			<DefaultText>“嘿说你呢！正法长克莱维派你来的？”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>2</ID>
+			<DefaultText>女人打量着你，瞇着眼对望水下传来的目光。“你来自坩埚堡，如果我没猜错。我听说你有东西给我。”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>3</ID>
+			<DefaultText>阿岚罗伊用披风内衬擦拭她的剑。“看来我们该走了。十二人众的胆子越来越大，我们不能再浪费时间了。”
+
+她大步走向等候的船只。“代我向正法长问好。你自己当心点。”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>4</ID>
+			<DefaultText>[把薇安娜的研究给她]“给。”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>5</ID>
+			<DefaultText>“告诉我沉舟堡发生什么了。”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>6</ID>
+			<DefaultText>“在这件事上你扮演什么角色？”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>7</ID>
+			<DefaultText>“好极了。我要把这送回高义爵手里，趁着还没……”
+
+听到脚步声后，她看向你的肩膀目光随即望向你身后。
+
+“太晚了。准备战斗。”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>8</ID>
+			<DefaultText>她挺直腰板。“我们要组建兵力，保卫鹿林以及我们在这里的地位。有了锻炉骑士供我们驱使，没人能阻止我们。”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>9</ID>
+			<DefaultText>“我是沉舟堡的正法长。我受命前来取回高义爵所做的研究。”
+
+她倚近了点。“你知道这份研究的内容，你可以想像我是多么想快速而悄悄地把它送回城堡。”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>10</ID>
+			<DefaultText>女人打量着你，在黑暗中瞇着眼。“你从坩埚堡来的是吧？我听说你有东西要给我。”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>11</ID>
+			<DefaultText>她瞇着眼，但最后耸耸肩。“很明显你是在帮正法长克莱维，所以我想我可以告诉你。
+
+“高义爵在那里集结军队。遗祸留下的这个烂摊子……不安、吃人的尸体遍布全鹿林——而且看这架势一时半会还停不了。十二人众正利用这机会争夺权力。”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>12</ID>
+			<DefaultText>“我会回船上去了。”</DefaultText>
+			<FemaleText/>
+		</Entry>
+	</Entries>
+</StringTableFile>

@@ -1,0 +1,235 @@
+<?xml version="1.0" encoding="utf-8"?>
+<StringTableFile xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <Name>quests\11_twin_elms_hearthsong\11_qst_hunter_brother</Name>
+  <EntryCount>32</EntryCount>
+  <Entries>
+    <Entry>
+      <ID>0</ID>
+      <DefaultText>[EN] Hunter, Brother
+[ZH] 猎人，兄弟</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>1</ID>
+      <DefaultText>[EN] Travel to the Northweald Wilderness.
+[ZH] 前往北旷野。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>2</ID>
+      <DefaultText>[EN] Search the Northweald for clues to Fîorm's fate.
+[ZH] 搜索北旷野寻找与费奥姆有关的线索。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>3</ID>
+      <DefaultText>[EN] Search the Sentinel Ridge for clues to the giant stelgaer's fate.
+[ZH] 搜索哨兵岭寻找巨型狮尾虎的下落。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>4</ID>
+      <DefaultText>[EN] Search near the Sentinel's Waterfall for clues to Fîorm's fate.
+[ZH] 搜索哨兵瀑布的周围地区，寻找与费奥姆有关的线索。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>5</ID>
+      <DefaultText>[EN] Speak with Rîdaî in the Passage of the Six.
+[ZH] 去六部长廊与瑞岱交谈。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>6</ID>
+      <DefaultText>[EN] Share your findings with the anamenfath.
+[ZH] 将你的发现告诉安纳法沙。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>7</ID>
+      <DefaultText>[EN] Speak with the anamenfath in the Passage of the Six.
+[ZH] 去六部长廊与安纳法沙交谈。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>8</ID>
+      <DefaultText>[EN] Speak with Rîdaî in the Passage of the Six.
+[ZH] 去六部长廊与瑞岱交谈。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>9</ID>
+      <DefaultText>[EN] Speak with Arthwn in the Passage of the Six.
+[ZH] 去六部长廊与阿瑟恩交谈。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>10000</ID>
+      <DefaultText>[EN] Rîdaî, a Glanfathan from a prestigious tribe, wants to know what happened to his brother Fîorm, a renowned hunter, during the blood-hunt that took him with another hunter, Arthwn, to the forests of the Northweald.
+
+Arthwn claims that Fiorm exiled himself in shame after failing to kill a giant stelgaer in their blood-hunt. Rîdaî believes that Arthwn, a member of a lower tribe, is lying for his own gain.
+[ZH] 瑞岱是来自一个名声显赫部落的格兰芬瑟人，他想查明他兄弟费奥姆的下落。费奥姆是一位有名的猎人，在和另一位猎人阿瑟恩一起于北旷野的森林中血猎仪式时失踪。
+
+阿瑟恩声称，费奥姆在无法杀死一头巨型狮尾虎后，因羞愧而自我放逐。瑞岱认为阿瑟恩在说谎，只是为了自身利益捏造说词——毕竟阿瑟恩出身低微，来自较低位的部族。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>10001</ID>
+      <DefaultText>[EN] Journeying beyond the mountain pass of the Oldsong district, Fîorm and Arthwn set together on a blood-hunt at the Northweald. Rîdaî suspects that clues to his brother's fate wait to be discovered in this forest.
+[ZH] 费奥姆和阿瑟恩血猎仪式的地点是在北旷野，那里是比遗颂区山区更远的人迹罕至的地区。瑞岱认为有可能在那座森林中发现与他兄弟有关的线索。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>10002</ID>
+      <DefaultText>[EN] I've arrived to the Northweald. It is here where Fîorm and Arthwn journeyed to hunt a fabled giant stelgaer, and where I may find clues to the events that transpired during their hunt.
+[ZH] 我已经到达了北旷野。这里就是费奥姆和阿瑟恩追猎那只传说中的巨型狮尾虎的地方，也许能在这里找到与捕猎事件有关的线索。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>10003</ID>
+      <DefaultText>[EN] I found Fîorm's corpse. His lingering essence revealed part of his last memories. In trying to kill the giant stelgaer by himself, Fîorm tricked Arthwn and fought the creature alone, dying in the attempt. 
+[ZH] 我找到了费奥姆的尸体。他滞留的灵魂精粹揭露了他最后记忆的一部分。为了能独享猎杀巨型狮尾虎的荣誉，费奥姆骗开阿瑟恩，单独与猛兽搏斗，结果败亡了。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>10004</ID>
+      <DefaultText>[EN] I've found the corpse of the giant stelgaer. It stalked atop the waterfall, and spotted Arthwn below. Then, another elf, almost assuredly Fîorm, gravely wounded it with a spear. The stelgaer fought to save its life, but died in the resulting battle.
+[ZH] 我找到了那头巨型狮尾虎的尸体。它偷偷地躲在瀑布上方，窥视着下面的阿瑟恩。此时，另一个精灵，应该就是费奥姆，用矛重伤了他。狮尾虎搏命反击，但在战斗中死了。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>10005</ID>
+      <DefaultText>[EN] I've found enough information about Fîorm's death. His brother, Rîdaî, will want to know about it. I can find him in the Passage of the Six, in the Hearthsong district of Twin Elms.
+[ZH] 我已经弄清楚费奥姆之死的来龙去脉了。他的兄弟，瑞岱，需要得知真相。我能在双榆城炉歌区的六部长廊找到他。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>10006</ID>
+      <DefaultText>[EN] I've decided to speak with the anamenfath, in the Passage of the Six of Twin Elms, to explain the events surrounding the disappearance of Fîorm during his blood-hunt with Arthwn.
+[ZH] 我决定去双榆城的六部长廊与安纳法沙谈话，告诉他费奥姆在与阿瑟恩的血猎仪式时失踪的真相。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>10007</ID>
+      <DefaultText>[EN] I've spoken before the anamenfath about what happened in the blood-hunt between Fîorm and Arthwn. Following the outcome of my investigation, the anamenfath asked me to speak again with her.
+[ZH] 我告诉了安纳法沙血猎仪式时发生在费奥姆和阿瑟恩之间的事。在我的调查出结果之后，安纳法沙请求我再去和她交谈。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>10008</ID>
+      <DefaultText>[EN] I've spoken before the anamenfath about what happened in the blood-hunt between Fîorm and Arthwn. Following the outcome of my investigation, Rîdaî asked me to speak with him.
+[ZH] 我告诉了安纳法沙血猎仪式时发生在费奥姆和阿瑟恩之间的事。在我的调查出结果之后，瑞岱请求我去与他交谈。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>10009</ID>
+      <DefaultText>[EN] I've spoken before the anamenfath about what happened in the blood-hunt between Fîorm and Arthwn. Following the outcome of my investigation, Arthwn asked me to speak with him.
+[ZH] 我告诉了安纳法沙血猎仪式时发生在费奥姆和阿瑟恩之间的事。在我的调查出结果之后，阿瑟恩请求我去与他交谈。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>20000</ID>
+      <DefaultText>[EN] Although I now have enough evidence about Fîorm's fate, perhaps there's more I can learn about the events that surround his death.
+[ZH] 虽然我已经掌握了不少与费奥姆之死有关的证据，但也许还有些我不知道的东西。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>20001</ID>
+      <DefaultText>[EN] Although I now have enough evidence about the stelgaer's fate, perhaps there's more I can learn about the events that surround its death.
+[ZH] 虽然我已经掌握了不少与狮尾虎之死有关的证据，但也许还有些我不知道的东西。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>20002</ID>
+      <DefaultText>[EN] I found Fîorm's corpse. His lingering essence revealed part of his last memories. In trying to kill the giant stelgaer by himself, Fîorm tricked Arthwn and fought the creature alone, dying in the attempt. 
+[ZH] 我找到了费奥姆的尸体。他滞留的灵魂精粹揭露了他最后记忆的一部分。为了能独享猎杀巨型狮尾虎的荣誉，费奥姆骗开阿瑟恩，单独与猛兽搏斗，结果败亡了。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>20003</ID>
+      <DefaultText>[EN] I've found the corpse of the giant stelgaer. It stalked atop the waterfall, and spotted Arthwn below. Then, another elf, almost assuredly Fîorm, gravely wounded it with a spear. The stelgaer fought to save its life, but died in the resulting battle.
+[ZH] 我找到了那头巨型狮尾虎的尸体。它偷偷地躲在瀑布上方，窥视着下面的阿瑟恩。此时，另一个精灵，应该就是费奥姆，用矛重伤了他。狮尾虎搏命反击，但在战斗中死了。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>20004</ID>
+      <DefaultText>[EN] Rîdaî mentioned that Arthwn returned to Twin Elms without Fîorm. Perhaps I can find Arthwn near the Hall of Warriors of Elm's Reach and find some answers.
+[ZH] 瑞岱曾提到阿瑟恩独自一人回到了双榆城，而费奥姆没有回来。也许我能在榆林地的勇者之殿找到阿瑟恩，并得到一些答案。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>20005</ID>
+      <DefaultText>[EN] I confronted Arthwn about his lies. The hunter, desperate to help his tribe, asked me to favor him during the trial.
+[ZH] 我直面阿瑟恩，揭穿了他的谎言。这位猎人不顾一切地要维护他部落的荣誉，请求我在审判时帮助他。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>20006</ID>
+      <DefaultText>[EN] I confronted Arthwn about his lies. The hunter, desperate to help his tribe, asked me to favor him during the trial.
+[ZH] 我直面阿瑟恩，揭穿了他的谎言。这位猎人不顾一切地要维护他部落的荣誉，请求我在审判时帮助他。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>20007</ID>
+      <DefaultText>[EN] I spoke with Arthwn in Elms' Reach. The hunter insisted that he was the one to kill the giant stelgaer at the Northweald, near a ridge atop a waterfall. According to him, Fîorm couldn't bear the thought of losing to a hunter from a lower tribe, the Twice-Split Arrows, and chose exile rather than return to Twin Elms in shame.
+[ZH] 我在榆林地里与阿瑟恩交谈。这个猎人坚持说，是他在北旷野杀死了巨型狮尾虎，具体地点是在瀑布上方的一道山脊旁。按他的说法，费奥姆不能承受败给一个来自次等的部落——裂矢部——的猎人的打击，在羞愧中选择了自我放逐而不是回到双榆城。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>30000</ID>
+      <DefaultText>[EN] I've concluded my investigation of Fîorm's disappearance and presented my position to the anamenfath. Arthwn's story was deemed true, casting him as a great hero.
+[ZH] 我已完成对费奥姆失踪事件的调查，并已将我的看法呈报给安纳法沙。阿瑟恩的说法被采信了，他是一位大英雄。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>30001</ID>
+      <DefaultText>[EN] I've concluded my investigation of Fîorm's disappearance and presented my position to the anamenfath. Rîdaî's story was deemed true, casting his brother, Fîorm, as a great hero and shaming Arthwn.
+[ZH] 我已完成对费奥姆失踪事件的调查，并已将我的看法呈报给安纳法沙。瑞岱的说法被采信了，他的兄弟费奥姆是一位大英雄，而阿瑟恩应当感到羞耻。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>30002</ID>
+      <DefaultText>[EN] I've concluded my investigation of Fîorm's disappearance and presented my position to the anamenfath. Rîdaî and Arthwn were both wrong. Fîorm's death and treachery shames his tribe, and Arthwn's lies have now sunk his own kin even lower. 
+[ZH] 我已完成对费奥姆失踪事件的调查，并已将我的看法呈报给安纳法沙。瑞岱和阿瑟恩双方皆有误。费奥姆的死与背叛，令其部族蒙羞；而阿瑟恩的谎言，如今也使他自身的族人更加卑下。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>30003</ID>
+      <DefaultText>[EN] Someone critically important to this quest has died.
+[ZH] 此任务中的某个重要人物已死亡。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+  </Entries>
+</StringTableFile>

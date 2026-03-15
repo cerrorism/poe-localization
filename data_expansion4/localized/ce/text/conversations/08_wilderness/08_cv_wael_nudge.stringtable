@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="utf-8"?>
+<StringTableFile xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <Name>conversations\08_wilderness\08_cv_wael_nudge</Name>
+  <EntryCount>7</EntryCount>
+  <Entries>
+    <Entry>
+      <ID>1</ID>
+      <DefaultText>[EN] As you take the scroll, you hear a voice. "You have found it. Now lose it again."
+[ZH] ​当你拿起卷轴时，你听到某人的声音。“你找到它了。现在，再次把它丢掉吧。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>2</ID>
+      <DefaultText>[EN] "What?"
+[ZH] ​“什么？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>3</ID>
+      <DefaultText>[EN] "High Archivist Grimda asked me to bring this back."
+[ZH] ​“大卷宗师葛琳达要我把这带回去。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>4</ID>
+      <DefaultText>[EN] "That defeats the purpose of finding it in the first place."
+[ZH] ​“那当初寻找它就没意义了。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>5</ID>
+      <DefaultText>[EN] "No! It is the beginning of finding it again."
+[ZH] ​“不！这是再次找到它的开始。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>6</ID>
+      <DefaultText>[EN] The voice laughs. "Would you appease a dwarf or a god?"
+[ZH] ​那声音笑了起来。“你是想取悦一个矮人呢，还是一位神呢？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>7</ID>
+      <DefaultText>[EN] "You think this theft was an accident?"
+
+The voice seems to shift, as if the speaker were constantly changing age, race, and sex. "My relics were never meant to stay in one place for long. They are meant to be lost and found. It is the search that gives a thing value."
+
+"Take it to the Black Meadow. Find the drake that faces east and bury it 'neath its skull."
+[ZH] ​“你觉得这次偷窃是意外？”
+
+声音似乎转变了，就好像说话者持续更变着年轻，种族和性别。“我的遗物永远不会长期停留在一个地方。它们本该频繁经历遗失和找到。给予其价值的是研究。
+
+“把卷轴带到黑草甸。找到头对着东边的龙骨然后把卷轴藏在它的头骨下。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+  </Entries>
+</StringTableFile>

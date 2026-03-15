@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="utf-8"?>
+<StringTableFile xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <Name>quests\06_stronghold\06_tsk_boss_cipher</Name>
+  <EntryCount>7</EntryCount>
+  <Entries>
+    <Entry>
+      <ID>0</ID>
+      <DefaultText>[EN] Bounty: Naroc the Prophet
+[ZH] 悬赏：先知纳罗克</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>1</ID>
+      <DefaultText>[EN] Kill Naroc and take his head.
+[ZH] 杀了纳罗克，把他的头带回来。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>2</ID>
+      <DefaultText>[EN] Bring Naroc's head to Warden Fyrgen in Caed Nua.
+[ZH] 把纳罗克的头交给努亚堡的看守人费迩艮。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>10000</ID>
+      <DefaultText>[EN] The Glanfathan exile, Naroc, has had a bounty placed on his head by several Glanfathan Tribes. He was said to be traveling to the ruins of Cilant Lîs. 
+[ZH] 纳罗克是一个格兰芬瑟流亡者，有好几个格兰芬瑟部落在悬赏要他的脑袋。据说他去了锡兰尼斯的遗迹。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>10001</ID>
+      <DefaultText>[EN] Naroc is an exiled Glanfathan cipher, condemned for his extreme views. The Glanfathans are willing to pay a good sum if I travel to Cilant Lîs and separate his head from the rest of him.
+[ZH] 纳罗克是一个流亡的格兰芬瑟译灵使，因为他的极端观点而备受谴责。格兰芬瑟人愿意支付一大笔钱让我前往锡兰尼斯并砍下他的脑袋。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>10002</ID>
+      <DefaultText>[EN] Naroc has been dealt with. All I have to do is return his head to Warden Fyrgen, and claim my bounty.
+[ZH] 纳罗克已经被除掉了。我所要做的是带着他的脑袋回去找看守人费迩艮，并拿走我的赏金。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>30000</ID>
+      <DefaultText>[EN] I claimed the bounty on Naroc.
+[ZH] 我领取了纳罗克的赏金。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+  </Entries>
+</StringTableFile>

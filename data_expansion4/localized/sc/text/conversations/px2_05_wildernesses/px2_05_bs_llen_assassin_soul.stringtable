@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="utf-8"?>
+<StringTableFile xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+	<Name>conversations\px2_05_wildernesses\px2_05_bs_llen_assassin_soul</Name>
+	<NextEntryID>1</NextEntryID>
+	<EntryCount>13</EntryCount>
+	<Entries>
+		<Entry>
+			<ID>1</ID>
+			<DefaultText>一具女人的尸体逐渐冰冷，半埋在雪中。她的死因显而易见——喉咙下方有一道狭窄的伤口。
+
+此处的精粹已然微弱，且正在迅速消散。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>2</ID>
+			<DefaultText>[探出并触及]</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>3</ID>
+			<DefaultText>[走开]</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>4</ID>
+			<DefaultText>你坠入一片冰冷的黑暗，零星的影像在你能抓住更多细节前滑过，只留下回音。
+
+接着，光芒乍现——</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>5</ID>
+			<DefaultText>阳光透过树冠的缝隙洒下，照亮了沼泽中的短暂路径。泥泞和及膝的积水让每一步都艰难异常。你的双腿早已疲惫，而旅程才刚开始。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>6</ID>
+			<DefaultText>记忆悄然逝去，你回到了熟悉的坚忍村景象。或许是你的探查惊扰了它，精粹开始消散，从你的视线中淡去。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>9</ID>
+			<DefaultText>记忆悄然逝去，你回到了熟悉的坚忍村景象。或许是你的探查惊扰了它，精粹开始消散，从你的视线中淡去。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>12</ID>
+			<DefaultText>你必须接受这份不适。很快你就会抵达河边，顺着它向北转弯。
+
+这是你心中的咒语：抵达坚忍村。找到灵视者。跟随他。取回经匣。</DefaultText>
+			<FemaleText>你必须接受这份不适。很快你就会抵达河边，顺着它向北转弯。
+
+这是你心中的咒语：抵达坚忍村。找到灵视者。跟随她。取回经匣。</FemaleText>
+		</Entry>
+		<Entry>
+			<ID>13</ID>
+			<DefaultText>杀了康赛豪的人不会轻易倒下。但若你小心行事，这任务就不会仅由你一人承担。你的主人将会对付灵视者。这只是时间问题。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>14</ID>
+			<DefaultText>然而，死去女人的旅程记忆依然萦绕在你心头。在西南方向，越过白际山，便是一片沼泽——那里有一个敌人正在等待着你。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>15</ID>
+			<DefaultText>然而，死去女人的旅程记忆依然萦绕在你心头。在西南方向，越过白际山，便是一片沼泽——那里有一个敌人正在等待着你。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>16</ID>
+			<DefaultText>[搜她的口袋]</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>17</ID>
+			<DefaultText>你只找到了一个小小的瓶子，里面装满了深色的液体。</DefaultText>
+			<FemaleText/>
+		</Entry>
+	</Entries>
+</StringTableFile>

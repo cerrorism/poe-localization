@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<StringTableFile xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+	<Name>conversations\px2_03_abbey\px2_03_cv_drowned_monk</Name>
+	<NextEntryID>1</NextEntryID>
+	<EntryCount>8</EntryCount>
+	<Entries>
+		<Entry>
+			<ID>1</ID>
+			<DefaultText>悬在半截被冰封住的骸骨上方，依稀有一道微弱的灵魂精粹在洞窟冰冷的空气中徘徊不散。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>2</ID>
+			<DefaultText>[探出并触及精粹]</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>3</ID>
+			<DefaultText>[离开]</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>4</ID>
+			<DefaultText>你让自己的灵魂将精粹包覆。记忆在你脚下化作一层薄雾，昏暗而破碎，零散的片段如暮色中漂浮的微尘般四处飘散。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>5</ID>
+			<DefaultText>你正走进一间狭长的房间。地下石壁依旧闪着微光，还沾着洪水退去后的湿气。忽然，一只手搭上你的肩膀。你听见她低声耳语。“阿瑟雷克，我不想看。”</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>6</ID>
+			<DefaultText>记忆一闪而逝，眼前只剩下一块石板。你盯着它，离墙面不过寸许之遥。你的指尖在上面划着圆圈，拨开覆在风化表面的青苔。你不确定自己触碰了多久，也许——你一直都在这么做。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>7</ID>
+			<DefaultText>一声尖叫骤然刺入你的意识。它的回音在长廊间轰鸣，钻入你的耳朵，疼痛深入脑海，像一把扭曲的匕首在里面搅动。你开始奔跑，其他人也在奔跑。你不认识他们，也记不得他们，但不知为何，他们的存在让你感到安心。是的，他们会帮你止住这痛。这噪音……你会将它杀掉。</DefaultText>
+			<FemaleText/>
+		</Entry>
+		<Entry>
+			<ID>8</ID>
+			<DefaultText>记忆中的怒火逐渐退去，你已坐在雕刻于岩石上的阶梯上。下方，数十具骸骨静静躺在结冰的水底，张着下腭，一片死寂。
+
+然而，那是什么声音？一阵低沉的隆鸣，咕噜翻涌，声势渐渐扩大，震耳欲聋。你猛地转头，惊恐地看见——水，正沿着长廊奔涌而来，推动著白色浪沫直冲向你。你坠落，张口欲喊，却只觉冰冷的水涌入口中，将你的尖叫完全吞没。</DefaultText>
+			<FemaleText/>
+		</Entry>
+	</Entries>
+</StringTableFile>

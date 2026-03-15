@@ -1,0 +1,541 @@
+<?xml version="1.0" encoding="utf-8"?>
+<StringTableFile xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <Name>conversations\px2_05_wildernesses\px2_05_si_frontal_assault</Name>
+  <EntryCount>66</EntryCount>
+  <Entries>
+    <Entry>
+      <ID>1</ID>
+      <DefaultText>[EN] A heavy wooden gate bars entry to the fort. Armored figures skulk the periphery of the flanking towers, bearing tall longbows.
+
+It would take considerable force to stage a frontal assault upon the fort.
+[ZH] ​一道沉重的木门挡在通往城堡的路上。全副武装的战士背着长弓，躲在侧翼的塔楼外围。
+
+想从下面进攻城堡的话，必须有相当的人手。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>2</ID>
+      <DefaultText>[EN] [Inspect the gate.]
+[ZH] ​[仔细查看门]</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>3</ID>
+      <DefaultText>[EN] [Leave.]
+[ZH] ​[离开]</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>4</ID>
+      <DefaultText>[EN] [Call down a cannon strike from Durgan's Battery.]
+[ZH] ​[调用锻钢要塞炮击]</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>5</ID>
+      <DefaultText>[EN] Though not a permanent structure, the fort appears remarkably sturdy. These walls could easily delay an intruding force long enough for the fort's inhabitants to rally a defense.
+[ZH] ​虽然并非是一座永久性建筑，但城堡看上去明显很结实。这些墙能抵挡一阵外来的攻击，使城堡里的人能有时间组织起防御力量。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>6</ID>
+      <DefaultText>[EN] You hear a cacophony of alarmed shouts as you approach the bridge. Dark shapes run to and fro atop the towers and walkways.
+[ZH] ​当你靠近桥边时，传来一阵嘈杂的吼叫报警声。黑色的人影不断出现在塔楼和信道上。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>9</ID>
+      <DefaultText>[EN] A line of archers forms and quickly takes aim at your company, intent on halting your progress. A volley of arrows descends upon you.
+[ZH] ​一排弓箭手出现了，迅速瞄准了你们，试图阻止你们前进。一阵箭雨向你们射来。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>10</ID>
+      <DefaultText>[EN] [Use the log for cover.]
+[ZH] ​[使用原木做掩体]</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>11</ID>
+      <DefaultText>[EN] [Fire upon the archers.]
+[ZH] ​[向弓箭手开火]</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>12</ID>
+      <DefaultText>[EN] [Rush forward to the gate.]
+[ZH] ​[冲向大门]</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>13</ID>
+      <DefaultText>[EN] You pull away from the battering ram long enough to take aim up at the fort defenders. 
+
+You fell one, then two archers. The remainder take shelter behind the fence posts.
+[ZH] ​你从原木边撤开，然后瞄准那些城堡的守卫者。
+
+你射倒了一个弓箭手，然后又是一个。其余的躲在了栏柱的后面。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>14</ID>
+      <DefaultText>[EN] You take aim, but a hail of arrows sends you back under the log for shelter before you can strike.
+
+Emboldened, the archers concentrate their fire. You feel a lancing pain in your leg as an arrow strikes you, nearly sending you to your knees.
+[ZH] ​你准备瞄准，但一阵箭雨迫使你躲在了原木下，暂时无法还击。
+
+那些射手看到此景，受到了鼓励，集中火力射来。一去箭射中了你的腿部，一阵剧痛传来，你几乎跪在地上。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>15</ID>
+      <DefaultText>[EN] You raise the log overhead, placing it between you and the deadly barrage. Arrows pepper the trunk, narrowly missing your hands. 
+[ZH] ​你举起原木，用它挡住致命的箭雨。乱箭雨点般落在树干上，你的双手居然没有中箭。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>16</ID>
+      <DefaultText>[EN] You raise the log, placing it between you and the deadly barrage. Arrows pepper the trunk, narrowly missing your hands.
+
+Under the barrage, [SkillCheck 0]'s strength flags, and for a moment the log slips. An arrow sinks into [SkillCheck 0]'s leg, hindering your progress.
+[ZH] ​你举起原木，用它挡住致命的箭雨。乱箭雨点般落在树干上，你的双手居然没有中箭。
+
+不断的箭雨下，[SkillCheck 0]的力量消耗很大，有一刻原木几乎从手中滑落。一支利箭射中了[SkillCheck 0]的腿部，阻挡了你们的前进。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>17</ID>
+      <DefaultText>[EN] Mustering your strength, you heft the log and rush forward to the gate. Arrows strike the dirt around your feet.
+
+The surprising turn of speed works in your favor. You bear the ram to the gates, and it strikes the doors with a loud crunch. 
+[ZH] ​你攒足力气，举起原木冲向大门。乱箭雨点般落在你的周围。
+
+幸好你动作快，没有受伤。你抬起原木撞向大门，发起巨响。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>18</ID>
+      <DefaultText>[EN] Mustering your strength, you heft the log and pick up your speed.
+
+But the weight takes its toll. [SkillCheck 0]'s energy flags, and an arrow finds its mark, hitting [SkillCheck 0] in the leg.
+[ZH] ​你攒足力气，抬起原木加速冲向大门。
+
+但是在重压之下，[SkillCheck 0]的力气减弱了，一支利箭破空而来，射中了[SkillCheck 0]的腿部。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>19</ID>
+      <DefaultText>[EN] You draw the log back, and rush forward once more. You hear a sharp snapping sound as the posts begin to give.
+[ZH] ​你向后退了一下，然后又向前猛冲。当门柱被撞活动时发出尖锐的爆裂声。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>20</ID>
+      <DefaultText>[EN] A sudden flurry of movement above draws your gaze. Atop the leftmost tower, a group of men is hauling a cauldron into place.
+
+They tilt it forward, aiming to spill the cauldron's contents upon your company.
+[ZH] ​上面一阵骚动吸引了你的注意力。在塔楼的最左边，一群人正拉来一口大锅。
+
+他们把锅向前倾，瞄准你的同伴把锅里的液体倒下。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>21</ID>
+      <DefaultText>[EN] A sudden spatter of dark liquid upon the ground nearby is the only warning you get before a cascade of boiling pitch pours down from above.
+[ZH] ​黑色的液体溅落在你周围的地上，你意识到敌人倒的是滚烫的沥青。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>22</ID>
+      <DefaultText>[EN] You abandon the battering ram, leaping aside just in time to avoid a cascade of boiling pitch.
+[ZH] ​你扔掉撞门用的原木，及时跳向一边，躲开了泼洒下的滚烫的沥青。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>24</ID>
+      <DefaultText>[EN] [Leap aside.]
+[ZH] ​[跳向一边]</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>25</ID>
+      <DefaultText>[EN] [Cast Bulwark Against the Elements.]
+[ZH] ​[施法元素壁障]</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>26</ID>
+      <DefaultText>[EN] [Cast Winter Wind.]
+[ZH] ​[施法冬之风]</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>27</ID>
+      <DefaultText>[EN] You cast your spell just in time. A cascade of boiling pitch pours down from above, but you go unscathed.
+[ZH] ​你及时施放出了法术。一道滚烫的沥青瀑布从天而降，好在你没有受伤。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>28</ID>
+      <DefaultText>[EN] You cast your spell just in time. A cascade of boiling pitch pours down from above, only to be halted midway by your spell. 
+
+It falls to the ground in black, frozen chunks, shattering on impact. 
+[ZH] ​你及时施放出了法术。一道滚烫的沥青瀑布从天而降，你的法术把它挡在了半空中。
+
+冻结成块状的沥青落在了地上，摔得粉碎。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>29</ID>
+      <DefaultText>[EN] You abandon the battering ram, leaping aside just in time to avoid a cascade of boiling pitch.
+[ZH] ​你扔掉撞门用的原木，及时跳向一边，躲开了泼洒下的滚烫的沥青。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>30</ID>
+      <DefaultText>[EN] You make your move an instant too late. A cascade of boiling pitch pours down, and a portion of it spatters your leading shoulder.
+[ZH] ​你的动作迟了一点。一道滚烫的沥青瀑布从天而降，你的肩膀前部溅上了一些。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>31</ID>
+      <DefaultText>[EN] You pull back from the battered doors, preparing to strike the final blow. 
+
+The fort's defenders shout orders, and several riflemen join the archers at the walls.
+[ZH] ​你从快撞开的门边稍向后撤，准备一举破门。
+
+城堡的守卫大声喊着命令，几名火枪兵加入了墙边的弓箭手队伍中。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>32</ID>
+      <DefaultText>[EN] Under a hail of arrows and gunfire, you make a final charge, and the gates give way with a great crash.
+[ZH] ​冒着箭雨和炮火，你最后撞向大门，随着“呯”的一声巨响，门开了。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>33</ID>
+      <DefaultText>[EN] [Bring up your Arcane Veil.]
+[ZH] ​[施展你的奥术壁障]</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>37</ID>
+      <DefaultText>[EN] Suddenly, there is a deafening crash, and the fort gates erupt in a cloud of splinters and mud.
+
+Under the dust and chaos, you hear shouts as the fort's defenders scramble to action.
+[ZH] ​突然，随着一声震耳欲聋的巨响，城堡的大门变成碎片，和泥浆一起飞散出去。
+
+到处是尘土，一片混乱，你听到城堡的守卫者正匆忙下着行动命令。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>38</ID>
+      <DefaultText>[EN] Your signal given, you move away from the gates. 
+
+From the direction of the Battery comes a booming roar. Startled faces peer out from the fort towers. 
+[ZH] ​发出信号后，你从门边退开了。
+
+从要塞的方向传来一阵轰鸣声。城堡塔楼里露出一张张惊愕的面孔。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>39</ID>
+      <DefaultText>[EN] At last, you come to the gate. Together, you heave the log forward, and it strikes the doors with a solid crunch.
+[ZH] ​最后，你来到了门前。你们一起抬起原木，结结实实地撞向大门。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>42</ID>
+      <DefaultText>[EN] You raise your veil, briefly distorting your view of the archers. The next hail of arrows glances harmlessly away from you. 
+[ZH] ​你揭开面罩，它使你几乎看不清对方的弓箭手。又射来一阵箭雨，但你没有受伤。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>43</ID>
+      <DefaultText>[EN] Under a hail of arrows and gunfire, you make a final charge. [SkillCheck 0] cries out in pain as an arrow hits its mark.
+
+You heave the log forward, and the gates give way with a great crash.
+[ZH] ​冒着箭雨和炮火，你最后撞向大门。[SkillCheck 0]中了一箭，痛得大叫。
+
+你抬起原木向前冲，门随着一声巨响被撞开了。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>46</ID>
+      <DefaultText>[EN] Your companions press forward, rushing to take advantage of the lull in the defenses.
+[ZH] ​你的同伴们奋力向前，乘着机会抢占有利地形。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>47</ID>
+      <DefaultText>[EN] Your companions are all but pinned under the barrage. Several arrows find their mark, and blood mingles with the churned snow and mud, marking your slow progress.
+[ZH] ​你的同伴被箭雨挡在了原地。有些人中箭了，血和雪、泥浆混在一起，你们前进的步伐变慢了。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>48</ID>
+      <DefaultText>[EN] [Cast Arkemyr's Dazzling Lights.] 
+[ZH] ​[施放亚柯弥的炫光]</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>50</ID>
+      <DefaultText>[EN] Your companions duck behind the log for cover, beset by a flurry of arrows. Scrambling to avoid the barrage, [SkillCheck 0] missteps, nearly dropping the log, but recovers.
+[ZH] ​你的同伴们弓腰躲在原木后，被纷飞的箭雨挡住了。为了躲避火力网，[SkillCheck 0]在慌乱中踏空了，几乎把原木掉落，好在又稳住了脚。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>51</ID>
+      <DefaultText>[EN] Your companions duck behind the log for cover, beset by a flurry of arrows. Scrambling to avoid the barrage, [SkillCheck 1] missteps, nearly dropping the log, but recovers.
+[ZH] ​你的同伴们弓腰躲在原木后，被纷飞的箭雨挡住了。为了躲避火力网，[SkillCheck 1]在慌乱中踏空了，几乎把原木掉落，好在又稳住了脚。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>52</ID>
+      <DefaultText>[EN] A blinding burst of lights erupts along the fort walls, prompting startled cries. You hear a shrill scream as someone loses their footing atop the bastion.
+[ZH] ​一道眩目的光芒沿城堡的城墙喷薄而出，引起一片惊惧的尖叫声。你听到失足从城堡上掉下来的人恐惧的尖叫声。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>53</ID>
+      <DefaultText>[EN] Your companions are all but pinned under the barrage. Several arrows find their mark, and blood mingles with the churned snow and mud, marking your slow progress.
+[ZH] ​你的同伴被箭雨挡在了原地。有些人中箭了，血和雪、泥浆混在一起，你们前进的步伐变慢了。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>54</ID>
+      <DefaultText>[EN] Your companions press forward, rushing to take advantage of the lull. In the chaos, [SkillCheck 0] missteps, wrenching a knee, but recovers.
+[ZH] ​你的同伴们奋力向前，乘着机会抢占有利地形。在混乱中，[SkillCheck 0]踩空了，一边膝盖扭了，好在受伤不重。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>55</ID>
+      <DefaultText>[EN] Your companions press forward, rushing to take advantage of the lull. In the chaos, [SkillCheck 1] missteps, wrenching a knee, but recovers.
+[ZH] ​你的同伴们奋力向前，乘着机会抢占有利地形。在混乱中，[SkillCheck 1]踩空了，一边膝盖扭了，好在受伤不重。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>56</ID>
+      <DefaultText>[EN] Mustering your strength, you heft the log and pick up your speed.
+
+But the weight takes its toll. [SkillCheck 1]'s energy flags, and an arrow finds its mark, hitting [SkillCheck 1] in the leg.
+[ZH] ​你攒足力气，抬起原木加速冲向大门。
+
+但是在重压之下，[SkillCheck 1]的力气减弱了，一支利箭破空而来，射中了[SkillCheck 1]的腿部。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>57</ID>
+      <DefaultText>[EN] Your companions follow suit, scrambling to safety as the pitch lands in reeking, hissing pools around you. 
+
+Unharmed, you and your companions pick up the log once more. 
+[ZH] ​你的同伴也跟着做，慌忙跑向安全处，在你们周围，都是一滩滩嘶嘶作响，冒着水汽的滚烫沥青。
+
+你和同伴们没有受伤，又一次抬起了原木。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>58</ID>
+      <DefaultText>[EN] Your companions follow suit, scrambling for safety as the pitch falls in reeking, hissing torrents around you. 
+
+Steps fouled by the bubbling tar, [SkillCheck 0] cries out in agony, struck in the shoulder by a final cascade.
+[ZH] ​你的同伴也跟着做，慌忙跑向安全处，在你们周围，都处流动着嘶嘶作响，冒着水汽的滚烫沥青。
+
+[SkillCheck 0]踩到焦油粘住了，躲闪不及，被最后一拨沥青泼溅到了肩部，因剧痛而大叫起来。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>59</ID>
+      <DefaultText>[EN] Though the burns ache fiercely, you and your companions take up the log once more, preparing to strike the final blow.
+
+The fort's defenders shout orders, and several riflemen join the archers at the walls.
+[ZH] ​忍受着灼痛，你和同伴们再次抬起原木，准备最后破门而入。
+
+城堡的守卫大声喊着命令，几名火枪兵加入了墙边的弓箭手队伍中。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>60</ID>
+      <DefaultText>[EN] Your companions follow suit, scrambling for safety as the pitch falls in reeking, hissing torrents around you. 
+
+Steps fouled by the bubbling tar, [SkillCheck 1] cries out in agony, struck in the shoulder by a final cascade.
+[ZH] ​你的同伴也跟着做，慌忙跑向安全处，在你们周围，都处流动着嘶嘶作响，冒着水汽的滚烫沥青。
+
+[SkillCheck 1]踩到焦油粘住了，躲闪不及，被最后一拨沥青泼溅到了肩部，因剧痛而大叫起来。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>61</ID>
+      <DefaultText>[EN] Your companions scramble for safety as more pitch lands in reeking, hissing pools around you.
+[ZH] ​越来越多的沥青落下，你的同伴慌忙跑向安全处，在你们周围，都是一滩滩嘶嘶作响，冒着水汽的滚烫沥青。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>62</ID>
+      <DefaultText>[EN] Your companions scramble for cover, their steps fouled by bubbling tar. Screams split the air as the pouring pitch finds more targets.
+[ZH] ​你的同伴慌忙去找掩体，冒泡的沥青焦油严重影响了他们的行动。随着越来越多的沥青泼下，痛楚的尖叫声划破了空气。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>63</ID>
+      <DefaultText>[EN] [Rally your companions, and charge towards the gate]
+[ZH] ​[集结你的同伴，一起向大门冲击]</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>64</ID>
+      <DefaultText>[EN] With a triumphant cry, you and your companions heft the battering ram and charge forward. The first wave of arrows strikes the dirt behind you.
+
+The surprising turn of speed works in your favor. You bear the ram to the gates, and it strikes the doors with a loud crunch.
+[ZH] ​随着一声欢呼，你和同伴们抬起原木向前撞去。第一拨箭雨落在你身后的土地上。
+
+幸好你动作快，没有受伤。你抬起原木撞向大门，发出吱嘎吱嘎的巨响。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>65</ID>
+      <DefaultText>[EN] [Cast Withdraw.]
+[ZH] ​[施放相位撤离]</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>66</ID>
+      <DefaultText>[EN] You cast your spell just in time. A cascade of boiling pitch pours down from above, but you go unscathed.
+[ZH] ​你及时施放出了法术。一道滚烫的沥青瀑布从天而降，好在你没有受伤。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>67</ID>
+      <DefaultText>[EN] [Shove a companion out of harm's way.]
+[ZH] ​[把一个同伴带到安全的地方]</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>68</ID>
+      <DefaultText>[EN] You have a breath's worth of time in which to decide which of your companions to leap for...
+[ZH] ​你有一息时间决定哪个同伴越过去……</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>69</ID>
+      <DefaultText>[EN] [Slot 0].
+[ZH] ​[Slot 0]。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>70</ID>
+      <DefaultText>[EN] [Slot 1].
+[ZH] ​[Slot 1]。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>71</ID>
+      <DefaultText>[EN] [Slot 2].
+[ZH] ​[Slot 2]。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>72</ID>
+      <DefaultText>[EN] [Slot 3].
+[ZH] ​[Slot 3]。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>73</ID>
+      <DefaultText>[EN] You leap forward, shoving [Specified 0] out of the line of fire. A cascade of boiling pitch pours down around you, and a portion of it spatters your leading shoulder. But [Specified 0] is unharmed.
+[ZH] ​你向前跳跃，带[Specified 0]离开了射击线。许多沸腾的沥青倒在你的周围，一部分溅射到你的前肩上。但[Specified 0]安然无恙。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>74</ID>
+      <DefaultText>[EN] Your remaining companions scramble for safety as more pitch lands in reeking, hissing pools around you.
+[ZH] ​越来越多的沥青落在你周围发臭作响的池子里，你剩余的同伴争先恐后地寻找安全地。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>75</ID>
+      <DefaultText>[EN] Your remaining companions scramble for cover, their steps fouled by bubbling tar. Screams split the air as the pouring pitch finds more targets.
+[ZH] ​你的剩余同伴在寻找掩护，他们的步子撞上冒泡的柏油。滚烫的沥青击中更多目标，尖叫声撕裂了空气。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>76</ID>
+      <DefaultText>[EN] [Slot 4].
+[ZH] ​[Slot 4]。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>77</ID>
+      <DefaultText>[EN] [Slot 5].
+[ZH] ​[Slot 5]。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+  </Entries>
+</StringTableFile>

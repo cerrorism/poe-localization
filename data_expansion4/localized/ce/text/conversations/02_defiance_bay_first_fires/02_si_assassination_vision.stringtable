@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<StringTableFile xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <Name>conversations\02_defiance_bay_first_fires\02_si_assassination_vision</Name>
+  <EntryCount>4</EntryCount>
+  <Entries>
+    <Entry>
+      <ID>1</ID>
+      <DefaultText>[EN] The words "Shall I end it for you?" ring in your ears. You find yourself gasping for breath, struggling to keep your own balance. You drop to a knee and watch as Thaos hurries out of the building. The world dims around you, the screams and clashing of weapons fading to silence. All that remains are the words.
+[ZH] ​“要我来替你结束吗？”这句话在你耳边回荡不止。你猛然喘不过气，身体摇摇欲坠。你单膝跪地，看着撒奥斯急速离开建筑。世界逐渐昏暗，尖叫与兵器碰撞声逐一远去，唯独那句话在你脑海中回响不息。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>2</ID>
+      <DefaultText>[EN] "Shall I end it for you?" Thaos stands at a pulpit high above an assembly of robed onlookers, you among them, clustered around a wide, circular pit carved of stone. 
+
+He addresses a woman bound backward over a large iron wheel overlooking the great stone maw. Many of the woman's fingers and toes are severed, and the bottoms of her feet are charred black. The skin on one side of her face looks like melted candle wax, black and red and seeping, and the angle of her back suggests a spine in ruins. Yet for all that, her expression betrays little of her anguish.
+[ZH] ​“要我来替你结束吗？”撒奥斯站在一座高坛上，面前是一群身穿长袍的听众——你也在其中，环绕着一个用石头雕成的巨大圆坑。
+
+撒奥斯对着一名被反绑于巨大铁轮上的女子发言，那铁轮悬于石坑边缘。女子的手指与脚趾多已斩断，脚底焦黑如炭，皮肤如蜡烛融化般流淌着红黑脓液，整个身体弯曲，显示出脊椎已被折断。尽管如此，她的脸上却几无痛苦之色。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>3</ID>
+      <DefaultText>[EN] Her eyes are barely open and her words come between strangled breaths, but they are steady, unbroken. "I am already at peace, Grand Inquisitor. Are you?"
+[ZH] ​她双眼微睁，语气微弱、夹杂着窒息声，但句句坚定无比，毫无动摇。“我早已平静，大审判官。你呢？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>4</ID>
+      <DefaultText>[EN] "So be it. If you desire no end, you shall have none. I find you guilty of heresy. May the eternal prison bar your soul from passage, for it is beyond redemption."
+
+He nods to a hooded attendant, who begins untying her from the wheel.
+[ZH] ​“那就如此。你若不求终结，我便不予终结。我宣判妳亵渎信仰。愿永恒囚笼封禁你的灵魂，永不转生，因妳的灵魂无可救赎。”
+
+他朝身旁戴兜帽的助手点头，他便开始解开女子绑在刑轮上的束缚。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+  </Entries>
+</StringTableFile>

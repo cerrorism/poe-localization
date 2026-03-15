@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<StringTableFile xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <Name>conversations\06_stronghold\06_bs_visitor_war_vet</Name>
+  <EntryCount>2</EntryCount>
+  <Entries>
+    <Entry>
+      <ID>1</ID>
+      <DefaultText>[EN] "Good to see you, my Lord. This is a fine home you have built for yourself." 
+[ZH] ​“很高兴见到你，大人。你为自己造的家很漂亮。”</DefaultText>
+      <FemaleText>[EN] "Good to see you, my Lady. This is a fine home you have built for yourself." 
+[ZH] “很高兴见到你，大人。你为自己造的家很漂亮。”</FemaleText>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>2</ID>
+      <DefaultText>[EN] "This keep brings back many memories..." 
+[ZH] ​“这要塞唤起许多回忆……”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+  </Entries>
+</StringTableFile>

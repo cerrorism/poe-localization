@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<StringTableFile xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <Name>conversations\02_defiance_bay_first_fires\03_cv_ff_diplomat_vailian_female_01</Name>
+  <EntryCount>4</EntryCount>
+  <Entries>
+    <Entry>
+      <ID>2</ID>
+      <DefaultText>[EN] "Being assigned to the embassy in Defiance Bay is an immense honor."
+[ZH] “被分配到反抗湾的大使馆是一种莫大的荣耀。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>3</ID>
+      <DefaultText>[EN] "The Republics will more than welcome any of Defiance Bay's animancers if animancy were to be banned."
+[ZH] “如果铸魂学被禁止，共和国不会再欢迎反抗湾的铸魂师。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>4</ID>
+      <DefaultText>[EN] "What passes for 'Vailian' cuisine in this city is pathetic."
+[ZH] “在这个城市里受瓦利亚人待见的是可怜的事。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>9</ID>
+      <DefaultText>[EN] "Local politics only matter if they disrupt the flow of trade."
+[ZH] “当地政策只在乎他们是否扰乱了贸易。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+  </Entries>
+</StringTableFile>

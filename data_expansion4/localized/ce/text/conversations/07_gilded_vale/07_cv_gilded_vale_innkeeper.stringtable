@@ -1,0 +1,512 @@
+<?xml version="1.0" encoding="utf-8"?>
+<StringTableFile xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <Name>conversations\07_gilded_vale\07_cv_gilded_vale_innkeeper</Name>
+  <EntryCount>72</EntryCount>
+  <Entries>
+    <Entry>
+      <ID>1</ID>
+      <DefaultText>[EN] "Oh! Greetings and welcome to the Black Hound Inn." The innkeeper bows her head curtly. 
+[ZH] “喔！欢迎光临黑猎犬旅店。”旅店老板微微鞠躬。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>2</ID>
+      <DefaultText>[EN] "Please, sit where you like. Would you like a drink? Or a room? We have two available at the moment. I'm afraid we can't offer much by way of a good meal today." She sighs. "Unless you're fond of cold porridge." 
+[ZH] “请随便坐，要喝点什么吗？还是需要房间？我们现在有两间空房。很抱歉，今天的伙食可能不太好。”她叹了口气。“除非你喜欢吃冷麦片粥。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>3</ID>
+      <DefaultText>[EN] "I'd like a room, please." 
+[ZH] “我想住间房。谢了。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>4</ID>
+      <DefaultText>[EN] "You only serve porridge?" 
+[ZH] “你们这里只得粥吃？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>5</ID>
+      <DefaultText>[EN] "It isn't by choice, I assure you! We used to serve some of the finest meals in the Dyrwood. We've had a damnable run of luck, is all. It's been a bad season for the crops, and we're running low on supplies." 
+[ZH] “我保证，这也是没办法的事！以前我们可是提供鹿林最好的餐点。只是我们最近运气不太好，今年收成不好，物资也快用完了。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>6</ID>
+      <DefaultText>[EN] "I could try to find him for you." 
+[ZH] “我可以帮你找他。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>7</ID>
+      <DefaultText>[EN] "Really?" Her face brightens. "I'd be grateful to you if you did. He was traveling through the Valewood. It's probably nothing - a broken wheel, maybe. But I do worry." 
+[ZH] “真的吗？”她的脸亮了起来。“如果你能这么做真是感激不尽。他本是要横穿谷林地。那可能不是出了什么大事儿——也许，只是车轮坏了吧。但我还是很担心。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>8</ID>
+      <DefaultText>[EN] [Lie] "I think I may have run across him. I'm afraid he fell victim to some bandits in the Valewood."
+[ZH] [说谎]“我好像有遇过他。我恐怕他遇害了，死在谷林地的强盗手里。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>9</ID>
+      <DefaultText>[EN] The innkeeper gasps, covering her mouth with a hand. "Oh, poor Tenfrith! I knew I should have sent someone else. But he insisted. 'I must have the best ingredients!' he said." She sniffs. "He was always so particular." 
+[ZH] 旅店老板倒吸了一口气，伸出一只手摀住了嘴巴。“哦，可怜的腾弗里斯！我早就知道该派别人去的，可是他坚持要自己去。他说‘我一定要用最好的食材！’” 她抽了抽鼻子。“他总是这么挑剔。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>10</ID>
+      <DefaultText>[EN] "I see. I had other questions." 
+[ZH] “我明白了。我问点别的吧。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>11</ID>
+      <DefaultText>[EN] "Hello again. Anything I can do for you? We still have rooms open, and it's never too early for a drink." 
+[ZH] “嘿，又见面了。有什么需要帮忙的吗？我们还有空房，而且现在喝一杯也不嫌早喔。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>12</ID>
+      <DefaultText>[EN] The innkeeper wipes her eyes discreetly, sniffing. "Oh, i-it's you. Hello, again. Would you like something?" 
+[ZH] 旅店老板偷偷抹了抹眼泪，抽了抽鼻子。“啊，是、是你啊。你好，又见面了。要点什么吗？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>13</ID>
+      <DefaultText>[EN] "Hello, and welcome to the-" The innkeeper looks up. "Oh! It's you! Tenfrith told us what you did for him. It's such a relief to have him back! I can't thank you enough."
+[ZH] “嗨，欢迎光临——”旅店老板抬起头。“咦？是你啊！腾弗里斯说你帮了大忙，真是太谢谢你了！他总算回来了，我们可真是松了一口气。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>14</ID>
+      <DefaultText>[EN] "Consider yourself a favorite of the house. Discounts on drinks, rooms... Tenfrith said he wanted to whip up something nice for you. He's already back to work in the kitchen." She laughs. "So, what would you like?" 
+[ZH] “请把你当做是本店的贵客吧。酒水和房间都便宜些……腾弗里斯说要亲自下厨招待你，这会儿估计在厨房里忙活呢。”她笑了笑。“那么，你想要什么呢？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>15</ID>
+      <DefaultText>[EN] "I'd like a room, please." 
+[ZH] “我想住间房。谢了。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>16</ID>
+      <DefaultText>[EN] "Could I see what you have for sale?" 
+[ZH] “我能看看你都卖些什么东西吗？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>17</ID>
+      <DefaultText>[EN] "Could I see what you have for sale?" 
+[ZH] “我能看看你都卖些什么东西吗？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>18</ID>
+      <DefaultText>[EN] The innkeeper smiles brightly at you. "Hello again. Come to rest your feet a while?" 
+[ZH] 旅店老板笑得灿烂，向你打招呼。“哟，又是你啊！进来歇歇脚吧？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>19</ID>
+      <DefaultText>[EN] "I'd like to buy a round for the fine fellows over there." 
+[ZH] “我要请那边那三位好汉喝一杯。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>20</ID>
+      <DefaultText>[EN] "Fine fellows? You're having me on. Any more fighting and I'll have to ban Sweynur from the inn entirely." The innkeeper frowns. "Until then, it's six copper pieces for the lot." 
+[ZH] “好汉？你别逗我了。再打架我就要把斯维努尔赶出去了。”旅店老板皱起眉头。“那，总共六个铜币。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>21</ID>
+      <DefaultText>[EN] "That'll be six copper pieces." 
+[ZH] “六个铜币就好。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>22</ID>
+      <DefaultText>[EN] [Give 6cp.] "Here you are." 
+[ZH] [付6铜币]“给你。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>23</ID>
+      <DefaultText>[EN] "Please, if I can just get them talking, I might be able to convince them to stop harassing the miller."
+[ZH] “求求你，让我跟他们说说话，我或许能说服他们别再骚扰磨坊主了。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>24</ID>
+      <DefaultText>[EN] [Leave] "Never mind, then. I'll be going." 
+[ZH] [离开]“那就算了。我走了。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>25</ID>
+      <DefaultText>[EN] The innkeeper studies you warily a moment, then sighs. "Well, that's all right, then. Here. Three drinks for the three fools. You get them off Trumbel's back and maybe he'll be a little less stingy with his supplies."
+[ZH] 旅店老板上下打量了你一番，然后叹了一口气。“唔，那好吧。给，三杯酒给三头蠢货。你把他们带离塔贝尔，说不定他就能在供货方面稍稍不那么抠门了吧。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>26</ID>
+      <DefaultText>[EN] "Right, then. Here - three drinks for three fools. Just take care with them. They're a hot-tempered bunch." 
+[ZH] “好嘞，三杯酒给三头蠢货。小心点他们，脾气很暴躁。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>27</ID>
+      <DefaultText>[EN] "Is he a dwarf? Dark hair, beard? He didn't survive the trip." 
+[ZH] “他是个矮人吗？黑头发黑胡子的那个？这趟旅途他没活下来。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>28</ID>
+      <DefaultText>[EN] "That's him!" The innkeeper gasps, covering her mouth with a hand. "Oh, poor Tenfrith! I knew I should have sent someone else. But he always insisted. 'I must have the best ingredients!', he'd say." She sniffs. "He was always so particular." 
+[ZH] “那就是他！”旅店老板倒吸了一口气，伸出一只手摀住了嘴巴。“哦，可怜的腾弗里斯！我早就知道该派别人去的，可是他坚持要自己去。他说‘我一定要用最好的食材！’” 她抽了抽鼻子。“他总是这么挑剔。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>29</ID>
+      <DefaultText>[EN] "Of course. We keep them nice and tidy." 
+[ZH] “当然。我们对他们那么好。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>30</ID>
+      <DefaultText>[EN] "Certainly! You're always welcome." 
+[ZH] “当然。别客气。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>31</ID>
+      <DefaultText>[EN] "Of course. We're running a little short on goods these days, but we ought to have more soon." 
+[ZH] “当然。我们最近材料有点短缺，但是我们很快就能拿到更多的。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>32</ID>
+      <DefaultText>[EN] "I'm sure you'll find something to your liking. We have the finest cook in the Dyrwood." 
+[ZH] “保证你吃的满意。我们这儿的厨师可是鹿林最好的。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>33</ID>
+      <DefaultText>[EN] She sighs again."I've only just taken over from the last owner, myself. I don't know what I'll do if he doesn't turn up." 
+[ZH] 她又叹了口气。“我自己才刚从前任老板那里接手，我不知道他要是再不出现，我该怎么办。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>34</ID>
+      <DefaultText>[EN] "I sent Tenfrith up north to stock up. Tenfrith's our cook, you see. An artist with a good roast. But it's been days since he was supposed to return, and we haven't seen any sign of him." 
+[ZH] “我派了腾弗里斯去北边采购。他是我们的厨师，做的烤肉简直是一绝。可是，他早就该回来了，我们却连他的影子都没看到。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>35</ID>
+      <DefaultText>[EN] "You see him safely home and I think everyone in here would sing your praises. Nobody much likes my porridge." 
+[ZH] “你要是能把他安全送回来，这儿的人都会感激不尽。没人喜欢我的粥。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>36</ID>
+      <DefaultText>[EN] "I don't know how we'll manage now... We don't have much to offer these days, but Tenfrith's cooking drew in folks from miles around." She wipes away a tear. "Thank you for letting me know. I've got some savings tucked away... Maybe we can hold a service for him." 
+[ZH] “我不知道我们现在该怎么办……我们现在能提供的东西不多，但腾弗里斯的厨艺吸引了方圆几十里的人。”她擦了擦眼泪。“谢谢你告诉我这件事。我攒了一些积蓄……也许我们可以为他举行一场追悼会。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>38</ID>
+      <DefaultText>[EN] "Of course. What can I do for you?" 
+[ZH] “当然。有什么能为你效劳的？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>39</ID>
+      <DefaultText>[EN] [Leave] "Farewell." 
+[ZH] [离开]“再会吧。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>40</ID>
+      <DefaultText>[EN] "You mentioned something about a cook?" 
+[ZH] “你刚才说厨师什么来着？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>41</ID>
+      <DefaultText>[EN] "Yes, that'd be Tenfrith. I sent him north for supplies, and he hasn't come back yet. Bad enough that we have nothing to feed our guests, but I'm starting to worry about him." 
+[ZH] “是啊，就是那个叫腾弗里斯的。我派他去北方采购，结果到现在还没回来。客人没东西吃已经够糟糕了，我现在还开始担心他了。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>44</ID>
+      <DefaultText>[EN] "I'd like to know more about the Black Hound." 
+[ZH] “我想知道更多关于黑猎犬的事。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>45</ID>
+      <DefaultText>[EN] "Really? Well, let me see... The actual building's been here for years, but the Black Hound's fairly new. We get a lot of new faces in here, too. Fewer than we used to, I'll admit." 
+[ZH] “真的？嗯，让我想想……这栋建筑本身已经存在多年了，但黑猎犬是最近才有的。我们这里也来了许多新面孔。坦白说，比以前少了。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>46</ID>
+      <DefaultText>[EN] "I used to work the tables, actually, until the old owner up and left. Nobody's sure what happened to him. Even left his poor hound behind. That's the name, see - the Black Hound? It's still sitting upstairs pining after him. Poor old girl." 
+[ZH] “我以前其实是负责侍桌，直到前老板突然离开。没有人知道他发生了什么事，连他可怜的猎犬都留下了。你看，这名字就是这么来的——黑猎犬？它仍然坐在楼上思念他。可怜的狗狗。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>47</ID>
+      <DefaultText>[EN] "Tenfrith's the big draw. I'm sure we'll get the big crowds back again in no time." 
+[ZH] “腾弗里斯是我们店的招牌。他的手艺绝对能吸引更多客人回来。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>48</ID>
+      <DefaultText>[EN] "Place ended up in my hands somehow." She laughs. "My very own inn. A lot of hard work involved, but it's been worth it so far." 
+[ZH] “于是这地方不知怎的就最终落在我的手上了。”她笑了笑。“我自己的旅店啊。我们一起不知道耗费了多少心血，但是到目前为止都是值得的。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>49</ID>
+      <DefaultText>[EN] "I used to work the tables, actually, until the old owner up and left. Nobody's sure what happened to him. Even left his poor hound behind." She smiles. "I'm glad it's found a new master. Was a bit sad, watching her pine all day." 
+[ZH] “我以前其实是负责侍桌，直到前老板突然离开。没有人知道他发生了什么事，连他可怜的猎犬都留下了。”她微笑着说。“很高兴它有新主人了，看着整天等待着真是让人心酸。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>50</ID>
+      <DefaultText>[EN] "Just so you know, with what happened to the miller, we've had to raise our store prices. We aren't getting in any more grain for a while." She sighs. "Poor Trumbel..." 
+[ZH] “跟你说个事，磨坊出事了，我们店里的粮食价格不得不涨一涨。我们这段时间没有充裕的粮食。”她叹了口气。“可怜的塔贝尔……”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>51</ID>
+      <DefaultText>[EN] "You can have a look, if you've got the coin." 
+[ZH] “有钱的话就来看看吧。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>52</ID>
+      <DefaultText>[EN] "Sure thing. We've been able to drop our prices some, just so you know." She smiles. "Suppose Trumbel's having more luck over at the mill." 
+[ZH] “好啊。我们可以为你打个折扣。”她微笑着说。“希望塔贝尔在磨坊里运气好点儿。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>53</ID>
+      <DefaultText>[EN] "Say, I think I've heard of you. Just came into town, right? I hear good things." She smiles brightly. 
+[ZH] “嘿，我好像听说过你。刚来镇上吧？听说你人不错。”她笑得很灿烂。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>54</ID>
+      <DefaultText>[EN] She blinks at you. "Say, I think I've heard of you. Just came into town, right?" She glances nervously behind you. "W-well, welcome, anyhow. This is a quiet place. We keep to ourselves." 
+[ZH] 她冲你眨了眨眼睛。“嘿，我好像听说过你。刚来镇上吧？”她紧张地往你身后看了一眼。“呃……总之，欢迎你。我们这个地方很安静。我们与世无争。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>55</ID>
+      <DefaultText>[EN] "I heard you could help me find some reliable help." 
+[ZH] “听说你这里可以帮我找点可靠的人手。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>56</ID>
+      <DefaultText>[EN] "Hm? ...Oh! Well, I wouldn't say I can speak from experience, but we do have certain sorts coming by looking for work from time to time. If you want to hire someone on, I'd be happy to send them your way." 
+[ZH] “嗯？……哦！嗯，我不敢说我有经验，但我们确实不时有人来这里找工作。如果你想雇佣谁，我很乐意介绍他给你。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>57</ID>
+      <DefaultText>[EN] "Let me see what I have to work with." 
+[ZH] “让我看看我这里有什么人选。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>58</ID>
+      <DefaultText>[EN] "Maybe later." 
+[ZH] “以后吧。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>59</ID>
+      <DefaultText>[EN] "As you like. Anything else I can do for you?" 
+[ZH] “随你所愿。我能为你做些什么？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>60</ID>
+      <DefaultText>[EN] "I could use some reliable help. Do you know of anyone looking for work?"
+[ZH] “我需要一些可靠的帮手。你知道有谁在找工作么？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>61</ID>
+      <DefaultText>[EN] "I'd like to hire some help." 
+[ZH] “我想雇个帮手。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>62</ID>
+      <DefaultText>[EN] "Sure thing. Let me see who came by..." 
+[ZH] “好啊。我想想谁可以……”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>63</ID>
+      <DefaultText>[EN] "What's the story with that dog upstairs?" 
+[ZH] “楼上那只狗是怎么回事？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>64</ID>
+      <DefaultText>[EN] "Oh, that poor thing. She's still waiting on the old owner of the place. Thing is, I don't think he's coming back. It's been a long time, now. We've tried our best, but with things how they are, we don't have much attention to spare for a hound." 
+[ZH] “哦，那只可怜的狗狗。它还在等着这个地方的老主人。说实话，我可不觉得他会回来了。都这么久了，我们能做的都做了，但现在这种情况，我们没有太多余力去照顾一只狗。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>65</ID>
+      <DefaultText>[EN] "I used to work the tables, actually, until the old owner up and left. Nobody's sure what happened to him. Even left his poor hound behind." 
+[ZH] “我以前其实是负责侍桌，直到前老板突然离开。没有人知道他发生了什么事，连他可怜的猎犬都留下了。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>66</ID>
+      <DefaultText>[EN] "And then some monster killed the poor thing. Can you believe it? Who does something so terrible?" Pasca shakes her head. "I suppose we'll keep the name, even so." 
+[ZH] “后来有个禽兽杀死了那只可怜的狗狗。你敢相信吗？谁会做出这么可怕的事？”帕丝卡摇摇头说。“我想，我们还是会保留店名。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>68</ID>
+      <DefaultText>[EN] "Can't we skip the payment? It's for a good cause." 
+[ZH] “我们何不先讲讲价钱？这也是正事。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>69</ID>
+      <DefaultText>[EN] "Oh, no you don't. I've been fooled often enough. Giving them a jolly evening's worth is hardly a 'good cause'." Pasca laughs. "However they convinced you, believe me, it's not worth the copper pieces." 
+[ZH] “我才不干呢，我可不是第一次被骗了。陪他们玩一晚上可不是什么‘好事’。”帕丝卡笑了。“不管他们怎么说服你，我告诉你，这事儿不值得。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>70</ID>
+      <DefaultText>[EN] Pasca eyes you a moment, then sighs. "Oh, all right. I know you're one to speak true. Suppose it's only fair, what with them harvesting the grain and all. Here you are, then." 
+[ZH] 帕丝卡看了你一会儿，叹了口气。“哦，好吧。我想你说的没错。希望对大家都好，希望有他们在可以收获全部粮食。那，给你。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>71</ID>
+      <DefaultText>[EN] "I sent Tenfrith up north to stock up. Tenfrith's our cook, you see. An artist with a good roast. But it's been days since he was supposed to return, and we haven't seen any sign of him." 
+[ZH] “我派了腾弗里斯去北边采购。他是我们的厨师，做的烤肉简直是一绝。可是，他早就该回来了，我们却连他的影子都没看到。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>73</ID>
+      <DefaultText>[EN] Aloth looks at you and shakes his head quickly.
+[ZH] 亚洛斯看着你，连忙摇头。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>74</ID>
+      <DefaultText>[EN] Aloth opens his mouth but seems to reconsider. "Nothing for me, thanks."
+[ZH] 亚洛斯张开嘴想说什么但欲言又止。“我就不用了，多谢。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>75</ID>
+      <DefaultText>[EN] "Consider yourself a favorite of the house. Discounts on drinks, rooms... Tenfrith said he wanted to whip up something nice for you. He's already back to work in the kitchen." She laughs. "So, what would you like?"
+[ZH] “请把你当做是本店的贵客吧。酒水和房间都便宜些……腾弗里斯说要亲自下厨招待你，这会儿估计在厨房里忙活呢。”她笑了笑。“那么，你想要什么呢？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>76</ID>
+      <DefaultText>[EN] "He won't be returning. I've seen to that."
+[ZH] “他不会回来的，我确保这点。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>77</ID>
+      <DefaultText>[EN] "Y-you... what?" Pasca takes a stumbling step back from the counter. "H-help! Guards! Everyone! This man's a murderer!"
+[ZH] “你……你在说什么？”帕丝卡跌跌撞撞地从柜台处后退了一步。“救命啊！卫兵！来人！这个男人是杀人犯！”</DefaultText>
+      <FemaleText>[EN] "Y-you... what?" Pasca takes a stumbling step back from the counter. "H-help! Guards! Everyone! This woman's a murderer!"
+[ZH] “你……你在说什么？”帕丝卡跌跌撞撞地从柜台处后退了一步。“救命啊！卫兵！来人！这个女人是杀人犯！”</FemaleText>
+      <GenderNeutralText/>
+    </Entry>
+  </Entries>
+</StringTableFile>

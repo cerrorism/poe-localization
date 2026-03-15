@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="utf-8"?>
+<StringTableFile xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <Name>quests\06_stronghold\06_tsk_boss_ogre</Name>
+  <EntryCount>7</EntryCount>
+  <Entries>
+    <Entry>
+      <ID>0</ID>
+      <DefaultText>[EN] Bounty: Nalrend the Wise
+[ZH] 悬赏：智者纳伦德</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>1</ID>
+      <DefaultText>[EN] Kill Nalrend the Wise and take his head.
+[ZH] 杀死智者纳伦德，把他的头带回来。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>2</ID>
+      <DefaultText>[EN] Return Nalrend's head to Warden Fyrgen at Caed Nua.
+[ZH] 把纳伦德的头交给努亚堡的看守人费迩艮。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>10000</ID>
+      <DefaultText>[EN] The ogre shaman known as Nalrend the Wise is believed to have a new lair somewhere in Elmshore. There's a bounty being offered for his head.
+[ZH] 据说被称为智者纳伦德的巨魔萨满在榆树滨某处有一个新巢穴。有一份悬赏要他的脑袋。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>10001</ID>
+      <DefaultText>[EN] Nalrend the Wise, an ogre shaman, has been terrorizing the countryside around Elmshore. A reward's been offered for anyone who can kill him and bring back his head as proof of the deed.
+[ZH] 智者纳伦德，一个巨魔萨满，一直恐吓着榆树滨周边乡镇。能够杀掉他并带回头颅的人可以得到奖赏。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>10002</ID>
+      <DefaultText>[EN] Nalrend is dead. I can claim my bounty once I return his head to Warden Fyrgen.
+[ZH] 纳伦德死了。我可以把他的头带给看守人费迩艮并拿到赏金。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>30000</ID>
+      <DefaultText>[EN] I claimed the bounty on Nalrend the Wise.
+[ZH] 我领取了智者纳伦德的赏金。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+  </Entries>
+</StringTableFile>

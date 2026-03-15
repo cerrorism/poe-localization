@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="utf-8"?>
+<StringTableFile xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <Name>conversations\px1_00_stalwart_village\px1_00_cv_lafda_loot_chest</Name>
+  <EntryCount>10</EntryCount>
+  <Entries>
+    <Entry>
+      <ID>1</ID>
+      <DefaultText>[EN] Carvings dedicated to Ondra adorn every inch of this large wooden chest. Its lid appears firmly secured even with no latch or locking mechanism in sight.
+[ZH] ​这个大盒子的每一寸都用昂德拉的木雕装饰。虽然没看见什么栓或者锁，它的盖子仍然锁得牢牢的。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>2</ID>
+      <DefaultText>[EN] The chest seems old, its wood cracked and bleached by the passage of time, but the edges of the lid are less faded - it appears to have been handled recently and often. Before you can take a closer look, an acolyte snaps around to face you.
+[ZH] ​这个盒子看起来很旧，它的木头由于时间的推移而开裂和褪色，但是它盖子的边缘却没有那么褪色——看起来它最近被人经常使用。你还没来得及细看，一个助祭就转过来面对着你。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>3</ID>
+      <DefaultText>[EN] [Inspect the chest.]
+[ZH] ​[仔细查看箱子]</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>4</ID>
+      <DefaultText>[EN] [Try to open the chest.]
+[ZH] ​[试着打开箱子]</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>5</ID>
+      <DefaultText>[EN] [Leave.]
+[ZH] ​[离开]</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>6</ID>
+      <DefaultText>[EN] You reach out to open the chest. An acolyte reacts immediately. "Don't touch that!" His voice cracks like a whip. The other acolytes look at him as if to urge some composure. He frowns. "I mean to say, that's sacred to Ondra. Please, leave it alone."
+[ZH] ​你伸手打开箱子。一个助祭立刻反应过来。“别碰它！”他的声音尖利地就像条鞭子。另外一个助祭看着他似乎想让他镇定一些。他皱着眉头。“我的意思是，这对昂德拉是很神圣的。请不要打搅它。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>7</ID>
+      <DefaultText>[EN] "Don't touch that!" His voice cracks like a whip. The other acolytes look at him as if to urge some composure. He frowns. "I mean to say, that's sacred to Ondra. Please, leave it alone."
+[ZH] ​“别碰它！”他的声音尖利地就像条鞭子。另外一个助祭看着他似乎想让他镇定一些。他皱着眉头。“我的意思是，这对昂德拉是很神圣的。请不要打搅它。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>8</ID>
+      <DefaultText>[EN] You reach out to open the chest. The acolyte reacts immediately. "As I said, only faithful of the goddess can touch it. The will of Ondra protects it."
+[ZH] ​你伸手打开箱子。一个助祭立刻反应过来。“就像我说的那样，只有女神的忠实信徒才可以碰她昂德拉女神的意志护佑它。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>9</ID>
+      <DefaultText>[EN] You move closer to the chest. The acolyte reacts immediately. "As I said, only faithful of the goddess can touch it. The will of Ondra protects it."
+[ZH] ​你走近箱子。助祭立刻反应过来。“就像我说的那样，只有女神的忠实信徒才可以碰她昂德拉女神的意志护佑它。”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>10</ID>
+      <DefaultText>[EN] The chest seems old, its wood cracked and bleached by the passage of time. Before you can take a closer look, an acolyte snaps around to face you.
+[ZH] ​这个盒子看起来很旧，它的木头由于时间的推移而开裂和褪色，但是它盖子的边缘却没有那么褪色——看起来它最近被人经常使用。你还没来得及细看，一个助祭就转过来面对着你。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+  </Entries>
+</StringTableFile>

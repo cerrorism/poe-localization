@@ -1,0 +1,105 @@
+<?xml version="1.0" encoding="utf-8"?>
+<StringTableFile xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <Name>quests\07_gilded_vale\07_tsk_late_for_dinner</Name>
+  <EntryCount>14</EntryCount>
+  <Entries>
+    <Entry>
+      <ID>0</ID>
+      <DefaultText>[EN] Late for Dinner
+[ZH] 迟来的晚餐</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>1</ID>
+      <DefaultText>[EN] Find Tenfrith.
+[ZH] 找到腾弗里斯。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>2</ID>
+      <DefaultText>[EN] Speak with the innkeeper at the Black Hound Inn.
+[ZH] 与黑猎犬旅店的店主谈谈。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>10000</ID>
+      <DefaultText>[EN] The Black Hound Inn in Gilded Vale has lost its beloved cook.
+[ZH] 饰金谷黑猎犬旅店里的一位有名厨师失踪了。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>10001</ID>
+      <DefaultText>[EN] Much like the rest of the town, Gilded Vale's inn has seen better days. It doesn't get much business, but the inn's master chef usually draws in a small but steady amount of visitors - that is, until his recent disappearance during a routine trip north for supplies. The innkeeper has suggested he might have come to harm on the road through the Valewood, and is seeking aid in seeing the chef safely returned. 
+[ZH] 就跟饰金谷的其他地方一样，这里的旅馆也早已辉煌不再。旅馆生意寥寥，不过店里大厨的手艺通常会吸引来一些稳定的客人。然而，就在最近，他的一次北上采购的途中失踪了。旅店老板认为他可能在穿越谷林地的路上遇到了危险，因此正在寻求帮助，希望能够安全地把大厨带回来。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>10002</ID>
+      <DefaultText>[EN] Tenfrith was very grateful for my assistance in freeing him from captivity in the bandit camp. He suggested I speak with the innkeeper at the Black Hound Inn in Gilded Vale, who is in a better position to reward me for my efforts. 
+[ZH] 腾弗里斯非常感谢我把他从强盗营救了出来。他提议我去饰金谷黑猎犬旅店找老板，说老板可以更好地酬谢我的帮忙。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>30000</ID>
+      <DefaultText>[EN] Tenfrith has been killed. 
+[ZH] 腾弗里斯被杀了。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>30001</ID>
+      <DefaultText>[EN] I rescued the dwarf Tenfrith from the grip of hungry bandits. He was very grateful for my assistance, and suggested I stop by the Black Hound Inn in Gilded Vale for a reward.
+[ZH] 我从饥饿的强盗手中救出了矮人腾弗里斯。他很感激我的援手，建议我去饰金谷的黑猎犬旅店领取报酬。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>30002</ID>
+      <DefaultText>[EN] I told Pasca, the innkeeper at the Black Hound Inn, that Tenfrith fell to the bandits of the Valewood. She was distraught, and rather pessimistic about the inn's chances.
+[ZH] 我告诉旅店老板帕丝卡，腾弗里斯落入了谷林地的强盗手中。她心烦意乱，担心着旅店以后的命运。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>30003</ID>
+      <DefaultText>[EN] Pasca, the innkeeper at the Black Hound Inn, was very grateful for my help in getting Tenfrith back safely. She's promised me a discount on both food and lodging in return for my assistance.
+[ZH] 黑猎犬旅店的老板帕丝卡非常感谢我能把腾弗里斯安全地带回来。她许诺我在饮食和住宿方面都可以优惠，以此做为对我的回报。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>30004</ID>
+      <DefaultText>[EN] I told Pasca, the innkeeper at the Black Hound Inn, that Tenfrith was killed during his journey through the Valewood. She was distraught to hear of it, and rather pessimistic as to the Black Hound Inn's chances for recovery.
+[ZH] 我告诉黑猎犬旅店的老板帕丝卡，腾弗里斯在穿越谷林地的路上遇害了。她听了这个消息后非常沮丧，对黑猎犬旅店的复苏前景也相当悲观。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>30005</ID>
+      <DefaultText>[EN] With Pasca dead, the Black Hound Inn has once again been left without an owner. Not much use for a cook now.
+[ZH] 随着帕丝卡的死去，黑猎犬旅店又一次变成无主的了。现在也不需要厨师了。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>30006</ID>
+      <DefaultText>[EN] I rescued the dwarf Tenfrith from the grip of hungry bandits. He said he's the cook at the Black Hound Inn. He'll have a nasty surprise waiting for him when he gets back.
+[ZH] 我从饥饿的强盗手中救出了矮人腾弗里斯。他说他是黑猎犬旅店的厨师。回去后等待着他的，却会是有惊无喜。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>30007</ID>
+      <DefaultText>[EN] Someone critically important to this quest has died.
+[ZH] 此任务中的某个重要人物已死亡。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+  </Entries>
+</StringTableFile>

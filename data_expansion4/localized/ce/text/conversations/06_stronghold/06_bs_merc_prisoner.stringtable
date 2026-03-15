@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<StringTableFile xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <Name>conversations\06_stronghold\06_bs_merc_prisoner</Name>
+  <EntryCount>5</EntryCount>
+  <Entries>
+    <Entry>
+      <ID>1</ID>
+      <DefaultText>[EN] "Look, maybe we can make a deal, yeah? I can pay you to let me go..." 
+[ZH] ​“咳，也许我们可以做个交易，可好？我付你钱，你放我走，可好？”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>2</ID>
+      <DefaultText>[EN] "Maybe you need a hand around the place? I'm more use out of here than in, you know!" 
+[ZH] ​“也许你在这里需要帮手？放我出来帮你吧。我在外面帮忙，总比在这里有用！”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>3</ID>
+      <DefaultText>[EN] "You rotten bastard!" 
+[ZH] ​“你这堕落的混蛋！”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>4</ID>
+      <DefaultText>[EN] "Leave me alone... you've had your fun..." 
+[ZH] ​“离我远点……你已经尝过甜头了……”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>5</ID>
+      <DefaultText>[EN] "Gods, what did you do to them? You're mad!" 
+[ZH] ​“众神，你对他们做了什么？你疯了！”</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+  </Entries>
+</StringTableFile>
