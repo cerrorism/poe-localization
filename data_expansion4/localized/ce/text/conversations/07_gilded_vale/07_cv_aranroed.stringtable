@@ -6,14 +6,14 @@
     <Entry>
       <ID>1</ID>
       <DefaultText>[EN] "You there! Did Commander Clyver send you?"
-[ZH] “嘿说你呢！正法长克莱维派你来的？”</DefaultText>
+[ZH] “喂，那边那个！是克莱维指挥官派你来的？”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
     <Entry>
       <ID>2</ID>
       <DefaultText>[EN] The woman sizes you up, squinting against the glare from the water. "You've come from the Crucible Keep, I take it. I was told you'd have something for me."
-[ZH] 女人打量着你，瞇着眼对望水下传来的目光。“你来自坩埚堡，如果我没猜错。我听说你有东西给我。”</DefaultText>
+[ZH] 女人打量着你，眯起眼避开水面的反光。“你是从坩埚堡来的吧？有人说你会带东西给我。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -56,9 +56,9 @@ She strides back toward the waiting boat. "Give my regards to the Commander. And
 She looks over your shoulder at a sound of approaching footsteps. 
 
 "Too late. Get ready."
-[ZH] “好极了。我要把这送回高义爵手里，趁着还没……”
+[ZH] “好极了。我要趁着还没出事，把这东西送回高义爵那里……”
 
-听到脚步声后，她看向你的肩膀目光随即望向你身后。
+听见逼近的脚步声，她越过你的肩膀看向身后。
 
 “太晚了。准备战斗。”</DefaultText>
       <FemaleText/>
@@ -76,16 +76,16 @@ She looks over your shoulder at a sound of approaching footsteps.
       <DefaultText>[EN] "I'm a commander stationed at Fleetbreaker Castle. I was sent to retrieve the research by the High Justice himself."
 
 She leans closer. "And since you know what this research is all about, you can imagine how eager I am to get it back to the castle quickly and quietly."
-[ZH] “我是沉舟堡的正法长。我受命前来取回高义爵所做的研究。”
+[ZH] “我是驻守沉舟堡的指挥官。高义爵亲自派我来取回这份研究。”
 
-她倚近了点。“你知道这份研究的内容，你可以想像我是多么想快速而悄悄地把它送回城堡。”</DefaultText>
+她凑近了些。“既然你知道这份研究是干什么的，那你也该明白，我有多急着悄无声息地把它尽快送回城堡。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
     <Entry>
       <ID>10</ID>
       <DefaultText>[EN] The woman sizes you up, squinting in the darkness. "You've come from the Crucible Keep, I take it. I was told you'd have something for me."
-[ZH] 女人打量着你，在黑暗中瞇着眼。“你从坩埚堡来的是吧？我听说你有东西要给我。”</DefaultText>
+[ZH] 女人打量着你，在黑暗中眯起眼。“你是从坩埚堡来的吧？有人说你会带东西给我。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -94,16 +94,16 @@ She leans closer. "And since you know what this research is all about, you can i
       <DefaultText>[EN] Her eyes narrow, but she eventually shrugs. "You're obviously helping Commander Clyver, so I suppose I can tell you. 
 
 "The High Justice has been gathering forces there. This mess with the Legacy, the unrest, and the man-eating corpses all over the Dyrwood - it isn't going away any time soon. And the Dozens are using this as an opportunity for a power grab."
-[ZH] 她瞇着眼，但最后耸耸肩。“很明显你是在帮正法长克莱维，所以我想我可以告诉你。
+[ZH] 她眯起眼，但最终耸了耸肩。“显然你是在帮克莱维指挥官做事，那我就告诉你吧。
 
-“高义爵在那里集结军队。遗祸留下的这个烂摊子……不安、吃人的尸体遍布全鹿林——而且看这架势一时半会还停不了。十二人众正利用这机会争夺权力。”</DefaultText>
+“高义爵正在那里集结兵力。遗祸、骚乱，还有鹿林各地那些吃人的尸体，这摊乱子短时间内是平不了的。十二人众正想趁机夺权。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
     <Entry>
       <ID>12</ID>
       <DefaultText>[EN] "I need to head back to my ship."
-[ZH] “我会回船上去了。”</DefaultText>
+[ZH] “我得回船上去了。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>

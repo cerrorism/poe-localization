@@ -35,14 +35,14 @@
     <Entry>
       <ID>5</ID>
       <DefaultText>[EN] "Back to hear about the founding of the inn?"
-[ZH] “回来听旅店创建的故事的吗？”</DefaultText>
+[ZH] “是回来继续听这家旅店的来历吗？”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
     <Entry>
       <ID>6</ID>
       <DefaultText>[EN] "It was built in the time of Hadret's Rebellion. An Aedyran lady thaynu once had a keep here - one of the towers still stands, but the rest is said to be buried under the village. Anyway, she stuck to the side of the Empire, and a contingent of Duc Hadret's Knights of the Crucible helped the farmers and colonists in the area turn her keep to rubble."
-[ZH] “这座旅馆建成于哈德莱特叛乱时期。一名聚鹿女男爵曾经在这里有一座要塞——现在剩下的只有几座塔，其余的据说都已埋在这村子底下了。总之，她站在帝国那一边，而哈德莱特公爵的坩埚骑士的一个分遣队帮助这片地区的农民和殖民者，把她的要塞变成了废墟。”</DefaultText>
+[ZH] “这地方建于哈德莱特叛乱时期。一位来自艾狄尔的女塞伊努曾在这里建有一座要塞，如今仍立着一座塔，其余部分据说都埋在村子下面。后来她站在帝国那边，哈德莱特公爵麾下的一支坩埚骑士便协助当地农民和殖民者，把她的要塞夷为了废墟。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -70,7 +70,7 @@
     <Entry>
       <ID>41</ID>
       <DefaultText>[EN] "As you can see, Dyrwood's full of history, even in little villages like this."
-[ZH] “正如你所见，鹿林历史丰富，即使在这个小镇都是如此。”</DefaultText>
+[ZH] “如你所见，鹿林处处都是历史，连这样的小村子也不例外。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -161,9 +161,9 @@
       <DefaultText>[EN] "That was the first major conflict between the original Aedyran settlers and the Glanfathans. Happened three years into colonization when some farmers knocked over an adra menhir that was part of an Engwithan ruin.
 
 "The war didn't last long, but it spread quickly and claimed thousands. In the early weeks, most of the colonists didn't even realize there was a war going on until the Glanfathan raiders hit their villages."
-[ZH] “碎石战争是原聚鹿定居者和格兰芬瑟人之间的首次重大冲突。发生在殖民化后的第三年，事件起因是几个农民不小心将一个魂珀纪念碑，某个英格维仙遗迹的组成部分，推倒了。
+[ZH] “碎石战争是最早一场发生在艾狄尔殖民者与格兰芬瑟人之间的大冲突。殖民开始三年后，几个农夫撞倒了一座属于英格维仙遗迹的魂珀立石，于是祸事就这么起了。
 
-“这场战争并没有持续太久，但是战火蔓延迅速飞快，夺走了数千人的性命。在战争开始的前几周，大多数殖民者在格兰芬瑟的掠袭者攻击他们的村镇之前，都还没意识到战争已经来临了。”</DefaultText>
+“这场战争没有持续太久，但蔓延极快，夺去了成千上万人的性命。最初几周里，多数殖民者甚至还没意识到战争已经爆发，直到格兰芬瑟掠袭者袭击了他们的村庄。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -179,9 +179,9 @@
       <DefaultText>[EN] "It started back in the colonial days, almost thirty years after the Broken Stone War. Even though isolated conflicts still broke out between the settlers and the Glanfathans, both sides had officially agreed to peace. 
 
 "Edrang Hadret, Admeth's father, was gréf at the time. As part of peace negotiations, he'd signed treaties prohibiting Aedyran colonists from looting Engwithan ruins. However, he'd been unable to outlaw the use of captured Glanfathans as slaves."
-[ZH] “这场战争要追溯至殖民时期，差不多是碎石战争后的三十年。尽管原住民和格兰芬瑟人之间不时发生零星的冲突，当双方当局都已同意和谈。
+[ZH] “这要追溯到殖民时期，约在碎石战争后三十年。尽管定居者和格兰芬瑟人之间仍偶有零星冲突，但双方官方已经同意讲和。
 
-“艾德玛斯的父亲，艾德朗·哈德莱特是那个时候的公爵。作为和平谈判的一部分，他签订了禁止聚鹿殖民者掠夺英格维仙遗迹的条约。不过，他没能宣布将被俘的格兰芬瑟人作为奴隶使用为非法。”</DefaultText>
+“艾德玛斯的父亲艾德朗·哈德莱特当时是总督。作为和谈的一部分，他签署条约，禁止艾狄尔殖民者劫掠英格维仙遗迹。不过，他始终没法把奴役被俘格兰芬瑟人这件事定为非法。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -204,9 +204,9 @@
       <DefaultText>[EN] "A gréf is the governor of a colony and is subservient to the Aedyran emperor. The early leaders of the Aedyre colony in the Dyrwood, including Edrang and Admeth Hadret, were gréfs. 
 
 "At the start of the War of Defiance, Admeth Hadret declared himself duc of an independent Dyrwood rather than gréf of the emperor's colony. It was the same term used for leaders of the newly-independent Vailian Republics. Anyway, we haven't had a gréf since."
-[ZH] “公爵是殖民地的总督，只效命于聚鹿帝王。聚鹿殖民地在鹿林的早期领导人，包括艾德朗·哈德莱特，都是公爵。
+[ZH] “总督是殖民地的统治者，听命于艾狄尔皇帝。鹿林还是艾狄尔殖民地时，早期的领袖，包括艾德朗与艾德玛斯·哈德莱特，都是总督。
 
-“在反抗之战开始之初，艾德玛斯·哈德莱特就宣布自己是独立鹿林的公爵，而非聚鹿帝国殖民地的总督。公爵这个术语同样被用来表示刚刚独立的瓦利亚共和国的领导人们。总之，自那以后我们就没有总督了。”</DefaultText>
+“到了反抗之战初期，艾德玛斯·哈德莱特宣布自己是独立鹿林的公爵，而不再是皇帝殖民地的总督。这个头衔也是新近独立的瓦利亚共和国领袖所用的称呼。总之，从那以后我们就再没有总督了。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -215,9 +215,9 @@
       <DefaultText>[EN] "Indeed. The taking of Glanfathan slaves had continued to be a source of conflict. It came to a head when imperial agents, aided by certain erls in the Dyrwood, began looting the ruins again. 
 
 "See, the Empire had never actually agreed to Hadret's treaties on the matter, and the recent secession of the Vailian Republics likely left them eager to weaken Hadret's position."
-[ZH] “确实。抓捕格兰芬瑟奴隶仍旧是冲突的根源。当帝国的密探得到鹿林某些伯爵的援助，开始再次洗劫以及之后，矛盾已发展到了关键时刻。
+[ZH] “确实。奴役格兰芬瑟人一直都是冲突的根源。后来帝国特务在鹿林某些伯爵的协助下，再度开始劫掠遗迹，矛盾也就彻底爆发了。
 
-“瞧，帝国就从来没真心同意过哈德莱特的条约，再加上最近瓦利亚共和国的分裂，更导致了他们迫切想要削弱哈德莱特的地位。”</DefaultText>
+“你看，帝国从未真正同意哈德莱特在这件事上签下的条约，而瓦利亚共和国最近的独立，多半也让他们更想削弱哈德莱特的地位。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -251,23 +251,23 @@
       <DefaultText>[EN] "A thayn or thaynu is a man or woman who's part of the military elite. A knight, if you will. Typically, the position is inherited.
 
 "A lord thayn or lady thaynu owns land and also commands several unlanded thayns. The woman who last held the keep here came from a long line of landed thayns."
-[ZH] “男爵在军队里分别是男性菁英或女性菁英的称谓。也可称之为骑士。典型情况来说，这个位置是继承过来的。
+[ZH] “塞恩或塞伊努，指的是军中的贵族精英，说白了就是骑士。这类头衔通常靠继承。
 
-“男爵领主或女男爵领主则拥有一片土地，并且指挥几个无地的男爵。拥有这要塞的上一个女人来自有地男爵的好几代的血统。”</DefaultText>
+“有地的男塞恩或女塞伊努拥有土地，也统领数名没有封地的塞恩。最后统治这座要塞的那位女子，便出身于一支世代有地的塞恩家族。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
     <Entry>
       <ID>65</ID>
       <DefaultText>[EN] She points to the east wall. "There's a portrait there of one of the chief rabble-rousers and his rival in the peacekeeping faction. Someone's idea of a joke. I don't think they were particularly amused."
-[ZH] 她指着东边的墙。“那边有一张肖像画，是主要的煽动者之一与在维护和平的派系的他的对手。某人想法的一个玩笑。我并不觉得有多好笑。”</DefaultText>
+[ZH] 她指着东边的墙。“那边挂着一幅画像，画的是当年一名带头闹事的人，以及维和派里跟他对着干的那个对头。大概是谁觉得这样很好笑吧。我看他们本人多半笑不出来。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
     <Entry>
       <ID>66</ID>
       <DefaultText>[EN] She points to the east wall. "There's a portrait of one of the chief rabble-rousers and his rival in the peacekeeping faction. Someone's idea of a joke. I don't think they were particularly amused."
-[ZH] 她指着东边的墙。“那边有一张肖像画，是主要的煽动者之一与在维护和平的派系的他的对手。某人想法的一个玩笑。我并不觉得有多好笑。”</DefaultText>
+[ZH] 她指着东边的墙。“那边挂着一幅画像，画的是当年一名带头闹事的人，以及维和派里跟他对着干的那个对头。大概是谁觉得这样很好笑吧。我看他们本人多半笑不出来。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>

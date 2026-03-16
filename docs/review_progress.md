@@ -195,7 +195,7 @@ Total: 17 fixes across 7 files / 716 entries reviewed
 ## Stage 4 — Main Story Conversations (~500+ files)
 
 ### 4a — 00_dyrwood (54 files)
-- [ ] in progress
+- [x] complete
 - [x] 00_bs_celby.stringtable — fixed 1 issue: “keeping the candles lit” mistranslated as “watching candles”
 - [x] 00_bs_cultists_02.stringtable — fixed 1 issue: brat line garbled and over-literal
 - [x] 03_bs_cultists_03.stringtable — fixed 2 issues: research bark had stray question tone; empty EN bark should keep empty `[ZH]`
@@ -209,16 +209,18 @@ Total: 17 fixes across 7 files / 716 entries reviewed
 - [x] 00_cv_nyfre.stringtable — additional 1 issue: intimidation line `我不知道耍把戏` repaired (ID 141)
 - [x] 00_cv_nyfre_new.stringtable — fixed 2 issues: manic “cackling in a corner” line flattened (ID 11); `说慌` typo + accusation line naturalized (ID 32)
 - [x] 00_cv_sid.stringtable — fixed 3 issues: inn-origin paragraph grammar broken (ID 43); Glanfathan conflict paragraph mistranslated (ID 44); follow-up outcome paragraph garbled (ID 45)
+- [x] full folder sweep complete — fixed 28 additional issues across 6 files: kitchen bark “get you sorted out” mistranslated as separating person from food (00_bs_pace ID 1); peeking-through-window line grammar repaired (00_bs_guard_villager_argue_01 ID 2); Glanfathan bark meaning + location line restored (00_bs_glanfathan_warrior IDs 1–2); Harond intro phrasing naturalized (00_bs_harond_intro IDs 2/4); Sid history pass corrected title/term drift and broken lore explanations (00_cv_sid IDs 5/6/41/54/56/59/60/64/65/66); Korgrak pass repaired weakened-leg cue, hiding rationale, threat/combat lines, Twin Elms banter, and stronghold follow-up barks (00_cv_korgrak IDs 21/31/35/41/43/45/47/63/73/74/87/91/95)
 - [x] 00_si_skaen_temple_bridge.stringtable — fixed 4 issues: beams/wood line mistranslated (ID 7); `shimmy across` option unnatural (ID 14); traversal description garbled (ID 33); taut rope line flattened (ID 38)
 - [x] 00_si_skaen_temple_bridge_02.stringtable — fixed 2 mirrored issues: beams/wood line mistranslated (ID 7); traversal description garbled (ID 33)
 
 ### 4b — 07_gilded_vale (111 files)
-- [ ] in progress
+- [x] complete
 - [x] 07_cv_smithy_apprentice.stringtable — fixed 2 issues: dangling punctuation + awkward threat phrasing in Tuatanu line (ID 1); “bring in more business” mistranslated as importing goods (ID 3)
 - [x] 07_cv_padebald.stringtable — fixed 1 issue: combat threat line “get through me” literalized into unnatural Chinese (ID 6)
 - [x] 07_cv_forton.stringtable — fixed 4 issues: smoke line verb choice “清理样子” unnatural (ID 2); philosophical-question line stiff/illogical pause (ID 3); male/female wisdom line “赐予” register mismatch and grammar awkward (ID 4 + FemaleText)
 - [x] 07_bs_gv_inn_server.stringtable — fixed 1 issue: “Kith like you” flattened to vague “像你这样的人” (ID 5)
-Total: 8 fixes across 4 files / 22 entries reviewed
+- [x] full folder sweep complete — fixed 16 additional issues across 4 files: Aranroed exchange repaired greeting, glare/footstep narration, research ownership, and ship-leave line (07_cv_aranroed IDs 1/2/7/9/10/11/12); Engwithan relief typo + imagery restored (07_si_engwithan_relief IDs 1/5); Raedric moat interaction prompt repaired (`掰弩` typo / passage wording) (07_si_raedric_moat ID 26); bell puzzle prose tightened for hush/resonance/re-ring/opening-door lines (07_si_temple_bells IDs 45/52/54/62/68/72/80/91/95)
+Total: 24 fixes across 8 files / 111 files reviewed (full folder sweep complete)
 
 ### 4c — 01_defiance_bay_copperlane (117 files)
 - [x] complete
