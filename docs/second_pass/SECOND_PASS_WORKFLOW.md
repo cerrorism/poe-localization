@@ -26,9 +26,12 @@ This is a rewrite pass, not a touch-up pass.
 
 ## Scope
 
-Second-pass work currently covers only the Stage 3 and Stage 4 scope already defined in [review_progress.md](/D:/Projects/poe-localization/docs/review_progress.md).
+Second-pass work currently covers only the Stage 3 and Stage 4 scope already migrated into:
 
-Use the new tracker at [review_progress.md](/D:/Projects/poe-localization/docs/second_pass/review_progress.md) for all second-pass updates.
+- [second_pass_review_files.txt](/D:/Projects/poe-localization/docs/second_pass/second_pass_review_files.txt)
+- [second_pass_review_done.txt](/D:/Projects/poe-localization/docs/second_pass/second_pass_review_done.txt)
+
+Use those two files, together with [next_second_pass_review_file.py](/D:/Projects/poe-localization/scripts/next_second_pass_review_file.py), as the source of truth for file selection and completion state.
 
 Use the shared notes file at [findings.md](/D:/Projects/poe-localization/docs/second_pass/findings.md) to record reusable findings, style decisions, open questions, and rewrite ideas for future agents.
 
@@ -39,7 +42,9 @@ Read these before editing:
 - [CLAUDE.md](/D:/Projects/poe-localization/CLAUDE.md)
 - [TRANSLATION_WORKFLOW.md](/D:/Projects/poe-localization/docs/TRANSLATION_WORKFLOW.md)
 - [REVIEW_CHECKPOINT_WORKFLOW.md](/D:/Projects/poe-localization/docs/REVIEW_CHECKPOINT_WORKFLOW.md)
-- [review_progress.md](/D:/Projects/poe-localization/docs/review_progress.md)
+- [second_pass_review_files.txt](/D:/Projects/poe-localization/docs/second_pass/second_pass_review_files.txt)
+- [second_pass_review_done.txt](/D:/Projects/poe-localization/docs/second_pass/second_pass_review_done.txt)
+- [next_second_pass_review_file.py](/D:/Projects/poe-localization/scripts/next_second_pass_review_file.py)
 
 Style authority for the rewrite pass:
 
@@ -118,15 +123,16 @@ Do not pull in:
 
 At the beginning of every second-pass session:
 
-1. Read [SECOND_PASS_WORKFLOW.md](/D:/Projects/poe-localization/docs/second_pass/SECOND_PASS_WORKFLOW.md), [review_progress.md](/D:/Projects/poe-localization/docs/second_pass/review_progress.md), and [findings.md](/D:/Projects/poe-localization/docs/second_pass/findings.md).
+1. Read [SECOND_PASS_WORKFLOW.md](/D:/Projects/poe-localization/docs/second_pass/SECOND_PASS_WORKFLOW.md) and [findings.md](/D:/Projects/poe-localization/docs/second_pass/findings.md).
 2. Decide the working scope for the session:
    - `second_pass__companions` for Stage 3 work
    - `second_pass__<area_name>` for a Stage 4 area
 3. Resume the matching checkpoint first if it already exists.
-4. Review glossary terms that are likely to recur in the selected scope, and note any missing high-frequency terms that should be added before file work begins.
-5. Use the checkpoint to filter out already-reviewed files before reading any file.
+4. Use [next_second_pass_review_file.py](/D:/Projects/poe-localization/scripts/next_second_pass_review_file.py) and the two second-pass txt files to identify the next file in order.
+5. Review glossary terms that are likely to recur in the selected scope, and note any missing high-frequency terms that should be added before file work begins.
+6. Use the checkpoint to filter out already-reviewed files before reading any file.
 
-Do not rely on memory or the markdown tracker alone to decide what is left. The checkpoint is the anti-duplication source for interrupted work.
+Do not rely on memory or on the old markdown tracker to decide what is left. The txt lists define ordering and completion; the checkpoint is the anti-duplication source for interrupted work inside the active scope.
 
 Sample-only review is not allowed. Once a file is selected for review, the entire file must be read before it can be marked complete.
 
@@ -136,7 +142,7 @@ For each file:
 
 1. Resume or create the correct checkpoint for the current scope.
 
-2. Pick the next unreviewed file from the checkpoint-filtered file list.
+2. Pick the next unreviewed file from the checkpoint-filtered file list derived from `second_pass_review_files.txt`.
 
 3. Check the file for proper nouns, cultures, locations, factions, and recurring terms against `docs/glossary/`.
    If a term is missing, add it to the appropriate glossary CSV before applying broad rewrites in the file.
@@ -179,7 +185,7 @@ For each file:
 11. Record the file in the checkpoint immediately after finishing review of that file.
    Add issue notes when useful, even if the file has already been edited successfully.
 
-12. Update [review_progress.md](/D:/Projects/poe-localization/docs/second_pass/review_progress.md) immediately after finishing the file.
+12. Update [second_pass_review_done.txt](/D:/Projects/poe-localization/docs/second_pass/second_pass_review_done.txt) immediately after finishing the file, preferably via `uv run python scripts/next_second_pass_review_file.py --done <relative_path>`.
 
 13. If the file produced a reusable insight, add a short note to [findings.md](/D:/Projects/poe-localization/docs/second_pass/findings.md).
 
@@ -230,7 +236,7 @@ If work stops mid-session for any reason:
 
 - do not mark a partially reviewed file as complete
 - do save checkpoint progress for every fully reviewed file
-- do leave [review_progress.md](/D:/Projects/poe-localization/docs/second_pass/review_progress.md) accurate only through the last completed file
+- do leave [second_pass_review_done.txt](/D:/Projects/poe-localization/docs/second_pass/second_pass_review_done.txt) accurate only through the last completed file
 - do add a short handoff note to [findings.md](/D:/Projects/poe-localization/docs/second_pass/findings.md) if there is something the next agent should know
 
 Interruptions include:
@@ -299,7 +305,7 @@ Use checkpoint names prefixed with `second_pass__` so second-pass state does not
 After each completed file:
 
 1. mark the file as reviewed in the checkpoint
-2. mark the file as reviewed in [review_progress.md](/D:/Projects/poe-localization/docs/second_pass/review_progress.md)
+2. mark the file as reviewed in [second_pass_review_done.txt](/D:/Projects/poe-localization/docs/second_pass/second_pass_review_done.txt)
 3. add a short note only if there was something notable about the rewrite
 4. keep notes brief and file-specific
 
