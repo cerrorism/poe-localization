@@ -42,7 +42,7 @@
 "The only other Tarneq-Ilitsaak during my lifetime happened when I was a girl, not long after Persoq died. We feasted on blubber and fermented milk for a week, and we honored the chosen huntress as a hero."
 [ZH] “‘灵魂寻回’是村子的一个老传统。我们叫它Tarneq-Ilitsaak。”她叹了口气。“我们每一代人，都回去寻找一个备受尊敬的——而且死去已久的——先祖的灵魂。我们会告诉他村子的变化。还有人们对他的怀念。
 
-“在我这辈子里，上一次Tarneq-Ilitsaak发生还是在我很小的时候，就在珀索克死后不久。我们一整个星期都在吃鲸油，做牛奶，我们都把被选中的女猎人当做英雄。”</DefaultText>
+“在我这辈子里，上一次Tarneq-Ilitsaak发生还是在我很小的时候，就在佩索克死后不久。我们一整个星期都在吃鲸油、喝发酵牛奶，我们都把被选中的女猎人当做英雄。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -107,9 +107,9 @@
       <DefaultText>[EN] She sighs. "Still, there's no point in dwelling on it. More often, I find myself wondering whether Persoq will remember us."
 
 She gives you a sidelong glance. "You... claim to see souls. What do you think? Do you remember your past lives?"
-[ZH] 她叹了口气。“不过，想这些也没什么意义。更多时候我倒是在想，珀索克会记得我们吗？”
+[ZH] 她叹了口气。“不过，想这些也没什么意义。更多时候我倒是在想，佩索克会记得我们吗？”
 
-她斜睨了我一眼。“你……自称能看到灵魂，你怎么看？你记得你前世的人生吗？”</DefaultText>
+她斜睨了你一眼。“你……自称能看到灵魂，你怎么看？你记得你前世的人生吗？”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -144,7 +144,7 @@ She gives you a sidelong glance. "You... claim to see souls. What do you think? 
     <Entry>
       <ID>19</ID>
       <DefaultText>[EN] "Uncomfortable. I'd just as soon not remember any of it."
-[ZH] “这感觉不好。我一时半会想不起来。”</DefaultText>
+[ZH] “这感觉不好。我宁可什么都不记得。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -165,7 +165,7 @@ She gives you a sidelong glance. "You... claim to see souls. What do you think? 
     <Entry>
       <ID>22</ID>
       <DefaultText>[EN] The stripe of paint across her eyes widens. "Good things, I hope. Maybe Persoq'll be the same way. Would make my job of telling him about the village a lot easier."
-[ZH] 她皱着的眉头放松了。“希望是好事。说不定佩索克也这样想。那么告诉他关于村庄的事就容易多了。”</DefaultText>
+[ZH] 她眼上的颜料条纹舒展开来。“希望是好事。说不定佩索克也这样想。那么告诉他关于村庄的事就容易多了。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -213,7 +213,7 @@ She gives you a sidelong glance. "You... claim to see souls. What do you think? 
       <DefaultText>[EN] Itumaak brushes against her hip, and she scratches his head.
 
 "Recently, there've been a lot of good years. My aunts say we've had fewer clashes with neighboring villages thanks to the hunting territories that Persoq helped establish."
-[ZH] 伊图马克蹭了蹭了她的屁股，而她则挠了挠他的脑袋。
+[ZH] 伊图马克蹭了蹭她的屁股，而她则挠了挠他的脑袋。
 
 “最近这些年过得不错。我们与周围的村子几乎没什么冲突，女人们都说这要归功于佩索克帮我们划定的狩猎区域。”</DefaultText>
       <FemaleText/>
@@ -353,7 +353,7 @@ She gives you a sidelong glance. "You... claim to see souls. What do you think? 
     <Entry>
       <ID>47</ID>
       <DefaultText>[EN] She nods. "I suppose you're used to a bit more comfort than this."
-[ZH] 她点点头。“我以为你已经对此习惯一点了。”</DefaultText>
+[ZH] 她点点头。“我以为你早习惯多一点安逸了。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -374,7 +374,7 @@ She gives you a sidelong glance. "You... claim to see souls. What do you think? 
     <Entry>
       <ID>50</ID>
       <DefaultText>[EN] "Wouldn't a lot of these developments have happened anyway?"
-[ZH] “这些事听起来有没有他，总有天也会发生？”</DefaultText>
+[ZH] “那这些进展没有他，迟早也会发生吧？”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>

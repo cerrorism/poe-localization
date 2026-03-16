@@ -105,51 +105,54 @@ Total: 42 fixes across 5 files / 519 entries reviewed
 - [x] companion_cv_durance_voice_set.stringtable — 11 fixes: "soon for the Wheel" (ID 6), "keep to ourselves" (ID 23), "Into the fray!" (ID 62), meaning inversions (IDs 19, 42, 72), contemptuous sneer added (ID 33), "prodding" (ID 92), "About blazing time!" (ID 95)
 Total: 30 fixes across 6 files / ~480 entries reviewed
 
-### 3a-4 — Hiravias + Kana (12 files)
-- [ ] companion_cv_hiravias.stringtable
-- [ ] companion_cv_hiravias_intro.stringtable
-- [ ] companion_cv_hiravias_quest.stringtable
-- [ ] companion_cv_hiravias_voice_set.stringtable
-- [ ] companion_bs_hiravias_banter.stringtable
-- [ ] companion_cv_kana.stringtable
-- [ ] companion_cv_kana_hub.stringtable
-- [ ] companion_cv_kana_observations.stringtable
-- [ ] companion_cv_kana_od_nua.stringtable
-- [ ] companion_cv_kana_rest.stringtable
-- [ ] companion_cv_kana_voice_set.stringtable
-- [ ] companion_bs_kana_banter.stringtable
+### 3a-4 — Hiravias + Kana (12 files) ✓
+- [x] companion_cv_hiravias.stringtable — 10 fixes: register mismatch, self-deprecating humour restored, garbled philosophy (ID 329), exile speech rewritten, "Victory looks good on you" completely wrong (ID 483)
+- [x] companion_cv_hiravias_intro.stringtable — 5 fixes: naturalness and character voice
+- [x] companion_cv_hiravias_quest.stringtable — 3 fixes: "modest hunter" self-deprecation, "wrong runt" joke restored
+- [x] companion_cv_hiravias_voice_set.stringtable — 11 fixes: combat grunt mistranslations, death/idle lines restored to crude voice
+- [x] companion_bs_hiravias_banter.stringtable — 2 fixes: "ear" joke reconstructed, "my case" meaning
+- [x] companion_cv_kana.stringtable — 0 fixes (clean)
+- [x] companion_cv_kana_hub.stringtable — 6 fixes: "feel it in my liver" humour, "胡言乱语" enthusiasm, "attempts on my life" garble, ship type names
+- [x] companion_cv_kana_observations.stringtable — 2 fixes: "sketch" mistranslated as 歌功颂德 (ID 5), double-period
+- [x] companion_cv_kana_od_nua.stringtable — 6 fixes: Rauatai chant reconstructed, Maerwald's notes, grammar fixes
+- [x] companion_cv_kana_rest.stringtable — 7 fixes: "called out for a scrap" (fight challenge), "sea shanty" → 劳作歌谣, "tampering with matters beyond us" restored
+- [x] companion_cv_kana_voice_set.stringtable — 9 fixes: "head the expedition", "down one" = lost party member, grunt labels corrected
+- [x] companion_bs_kana_banter.stringtable — 1 fix: "attacks on practitioners / spilled blood" both mistranslated
+Total: 62 fixes across 11 files / ~780 entries reviewed
 
-### 3a-5 — Pallegina + Sagani (12 files)
-- [ ] companion_cv_pallegina.stringtable
-- [ ] companion_cv_pallegina_act_3.stringtable
-- [ ] companion_cv_pallegina_hub.stringtable
-- [ ] companion_cv_pallegina_voice_set.stringtable
-- [ ] companion_bs_pallegina_banter.stringtable
-- [ ] companion_cv_sagani.stringtable
-- [ ] companion_cv_sagani_arc_end.stringtable
-- [ ] companion_cv_sagani_clues.stringtable
-- [ ] companion_cv_sagani_main.stringtable
-- [ ] companion_cv_sagani_rest_chat.stringtable
-- [ ] companion_cv_sagani_voice_set.stringtable
-- [ ] companion_bs_sagani_banter.stringtable
+### 3a-5 — Pallegina + Sagani (12 files) ✓
+- [x] companion_cv_pallegina.stringtable — 0 fixes (clean)
+- [x] companion_cv_pallegina_act_3.stringtable — 7 fixes: "stand on protocol" mistranslation, pronoun/period errors, wrong pronoun 我→你 (ID 122)
+- [x] companion_cv_pallegina_hub.stringtable — 6 fixes: "never expected" mistranslation, who hated whom inverted (ID 36), "No complaints"/"So much for Thaos" mistranslations
+- [x] companion_cv_pallegina_voice_set.stringtable — 8 fixes: garbled Vailian phrase, "I've led worse", Vailian spacing errors ×3, "war spoils"
+- [x] companion_bs_pallegina_banter.stringtable — 3 fixes: garbled Vailian lyric, "strain" mistranslation, wrong idiom for feathers
+- [x] companion_cv_sagani.stringtable — 0 fixes (clean, 4 UI entries)
+- [x] companion_cv_sagani_arc_end.stringtable — 6 fixes: "wry grin" → cold laughter wrong, "corns" = calluses not crops, injected chengyu contradicting EN
+- [x] companion_cv_sagani_clues.stringtable — 4 fixes: "No" → 嗯 wrong, "lonely" typo, "taken for granted" mistranslation, pronoun/verb error
+- [x] companion_cv_sagani_main.stringtable — 13 fixes: name typo 珀索克 ×2, wrong pronoun 他→她 ×3, missing verbs, "Good hunting" farewell, comma→period fixes
+- [x] companion_cv_sagani_rest_chat.stringtable — 8 fixes: 珀索克→佩索克 throughout, "做牛奶"→"喝发酵牛奶", wrong pronoun, face paint brow vs. stripe
+- [x] companion_cv_sagani_voice_set.stringtable — 4 fixes: "After 'em", "Down by one" = lost party member, "Don't see that in Naasitaq", "banged up real bad"
+- [x] companion_bs_sagani_banter.stringtable — 1 fix: "where will you rest" vs. "where will you go next"
+Total: 70 fixes across 10 files / ~1,037 entries reviewed
 
-### 3a-6 — Grieving Mother + Shared (16 files)
-- [ ] companion_cv_gm_02.stringtable
-- [ ] companion_cv_gm_bell_02.stringtable
-- [ ] companion_cv_gm_dreams_02.stringtable
-- [ ] companion_cv_gm_hub_02.stringtable
-- [ ] companion_cv_gm_hub_dreams_chat_02.stringtable
-- [ ] companion_cv_gm_self_02.stringtable
-- [ ] companion_cv_gm_voice_set.stringtable
-- [ ] companion_bs_banter_master.stringtable
-- [ ] companion_bs_template_bank.stringtable
-- [ ] companion_bs_template_cascade.stringtable
-- [ ] companion_cv_debug.stringtable
-- [ ] companion_cv_god_chosen.stringtable
-- [ ] companion_cv_rest.stringtable
-- [ ] companion_cv_watcher_reaction.stringtable
-- [ ] companion_cv_sun_in_shadows_end.stringtable
-- [ ] companion_cv_sun_in_shadows_intro.stringtable
+### 3a-6 — Grieving Mother + Shared (16 files) ✓
+- [x] companion_cv_gm_02.stringtable — 5 fixes: clause boundary, typo 有又→又, 挂铃→铃铛 ×2
+- [x] companion_cv_gm_bell_02.stringtable — 1 fix: 挂铃→铃铛
+- [x] companion_cv_gm_dreams_02.stringtable — 0 fixes (quality high)
+- [x] companion_cv_gm_hub_02.stringtable — 1 fix: merchant stall imagery reconstructed (ID 116)
+- [x] companion_cv_gm_hub_dreams_chat_02.stringtable — 2 fixes: "more absence than sorrow" meaning reversed, 支援不住→撑不住
+- [x] companion_cv_gm_self_02.stringtable — 4 fixes: 先知道→想知道 critical meaning error (ID 35), truncated text repaired (ID 66)
+- [x] companion_cv_gm_voice_set.stringtable — 16 fixes: subject-object reversal, contrast structure, reversed optative meaning (ID 73), "come to me" imperative (ID 82), stage direction register, complete mistranslation (ID 102)
+- [x] companion_bs_banter_master.stringtable — 6 fixes: IDs 1–6 engine trigger nodes cleared to empty [ZH]
+- [x] companion_bs_template_bank.stringtable — 0 fixes (engine labels)
+- [x] companion_bs_template_cascade.stringtable — 0 fixes (engine labels)
+- [x] companion_cv_debug.stringtable — 2 fixes: 生日铃声→新生之钟 glossary term, 启动空婴梦想→启动空婴之梦
+- [x] companion_cv_god_chosen.stringtable — 0 fixes (engine note)
+- [x] companion_cv_rest.stringtable — 4 fixes: supernatural detail restored (ID 3), "tend to each other" sense, checking-in vs. demanding (IDs 12, 24)
+- [x] companion_cv_watcher_reaction.stringtable — 1 fix: missing subject 他 (ID 8)
+- [x] companion_cv_sun_in_shadows_end.stringtable — 5 fixes: Thaos realization direction reversed (ID 4), "cruel/not cruel" meaning reversed, broken GM line reconstructed ×2
+- [x] companion_cv_sun_in_shadows_intro.stringtable — 0 fixes (engine note)
+Total: 47 fixes across 11 files / ~737 entries reviewed
 
 ### 3b-1 — Zahua (12 files, px1+px2)
 - [ ] px1_cm_bs_zahua_banter.stringtable

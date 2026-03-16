@@ -13,7 +13,7 @@
     <Entry>
       <ID>2</ID>
       <DefaultText>[EN] [Sound of chimes.]
-[ZH] [乐铃声]</DefaultText>
+[ZH] [挂铃声]</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -40,8 +40,8 @@
     </Entry>
     <Entry>
       <ID>6</ID>
-      <DefaultText>[EN] "I wish you no harm."
-[ZH] “我希望你无意伤害。”</DefaultText>
+      <DefaultText>[EN] “I wish you no harm.”
+[ZH] “我无意伤害你。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -54,8 +54,8 @@
     </Entry>
     <Entry>
       <ID>8</ID>
-      <DefaultText>[EN] "Shed no blood."
-[ZH] “没有血液流出。”</DefaultText>
+      <DefaultText>[EN] “Shed no blood.”
+[ZH] “莫要见血。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -68,8 +68,8 @@
     </Entry>
     <Entry>
       <ID>10</ID>
-      <DefaultText>[EN] "You've found time for contemplation, Watcher."
-[ZH] “你进入了沉思时间，灵视者。”</DefaultText>
+      <DefaultText>[EN] “You've found time for contemplation, Watcher.”
+[ZH] “你找到了沉思的时间，灵视者。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -152,15 +152,15 @@
     </Entry>
     <Entry>
       <ID>22</ID>
-      <DefaultText>[EN] "I could use some time to restore my spirits."
-[ZH] “我可以用一段时间来恢复我的灵体。”</DefaultText>
+      <DefaultText>[EN] “I could use some time to restore my spirits.”
+[ZH] “我需要一段时间来恢复精神。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
     <Entry>
       <ID>23</ID>
-      <DefaultText>[EN] "A fatigued mind is a weakened one."
-[ZH] “疲劳的人会十分虚弱。”</DefaultText>
+      <DefaultText>[EN] “A fatigued mind is a weakened one.”
+[ZH] “疲惫的心智便是虚弱的心智。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -194,8 +194,8 @@
     </Entry>
     <Entry>
       <ID>28</ID>
-      <DefaultText>[EN] "Her soul journeys beyond."
-[ZH] “她的灵魂之旅在更远处。”</DefaultText>
+      <DefaultText>[EN] “Her soul journeys beyond.”
+[ZH] “她的灵魂已踏上远方的旅途。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -208,8 +208,8 @@
     </Entry>
     <Entry>
       <ID>30</ID>
-      <DefaultText>[EN] "May he find certainty in his next life."
-[ZH] “也许他会在来生得到确认。”</DefaultText>
+      <DefaultText>[EN] “May he find certainty in his next life.”
+[ZH] “愿他在来生寻得确信。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -264,8 +264,8 @@
     </Entry>
     <Entry>
       <ID>38</ID>
-      <DefaultText>[EN] "They both slumber."
-[ZH] “他们都在打盹。”</DefaultText>
+      <DefaultText>[EN] “They both slumber.”
+[ZH] “他们都沉睡了。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -348,8 +348,8 @@
     </Entry>
     <Entry>
       <ID>50</ID>
-      <DefaultText>[EN] "They shall see nothing while I see much."
-[ZH] “我看到许多于他们而言不可视的东西。”</DefaultText>
+      <DefaultText>[EN] “They shall see nothing while I see much.”
+[ZH] “他们将一无所见，而我却能看见许多。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -369,8 +369,8 @@
     </Entry>
     <Entry>
       <ID>53</ID>
-      <DefaultText>[EN] "I feel your wrath, your aggression."
-[ZH] “我能感觉到你的愤怒，你的侵略性。”</DefaultText>
+      <DefaultText>[EN] “I feel your wrath, your aggression.”
+[ZH] “我能感觉到你的愤怒，你的攻击性。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -509,8 +509,8 @@
     </Entry>
     <Entry>
       <ID>73</ID>
-      <DefaultText>[EN] "Would that your eyes did not see me so clearly..."
-[ZH] “你的眼睛无法看透我……”</DefaultText>
+      <DefaultText>[EN] “Would that your eyes did not see me so clearly...”
+[ZH] “若你的眼睛不能将我看得如此清晰就好了……”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -551,15 +551,15 @@
     </Entry>
     <Entry>
       <ID>79</ID>
-      <DefaultText>[EN] "I will wait in the place of your strength."
-[ZH] “我将等待你的力量。”</DefaultText>
+      <DefaultText>[EN] “I will wait in the place of your strength.”
+[ZH] “我将在你的据点等候你。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
     <Entry>
       <ID>80</ID>
-      <DefaultText>[EN] "I cannot remain."
-[ZH] “我不能保持住。”</DefaultText>
+      <DefaultText>[EN] “I cannot remain.”
+[ZH] “我无法留下。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -572,8 +572,8 @@
     </Entry>
     <Entry>
       <ID>82</ID>
-      <DefaultText>[EN] "To me, my thoughts shall shield you."
-[ZH] “对我来说，我的思想将保护你。”</DefaultText>
+      <DefaultText>[EN] “To me, my thoughts shall shield you.”
+[ZH] “来我身边，我的心念将庇护你。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -685,7 +685,7 @@
     <Entry>
       <ID>98</ID>
       <DefaultText>[EN] [Unintelligible, layered whispers]
-[ZH] [莫名其妙，一阵阵的窃窃私语]</DefaultText>
+[ZH] [难以辨识的、层叠的低语声]</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -712,8 +712,8 @@
     </Entry>
     <Entry>
       <ID>102</ID>
-      <DefaultText>[EN] "I no longer feel the scarred wanderer among us."
-[ZH] “我已经不在感觉到我们的伤痛了。”</DefaultText>
+      <DefaultText>[EN] “I no longer feel the scarred wanderer among us.”
+[ZH] “我已感觉不到那个伤痕累累的流浪者了。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
