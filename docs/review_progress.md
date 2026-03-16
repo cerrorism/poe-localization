@@ -221,10 +221,19 @@ Total: 17 fixes across 7 files / 716 entries reviewed
 Total: 8 fixes across 4 files / 22 entries reviewed
 
 ### 4c — 01_defiance_bay_copperlane (117 files)
-- [ ] not started
+- [ ] in progress
+- [x] 01_cv_rowan.stringtable — fixed 1 issue: “support them” phrase used SC-ism `支援` + stiff syntax, naturalized to `支持` with clearer modifier structure (ID 8)
+- [x] 01_bs_master_dozens.stringtable — fixed 2 issues: both `supported` lines used inconsistent SC-ism `支援`; normalized to `支持` and tightened phrasing (IDs 25, 30)
+- [x] 01_bs_troupe.stringtable — fixed 1 issue: performer bark used honorific `您` inconsistent with current dialogue-tone pass; normalized to `你` (ID 29)
+Total: 4 fixes across 3 files / 67 entries reviewed
 
 ### 4d — 02_defiance_bay_first_fires (59 files)
-- [ ] not started
+- [ ] in progress
+- [x] 02_cv_clyver_rimgund.stringtable — fixed 2 issues: two persuasion lines had awkward structure + SC-ism `支援`; rewrote for natural flow and normalized to `支持` (IDs 49, 131)
+- [x] 02_cv_duc_assassination.stringtable — fixed 1 issue: opening judgment line used `支援`; normalized to `支持` and improved collocation (`论点各有其理`) (ID 4)
+- [x] 02_cv_dunstan.stringtable — fixed 2 issues: two companion-reaction lines omitted modal (`居然支援`) and used SC-ism; repaired to `居然会支持` (IDs 64, 65)
+- [x] 02_cv_wyla.stringtable — fixed 1 issue: `妳` usage normalized to project-consistent `你` in quest-turn-in line (ID 31)
+Total: 6 fixes across 4 files / 132 entries reviewed
 
 ### 4e — 03_defiance_bay_ondra_gift (92 files)
 - [ ] not started
