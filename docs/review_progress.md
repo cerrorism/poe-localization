@@ -118,7 +118,8 @@ Total: 30 fixes across 6 files / ~480 entries reviewed
 - [x] companion_cv_kana_rest.stringtable — 7 fixes: "called out for a scrap" (fight challenge), "sea shanty" → 劳作歌谣, "tampering with matters beyond us" restored
 - [x] companion_cv_kana_voice_set.stringtable — 9 fixes: "head the expedition", "down one" = lost party member, grunt labels corrected
 - [x] companion_bs_kana_banter.stringtable — 1 fix: "attacks on practitioners / spilled blood" both mistranslated
-Total: 62 fixes across 11 files / ~780 entries reviewed
+- [x] audit follow-up on companion_cv_kana_hub.stringtable — 9 additional fixes: foreignized syntax and meaning drift in late-game philosophy / epilogue lines (IDs 341, 348, 356–358, 362, 373, 384, 387)
+Total: 71 fixes across 11 files / ~780 entries reviewed
 
 ### 3a-5 — Pallegina + Sagani (12 files) ✓
 - [x] companion_cv_pallegina.stringtable — 0 fixes (clean)
@@ -133,7 +134,8 @@ Total: 62 fixes across 11 files / ~780 entries reviewed
 - [x] companion_cv_sagani_rest_chat.stringtable — 8 fixes: 珀索克→佩索克 throughout, "做牛奶"→"喝发酵牛奶", wrong pronoun, face paint brow vs. stripe
 - [x] companion_cv_sagani_voice_set.stringtable — 4 fixes: "After 'em", "Down by one" = lost party member, "Don't see that in Naasitaq", "banged up real bad"
 - [x] companion_bs_sagani_banter.stringtable — 1 fix: "where will you rest" vs. "where will you go next"
-Total: 70 fixes across 10 files / ~1,037 entries reviewed
+- [x] audit follow-up on companion_cv_sagani_main.stringtable — 11 additional fixes: dialogue prompts and companion voice tightened; mistranslated "glow like a torch" restored; machine-controls line corrected (IDs 14, 27, 69, 75, 78, 81, 120, 245, 315–316, 320)
+Total: 81 fixes across 10 files / ~1,037 entries reviewed
 
 ### 3a-6 — Grieving Mother + Shared (16 files) ✓
 - [x] companion_cv_gm_02.stringtable — 5 fixes: clause boundary, typo 有又→又, 挂铃→铃铛 ×2
