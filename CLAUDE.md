@@ -6,6 +6,18 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 This is the data directory for **Pillars of Eternity**, focused on creating a new localization called **`ce`** (full name: **Cerror**). The work involves replicating the structure of existing localizations across all four data packages.
 
+## CE Storage Model
+
+**Important:** In practice, the active CE translation work is centralized in **`data_expansion4/`**.
+
+- `data_expansion4/localized/ce/` contains the real CE translation files that are being reviewed and edited
+- `data/localized/ce/`, `data_expansion1/localized/ce/`, and `data_expansion2/localized/ce/` may exist but are intentionally empty or incomplete
+- This is different from `en`, `sc`, and the shipped localizations, which distribute text across all four packages
+
+**Why this works:** the game loads `data/`, `data_expansion1/`, `data_expansion2/`, and `data_expansion4/` together and merges localized string tables into one runtime table. Because of that, CE text can live entirely in `data_expansion4/` without changing in-game behavior.
+
+**Workflow rule:** when working on CE translations, default to `data_expansion4/localized/ce/` unless a task explicitly says otherwise. Do not assume a missing CE file under `data/` or the earlier expansions means the localization is absent; check `data_expansion4/` first.
+
 ## Data Package Structure
 
 There are four data packages, each containing a `localized/` folder:

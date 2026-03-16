@@ -250,10 +250,31 @@ Total: 18 fixes across 12 files / 2027 entries reviewed (full folder sweep compl
 Total: 10 fixes across 7 files / 1141 entries reviewed (full folder sweep complete)
 
 ### 4e — 03_defiance_bay_ondra_gift (92 files)
-- [ ] not started
+- [x] complete
+- [x] 03_cv_serel.stringtable — fixed 3 issues: `妳` normalized to `你` in two direct-address lines (IDs 5, 47); `别再这个城市出现第二次` rewritten to natural threat phrasing (ID 41)
+- [x] 03_cv_aldwyn.stringtable — fixed 1 issue: opening description and greeting line naturalized; removed inconsistent honorific `您` (ID 1)
+- [x] 03_cv_maea.stringtable — fixed 7 issues: `瞇`→`眯` normalization (ID 5); `taken ... prisoner` rewritten from awkward `囚禁了头目` to natural capture phrasing (ID 78); `您的正事`→`你的正事` in two dismissal lines (IDs 61, 119); `I've given the matter some thought` future-tense mistranslation repaired (ID 97); `压搾`→`压榨` + tightened phrasing (ID 98); `难到`→`难道` typo (ID 118)
+- [x] 03_cv_aefre.stringtable — fixed 2 issues: `压搾`→`压榨` and sentence naturalized in Maea-critique line (ID 6); `瞇`→`眯` normalization (ID 32)
+- [x] 03_cv_dodwyna.stringtable — fixed 1 issue: `瞇`→`眯` normalization in confrontation line (ID 11)
+- [x] 03_cv_cosso_man_01.stringtable — fixed 2 issues: `瞇`→`眯` normalization (ID 2); FemaleText corrected from male referent `这个家伙` to `她` (ID 3)
+- [x] 03_bs_lurgolder_man.stringtable — fixed 1 issue: `瞇`→`眯` normalization (ID 2)
+- [x] 03_cv_maerwith.stringtable — fixed 1 issue: `瞇`→`眯` normalization (ID 30)
+Total: 18 fixes across 8 files / 92 files reviewed (full folder sweep complete)
 
 ### 4f — 04_defiance_bay_brackenbury (95 files)
-- [ ] not started
+- [x] complete
+- [x] 04_cv_brackenbury_patient.stringtable — fixed 1 issue: `妳` normalized to project-consistent `你` (ID 47)
+- [x] 04_cv_bellasege.stringtable — fixed 1 issue: `妳` normalized to project-consistent `你` (ID 6)
+- [x] 04_cv_nans.stringtable — fixed 1 issue: `妳` normalized to project-consistent `你` in bargaining line (ID 37)
+- [x] 04_cv_abrecan_doemenel.stringtable — fixed 2 issues: `瞇` forms normalized to `眯`; threat letter reaction naturalized (`摆平` line tightened) (IDs 10, 186)
+- [x] 04_cv_bricanta_doemenel.stringtable — fixed 1 issue: `瞇` normalized to `眯` and sentence tightened in favor-request line (ID 7)
+- [x] 04_cv_thristwn.stringtable — fixed 2 issues: `瞇` normalized to `眯`; survival/wealth justification lines rewritten for natural Chinese and closer EN meaning (IDs 56, 161)
+- [x] 04_cv_messenger.stringtable — fixed 1 issue: `网路`→`网络` typo plus `瞇`→`眯` normalization (ID 36)
+- [x] 04_cv_caedman_azo.stringtable — fixed 2 issues: two `支援` lines rewritten to natural support phrasing (`站在我这边` / `不会为他撑腰`) (IDs 150, 154)
+- [x] 04_cv_lady_webb.stringtable — fixed 2 issues: `支援` normalized to `支持`; palace/hearings escalation line rewritten for natural flow and closer EN meaning (IDs 83, 100)
+- [x] 04_cv_nedyn.stringtable — fixed 2 issues: Grimda/Theorems explanation rewritten to restore EN meaning and remove `支援` SC-ism (ID 50); `theories, not rocks and potsherds` mistranslation repaired (ID 96)
+- [x] 04_cv_lord_reymont.stringtable — fixed 1 issue: `plot to rob you` corrected from `打劫您的阴谋` to natural direct-object phrasing (ID 7)
+Total: 16 fixes across 11 files / 95 files reviewed (full folder sweep complete)
 
 ### 4g — Remaining areas
 - [ ] 05_defiance_bay_heritage_hill (14 files)
