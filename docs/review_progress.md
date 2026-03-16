@@ -197,8 +197,16 @@ Total: 17 fixes across 7 files / 716 entries reviewed
 ### 4a — 00_dyrwood (54 files)
 - [ ] in progress
 - [x] 00_bs_celby.stringtable — fixed 1 issue: “keeping the candles lit” mistranslated as “watching candles”
+- [x] 00_bs_cultists_02.stringtable — fixed 1 issue: brat line garbled and over-literal
+- [x] 03_bs_cultists_03.stringtable — fixed 2 issues: research bark had stray question tone; empty EN bark should keep empty `[ZH]`
+- [x] 00_bs_dyrford_villager_01.stringtable — fixed 4 issues: added “苟活” meaning drift (ID 1); inn-lord complaint garbled (ID 2); “honest kith” flattened poorly (ID 3); `提放` typo / meaning inversion (ID 18)
 - [x] 00_cv_aelys.stringtable — fixed 5 issues: inconsistent `妳` address normalized; escape-route advice lines naturalized and tightened (IDs 105, 108–111)
+- [x] 00_cv_beodmar.stringtable — fixed 3 issues: hooded-men clue line garbled (ID 127); Pallid Knight description stiff/ungrammatical (ID 152); Usher lore line naturalized (ID 153)
+- [x] 00_cv_korgrak.stringtable — fixed 2 issues: attack line typo `到此为此`→`到此为止` (ID 3); `坑脏` typo in ogre description (ID 14)
 - [x] 00_cv_medreth_new.stringtable — fixed 1 issue: “continued support” line garbled into `继续的支援` (ID 62)
+- [x] 00_cv_medreth_new.stringtable — additional 11 issues: stink line register (ID 7); `She won't know you` mistranslated (ID 22); `what happens to her` garbled (ID 32); several recruitment/approval lines unnatural (IDs 46, 50–51, 60); theft consequence wording off (ID 72); `眯` typo (ID 80); late persuasion/threat lines tightened (IDs 87–88, 91)
+- [x] 00_cv_nyfre.stringtable — fixed 1 issue: `瞇了瞇眼` typo in visible dialogue (ID 80)
+- [x] 00_cv_nyfre.stringtable — additional 1 issue: intimidation line `我不知道耍把戏` repaired (ID 141)
 - [x] 00_cv_nyfre_new.stringtable — fixed 2 issues: manic “cackling in a corner” line flattened (ID 11); `说慌` typo + accusation line naturalized (ID 32)
 - [x] 00_cv_sid.stringtable — fixed 3 issues: inn-origin paragraph grammar broken (ID 43); Glanfathan conflict paragraph mistranslated (ID 44); follow-up outcome paragraph garbled (ID 45)
 - [x] 00_si_skaen_temple_bridge.stringtable — fixed 4 issues: beams/wood line mistranslated (ID 7); `shimmy across` option unnatural (ID 14); traversal description garbled (ID 33); taut rope line flattened (ID 38)
