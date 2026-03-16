@@ -4,19 +4,19 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 ## Project Overview
 
-This is the data directory for **Pillars of Eternity**, focused on creating a new localization called **`ce`** (full name: **Cerror**). The work involves replicating the structure of existing localizations across all four data packages.
+This is the data directory for **Pillars of Eternity**, focused on creating a new localization called **`ez`** (full name: **EZ (English-Chinese Bilingual)**). The work involves replicating the structure of existing localizations across all four data packages.
 
-## CE Storage Model
+## EZ Storage Model
 
-**Important:** In practice, the active CE translation work is centralized in **`data_expansion4/`**.
+**Important:** In practice, the active EZ translation work is centralized in **`data_expansion4/`**.
 
-- `data_expansion4/localized/ce/` contains the real CE translation files that are being reviewed and edited
-- `data/localized/ce/`, `data_expansion1/localized/ce/`, and `data_expansion2/localized/ce/` may exist but are intentionally empty or incomplete
+- `data_expansion4/localized/ez/` contains the real EZ translation files that are being reviewed and edited
+- `data/localized/ez/`, `data_expansion1/localized/ez/`, and `data_expansion2/localized/ez/` may exist but are intentionally empty or incomplete
 - This is different from `en`, `sc`, and the shipped localizations, which distribute text across all four packages
 
-**Why this works:** the game loads `data/`, `data_expansion1/`, `data_expansion2/`, and `data_expansion4/` together and merges localized string tables into one runtime table. Because of that, CE text can live entirely in `data_expansion4/` without changing in-game behavior.
+**Why this works:** the game loads `data/`, `data_expansion1/`, `data_expansion2/`, and `data_expansion4/` together and merges localized string tables into one runtime table. Because of that, EZ text can live entirely in `data_expansion4/` without changing in-game behavior.
 
-**Workflow rule:** when working on CE translations, default to `data_expansion4/localized/ce/` unless a task explicitly says otherwise. Do not assume a missing CE file under `data/` or the earlier expansions means the localization is absent; check `data_expansion4/` first.
+**Workflow rule:** when working on EZ translations, default to `data_expansion4/localized/ez/` unless a task explicitly says otherwise. Do not assume a missing EZ file under `data/` or the earlier expansions means the localization is absent; check `data_expansion4/` first.
 
 ## Data Package Structure
 
@@ -92,40 +92,40 @@ Inside each `localized/<lang>/text/` folder, content is split into three categor
 
 Expansion packages use prefixed area names: `px1_` for expansion1, etc.
 
-## Creating the `ce` Localization
+## Creating the `ez` Localization
 
-To add the `ce` (Cerror) localization, the following structure must be created in **each** of the four data packages:
+To add the `ez` (EZ (English-Chinese Bilingual)) localization, the following structure must be created in **each** of the four data packages:
 
 ```
-data/localized/ce/
+data/localized/ez/
   language.xml
   text/
     conversations/   ← mirror area subfolders from data/conversations/
     quests/          ← mirror area subfolders from data/quests/
     game/            ← flat; copy file names from data/localized/en/text/game/
 
-data_expansion1/localized/ce/
+data_expansion1/localized/ez/
   language.xml
   text/
     conversations/
     quests/
     game/
 
-data_expansion2/localized/ce/
+data_expansion2/localized/ez/
   ... (same pattern)
 
-data_expansion4/localized/ce/
+data_expansion4/localized/ez/
   ... (same pattern)
 ```
 
 **Steps for each package:**
-1. Create `localized/ce/language.xml` with `<Name>cerror</Name>` and `<GUIString>Cerror</GUIString>`
-2. Mirror the subfolder structure of an existing language (e.g., `en`) under `localized/ce/text/`
+1. Create `localized/ez/language.xml` with `<Name>ez</Name>` and `<GUIString>EZ (English-Chinese Bilingual)</GUIString>`
+2. Mirror the subfolder structure of an existing language (e.g., `en`) under `localized/ez/text/`
 3. For each `.stringtable` file, preserve the same `<Name>`, `<EntryCount>`, entry `<ID>` values, and XML structure — only translate the content of `<DefaultText>` (and optionally `<FemaleText>`)
 
-## CE String Format: Bilingual vs ZH-only
+## EZ String Format: Bilingual vs ZH-only
 
-The CE localization uses **two different text formats** depending on where the string appears in-game:
+The EZ localization uses **two different text formats** depending on where the string appears in-game:
 
 | Subfolder | Format | Example |
 |-----------|--------|---------|
@@ -137,7 +137,7 @@ The CE localization uses **two different text formats** depending on where the s
 
 **Fallback rule:** When a `game/` entry has no SC translation, the EN text is used as-is (never left blank).
 
-**Enforced by scripts:** `scripts/create_ce.py` and `scripts/lib/stringtable.py` automatically apply the correct format based on whether `relative_path.startswith("game/")`. Do not manually mix formats — always regenerate via the scripts.
+**Enforced by scripts:** `scripts/create_ez.py` and `scripts/lib/stringtable.py` automatically apply the correct format based on whether `relative_path.startswith("game/")`. Do not manually mix formats — always regenerate via the scripts.
 
 ## Scripting Conventions
 
@@ -148,6 +148,6 @@ The CE localization uses **two different text formats** depending on where the s
 
 ## Key Relationships
 
-- `.conversation` / `.quest` files reference string entries by numeric ID — IDs in `ce` stringtables must exactly match those in `en` (or any other reference language)
+- `.conversation` / `.quest` files reference string entries by numeric ID — IDs in `ez` stringtables must exactly match those in `en` (or any other reference language)
 - The `<Name>` field in each stringtable must match the file's relative path (using backslashes) within the `text/` directory
 - `<EntryCount>` must be kept accurate or the game may fail to load the file

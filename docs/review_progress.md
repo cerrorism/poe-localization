@@ -1,4 +1,4 @@
-# CE Translation Review Progress
+# EZ Translation Review Progress
 
 ## Stage 1 — Game Strings (`game/`, 18 files)
 

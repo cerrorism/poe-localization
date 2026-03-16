@@ -1,7 +1,7 @@
 """
-extract_glossary.py — Bootstrap glossary CSVs from CE stringtables.
+extract_glossary.py — Bootstrap glossary CSVs from EZ stringtables.
 
-Reads CE game string files (which contain [EN] and [ZH] on separate lines)
+Reads EZ game string files (which contain [EN] and [ZH] on separate lines)
 and writes four CSV files under docs/glossary/.
 
 Usage:
@@ -20,12 +20,12 @@ from __future__ import annotations
 
 import csv
 import sys
-from pathlib import Path
 
 from lxml import etree
 
-PROJECT_ROOT = Path(__file__).resolve().parent.parent
-CE_GAME_DIR = PROJECT_ROOT / "data_expansion4" / "localized" / "ce" / "text" / "game"
+from lib.paths import EZ_TEXT_DIR, PROJECT_ROOT
+
+EZ_GAME_DIR = EZ_TEXT_DIR / "text" / "game"
 GLOSSARY_DIR = PROJECT_ROOT / "docs" / "glossary"
 
 
@@ -42,12 +42,12 @@ def parse_en_zh(default_text: str) -> tuple[str, str]:
     return en, zh
 
 
-def read_ce_entries(filename: str) -> list[tuple[str, str]]:
-    """Parse a CE game stringtable and return (english, chinese) pairs.
+def read_ez_entries(filename: str) -> list[tuple[str, str]]:
+    """Parse an EZ game stringtable and return (english, chinese) pairs.
 
     Skips entries where either EN or ZH is empty.
     """
-    path = CE_GAME_DIR / filename
+    path = EZ_GAME_DIR / filename
     if not path.exists():
         print(f"  WARNING: {path} not found, skipping.", file=sys.stderr)
         return []
@@ -119,7 +119,7 @@ def main() -> None:
         csv_path = GLOSSARY_DIR / csv_name
         all_entries: list[tuple[str, str]] = []
         for fname in source_files:
-            entries = read_ce_entries(fname)
+            entries = read_ez_entries(fname)
             all_entries.extend(entries)
 
         all_entries = deduplicate_entries(all_entries)

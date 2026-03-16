@@ -1,11 +1,11 @@
 # POE Localization Tools
 
-Scripts for creating and maintaining the **Cerror (`ce`)** bilingual localization for Pillars of Eternity. Each in-game string shows English first, then Simplified Chinese — helping players learn English while playing.
+Scripts for creating and maintaining the **EZ (`ez`)** bilingual localization for Pillars of Eternity. Each in-game string shows English first, then Simplified Chinese — helping players learn English while playing.
 
 ## Setup
 
 ```bash
-cd D:\Projects\poe-localization\scripts
+cd /path/to/poe-localization
 uv sync
 ```
 
@@ -20,90 +20,84 @@ Requires [uv](https://github.com/astral-sh/uv) and Python 3.11+.
 View EN + SC text for any stringtable before or during translation.
 
 ```bash
-uv run python lookup.py <relative_path> [entry_id]
+uv run python scripts/lookup.py <relative_path> [entry_id]
 
 # Show all entries in a file:
-uv run python lookup.py conversations/00_dyrwood/00_bs_celby
+uv run python scripts/lookup.py conversations/00_dyrwood/00_bs_celby
 
 # Show a specific entry:
-uv run python lookup.py conversations/00_dyrwood/00_bs_celby 1
+uv run python scripts/lookup.py conversations/00_dyrwood/00_bs_celby 1
 
 # Game strings:
-uv run python lookup.py game/abilities
+uv run python scripts/lookup.py game/abilities
 ```
 
 ---
 
-### `create_ce.py` — Create one CE file
+### `create_ez.py` — Create one EZ file
 
-Create or update a single CE stringtable.
+Create or update a single EZ stringtable.
 
 ```bash
-uv run python create_ce.py <package> <relative_path> [--force]
+uv run python scripts/create_ez.py <relative_path> [--force]
 
-# Create CE for a conversation:
-uv run python create_ce.py data conversations/00_dyrwood/00_bs_celby
+# Create EZ for a conversation:
+uv run python scripts/create_ez.py conversations/00_dyrwood/00_bs_celby
 
-# Create CE for a game string table:
-uv run python create_ce.py data game/abilities
+# Create EZ for a game string table:
+uv run python scripts/create_ez.py game/abilities
 
 # Overwrite existing file:
-uv run python create_ce.py data game/abilities --force
+uv run python scripts/create_ez.py game/abilities --force
 ```
-
-Valid packages: `data`, `data_expansion1`, `data_expansion2`, `data_expansion4`
 
 ---
 
-### `batch_create_ce.py` — Create all CE files
+### `batch_create_ez.py` — Create all EZ files
 
 Process all EN stringtables across all packages (or one package).
 
 ```bash
-uv run python batch_create_ce.py
+uv run python scripts/batch_create_ez.py
 
-# Limit to one package:
-uv run python batch_create_ce.py --package data
-
-# Overwrite existing CE files:
-uv run python batch_create_ce.py --force
-uv run python batch_create_ce.py --package data --force
+# Overwrite existing EZ files:
+uv run python scripts/batch_create_ez.py --force
 ```
 
 ---
 
-### `sync_to_game.py` — Deploy to Steam
+### `sync_to_game.py` — Deploy to the game installation
 
-Copy changed CE files to the Steam installation directory.
+Copy changed EZ files and `Managed/Assembly-CSharp.dll` to the game installation.
 
 ```bash
 # Preview what would be copied:
-uv run python sync_to_game.py --dry-run
+uv run python scripts/sync_to_game.py --dry-run --game-root "/path/to/PillarsOfEternity_Data"
 
-# Deploy all packages:
-uv run python sync_to_game.py
-
-# Deploy one package only:
-uv run python sync_to_game.py --package data
+# Deploy using an environment variable:
+POE_GAME_DATA_DIR="/path/to/PillarsOfEternity_Data" uv run python scripts/sync_to_game.py
 ```
 
 Uses SHA-256 comparison — only copies files that have changed.
 
-**Paths:**
-- Source: `D:\Projects\poe-localization\{package}\localized\ce\`
-- Destination: `D:\SteamLibrary\steamapps\common\Pillars of Eternity\PillarsOfEternity_Data\{package}\localized\ce\`
+`POE_GAME_DATA_DIR` should point to the game's `PillarsOfEternity_Data` folder.
+
+The script syncs:
+- `data/localized/ez/language.xml`
+- `data_expansion4/localized/ez/`
+- `Managed/Assembly-CSharp.dll`
 
 ---
 
 ### `status.py` — Check progress
 
-Overview of CE localization completion per package.
+Overview of EZ localization completion per package.
 
 ```bash
-uv run python status.py
+uv run python scripts/status.py
 ```
 
-Shows EN file count, CE files created, files needing manual translation, and completion percentage.
+Shows EN file count, EZ files created, files needing manual translation, and completion percentage.
 
 ---
 
@@ -121,11 +115,11 @@ If SC translation is missing, the `[ZH]` line is left empty as a placeholder for
 
 ## Workflow
 
-1. **First run:** `batch_create_ce.py` to create all CE files
+1. **First run:** `batch_create_ez.py` to create all EZ files
 2. **Check progress:** `status.py` to see what needs manual translation
 3. **Inspect entries:** `lookup.py` to view EN/SC for specific files
 4. **Edit manually:** Open `.stringtable` files in any text editor for entries missing SC
-5. **Deploy:** `sync_to_game.py` to copy changed files to Steam
+5. **Deploy:** `sync_to_game.py` to copy changed files and the DLL to the game
 
 ---
 

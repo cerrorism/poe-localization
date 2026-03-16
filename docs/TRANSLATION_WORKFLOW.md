@@ -1,12 +1,12 @@
-# CE Localization — Translation Workflow
+# EZ Localization — Translation Workflow
 
-This is the authoritative guide for any agent or human working on CE (Cerror) translation. **Read this document in full before touching any file.**
+This is the authoritative guide for any agent or human working on EZ translation. **Read this document in full before touching any file.**
 
 ---
 
 ## 1. Project Overview
 
-**Purpose:** CE is a bilingual EN+ZH localization for Pillars of Eternity, targeted at language-learning players.
+**Purpose:** EZ is a bilingual EN+ZH localization for Pillars of Eternity, targeted at language-learning players.
 
 **String format** — depends on where the string appears:
 
@@ -19,14 +19,14 @@ This is the authoritative guide for any agent or human working on CE (Cerror) tr
 For `conversations/` and `quests/`: never remove either line, never change the `[EN]` line.
 For `game/`: write only the Chinese text with no prefix tags.
 
-**Output location:** `data_expansion4/localized/ce/text/`
+**Output location:** `data_expansion4/localized/ez/text/`
 
 **Tooling:**
 - `uv run python scripts/lookup.py <relative_path>` — inspect EN+SC text for a file
-- `uv run python scripts/create_ce.py <relative_path> --force` — regenerate a CE file cleanly from EN+SC
-- `uv run python scripts/batch_create_ce.py` — batch regenerate all CE files
-- `uv run python scripts/sync_to_game.py` — sync CE files to the game installation
-- `uv run python scripts/extract_glossary.py` — regenerate glossary CSVs from CE game strings
+- `uv run python scripts/create_ez.py <relative_path> --force` — regenerate an EZ file cleanly from EN+SC
+- `uv run python scripts/batch_create_ez.py` — batch regenerate all EZ files
+- `uv run python scripts/sync_to_game.py --game-root <PillarsOfEternity_Data>` — sync EZ files and the DLL to the game installation
+- `uv run python scripts/extract_glossary.py` — regenerate glossary CSVs from EZ game strings
 
 ---
 
@@ -158,10 +158,10 @@ For each file to translate:
    - Edit the relevant CSV in docs/glossary/
 
 6. WRITE back
-   - Edit the CE .stringtable file directly (it's XML; preserve structure)
+   - Edit the EZ .stringtable file directly (it's XML; preserve structure)
    - For conversations/quests: only change [ZH] content inside <DefaultText>
    - For game/: replace the full <DefaultText> with bare ZH text
-   - Run: uv run python scripts/create_ce.py <relative_path> --force
+   - Run: uv run python scripts/create_ez.py <relative_path> --force
      to regenerate cleanly if needed
 ```
 
@@ -185,7 +185,7 @@ For each file to translate:
 
 ## 7. Known SC Quality Issues to Watch For
 
-The SC (Simplified Chinese) translations were produced by a different team with different goals and contain inconsistencies. CE should improve on them, not copy them blindly:
+The SC (Simplified Chinese) translations were produced by a different team with different goals and contain inconsistencies. EZ should improve on them, not copy them blindly:
 
 - **Quest journals:** Some entries have awkward repetition or overly stiff phrasing
 - **Ability descriptions:** SC often produces English-influenced literal constructions; rewrite to natural Chinese mechanical vocabulary
@@ -200,7 +200,7 @@ These are opportunities to surpass SC quality, not constraints to work within.
 ## 8. File Structure Reference
 
 ```
-data_expansion4/localized/ce/text/
+data_expansion4/localized/ez/text/
 ├── conversations/     ← branching dialogue files
 │   ├── px4_00_sacred_stair/
 │   ├── px4_01_port_maje/

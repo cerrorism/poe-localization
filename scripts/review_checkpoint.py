@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Progress checkpoint system for CE translation review work.
+Progress checkpoint system for EZ translation review work.
 
 Agents create a checkpoint file at the start, record findings as they go,
 and can resume from the checkpoint if interrupted by usage limits.

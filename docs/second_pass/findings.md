@@ -1,0 +1,126 @@
+# EZ Second-Pass Findings
+
+This file is the shared memory for second-pass work.
+
+Use it to record:
+
+- reusable rewrite decisions
+- recurring pitfalls
+- character voice observations
+- area-specific tone notes
+- handoff notes after interrupted sessions
+- open questions for future agents
+
+Do not use this file as a complete per-file changelog. Keep entries short and reusable.
+
+## Entry Template
+
+```md
+## YYYY-MM-DD
+
+### Scope
+- `second_pass__companions`
+- `second_pass__00_dyrwood`
+
+### Findings
+- Companion banter often improves when sarcasm is made explicit in Chinese instead of staying lexically close to English.
+- Some bank / trigger / internal-node entries should remain blank in `[ZH]`; preserve blanks if the line is clearly non-player-facing.
+
+### Open Questions
+- Confirm whether a specific honorific or term should become project-wide standard before applying it broadly.
+
+### Handoff
+- Reviewed files through `conversations/.../...stringtable`.
+- Next agent should resume from the checkpoint, not from the markdown list alone.
+```
+
+## Active Notes
+
+## 2026-03-16
+
+### Scope
+- `second_pass__companions` (remaining Stage 3 completion)
+
+### Findings
+- The stricter full-read method held up through the end of Stage 3. It is slower than scan-first review, but it still surfaced worthwhile fixes in files that looked mostly stable at a glance.
+- Late-stage companion cleanup was dominated by smaller but important issues: traditional-character leaks such as `妳` and `瞇`, internal note text that should have stayed blank, and lines whose meaning had drifted into stiff abstract phrasing.
+- Pallegina, Sagani, Zahua, Devil of Caroc, and Maneha benefited most from second-pass attention when their lines were rewritten for spoken rhythm and character stance rather than just cleaned up lexically.
+- Some Stage 3 folder contents remain intentionally out of scope even after completion, such as `poi` and `do_not_translate` files. Agents should not inflate completion counts by pulling those in unless the user broadens scope.
+
+### Open Questions
+- Consider a glossary or style-note pass for recurring metaphysical vocabulary such as `spirit`, `soul`, `ether`, and `亡魂/灵魂/灵体`, since those choices recur heavily in White March companion dialogue.
+
+### Handoff
+- Stage 3 tracker entries are now fully checked off for the approved companion scope.
+- The remaining unreviewed files in companion folders are out-of-scope `poi` / `do_not_translate` content and should stay excluded unless requested.
+
+## 2026-03-16
+
+### Scope
+- `second_pass__companions`
+
+### Findings
+- `Aedyran` should stay in the existing `聚鹿-` term family. Use `聚鹿` as the base form and `聚鹿语` when the language is meant.
+- If second-pass work encounters a recurring proper noun or culture term that is not explicitly listed in `docs/glossary/`, add it immediately instead of improvising a one-off translation in the conversation file.
+- The glossary should be treated as a living authority. Rewrites are not complete if they introduce a new settled term but fail to record it.
+
+### Open Questions
+- Audit whether other high-frequency culture/language terms exist only as compounds in the glossary and should be promoted to explicit base-form entries.
+
+### Handoff
+- Added `Aedyran,聚鹿` to `docs/glossary/factions.csv` after a regression changed `聚鹿语` to `艾迪尔语` in companion dialogue.
+
+## 2026-03-16
+
+### Scope
+- `second_pass__companions`
+
+### Findings
+- The checkpoint workflow worked as intended for a mixed batch of 10 files. It is already useful because Stage 3 includes both real dialogue files and internal/template files that future agents should not re-review from scratch.
+- Non-player-facing companion template files such as `companion_bs_template_bank.stringtable`, `companion_bs_template_cascade.stringtable`, `companion_cv_god_chosen.stringtable`, and `companion_cv_sun_in_shadows_intro.stringtable` are better handled with blank `[ZH]` lines instead of translated internal notes.
+- Second-pass rewrites are noticeably stronger when short banter and voice-set lines are treated as spoken Chinese first, instead of preserving the old sentence skeleton.
+- Aloth benefits from dry, slightly fussy spoken phrasing; Edér benefits from looser, more rustic wording; Durance benefits from heavier cadence and rhetorical pressure.
+
+### Open Questions
+- For dialect-heavy voice sets, decide how far EZ wants to push marked dialect in Chinese before readability starts to drop.
+
+### Handoff
+- Reviewed 10 files and recorded them in the `second_pass__companions` checkpoint.
+- Next agent should resume from that checkpoint and continue with unchecked Stage 3 files rather than restarting from the top of the list.
+
+## 2026-03-16
+
+### Scope
+- `second_pass__companions` (next 40 files)
+
+### Findings
+- The checkpoint scaled cleanly to a larger Stage 3 batch. After the second run, it now prevents duplicate work across 50 reviewed companion files.
+- Larger companion files benefit from triage: broad scan first, then targeted rewrites where the remaining wording is still too literal, too SC-shaped, or too metadata-like.
+- The most common cleanup pattern in this batch was not outright mistranslation, but residual stiffness: `支援`, `进行...`, over-literal prompts, and awkward discussion-summary lines in philosophical or political exchanges.
+- Companion-heavy files often retain acceptable first-pass quality overall; the second pass gets the best return when focused on voice lines, topic prompts, argument summaries, and emotionally loaded short exchanges.
+- Debug files are worth checking even in second pass because they can retain mixed-language UI text or stray trigger labels that should be normalized or blanked.
+
+### Open Questions
+- For very large companion files such as Kana and Hiravias hubs, it may be worth splitting future second-pass work by subtopic cluster if we want deeper rewrite intensity rather than broad completion coverage.
+
+### Handoff
+- Another 40 Stage 3 files were reviewed and recorded in `second_pass__companions`.
+- Remaining Stage 3 work should continue from the checkpoint rather than from the markdown list alone.
+
+## 2026-03-16
+
+### Scope
+- `second_pass__companions_fullread_validation`
+
+### Findings
+- After switching to mandatory full-file reading, a fresh reread of previously reviewed companion files still found additional improvements in files we had already touched.
+- This confirms that sample-driven or signal-driven targeting is not enough for second pass if the goal is final-quality writing rather than cleanup.
+- The missed opportunities were not huge mistranslations. They were smaller but real voice and rhythm defects: weak repartee, over-literal sentence turns, and slightly flat spoken Chinese.
+- Internal/template files held up well under full reread. The main benefit of the stricter method appeared in live banter and voice-set dialogue, not in engine-note files.
+
+### Open Questions
+- None from the validation batch. The main conclusion is procedural: keep the stricter review method.
+
+### Handoff
+- Fresh validation checkpoint created at `second_pass__companions_fullread_validation`.
+- It reviewed the first 10 previously tested companion files from scratch and still found additional rewrite opportunities.

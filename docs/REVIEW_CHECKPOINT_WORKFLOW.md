@@ -40,7 +40,7 @@ else:
 from pathlib import Path
 
 # Get all files in the area
-area_path = Path("data_expansion4/localized/ce/text/conversations") / area_name
+area_path = Path("data_expansion4/localized/ez/text/conversations") / area_name
 all_files = sorted(area_path.glob("*.stringtable"))
 
 # Convert to relative paths (for checkpoint tracking)
@@ -61,7 +61,7 @@ print(f"Remaining: {len(files_to_review)}")
 ```python
 for relative_path in files_to_review:
     # Read and analyze the file
-    file_path = Path("data_expansion4/localized/ce/text") / relative_path
+    file_path = Path("data_expansion4/localized/ez/text") / relative_path
     # ... (read file, compare EN vs ZH, identify issues)
 
     # Record findings for this file (even if not fixing yet)

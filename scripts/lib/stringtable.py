@@ -11,7 +11,7 @@ from lxml import etree
 
 PACKAGES = ["data", "data_expansion1", "data_expansion2", "data_expansion4"]
 SC_MASTER_PACKAGE = "data_expansion4"
-CE_OUTPUT_PACKAGE = "data_expansion4"
+EZ_OUTPUT_PACKAGE = "data_expansion4"
 
 
 @dataclass
@@ -104,9 +104,9 @@ def resolve_en_file(relative_path: str, package: str, project_root: Path | str) 
     return Path(project_root) / package / "localized" / "en" / "text" / (relative_path + ".stringtable")
 
 
-def resolve_ce_file(relative_path: str, project_root: Path | str) -> Path:
-    """Return the path where the CE stringtable should be written (always in CE_OUTPUT_PACKAGE)."""
-    return Path(project_root) / CE_OUTPUT_PACKAGE / "localized" / "ce" / "text" / (relative_path + ".stringtable")
+def resolve_ez_file(relative_path: str, project_root: Path | str) -> Path:
+    """Return the path where the EZ stringtable should be written (always in EZ_OUTPUT_PACKAGE)."""
+    return Path(project_root) / EZ_OUTPUT_PACKAGE / "localized" / "ez" / "text" / (relative_path + ".stringtable")
 
 
 def get_en_entries_all_packages(relative_path: str, project_root: Path | str) -> tuple[dict[int, Entry], list[str]]:
@@ -154,7 +154,7 @@ def get_all_unique_paths(project_root: Path | str) -> Generator[str, None, None]
 
 def merge_entries(en_entries: dict[int, Entry], sc_entries: dict[int, Entry], bilingual: bool = True) -> tuple[dict[int, Entry], int]:
     """
-    Merge EN and SC entries into CE entries.
+    Merge EN and SC entries into EZ entries.
     bilingual=True: [EN] text\\n[ZH] text format (for conversations/quests).
     bilingual=False: ZH-only text, falling back to EN if ZH is absent (for game/ UI files).
     Returns (merged_entries, missing_sc_count).

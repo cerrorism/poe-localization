@@ -2,12 +2,12 @@
 lookup.py — Inspect EN+SC text for any stringtable path, merged across all packages.
 
 Usage:
-    uv run python lookup.py <relative_path> [entry_id]
+    uv run python scripts/lookup.py <relative_path> [entry_id]
 
 Examples:
-    uv run python lookup.py conversations/00_dyrwood/00_bs_celby
-    uv run python lookup.py conversations/00_dyrwood/00_bs_celby 1
-    uv run python lookup.py game/abilities
+    uv run python scripts/lookup.py conversations/00_dyrwood/00_bs_celby
+    uv run python scripts/lookup.py conversations/00_dyrwood/00_bs_celby 1
+    uv run python scripts/lookup.py game/abilities
 """
 
 from __future__ import annotations
@@ -20,9 +20,8 @@ from pathlib import Path
 if sys.stdout.encoding != "utf-8":
     sys.stdout = io.TextIOWrapper(sys.stdout.buffer, encoding="utf-8", errors="replace")
 
-PROJECT_ROOT = Path(__file__).parent.parent
-
 sys.path.insert(0, str(Path(__file__).parent))
+from lib.paths import PROJECT_ROOT
 from lib.stringtable import find_sc_file, get_en_entries_all_packages, read_stringtable, resolve_en_file
 
 
