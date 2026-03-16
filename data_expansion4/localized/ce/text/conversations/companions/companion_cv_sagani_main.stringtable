@@ -102,7 +102,7 @@ She rolls her eyes and shakes her head. "That should've been my first clue, but 
     <Entry>
       <ID>14</ID>
       <DefaultText>[EN] "Back up. What does this stranger have to do with your friend?"
-[ZH] “别灰心。这个陌生人和你的朋友有什么关系？”</DefaultText>
+[ZH] “等等。这个陌生人和你的朋友有什么关系？”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -141,7 +141,7 @@ She watches you examine it, wary but curious.
     <Entry>
       <ID>27</ID>
       <DefaultText>[EN] "What's on your mind?"
-[ZH] “你想要什么呢？”</DefaultText>
+[ZH] “你想聊什么？”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -304,7 +304,7 @@ He wags his brushy tail.
     <Entry>
       <ID>69</ID>
       <DefaultText>[EN] "I'm curious about your search for Persoq."
-[ZH] “我很好奇你对佩索克的搜索。”</DefaultText>
+[ZH] “我想问问你找佩索克的事。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -339,7 +339,7 @@ He wags his brushy tail.
     <Entry>
       <ID>75</ID>
       <DefaultText>[EN] She pulls the bear figurine out of her satchel, running a finger along its smooth back. "It's something we've always done. The elders say it was first begun to forge ties with other villages. It's hard to fight over caribou herds when you see someone you respect on the other side."
-[ZH] 她把小熊雕像从她的挎包里拿出来，用手指抚摸着它光滑的背部。“这是我们一直做的事。长老们说一开始是为了与其他村庄的形成关系。在面对驯鹿群的归属问题的时候，如果你看到对方一边有你尊敬的人，也就很难再争起来了。”</DefaultText>
+[ZH] 她把小熊雕像从挎包里拿出来，用手指抚过它光滑的背部。“这是我们一直以来的传统。长老们说，最早这么做是为了和其他村子建立情谊。要是看见对面站着自己敬重的人，就很难再为了驯鹿群争个你死我活了。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -360,7 +360,7 @@ He wags his brushy tail.
     <Entry>
       <ID>78</ID>
       <DefaultText>[EN] "We also believe that passing our history on in this way keeps us stronger. And it helps them - the elders, I mean - return to us after they've been away from us for a generation or more. They can use the experiences they've accumulated over lifetimes to lead the village again."
-[ZH] “我们也相信历史以这种方式让我们更强。它也会帮助他们——我的意思是长老——在已经离开我们一代或更久后回到我们身边。他们可以使用又一次生命积累的经验再次领导我们。”</DefaultText>
+[ZH] “我们也相信，用这种方式传承历史，能让整个村子更强大。它还能帮助他们回来——我是指那些长老，在离开我们一代人甚至更久之后，再次回到我们身边。他们可以带着好几世积攒下来的经验，再一次带领村子前行。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -381,7 +381,7 @@ He wags his brushy tail.
     <Entry>
       <ID>81</ID>
       <DefaultText>[EN] "Have a moment to talk?"
-[ZH] “能说会话吗？”</DefaultText>
+[ZH] “现在方便聊几句吗？”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -427,7 +427,7 @@ She tucks the figurine into her pouch, and her fox stands, shaking its pale coat
     <Entry>
       <ID>120</ID>
       <DefaultText>[EN] She nods. "Good hunting to you."
-[ZH] 她点了点头。“祝你好运。”</DefaultText>
+[ZH] 她点了点头。“祝你猎运顺利。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -1136,7 +1136,7 @@ As she holds it out to you, you feel wisps of sensation. Not quite memories, but
     <Entry>
       <ID>245</ID>
       <DefaultText>[EN] "Not to disappoint you, but there's no chance. This thing would glow like a torch." She wiggles the figurine.
-[ZH] “不是我打击你，但是确实没什么可能。这东西会发热，就像火炬一样。”她摆弄着雕像。</DefaultText>
+[ZH] “不是我要泼你冷水，但那根本不可能。这东西要真有反应，早该亮得跟火把一样了。”她晃了晃雕像。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -1236,16 +1236,16 @@ As she holds it out to you, you feel wisps of sensation. Not quite memories, but
       <DefaultText>[EN] "I guess that's up to you, isn't it? Because I'm too short to reach the controls on that thing." She nods at the machine.
 
 "For all I know, when you flip the switch, that thing'll blast us all as far as Naasitaq. Whatever happens, though, I'm glad we journeyed together."
-[ZH] “我想那要靠你，不是吗？因为我太矮了，够不到拿东西。”她对着机器点了点头。
+[ZH] “我想这得看你了，不是吗？毕竟我个子太矮，够不到那玩意儿的操控装置。”她朝机器点了点头。
 
-“据我所知，你打开开关的时候，那东西会把我们炸飞到纳斯塔寇。不过不管发生什么，很荣幸我们能一起旅行。”</DefaultText>
+“谁知道呢，也许你一扳开关，那东西就会把我们全都炸飞回纳斯塔寇。不过不管会发生什么，我都很高兴能和你一路同行。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
     <Entry>
       <ID>316</ID>
       <DefaultText>[EN] She laughs. "So you did. It's been an honor, [Player Name]."
-[ZH] 她笑了笑。”没错，这是个荣幸，[Player Name]。”</DefaultText>
+[ZH] 她笑了笑。“是啊，你说到做到了。能与你同行，是我的荣幸，[Player Name]。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -1277,7 +1277,7 @@ As she holds it out to you, you feel wisps of sensation. Not quite memories, but
     <Entry>
       <ID>320</ID>
       <DefaultText>[EN] She nods. "Good hunting, [Player Name]."
-[ZH] 她点点头。”狩猎顺利，[Player Name]。”</DefaultText>
+[ZH] 她点点头。“祝你猎运顺利，[Player Name]。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
