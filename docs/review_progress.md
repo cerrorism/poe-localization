@@ -195,7 +195,14 @@ Total: 17 fixes across 7 files / 716 entries reviewed
 ## Stage 4 — Main Story Conversations (~500+ files)
 
 ### 4a — 00_dyrwood (54 files)
-- [ ] not started
+- [ ] in progress
+- [x] 00_bs_celby.stringtable — fixed 1 issue: “keeping the candles lit” mistranslated as “watching candles”
+- [x] 00_cv_aelys.stringtable — fixed 5 issues: inconsistent `妳` address normalized; escape-route advice lines naturalized and tightened (IDs 105, 108–111)
+- [x] 00_cv_medreth_new.stringtable — fixed 1 issue: “continued support” line garbled into `继续的支援` (ID 62)
+- [x] 00_cv_nyfre_new.stringtable — fixed 2 issues: manic “cackling in a corner” line flattened (ID 11); `说慌` typo + accusation line naturalized (ID 32)
+- [x] 00_cv_sid.stringtable — fixed 3 issues: inn-origin paragraph grammar broken (ID 43); Glanfathan conflict paragraph mistranslated (ID 44); follow-up outcome paragraph garbled (ID 45)
+- [x] 00_si_skaen_temple_bridge.stringtable — fixed 4 issues: beams/wood line mistranslated (ID 7); `shimmy across` option unnatural (ID 14); traversal description garbled (ID 33); taut rope line flattened (ID 38)
+- [x] 00_si_skaen_temple_bridge_02.stringtable — fixed 2 mirrored issues: beams/wood line mistranslated (ID 7); traversal description garbled (ID 33)
 
 ### 4b — 07_gilded_vale (111 files)
 - [ ] not started
