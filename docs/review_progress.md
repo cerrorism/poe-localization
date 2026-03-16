@@ -75,12 +75,113 @@
 
 ## Stage 3 — Companion Conversations (~81 files)
 
-### 3a — Base Game Companions
-- [ ] conversations/companions/ (62 files)
+### 3a-1 — Aloth (6 files) ✓
+- [x] companion_cv_aloth.stringtable — 8 fixes: internet slang removed, foreigner register corrected (老外→外乡人 ×3), meaning inversions fixed (ID 78 stew joke, ID 51 "cut out for us"), HTML artifact removed
+- [x] companion_cv_aloth_act_3.stringtable — 3 fixes: inverted meanings (IDs 55, 57, 98)
+- [x] companion_cv_aloth_caed_nua.stringtable — 3 fixes: missing char typo (ID 5), overcomplex ZH (ID 19), vague pronoun (ID 44)
+- [x] companion_cv_aloth_hub.stringtable — no issues found
+- [x] companion_cv_aloth_voice_set.stringtable — 5 fixes: meanings inverted (IDs 23, 32, 51, 65), tone calibration (ID 46)
+- [x] companion_bs_aloth_banter.stringtable — 2 fixes: Iselmyr dialect line untranslated (ID 20), 第两年→第二年 (ID 26)
+Total: 21 fixes across 5 files / 544 entries reviewed
 
-### 3b — Expansion Companions
-- [ ] conversations/px1_companions/ (19 files)
-- [ ] conversations/px2_companions/ (10 files)
+### 3a-2 — Edér (7 files) ✓
+- [x] companion_cv_eder.stringtable — 0 fixes (all trigger nodes)
+- [x] companion_cv_eder_arc.stringtable — 18 fixes: double-negative naturalised, literary→colloquial (定然→肯定 ×2), father's saying reconstructed (ID 55), meaning errors (IDs 95, 67)
+- [x] companion_cv_eder_banter.stringtable — 0 fixes
+- [x] companion_cv_eder_hub2.stringtable — 3 fixes: pronoun confusion (ID 52), 闭→眯 eyes (ID 48), "conspiratorially" mistranslation (ID 67)
+- [x] companion_cv_eder_intro.stringtable — 3 fixes: headman scene inversion corrected (ID 50), meaning reversal (ID 72), nominal→verb phrase (ID 89)
+- [x] companion_cv_eder_quest.stringtable — 5 fixes: punctuation (ID 1), wrong pronoun (ID 43), tense error (ID 45), corruption char removed (ID 94)
+- [x] companion_cv_eder_voice_set.stringtable — 13 fixes: idiomatic EN phrases (IDs: "I know when I'm beat", "Isn't that something", "Keep it together", "gifts"→好处, hanging joke, Metal Lady)
+Total: 42 fixes across 5 files / 519 entries reviewed
+
+### 3a-3 — Durance (8 files) ✓
+- [x] companion_cv_durance_v2.stringtable — 5 fixes: weight/worth inversion (ID 43), "cast aside" name (ID 100), missing subject (ID 144), "right to" structure (ID 178), referent fix (ID 127)
+- [x] companion_cv_durance_hub_v2.stringtable — 0 fixes
+- [x] companion_cv_durance_hub_ashfall_v2.stringtable — 2 fixes: pronoun (ID 36), phantom EN phrase removed (ID 85)
+- [x] companion_cv_durance_hub_magran_v2.stringtable — 6 fixes: "many-headed bitch" (ID 1), "with child" (ID 5), value inversion (ID 6), weeds→battlefield (ID 42), "no reason why" opposite (ID 49), defiance (ID 74)
+- [x] companion_cv_durance_hub_self_v2.stringtable — 3 fixes: gods policing each other (ID 82), tautology "curse and a curse" (ID 162), dark ceiling (ID 208)
+- [x] companion_cv_durance_scripted_sequences.stringtable — 3 fixes: garbled etching text (ID 67), pronoun (ID 130), "lies around"≠falsehoods (ID 139)
+- [x] companion_cv_durance_silence_questions.stringtable — 0 fixes
+- [x] companion_cv_durance_voice_set.stringtable — 11 fixes: "soon for the Wheel" (ID 6), "keep to ourselves" (ID 23), "Into the fray!" (ID 62), meaning inversions (IDs 19, 42, 72), contemptuous sneer added (ID 33), "prodding" (ID 92), "About blazing time!" (ID 95)
+Total: 30 fixes across 6 files / ~480 entries reviewed
+
+### 3a-4 — Hiravias + Kana (12 files)
+- [ ] companion_cv_hiravias.stringtable
+- [ ] companion_cv_hiravias_intro.stringtable
+- [ ] companion_cv_hiravias_quest.stringtable
+- [ ] companion_cv_hiravias_voice_set.stringtable
+- [ ] companion_bs_hiravias_banter.stringtable
+- [ ] companion_cv_kana.stringtable
+- [ ] companion_cv_kana_hub.stringtable
+- [ ] companion_cv_kana_observations.stringtable
+- [ ] companion_cv_kana_od_nua.stringtable
+- [ ] companion_cv_kana_rest.stringtable
+- [ ] companion_cv_kana_voice_set.stringtable
+- [ ] companion_bs_kana_banter.stringtable
+
+### 3a-5 — Pallegina + Sagani (12 files)
+- [ ] companion_cv_pallegina.stringtable
+- [ ] companion_cv_pallegina_act_3.stringtable
+- [ ] companion_cv_pallegina_hub.stringtable
+- [ ] companion_cv_pallegina_voice_set.stringtable
+- [ ] companion_bs_pallegina_banter.stringtable
+- [ ] companion_cv_sagani.stringtable
+- [ ] companion_cv_sagani_arc_end.stringtable
+- [ ] companion_cv_sagani_clues.stringtable
+- [ ] companion_cv_sagani_main.stringtable
+- [ ] companion_cv_sagani_rest_chat.stringtable
+- [ ] companion_cv_sagani_voice_set.stringtable
+- [ ] companion_bs_sagani_banter.stringtable
+
+### 3a-6 — Grieving Mother + Shared (16 files)
+- [ ] companion_cv_gm_02.stringtable
+- [ ] companion_cv_gm_bell_02.stringtable
+- [ ] companion_cv_gm_dreams_02.stringtable
+- [ ] companion_cv_gm_hub_02.stringtable
+- [ ] companion_cv_gm_hub_dreams_chat_02.stringtable
+- [ ] companion_cv_gm_self_02.stringtable
+- [ ] companion_cv_gm_voice_set.stringtable
+- [ ] companion_bs_banter_master.stringtable
+- [ ] companion_bs_template_bank.stringtable
+- [ ] companion_bs_template_cascade.stringtable
+- [ ] companion_cv_debug.stringtable
+- [ ] companion_cv_god_chosen.stringtable
+- [ ] companion_cv_rest.stringtable
+- [ ] companion_cv_watcher_reaction.stringtable
+- [ ] companion_cv_sun_in_shadows_end.stringtable
+- [ ] companion_cv_sun_in_shadows_intro.stringtable
+
+### 3b-1 — Zahua (12 files, px1+px2)
+- [ ] px1_cm_bs_zahua_banter.stringtable
+- [ ] px1_cm_bs_zahua_voice_set.stringtable
+- [ ] px1_cm_cv_zahua.stringtable
+- [ ] px1_cm_cv_zahua_hub.stringtable
+- [ ] px1_cm_cv_zahua_intro.stringtable
+- [ ] px1_cm_si_zahua_intro.stringtable
+- [ ] px1_cv_bs_zahua_fishmonger.stringtable
+- [ ] px2_cm_cv_zahua_animal.stringtable
+- [ ] px2_cm_cv_zahua_quest.stringtable
+- [ ] px2_cm_cv_zahua_waterfall_spirit.stringtable
+- [ ] px2_cv_cv_zahua_pedestal_spirit.stringtable
+- [ ] px2_cv_cv_zahua_vignettes.stringtable
+
+### 3b-2 — Devil of Caroc (6 files, px1)
+- [ ] px1_companion_bs_devil_banter.stringtable
+- [ ] px1_companion_bs_devil_intro_barks.stringtable
+- [ ] px1_companion_cv_devil_hub.stringtable
+- [ ] px1_companion_cv_devil_interjections.stringtable
+- [ ] px1_companion_cv_devil_quest.stringtable
+- [ ] px1_companion_cv_devil_voice_set.stringtable
+
+### 3b-3 — Maneha (8 files, px2)
+- [ ] px2_companion_bs_maneha_banter.stringtable
+- [ ] px2_companion_cv_maneha_hub.stringtable
+- [ ] px2_companion_cv_maneha_intro.stringtable
+- [ ] px2_companion_cv_maneha_quest.stringtable
+- [ ] px2_companion_cv_maneha_quest_2.stringtable
+- [ ] px2_companion_cv_maneha_quest_3.stringtable
+- [ ] px2_companion_cv_maneha_voice_set.stringtable
+- [ ] px2_companion_bs_maneha_banter.stringtable
 
 ---
 
