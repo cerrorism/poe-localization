@@ -288,3 +288,5 @@ Total: 16 fixes across 11 files / 95 files reviewed (full folder sweep complete)
 - [ ] 15_yenwood (7 files)
 - [ ] prototype_2 (37 files)
 - [ ] px1/px2 areas (remaining)
+- [x] targeted 4g cleanup pass — fixed 34 issues across 23 files: `瞇`→`眯` normalization in Heritage Hill / Wilderness / Od Nua / Hearthsong / Oldsong / Twin Elms / Burial Isle / prototype files; `妳`→`你` normalization in Tamra, Cwineth, Gramrfel, Alwah, and Galawain coalition lines; `支援` SC-isms rewritten to natural `支持`/`追随者`/`援军`/`驰援` phrasing in Stronghold, Oldsong, Burial Isle, Yenwood, and Bran republic-history lines; Ridai grief line rewritten for natural Chinese and correct second-person register
+- [x] px1/px2 cleanup pass — fixed 38 issues across 20 files: Beregan camp lines repaired (`妳` normalization, rubble-vision sentence naturalized, `盘子那么后` typo fixed); White March narration normalized (`瞇`→`眯`, `沈重`→`沉重`); lingering `支援` SC-isms rewritten to `支持`/`志愿者`/`援军`/`撑`/`加派人手`; several artillery/mines/dragon lines tightened for natural Chinese and clearer meaning
