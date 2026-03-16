@@ -31,7 +31,7 @@ He draws closer. "I'm busy, too. And eager to finish my business and get back to
     <Entry>
       <ID>4</ID>
       <DefaultText>[EN] "Greetings." A look of horror slowly forms on his face. "Blazes. You've just come from the village, have you? How bad was it?"
-[ZH] “你好啊。”一张恐怖的脸慢慢出现在你的面前。“炽火哦。你刚从村里出来，是吧？情况有多糟糕了？”</DefaultText>
+[ZH] “你好啊。”他脸上缓缓浮现出一丝惊恐。”炽火哦。你刚从村里出来，是吧？情况有多糟糕？”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -207,14 +207,14 @@ He leans closer. "Her name's Nyfre. She's an orlan. We want to get her out of to
     <Entry>
       <ID>29</ID>
       <DefaultText>[EN] He winks. "Discreet. I can see why our mutual friends trust you."
-[ZH] 他眨眨眼。“小心点。我能明白为什么我们共同的朋友信任你了。”</DefaultText>
+[ZH] 他眨了眨眼。”够低调。我能明白为什么我们共同的朋友信任你了。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
     <Entry>
       <ID>30</ID>
       <DefaultText>[EN] "How do I figure into this?"
-[ZH] “我该怎么认为这件事呢？”</DefaultText>
+[ZH] “这跟我有什么关系？”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -290,9 +290,9 @@ He claps you on the back. "But leave that part to me."
       <DefaultText>[EN] He frowns, fidgeting with the handle of his weapon. "The Doemenels make excellent friends and terrible enemies, as our lass Nyfre will soon find out. 
 
 "I won't repeat what you just said. Mind that you don't, either."
-[ZH] 他皱了皱眉，玩弄着武器的把手。“多伊门内家能结交出色的朋友也能遇上可怕的敌人，我们的小姑娘奈芙薇会很快被找到。
+[ZH] 他皱了皱眉，玩弄着武器的把手。”多伊门内家可以是很好的朋友，也可以是极难缠的仇家——我们的小姑娘奈芙薇很快就会亲身体会到。
 
-“我不会重复你刚才说的话。而你最好也是。”</DefaultText>
+“我不会重复你刚才说的话。你最好也是。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -565,7 +565,7 @@ He points the blade at you. "And I've been slogging around this middle-of-nowher
       <DefaultText>[EN] "She won't get far." He grins and hands you a pouch of coin. "You've been most helpful. My employers in House Doemenel send their thanks."
 
 He turns to his posse. "Let's go."
-[ZH] “她走不远。”他咧嘴一笑并交给你一袋钱币。“你帮了我大忙。多伊门内家族的雇主们感谢你。”
+[ZH] “她走不远。”他咧嘴一笑并交给你一袋钱币。”你帮了我大忙。多伊门内家族向你致谢。”
 
 他转向自己的伙伴。“我们走。”</DefaultText>
       <FemaleText/>
@@ -649,7 +649,7 @@ He leans closer. "Her name's Nyfre. She's an orlan. We want to get her out of to
     <Entry>
       <ID>89</ID>
       <DefaultText>[EN] "Does it matter? A tight-lipped sort like you should know how this works."
-[ZH] “那很重要吗？像你这种守口如瓶的人应该知道这是如何工作的。”</DefaultText>
+[ZH] “那很重要吗？像你这种守口如瓶的人，应该懂得规矩。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
