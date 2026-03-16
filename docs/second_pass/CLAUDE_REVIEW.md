@@ -117,6 +117,21 @@ Pattern labels:
 6. Update checkpoint and progress tracker immediately.
 7. Log findings if any issues were found or a reusable pattern was observed.
 
+## Human Review and PR Cadence
+
+After every **5–10 files**, pause and present a written summary of all changes made in that batch to the human for review. The summary format is:
+
+```
+**<filename>** (N fixes)
+- ID <n>: [LABEL] old → new (brief rationale)
+```
+
+When the accumulated diff reaches **~40–60 changed lines**, stop before starting the next file and:
+
+1. Stage and commit all changed stringtable files plus `claude_review_done.txt` to a new feature branch named `review/00-dyrwood-<seq>` (or the current area + sequence number).
+2. Create a GitHub PR with a summary of fixes in the PR body.
+3. **Wait for human feedback** before continuing. The human may approve, request changes, or revert individual fixes via the PR. Do not start the next review batch until the PR is merged or the human says to continue.
+
 ## Review Order
 
 Work through Stage 4 areas in this order (matching `claude_review_progress.md`):
