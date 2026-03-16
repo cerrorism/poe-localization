@@ -157,36 +157,38 @@ Total: 81 fixes across 10 files / ~1,037 entries reviewed
 Total: 47 fixes across 11 files / ~737 entries reviewed
 
 ### 3b-1 — Zahua (12 files, px1+px2)
-- [ ] px1_cm_bs_zahua_banter.stringtable
-- [ ] px1_cm_bs_zahua_voice_set.stringtable
-- [ ] px1_cm_cv_zahua.stringtable
-- [ ] px1_cm_cv_zahua_hub.stringtable
-- [ ] px1_cm_cv_zahua_intro.stringtable
-- [ ] px1_cm_si_zahua_intro.stringtable
-- [ ] px1_cv_bs_zahua_fishmonger.stringtable
-- [ ] px2_cm_cv_zahua_animal.stringtable
-- [ ] px2_cm_cv_zahua_quest.stringtable
-- [ ] px2_cm_cv_zahua_waterfall_spirit.stringtable
-- [ ] px2_cv_cv_zahua_pedestal_spirit.stringtable
-- [ ] px2_cv_cv_zahua_vignettes.stringtable
+- [x] px1_cm_bs_zahua_banter.stringtable — no issues found
+- [x] px1_cm_bs_zahua_voice_set.stringtable — fixed 2 issues: extra character in Pallegina farewell (ID 31); “Fear is the enemy” misread as threatening enemies (ID 81)
+- [x] px1_cm_cv_zahua.stringtable — no issues found (all trigger nodes)
+- [x] px1_cm_cv_zahua_hub.stringtable — fixed 4 issues: feud outcome line garbled (ID 2); violent vomiting line mistranslated (ID 50); colloquial “other shit” flattened too far (ID 68); “home is an idea” over-literal/abstract (ID 165)
+- [x] px1_cm_cv_zahua_intro.stringtable — fixed 2 issues: “master” mistranslated as owner/lord (ID 7); doubled “这座” in Durgan's Battery line (ID 71)
+- [x] px1_cm_si_zahua_intro.stringtable — no issues found
+- [x] px1_cv_bs_zahua_fishmonger.stringtable — no issues found
+- [x] px2_cm_cv_zahua_animal.stringtable — no issues found
+- [x] px2_cm_cv_zahua_quest.stringtable — fixed 2 issues: “it would be my honor” became opposite meaning (ID 12); companion invitation line garbled (ID 13)
+- [x] px2_cm_cv_zahua_waterfall_spirit.stringtable — no issues found
+- [x] px2_cv_cv_zahua_pedestal_spirit.stringtable — no issues found
+- [x] px2_cv_cv_zahua_vignettes.stringtable — fixed 2 issues: execution threat wording off (ID 20); slave-labor line mistranslated (ID 22)
+Total: 12 fixes across 5 files / 736 entries reviewed
 
 ### 3b-2 — Devil of Caroc (6 files, px1)
-- [ ] px1_companion_bs_devil_banter.stringtable
-- [ ] px1_companion_bs_devil_intro_barks.stringtable
-- [ ] px1_companion_cv_devil_hub.stringtable
-- [ ] px1_companion_cv_devil_interjections.stringtable
-- [ ] px1_companion_cv_devil_quest.stringtable
-- [ ] px1_companion_cv_devil_voice_set.stringtable
+- [x] px1_companion_bs_devil_banter.stringtable — fixed 1 issue: rusty-hinge insult line completely mistranslated (ID 45)
+- [x] px1_companion_bs_devil_intro_barks.stringtable — no issues found
+- [x] px1_companion_cv_devil_hub.stringtable — fixed 3 issues: one line left fully in English (ID 209); “seem any kinder” ungrammatical/unnatural (ID 214); “bring the hammer down” line garbled (ID 227)
+- [x] px1_companion_cv_devil_interjections.stringtable — no issues found
+- [x] px1_companion_cv_devil_quest.stringtable — fixed 2 issues: Stalwart mood line mismatched register (ID 144); “that sounds awful” inverted (ID 192)
+- [x] px1_companion_cv_devil_voice_set.stringtable — fixed 3 issues: “all the fun” mistranslated (ID 44); “freshly greased” became “drunk” (ID 49); “Got ya!” mistranslated as comprehension (ID 106)
+Total: 9 fixes across 4 files / 648 entries reviewed
 
-### 3b-3 — Maneha (8 files, px2)
-- [ ] px2_companion_bs_maneha_banter.stringtable
-- [ ] px2_companion_cv_maneha_hub.stringtable
-- [ ] px2_companion_cv_maneha_intro.stringtable
-- [ ] px2_companion_cv_maneha_quest.stringtable
-- [ ] px2_companion_cv_maneha_quest_2.stringtable
-- [ ] px2_companion_cv_maneha_quest_3.stringtable
-- [ ] px2_companion_cv_maneha_voice_set.stringtable
-- [ ] px2_companion_bs_maneha_banter.stringtable
+### 3b-3 — Maneha (7 files, px2)
+- [x] px2_companion_bs_maneha_banter.stringtable — fixed 2 issues: “heart of brass” line garbled (ID 80); “this kind of crazy takes work” mistranslated (ID 86)
+- [x] px2_companion_cv_maneha_hub.stringtable — fixed 2 issues: lifespan/luck line unnatural and semantically off (ID 55); “Always happy to chat” tense error (ID 88)
+- [x] px2_companion_cv_maneha_intro.stringtable — fixed 2 issues: accent-flirting line garbled (ID 82); recruitment pitch naturalized (ID 103)
+- [x] px2_companion_cv_maneha_quest.stringtable — fixed 2 issues: 昨晚 typo in apology line (ID 131); “done my share of fighting” mistranslated as “shared” (ID 300)
+- [x] px2_companion_cv_maneha_quest_2.stringtable — fixed 2 issues: wrong pronoun “我” in dive line (ID 124); “best burdens are the ones you share” rewritten naturally (ID 208)
+- [x] px2_companion_cv_maneha_quest_3.stringtable — fixed 2 issues: 查处 typo in “find out” line (ID 64); “you'll find your answers” reversed (ID 67)
+- [x] px2_companion_cv_maneha_voice_set.stringtable — fixed 5 issues: bottle-passing line awkward (ID 21); “wish you'd made it home first” mistranslated (ID 28); “Defend the fallen” nonsensical (ID 37); typo in vomit warning (ID 63); “Devil went down” mistranslated (ID 90)
+Total: 17 fixes across 7 files / 716 entries reviewed
 
 ---
 
