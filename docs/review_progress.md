@@ -213,7 +213,12 @@ Total: 17 fixes across 7 files / 716 entries reviewed
 - [x] 00_si_skaen_temple_bridge_02.stringtable — fixed 2 mirrored issues: beams/wood line mistranslated (ID 7); traversal description garbled (ID 33)
 
 ### 4b — 07_gilded_vale (111 files)
-- [ ] not started
+- [ ] in progress
+- [x] 07_cv_smithy_apprentice.stringtable — fixed 2 issues: dangling punctuation + awkward threat phrasing in Tuatanu line (ID 1); “bring in more business” mistranslated as importing goods (ID 3)
+- [x] 07_cv_padebald.stringtable — fixed 1 issue: combat threat line “get through me” literalized into unnatural Chinese (ID 6)
+- [x] 07_cv_forton.stringtable — fixed 4 issues: smoke line verb choice “清理样子” unnatural (ID 2); philosophical-question line stiff/illogical pause (ID 3); male/female wisdom line “赐予” register mismatch and grammar awkward (ID 4 + FemaleText)
+- [x] 07_bs_gv_inn_server.stringtable — fixed 1 issue: “Kith like you” flattened to vague “像你这样的人” (ID 5)
+Total: 8 fixes across 4 files / 22 entries reviewed
 
 ### 4c — 01_defiance_bay_copperlane (117 files)
 - [ ] not started
