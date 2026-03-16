@@ -52,7 +52,7 @@ He draws closer. "I'm busy, too. And eager to finish my business and get back to
     <Entry>
       <ID>7</ID>
       <DefaultText>[EN] "Awful. Smells of cabbage and pig shit."
-[ZH] “真恐怖。闻起来像卷心菜和猪屎的味道。”</DefaultText>
+[ZH] “糟透了，一股卷心菜和猪粪的味儿。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -165,7 +165,7 @@ He leans closer. "Her name's Nyfre. She's an orlan. We want to get her out of to
     <Entry>
       <ID>22</ID>
       <DefaultText>[EN] He nods. "She won't know you. It'll be simple."
-[ZH] 他点点头。“她不会知道你的，会很简单的。”</DefaultText>
+[ZH] 他点点头。“她不认得你。这事会很简单。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -228,7 +228,7 @@ He leans closer. "Her name's Nyfre. She's an orlan. We want to get her out of to
     <Entry>
       <ID>32</ID>
       <DefaultText>[EN] "When you find her, what happens to her?"
-[ZH] “当你找到她的时候，她怎么了？”</DefaultText>
+[ZH] “等你们找到她以后，会拿她怎么样？”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -320,7 +320,7 @@ He claps you on the back. "But leave that part to me."
     <Entry>
       <ID>46</ID>
       <DefaultText>[EN] "Strong and silent, eh? Just the kind of person I need to find her."
-[ZH] “强大而沉默，是吧？为了找到她，这正是我所需要的人。”</DefaultText>
+[ZH] “又能打又不多嘴，嗯？找她这事，正需要你这种人。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -348,14 +348,14 @@ He claps you on the back. "But leave that part to me."
     <Entry>
       <ID>50</ID>
       <DefaultText>[EN] He laughs. "Right to the point. Just the kind of person I need to find her."
-[ZH] 他大笑。“说到重点。就是我所需要的去找到她的人。”</DefaultText>
+[ZH] 他大笑。“痛快，正是我找她要用的人。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
     <Entry>
       <ID>51</ID>
       <DefaultText>[EN] He gives you a quick, casual salute. "Help me out and I'll make sure our mutual friends hear about it."
-[ZH] 他给了你一个快速的，非正式的敬礼。“帮我一下，我会让我们共同的朋友知道的。”</DefaultText>
+[ZH] 他随意朝你行了个礼。“帮我这一回，我一定让我们共同的朋友知道。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -428,9 +428,9 @@ He points the blade at you. "And I've been slogging around this middle-of-nowher
       <DefaultText>[EN] Medreth claps slowly as you approach. "Well done, indeed. You've got a real knack for subtlety. It's a skill my employers truly appreciate." He hands you a pouch of coin. 
 
 "In fact, I'm sure the Doemenels would be happy to see you the next time you're in Defiance Bay. As for me, I'm ready to leave this mudhole and get back to the city."
-[ZH] 麦德雷斯在你靠近时慢慢拍着手。“干得好。你简直是难以捉摸的代名词。这是我雇主真心看中你的地方。”他交给你一袋钱币。
+[ZH] 麦德雷斯在你靠近时慢慢拍着手。“干得漂亮。你做事够隐秘，我的雇主最看重的就是这个。”他递给你一袋钱币。
 
-“其实我确信你下次来反抗湾时多伊门内会很高兴。至于我，我准备好离开这鬼地方，回城市里去了。”</DefaultText>
+“等你下次去反抗湾，多伊门内家一定很乐意见到你。至于我，总算可以离开这鬼地方，回城里去了。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -444,7 +444,7 @@ He points the blade at you. "And I've been slogging around this middle-of-nowher
     <Entry>
       <ID>62</ID>
       <DefaultText>[EN] "She... oh." He blinks. "In that case, you have the continued gratitude of House Doemenel..." He fishes a coin pouch out of his cloak. "As well as their continued support. And you have my thanks for getting me out of this mudhole even sooner. Farewell."
-[ZH] “她……哦。”他眨了眨眼。“那样的话，多伊门内家族依旧对你抱有感激之情……”他从斗篷里摸出一个金袋。“以及继续的支援。感谢你更早带我离开了这鬼地方。再会吧。”</DefaultText>
+[ZH] “她……哦。”他眨了眨眼。“那样的话，多伊门内家会继续记着你这份情……”他从斗篷里摸出一个钱袋。“他们今后也会继续关照你。也多谢你让我更早离开这鬼地方。再会吧。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -514,7 +514,7 @@ He points the blade at you. "And I've been slogging around this middle-of-nowher
     <Entry>
       <ID>72</ID>
       <DefaultText>[EN] "She stole from our friends the Doemenels. And they can't let her get away with something like that."
-[ZH] “她偷了我们的朋友多伊门内家族的东西。他们不能让她犯下这种罪行后还能逃脱惩罚。”</DefaultText>
+[ZH] “她偷了我们朋友多伊门内家的东西。他们可不能让她偷完就这么跑了。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -574,7 +574,7 @@ He turns to his posse. "Let's go."
     <Entry>
       <ID>80</ID>
       <DefaultText>[EN] He squints at you, pulling the grass into two flimsy threads. "Did she, now? And how would you have known that?"
-[ZH] 他瞇眼看着你，将草拉成两根轻薄的线。“是吗？你又是怎么知道的？”</DefaultText>
+[ZH] 他眯眼看着你，把草叶撕成两条细丝。“是吗？那你又是怎么知道的？”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -629,9 +629,9 @@ He turns to his posse. "Let's go."
       <DefaultText>[EN] He nods across the river. "She's hiding out in the village. We'd go in after her ourselves, but the problem is, she knows our faces. There's no telling what she'd do if she saw us coming. And we'd like to avoid any further... unnecessary bloodshed."
 
 He leans closer. "Her name's Nyfre. She's an orlan. We want to get her out of town so that we can deal with her cleanly. She knows we're looking for her. But if someone with a silver tongue like yours were to convince her that it's safe to leave..."
-[ZH] 他朝河对面点了点头。“她躲在村子里。我们本来可以亲自逮住她，但问题是她认识我们。谁知道她看到我们会干出什么。我们想尽可能避免更多……多余的厮杀。”
+[ZH] 他朝河对面点了点头。“她躲在村子里。要不是她认得我们这几张脸，我们早亲自进去抓她了。谁知道她一看见我们会干出什么事。我们也想尽量避免再添些……没必要的流血。”
 
-他靠得更近了。“她叫奈芙薇。是个绒精。我们想把她引出镇子，这样就能干净利索地杀了她。她知道我们在找她。但像你这等口才的人肯定能说服她离开镇子……”</DefaultText>
+他靠得更近了。“她叫奈芙薇，是个绒精。我们想把她引出镇子，好干净利落地收拾掉。她知道我们在找她。但像你这样会说话的人，没准能让她相信外头安全……”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -640,7 +640,7 @@ He leans closer. "Her name's Nyfre. She's an orlan. We want to get her out of to
       <DefaultText>[EN] "Of course it was!" He looks at the cowled figures standing nearby. "She's not going to tell you she's a child-killer, is she? Just..." He makes a broad, waving motion toward town. "...Look, you won't let a monster like that go free, will you? You want justice done - I can see it in your eyes. 
 
 "So go back and get her to come out."
-[ZH] “当然！”他看着站在旁边戴头巾的家伙。“她不会告诉你她连小孩都杀对吧？只要……”他朝镇子方向大致上挥了挥手。“……咳，你不会让这样的坏蛋逍遥法外的，对吧？你想维护正义——我能从你眼中看出来。
+[ZH] “当然了！”他看着站在旁边的兜帽人。“她总不会主动告诉你，自己是个杀孩子的凶手吧？你只要……”他朝镇子的方向大大一挥手。“……总之，你不会眼看着那种怪物逍遥法外，对吧？你是想主持公道的人，这点我看得出来。
 
 “那就回去把她引出来吧。”</DefaultText>
       <FemaleText/>
@@ -665,7 +665,7 @@ He leans closer. "Her name's Nyfre. She's an orlan. We want to get her out of to
       <DefaultText>[EN] He frowns, fidgeting with the handle of his weapon. "Don't let your soft heart get the better of you. The Doemenels make excellent friends and terrible enemies, as our lass Nyfre will soon find out. 
 
 "I won't repeat what you just said. Mind that you don't, either."
-[ZH] 他皱了一下眉，摆弄着自己武器的把柄。“别让自己心软。我们的小姑娘奈芙薇很快就会发现多伊门内是很好的朋友，却是个糟糕的敌人。
+[ZH] 他皱了皱眉，拨弄着武器的握柄。“别让你那点心软坏了事。奈芙薇那小妞很快就会明白，多伊门内家可以是很好的朋友，也可以是极难惹的敌人。
 
 “我不会重复你刚才说的。你最好也是。”</DefaultText>
       <FemaleText/>

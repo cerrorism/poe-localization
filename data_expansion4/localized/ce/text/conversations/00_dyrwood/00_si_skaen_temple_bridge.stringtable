@@ -45,7 +45,7 @@ Across the gap, you think you see a long stone bridge.
     <Entry>
       <ID>7</ID>
       <DefaultText>[EN] Wooden beams protrude from the stones on either side of the chasm. Despite their age, they look sturdy enough to hold a grappling hook and rope.
-[ZH] ​峡谷的另一边的石头中间伸出几根树干。尽管看起来年代久远，不管感觉还是挺结实的，足以固定抓钩和绳子了。</DefaultText>
+[ZH] ​峡谷两侧的石壁间都伸出几根木梁。尽管年头久了些，看着倒还结实，足够挂住抓钩和绳索。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -73,7 +73,7 @@ Across the gap, you think you see a long stone bridge.
     <Entry>
       <ID>14</ID>
       <DefaultText>[EN] [Shimmy across the chasm.]
-[ZH] ​[晃晃动动穿过峡谷]</DefaultText>
+[ZH] ​[攀着绳索挪过峡谷]</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -103,9 +103,9 @@ Across the gap, you think you see a long stone bridge.
       <DefaultText>[EN] The rope remains taut under your weight, but you feel the tension and vibration of every movement as you shimmy across. The groans and creaks of the wooden beams echo in the abyss.
 
 You keep your progress slow and steady.
-[ZH] ​承载着你的体重你感觉绳子都绷紧了，你每往前爬动一下心里都不由得跟着绳子颤抖一下。木梁一点点断裂的呻吟声在深渊中回响。
+[ZH] ​绳索在你的重量下绷得笔直，你每挪动一下，都能清楚感觉到它的拉力与震颤。木梁发出的吱嘎呻吟声在深渊中回荡。
 
-你小心翼翼地慢慢前滑移动。</DefaultText>
+你放慢动作，一点一点稳稳向前挪去。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -130,7 +130,7 @@ Your rope stretches across the gap.
     <Entry>
       <ID>38</ID>
       <DefaultText>[EN] You reach the other side without incident. The rope still feels taut and secure.
-[ZH] ​你安全地到了另一边。感觉绳子挺结实。</DefaultText>
+[ZH] ​你平安到了对岸。绳索依旧绷得很紧，也挂得很稳。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
