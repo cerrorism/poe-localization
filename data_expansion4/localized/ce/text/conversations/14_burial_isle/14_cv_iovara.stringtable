@@ -19,7 +19,7 @@ At your approach, the flame seems to steady and draw strength, and the layers se
       <DefaultText>[EN] The glow seems to fade, as though you had adjusted to its intensity, and where it was, Iovara seeps into existence, an eidolic shade hovering above the moist prison floor.
 
 Though ageless, she appears somehow different to you now - a slight stoop to her carriage, perhaps, or a trace of sunkenness in her eyes. There is a broad scar across her face, fibrous and wormy where flames once lapped, unhealed even in death.
-[ZH] ​正当你就要适应这股光辉时，它却似乎要消散了，而在它所在之地，爱欧瓦拉缓缓现形，不详的幽影覆盖了整个监狱。
+[ZH] ​正当你就要适应这股光辉时，它却似乎要消散了，而在它所在之地，爱欧瓦拉缓缓现形，一道不祥的幽影悬浮于潮湿的牢狱地面之上。
 
 虽然她是不老的，但是在你看来，她却和以前有些不一样了——也许是她举止中的一丝颓废，或许是她眼中的一丝下陷。她的脸上有一道宽阔的疤痕，原本闪耀着光辉的地方，如今却惨不忍睹，即使是死亡也无法治愈。</DefaultText>
       <FemaleText/>
@@ -50,7 +50,7 @@ Though ageless, she appears somehow different to you now - a slight stoop to her
     <Entry>
       <ID>7</ID>
       <DefaultText>[EN] "So my love returns to me at long last."
-[ZH] ​“这下子，我的爱人最后终于回到了我的身边。”</DefaultText>
+[ZH] ​”我挚爱的人，终于回到了我的身边。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -123,7 +123,7 @@ She shakes her head, troubled. "Or did I merely fail a second time?"
       <DefaultText>[EN] "I have had time to make my peace with all possible fates. There is little anyone could do to cause me distress now.
 
 "But your threats are unnecessary. I will help you now as I have before."
-[ZH] ​“我本来有时间来用所有可能的命运来给自己带来平静。”现在已经很少有人能让我感到悲痛。
+[ZH] ​”我已有时间接受了一切可能的命运。现在已经很少有人能让我感到悲痛。
 
 “但是你的威胁完全没有必要。就像以前一样，我现在也会帮助你。”</DefaultText>
       <FemaleText/>
@@ -243,7 +243,7 @@ She shakes her head, troubled. "Or did I merely fail a second time?"
       <DefaultText>[EN] "They were conceived by Engwith, a society of high minds and broad concerns. Thaos' people. 
 
 "In their time, every people worshiped its own gods. Sometimes they warred over it. After a few wars of their own, the Engwithans sought an end to it. They devoted all their energy to finding the true Creators."
-[ZH] ​“他们被英格维仙人构想出来，那是一个思想思想高度发达、关注领域广泛的社会。撒奥斯的民族。
+[ZH] ​“他们被英格维仙人构想出来，那是一个思想高度发达、关注领域广泛的社会。撒奥斯的民族。
 
 “在他们的时代，每个族群都拥护着自己的一套众神。有的时候他们因此而开战。在他们征战过几次之后，英格维仙人寻求彻底结束它。他们全力地致力于寻找真的‘造物者’。”</DefaultText>
       <FemaleText/>
@@ -299,7 +299,7 @@ She shakes her head, troubled. "Or did I merely fail a second time?"
     <Entry>
       <ID>69</ID>
       <DefaultText>[EN] "You and I both know there are some things that can't be undone. Do you really want to know this?"
-[ZH] ​“你和我都知道有的事物，是不会被摧毁的。你真的想要知道吗？”</DefaultText>
+[ZH] ​”你和我都知道有的事物是无法改变的。你真的想要知道吗？”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -338,7 +338,7 @@ His face turns smug and he spits a wad of phlegm on the ground. "She's right abo
     <Entry>
       <ID>74</ID>
       <DefaultText>[EN] "...So even the gods are an Engwithan lie. Was Engwith peopled entirely by tricksters and liars?" 
-[ZH] ​“……所以即使诸神是英格维仙人的谎言。难道英格维仙人就全都是诈骗犯，谎言家吗？”</DefaultText>
+[ZH] ​”……即使连诸神也是英格维仙人编造出来的。难道英格维仙人就全都是诈骗犯，谎言家吗？”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -373,7 +373,7 @@ His face turns smug and he spits a wad of phlegm on the ground. "She's right abo
     <Entry>
       <ID>80</ID>
       <DefaultText>[EN] She looks to Edér. "What if all the tragedy, all the persecution, came in defense of an impostor?"
-[ZH] ​她看向艾德尔。“如果所有的策略，所有的迫害，都是一个骗局的自我防护呢？”</DefaultText>
+[ZH] ​她看向艾德尔。”如果所有的苦难，所有的迫害，都是一个骗局的自我防护呢？”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -485,7 +485,7 @@ His face turns smug and he spits a wad of phlegm on the ground. "She's right abo
     <Entry>
       <ID>100</ID>
       <DefaultText>[EN] She regards Hiravias, and his ears twitch as her eyes fall upon him. "What if neither guide knew the way? How then would you choose a course?"
-[ZH] ​她大量着席拉维亚斯，而当她投来目光的时候，席拉维亚斯的耳朵抽动了一下。“如果连向导都不认识路呢？那你该如何选择道路？”</DefaultText>
+[ZH] ​她打量着席拉维亚斯，而当她投来目光的时候，席拉维亚斯的耳朵抽动了一下。“如果连向导都不认识路呢？那你该如何选择道路？”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>

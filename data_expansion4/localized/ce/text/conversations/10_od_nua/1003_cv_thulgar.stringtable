@@ -6,14 +6,14 @@
     <Entry>
       <ID>1</ID>
       <DefaultText>[EN] Cast in orange hues by the guttering torches, a massive creature sits at the rear of this wide chamber. There is an acrid stench of blood and offal about the room, and a hot, malodorous gust wafts towards you as the ogre rises, stirring up the dust beneath its feet.
-[ZH] 在摇曳火把映照下的橘色光芒中，一个巨大的生物坐落于这宽阔厅堂的后方。房间里弥漫着一股刺鼻的血腥味和内脏腐臭味，随着巨魔站起来，扬起它脚下的灰尘，一股炙热、恶臭的气流向我飘来。</DefaultText>
+[ZH] 在摇曳火把映照下的橘色光芒中，一个巨大的生物坐落于这宽阔厅堂的后方。房间里弥漫着一股刺鼻的血腥味和内脏腐臭味，随着巨魔站起来，扬起你脚下的灰尘，一股炙热、恶臭的气流向你飘来。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
     <Entry>
       <ID>2</ID>
-      <DefaultText>[EN] "If they had only known how many unwitting fools would wander into my camp, I would not have been exiled." Despite his words, the ogre studies you dispassionately. His pale, grim features are streaked with dried blood.
-[ZH] “要是他们当初知道会有这么傻瓜会闯进我的地盘，我就不会被流放了。”尽管如此，这食人魔漠然地打量着我。他苍白、严峻的脸上布满干涸的血迹。</DefaultText>
+      <DefaultText>[EN] “If they had only known how many unwitting fools would wander into my camp, I would not have been exiled.” Despite his words, the ogre studies you dispassionately. His pale, grim features are streaked with dried blood.
+[ZH] “要是他们当初知道会有这么傻瓜会闯进我的地盘，我就不会被流放了。”尽管如此，这食人魔漠然地打量着你。他苍白、严峻的脸上布满干涸的血迹。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -292,8 +292,8 @@
     </Entry>
     <Entry>
       <ID>63</ID>
-      <DefaultText>[EN] "I cannot raise a hand against her. She is my mate still. Eternally. I have tried to bring myself to do it many times. Perhaps I would fail, but I cannot even try. Even through her madness she has spared me. Please... I beg you to do this thing for me. Bring me her torc, and I will know at last that it is over." 
-[ZH] “我没法冲着她动手。她仍然是我的同伴，永远都是。我逼着自己试了很多次。或许我一直都成功不了，但是我无法停止尝试。即便她的疯病可能会传染给我。求你……我求求你帮帮我。给我拿来她的项圈，我就知道这一切就都结束了。”</DefaultText>
+      <DefaultText>[EN] “I cannot raise a hand against her. She is my mate still. Eternally. I have tried to bring myself to do it many times. Perhaps I would fail, but I cannot even try. Even through her madness she has spared me. Please... I beg you to do this thing for me. Bring me her torc, and I will know at last that it is over.”
+[ZH] “我没法冲着她动手。她仍然是我的同伴，永远都是。我逼着自己试了很多次。或许我一直都成功不了，但我甚至连尝试都做不到。哪怕在她疯狂之中，她也放过了我。求你……我求求你帮帮我。给我拿来她的项圈，我就知道这一切就都结束了。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -390,8 +390,8 @@
     </Entry>
     <Entry>
       <ID>78</ID>
-      <DefaultText>[EN] Thulgar takes in a deep breath. He is silent for several moments. "Then I should thank you, [Player Race]. You have done more than I could." 
-[ZH] 苏尔加倒吸了一口气。沉默了几秒。“我得谢谢你，[Player Race]。我做不到的事情多亏你了。”</DefaultText>
+      <DefaultText>[EN] Thulgar takes in a deep breath. He is silent for several moments. “Then I should thank you, [Player Race]. You have done more than I could.”
+[ZH] 瑟伽倒吸了一口气。沉默了几秒。”我得谢谢你，[Player Race]。我做不到的事情多亏你了。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
