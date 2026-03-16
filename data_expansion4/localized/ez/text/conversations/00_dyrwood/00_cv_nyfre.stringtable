@@ -6,7 +6,7 @@
     <Entry>
       <ID>1</ID>
       <DefaultText>[EN] You come upon a small, hooded woman, clad in black. She mumbles quietly to herself, wringing her hands nervously. 
-[ZH] 你撞见一位娇小，身穿黑衣戴着兜帽的女子。她喃喃自语，双手紧张地搓揉着。</DefaultText>
+[ZH] 你撞见一位娇小的黑衣女子，戴着兜帽。她喃喃自语，双手不安地绞动着。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -62,7 +62,7 @@
     <Entry>
       <ID>9</ID>
       <DefaultText>[EN] "Actually, we do have business. I was sent by Medreth - the man with the stone amulet." 
-[ZH] “我确实有事找你。我是麦德雷斯派来的——就是那个偷走护符的家伙。”</DefaultText>
+[ZH] “我确实有事找你。我是麦德雷斯派来的——就是那个戴着石护符的家伙。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -111,7 +111,7 @@
     <Entry>
       <ID>16</ID>
       <DefaultText>[EN] "...Truth be told, I might have a few things on my mind." 
-[ZH] “……说实话，我确实有些事找你。”</DefaultText>
+[ZH] “……说实话，我心头倒是有几件事。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -146,7 +146,7 @@
     <Entry>
       <ID>22</ID>
       <DefaultText>[EN] "Hm. Could use someone to... even the odds."
-[ZH] “嗯。确实需要有人来……平衡一下双方的悬殊对比。”</DefaultText>
+[ZH] “嗯。确实需要有人来……拉平一下悬殊。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -195,7 +195,7 @@
     <Entry>
       <ID>30</ID>
       <DefaultText>[EN] Nyfre blinks at you, then smirks. "True enough."
-[ZH] 奈芙薇朝你眨了眨眼，然后得意地笑起来。“好的。”</DefaultText>
+[ZH] 奈芙薇朝你眨了眨眼，然后得意地笑起来。”说得倒是。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -209,7 +209,7 @@
     <Entry>
       <ID>32</ID>
       <DefaultText>[EN] Nyfre looks you up and down, considering. "Yeah... yeah, you seem capable enough." 
-[ZH] 奈芙薇仔细打量了你一番。“是啦……是啦，你看上去似乎有本事的。”</DefaultText>
+[ZH] 奈芙薇仔细打量了你一番。”是啦……是啦，你看起来倒是有两下子。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -265,7 +265,7 @@
     <Entry>
       <ID>43</ID>
       <DefaultText>[EN] "If you want gossip, there's plenty of folks downstairs will wag their tongues and their rears for a lick of copper." 
-[ZH] “如果你想八卦，楼下有很多村民愿意陪你。”</DefaultText>
+[ZH] “如果你想听八卦，楼下有得是人，给几个铜子就肯嚼舌根。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -293,7 +293,7 @@
     <Entry>
       <ID>47</ID>
       <DefaultText>[EN] "Something of a family heirloom. A scepter. Seems it holds a lot of sentimental value for one of the local noble houses." 
-[ZH] “据说是家族遗物。一根权杖。似乎对当地其中一个名贵家族来说感情浓厚。”</DefaultText>
+[ZH] “据说是家族遗物。一根权杖。似乎对当地某户名门来说颇有纪念意义。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -384,7 +384,7 @@
     <Entry>
       <ID>63</ID>
       <DefaultText>[EN] "East of Dyrford, at the ruins south of the river." 
-[ZH] “鹿滩东面，河西面的遗址。”</DefaultText>
+[ZH] “鹿滩东面，河南面的遗址。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -510,7 +510,7 @@
     <Entry>
       <ID>84</ID>
       <DefaultText>[EN] The woman studies you from within her hood. She crosses her arms.
-[ZH] 女子从兜帽里揣摩了一番。她横起双臂。</DefaultText>
+[ZH] 女子从兜帽里揣摩了你一番。她环抱双臂。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -573,7 +573,7 @@
     <Entry>
       <ID>100</ID>
       <DefaultText>[EN] "East of Dyrford, by the old ruins south of the river." 
-[ZH] “鹿滩东面，河西面的废墟。”</DefaultText>
+[ZH] “鹿滩东面，河南面的废墟。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -706,7 +706,7 @@
     <Entry>
       <ID>121</ID>
       <DefaultText>[EN] "It tends to leave you a whole lot less trusting, if you get me." 
-[ZH] “这样很容易显得你不可信，如果你懂我意思。”</DefaultText>
+[ZH] “经历这种事之后，人很难再信任别人，懂我意思吧。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -846,14 +846,14 @@
     <Entry>
       <ID>141</ID>
       <DefaultText>[EN] "I don't like tricks. Fear is much more effective - give me the item you carry.
-[ZH] “我不爱耍花招。恐吓可管用得多，把你带的东西交出来。</DefaultText>
+[ZH] “我不爱耍花招。恐吓可管用得多——把你带的东西交出来。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
     <Entry>
       <ID>142</ID>
       <DefaultText>[EN] [Attack] "I always feel terribly sincere before the killing starts."
-[ZH] [攻击]“我总是在杀戮开始前感受到真诚。”</DefaultText>
+[ZH] [攻击]”每逢动手之前，我总觉得格外真诚。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -895,7 +895,7 @@
     <Entry>
       <ID>148</ID>
       <DefaultText>[EN] "Let's go to this meeting together and I'll take care of the impostor."
-[ZH] “我一起去见冒充者吧，到时我会解决他。”</DefaultText>
+[ZH] “我们一起去，我来对付那冒牌货。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -1070,7 +1070,7 @@
     <Entry>
       <ID>175</ID>
       <DefaultText>[EN] "...Well, that puts an end to that. So much for my money." 
-[ZH] “……好吧，那结束了。我的赚钱工作看来到此结束了。”</DefaultText>
+[ZH] “……好吧，那就结束了。我那份钱算是泡汤了。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -1083,15 +1083,15 @@
     </Entry>
     <Entry>
       <ID>181</ID>
-      <DefaultText>[EN] "I'll take that scepter off your hands for you. Hand it over." 
-[ZH] </DefaultText>
+      <DefaultText>[EN] "I'll take that scepter off your hands for you. Hand it over."
+[ZH] "我来帮你把这根权杖脱手。交出来。"</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
     <Entry>
       <ID>183</ID>
       <DefaultText>[EN] "...In fact, if you'd be willing to make sure I get out of this in one piece, I'll make it worth your while. You scratch my back, I scratch yours?" 
-[ZH] “……实际上，如果你愿意确保我安然无恙地摆离开这里，我会好好报答你的。如果你帮助了我，我也可以帮助你？”</DefaultText>
+[ZH] “……实际上，如果你愿意确保我安然无恙地离开这里，我会好好报答你的。你帮我渡过这一关，我也报答你，如何？”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -1126,7 +1126,7 @@
     <Entry>
       <ID>191</ID>
       <DefaultText>[EN] Nyfre narrows her eyes. "Somewhere safe. He'll get it, so long as he brings the money." 
-[ZH] 奈芙薇睁大了双眼。“安全的地方。他会找到的，只有他带了钱。”</DefaultText>
+[ZH] 奈芙薇眯起双眼。”安全的地方。他会找到的，只要他带了钱。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -1147,7 +1147,7 @@
     <Entry>
       <ID>194</ID>
       <DefaultText>[EN] "Don't think too long. I can be real generous - but only if I'm breathing for it." 
-[ZH] “别考虑得太久。我会表现得很大方——但只有在我真的很需要到它的时候。”</DefaultText>
+[ZH] “别考虑太久。我出手可以很大方——但前提是我还活着来兑现它。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -1161,7 +1161,7 @@
     <Entry>
       <ID>196</ID>
       <DefaultText>[EN] (Attack) "I'll find it - after I deal with you." 
-[ZH] [说谎]“我会找到它的——不过我先得把你解决了。”</DefaultText>
+[ZH] [攻击]”我会找到它的——不过我先得把你解决了。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -1175,7 +1175,7 @@
     <Entry>
       <ID>198</ID>
       <DefaultText>[EN] "What? You've made a serious mistake!" 
-[ZH] “什么？别做白日梦了！”</DefaultText>
+[ZH] “什么？你自寻死路！”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>

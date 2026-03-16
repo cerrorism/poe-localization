@@ -1,0 +1,63 @@
+# Claude Second-Eyes Review — Findings
+
+Running log of issues found and patterns observed during Claude's independent review.
+
+## How to Use This File
+
+Log every issue or pattern here as you go. Keep entries file-specific and concise. Do not use this as a full changelog — focus on reusable observations, tricky decisions, and handoff notes.
+
+## Issue Labels
+
+- `RHYTHM` — natural spoken Chinese cadence problem
+- `SC-ISM` — literal SC-style phrasing
+- `VOICE` — character voice drift or generic phrasing
+- `TRAD-CHAR` — traditional character leak (妳, 瞇, 說, etc.)
+- `GLOSSARY` — wrong or missing glossary term
+- `BLANK` — engine/internal node that should stay blank
+- `MEANING` — mistranslation or meaning drift
+- `STRUCT` — structural issue (missing tag, format error)
+
+## Entry Format
+
+```
+### FILE: conversations/<area>/<file>.stringtable
+- **ID <n>**: [LABEL] Description and fix applied.
+
+### PATTERN NOTE
+- Observation that recurs across files in this area.
+```
+
+---
+
+## Stage 4 Findings
+
+<!-- Entries go below this line, ordered by file as reviewed. -->
+
+### FILE: conversations/00_dyrwood/00_cv_nyfre.stringtable
+- **ID 1**: [RHYTHM] "双手紧张地搓揉着" → "双手不安地绞动着"; description reordered for better flow.
+- **ID 9**: [MEANING] "偷走护符的家伙" — EN says "man with the stone amulet," not "man who stole the amulet." → "戴着石护符的家伙"
+- **ID 16**: [MEANING] "我确实有些事找你" — EN "I might have a few things on my mind" means she's worried/preoccupied, not that she has business with you. → "我心头倒是有几件事"
+- **ID 22**: [RHYTHM] "平衡一下双方的悬殊对比" too verbose for "even the odds" → "拉平一下悬殊"
+- **ID 30**: [MEANING] "好的" wrong for "True enough" → "说得倒是"
+- **ID 32**: [RHYTHM] "你看上去似乎有本事的" → "你看起来倒是有两下子"
+- **ID 43**: [VOICE] Colorful English "wag their tongues and their rears for a lick of copper" gutted to "楼下有很多村民愿意陪你." → "楼下有得是人，给几个铜子就肯嚼舌根"
+- **ID 47**: [GLOSSARY/RHYTHM] "名贵家族" wrong (means "expensive/precious" not "noble") → "名门"; "感情浓厚" awkward → "颇有纪念意义"
+- **ID 63, 100**: [MEANING] "河西面" (west of river) — EN says "south of the river" → "河南面"
+- **ID 84**: [MEANING/RHYTHM] "横起双臂" unnatural → "环抱双臂"; also "揣摩了一番" → "揣摩了你一番"
+- **ID 121**: [MEANING] "这样很容易显得你不可信" — EN means the experience makes YOU less trusting of others, not that you seem untrustworthy → "经历这种事之后，人很难再信任别人"
+- **ID 141**: [STRUCT] ZH missing closing `"` → added
+- **ID 142**: [VOICE] "我总是在杀戮开始前感受到真诚" too literal for sarcastic bark → "每逢动手之前，我总觉得格外真诚"
+- **ID 148**: [RHYTHM] "我一起去" grammatically odd → "我们一起去"
+- **ID 175**: [RHYTHM] "我的赚钱工作看来到此结束了" verbose/awkward → "我那份钱算是泡汤了"
+- **ID 181**: [BLANK] ZH was empty for a player choice line → added "我来帮你把这根权杖脱手。交出来。"
+- **ID 183**: [RHYTHM] "摆离开" typo; "如果你帮助了我，我也可以帮助你" too bland for "you scratch my back" idiom → "你帮我渡过这一关，我也报答你，如何？"
+- **ID 191**: [MEANING] "睁大了双眼" (widened eyes) — EN "narrows her eyes" → "眯起双眼"
+- **ID 194**: [MEANING] "但只有在我真的很需要到它的时候" completely misses EN "only if I'm breathing for it" (= only if I'm still alive) → "但前提是我还活着来兑现它"
+- **ID 196**: [STRUCT] Wrong action tag: "[说谎]" on an EN "(Attack)" line → "[攻击]"
+- **ID 198**: [VOICE] "别做白日梦了" drifts from EN meaning but has Chinese idiom; "你犯了一个大错" is too literal. → "你自寻死路！" (alarm + threat, natural for Nyfre in this moment)
+
+### PATTERN NOTE — 00_cv_nyfre
+- Nyfre is street-smart and terse; her voice improves with idiom and compression rather than literalism.
+- Direction errors (east/west/south) slipped through first pass — verify cardinal directions in all location references.
+- Missing ZH on player choice lines (ID 181) is a silent error type; worth scanning for in other files.
+
