@@ -221,19 +221,31 @@ Total: 17 fixes across 7 files / 716 entries reviewed
 Total: 8 fixes across 4 files / 22 entries reviewed
 
 ### 4c — 01_defiance_bay_copperlane (117 files)
-- [ ] in progress
+- [x] complete
 - [x] 01_cv_rowan.stringtable — fixed 1 issue: “support them” phrase used SC-ism `支援` + stiff syntax, naturalized to `支持` with clearer modifier structure (ID 8)
 - [x] 01_bs_master_dozens.stringtable — fixed 2 issues: both `supported` lines used inconsistent SC-ism `支援`; normalized to `支持` and tightened phrasing (IDs 25, 30)
 - [x] 01_bs_troupe.stringtable — fixed 1 issue: performer bark used honorific `您` inconsistent with current dialogue-tone pass; normalized to `你` (ID 29)
-Total: 4 fixes across 3 files / 67 entries reviewed
+- [x] 01_cv_cook_company.stringtable — fixed 1 issue: `瞇` variant normalized to project-consistent `眯` in NPC reaction line (ID 6)
+- [x] 01_cv_danna.stringtable — fixed 1 issue: `瞇` variant normalized to `眯` in threat line (ID 14)
+- [x] 01_cv_grimda.stringtable — fixed 2 issues: `瞇` variants normalized to `眯` in scrutiny descriptions (IDs 155, 159)
+- [x] 01_cv_lumdala.stringtable — fixed 4 issues: `妳` normalized to `你` in direct-address lines (IDs 20, 34, 37); `瞇` variant normalized to `眯` in narration (ID 47)
+- [x] 01_cv_lumdala_catacombs.stringtable — fixed 1 issue: `妳` normalized to `你` in confrontation line (ID 5)
+- [x] 01_cv_merchant_lora.stringtable — fixed 2 issues: `妳` normalized to `你` in memory probe and quest-update lines (IDs 25, 35)
+- [x] 01_cv_nyrid.stringtable — fixed 1 issue: `瞇` variant normalized to `眯` in intimidation beat (ID 17)
+- [x] 01_cv_roedric.stringtable — fixed 1 issue: `瞇` variant normalized to `眯` in companion reaction text (ID 103)
+- [x] 01_cv_thug_stairs.stringtable — fixed 1 issue: `瞇` variant normalized to `眯` in guard bribery line (ID 15)
+Total: 18 fixes across 12 files / 2027 entries reviewed (full folder sweep complete)
 
 ### 4d — 02_defiance_bay_first_fires (59 files)
-- [ ] in progress
+- [x] complete
 - [x] 02_cv_clyver_rimgund.stringtable — fixed 2 issues: two persuasion lines had awkward structure + SC-ism `支援`; rewrote for natural flow and normalized to `支持` (IDs 49, 131)
 - [x] 02_cv_duc_assassination.stringtable — fixed 1 issue: opening judgment line used `支援`; normalized to `支持` and improved collocation (`论点各有其理`) (ID 4)
 - [x] 02_cv_dunstan.stringtable — fixed 2 issues: two companion-reaction lines omitted modal (`居然支援`) and used SC-ism; repaired to `居然会支持` (IDs 64, 65)
 - [x] 02_cv_wyla.stringtable — fixed 1 issue: `妳` usage normalized to project-consistent `你` in quest-turn-in line (ID 31)
-Total: 6 fixes across 4 files / 132 entries reviewed
+- [x] 02_cv_duc_meeting.stringtable — fixed 1 issue: `支援` normalized to project-consistent `支持` in martyr line (ID 117)
+- [x] 02_cv_records_keeper.stringtable — fixed 1 issue: `瞇` variant normalized to `眯` in narration line (ID 28)
+- [x] 02_si_assassination_vision.stringtable — fixed 2 issues: both `妳` forms normalized to `你` in condemnation line (ID 4)
+Total: 10 fixes across 7 files / 1141 entries reviewed (full folder sweep complete)
 
 ### 4e — 03_defiance_bay_ondra_gift (92 files)
 - [ ] not started
