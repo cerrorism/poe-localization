@@ -119,6 +119,8 @@ Pattern labels:
 
 ## Human Review and PR Cadence
 
+### When to pause and present
+
 After every **5–10 files**, pause and present a written summary of all changes made in that batch to the human for review. The summary format is:
 
 ```
@@ -126,11 +128,42 @@ After every **5–10 files**, pause and present a written summary of all changes
 - ID <n>: [LABEL] old → new (brief rationale)
 ```
 
+### When to create a PR
+
 When the accumulated diff reaches **~40–60 changed lines**, stop before starting the next file and:
 
-1. Stage and commit all changed stringtable files plus `claude_review_done.txt` to a new feature branch named `review/00-dyrwood-<seq>` (or the current area + sequence number).
-2. Create a GitHub PR with a summary of fixes in the PR body.
-3. **Wait for human feedback** before continuing. The human may approve, request changes, or revert individual fixes via the PR. Do not start the next review batch until the PR is merged or the human says to continue.
+1. Stage and commit all changed stringtable files plus `claude_review_done.txt` to a new feature branch named `review/<area>-<seq>` (e.g. `review/00-dyrwood-01`).
+2. Create a GitHub PR using:
+   ```
+   gh pr create --title "..." --body "..."
+   ```
+   PR body should include: files changed table, highlight of critical MEANING/TRAD-CHAR/TYPO fixes, and a test plan checklist.
+3. **Wait for human feedback** before continuing to the next batch.
+
+### Reading PR feedback
+
+After the human leaves comments, fetch them with:
+
+```bash
+gh api repos/cerrorism/poe-localization/pulls/<PR#>/comments
+gh api repos/cerrorism/poe-localization/issues/<PR#>/comments
+```
+
+Comments on specific diff lines carry `path`, `line`, and `body` fields — match these to the relevant file and entry ID.
+
+### Applying feedback
+
+For each comment:
+
+1. **Use judgment** — the human is a native speaker giving voice/naturalness input, but is not a professional translator. Their suggestion is a strong signal about *what feels wrong*, even if their proposed wording is not the final answer. Always ask: is there an even better solution that addresses the same concern?
+2. Apply the fix (either the human's exact suggestion, or a better variant if one exists — note the reasoning when diverging).
+3. Commit the changes to the same feature branch with a message referencing the feedback (e.g. `Address PR #7 review: 2 wording adjustments`).
+4. Push to the branch — the PR updates automatically.
+5. Reply to each comment (optional but good practice) so the human knows it was addressed.
+
+### Merging
+
+The human merges the PR when satisfied. Do not start the next batch on a new branch until the current PR is merged or the human explicitly says to continue.
 
 ## Review Order
 
