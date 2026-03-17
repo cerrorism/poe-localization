@@ -61,3 +61,16 @@ Log every issue or pattern here as you go. Keep entries file-specific and concis
 - Direction errors (east/west/south) slipped through first pass — verify cardinal directions in all location references.
 - Missing ZH on player choice lines (ID 181) is a silent error type; worth scanning for in other files.
 
+### FILE: conversations/00_dyrwood/00_bs_dyrford_villager_02.stringtable
+- **ID 13**: [RHYTHM] "处在某个暴君的统治之下" is stiff SC-style appended clause → "至少我们头上没有暴君压着，不像饰金谷那些可怜鬼。"
+
+### FILE: conversations/00_dyrwood/00_bs_dyrford_villager_03.stringtable
+- **ID 2**: [SC-ISM] "为什么某些出身名门的人会觉得是我们掳走了他的女儿呢？事实上我们的麻烦已经够多的了。" — formal/wordy SC phrasing → "这帮贵老爷凭什么觉得是我们拐走了他的女儿？我们自己的麻烦都多得要命了。"
+- **ID 20**: [RHYTHM] "做的事情让人印象很深刻" too formal for a villager bark → "你在反抗湾可是名声大噪。这次来这里有什么事？"
+
+### FILE: conversations/00_dyrwood/00_cv_beodmar.stringtable
+- **ID 53**: [MEANING] "非常排外" (xenophobic) overstates EN "keep to themselves" (private/reserved) → "这里的人喜欢自守，不爱多事"
+- **ID 112**: [STRUCT] Missing "的" in "你要找遗迹" → "你要找的遗迹"
+- **ID 114**: [MEANING] "一场神轮" invents a term and loses the "opposite spokes of the same wheel" metaphor → "生与死，不过是同一车轮上相对的两根轮辐。"
+- **ID 146**: [MEANING] "最普遍的信仰" describes a belief, not the god — EN "most universal of all the gods" → "最无处不在的一位"; also "它监督着世间万物" omits "portals" → "守护着各种门户与轮回"
+

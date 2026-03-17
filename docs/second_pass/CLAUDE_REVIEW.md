@@ -1,6 +1,6 @@
 # Claude Second-Eyes Review
 
-This document is the operating guide for Claude's independent second-eyes review of the EZ localization. It is self-contained: a future Claude session can resume work by reading only this file plus `claude_review_progress.md` and `claude_review_findings.md`.
+This document is the operating guide for Claude's independent second-eyes review of the EZ localization. It is self-contained: a future Claude session can resume work by reading only this file plus `claude_review_findings.md`.
 
 ## Mission
 
@@ -12,7 +12,7 @@ This is a **final-quality writing pass**, not a maintenance pass. If a ZH line i
 
 ### In scope
 
-**Priority 1 — Stage 4 (not yet reviewed):** all main story conversation areas listed in `claude_review_progress.md` under the Stage 4 section.
+**Priority 1 — Stage 4 (not yet reviewed):** all main story conversation areas listed in the Review Order section below.
 
 **Priority 2 — Stage 3 (second-eyes spot-check):** the 91 companion files already reviewed. Claude re-reads these independently to catch any remaining issues.
 
@@ -35,57 +35,31 @@ For every player-visible ZH line, assess:
 
 ## Session Protocol
 
+**For exact commands and step-by-step procedure, see `REVIEW_PROCESS.md`.**
+
 ### Starting a new session
 
-1. Read this document.
-2. Read `claude_review_progress.md` to find the first unchecked file in the current priority order.
-3. Read `claude_review_findings.md` for established patterns and open questions.
-4. Check `docs/glossary/` for terms likely to recur in the selected area before beginning.
-5. Load or create the area checkpoint: `.review_checkpoints/claude_review_<area>.json`.
-6. Use the checkpoint to filter out already-reviewed files — never rescan from scratch.
+1. Read this document and `REVIEW_PROCESS.md`.
+2. Read `claude_review_findings.md` for established patterns and open questions.
+3. Check `docs/glossary/` for terms likely to recur in the selected area before beginning.
+4. Run `uv run python scripts/next_review_file.py` to find the next unreviewed file.
 
 ### Resuming an interrupted session
 
-1. Read `claude_review_progress.md` to confirm last completed file.
-2. Resume from the area checkpoint — it is the anti-duplication source.
-3. The checkpoint, not the markdown list, governs what is left to review.
+1. Run `uv run python scripts/next_review_file.py` — it always returns the correct next file.
 
 ### Ending a session
 
-1. Ensure all fully reviewed files are marked in both the checkpoint and `claude_review_progress.md`.
-2. Do NOT mark a partially reviewed file as complete.
+1. Ensure all fully reviewed files are marked via `next_review_file.py --done`.
+2. Do NOT mark a partially reviewed file as done.
 3. Add a handoff note to `claude_review_findings.md` if there is anything the next session should know.
 
-## Progress Files
+## Progress Tracking
 
-After each reviewed file, update **two** places:
+After each reviewed file:
 
-| File | What to update |
-|------|---------------|
-| `docs/second_pass/claude_review_progress.md` | Change `[ ]` → `[x]` for the file |
-| `.review_checkpoints/claude_review_<area>.json` | Add entry with status, issues_found, timestamp |
-
-Log **issues and patterns** to `docs/second_pass/claude_review_findings.md`.
-
-## Checkpoint File Format
-
-`.review_checkpoints/claude_review_<area>.json`:
-
-```json
-{
-  "scope": "claude_review__<area>",
-  "files": [
-    {
-      "file": "conversations/00_dyrwood/00_cv_nyfre.stringtable",
-      "status": "reviewed",
-      "issues_found": 3,
-      "timestamp": "2026-03-16T00:00:00"
-    }
-  ]
-}
-```
-
-Use `status: "reviewed"` when the full file has been read and edits applied (or no edits needed). Never add a file until it is fully complete.
+1. Run `uv run python scripts/next_review_file.py --done <path>` to append the file to `docs/second_pass/claude_review_done.txt`.
+2. Log **issues and patterns** to `docs/second_pass/claude_review_findings.md`.
 
 ## Findings Format
 
@@ -108,66 +82,27 @@ Pattern labels:
 
 ## Per-File Workflow
 
-1. Pick the next unchecked file from `claude_review_progress.md`, filtered by checkpoint.
+1. Run `uv run python scripts/next_review_file.py` to get the next file. Never pick files manually.
 2. Read the **entire file** — no sampling, no shortcuts.
    - For files with 100+ entries: break into ~50-entry chunks. Review each chunk fully before moving on. Do not mark the file done until all chunks are complete.
 3. For every player-visible entry, apply the six quality criteria above.
 4. Edit the EZ stringtable directly: rewrite `[ZH]` lines where a better line is achievable. Never touch `[EN]`.
 5. Self-review: read the Chinese lines sequentially to check for voice consistency, stable term choices, glossary compliance, no leftover SC artifacts.
-6. Update checkpoint and progress tracker immediately.
+6. Run `uv run python scripts/next_review_file.py --done <path>` immediately.
 7. Log findings if any issues were found or a reusable pattern was observed.
+8. Check diff size and create a PR if stringtable changes have reached ~40–60 lines. See `REVIEW_PROCESS.md`.
 
 ## Human Review and PR Cadence
 
-### When to pause and present
+- **Every 5–10 files**: pause and present a written summary of all changes to the human.
+- **Every ~40–60 changed stringtable lines**: create a GitHub PR and wait for feedback before continuing.
+- **PR feedback**: the human is a native speaker — treat their input as a strong signal about what feels wrong, even if their exact wording is not the final answer.
 
-After every **5–10 files**, pause and present a written summary of all changes made in that batch to the human for review. The summary format is:
-
-```
-**<filename>** (N fixes)
-- ID <n>: [LABEL] old → new (brief rationale)
-```
-
-### When to create a PR
-
-When the accumulated diff reaches **~40–60 changed lines**, stop before starting the next file and:
-
-1. Stage and commit all changed stringtable files plus `claude_review_done.txt` to a new feature branch named `review/<area>-<seq>` (e.g. `review/00-dyrwood-01`).
-2. Create a GitHub PR using:
-   ```
-   gh pr create --title "..." --body "..."
-   ```
-   PR body should include: files changed table, highlight of critical MEANING/TRAD-CHAR/TYPO fixes, and a test plan checklist.
-3. **Wait for human feedback** before continuing to the next batch.
-
-### Reading PR feedback
-
-After the human leaves comments, fetch them with:
-
-```bash
-gh api repos/cerrorism/poe-localization/pulls/<PR#>/comments
-gh api repos/cerrorism/poe-localization/issues/<PR#>/comments
-```
-
-Comments on specific diff lines carry `path`, `line`, and `body` fields — match these to the relevant file and entry ID.
-
-### Applying feedback
-
-For each comment:
-
-1. **Use judgment** — the human is a native speaker giving voice/naturalness input, but is not a professional translator. Their suggestion is a strong signal about *what feels wrong*, even if their proposed wording is not the final answer. Always ask: is there an even better solution that addresses the same concern?
-2. Apply the fix (either the human's exact suggestion, or a better variant if one exists — note the reasoning when diverging).
-3. Commit the changes to the same feature branch with a message referencing the feedback (e.g. `Address PR #7 review: 2 wording adjustments`).
-4. Push to the branch — the PR updates automatically.
-5. Reply to each comment (optional but good practice) so the human knows it was addressed.
-
-### Merging
-
-The human merges the PR when satisfied. Do not start the next batch on a new branch until the current PR is merged or the human explicitly says to continue.
+For exact commands, branch naming, PR body format, and feedback workflow, see `REVIEW_PROCESS.md`.
 
 ## Review Order
 
-Work through Stage 4 areas in this order (matching `claude_review_progress.md`):
+Work through Stage 4 areas in this order:
 
 1. 00_dyrwood (~54 files)
 2. 07_gilded_vale (~111 files)
@@ -210,9 +145,11 @@ After Stage 4 is complete, proceed to Stage 3 spot-check (companion files).
 
 ## Reference Files
 
+- `docs/second_pass/REVIEW_PROCESS.md` — step-by-step procedure, exact commands, PR workflow
 - `docs/second_pass/SECOND_PASS_WORKFLOW.md` — core methodology
 - `docs/second_pass/findings.md` — existing Stage 3 findings (read, do not modify)
 - `docs/second_pass/CRPG 文本本地化指南.md` — style authority for Chinese quality
 - `docs/glossary/` — term authority (add missing terms immediately when discovered)
 - `data_expansion4/localized/ez/text/conversations/` — all EZ files to review
-- `.review_checkpoints/` — per-area checkpoint JSONs (prefix: `claude_review__<area>`)
+- `docs/second_pass/claude_review_files.txt` — master ordered list of all files to review
+- `docs/second_pass/claude_review_done.txt` — append-only list of reviewed files (source of truth)

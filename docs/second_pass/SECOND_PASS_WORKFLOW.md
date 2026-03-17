@@ -41,7 +41,6 @@ Read these before editing:
 
 - [CLAUDE.md](/D:/Projects/poe-localization/CLAUDE.md)
 - [TRANSLATION_WORKFLOW.md](/D:/Projects/poe-localization/docs/TRANSLATION_WORKFLOW.md)
-- [REVIEW_CHECKPOINT_WORKFLOW.md](/D:/Projects/poe-localization/docs/REVIEW_CHECKPOINT_WORKFLOW.md)
 - [second_pass_review_files.txt](/D:/Projects/poe-localization/docs/second_pass/second_pass_review_files.txt)
 - [second_pass_review_done.txt](/D:/Projects/poe-localization/docs/second_pass/second_pass_review_done.txt)
 - [next_second_pass_review_file.py](/D:/Projects/poe-localization/scripts/next_second_pass_review_file.py)
@@ -124,15 +123,10 @@ Do not pull in:
 At the beginning of every second-pass session:
 
 1. Read [SECOND_PASS_WORKFLOW.md](/D:/Projects/poe-localization/docs/second_pass/SECOND_PASS_WORKFLOW.md) and [findings.md](/D:/Projects/poe-localization/docs/second_pass/findings.md).
-2. Decide the working scope for the session:
-   - `second_pass__companions` for Stage 3 work
-   - `second_pass__<area_name>` for a Stage 4 area
-3. Resume the matching checkpoint first if it already exists.
-4. Use [next_second_pass_review_file.py](/D:/Projects/poe-localization/scripts/next_second_pass_review_file.py) and the two second-pass txt files to identify the next file in order.
-5. Review glossary terms that are likely to recur in the selected scope, and note any missing high-frequency terms that should be added before file work begins.
-6. Use the checkpoint to filter out already-reviewed files before reading any file.
+2. Run `uv run python scripts/next_second_pass_review_file.py` to find the next unreviewed file.
+3. Review glossary terms that are likely to recur in the area, and note any missing high-frequency terms before starting file work.
 
-Do not rely on memory or on the old markdown tracker to decide what is left. The txt lists define ordering and completion; the checkpoint is the anti-duplication source for interrupted work inside the active scope.
+The txt files (`second_pass_review_files.txt` + `second_pass_review_done.txt`) are the sole source of truth. The script always returns the correct next file; do not pick files manually or rely on memory.
 
 Sample-only review is not allowed. Once a file is selected for review, the entire file must be read before it can be marked complete.
 
@@ -140,37 +134,35 @@ Sample-only review is not allowed. Once a file is selected for review, the entir
 
 For each file:
 
-1. Resume or create the correct checkpoint for the current scope.
+1. Run `uv run python scripts/next_second_pass_review_file.py` to get the next file. Never pick files manually.
 
-2. Pick the next unreviewed file from the checkpoint-filtered file list derived from `second_pass_review_files.txt`.
-
-3. Check the file for proper nouns, cultures, locations, factions, and recurring terms against `docs/glossary/`.
+2. Check the file for proper nouns, cultures, locations, factions, and recurring terms against `docs/glossary/`.
    If a term is missing, add it to the appropriate glossary CSV before applying broad rewrites in the file.
 
-4. Open the EZ file under `data_expansion4/localized/ez/text/conversations/`.
+3. Open the EZ file under `data_expansion4/localized/ez/text/conversations/`.
 
-5. Read the entire file before editing.
+4. Read the entire file before editing.
    For branching dialogue, understand who speaks, how tone shifts, and which lines are player choices vs NPC speech vs system/script content.
 
    Do not review a file by spot-checking a few entries, by looking only at search hits, or by sampling the first / middle / last entries. Those techniques may help navigation, but they do not count as review.
 
-6. For large files, use chunked deep review rather than sampling.
+5. For large files, use chunked deep review rather than sampling.
    Break the file into manageable contiguous entry ranges and read every entry in every chunk until the whole file has been covered.
 
-7. Rewrite the `[ZH]` line for every player-visible entry as needed.
+6. Rewrite the `[ZH]` line for every player-visible entry as needed.
    This pass is allowed to replace a correct-but-mediocre line with a better line.
 
-8. Preserve the EZ bilingual format:
+7. Preserve the EZ bilingual format:
 
 ```text
 [EN] ...
 [ZH] ...
 ```
 
-9. Check `FemaleText` and `GenderNeutralText` if present.
+8. Check `FemaleText` and `GenderNeutralText` if present.
    If they carry player-visible text, ensure the rewritten Chinese remains correct there too.
 
-10. Self-review the whole file after rewriting.
+9. Self-review the whole file after rewriting.
    Read the Chinese line-by-line in sequence and check for:
 
 - consistent voice
@@ -182,12 +174,9 @@ For each file:
 - no edits to `[EN]`
 - no skipped entry ranges
 
-11. Record the file in the checkpoint immediately after finishing review of that file.
-   Add issue notes when useful, even if the file has already been edited successfully.
+10. Mark the file done immediately: `uv run python scripts/next_second_pass_review_file.py --done <relative_path>`.
 
-12. Update [second_pass_review_done.txt](/D:/Projects/poe-localization/docs/second_pass/second_pass_review_done.txt) immediately after finishing the file, preferably via `uv run python scripts/next_second_pass_review_file.py --done <relative_path>`.
-
-13. If the file produced a reusable insight, add a short note to [findings.md](/D:/Projects/poe-localization/docs/second_pass/findings.md).
+11. If the file produced a reusable insight, add a short note to [findings.md](/D:/Projects/poe-localization/docs/second_pass/findings.md).
 
 ## Large-File Rule
 
@@ -203,40 +192,13 @@ Recommended approach:
 
 The purpose of chunking is to manage attention, not to reduce coverage. Chunking is allowed; sampling is not.
 
-## Checkpoint Rules
-
-Checkpoint use is required for second-pass work that spans more than one file.
-
-The purpose is:
-
-- prevent duplicate review after interruption
-- preserve per-file progress even if a session stops unexpectedly
-- capture issue notes that may still matter later
-
-Recommended checkpoint names:
-
-- `second_pass__companions`
-- `second_pass__00_dyrwood`
-- `second_pass__07_gilded_vale`
-- `second_pass__px1_02_durgans_battery`
-
-Rules:
-
-1. Always call `resume_checkpoint(...)` before `create_checkpoint(...)`.
-2. Always build the file list for the current scope, then filter it through `checkpoint.get_files_to_review(...)`.
-3. After each fully reviewed file, call `checkpoint.mark_file_reviewed(...)` immediately.
-4. If the session is stopped by the user, context loss, or usage limits, mark the checkpoint interrupted before leaving when possible.
-5. On the next session, resume from the checkpoint instead of scanning the folder from scratch.
-
-The full mechanics are documented in [REVIEW_CHECKPOINT_WORKFLOW.md](/D:/Projects/poe-localization/docs/REVIEW_CHECKPOINT_WORKFLOW.md).
 
 ## Interruption Handling
 
 If work stops mid-session for any reason:
 
 - do not mark a partially reviewed file as complete
-- do save checkpoint progress for every fully reviewed file
-- do leave [second_pass_review_done.txt](/D:/Projects/poe-localization/docs/second_pass/second_pass_review_done.txt) accurate only through the last completed file
+- do leave [second_pass_review_done.txt](/D:/Projects/poe-localization/docs/second_pass/second_pass_review_done.txt) accurate only through the last fully completed file
 - do add a short handoff note to [findings.md](/D:/Projects/poe-localization/docs/second_pass/findings.md) if there is something the next agent should know
 
 Interruptions include:
@@ -296,24 +258,51 @@ Use the existing glossary files under `docs/glossary/` when a proper noun or est
 
 If a glossary term appears wrong, flag it separately instead of silently changing the project standard mid-file.
 
-## Checkpoint Usage
-
-Use checkpoint names prefixed with `second_pass__` so second-pass state does not collide with first-pass checkpoints.
-
-## Progress Tracking Rules
+## Progress Tracking
 
 After each completed file:
 
-1. mark the file as reviewed in the checkpoint
-2. mark the file as reviewed in [second_pass_review_done.txt](/D:/Projects/poe-localization/docs/second_pass/second_pass_review_done.txt)
-3. add a short note only if there was something notable about the rewrite
-4. keep notes brief and file-specific
+1. Mark done: `uv run python scripts/next_second_pass_review_file.py --done <relative_path>`
+2. Add a short note to [findings.md](/D:/Projects/poe-localization/docs/second_pass/findings.md) only if there was something notable or reusable.
 
-If a session stops mid-area:
+If a session stops mid-area, leave the done list accurate to the last fully completed file only.
 
-- save or update the checkpoint
-- add a short note to [findings.md](/D:/Projects/poe-localization/docs/second_pass/findings.md) if there is a reusable observation or handoff note
-- leave the tracker accurate to the last fully reviewed file only
+## Human Review and PR Cadence
+
+- **Every 5–10 files**: pause and present a written summary of all changes to the human. Format:
+  ```
+  **<filename>** (N fixes)
+  - ID <n>: brief description of change
+  ```
+- **Every ~40–60 changed stringtable lines**: stop and create a GitHub PR before continuing.
+  Check the diff size with: `git diff --stat -- 'data_expansion4/**'`
+
+### Creating a PR
+
+```bash
+git checkout -b review/<area>-<seq>
+git add data_expansion4/localized/ez/text/conversations/<area>/
+git add docs/second_pass/second_pass_review_done.txt
+git add docs/second_pass/findings.md
+git commit -m "second-pass(<area>): rewrite N lines across M files"
+git push -u origin review/<area>-<seq>
+
+gh pr create --title "Second pass: <area> batch <seq>" --body "..."
+```
+
+PR body should include: files changed, highlights of significant rewrites, and a test plan checklist.
+
+**Wait for human feedback before continuing to the next batch.** The human is a native speaker — treat their input as a strong signal about what feels wrong, even if their exact wording is not the final answer.
+
+### Applying feedback
+
+Fetch PR comments:
+```bash
+gh api repos/cerrorism/poe-localization/pulls/<PR#>/comments
+gh api repos/cerrorism/poe-localization/issues/<PR#>/comments
+```
+
+Apply fixes to the same branch and push — the PR updates automatically.
 
 ## Shared Findings File
 
@@ -339,8 +328,7 @@ A file is done for second pass when:
 - rewrites preserve meaning while improving final Chinese quality
 - XML structure is unchanged
 - `[EN]` text is untouched
-- the checkpoint has been updated
-- the tracker has been updated
+- the file has been marked done via the script
 
 ## Deliverable Expectations
 
