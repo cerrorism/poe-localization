@@ -54,7 +54,7 @@ An ogre steps out of the shadows, ten feet tall and bulging with muscle. He tear
       <DefaultText>[EN] Korgrak's snarl reveals a row of large, stained teeth. "I've done my best to avoid kith. Especially the kind that might give rise to search parties."
 
 He scratches his knuckles and eyes you. "She never came here. Of that I'm sure."
-[ZH] ​寇格拉克咆哮着，露出一整排又大又脏的牙齿。“我已经尽可能地避免接触人类。尤其是那种会招来搜索队的家伙。”
+[ZH] ​寇格拉克咆哮着，露出一整排又大又脏的牙齿。”我已经尽可能地避开凡民，尤其是那种会招来搜索队的家伙。”
 
 他挠了挠关节，看着你。“她从没来过。这一点我敢肯定。”</DefaultText>
       <FemaleText/>
@@ -109,7 +109,7 @@ He scratches his knuckles and eyes you. "She never came here. Of that I'm sure."
 Finally, he drops his club. 
 
 "That's what I was afraid of." He sighs, blasting you with his fetid breath. "Time to move on, then."
-[ZH] ​他咬着牙，眼睛因为愤怒的表情显得额外的细，它死死盯着你。眼神充满着愤怒。寇格拉克深吸了几口气，感觉随时都会向你冲过来。
+[ZH] ​他咬着牙，双眼因怒气眯成一条缝，死死盯着你。寇格拉克深吸了几口气，感觉随时都会向你冲过来。
 
 最后，他放下了棍棒。
 
@@ -136,7 +136,7 @@ Finally, he drops his club.
       <DefaultText>[EN] "Hiding from your kind." He scratches a tusk, glaring at you. "Kith driven from their homes by strange storms. Bandits out for blood and coin. My kind is unsafe around kith at the best of times, but now? Tempers run hot, and ogre blood is valued among your alchemists."
 
 His fingers flex around his club. 
-[ZH] ​“为了躲你们这种人。”他挠了挠獠牙，怒视着你。“怪风把人类逼得背井离乡，强盗为了钱和血到处乱窜。太平时候我这种家伙在你们人类身边都不安全，更别说现在了。人人火气都大得很，而你们炼金师眼里，巨魔血又值钱得很。”
+[ZH] ​“为了躲你们这种人。”他挠了挠獠牙，怒视着你。“怪风把凡民逼得背井离乡，强盗为了钱和血到处乱窜。太平时候我这种家伙在凡民身边都不安全，更别说现在了。人人火气都大得很，而你们炼金师眼里，巨魔血又值钱得很。”
 
 他手指紧握着棍棒。</DefaultText>
       <FemaleText/>
@@ -251,7 +251,7 @@ The ogre snorts and tightens his grip around a club. "I've kept to myself. Kille
     <Entry>
       <ID>47</ID>
       <DefaultText>[EN] He smashes his club into the ground. "I told you! The kith on the road these days hunger for anything they can eat or sell. I wouldn't last a week wandering the open. Not by myself."
-[ZH] ​他把棍棒狠狠砸向地面。“我早告诉过你了！如今路上的人类，见着能吃的、能卖的东西就扑上去。我一个人在外头游荡，连一周都活不过。”</DefaultText>
+[ZH] ​他把棍棒狠狠砸向地面。”我早告诉过你了！如今路上的凡民，见着能吃的、能卖的东西就扑上去。我一个人在外头游荡，连一周都活不过。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -286,7 +286,7 @@ The ogre snorts and tightens his grip around a club. "I've kept to myself. Kille
     <Entry>
       <ID>56</ID>
       <DefaultText>[EN] He glares at a spot over your shoulder as if he expects to see someone lurking behind you. "Speak. Fast."
-[ZH] ​他看着你的肩膀，似乎想看到藏在你身后的人。“说吧。快点。”</DefaultText>
+[ZH] ​他盯着你肩后方的某处，似乎想看到藏在你身后的人。”说吧。快点。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -348,7 +348,7 @@ Hiravias shrugs and smiles in Korgrak's direction. "I don't think the druids wil
       <DefaultText>[EN] "Heard once from a traveler that out in Twin Elms they had some ogres living peaceful next to kith.
 
 "They'd probably rather have this ogre in their town than they would another Dyrwoodan, I'll say that."
-[ZH] ​“我曾听一个旅行者说过，据说在双榆城，巨魔可以和人类友好的相处。
+[ZH] ​“我曾听一个旅行者说过，据说在双榆城，巨魔可以和凡民友好相处。
 
 “我想他们宁愿让这些巨魔呆在自己的城镇里，也不愿意让一个鹿林人进来。”</DefaultText>
       <FemaleText/>
@@ -364,7 +364,7 @@ Hiravias shrugs and smiles in Korgrak's direction. "I don't think the druids wil
     <Entry>
       <ID>67</ID>
       <DefaultText>[EN] He eyes you suspiciously. "I'll follow the river for now. At least there's good hunting that way."
-[ZH] ​他怀疑地看着你。“我现在就沿着河流寻找。可能会有不错的猎物。”</DefaultText>
+[ZH] ​他怀疑地看着你。”我先沿着河走。那边猎物应该不少。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -435,7 +435,7 @@ He swings his club over his shoulder and looks at the cave mouth, baring his tee
     <Entry>
       <ID>76</ID>
       <DefaultText>[EN] He grinds his teeth with impatience. "Spiders got most of them. The rest blundered in here looking for trouble."
-[ZH] ​他不耐烦得磨了磨牙。“他们大部分人被蜘蛛杀死了。剩下的误打误撞到这里，是来找麻烦的。”</DefaultText>
+[ZH] ​他不耐烦地磨了磨牙。“他们大部分人被蜘蛛杀死了。剩下的误打误撞到这里，是来找麻烦的。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -458,7 +458,7 @@ He swings his club over his shoulder and looks at the cave mouth, baring his tee
       <DefaultText>[EN] "I've done my best to avoid kith. Especially the kind that might give rise to search parties.
 
 "No, I haven't seen her."
-[ZH] ​“我已经尽可能地避免接触人类。尤其是那些能招来搜索队的那类人。
+[ZH] ​“我已经尽可能地避开凡民。尤其是那种会招来搜索队的凡民。
 
 “我没见过她。”</DefaultText>
       <FemaleText/>
@@ -467,7 +467,7 @@ He swings his club over his shoulder and looks at the cave mouth, baring his tee
     <Entry>
       <ID>80</ID>
       <DefaultText>[EN] "Thanks for the information."
-[ZH] ​“谢谢你所提供的消息。”</DefaultText>
+[ZH] ​”谢谢你告诉我这些。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -551,7 +551,7 @@ He swings his club over his shoulder and looks at the cave mouth, baring his tee
     <Entry>
       <ID>94</ID>
       <DefaultText>[EN] He clutches his club with both hands and draws it closer. "And you seem sensible enough to understand that now that you've found me here, I can't let you leave."
-[ZH] ​他双手握紧着棍棒。“你看上去很精明，竟然能在这里找到我的洞穴，我不能让你活着离开。”</DefaultText>
+[ZH] ​他双手握紧着棍棒。”你看着挺精明，想必也能明白——你既然找到这里，我就不能放你走。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
