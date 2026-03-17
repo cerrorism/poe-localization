@@ -6,7 +6,7 @@
     <Entry>
       <ID>1</ID>
       <DefaultText>[EN] "Well, finally, I was starting to think-" The woman makes a startled noise once she turns around and sees you. "Oh! I'm sorry, I was expecting someone else." She gives you a cautious smile. "Can I help you?" 
-[ZH] “好吧，最后，我在想——”女人转身看到你，吓了一跳。“喔！不好意思，我在等别人。”她谨慎地对你笑了笑。“我可以帮你吗？”</DefaultText>
+[ZH] “哦，终于——我正想着……”女人转身看到你，吓了一跳。”喔！不好意思，我在等别人。”她谨慎地对你笑了笑。”我可以帮你吗？”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -307,7 +307,7 @@
     <Entry>
       <ID>48</ID>
       <DefaultText>[EN] "You won't be seeing any of them again. I saw to that." 
-[ZH] “你看不到他们那些人了。我目睹了那一切。”</DefaultText>
+[ZH] “你再也见不到他们了。是我亲手解决的。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -349,7 +349,7 @@
     <Entry>
       <ID>54</ID>
       <DefaultText>[EN] "Well, no more than most here, I'd say. He doesn't usually come this way, but they say he's a reliable old fellow." She pauses, brows furrowing. "Wait... why do you say 'knew'?" 
-[ZH] “好吧，我想说，这里没有其他人。他通常不会来这里，但是他们说他是个靠得住的老伙伴。”她停顿了下，紧皱眉头。“等等……你为什么说‘认识过’？”</DefaultText>
+[ZH] “嗯，也不比这里的其他人更熟，就这样吧。他不常走这条路，不过大家都说他是个靠得住的老伙计。”她停顿了下，紧皱眉头。”等等……你为什么说’认识过’？”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -447,7 +447,7 @@
     <Entry>
       <ID>68</ID>
       <DefaultText>[EN] Aufra gives a solemn nod. "Yes. It was my husband and I for a good many years. My Häthort. Taken by bandits out on the southern road. Gods keep him." She sighs, looking back at the fireplace. "I miss him every day." 
-[ZH] 埃芙拉认真地对你点头。“是的。我和自己的丈夫相处了几十年。我的哈索特。在去南部的路上被强盗劫持。求神保佑他还活着。”她叹气，回头看了看火炉。“我天天都想念他。”</DefaultText>
+[ZH] 埃芙拉认真地对你点头。”是的。我和自己的丈夫相处了几十年。我的哈索特。在去南部的路上被强盗所害。愿神护佑他的灵魂。”她叹气，回头看了看火炉。”我天天都想念他。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -524,7 +524,7 @@
     <Entry>
       <ID>79</ID>
       <DefaultText>[EN] "Here, take this. I was going to use it to pay Ranga with, but you can have it." 
-[ZH] “拿着这个，你我原本打算用它来付兰佳的药钱，但现在送给你。”</DefaultText>
+[ZH] “拿着这个吧。我原本是打算用它来付兰佳的，但现在送给你了。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -718,8 +718,8 @@ She reaches out to Aufra but does not touch her. "If only we could soothe her fe
       <ID>112</ID>
       <DefaultText>[EN] "Please... The neighbors speak well of you. They say you are a good man. I have nobody else to turn to." 
 [ZH] “求你……邻居们说你人很好。他们说你是个好人。我没有别的人可以求助了。”</DefaultText>
-      <FemaleText>[EN] "Please... The neighbors speak well of you. They say you are a good woman. You understand how hard it is for us, here. I have nobody else to turn to." 
-[ZH] “求你……邻居们说你人很好。他们说你是个好人。我没有别的人可以求助了。”</FemaleText>
+      <FemaleText>[EN] “Please... The neighbors speak well of you. They say you are a good woman. You understand how hard it is for us, here. I have nobody else to turn to.”
+[ZH] “求你……邻居们说你人很好。他们说你是个好女人。你明白我们这里的难处。我没有别的人可以求助了。”</FemaleText>
       <GenderNeutralText/>
     </Entry>
     <Entry>

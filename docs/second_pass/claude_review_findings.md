@@ -191,3 +191,59 @@ Log every issue or pattern here as you go. Keep entries file-specific and concis
 - **ID 8**: [RHYTHM] "出乎意料地轻和尖" loses comedic dash structure → "轻得出奇——刺手也出奇"
 - **ID 11**: [MEANING] "挠着那猫" drops "between the ears" → "挠了挠那猫的双耳之间"
 
+### FILE: conversations/07_gilded_vale/07_bs_gv_ambients_a.stringtable
+- **ID 1**: [MEANING] "会糟的" missing "越来越" → "会越来越糟的"
+
+### FILE: conversations/07_gilded_vale/07_bs_gv_ambients_d.stringtable + 07_bs_gv_ambients.stringtable
+- **ID 3** (both files): [MEANING] "希望你本不会" (garbled) → "希望你不要"
+- **ID 4** (both files): [STRUCT] stray closing quote outside ZH quotes
+
+### FILE: conversations/07_gilded_vale/07_bs_gv_citizens.stringtable
+- **ID 5**: [MEANING] drop "之一" → "最好的铁匠之一"
+- **ID 18**: [MEANING] "可能会有守卫巡逻" softens certain fact → "有守卫巡逻"
+- **ID 31**: [RHYTHM] tangled simile → "像追着马车的狗，风驰而去"
+
+### FILE: conversations/07_gilded_vale/07_bs_gv_inn_drunkard.stringtable
+- **ID 5**: [MEANING/STRUCT] tangled clause — reordered to "他们绞死我们第一个弟兄时，我们就该这么做的——你帮我们做到了"
+- **ID 8**: [MEANING] "我就说这么多" ≠ "I always say" → "我一直都这么说"
+
+### FILE: conversations/07_gilded_vale/07_bs_gv_inn_server.stringtable
+- **ID 5**: [GLOSSARY] "种族" ≠ kith → "凡民"
+
+### FILE: conversations/07_gilded_vale/07_bs_gv_inn_villagers.stringtable
+- **ID 8**: [MEANING] "温暖又干燥" adds "warm" not in EN → "干爽"
+
+### FILE: conversations/07_gilded_vale/07_bs_inn_readceran.stringtable
+- **ID 3**: [RHYTHM] "尽全力找到这里来" → "千里迢迢赶到这儿"
+- **ID 6**: [MEANING] "付出太多了" ≠ "You have done much to change this place" → "你为改变这个地方做了很多"
+
+### FILE: conversations/07_gilded_vale/07_bs_kolsc_cronies.stringtable
+- **ID 1**: [GLOSSARY] "寇沙克" → "寇沙" (name inconsistency)
+- **ID 4**: [MEANING] "事情的经过" (past tense) ≠ "how things are going to be" (future) → "事情将会如何"
+
+### FILE: conversations/07_gilded_vale/07_bs_raedric_priests_generic.stringtable
+- **ID 7**: [MEANING] "贝拉斯的祝福" ≠ "Berath's wisdom" → "贝拉斯的智慧"
+
+### FILE: conversations/07_gilded_vale/07_bs_smith_customer.stringtable
+- **ID 6**: [MEANING] "mind" = British filler, not content; ZH "大多数人最近都不会在意" completely wrong → "最近他们倒是来得少了"
+
+### FILE: conversations/07_gilded_vale/07_bs_ufdaen.stringtable
+- **ID 4**: [MEANING] "你还那样地威胁我们" uses "你" (you) but speaker is complaining about third parties → "他们居然还这么威胁我们"
+
+### FILE: conversations/07_gilded_vale/07_bs_villagers_deathguard_a.stringtable
+- **ID 7**: [MEANING] EN "It's her!" → ZH "就是他！" wrong gender → "就是她！"
+
+### FILE: conversations/07_gilded_vale/07_bs_villagers_kolsc_raedric_dead.stringtable + _b.stringtable
+- **ID 4 (both)**: [GLOSSARY+MEANING] "子爵和女子爵" wrong terms and "and" vs "or" → "塞伊努或女塞伊努"; "派送" → "派来"
+
+### FILE: conversations/07_gilded_vale/07_bs_villagers_misc_barks_b.stringtable
+- **ID 3**: [MEANING] "taste funny" = taste weird; ZH "合你口味吗？" = "does it suit your taste?" — opposite meaning → "你喝着这麦芽酒，味道是不是有点怪？"
+
+### FILE: conversations/07_gilded_vale/07_cv_aufra.stringtable
+- **ID 1**: [MEANING] "好吧，最后" uses "最后" (at last/finally in sequence) for "finally" (at long last) → "终于"
+- **ID 48**: [MEANING] "I saw to that" = I made it happen; ZH "我目睹了那一切" = I witnessed it → "是我亲手解决的"
+- **ID 54**: [MEANING] "no more than most here" garbled as "这里没有其他人" (nobody else here) → full rewrite
+- **ID 68**: [MEANING] "Gods keep him" = prayer for the dead; ZH adds "还活着" (still alive) — husband is dead → "愿神护佑他的灵魂"
+- **ID 79**: [MEANING] "你我原本打算" (you and I) — stray 你 → "我原本是打算"
+- **ID 112 FemaleText**: [STRUCT] missing sentence "You understand how hard it is for us, here." → added
+
