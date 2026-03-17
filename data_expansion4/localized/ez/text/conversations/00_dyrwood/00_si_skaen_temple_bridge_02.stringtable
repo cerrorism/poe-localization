@@ -6,7 +6,7 @@
     <Entry>
       <ID>1</ID>
       <DefaultText>[EN] Two posts stand firmly in the stonework with broken ropes falling into the dark chasm of a large cavern. On the other side, there is a slight opening of where a bridge may have led.
-[ZH] ​石缝里立着结实地立着两根木梁，绳子就那么挂在木梁上，垂向幽深的峡谷里。另外一边，桥端指向的一方有个小口子。</DefaultText>
+[ZH] ​石壁上结实地立着两根木梁，断裂的绳索就那么垂向幽深的峡谷里。另一侧，有一个小口子，桥原本通往那里。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -73,7 +73,7 @@ Across the gap, you see the mouth of a tunnel.
     <Entry>
       <ID>14</ID>
       <DefaultText>[EN] [Shimmy across the chasm.]
-[ZH] ​[晃晃动动穿过峡谷]</DefaultText>
+[ZH] ​[手撑绳索滑过峡谷]</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -153,16 +153,16 @@ Your rope stretches across the gap.
       <DefaultText>[EN] Sweat on your palms loosens your grip, and when you are partway across the chasm, your hands slip, leaving you dangling by your ankles.
 
 With all your strength, you manage to heave yourself back up to the rope and catch it, but the episode has left you exhausted.
-[ZH] ​手汗会让你降低摩擦力，当你穿过峡谷到中途的时候，你的手就滑了，使你吊在空中。
+[ZH] ​手心的汗水削弱了你的握力，当你行至峡谷半途时，双手一滑，整个人只靠双踝倒悬在绳索上。
 
-用上你所有的力气，你想回去抓住绳索，但是这已经让你精疲力尽了。</DefaultText>
+你用尽全力重新撑起身体、抓回绳索，但这番折腾已让你精疲力尽。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
     <Entry>
       <ID>43</ID>
       <DefaultText>[EN] The sound of labored breathing echoes across the chasm. Some of your party is tiring.
-[ZH] ​吃力的呼吸声回荡在峡谷里。你的队伍中的有人感到累了。</DefaultText>
+[ZH] ​吃力的呼吸声回荡在峡谷里。你的队伍中有人感到疲惫。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
