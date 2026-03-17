@@ -80,6 +80,30 @@ Pattern labels:
 - `MEANING` — mistranslation or meaning drift
 - `STRUCT` — structural issue (missing tag, wrong format)
 
+## Translation Principles
+
+These principles supplement the quality criteria. Apply them when reviewing any line.
+
+### Pronoun resolution — resolve "that", "it", "this" via scene, not dictionary
+
+English dialogue often uses vague pronouns ("that", "it", "this", "seems that's no longer a concern") that only become concrete when you understand what happened in the previous lines or what the scene visually implies.
+
+**Do not translate pronouns at face value.** Instead:
+
+1. Identify what the pronoun actually refers to — read the surrounding lines and any action descriptions.
+2. Check for a visual or situational payoff (e.g., a character glances at something that resolves the ambiguity).
+3. Preserve the tone — indirectness, irony, and restraint are often intentional. The goal is not to spell everything out, but to make sure the *correct* thing is left implicit.
+
+**Example (companion_cv_eder_intro):** Eder says his brother would protect him — "they'd have to hang him to get to me." Then: `He looks up at the tree, his eyes trailing one of the swaying bodies.` Then: `"Seems that's no longer a concern."` — the "concern" is the specific obstacle (his brother), now visually resolved. The translation `"看来，这个'顾虑'已经不存在了。"` (with quotes on 顾虑) preserves both the correct referent and the dark, restrained irony.
+
+### Thematic vocabulary — let adjacent context lift word choice
+
+When a term has multiple valid translations, nearby lines can tell you which is correct. Do not choose a word based on the current line alone.
+
+**Example (07_cv_caldara):** The surrounding lines discuss Entropy and Rymrgand (the god of entropy/destruction). Although the line in question says only "Rymrgand's influence," the thematic context of entropy makes `侵蚀` (erosion/corrosion) clearly stronger than `影响` (influence/effect), because it carries the same destructive, gradual-dissolution quality as the surrounding passage.
+
+**Rule:** Before settling on a word, read at least 2–3 entries before and after. If an adjacent line establishes a specific concept, theme, or image, use vocabulary that echoes it — as long as it does not over-interpret the English.
+
 ## Per-File Workflow
 
 1. Run `uv run python scripts/next_review_file.py` to get the next file. Never pick files manually.

@@ -241,6 +241,26 @@ Focus on:
 - quest-critical information reading cleanly on first pass
 - NPC lines sounding like spoken dialogue, not translated prose
 
+### Pronoun resolution — resolve "that", "it", "this" via scene, not dictionary
+
+English dialogue frequently uses vague pronouns that only make sense when you know the surrounding scene.
+
+**Do not translate pronouns at face value.** Before choosing a rendering:
+
+1. Identify what the pronoun actually refers to — read the surrounding lines and any action/stage-direction text.
+2. Check for a visual or situational payoff (a character glances at something, an event has just occurred).
+3. Preserve the tone — indirectness and irony are often intentional; do not spell out what the speaker leaves implicit. Just make sure it is the *correct* thing being left implicit.
+
+**Example:** Eder mentions his brother protects him ("they'd have to hang him to get to me"). The next stage direction shows him looking at a swaying body in a tree. His next line: `"Seems that's no longer a concern."` — "that" = the specific obstacle (his brother, now hanged). The correct translation names the concern with quotes: `"看来，这个'顾虑'已经不存在了。"` Wrong translation: `"原因已经无关紧要了"` (says "reason" — wrong referent, loses the irony).
+
+### Thematic vocabulary — let adjacent context lift word choice
+
+When a term has multiple valid translations, nearby lines can guide which is correct.
+
+**Before settling on a word, read 2–3 entries before and after.** If a surrounding line establishes a specific theme or image, choose vocabulary that echoes it.
+
+**Example:** Lines discussing Rymrgand (god of entropy) and the concept of dissolution. A line says only "Rymrgand's influence" — but the adjacent passage establishes entropy and decay as the theme. `侵蚀` (erosion/corrosion) is stronger than `影响` (influence) because it carries the same gradual-dissolution quality. Do not over-interpret — only amplify when the context makes the direction unambiguous.
+
 ## What To Avoid
 
 - literal SC-style phrasing when a natural Chinese line is available
