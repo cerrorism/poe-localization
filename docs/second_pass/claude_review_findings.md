@@ -74,3 +74,22 @@ Log every issue or pattern here as you go. Keep entries file-specific and concis
 - **ID 114**: [MEANING] "一场神轮" invents a term and loses the "opposite spokes of the same wheel" metaphor → "生与死，不过是同一车轮上相对的两根轮辐。"
 - **ID 146**: [MEANING] "最普遍的信仰" describes a belief, not the god — EN "most universal of all the gods" → "最无处不在的一位"; also "它监督着世间万物" omits "portals" → "守护着各种门户与轮回"
 
+### FILE: conversations/00_dyrwood/00_cv_korgrak.stringtable
+- **ID 14, 31, 47, 64, 79**: [GLOSSARY] "人类" for "kith" throughout → "凡民" (kith = all civilized folk, not humans only)
+- **ID 27**: [VOICE/STRUCT] "眼睛因为愤怒的表情显得额外的细，它死死盯着你。眼神充满着愤怒。" — wrong pronoun "它" for Korgrak + clunky rage description → "双眼因怒气眯成一条缝，死死盯着你。"
+- **ID 56**: [MEANING] "他看着你的肩膀" misses EN "a spot over your shoulder" (he's checking behind you) → "他盯着你肩后方的某处"
+- **ID 67**: [RHYTHM] "我现在就沿着河流寻找" vague → "我先沿着河走。那边猎物应该不少。"
+- **ID 76**: [STRUCT] Grammar error "不耐烦得" → "不耐烦地"
+- **ID 80**: [RHYTHM/SC-ISM] "谢谢你所提供的消息" formal SC-ish → "谢谢你告诉我这些"
+- **ID 94**: [MEANING] Logic reversed from EN — EN means his sensibleness means he understands why he can't let you go; ZH read as him being smart for finding the cave → "你看着挺精明，想必也能明白——你既然找到这里，我就不能放你走。"
+
+### PATTERN NOTE — 00_cv_korgrak
+- "kith" (凡民) leaked as "人类" in 5 separate entries — recurring glossary gap across the area.
+- Korgrak uses "他" (he), not "它" (it); ogres in PoE are sapient folk.
+
+### FILE: conversations/00_dyrwood/00_cv_lord_harond.stringtable
+- **ID 204**: [MEANING] "放弃生育" (give up childbearing) misses EN "womb to fester" — superstitious PoE lore that Hollowborn proximity damages fertility → "她的身子因那么多空婴的侵染而受损"
+- **ID 207**: [RHYTHM] "为逃离维德温的遗祸的人们挤满了" tangled clause → "被逃难的人挤满了，全是逃离维德温遗祸的"
+- **ID 221**: [VOICE/RHYTHM] Threat is overly verbose for a short punch line → "识相点，不然刀就戳进你肚子，你这恶心的老东西。"
+- **ID 224**: [RHYTHM] "接受它" awkward for receiving payment; choppy ending → "拿着"; "在这种地方，能享受就享受吧。"
+
