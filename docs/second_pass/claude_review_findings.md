@@ -127,3 +127,67 @@ Log every issue or pattern here as you go. Keep entries file-specific and concis
 - "jerks his/her head at" (directing gesture) was twice translated as "甩头" (flings head). Correct rendering: "扬了扬下巴/头" or "朝...使了个眼神。"
 - Literalized EN idioms ("cooling our heels", "roll over") need idiomatic Chinese replacements, not word-for-word renderings.
 
+### FILE: conversations/00_dyrwood/00_cv_nyfre_theft.stringtable
+- **ID 1**: [MEANING] "偷窃一名盗贼" (grammatically "steal a thief") → "偷盗贼的东西"
+- **ID 2**: [RHYTHM] "你没必要再来这多管闲事" too mild for EN aggression → "你来这后面瞎翻什么！"
+
+### FILE: conversations/00_dyrwood/00_cv_rumbalds_wife.stringtable
+- **ID 1**: [MEANING] "嚎啕大哭" (sobbing) ≠ ranting; hair desc corrected; "咒骂着其他人" → "到处咒骂，逢人就发牢骚"
+- **ID 2**: [MEANING] "就好像在朝着你看" (as if looking) ≠ IS looking; plural piglet → singular; "手臂上" → "怀里"
+
+### FILE: conversations/00_dyrwood/00_cv_sevis.stringtable
+- **ID 3**: [MEANING] "反讽" (irony/sarcasm) ≠ rhetorical question → "反问"
+- **ID 11**: [RHYTHM] Vague "你只要留下你的钱和装备就行" → "你只要把铜板和装备堆在脚边"
+- **ID 17**: [VOICE] Dark joke stripped — "Raolf doesn't like shooting people in the back" → "劳尔夫这家伙特别不喜欢背后捅人"
+- **ID 44**: [MEANING] "那再好不过" ≠ EN resigned "It was worth a try" → "总归值得一试"
+
+### FILE: conversations/00_dyrwood/00_cv_sid.stringtable
+- **IDs 43, 63**: [GLOSSARY] "女男爵" ≠ "lady thaynu" → "女塞伊努" (2 entries, consistency fix)
+
+### FILE: conversations/00_dyrwood/00_cv_sleafhota.stringtable
+- **ID 23**: [MEANING] "准备死第二次吧" ≠ "prepare for the next life" → "准备好投胎吧"
+- **ID 39**: [MEANING] "上" (charge/attack) ≠ EN "Go" (leave) → "走吧"
+- **ID 50**: [MEANING] "干掉你" too lethal for "we will [turn you away]" → "亲自动手把你赶走"
+- **ID 55**: [RHYTHM] "号角...吹起一声号角" — double 号角 → "吹出一声长鸣"
+- **ID 56**: [RHYTHM] "他们的染满颜料的脸" → "那些绘着彩绘的脸冷峻如石"
+- **ID 58**: [STRUCT/MEANING] Garbled conditional "if not... certainly" structure entirely lost → restored
+- **ID 64**: [MEANING] "非常有可能选了一个干净的地方" ≠ "picking the place clean" (looting) → "把里面洗劫一空"
+
+### FILE: conversations/00_dyrwood/00_cv_wymund.stringtable
+- **ID 40**: [STRUCT] Missing "她" in "也会从你手上解救出来" → "把她从你手上解救出来"
+- **ID 56**: [MEANING] "手背" ≠ "heel of her hand" (palm base); "抚去" ≠ "sniffing away" → fixed
+- **ID 87**: [MEANING] "点头" (nod) ≠ "cocks his head" (tilts sideways) → "侧了侧头"
+- **ID 89**: [MEANING] "继续与她生活着" ≠ "continues onward with her"; "不想看到" ≠ "shall not witness" → fixed both
+- **ID 91**: [GLOSSARY] "艾莉" ≠ "伊莱丝" (name inconsistency within file) → "伊莱丝"
+- **ID 113**: [STRUCT] "轻轻的" → "轻轻地" (adverb)
+- **ID 130**: [RHYTHM] "我还曾未" → "我从未"
+- **ID 141**: [MEANING] Critical — "uprooted souls turn on you in earnest" rendered as "you left your hometown, enthusiastic" (machine translation error) → fully rewritten
+
+### FILE: conversations/00_dyrwood/00_si_cliaban_water_tunnel_02.stringtable
+- **ID 2**: [MEANING] "山洞墙壁在地下湖下" garbles "cave walls funnel into underground lake" → fixed
+- **ID 7**: [MEANING] "身子就被水流冲走了" ≠ "pull yourself to shore" → fixed
+- **ID 8**: [MEANING] "肌肉都麻痹了" ≠ "muscles tense" → "肌肉开始绷紧"
+
+### FILE: conversations/00_dyrwood/00_si_cliaban_water_tunnel.stringtable
+- **ID 70**: [STRUCT] "信道" (signal channel) typo → "通道"
+
+### FILE: conversations/00_dyrwood/00_si_ruillag_bridge_02.stringtable
+- **ID 1**: [MEANING] "林荫小道" (tree-lined path) ≠ "forested valley" → "林木覆盖的山谷"
+
+### FILE: conversations/00_dyrwood/00_si_ruillag_bridge.stringtable
+- **ID 6**: [RHYTHM] "错估估计了" — redundant double-verb → "错估了"
+
+### FILE: conversations/00_dyrwood/00_si_skaen_temple_bridge_02.stringtable
+- **ID 1**: [STRUCT] "立着结实地立着" — double 立着 → fixed
+- **ID 14**: [MEANING] "晃晃动动穿过峡谷" ≠ "shimmy" (hand-over-hand traverse) → "手撑绳索滑过峡谷"
+- **ID 42**: [MEANING] "使你吊在空中" misses "by your ankles"; "想回去抓" ≠ "heave yourself back up" → fixed
+- **ID 43**: [RHYTHM] "你的队伍中的有人" → "你的队伍中有人"
+
+### FILE: conversations/00_dyrwood/00_si_skaen_temple_bridge.stringtable
+- **ID 6**: [MEANING] "跳过缺口" (after jumping) ≠ "Across the gap" (looking from this side) → "隔着缺口"
+
+### FILE: conversations/07_gilded_vale/07_bs_black_cat.stringtable
+- **ID 1**: [MEANING] "似乎在掉毛" loses "in patches" → "一块块地脱落"
+- **ID 8**: [RHYTHM] "出乎意料地轻和尖" loses comedic dash structure → "轻得出奇——刺手也出奇"
+- **ID 11**: [MEANING] "挠着那猫" drops "between the ears" → "挠了挠那猫的双耳之间"
+
