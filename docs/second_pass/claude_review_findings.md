@@ -93,3 +93,37 @@ Log every issue or pattern here as you go. Keep entries file-specific and concis
 - **ID 221**: [VOICE/RHYTHM] Threat is overly verbose for a short punch line → "识相点，不然刀就戳进你肚子，你这恶心的老东西。"
 - **ID 224**: [RHYTHM] "接受它" awkward for receiving payment; choppy ending → "拿着"; "在这种地方，能享受就享受吧。"
 
+### FILE: conversations/00_dyrwood/00_cv_medreth_new.stringtable
+- **ID 6**: [RHYTHM] "别说些乱七八糟的东西，告诉我这是怎么回事" verbose → "别废话了，直说。"
+- **ID 21**: [MEANING] "手臂" (arm) → "手" (hand); "你们不会后悔的" loses "worth your while" → "我自然不会亏待你的。"
+- **ID 28**: [STRUCT] "用力的挥" → "用力地挥"
+- **ID 39**: [STRUCT] Missing closing period → added "。"
+- **ID 47**: [MEANING] "叫哈伦德的女孩" reads as Harond = first name → "哈伦德家那个女孩"
+- **ID 59**: [RHYTHM/STRUCT] Broken sentence "我会在这穷乡僻壤跋涉都是你的错" → "害我在这穷乡僻壤里白白跋涉，全都是你的错。"
+
+### FILE: conversations/00_dyrwood/00_cv_merdreth_woman.stringtable
+- **ID 1**: [VOICE] Literalized idiom "擦擦鞋跟，打打屁" for "cooling our heels" doesn't land in Chinese → "在这儿干等着"
+
+### FILE: conversations/00_dyrwood/00_cv_nyfre_aumaua.stringtable
+- **ID 1**: [RHYTHM] Nominal phrase "在绒精的掌管之下" ≠ EN declarative "The orlan's in charge" → "是绒精说了算。"
+
+### FILE: conversations/00_dyrwood/00_cv_nyfre_man.stringtable
+- **ID 1**: [MEANING] "猛地一甩头" (flings head away) ≠ EN "jerks his head at" (directing gesture) → "扬了扬下巴"
+
+### FILE: conversations/00_dyrwood/00_cv_nyfre_medreth_01.stringtable
+- **ID 1**: [RHYTHM] "把话说完" → "把这事办了"
+- **ID 2**: [RHYTHM] Awkward inversion "你带来了权杖，我相信？" → "权杖带来了吧？"
+- **ID 4**: [RHYTHM/MEANING] "巨额数目" overstates "quite a sum"; "就为了买到它" misses "simple thing" → "这数目还不少，就为了这么个小玩意。"
+- **ID 15**: [VOICE] "不会被打败" loses "roll over" (submit) nuance → "这次我也不会认输的！"
+
+### FILE: conversations/00_dyrwood/00_cv_nyfre_new.stringtable
+- **ID 20**: [MEANING] "穿着斗篷衣走过来并带给你" ≠ EN "reaches under her cloak and gives you" → "从斗篷下摸出...递给你"
+- **ID 36**: [MEANING] "甩了下头" again → "扬了扬头"; "不经意的一瞥" (casual) ≠ "uncertain" → "眼神透着不安"
+- **ID 39**: [MEANING] "我宁愿不去了解这些" ≠ "I'd rather not get into it" → "我不太想多说"
+- **ID 42**: [MEANING] "灰色头发" (grey) ≠ EN "Brown hair" → "棕色头发"
+- **ID 44**: [MEANING] "普通的谎言" loses emphatic "plain and simple" → "纯属谎言"
+
+### PATTERN NOTE — 00_dyrwood small files
+- "jerks his/her head at" (directing gesture) was twice translated as "甩头" (flings head). Correct rendering: "扬了扬下巴/头" or "朝...使了个眼神。"
+- Literalized EN idioms ("cooling our heels", "roll over") need idiomatic Chinese replacements, not word-for-word renderings.
+
