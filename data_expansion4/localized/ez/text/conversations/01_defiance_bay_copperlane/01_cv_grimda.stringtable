@@ -8,9 +8,9 @@
       <DefaultText>[EN] An elderly dwarf surveys the stacks. Her skin looks as tough and wrinkled as a walnut. Despite her stature, she manages to look down her nose at you. "You're welcome to look around, but let the priests and scriveners continue their search."
 
 She shoots the nearest robed figure a withering glare. "Wouldn't do to give them any other excuses."
-[ZH] 一位上了年纪的矮人在调查书堆。她的皮肤像胡桃一样坚硬，布满了皱纹。虽然她的身材不高，但她仰头得以用鼻子对着你，仿佛在俯视。“欢迎你随便转转，但是请让牧师和书记员继续他们的调查。”
+[ZH] 一位上了年纪的矮人巡视着书堆。她的皮肤像胡桃一样坚硬，布满了皱纹。虽然她身材矮小，却仍能居高临下地俯视着你。”欢迎你随便转转，但是请让牧师和书记员继续他们的调查。”
 
-她愤怒的看了一眼离她最近的一个穿着制服的人。“免得再给他们更多借口。”</DefaultText>
+她朝最近的穿袍之人投去一记严厉的目光。”免得再给他们更多借口。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -102,7 +102,7 @@ She shoots the nearest robed figure a withering glare. "Wouldn't do to give them
 Her wiry eyebrows arch over her spectacles. "The guards caught one of them but were... overzealous in their interrogation. All they could piece together was something about a farmhouse and the road to Dyrford."
 [ZH] “盗贼偷走了沃艾珥的古卷轴。他们打算卖掉不应该公开之物——‘万千幻景’的一个秘密，这是在渎神。”
 
-她细长的眉毛悬于眼睛之上。“守卫抓到了一个，但是审讯……过于激烈了。他们得以拼凑出的所有消息就是，一个农家和通往鹿滩的路。”</DefaultText>
+她细细的眉毛在眼镜上方挑了起来。”守卫抓到了一个，但是审讯……过于激烈了。他们得以拼凑出的所有消息就是，一个农家和通往鹿滩的路。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -134,7 +134,7 @@ Her wiry eyebrows arch over her spectacles. "The guards caught one of them but w
     <Entry>
       <ID>94</ID>
       <DefaultText>[EN] "I am the High Archivist of Hall of Revealed Mysteries." She coughs loudly into her fist. "And I am too old and too busy to be bothered with inane questions."
-[ZH] “我是一位显秘堂的大卷宗师。”她剧烈的咳嗽着。“我很老也很忙，别拿这种愚蠢的问题来烦我。”</DefaultText>
+[ZH] “我是一位显秘堂的大卷宗师。”她对着拳头剧烈地咳了一声。”我很老也很忙，别拿这种愚蠢的问题来烦我。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -201,7 +201,7 @@ She scowls at the robed priests again. "You certainly couldn't do worse than thi
     <Entry>
       <ID>108</ID>
       <DefaultText>[EN] Grimda huffs and squares her shoulders. "Some secrets Wael keeps even from me."
-[ZH] 葛琳达挺起肩，发起火来。“有些秘密是沃艾珥甚至连我也不告诉的。”</DefaultText>
+[ZH] 葛琳达哼了一声，挺起肩膀。”有些秘密沃艾珥连我也不告诉。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -226,7 +226,7 @@ She scowls at the robed priests again. "You certainly couldn't do worse than thi
     <Entry>
       <ID>136</ID>
       <DefaultText>[EN] Grimda glances down her spectacles. "Ever inquisitive, I see."
-[ZH] 葛琳达从她的眼镜里向下扫视。“非常好奇，我明白了。”</DefaultText>
+[ZH] 葛琳达从眼镜上方向下扫视你。”一如既往地好问。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -244,7 +244,7 @@ She scowls at the robed priests again. "You certainly couldn't do worse than thi
 She counts out a stack of coins. "For your forthrightness."
 [ZH] “我明白了。我必须确保她永远无法再这么做。”
 
-她数出一堆硬币。“作为你直率的奖励。”</DefaultText>
+她数出一堆硬币。”奖励你的坦诚。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -286,7 +286,7 @@ She counts out a stack of coins. "For your forthrightness."
     <Entry>
       <ID>148</ID>
       <DefaultText>[EN] You find a key in your palm. "You are also free to visit the Elder Archives and take whatever books or scrolls you find in the open. Spreading and circulating new mysteries is part of our service to the Obscured."
-[ZH] 你手掌中出现了一个钥匙。“你可以随意进入古籍封存室，并大大方方地带走你发现的任何书籍和卷轴。散布和传播新的秘密是我们侍奉胧纱者的一部分。”</DefaultText>
+[ZH] 你手掌中出现了一把钥匙。”你可以随意进入古籍封存室，并大大方方地带走你发现的任何书籍和卷轴。散布和传播新的秘密是我们侍奉胧纱者的一部分。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -295,7 +295,7 @@ She counts out a stack of coins. "For your forthrightness."
       <DefaultText>[EN] "Disposing with the pleasantries, are we? As much as I admire your boldness, the Elder Archives are not open to the public.
 
 "At least some of Wael's mysteries must remain hidden, at any rate."
-[ZH] “我们在开玩笑吧？虽然我很钦佩你的勇敢，可是古籍封存室是不对公众开放的。
+[ZH] “省去寒暄，直接开口了，是吗？虽然我很钦佩你的胆量，可是古籍封存室是不对公众开放的。
 
 “至少沃艾珥的一部分秘密必须保守好，任何时候都是这样。”</DefaultText>
       <FemaleText/>
@@ -304,7 +304,7 @@ She counts out a stack of coins. "For your forthrightness."
     <Entry>
       <ID>150</ID>
       <DefaultText>[EN] Her cackle is little more than a rattling cough. "Even if I weren't schooled in secrets and mysteries, I'd know you for a liar. That much isn't a secret, I'm afraid."
-[ZH] 她的笑更像是急促的咳嗽。“尽管我没有受过秘密和神秘的训练，我也知道你是个骗子。恐怕这也算不上是个秘密。”</DefaultText>
+[ZH] 她的笑更像是急促的咳嗽。”就算我没有研习秘密之道，也看得出你在撒谎。恐怕这也算不上是个秘密。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -397,14 +397,14 @@ Her trembling finger moves to the door. "Now get out."
     <Entry>
       <ID>162</ID>
       <DefaultText>[EN] Her scowl deepens. "It is not mere utility that makes the scroll valuable. Wael's truth is that it is the nature of kith to covet secrets. Either you are a fool, or you think me one."
-[ZH] 她的眉头皱的更深了。“卷轴并不只是因为其效用而有价值。沃艾珥有句真理，觊觎秘密是人类的天性。要么你是个傻子，要么你以为我是。”</DefaultText>
+[ZH] 她的眉头皱得更深了。”卷轴并不只是因为其效用而有价值。沃艾珥有句真理，觊觎秘密是众生的天性。要么你是个傻子，要么你以为我是。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
     <Entry>
       <ID>163</ID>
       <DefaultText>[EN] "Off with you. I've no use for blasphemers and thieves."
-[ZH] “不敢苟同。我不会帮助亵渎者和窃贼。”</DefaultText>
+[ZH] “给我滚出去。我不会与亵渎者和窃贼打交道。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -436,7 +436,7 @@ Her trembling finger moves to the door. "Now get out."
     <Entry>
       <ID>167</ID>
       <DefaultText>[EN] "A term of reverence for Wael's many revelations. Despite the name, they're infinite. Each epiphany leads to yet another enigma."
-[ZH] “对沃艾珥的众多启示的一个尊称。不管名字的说法，他们其实是无限多的。每次对谜团的顿悟又引向另一个谜。”</DefaultText>
+[ZH] “对沃艾珥的众多启示的一个尊称。不管名字的说法，它们其实是无限多的。每次对谜团的顿悟又引向另一个谜。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -485,7 +485,7 @@ Her trembling finger moves to the door. "Now get out."
     <Entry>
       <ID>175</ID>
       <DefaultText>[EN] Deep lines are carved around her frown. "Only Wael understands what madness possesses kith. We're lucky those fools didn't burn this entire place down."
-[ZH] 她的眉头皱纹很深。“只有沃艾珥知道人类究竟对什么狂热。我们很幸运那些蠢货没把这儿烧成废墟。”</DefaultText>
+[ZH] 她的眉头皱纹很深。”只有沃艾珥知道众生究竟对什么狂热。我们很幸运那些蠢货没把这儿烧成废墟。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>

@@ -496,3 +496,36 @@ Log every issue or pattern here as you go. Keep entries file-specific and concis
 - **IDs 111, 113**: [STRUCT] Missing 。 at sentence end → added
 - **ID 124**: [MEANING] "你还打了她" (you hit her) ≠ "you also got her beaten" (you caused her beating) → "你还让她挨了打"
 
+### FILE: conversations/01_defiance_bay_copperlane/01_cv_gordy.stringtable
+- **ID 14**: [MEANING] "不能拿剑玩" → "不能玩刀" (knives, not sword)
+- **ID 29, 77**: [MEANING] "你把格尔迪绊倒了" (tripped) ≠ "You set Gordy down" → "你把格尔迪放下来"
+- **ID 38**: [STRUCT] "畏惧的张着嘴" → "敬畏地张着嘴" (de/de)
+- **ID 53**: [STRUCT] "正真的武士" typo → "真正的武士"
+- **ID 61**: [MEANING] "尾随其后" (follows behind) ≠ "trails off" (voice fades) → "兀自絮叨着各种钢材，声音渐渐低了下去"
+- **ID 62**: [VOICE] Sarcasm lost — "I'm sure a squeaky-voiced kid knows amazing things" → "一个嗓子尖尖的小孩，肯定对这城市了如指掌"
+- **ID 70**: [MEANING] "猛地拔出刀鞘" (yanked the sheath) → "猛地从刀鞘中抽出匕首" (yanked from sheath)
+- **ID 87/88**: [MEANING] "he waves a hand" used for both IDs 87/88 which say "mumbles"/"squints and mumbles" — fixed to 喃喃道 / 眯了眯眼，喃喃道
+- **ID 107**: [STRUCT] "我你想勒索小孩" typo → "你想勒索小孩"
+- **ID 112**: [MEANING] "挥舞着她的手" + "愤怒的吼道" → "在颈前挥了一下手，愤怒地低声骂道" (sweeping motion near neck, mutters)
+- **ID 113**: [MEANING] "艾德尔盯得你的眼睛" → "艾德尔死死盯着你"
+
+### FILE: conversations/01_defiance_bay_copperlane/01_cv_grimda.stringtable
+- **ID 24**: [MEANING] "看down her nose" rendered literally as awkward motion — fixed to "居高临下地俯视"; "穿着制服" (uniformed) ≠ "robed" → "穿袍之人"
+- **ID 149**: [MEANING] "Disposing with the pleasantries" ≠ "我们在开玩笑吧" — critical error → "省去寒暄，直接开口了，是吗？"
+- **ID 150**: [MEANING] Logic inverted — "Even if I weren't schooled in secrets, I'd still know" → "就算我没有研习秘密之道，也看得出你在撒谎"
+- **ID 162, 175**: [MEANING] "人类" for "kith" (all mortal races) → "众生"
+- **ID 163**: [MEANING] "Off with you" ≠ "不敢苟同" → "给我滚出去"
+
+### FILE: conversations/01_defiance_bay_copperlane/01_cv_helig.stringtable
+- **ID 68**: [MEANING] "他们是因为开心才服侍我" (serve because happy) ≠ "They serve for amusement" (he keeps them for entertainment) → "留着他们不过是为了消遣"
+- **ID 85**: [STRUCT] "想像" (traditional form) → "想象"
+- **ID 143**: [STRUCT] "因为我做研究" (Because I do research) — dropped spurious "because"; "实验用品" (lab supplies) ≠ "subjects" → "研究对象"
+- **ID 152**: [MEANING] ZH text was from a different line entirely — restored correct: "我敢说，你享受这件事的程度几乎跟我一样"
+
+### FILE: conversations/01_defiance_bay_copperlane/01_cv_kaenra.stringtable
+- **ID 48**: [VOICE] "让他不再受哭泣的烦恼" misses "sniveling addict" completely → "让那个哭哭啼啼的瘾君子解脱了"
+- **ID 74**: [MEANING] "面团" (bread dough) ≠ "pulpy paste" → "果浆"
+- **ID 86**: [MEANING] CRITICAL — "口香糖" (chewing gum) ≠ "gums" (牙龈)
+- **ID 100**: [MEANING] "制作出这么多货物" (produce goods) ≠ "make that much" (earn that much money) → "赚那么多钱"
+- **ID 103**: [MEANING] "几个月之前" (months ago) ≠ "a few months from now" (future) → "再过几个月，我们就要结婚了"
+
