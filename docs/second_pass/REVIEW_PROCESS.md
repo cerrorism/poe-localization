@@ -48,16 +48,7 @@ This appends the path to `claude_review_done.txt`.
 
 If any issues were found or a reusable pattern was observed, append to `docs/second_pass/claude_review_findings.md` using the format in `CLAUDE_REVIEW.md`.
 
-## 5. Pause and Present to Human (Every 5–10 Files)
-
-After every 5–10 files, write a summary of all changes made in that batch:
-
-```
-**<filename>** (N fixes)
-- ID <n>: [LABEL] old → new (brief rationale)
-```
-
-## 6. Create a PR (Every ~40–60 Changed Stringtable Lines)
+## 5. Create a PR (Every ~150 Changed Stringtable Lines)
 
 Check the diff of stringtable files:
 
@@ -65,9 +56,9 @@ Check the diff of stringtable files:
 git diff --stat -- 'data_expansion4/**'
 ```
 
-When the changed lines in stringtable files reach **~40–60**, stop before starting the next file and:
+When the changed lines in stringtable files reach **~150**, stop before starting the next file and:
 
-### 6a. Commit to a new branch
+### 5a. Commit to a new branch
 
 ```bash
 git checkout -b review/<area>-<seq>
@@ -80,7 +71,7 @@ git commit -m "review(<area>): fix N lines across M files"
 git push -u origin review/<area>-<seq>
 ```
 
-### 6b. Create the PR
+### 5b. Create the PR
 
 ```bash
 gh pr create --title "Review: <area> batch <seq> (N fixes)" --body "$(cat <<'EOF'
@@ -103,11 +94,11 @@ EOF
 )"
 ```
 
-### 6c. Wait for human feedback before continuing
+### 5c. Wait for human feedback before continuing
 
 Do not start the next batch until the human approves or explicitly says to continue.
 
-## 7. Apply PR Feedback
+## 6. Apply PR Feedback
 
 Fetch comments:
 
@@ -118,7 +109,7 @@ gh api repos/cerrorism/poe-localization/issues/<PR#>/comments
 
 For each comment, apply the fix (or a better variant — note the reasoning when diverging), commit to the same branch, push. The PR updates automatically.
 
-## 8. After PR Merge
+## 7. After PR Merge
 
 Once the human merges the PR, start the next batch on a fresh branch following the same naming convention (`review/<area>-<seq+1>`).
 
