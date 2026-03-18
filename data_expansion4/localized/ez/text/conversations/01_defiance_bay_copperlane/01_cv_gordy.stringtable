@@ -42,7 +42,7 @@ His eyes slowly roll up at you. "But maybe you could help me with something. The
     <Entry>
       <ID>10</ID>
       <DefaultText>[EN] "Oh... hello." Gordy quickly masks his surprise with coyness. "Did you come back to hear the secret?"
-[ZH] “哦……你好”格尔迪很快用羞怯掩饰了他的惊喜之情。“你是回来听秘密的吗？”</DefaultText>
+[ZH] “哦……你好。”格尔迪很快用羞怯掩饰了他的惊喜之情。“你是回来听秘密的吗？”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -63,7 +63,7 @@ His eyes slowly roll up at you. "But maybe you could help me with something. The
     <Entry>
       <ID>14</ID>
       <DefaultText>[EN] "You're too young to play with knives. I'm sure your parents told you that or you wouldn't be asking me."
-[ZH] “你还太小，不能拿剑玩。我敢肯定你父母肯定和你说过了，否则你不会问我的。”</DefaultText>
+[ZH] “你还太小，不能玩刀。我敢肯定你父母肯定和你说过了，否则你不会问我的。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -98,7 +98,7 @@ His eyes slowly roll up at you. "But maybe you could help me with something. The
     <Entry>
       <ID>24</ID>
       <DefaultText>[EN] "Thanks. Now I don't need to get your stupid dagger. You're not a very bright little boy, are you?"
-[ZH] “多谢了。现在我不需要给你那蠢匕首了。你不是个特别聪明的孩子呢？”</DefaultText>
+[ZH] “多谢了。现在我不需要给你那蠢匕首了。你不是个特别聪明的孩子，是吧？”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -119,7 +119,7 @@ His eyes slowly roll up at you. "But maybe you could help me with something. The
     <Entry>
       <ID>27</ID>
       <DefaultText>[EN] [Set him down and leave.] "See? That wasn't so hard." 
-[ZH] [把他放倒然后离开]“看到没？这也不是那么难。”</DefaultText>
+[ZH] [把他放下来，然后离开]”看到没？这也不是那么难。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -137,14 +137,14 @@ He lies motionless. After several seconds, he quivers with sobs.
     <Entry>
       <ID>29</ID>
       <DefaultText>[EN] You set Gordy down, and he turns away from you, hunching forward and trembling with sobs.
-[ZH] 你把格尔迪绊倒了，他转身离开，弯着腰，啜泣着抽搐着。</DefaultText>
+[ZH] 你把格尔迪放下来，他转身背对着你，弯着腰，啜泣着颤抖着。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
     <Entry>
       <ID>30</ID>
       <DefaultText>[EN] "I have the dagger right here."
-[ZH] “我把匕首就放在那里了。”</DefaultText>
+[ZH] “匕首就在我这儿。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -193,7 +193,7 @@ He lies motionless. After several seconds, he quivers with sobs.
     <Entry>
       <ID>38</ID>
       <DefaultText>[EN] Gordy stops bouncing and stares at it, gaping in awe. "It's so sharp..."
-[ZH] 格尔迪停止了蹦跳，盯着它，畏惧的张着嘴。“它真锋利……”</DefaultText>
+[ZH] 格尔迪停止了蹦跳，盯着它，敬畏地张着嘴。”它真锋利……”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -207,7 +207,7 @@ He lies motionless. After several seconds, he quivers with sobs.
     <Entry>
       <ID>41</ID>
       <DefaultText>[EN] He flips the weapon into the air and grabs at the hilt, almost slicing his palm open in the process. His eyes dart away from yours as he sheathes the dagger.
-[ZH] 他把那武器抛向空中，然后抓住了刀柄，在这个过程中他差点把手掌划破。当他将匕首装入剑鞘的时候，他的视线从你那里移开。</DefaultText>
+[ZH] 他把那武器抛向空中，然后抓住了刀柄，在这个过程中他差点把手掌划破。当他将匕首收入刀鞘的时候，他的视线从你那里移开。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -267,7 +267,7 @@ He lies motionless. After several seconds, he quivers with sobs.
     <Entry>
       <ID>53</ID>
       <DefaultText>[EN] "But if I'm going to be a real warrior, I have to start training young, just like the heroes in the stories. I just know I was a great warrior in a previous life. My mom even says I have an old soul."
-[ZH] “但是如果我想成为一个正真的武士，我得年轻时就开始训练，就像许多英雄传说中描述的那样。我知道我前世是一个伟大的武士。我妈甚至说我有一个多次转世的灵魂。”</DefaultText>
+[ZH] “但是如果我想成为一个真正的武士，我得年轻时就开始训练，就像许多英雄传说中描述的那样。我知道我前世是一个伟大的武士。我妈甚至说我有一个多次转世的灵魂。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -316,14 +316,14 @@ He lies motionless. After several seconds, he quivers with sobs.
     <Entry>
       <ID>61</ID>
       <DefaultText>[EN] Gordy trails off, rambling about the various types of steel and no longer paying you any mind.
-[ZH] 格尔迪尾随其后，闲谈着各种类型的钢，不在关注你。</DefaultText>
+[ZH] 格尔迪兀自絮叨着各种钢材，声音渐渐低了下去，不再关注你了。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
     <Entry>
       <ID>62</ID>
       <DefaultText>[EN] "Right. I'm sure a squeaky-voiced kid knows amazing things about this city."
-[ZH] “没错。我知道一个声音很尖的孩子知道这个城市的一些很有趣的事情。”</DefaultText>
+[ZH] “哦，是吧。一个嗓子尖尖的小孩，肯定对这城市了如指掌。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -387,7 +387,7 @@ He snaps out of his trance but continues to watch you with fascination.
       <DefaultText>[EN] He snatches it out of the air, heedless of anything else. He yanks it out of its sheath and holds the blade up to the light. 
 
 "I'm going to be just like the Crucible Knights." He saws and chops at the air.
-[ZH] 他一把抓住半空中的匕首，什么都顾不上。他猛地拔出刀鞘，把刀刃举到光线下。
+[ZH] 他一把抓住半空中的匕首，什么都顾不上。他猛地从刀鞘中抽出匕首，把刀刃举到光线下。
 
 “我要变得跟坩埚骑士一样。”他对着空气又锯又砍。</DefaultText>
       <FemaleText/>
@@ -403,7 +403,7 @@ He snaps out of his trance but continues to watch you with fascination.
     <Entry>
       <ID>72</ID>
       <DefaultText>[EN] "No, I promise, it's a really good secret!" He scampers in front of you and starts talking rapidly. "I know this place where people hide things. Really special things. If you help me, I promise I'll show you."
-[ZH] “不，我保证，这是个大秘密！”他连忙跑到你前面，开始叽哩呱啦地说起来。“我知道有个地方，大家都会把东西藏在那里。是很特别的东西。如果你帮助我，如果你帮我，我保证会带你去看。”</DefaultText>
+[ZH] “不，我保证，这是个大秘密！”他连忙跑到你前面，开始叽哩呱啦地说起来。”我知道有个地方，大家都会把东西藏在那里。是很特别的东西。如果你帮我，我保证会带你去看。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -431,7 +431,7 @@ He snaps out of his trance but continues to watch you with fascination.
     <Entry>
       <ID>77</ID>
       <DefaultText>[EN] You set Gordy down and he turns away from you, hunching forward and trembling with sobs.
-[ZH] 你把格尔迪绊倒了，他转身离开，弯着腰，啜泣着抽搐着。</DefaultText>
+[ZH] 你把格尔迪放下来，他转身背对着你，弯着腰，啜泣着颤抖着。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -452,7 +452,7 @@ He snaps out of his trance but continues to watch you with fascination.
     <Entry>
       <ID>80</ID>
       <DefaultText>[EN] Enraptured, he gazes at his prize.
-[ZH] 他兴奋的盯着他的奖品。</DefaultText>
+[ZH] 他兴奋地盯着他的奖品。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -503,12 +503,12 @@ Gordy puts his hand up to his mouth and whispers loudly. "I saw one of the actor
       <ID>87</ID>
       <DefaultText>[EN] The boy stares at you, his mouth hanging open.
 
-After several seconds frozen in silence, he mumbles. "Um... your head is on fire."
+After several seconds frozen in silence, he mumbles. “Um... your head is on fire.”
 
 He snaps out of his trance but continues to watch you with fascination.
 [ZH] 那孩子看着你，嘴巴张得大大的。
 
-尴尬的僵持了几秒钟之后，他挥了挥手。“呃，你的头着火了。”
+尴尬的僵持了几秒钟之后，他喃喃道。”呃，你的头着火了。”
 
 他恍过神来，但还是继续入迷地看着你。</DefaultText>
       <FemaleText/>
@@ -518,12 +518,12 @@ He snaps out of his trance but continues to watch you with fascination.
       <ID>88</ID>
       <DefaultText>[EN] The boy stares at you, his mouth hanging open.
 
-After several seconds frozen in silence, he squints and mumbles. "What's that on your head?"
+After several seconds frozen in silence, he squints and mumbles. “What's that on your head?”
 
 He snaps out of his trance but continues to watch you with fascination.
 [ZH] 那孩子看着你，嘴巴张得大大的。
 
-尴尬的僵持了几秒钟之后，他挥了挥手。“你头上是什么？”
+尴尬的僵持了几秒钟之后，他眯了眯眼，喃喃道。”你头上是什么？”
 
 他恍过神来，但还是继续入迷地看着你。</DefaultText>
       <FemaleText/>
@@ -664,7 +664,7 @@ She frowns. "I wouldn't trust this kid with a butter knife."
     <Entry>
       <ID>107</ID>
       <DefaultText>[EN] "You should've let me know you wanted to shake down a kid. I got this thing where I blow pipe smoke in their face. They get the message."
-[ZH] “我你想勒索小孩的话，早跟我说啊。我往他们脸上吹股烟就成了。他们能明白。”</DefaultText>
+[ZH] “你想勒索小孩的话，早跟我说啊。我往他们脸上吹股烟就成了。他们能明白。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -699,14 +699,14 @@ She frowns. "I wouldn't trust this kid with a butter knife."
     <Entry>
       <ID>112</ID>
       <DefaultText>[EN] Pallegina makes a sweeping motion with her hand near her neck and angrily mutters, "Batetica."
-[ZH] 帕蕾吉娜挥舞着她的手，愤怒的吼道，“Batetica.”</DefaultText>
+[ZH] 帕蕾吉娜在颈前挥了一下手，愤怒地低声骂道，”Batetica。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
     <Entry>
       <ID>113</ID>
       <DefaultText>[EN] Edér stares you down. "Hey. How about we save the violence for someone who's a real threat next time, huh?"
-[ZH] 艾德尔盯得你的眼睛。“嘿。何不让我们省点力气，留这给真正的敌人？”</DefaultText>
+[ZH] 艾德尔死死盯着你。”嘿。下次把暴力留给真正的威胁，好吧？”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
