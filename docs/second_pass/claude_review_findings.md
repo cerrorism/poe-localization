@@ -247,3 +247,67 @@ Log every issue or pattern here as you go. Keep entries file-specific and concis
 - **ID 79**: [MEANING] "你我原本打算" (you and I) — stray 你 → "我原本是打算"
 - **ID 112 FemaleText**: [STRUCT] missing sentence "You understand how hard it is for us, here." → added
 
+### FILE: conversations/07_gilded_vale/07_si_weak_wall.stringtable
+- **ID 8**: [RHYTHM] "你觉得你可以移动它" → "你觉得能推开它吗"
+- **ID 9**: [RHYTHM] "经过一小段时间的挣扎之后" → "挣扎片刻后"
+- **ID 10**: [MEANING] "对石墙造成了损伤" — damage was pre-existing not caused by player → "石墙已有损伤"
+- **ID 26**: [STRUCT] "什么人都没" missing 有 → "没有人"
+- **ID 47**: [RHYTHM] "每当你使劲" → "裂缝随着你的努力越来越大"
+
+### FILE: conversations/07_gilded_vale/07_temple_eothas_ambients.stringtable
+- **ID 4**: [MEANING] "一阵声音" loses "grinding" → "一阵咯吱声"; "流动的水流" redundant → "流水声"
+- **ID 12**: [MEANING] CRITICAL — "无法触碰" (cannot be touched) ≠ "untouched" (has not been touched) → "从未被人触动过"; "干腊" typo → "干蜡"
+- **ID 13**: [RHYTHM] Future tense → past tense "有没有其他人闯进来过"
+- **ID 18**: [MEANING] "标记" (mark/label) ≠ spiritual omen → "征兆"
+- **ID 20**: [RHYTHM] "抵御不了不体贴" → "抵不住人的漫不经心"
+- **ID 22**: [MEANING] "强烈的噪音" (loud noise) ≠ snapping sound → "一声嘎崩响"
+- **ID 24**: [VOICE] Triple 腐烂/腐朽repetition clunky → varied: "古老的腐败气息弥漫……腐朽之神，腐朽神殿"
+- **ID 29**: [STRUCT] Garbled sentence structure — full rewrite for natural flow
+
+### BATCH FIX: `?TriggerConvNode` placeholders (27 files)
+- **Areas**: 01_defiance_bay_copperlane, 02_defiance_bay_first_fires, 03_defiance_bay_ondra_gift, 04_defiance_bay_brackenbury, 12_oldsong, px1_00_stalwart_village, px1_companions
+- **Pattern**: `[ZH] ?TriggerConvNode1` / `[ZH] ?TriggerConvNode2` — engine trigger nodes should be blank
+- **Fix**: sed batch replace → `[ZH]` (blank)
+- All 27 files confirmed clean post-fix
+
+### FILE: conversations/01_defiance_bay_copperlane/01_bs_audience_boo.stringtable
+- **ID 1/2**: [MEANING] "啵" (pop/kiss sound) ≠ crowd booing → "嘘"
+- **ID 10**: [MEANING] "嗯" (agreement) ≠ "Hmph" → "哼"
+- **ID 11**: [MEANING] "灵活" (flexible/agile) ≠ "clever" → "精巧"
+- **ID 13**: [MEANING] "啊" (surprise) ≠ sympathy → "唉"
+
+### FILE: conversations/01_defiance_bay_copperlane/01_bs_crier.stringtable
+- **ID 6**: [GLOSSARY] "雷蒙特尔" extra 尔 → "雷蒙特"
+- **ID 48**: [TRAD-CHAR] "姪" → "侄"
+- **ID 57**: [STRUCT] Double subject removed
+- **ID 62**: [MEANING] "已康复" (recovered/healed) ≠ "rescued/found" → "已被找回"
+
+### FILE: conversations/01_defiance_bay_copperlane/01_bs_dalton.stringtable
+- **ID 2**: [MEANING] CRITICAL — "屏住呼吸" (hold breath) ≠ "sigh" → "叹了口气"
+- **ID 4**: [MEANING] "只要你能留下来" (as long as) ≠ "if only you'd stayed" → "你要是当时留下就好了"
+
+### FILE: conversations/01_defiance_bay_copperlane/01_bs_ilfa.stringtable
+- **ID 3**: [MEANING] CRITICAL — EN says Salty Mast has BETTER drinks; ZH inverted to say this place is better → fixed direction
+
+### FILE: conversations/01_defiance_bay_copperlane/01_bs_master_ambient.stringtable
+- **ID 7**: [RHYTHM] "当我看见的时候我会信的" → "等亲眼看见了再说"
+- **ID 8**: [MEANING] "不想惹你的麻烦" (don't want to give you trouble) — wrong direction → "不想招惹你"
+- **ID 21**: [MEANING] Garbled — EN "Whatever happened to that theater company" → "铜板巷那个剧团，后来是怎么了？"
+- **ID 35**: [STRUCT] Broken sentence → "没有你，麻烦已经够多的了"
+- **ID 37**: [RHYTHM] Formal → colloquial dismissal "想这样胡来，就去荒野住着吧。那边地方大了。"
+- **ID 46**: [MEANING] "整修" (repair) ≠ "class/prestige" → "提提档次"
+
+### FILE: conversations/01_defiance_bay_copperlane/01_bs_master_dozens.stringtable
+- **ID 15**: [MEANING] "刺探" (spy/probe) ≠ "pry off"; missing "your dead body" → "从你的死尸上把奥斯尼克的护甲扒下来"
+- **ID 19**: [RHYTHM] "你似乎已经看到了一些行动" → "一看就是经历过阵仗的人"
+- **ID 28**: [MEANING] CRITICAL — "toady" (sycophant) mistranslated as "今天" (today) → "滚远点，走狗。"
+- **ID 31**: [MEANING] "也可能成为聚鹿人" ≠ "might as well be Aedyrans" → "跟聚鹿人有什么两样"
+- **ID 36**: [RHYTHM] "这能证明" too terse → "这就说明了一切"
+- **ID 39**: [GLOSSARY] "司令" ≠ marshal → "正法官"
+- **ID 47**: [RHYTHM] "罕见的极端的人" → "像你这么走极端的人，还真不多见"
+
+### PATTERN NOTE — 01_defiance_bay_copperlane (batch 1)
+- Crowd reaction sounds (boo, hmph, aww) were guessed phonetically rather than semantically — 啵/嗯/啊 all wrong.
+- "Toady" as a word was apparently unknown to the first-pass translator, producing complete gibberish (今天).
+- Meaning direction errors (A is better than B vs B is better than A) appeared twice in this batch.
+
