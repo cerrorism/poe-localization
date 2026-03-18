@@ -311,3 +311,188 @@ Log every issue or pattern here as you go. Keep entries file-specific and concis
 - "Toady" as a word was apparently unknown to the first-pass translator, producing complete gibberish (今天).
 - Meaning direction errors (A is better than B vs B is better than A) appeared twice in this batch.
 
+### FILE: conversations/01_defiance_bay_copperlane/01_bs_nyrid.stringtable
+- **ID all**: [STRUCT] Double 我 typo "回我我这里来" → "再来找我"
+
+### FILE: conversations/01_defiance_bay_copperlane/01_bs_priest_wael.stringtable
+- **ID 1**: [MEANING] "躁狂" (manic disorder) ≠ "always shouting" → "一直在发火"
+- **ID 2**: [RHYTHM] Detached second sentence restructured for flow
+- **ID 4**: [MEANING/VOICE] "慢慢地拿起这本书" (pick up slowly) ≠ instructional "handle with care" → "这些书请轻拿轻放"
+
+### FILE: conversations/01_defiance_bay_copperlane/01_bs_protester.stringtable
+- **ID 2**: [MEANING] "已经解决了" (solved) ≠ "addressing" → "在处理"
+- **ID 4**: [VOICE] "要为这个城市所有的问题负责" too formal → "这城里所有的麻烦都是铸魂学惹的"
+
+### FILE: conversations/01_defiance_bay_copperlane/01_bs_refugee.stringtable
+- **ID 2**: [RHYTHM] "有很多要解释" too mild for "have a lot to answer for" → "可有得解释了"
+- **ID 4**: [RHYTHM] "我该怎么做" too formal → "我可怎么办才好"
+
+### FILE: conversations/01_defiance_bay_copperlane/01_bs_reveler.stringtable
+- **ID 1**: [MEANING] "要了我的命" loses PoE soul-lore metaphor → "裂碎我的灵魂"
+- **ID 5**: [MEANING] "这条线是什么" (physical line) ≠ theatrical "line" (lyric) → "台词是什么来着"
+- **ID 8**: [MEANING] "狂暴" + "伙伴" loses romantic frenzy tone → "让所有的小伙子神魂颠倒"
+
+### FILE: conversations/01_defiance_bay_copperlane/01_bs_rigbert.stringtable
+- **ID 4**: [MEANING] "可以应付" (present ability) ≠ "could've handled" (past conditional) → "本来也能干的"
+
+### FILE: conversations/01_defiance_bay_copperlane/01_bs_scriveners.stringtable
+- **ID 2**: [MEANING] "一早就溜走" (slip away in early morning) ≠ "slip away" → "悄悄溜出去"
+- **ID 3**: [MEANING] Missing "always" → "每次都会注意到的"
+- **ID 4**: [RHYTHM] "历史性的" awkward → "是根据真实历史改编的"
+- **ID 5**: [MEANING] "去找" ≠ "going for" (attracted to) → "冲着...去的"
+
+### FILE: conversations/01_defiance_bay_copperlane/01_bs_soulward.stringtable
+- **IDs 1–3**: [STRUCT] "你们" (plural) → "你" (single target); "发出了明亮的光" → "散发出耀眼的光芒" (replace_all)
+
+### FILE: conversations/01_defiance_bay_copperlane/01_bs_tavern_patron_female_01.stringtable
+- **ID 2**: [SC-ISM] Formal phrasing → "想好好辩上一辩，这地方是最合适不过了"
+- **ID 3**: [RHYTHM] "会谈和交往" too formal for "meet and mingle" → "把酒言欢"
+
+### FILE: conversations/01_defiance_bay_copperlane/01_bs_tavern_patron_female_02.stringtable
+- **ID 2**: [MEANING] CRITICAL — "激烈争论" (heated argument) ≠ "came to blows" (physical fight) → "大打出手"
+- **ID 4**: [VOICE] Second-person promise → "这里从来不缺热闹"
+
+### FILE: conversations/01_defiance_bay_copperlane/01_bs_tavern_patron_female_03.stringtable
+- **ID 1**: [RHYTHM] "放松舌头" → "打开话匣子"
+- **ID 3**: [MEANING] CRITICAL — "炒了我" (fired me) ≠ "hired me" → "雇了我"
+
+### FILE: conversations/01_defiance_bay_copperlane/01_bs_tavern_patron_female_04.stringtable
+- **ID 2**: [GLOSSARY] "人们" → "凡民" (kith); sarcasm tone added
+- **ID 4**: [RHYTHM/MEANING] Restructured to capture the sarcastic "babysitting the biggest mouth" punchline
+
+### FILE: conversations/01_defiance_bay_copperlane/01_bs_tavern_patron_male_01.stringtable
+- **ID 2**: [MEANING] CRITICAL — "我不停了" (haven't stopped) ≠ "I've stopped listening" → "我早就不听了"
+- **ID 4**: [STRUCT] Grammar fix + restructure
+
+### FILE: conversations/01_defiance_bay_copperlane/01_bs_tavern_patron_male_02.stringtable
+- **ID 2**: [MEANING] "回到城市去" (return to) ≠ "drive into" → "涌进了城里"
+- **ID 4**: [RHYTHM] "在旅店和...相爱" misplaced → restructured naturally
+
+### FILE: conversations/01_defiance_bay_copperlane/01_bs_tavern_patron_male_03.stringtable
+- **ID 2**: [MEANING] "在某些方面" (aspects) ≠ "some quarters" (circles of people) → "在某些圈子里"
+- **ID 3**: [RHYTHM] Past progressive tone added; "幕后的那些弯弯绕"
+- **ID 6**: [VOICE] "除外" awkward → "不像那些十二人众，一帮暴发户"
+
+### FILE: conversations/01_defiance_bay_copperlane/01_bs_tavern_patron_male_04.stringtable
+- **ID 3**: [SC-ISM] "独立的类型" → "粗犷独立的人"
+- **ID 4**: [MEANING] "at each other's throats" literally translated as nonsense → "大家很快就会互相掐起来的"
+
+### FILE: conversations/01_defiance_bay_copperlane/01_bs_troupe_onclick.stringtable
+- **ID 2**: [MEANING] "为什么看！" parsed as question ≠ "Why look!" (exclamation) → "瞧啊！"
+- **ID 3**: [MEANING] "对着我微笑" (smiling at me) ≠ "is watching over me" → "在庇佑我"
+- **ID 7**: [RHYTHM] "似乎是的！" awkward → "似乎想靠近看看！"
+- **ID 8**: [MEANING] "和你站在一起" — "stands" (观众席) ≠ "stand with you" → "回到观众席去！"
+
+### FILE: conversations/01_defiance_bay_copperlane/01_bs_troupe.stringtable
+- **ID 26**: [MEANING] "哦喂！" — "woe" translated as "喂" (hey) → "哦，悲哉！"
+- **ID 15**: [STRUCT] Parenthetical aside "(And yet, how marvelous...)" completely dropped → restored
+- **ID 37**: [MEANING] "什么表演？" adds "表演" not in EN → "什么？"
+
+### FILE: conversations/01_defiance_bay_copperlane/01_cv_alghul_01.stringtable
+- **ID 1**: [MEANING] "扭曲" (twisted) ≠ "fused" → "融为一体"
+- **ID 8**: [MEANING] "不在意" (doesn't care) ≠ "doesn't register" → "没有任何反应"
+- **ID 12**: [MEANING] Tactile description wrong → "皮肤触感令人不适，软软地往下陷"
+
+### FILE: conversations/01_defiance_bay_copperlane/01_cv_alghul_02.stringtable
+- **ID 8**: [MEANING] "刹那间" (instant) ≠ "after a few moments" → "过了片刻"
+
+### FILE: conversations/01_defiance_bay_copperlane/01_cv_bishop.stringtable
+- **ID 29**: [STRUCT] Fabricated clause removed; double 的 fixed
+- **ID 30**: [VOICE] "讽刺的笑" → "苦涩的笑"; incomplete sentence fixed
+- **ID 36**: [MEANING] "把他的手伸过吧台" ≠ "crossing his arms" → "双臂交叉搭在吧台上"
+- **ID 37**: [MEANING] "把杯子扔回去" (throws away) ≠ "tosses back" (drinks) → "仰头喝干了杯中酒"
+- **ID 40**: [STRUCT] Missing `？`
+
+### FILE: conversations/01_defiance_bay_copperlane/01_cv_cook_company.stringtable
+- **ID 1**: [STRUCT] "的走" → "地走" (adverb)
+- **ID 8**: [MEANING] "嘴巴闭上了" ≠ "jaw tightens" → "下颌绷紧了"
+
+### FILE: conversations/01_defiance_bay_copperlane/01_cv_coren.stringtable
+- **ID 59**: [STRUCT] "小心的" → "小心地"
+- **ID 61**: [MEANING] "get your hands on" idiomatic meaning preserved → "弄到了一些雪盖菇"
+- **ID 64**: [RHYTHM] "大声说出来" → "说大声点"
+
+### FILE: conversations/01_defiance_bay_copperlane/01_cv_crucible_watch.stringtable
+- **ID 2**: [RHYTHM] Clunky phrasing fixed
+- **ID 3**: [MEANING] CRITICAL — "能见到火源区是我的荣耀" completely wrong for "Honor to the Fires" → "荣耀归于圣火"
+
+### FILE: conversations/01_defiance_bay_copperlane/01_cv_dalton.stringtable
+- **ID 12**: [MEANING] "你听得很清楚" ≠ "you sound so near" → "你的声音听起来那么近"
+- **ID 23**: [STRUCT] Double 他 typo → fixed
+- **ID 27**: [STRUCT] "霍斯" typo → "或是"
+- **ID 65**: [MEANING] "我能看到的只是" → "我只找到了"
+- **ID 68**: [MEANING] "你我" (speaker+Dalton) ≠ "both of you" (Dalton+Rowyna) → fixed
+- **ID 79**: [MEANING] "睁大了双眼" ≠ "eyes harden" → "目光变得坚定"
+- **ID 102**: [MEANING] "面无表情" (expressionless) ≠ "expression withers" → "神色垮了下来"
+- **IDs 113–114**: [MEANING] "调用我" (software term) ≠ "calling to me" → "呼唤我" (replace_all)
+
+### FILE: conversations/01_defiance_bay_copperlane/01_cv_danna.stringtable
+- **ID 18**: [MEANING] "停止了低泣" ≠ "stifles a sob" → "拼命压下哭声"
+- **ID 20**: [MEANING] "打了你一下" (hit you) ≠ dismissive wave/flick → fixed
+- **ID 31**: [MEANING] "盯着" (staring) ≠ "glances" → "瞥了...一眼"
+
+### FILE: conversations/01_defiance_bay_copperlane/01_cv_dead_merc.stringtable
+- **ID 1**: [MEANING] "未知的恐惧" ≠ "stunned uncertainty"; "即将照亮" misses "usher away" → full rewrite
+- **ID 9**: [MEANING] ZH describes fear; EN describes being attacked → "被刀刃般锋利的牙齿和利爪打断了"
+- **ID 10**: [MEANING] "切烂" (cut) → "撕烂" (shredded by animal)
+
+### FILE: conversations/01_defiance_bay_copperlane/01_cv_defiance_bay_citizen_female_01.stringtable
+- **ID 3**: [MEANING] "炼丹" (Daoist elixir) ≠ "cures" (alchemical potions); "我不得不想" awkward → "我真想知道他在自己的药水里放了什么"
+- **ID 8**: [STRUCT] "蕨堡区地区" redundant double-区 → "蕨堡区"
+
+### FILE: conversations/01_defiance_bay_copperlane/01_cv_defiance_bay_citizen_female_02.stringtable
+- **ID 1**: [MEANING] "麻烦的" ≠ "What a day" (exhaustion); "歇一歇然后" adds "rest" not in EN → "真是累人的一天……顺道去旅店抽一根"
+- **ID 2**: [MEANING] "这些人" (these people) drops "actors" → "这些演员"
+- **ID 3**: [STRUCT] "找他的" → "找她的" (Odda = female; pronoun mismatch)
+- **ID 7**: [STRUCT] "你们好" (plural) → "你好" (singular)
+
+### FILE: conversations/01_defiance_bay_copperlane/01_cv_defiance_bay_citizen_female_03.stringtable
+- **ID 1**: [STRUCT] Missing comma; "出奇的" → "出奇地" (adverb needs 地)
+- **ID 2**: [RHYTHM] "艾德玛斯的小窝的探险大厅" double-的 → "艾德玛斯小窝的探险大厅"; wordy → "总有新契约等着你"
+
+### FILE: conversations/01_defiance_bay_copperlane/01_cv_defiance_bay_citizen_female_04.stringtable
+- **ID 1**: [STRUCT] Spurious "最近"; embedded relative clause reordered
+- **ID 2**: [RHYTHM] "他寻找的那种" → "他要的那些书"
+- **ID 3**: [MEANING] "好多" ≠ "far too many" → "实在太多了"
+- **ID 4**: [MEANING] CRITICAL — "荣耀的男人" (glorious man) ≠ "honorable man" (personal character) → "正直的人"
+
+### FILE: conversations/01_defiance_bay_copperlane/01_cv_defiance_bay_citizen_female.stringtable
+- **ID 1**: [STRUCT] "玩的开心" → "玩得开心" (complement 得)
+- **ID 4**: [MEANING] "这把" adds false specificity to rhetorical question → removed
+- **ID 7**: [MEANING] "他们自己的领土" (territory) ≠ "their own" (people) → "自己的人"
+
+### PATTERN NOTE — citizen barks (01_defiance_bay_copperlane)
+- The "honorable man" → "荣耀的男人" error appears in at least 2 files; "荣耀" = glory bestowed, not personal integrity.
+- Crucible Knights "defend their own" was consistently rendered as "保卫领土" (defend territory) — wrong in all occurrences.
+- "Odda's son" pronoun: "他的儿子" (his son) appeared instead of "她的儿子" in 2 files when referring to female character Odda.
+- "蕨堡区区" double-区 typo appeared in multiple citizen files.
+
+### FILE: conversations/01_defiance_bay_copperlane/01_cv_defiance_bay_citizen_male_01.stringtable
+- **ID 6**: [MEANING] CRITICAL — "singing in that dreadful tongue" (awful language/accent) → ZH said "songs about him" → "用那难听的腔调唱歌"
+- **ID 7**: [RHYTHM] "看起来似乎你自己就能搞定" awkward; "最近" not in EN ("always hiring") → "你看起来是个能独当一面的人…一直在招人"
+- **ID 9**: [STRUCT] "蕨堡区区" double-区 → fixed
+
+### FILE: conversations/01_defiance_bay_copperlane/01_cv_defiance_bay_citizen_male_02.stringtable
+- **ID 8**: [MEANING] "穿过高墙一直到古迹岭" implies travel through walls; EN means singing heard from Heritage Hill beyond the walls → restructured
+- **ID 9**: [MEANING] CRITICAL — EN: kid cut his own fingers off (accident); ZH implied attacker cut the child's fingers → "有个小孩用匕首砍断了自己的手指"
+
+### FILE: conversations/01_defiance_bay_copperlane/01_cv_defiance_bay_citizen_male_03.stringtable
+- **ID 7**: [RHYTHM] "可以为你提供" incomplete sentence → "或许有适合你的"
+- **ID 8**: [STRUCT] "有有点" double-有 typo; "事实上听起来" awkward → "说真的，有点让人害怕"
+- **ID 10**: [MEANING] Same "自己的领土" ≠ "their own" error → "自己的人"
+
+### FILE: conversations/01_defiance_bay_copperlane/01_cv_defiance_bay_citizen_male_04.stringtable
+- **ID 9**: [MEANING] Same self-injury vs attack error as male_02 → "有个小孩用匕首砍断了自己的手指"
+- **ID 10**: [MEANING] Same "荣耀的男人" error → "正直的人"
+
+### FILE: conversations/01_defiance_bay_copperlane/01_cv_defiance_bay_citizen_male.stringtable
+- **ID 7**: [MEANING] "我不知道" (factual ignorance) ≠ "I wonder if" (speculation) → "也不知道是不是真的"
+- **ID 9**: [STRUCT] "他的儿子" → "她的儿子" (Odda = female)
+
+### FILE: conversations/01_defiance_bay_copperlane/01_cv_doran.stringtable
+- **ID 50**: [MEANING] "我以为我做的已经足够了" (past wrong belief) ≠ "I think I've done enough" (current opinion) → "我觉得我已经帮够忙了"
+- **ID 67**: [MEANING] "在你的身后紧张地向你瞥去" — glances AT you from behind you; EN: glances nervously BEHIND you (past you) → "紧张地往你身后张望"
+- **ID 98**: [MEANING] "失去她的消息了" (lost news of her) ≠ "I've lost her too" (she's gone) → "我也失去她了"
+- **IDs 111, 113**: [STRUCT] Missing 。 at sentence end → added
+- **ID 124**: [MEANING] "你还打了她" (you hit her) ≠ "you also got her beaten" (you caused her beating) → "你还让她挨了打"
+

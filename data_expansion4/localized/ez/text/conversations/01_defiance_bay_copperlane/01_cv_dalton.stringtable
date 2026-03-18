@@ -69,7 +69,7 @@
     <Entry>
       <ID>12</ID>
       <DefaultText>[EN] His eyes are wide and distant. "I hear you, my darling. You sound so near."
-[ZH] 他睁大了双眼，目光深邃。“我听到了，亲爱的。你听得很清楚。”</DefaultText>
+[ZH] 他睁大了双眼，目光深邃。”我听到了，亲爱的。你的声音听起来那么近。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -111,14 +111,14 @@
     <Entry>
       <ID>23</ID>
       <DefaultText>[EN] Dalton looks stricken. "But how could I have imagined something so vivid? I was sure I heard her voice..." He sighs and shakes his head. "I've lived past my time. Better that I'd died on that plain with my brothers and sisters in arms."
-[ZH] 达尔顿伤心欲绝。“我怎么会想像出那么生动的景象？我明明听到她的声音了……”他他叹了口气，摇了摇头。“我已经活得太久了。我应该在那片平原上和我的兄弟姐妹们一起战死才对。”</DefaultText>
+[ZH] 达尔顿伤心欲绝。“我怎么会想像出那么生动的景象？我明明听到她的声音了……”他叹了口气，摇了摇头。“我已经活得太久了。我应该在那片平原上和我的兄弟姐妹们一起战死才对。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
     <Entry>
       <ID>27</ID>
       <DefaultText>[EN] Dalton cradles the amulet in both hands, gazing into it with wonder and bewilderment. "She's here. Back with me at last." He holds it to his cheek, as if hoping to hear her voice or feel her caress. "Perhaps her presence, even like this, will bring me peace."
-[ZH] 达尔顿双手捧着护符，目不转睛地盯着它看，心里满是惊讶和疑惑。“她在这里。终于回到了我身边。”他捧着它贴近自己的脸颊，似乎期待听到她的声音霍斯感受她的爱抚。“或许她的存在，即使以这种方式，也会带给我安详。”</DefaultText>
+[ZH] 达尔顿双手捧着护符，目不转睛地盯着它看，心里满是惊讶和疑惑。“她在这里。终于回到了我身边。”他捧着它贴近自己的脸颊，似乎期待听到她的声音，或是感受她的爱抚。“或许她的存在，即使以这种方式，也会带给我安详。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -273,7 +273,7 @@
     <Entry>
       <ID>65</ID>
       <DefaultText>[EN] "I'm afraid not. All I found was this amulet." 
-[ZH] “我看不是。我能看到的只是这枚护符。”</DefaultText>
+[ZH] “我看不是。我只找到了这枚护符。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -287,7 +287,7 @@
     <Entry>
       <ID>68</ID>
       <DefaultText>[EN] "This isn't what you want to hear, but releasing her soul back into the cycle would be best for both of you." 
-[ZH] “这并不是你想听到的，现在关键是要释放出她的灵魂让她转世，这对你我来说是最好的选择。”</DefaultText>
+[ZH] “这并不是你想听到的，但对你和她来说，最好的选择是释放她的灵魂，让她回归轮回。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -329,7 +329,7 @@
     <Entry>
       <ID>79</ID>
       <DefaultText>[EN] His eyes harden, and he draws his mouth into a tight line. "I know she's down there. So help me, I'll find a way."
-[ZH] 他睁大了双眼，双唇紧闭成一条线。“我知道她就在那下面。所以帮帮我吧，我会想出办法来的。”</DefaultText>
+[ZH] 他的目光变得坚定，双唇紧闭成一条线。”我知道她就在那下面。助我一臂之力，我会想出办法来的。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -434,7 +434,7 @@
     <Entry>
       <ID>102</ID>
       <DefaultText>[EN] Dalton's expression withers. "You're right. Please, let me do it." He draws a club with a trembling hand and crushes the amulet. As the gem cracks, you feel essence rush from it.
-[ZH] 达尔顿面无表情。“你说得对。拜托了，让我来释放她的灵魂。”他用颤抖的手拿出一根棒子捅碎了护符。宝石碎裂后，你感受到一股灵魂精粹从里面冲出。</DefaultText>
+[ZH] 达尔顿的神色垮了下来。”你说得对。拜托了，让我来做这件事。”他用颤抖的手拿出一根棒子捅碎了护符。宝石碎裂后，你感受到一股灵魂精粹从里面冲出。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -512,7 +512,7 @@ Tears well up in his eyes. "Get away from me. I want nothing more to do with you
     <Entry>
       <ID>113</ID>
       <DefaultText>[EN] "You know what it is to cling to hope, don't you? You wouldn't give up, I can feel it. I know this sounds like an old man's madness, but I hear her. A voice just over my shoulder, calling to me in my dreams. At night, I see her wandering the catacombs beneath the city, trying to escape."
-[ZH] “你知道抓着仅有的一丝希望是什么感受，不是吗？你不会放弃的，我能感觉到。我知道这听起来像是一个老头在疯言疯语，但我听到了她的呼唤。这个声音从我的肩膀传来，在梦里调用我。在夜晚，我看到她在城市下面的地下墓穴游荡，想从里面逃出。”</DefaultText>
+[ZH] “你知道抓着仅有的一丝希望是什么感受，不是吗？你不会放弃的，我能感觉到。我知道这听起来像是一个老头在疯言疯语，但我听到了她的呼唤。这个声音从我的肩膀传来，在梦里呼唤我。在夜晚，我看到她在城市下面的地下墓穴游荡，想从里面逃出。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -523,7 +523,7 @@ Tears well up in his eyes. "Get away from me. I want nothing more to do with you
 "I know this sounds like an old man's madness, but I hear her. A voice just over my shoulder, calling to me in my dreams. At night, I see her wandering the catacombs beneath the city, trying to escape."
 [ZH] “你……”他更仔细地看着你。“我在年轻时见过像你这样的人。他们冒着生命危险也要帮助那些无助者。
 
-“我知道这听起来像是一个老头在疯言疯语，但我听到了她的呼唤。这个声音从我的肩膀传来，在梦里调用我。在夜晚，我看到她在城市下面的地下墓穴游荡，想从里面逃出。”</DefaultText>
+“我知道这听起来像是一个老头在疯言疯语，但我听到了她的呼唤。这个声音从我的肩膀传来，在梦里呼唤我。在夜晚，我看到她在城市下面的地下墓穴游荡，想从里面逃出。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
