@@ -53,50 +53,37 @@ If any issues were found or a reusable pattern was observed, append to `docs/sec
 Check the diff of stringtable files:
 
 ```bash
-git diff --stat -- 'data_expansion4/**'
+git diff --stat HEAD -- 'data_expansion4/**'
 ```
 
-When the changed lines in stringtable files reach **~150**, stop before starting the next file and:
+When the changed lines in stringtable files reach **~150**, stop before starting the next file and create a PR.
 
-### 5a. Commit to a new branch
+**One PR at a time.** Once the PR is open, stop reviewing and wait for the human to confirm it is merged. Do not start a new batch until then.
+
+### 5a. Commit to a new branch off main
 
 ```bash
 git checkout -b review/<area>-<seq>
-# e.g. review/00-dyrwood-01
+# e.g. review/01-copperlane-03
 
-git add data_expansion4/localized/ez/text/conversations/<area>/
+git add data_expansion4/localized/ez/text/conversations/
 git add docs/second_pass/claude_review_done.txt
 git add docs/second_pass/claude_review_findings.md
-git commit -m "review(<area>): fix N lines across M files"
+git commit -m "review(<area>): second-eyes pass, batch <seq>"
 git push -u origin review/<area>-<seq>
 ```
 
-### 5b. Create the PR
+### 5b. Create the PR against main
 
 ```bash
-gh pr create --title "Review: <area> batch <seq> (N fixes)" --body "$(cat <<'EOF'
-## Files Changed
-
-| File | Fixes |
-|------|-------|
-| file1 | N |
-
-## Highlights
-
-- Critical MEANING/TRAD-CHAR/STRUCT fixes (list them)
-
-## Test Plan
-
-- [ ] Spot-check changed lines in-game or against EN source
-- [ ] No [EN] lines were modified
-- [ ] No XML structure was changed
-EOF
-)"
+gh pr create --base main --title "..." --body "..."
 ```
 
-### 5c. Wait for human feedback before continuing
+Always use `--base main`. Do not stack PRs — each PR goes directly against `main`.
 
-Do not start the next batch until the human approves or explicitly says to continue.
+### 5c. Stop and wait
+
+Do not start the next file or batch. Wait for the human to say the PR has been merged.
 
 ## 6. Apply PR Feedback
 
@@ -109,9 +96,16 @@ gh api repos/cerrorism/poe-localization/issues/<PR#>/comments
 
 For each comment, apply the fix (or a better variant — note the reasoning when diverging), commit to the same branch, push. The PR updates automatically.
 
-## 7. After PR Merge
+## 7. After PR Merge — sync to main before continuing
 
-Once the human merges the PR, start the next batch on a fresh branch following the same naming convention (`review/<area>-<seq+1>`).
+When the human confirms the PR is merged:
+
+```bash
+git checkout main
+git pull
+```
+
+Then start the next batch on a fresh branch off the updated `main`, following the same naming convention (`review/<area>-<seq+1>`).
 
 ---
 

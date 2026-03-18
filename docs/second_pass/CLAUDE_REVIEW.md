@@ -118,7 +118,9 @@ When a term has multiple valid translations, nearby lines can tell you which is 
 
 ## Human Review and PR Cadence
 
-- **Every ~150 changed stringtable lines**: create a GitHub PR and wait for feedback before continuing.
+- **Every ~150 changed stringtable lines**: create a GitHub PR against `main` and stop reviewing.
+- **One PR at a time**: once a PR is open, do not start a new batch. Wait for the human to confirm the PR is merged.
+- **After merge**: switch to `main`, pull (`git checkout main && git pull`), then start the next batch on a fresh branch.
 - **PR feedback**: the human is a native speaker — treat their input as a strong signal about what feels wrong, even if their exact wording is not the final answer.
 
 For exact commands, branch naming, PR body format, and feedback workflow, see `REVIEW_PROCESS.md`.
