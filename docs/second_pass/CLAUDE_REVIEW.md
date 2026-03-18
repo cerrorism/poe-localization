@@ -114,12 +114,11 @@ When a term has multiple valid translations, nearby lines can tell you which is 
 5. Self-review: read the Chinese lines sequentially to check for voice consistency, stable term choices, glossary compliance, no leftover SC artifacts.
 6. Run `uv run python scripts/next_review_file.py --done <path>` immediately.
 7. Log findings if any issues were found or a reusable pattern was observed.
-8. Check diff size and create a PR if stringtable changes have reached ~40–60 lines. See `REVIEW_PROCESS.md`.
+8. Check diff size and create a PR if stringtable changes have reached ~150 lines. See `REVIEW_PROCESS.md`.
 
 ## Human Review and PR Cadence
 
-- **Every 5–10 files**: pause and present a written summary of all changes to the human.
-- **Every ~40–60 changed stringtable lines**: create a GitHub PR and wait for feedback before continuing.
+- **Every ~150 changed stringtable lines**: create a GitHub PR and wait for feedback before continuing.
 - **PR feedback**: the human is a native speaker — treat their input as a strong signal about what feels wrong, even if their exact wording is not the final answer.
 
 For exact commands, branch naming, PR body format, and feedback workflow, see `REVIEW_PROCESS.md`.
