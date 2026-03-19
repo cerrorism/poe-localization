@@ -104,21 +104,52 @@ When a term has multiple valid translations, nearby lines can tell you which is 
 
 **Rule:** Before settling on a word, read at least 2–3 entries before and after. If an adjacent line establishes a specific concept, theme, or image, use vocabulary that echoes it — as long as it does not over-interpret the English.
 
-## Per-File Workflow
+## Batch Workflow (Preferred — Faster)
 
-1. Run `uv run python scripts/next_review_file.py` to get the next file. Never pick files manually.
+Process **8–10 files per round** using parallel analysis:
+
+1. **Get a batch**: `just peek 10` gives you the next 10 undone files without changing any state.
+   If the previous session was interrupted, the in-progress file appears first automatically.
+
+2. **Read all in parallel**: issue all 10 `Read` tool calls in a single message.
+
+3. **Spawn analysis agents in parallel**: for each file, launch an Explore sub-agent with this prompt template:
+   > "Read `<path>` (already loaded in context). For every `[ZH]` entry, compare it against the `[EN]` and flag issues using these labels: MEANING, RHYTHM, SC-ISM, TRAD-CHAR, GLOSSARY, BLANK, STRUCT, VOICE. For each issue return: ID, label, current ZH, proposed ZH fix. Return ONLY the issue list — no preamble."
+
+   All agents run simultaneously; collect their structured issue reports.
+
+4. **Apply all fixes**: file by file, apply the edits from the agent reports. Review each proposed fix before applying — agents can mis-identify non-issues.
+
+5. **Mark each file done immediately after fixing it** — do NOT batch them at the end:
+   ```
+   uv run python scripts/next_review_file.py --done conversations/area/file.stringtable
+   ```
+   This ensures that if the session is interrupted, every completed file is already recorded.
+   A file is only "lost" if editing it was interrupted mid-way — and `just peek 10` will show it
+   again at the top of the next session's batch.
+
+6. **Log findings** if any reusable patterns or critical errors were found.
+
+7. **Check diff size**: create a PR when stringtable changes reach ~1000 lines. See `REVIEW_PROCESS.md`.
+
+## Single-File Workflow (Fallback)
+
+Use this when a file is large (100+ entries) or the batch approach is unavailable:
+
+1. Run `just next` to get the next file (re-shows in-progress if not yet done — safe to call repeatedly).
 2. Read the **entire file** — no sampling, no shortcuts.
-   - For files with 100+ entries: break into ~50-entry chunks. Review each chunk fully before moving on. Do not mark the file done until all chunks are complete.
 3. For every player-visible entry, apply the six quality criteria above.
 4. Edit the EZ stringtable directly: rewrite `[ZH]` lines where a better line is achievable. Never touch `[EN]`.
 5. Self-review: read the Chinese lines sequentially to check for voice consistency, stable term choices, glossary compliance, no leftover SC artifacts.
-6. Run `uv run python scripts/next_review_file.py --done <path>` immediately.
+6. Run `just done <path>` **immediately after finishing** — this is what actually marks the file complete.
 7. Log findings if any issues were found or a reusable pattern was observed.
-8. Check diff size and create a PR if stringtable changes have reached ~150 lines. See `REVIEW_PROCESS.md`.
+8. Check diff size and create a PR if stringtable changes have reached ~1000 lines. See `REVIEW_PROCESS.md`.
+
+> **Interruption safety:** `just next` never silently marks a file as done. If you are interrupted mid-review, calling `just next` in the next session will show the same file again. Only `just done <path>` records completion.
 
 ## Human Review and PR Cadence
 
-- **Every ~150 changed stringtable lines**: create a GitHub PR against `main` and stop reviewing.
+- **Every ~1000 changed stringtable lines**: create a GitHub PR against `main` and stop reviewing.
 - **One PR at a time**: once a PR is open, do not start a new batch. Wait for the human to confirm the PR is merged.
 - **After merge**: switch to `main`, pull (`git checkout main && git pull`), then start the next batch on a fresh branch.
 - **PR feedback**: the human is a native speaker — treat their input as a strong signal about what feels wrong, even if their exact wording is not the final answer.
