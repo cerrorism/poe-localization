@@ -20,7 +20,7 @@
     <Entry>
       <ID>3</ID>
       <DefaultText>[EN] A tall, graceful woman wearing dramatic stage makeup looks startled to see you. You recognize her from Kora's memories. "Who are you and what are you doing down here?"
-[ZH] 一个高大优雅的女性穿着舞台剧服装看到你很惊讶。你从对科拉的记忆里想起了她。“你是谁，你到这儿来做什么？”</DefaultText>
+[ZH] 一个高大优雅的女性化着浓艳的舞台妆，看到你很惊讶。你从对科拉的记忆里想起了她。“你是谁，你到这儿来做什么？”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -55,21 +55,21 @@
     <Entry>
       <ID>8</ID>
       <DefaultText>[EN] She waves a manicured hand. "Quite easily. My patrons appreciate true art, and they pay well for it. The actors, on the other hand..." She shrugs. "They were nobodies. In death, I gave them purpose. Is it not telling that the authorities never bothered to look for them?"
-[ZH] 她只是挥了挥修整得无懈可击的手指。“很简单啊。我的赞助人欣赏真正的艺术，而他们也付得起那个价钱。至于那些演员嘛……”她耸了耸肩。“都是些无名小卒。。我让他们在死亡中获得了意义。难道你没发现，官方从来没有出面调查过这些人吗？”</DefaultText>
+[ZH] 她只是挥了挥修整得无懈可击的手指。“很简单啊。我的赞助人欣赏真正的艺术，而他们也付得起那个价钱。至于那些演员嘛……”她耸了耸肩。“都是些无名小卒。我让他们在死亡中获得了意义。难道你没发现，官方从来没有出面调查过这些人吗？”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
     <Entry>
       <ID>9</ID>
       <DefaultText>[EN] "It's a shame he wasn't more committed to our craft." A cruel grin crosses her lips. "He's always been easy to motivate."
-[ZH] “他对我们的艺术不再感兴趣了，这真是一个遗憾。”残忍的微笑划过她的双唇。“他原本是多么容易被激励的人啊。”</DefaultText>
+[ZH] “他对我们的艺术不再感兴趣了，这真是一个遗憾。”残忍的微笑划过她的双唇。“他向来是很好打发的。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
     <Entry>
       <ID>10</ID>
       <DefaultText>[EN] She folds her arms and raises her chin. "We actors aren't paid for our discretion, you know. I'm sure Kadal made a fine show of begging you for mercy... But he positively outdid himself when I showed up."
-[ZH] 她将双臂叠在胸前，抬起她的下巴。“还有，你知道的，我们演员不是靠自己的谨慎挣钱的。为了乞求换取你的慈悲，我肯定卡塔尔尔演了出好戏……但是当我出现的时候，他应该算是更上一层楼了吧。”</DefaultText>
+[ZH] 她将双臂叠在胸前，抬起她的下巴。“还有，你知道的，我们演员不是靠自己的谨慎挣钱的。为了乞求换取你的慈悲，我肯定卡达尔演了出好戏……但当我出现时，他才真正超越了自我。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -83,7 +83,7 @@
     <Entry>
       <ID>12</ID>
       <DefaultText>[EN] She gives you an appraising look. "I have a proposition."
-[ZH] 她给你一个赞赏的眼神。“我有一个提议。”</DefaultText>
+[ZH] 她用审视的目光打量着你。”我有一个提议。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -97,7 +97,7 @@
     <Entry>
       <ID>15</ID>
       <DefaultText>[EN] "I'm listening."
-[ZH] “我正在听。”</DefaultText>
+[ZH] “说吧。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -139,7 +139,7 @@
     <Entry>
       <ID>24</ID>
       <DefaultText>[EN] She pauses, watching for your reaction. "You and I both want to get out of here alive. But no doubt you need a scapegoat. It just so happens that I know someone who's perfect for that part."
-[ZH] 她停顿片刻，观察我的反应。“你我都想活着离开这里。但你肯定需要一个替罪羊，对吧？碰巧，我知道有个人很适合这个角色。”</DefaultText>
+[ZH] 她停顿片刻，观察你的反应。“你我都想活着离开这里。但你肯定需要一个替罪羊，对吧？碰巧，我知道有个人很适合这个角色。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -272,7 +272,7 @@
     <Entry>
       <ID>48</ID>
       <DefaultText>[EN] "She knows we've got her cornered."
-[ZH] “她知道我们已经把她逼急了。”</DefaultText>
+[ZH] “她知道我们已经把她逼入绝境了。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -281,9 +281,9 @@
       <DefaultText>[EN] "You aren't the only one who can put two and two together."
 
 She folds her arms and raises her chin. "Besides, we actors aren't paid for our discretion, you know. I'm sure Kadal made a fine show of begging you for mercy... But he positively outdid himself when I showed up."
-[ZH] “不只是只有你懂得一加一等于二。”
+[ZH] “不只有你懂得一加一等于二。”
 
-她将双臂叠在胸前，抬起她的下巴。“还有，你知道的，我们演员不是靠自己的谨慎挣钱的。为了乞求换取你的慈悲，我肯定卡塔尔尔演了出好戏……但他刚才在我面前时，他应该又再次超越了自己。”</DefaultText>
+她将双臂叠在胸前，抬起她的下巴。”还有，你知道的，我们演员不是靠自己的谨慎挣钱的。为了乞求换取你的慈悲，我肯定卡达尔演了出好戏……但当我出现时，他才真正超越了自我。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
