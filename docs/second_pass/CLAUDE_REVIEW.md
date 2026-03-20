@@ -152,7 +152,7 @@ Use this when a file is large (100+ entries) or the batch approach is unavailabl
 - **Every ~1000 changed stringtable lines**: create a GitHub PR against `main` and stop reviewing.
 - **One PR at a time**: once a PR is open, do not start a new batch. Wait for the human to confirm the PR is merged.
 - **After merge**: switch to `main`, pull (`git checkout main && git pull`), then start the next batch on a fresh branch.
-- **PR feedback**: the human is a native speaker — treat their input as a strong signal about what feels wrong, even if their exact wording is not the final answer.
+- **PR feedback**: the human is a native Chinese speaker — treat their input as a strong signal about what feels wrong, even if their exact wording is not the final answer.
 
 For exact commands, branch naming, PR body format, and feedback workflow, see `REVIEW_PROCESS.md`.
 
