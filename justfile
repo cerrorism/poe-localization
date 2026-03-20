@@ -17,6 +17,16 @@ current:
 done path:
     uv run python scripts/next_review_file.py --done {{path}}
 
+# Peek at next N upcoming files without changing state (default: 9)
+# Usage: just peek 9
+peek n="9":
+    uv run python scripts/next_review_file.py --peek {{n}}
+
+# Mark multiple files done at once (space-separated, clears in-progress)
+# Usage: just done-batch "file1 file2 file3"
+done-batch paths:
+    uv run python scripts/next_review_file.py --done-batch "{{paths}}"
+
 # Check diff stats on EZ stringtable files (to gauge PR size)
 diff:
     git diff --stat -- 'data_expansion4/**'

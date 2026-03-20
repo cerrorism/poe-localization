@@ -48,7 +48,7 @@ This appends the path to `claude_review_done.txt`.
 
 If any issues were found or a reusable pattern was observed, append to `docs/second_pass/claude_review_findings.md` using the format in `CLAUDE_REVIEW.md`.
 
-## 5. Create a PR (Every ~150 Changed Stringtable Lines)
+## 5. Create a PR (Every ~1000 Changed Stringtable Lines)
 
 Check the diff of stringtable files:
 
@@ -56,7 +56,7 @@ Check the diff of stringtable files:
 git diff --stat HEAD -- 'data_expansion4/**'
 ```
 
-When the changed lines in stringtable files reach **~150**, stop before starting the next file and create a PR.
+When the changed lines in stringtable files reach **~1000**, stop before starting the next file and create a PR.
 
 **One PR at a time.** Once the PR is open, stop reviewing and wait for the human to confirm it is merged. Do not start a new batch until then.
 

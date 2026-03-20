@@ -52,7 +52,7 @@ A rock perches near the precipice. It feels like a sturdy anchor.
     <Entry>
       <ID>9</ID>
       <DefaultText>[EN] The wind picks up and knocks [SkillCheck 0] into the wall. [SkillCheck 0] loses hold of the rope and begins to plummet.
-[ZH] ​风力变大并将[SkillCheck 1]吹向壁面。[SkillCheck 1]松开绳子并开始向下坠落。</DefaultText>
+[ZH] ​风力变大并将[SkillCheck 1]吹向壁面。[SkillCheck 0]松开绳子并开始向下坠落。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -108,7 +108,7 @@ A rock perches near the precipice. It feels like a sturdy anchor.
     <Entry>
       <ID>17</ID>
       <DefaultText>[EN] Without hesitation, [SkillCheck 1] reaches out and grabs [SkillCheck 0]. The weight wrenches [SkillCheck 1]'s shoulder but saves [SkillCheck 0] from certain death.
-[ZH] ​[SkillCheck 0]毫不犹豫伸出手抓住[SkillCheck 1]。重量扭转了[SkillCheck 0]的肩膀，但无疑救下了[SkillCheck 1]的性命。</DefaultText>
+[ZH] ​[SkillCheck 1]毫不犹豫伸出手抓住[SkillCheck 0]。重量扭转了[SkillCheck 1]的肩膀，但无疑救下了[SkillCheck 0]的性命。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
