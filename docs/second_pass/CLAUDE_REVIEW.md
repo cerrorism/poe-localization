@@ -41,8 +41,9 @@ For every player-visible ZH line, assess:
 
 1. Read this document and `REVIEW_PROCESS.md`.
 2. Read `claude_review_findings.md` for established patterns and open questions.
-3. Check `docs/glossary/` for terms likely to recur in the selected area before beginning.
-4. Run `uv run python scripts/next_review_file.py` to find the next unreviewed file.
+3. Read `human-findings.md` for issues documented by the human reviewer — these complement Claude's automated pass and should inform what to watch for.
+4. Check `docs/glossary/` for terms likely to recur in the selected area before beginning.
+5. Run `uv run python scripts/next_review_file.py` to find the next unreviewed file.
 
 ### Resuming an interrupted session
 
@@ -60,6 +61,7 @@ After each reviewed file:
 
 1. Run `uv run python scripts/next_review_file.py --done <path>` to append the file to `docs/second_pass/claude_review_done.txt`.
 2. Log **issues and patterns** to `docs/second_pass/claude_review_findings.md`.
+3. If a pattern matches something in `human-findings.md`, note the cross-reference.
 
 ## Findings Format
 

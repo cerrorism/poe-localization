@@ -6,7 +6,7 @@
     <Entry>
       <ID>1</ID>
       <DefaultText>[EN] "A fine thing you reached us when you did. They would've burned the fishery next, mark my words." He wraps your hand in a sturdy handshake.
-[ZH] ​“你到达我们这里的时机真得好吧。听我说啊，他们原本接下来就要毁掉渔场了。”他坚定地握了握你的手。</DefaultText>
+[ZH] ​”你来得真是时候。听我说，他们原本接下来就要烧渔场了。”他坚定地握了握你的手。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -69,7 +69,7 @@
     <Entry>
       <ID>10</ID>
       <DefaultText>[EN] "It may stink of fish guts, but there's no place more critical to Stalwart's survival." He nods, a blush of pride rising above his beard.
-[ZH] ​“也许闻起来有点鱼腥味，不过没什么比坚忍村的生存更重要了。”他点点头，胡子因为自豪涨的通红。</DefaultText>
+[ZH] ​”也许闻起来有点鱼腥味，但在坚忍村，没有哪里比这里更关键。”他点点头，脸颊因自豪泛红，从胡子边上露出来。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -233,14 +233,14 @@ He turns his gaze down, offering his apology to his own clenched fists.
     <Entry>
       <ID>30</ID>
       <DefaultText>[EN] [Toss him the bracelet.] "Very well. Here, take the bracelet."
-[ZH] ​[将手镯扔给他]“那好吧。给你，接着这个手镯。”</DefaultText>
+[ZH] ​[将手镯扔给他]”那好吧。给你，接住这手镯。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
     <Entry>
       <ID>31</ID>
       <DefaultText>[EN] "That's not for you to decide. You owe it to Arda - and to Stalwart - to tell the truth about her death."
-[ZH] ​“这不是由你决定的。你欠阿达的——还有坚忍村——要说清楚她的死亡真相。”</DefaultText>
+[ZH] ​”这不是由你决定的。你欠阿达——也欠坚忍村——一个关于她死亡的真相。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -356,7 +356,7 @@ He raises a graying eyebrow at a man sorting various stocks and supplies near th
       <DefaultText>[EN] "But try telling these folk as much. We go home each day covered to the elbows in fish oil and entrails, reeking of our work."
 
 His eyes soften with the gaze of a stern but loving father.
-[ZH] ​“不过这些人也多说点吧。我们每天回家时，连手肘都沾着鱼油和内脏，散发着一股我们工作的腥味。”
+[ZH] ​”不过跟这些人说了也没用。我们每天回家时，连手肘都沾着鱼油和内脏，散发着工作的腥味。”
 
 他的眼神变得柔软，像一位慈爱的父亲。</DefaultText>
       <FemaleText/>
@@ -365,7 +365,7 @@ His eyes soften with the gaze of a stern but loving father.
     <Entry>
       <ID>47</ID>
       <DefaultText>[EN] "Stalwart's shrinking, but it would disappear if we lost the fishers. I drive 'em hard, but I can't afford to do otherwise."
-[ZH] ​“坚忍村在缩小，不过如果我们失去渔民的话它就彻底消失了。我严苛地驱使他们，但我无法承担采用不同的做法。”</DefaultText>
+[ZH] ​”坚忍村在萎缩，不过如果没了渔民它就彻底消失了。我对他们要求很严，但我也别无他法。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -383,7 +383,7 @@ His eyes soften with the gaze of a stern but loving father.
 His gaze grows distant, and he scratches at his salt-and-pepper beard.
 [ZH] ​“阿达是个圣人。她一生都尽心尽力照顾这个村子。最终从一个脆弱点掉到了湖面冰层里。”
 
-他向远处望去，抓着自己混合著盐和胡椒的胡子。</DefaultText>
+他向远处望去，抓着自己花白的胡子。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -397,7 +397,7 @@ His gaze grows distant, and he scratches at his salt-and-pepper beard.
     <Entry>
       <ID>51</ID>
       <DefaultText>[EN] "Still, I'm glad you're too reasonable to pay heed to that nonsense."
-[ZH] ​“不过我还是很感谢你听完这些胡话。”</DefaultText>
+[ZH] ​”不过我还是很高兴你够理性，没有相信那些胡说八道。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -540,7 +540,7 @@ You wish one of the priests of Ondra were here with solemn words and the assuran
 Instead, you slip a bracelet off of her wrist. Ondra will have her body, and you will carry this reminder.
 [ZH] ​你将重担从肩上放下，在怀中抚摸着它——抚摸着她。她被捆在网中，还拴着石头。
 
-你希望会有昂德拉的牧师在这里说些庄严的话语和仪式的担保。
+你多希望此刻有昂德拉的祭司在旁，主持仪式，低诵庄严的词句。
 
 作为代替，你从她的手腕上取下了一只手镯。昂德拉会带走她的身体，而你会保留这份怀念。</DefaultText>
       <FemaleText/>
@@ -556,9 +556,9 @@ Instead, you slip a bracelet off of her wrist. Ondra will have her body, and you
     <Entry>
       <ID>72</ID>
       <DefaultText>[EN] "You got the look of someone with his teeth around a secret." Her cold fingers are locked around your arm. Her black eyes search you.
-[ZH] ​“你看上去在努力保守着什么秘密。”她冰冷的手指搭在你的肩膀上。她黑色的眼睛打量着你。</DefaultText>
+[ZH] ​“你看上去在努力保守着什么秘密。”她冰冷的手指紧扣着你的手臂。她黑色的眼睛打量着你。</DefaultText>
       <FemaleText>[EN] "You got the look of someone with her teeth around a secret." Her cold fingers are locked around your arm. Her black eyes search you.
-[ZH] “你看上去在努力保守着什么秘密。”她冰冷的手指搭在你的肩膀上。她黑色的眼睛打量着你。</FemaleText>
+[ZH] “你看上去在努力保守着什么秘密。”她冰冷的手指紧扣着你的手臂。她黑色的眼睛打量着你。</FemaleText>
       <GenderNeutralText/>
     </Entry>
     <Entry>
@@ -598,7 +598,7 @@ He raises his voice at this last remark and glowers around the room. The other f
       <DefaultText>[EN] "Herds come and go, so there's seasons when our catch sustains the village."
 
 He glances around the fishery, bustling with activity and warm with the heat of the cookfire. 
-[ZH] ​“人们来了又走，只有收成才能维持着村子的生计。”
+[ZH] ​”兽群来了又走，总有那些季节是靠我们的渔获撑着整个村子的。”
 
 他环顾渔场，感受熙熙攘攘的活动与厨火的温度。</DefaultText>
       <FemaleText/>
@@ -614,7 +614,7 @@ He glances around the fishery, bustling with activity and warm with the heat of 
     <Entry>
       <ID>79</ID>
       <DefaultText>[EN] "I'll see to it that there's nothing here for them to disturb." He tugs at his beard, glancing around the shelves.
-[ZH] ​“我会清理清理，让这没有碍事的东西。”他捋捋胡须，扫视了一圈架子。</DefaultText>
+[ZH] ​”我会把这里清理干净，别让他们有东西可以搞破坏。”他捋捋胡须，扫视了一圈架子。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -650,8 +650,8 @@ He glances around the fishery, bustling with activity and warm with the heat of 
       <ID>86</ID>
       <DefaultText>[EN] "Don't worry, Grynde. He's all right." Lurgolder gives you a nod, but he looks uncertain himself.
 [ZH] ​“别担心，盖恩德。他会没事的。”勒高德又向你点了一下头，但他看起来一点都不坚定。</DefaultText>
-      <FemaleText>[EN] "Don't worry, Grynde. She's all right." Lurgolder gives you a nod, but he looks uncertain himself.
-[ZH] “别担心，盖恩德。他会没事的。”勒高德又向你点了一下头，但他看起来一点都不坚定。</FemaleText>
+      <FemaleText>[EN] “Don't worry, Grynde. She's all right.” Lurgolder gives you a nod, but he looks uncertain himself.
+[ZH] “别担心，盖恩德。她会没事的。”勒高德又向你点了一下头，但他看起来一点都不坚定。</FemaleText>
       <GenderNeutralText/>
     </Entry>
     <Entry>
@@ -790,7 +790,7 @@ He glances around the fishery, bustling with activity and warm with the heat of 
     <Entry>
       <ID>106</ID>
       <DefaultText>[EN] "Grynde's to thank for the many fine aromas of Stalwart. Without him, wouldn't no one find their way back here."
-[ZH] ​“盖恩德感谢坚忍村的芬芳。没有它，没人能找到回到这的路。”</DefaultText>
+[ZH] ​”这遍布坚忍村的各种迷人气味，全要感谢盖恩德。没有他，谁都找不到回来的路。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>

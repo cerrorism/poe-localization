@@ -17,7 +17,7 @@
     <Entry>
       <ID>2</ID>
       <DefaultText>[EN] "You return. How may the goddess help you?"
-[ZH] “作为回报，女神该如何帮助你？”</DefaultText>
+[ZH] “你回来了。女神能如何帮助你？”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -383,7 +383,7 @@ She seems to catch herself, modulating her voice back to a pleasant timbre.
     <Entry>
       <ID>64</ID>
       <DefaultText>[EN] "Is it? Our goddess frees us from our earthly burdens. It's best if only one of us knows where they are taken lest we all end up suffering under their weight."
-[ZH] “是吗？我们的女神把我们从尘世的负担重解救出来。最好还是只有一个人知道它们被送哪去了，以免我们都被这些重负所累。”</DefaultText>
+[ZH] “是吗？我们的女神把我们从尘世的负担中解救出来。最好还是只有一个人知道它们被送哪去了，以免我们都被这些重负所累。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -446,7 +446,7 @@ She seems to catch herself, modulating her voice back to a pleasant timbre.
     <Entry>
       <ID>75</ID>
       <DefaultText>[EN] "Why make a bloody mess out of this? I'm willing to help you look the other way." She fixes her eyes on you.
-[ZH] “干嘛要搞得这么糟糕呢？我是想帮你从另一个角度看问题。”她死死盯着你。</DefaultText>
+[ZH] “干嘛要整得这么血腥？我愿意睁一只眼闭一只眼。”她死死盯着你。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -467,7 +467,7 @@ She seems to catch herself, modulating her voice back to a pleasant timbre.
     <Entry>
       <ID>78</ID>
       <DefaultText>[EN] "Here's one." Lafda pulls a pouch from behind the altar to Ondra and tosses it to you.
-[ZH] “这有一个。”拉芙达拉从昂德拉的祭坛后面拉出了一个袋子并扔给你。</DefaultText>
+[ZH] “这有一个。”拉芙达从昂德拉的祭坛后面拉出一个袋子并扔给你。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -580,7 +580,7 @@ She seems to catch herself, modulating her voice back to a pleasant timbre.
     <Entry>
       <ID>93</ID>
       <DefaultText>[EN] "How do y-" The priestess snaps her head to the side. A vein pulses blue against her pallid temple.
-[ZH] “你怎么——”女牧师拍了自己的头转向一边。她太阳穴上的血管鼓起。</DefaultText>
+[ZH] “你怎么——“女牧师猛地把头转向一边。她太阳穴上的血管鼓起。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -651,7 +651,7 @@ The priestess clenches her hands around the notebook.
     <Entry>
       <ID>102</ID>
       <DefaultText>[EN] "I found it, and I'll keep it."
-[ZH] “这是我找到的我得留着它。”</DefaultText>
+[ZH] “这是我找到的。我得留着它。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -672,7 +672,7 @@ The priestess clenches her hands around the notebook.
     <Entry>
       <ID>105</ID>
       <DefaultText>[EN] "... And so you'll have it, then." The priestess' features harden and she tosses the notebook back at you without regard.
-[ZH] “……那么你想留着这个了。”女牧师动作僵硬、不加思索地把笔记本扔个你。</DefaultText>
+[ZH] “……那么你想留着这个了。”女牧师动作僵硬、不加思索地把笔记本扔给你。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -754,7 +754,7 @@ The priestess clenches her hands around the notebook.
     <Entry>
       <ID>117</ID>
       <DefaultText>[EN] "No matter. Sooner or later, the village would've found out." Lafda turns to face you.
-[ZH] “不管怎样，早晚村民都会发现真想。”拉芙达转脸对你说。</DefaultText>
+[ZH] “不管怎样，早晚村民都会发现真相。”拉芙达转脸对你说。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -768,7 +768,7 @@ The priestess clenches her hands around the notebook.
     <Entry>
       <ID>119</ID>
       <DefaultText>[EN] "Such is the will of Ondra. Now, is there anything else or can I return to my duties in peace?"
-[ZH] “这就是昂德拉的意志。还有别的事吗还是说我就可以平安回去了？”</DefaultText>
+[ZH] “这就是昂德拉的意志。还有别的事吗？还是说我可以平静地回去继续执行我的职责了？”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -786,7 +786,7 @@ Her smile fades with each question.
     <Entry>
       <ID>121</ID>
       <DefaultText>[EN] "The rest's in the large chest." She turns to her accomplices and nods. They put their weapons away and begin to gather their belongings.
-[ZH] “大箱子里剩下的东西。”她转向她的随从并点头。他们扔掉了武器并开始收拾行李。</DefaultText>
+[ZH] “大箱子里剩下的东西。”她转向她的随从并点头。他们收起了武器，开始收拾行李。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -818,7 +818,7 @@ Her companions exchange their surprise with rapid glances. One after another, th
     <Entry>
       <ID>125</ID>
       <DefaultText>[EN] "Little happens around here that doesn't end in the mouths of villagers... But we're obliged to assist everyone, regardless of their faith."
-[ZH] “村民的对任何事都以讹传讹……但是我们仍然有义务帮助任何人，不管他们什么信仰。”</DefaultText>
+[ZH] “这里没有什么事是不会传到村民耳里的……但是我们仍然有义务帮助任何人，不管他们什么信仰。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>

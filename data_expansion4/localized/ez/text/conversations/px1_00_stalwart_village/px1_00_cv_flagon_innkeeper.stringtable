@@ -67,7 +67,7 @@ He scratches his beard, frowning.
     <Entry>
       <ID>8</ID>
       <DefaultText>[EN] "Let me see what refreshments you've got."
-[ZH] “我们看看你打算怎么放松。”</DefaultText>
+[ZH] “给我看看你有什么饮品。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -201,14 +201,14 @@ He scowls at you.
     <Entry>
       <ID>42</ID>
       <DefaultText>[EN] "She'll be cleaning you off the floor if you don't watch your tone with me."
-[ZH] “你要是不注意和我说话的语气，她就会把你赶出去。”</DefaultText>
+[ZH] “你要是不注意和我说话的语气，到时她就得来拖你的血迹了。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
     <Entry>
       <ID>43</ID>
       <DefaultText>[EN] He grunts.
-[ZH] 他嘀嘀咕咕的说到。</DefaultText>
+[ZH] 他嘀嘀咕咕地说道。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -275,7 +275,7 @@ He scowls, his arms folded.
     <Entry>
       <ID>53</ID>
       <DefaultText>[EN] "Top-quality bear pelts on every bed. You won't be disappointed."
-[ZH] “每张床上都有顶级的熊皮大衣。你不会失望的。”</DefaultText>
+[ZH] “每张床上都铺着顶级熊皮。你不会失望的。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -291,7 +291,7 @@ He scowls, his arms folded.
       <DefaultText>[EN] You see a room, dark and damp - a cellar. It looks like part of the inn rather than an old fortress. Through Haeferic's eyes, you admires rows of gleaming bottles, recently dusted and polished.
 
 As you step back from the shelves, you look on with satisfaction at a pressure plate concealed in the stone floor. 
-[ZH] 你看到一个阴暗潮湿的房间——一个地窖。比起旧堡垒的一部分，它更像是旅店的一部分。通过海菲理克的眼睛，你看到成排闪闪发光的瓶子，有沾满灰尘的，也有最近擦洗过的。
+[ZH] 你看到一个阴暗潮湿的房间——一个地窖。比起旧堡垒的一部分，它更像是旅店的一部分。通过海菲理克的眼睛，你看到成排闪闪发光的瓶子，最近才被掸过灰、擦得铮亮。
 
 当你从架子后退开时，你满意地发现了石板下隐藏的压力板。</DefaultText>
       <FemaleText/>
@@ -446,7 +446,7 @@ He gives you a meaningful look.
     <Entry>
       <ID>76</ID>
       <DefaultText>[EN] "Reyfald ran afoul of a certain bottle of liquor..."
-[ZH] “瑞法德干了一大瓶烈酒……”</DefaultText>
+[ZH] “瑞法德跟一瓶特定的烈酒起了纠纷……”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -481,7 +481,7 @@ He gives you a meaningful look.
     <Entry>
       <ID>81</ID>
       <DefaultText>[EN] "Yeah, yeah." Haeferic waves a hand dismissively. "I bet he's bawling. Look, I dabble in chemicals, but it's never something I can't fix. He's only a few ingredients from a cure."
-[ZH] “是啦，是啦。”海菲理克轻蔑地挥挥手。“我打赌他正在大声叫嚷。你看，我捣鼓化学物，不过这不是什么我修复不了的事。他只是需要一些原料就可以得到解药了。”</DefaultText>
+[ZH] “是啦，是啦。”海菲理克轻蔑地挥挥手。“我打赌他现在哭得鼻涕一把泪一把。你看，我捣鼓化学物，不过这不是什么我修复不了的事。他只需要几种原料就能配出解药。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -495,7 +495,7 @@ He gives you a meaningful look.
     <Entry>
       <ID>83</ID>
       <DefaultText>[EN] "Glad you think so." Haeferic chuckles. "Look, I dabble in the occasional potion, but I never whip up anything I can't cure. He gets desperate enough, I'm sure he'll find someone to fetch him the ingredients."
-[ZH] “很高兴你这么想。”海菲理克笑了起来。“你看，我是喜欢做毒药，不过我不会做我自己也无法治愈的东西出来。他够绝望了，我确定他会找人帮他收集原料。”</DefaultText>
+[ZH] “很高兴你这么想。”海菲理克笑了起来。”你看，我是偶尔捣鼓点药水，不过我不会做我自己也无法解除的东西出来。他够绝望了，我确定他会找人帮他收集原料。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -579,7 +579,7 @@ He gives you a meaningful look.
     <Entry>
       <ID>95</ID>
       <DefaultText>[EN] "Ugh. I wish I hadn't seen that."
-[ZH] “呃。真希望那个我没看见那个。”</DefaultText>
+[ZH] “呃。真希望我没看见那一幕。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -628,7 +628,7 @@ He gives you a meaningful look.
     <Entry>
       <ID>102</ID>
       <DefaultText>[EN] "You wouldn't? Reyfald's a schemer. If he'd ask someone to steal for him..." He pauses to eye you briefly. "...Then you can imagine what else he gets up to." 
-[ZH] “你不会吧？瑞法德是个阴谋家。如果他要谁帮他偷东西的话……”他的目光短暂扫过你。“……那你该知道你会找谁了。”</DefaultText>
+[ZH] “你不会吧？瑞法德是个阴谋家。如果他要谁帮他偷东西的话……”他的目光短暂扫过你。”……那你可以想像他还有什么其他把戏了。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -671,9 +671,9 @@ He gives you a meaningful look.
     <Entry>
       <ID>108</ID>
       <DefaultText>[EN] "You got the look of someone with his teeth around a secret." Her cold fingers are locked around your arm. Her black eyes search you.
-[ZH] “你看上去在努力保守着什么秘密。”她冰冷的手指搭在你的肩膀上。她黑色的眼睛打量着你。</DefaultText>
+[ZH] “你看上去在努力保守着什么秘密。”她冰冷的手指紧扣着你的手臂。她黑色的眼睛打量着你。</DefaultText>
       <FemaleText>[EN] "You got the look of someone with her teeth around a secret." Her cold fingers are locked around your arm. Her black eyes search you.
-[ZH] “你看上去在努力保守着什么秘密。”她冰冷的手指搭在你的肩膀上。她黑色的眼睛打量着你。</FemaleText>
+[ZH] “你看上去在努力保守着什么秘密。”她冰冷的手指紧扣着你的手臂。她黑色的眼睛打量着你。</FemaleText>
       <GenderNeutralText/>
     </Entry>
     <Entry>
@@ -785,7 +785,7 @@ He shakes his head and looks to you, remembering himself.
 "It's amazing what you can accomplish when you don't have a long history of colonial inbreeding."
 [ZH] 席拉维亚斯怒视着海菲理克。
 
-“你没有殖民剩余的悠长历史还能完成真是惊人。”</DefaultText>
+“没有殖民近亲通婚的历史拖累，居然也能有所成就，真让人惊叹。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -929,7 +929,7 @@ He looks at Haeferic and smiles innocently.
       <DefaultText>[EN] "So you really found the White Forge, huh?" He shakes his head in wonder.
 
 "Hardly believed it at first, but I've never seen Renengild so giddy about anything." He cracks a crooked grin.
-[ZH] “那么你真的发现了白铸炉，是么？”他疑惑地摆摆手。
+[ZH] “那么你真的发现了白铸炉，是么？”他惊叹地摇摇头。
 
 “一开始我真不相信，但我从没见过睿娜吉德对什么东西如此痴迷。”他露出一丝邪魅的微笑。</DefaultText>
       <FemaleText/>
