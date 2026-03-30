@@ -6,7 +6,7 @@
     <Entry>
       <ID>1</ID>
       <DefaultText>[EN] "Right, here we go. Coins on the table."
-[ZH] ​“是的，这里。放下钱币。”</DefaultText>
+[ZH] ​”好了，开始吧。把钱放上来。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -93,7 +93,7 @@
     <Entry>
       <ID>12</ID>
       <DefaultText>[EN] "Damn. Your [DozensGame_PlayerFinalDesc] beats my [DozensGame_OpponentFinalDesc]. The round's yours."
-[ZH] ​“该死！到你了。”</DefaultText>
+[ZH] ​”该死。你的[DozensGame_PlayerFinalDesc]胜过了我的[DozensGame_OpponentFinalDesc]。这局你赢了。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -114,7 +114,7 @@
     <Entry>
       <ID>15</ID>
       <DefaultText>[EN] "Ready?" 
-[ZH] ​“真的？”</DefaultText>
+[ZH] ​”准备好了吗？”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -197,7 +197,7 @@ Teanleycg reaches forward to pull his winnings in toward himself.
     <Entry>
       <ID>25</ID>
       <DefaultText>[EN] "Ah. Well, I'll be here if you change it back again." 
-[ZH] ​“啊。唔，如果你回来了，我会在这里等你的。”</DefaultText>
+[ZH] ​”啊。嗯，如果你改变主意，我还在这儿。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>

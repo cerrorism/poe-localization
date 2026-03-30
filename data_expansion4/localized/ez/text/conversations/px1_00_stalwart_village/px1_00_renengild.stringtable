@@ -83,7 +83,7 @@
     <Entry>
       <ID>12</ID>
       <DefaultText>[EN] "We're an old mining town. Or we were until the Aedyrans pulled out and left us with a half-dug mineshaft and something resembling an inn." She thumps the sturdy, wooden wall with her fist.
-[ZH] “我们这里是个老矿镇。或者说我们曾是，直到聚鹿人出现，只给我们留下了一点井筒和建设旅店的材料。”她的拳头重重地落在结实的木墙上。</DefaultText>
+[ZH] “我们这里是个老矿镇。或者说我们曾是，直到聚鹿人出现，只留下一口没挖完的矿井，还有一栋勉强算是旅店的东西。”她的拳头重重地落在结实的木墙上。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -402,7 +402,7 @@ She crosses her arms and looks over to Uldric.
       <DefaultText>[EN] "The Lord of Caed Nua handles matters in a... decisive manner. That's why we called him here."
 [ZH] “努亚堡领主处理问题的方式非常……果断。所以我们呼唤他前来。”</DefaultText>
       <FemaleText>[EN] "The Lady of Caed Nua handles matters in a... decisive manner. That's why we called her here."
-[ZH] “努亚堡女主人处理问题的方式非常……果断。所以我们呼唤他前来。”</FemaleText>
+[ZH] “努亚堡女主人处理问题的方式非常……果断。所以我们呼唤她前来。”</FemaleText>
       <GenderNeutralText/>
     </Entry>
     <Entry>
@@ -450,7 +450,7 @@ She crosses her arms and looks over to Uldric.
     <Entry>
       <ID>70</ID>
       <DefaultText>[EN] "Remind me about Galvino."
-[ZH] “再跟我说说我加尔维诺。”</DefaultText>
+[ZH] “再跟我说说加尔维诺。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -541,7 +541,7 @@ She crosses her arms and looks over to Uldric.
     <Entry>
       <ID>92</ID>
       <DefaultText>[EN] "What can you tell me about Feara's expedition?"
-[ZH] “能像我讲讲费阿的探险队吗？”</DefaultText>
+[ZH] “能向我讲讲费阿的探险队吗？”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -606,7 +606,7 @@ She crosses her arms and looks over to Uldric.
       <DefaultText>[EN] "But the place has a funny way of sealing itself up. Front door stays shut, the tower entrances are clogged with rubble, and it's been impossible to blast a way in." Renengild trails off, and for a moment, the room is silent but for the popping and cracking of the fire.
 
 
-[ZH] “但这地方把自己封锁得非常彻底。前门死死关着，塔楼入口被碎石堵死，根本无法炸开通路。”睿娜吉德离开了，一段时间内整个屋子里只有火堆燃烧发出的辟啪声。</DefaultText>
+[ZH] “但这地方把自己封锁得非常彻底。前门死死关着，塔楼入口被碎石堵死，根本无法炸开通路。”睿娜吉德的声音逐渐停止，整个屋子里只剩下火堆燃烧发出的辟啪声。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -815,7 +815,7 @@ She raises the map and taps a spot in the middle of a white and gray expanse.
     <Entry>
       <ID>148</ID>
       <DefaultText>[EN] "No one alive today has seen the White Forge, but the old stories tell that it was powerful. Glowed white-hot and gave off a steady, even heat unlike any other furnace."
-[ZH] “现在没有活人见过白铸炉，但是老故事中说它非常强力。它有著白热的光芒，散发出稳定、均匀的热量，与其他火炉都不同。”</DefaultText>
+[ZH] “现在没有活人见过白铸炉，但是老故事中说它非常强力。它有着白热的光芒，散发出稳定、均匀的热量，与其他火炉都不同。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -1079,7 +1079,7 @@ The young man turns to the woman, a fresh cut visible below his eye.
     <Entry>
       <ID>202</ID>
       <DefaultText>[EN] "I suppose this is me thanking you, [Player Name]." She folds her arms and looks away, her face rigid in profile.
-[ZH] “我想我们想好好感谢你，[Player Name]。”她收起双臂看向远方，脸部的线条硬朗有型。</DefaultText>
+[ZH] “我想这是我感谢你的时候了，[Player Name]。”她收起双臂看向远方，侧脸的轮廓显得分外坚毅。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -1237,7 +1237,7 @@ Her eyes shine, and for an instant, she looks like a much younger woman.
     <Entry>
       <ID>225</ID>
       <DefaultText>[EN] "Steel is steel. It may be light and it may take an edge well, but per complanca, the legends grow with each passing year."
-[ZH] “钢铁就是钢铁。虽然很轻并且容易刮损。但是随着时间的流逝，传说却越传越神奇。”</DefaultText>
+[ZH] “钢铁就是钢铁。虽然轻盈，容易开出锋刃。但随着时间流逝，传说越传越神奇。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -1363,7 +1363,7 @@ Her eyes shine, and for an instant, she looks like a much younger woman.
     <Entry>
       <ID>244</ID>
       <DefaultText>[EN] "We'll just have to hope Taena pushes along a few more years. She once knew a lot about mining, but she's starting to go." Renengild taps her head.
-[ZH] “我们只能期待泰娜还能够坚持多几年。她真的是挖矿方面的专家，但是她的脑袋开始不好使了。”睿娜吉德摇了摇头。</DefaultText>
+[ZH] “我们只能期待泰娜还能够坚持多几年。她真的是挖矿方面的专家，但是她的脑袋开始不好使了。”睿娜吉德拍拍自己的太阳穴。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>

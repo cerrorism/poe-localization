@@ -174,7 +174,7 @@
     <Entry>
       <ID>25</ID>
       <DefaultText>[EN] "Welcome. Have a seat by the fire, if the cold's gotten into your bones." 
-[ZH] “欢迎。如果觉得冷，就做到火旁边吧。”</DefaultText>
+[ZH] “欢迎。如果觉得冷，就坐到火旁边吧。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -258,7 +258,7 @@
     <Entry>
       <ID>42</ID>
       <DefaultText>[EN] "I'm sorry I couldn't get through to him."
-[ZH] “抱歉我没能通过他。”</DefaultText>
+[ZH] “很遗憾我没能打动他。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -307,7 +307,7 @@
     <Entry>
       <ID>56</ID>
       <DefaultText>[EN] "It roams the Russetwood, out to the west. Seems to have decided the lake is a good place to find prey."
-[ZH] “它在褐叶林游荡，村外的西边。看起来认为湖水可以很好地藏匿猎物。”</DefaultText>
+[ZH] “它在褐叶林游荡，村外的西边。似乎把湖边一带当成了觅食的好地方。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -356,7 +356,7 @@
     <Entry>
       <ID>66</ID>
       <DefaultText>[EN] "I think I ran into your 'wolf'. He's a spiritshifter. Something's wrong with him." 
-[ZH] “我认为我碰到了你的‘狼’。他是一个。他有一些毛病。”</DefaultText>
+[ZH] “我认为我碰到了你的‘狼’。他是一名变身者。他有些不对劲。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -384,7 +384,7 @@
     <Entry>
       <ID>70</ID>
       <DefaultText>[EN] "It doesn't always finish its meals. Damn thing might be sick. Might have a bullet in its jaw, something."
-[ZH] “它有些时候不会吃完自己的事物。这真的很恶心。应该给它的下巴上来一发箭什么的。”</DefaultText>
+[ZH] “它有时候不会把猎物吃完。这家伙可能生病了——也许是下巴受过伤，诸如此类。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -487,9 +487,9 @@ Warmth bleeds back into your limbs, frost and snow giving way to the smoky inter
     <Entry>
       <ID>83</ID>
       <DefaultText>[EN] "You got the look of someone with his teeth around a secret." Her cold fingers are locked around your arm. Her black eyes search you.
-[ZH] “你看上去在努力保守着什么秘密。”她冰冷的手指搭在你的肩膀上。她黑色的眼睛打量着你。</DefaultText>
+[ZH] “你看上去在努力保守着什么秘密。”她冰冷的手指紧扣着你的手臂。她黑色的眼睛打量着你。</DefaultText>
       <FemaleText>[EN] "You got the look of someone with her teeth around a secret." Her cold fingers are locked around your arm. Her black eyes search you.
-[ZH] “你看上去在努力保守着什么秘密。”她冰冷的手指搭在你的肩膀上。她黑色的眼睛打量着你。</FemaleText>
+[ZH] “你看上去在努力保守着什么秘密。”她冰冷的手指紧扣着你的手臂。她黑色的眼睛打量着你。</FemaleText>
       <GenderNeutralText/>
     </Entry>
     <Entry>
@@ -966,7 +966,7 @@ Thyrsc grimaces, and brings a hand up to his temple.
     <Entry>
       <ID>157</ID>
       <DefaultText>[EN] "Yes. Yes, of course. We have little enough need of it, here. Suldrun, hand me that tin." That done, Thyrsc hands the tin to you. It rattles with coins.
-[ZH] “是的。是的，当然。我们对它有足够的需求，这里。萨德朗，给我那个锡罐。”完成之后，希尔斯把锡罐交给了你。里面响着钱币的声音。</DefaultText>
+[ZH] “是的。是的，当然。我们这里对它没什么需要。萨德朗，给我那个锡罐。”完成之后，希尔斯把锡罐交给了你。里面响着钱币的声音。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -1149,7 +1149,7 @@ He takes a shaky breath, and clears his throat.
     <Entry>
       <ID>183</ID>
       <DefaultText>[EN] You find yourself seated at the crest of a hill, overlooking the mountain pass below. The sky is bright and clear, and your furs are proof against the mountain chill. 
-[ZH] 你发现自己坐在一座山顶之上，俯视着下方的群山。天空明亮而清澈，你的毛发能防止山间的寒冷。</DefaultText>
+[ZH] 你发现自己坐在一道山脊之上，俯瞰着下方的山道。天空明亮而清澈，厚实的毛皮大衣将山间寒气隔绝在外。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -1431,9 +1431,9 @@ He looks at Thyrsc and smiles innocently.
     <Entry>
       <ID>222</ID>
       <DefaultText>[EN] "You got the look of someone with his teeth around a secret." Her cold fingers are locked around your arm. Her black eyes search you.
-[ZH] “你看上去在努力保守着什么秘密。”她冰冷的手指搭在你的肩膀上。她黑色的眼睛打量着你。</DefaultText>
+[ZH] “你看上去在努力保守着什么秘密。”她冰冷的手指紧扣着你的手臂。她黑色的眼睛打量着你。</DefaultText>
       <FemaleText>[EN] "You got the look of someone with her teeth around a secret." Her cold fingers are locked around your arm. Her black eyes search you.
-[ZH] “你看上去在努力保守着什么秘密。”她冰冷的手指搭在你的肩膀上。她黑色的眼睛打量着你。</FemaleText>
+[ZH] “你看上去在努力保守着什么秘密。”她冰冷的手指紧扣着你的手臂。她黑色的眼睛打量着你。</FemaleText>
       <GenderNeutralText/>
     </Entry>
     <Entry>
@@ -1591,7 +1591,7 @@ Something seems to occur to him. He pats his pockets, clenching his pipe between
     <Entry>
       <ID>243</ID>
       <DefaultText>[EN] "I know you held your own against those ogres, but it might be wise to wait a spell before taking on these lagufaeth." He taps his pipe ash into the fire pit.
-[ZH] “我知道你能对付巨魔，不过先对鱼人施放些法术会更好。”他把烟斗的烟灰弹进火堆里。</DefaultText>
+[ZH] “我知道你能对付巨魔，不过在对付这些鱼人之前，先歇上一阵可能更明智。”他把烟斗的烟灰弹进火堆里。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
