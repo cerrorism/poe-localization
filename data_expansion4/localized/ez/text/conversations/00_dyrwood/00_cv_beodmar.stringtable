@@ -10,21 +10,21 @@
 He stops and peers at you, squinting through a black eye. "I'm sorry, I thought you were one of those ruffians."
 [ZH] 当你进来时，老人转过身来。他满脸瘀伤，下嘴唇浮肿。“滚出去！我已经跟你们说过——”
 
-他话没说完，眯起眼努力看清你，眯着那只乌青的眼睛。”抱歉，我以为你是那些恶棍之一。”</DefaultText>
+他话没说完，眯起那只乌青的眼睛，努力看清你。“抱歉，我还以为你是那些恶棍中的一个。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
     <Entry>
       <ID>2</ID>
       <DefaultText>[EN] "I've need of the temple's services."
-[ZH] “我需要神殿的服务。”</DefaultText>
+[ZH] “我想请神殿帮点忙。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
     <Entry>
       <ID>3</ID>
       <DefaultText>[EN] "Have you seen Lord Harond's daughter?"
-[ZH] “你看到哈伦德领主的女儿吗？”</DefaultText>
+[ZH] “你见过哈伦德领主的女儿吗？”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -136,7 +136,7 @@ He pulls out a faded map and points to a spot in the woods. "You'll find Clîaba
       <DefaultText>[EN] A weary sigh wheezes out of his throat. "If you say so. Whatever goes on in the city nowadays is beyond me."
 
 He pulls out a faded map and points to a spot in the woods. "You'll find Clîaban Rilag here. Whatever trouble you find there, please, end it quietly. And try to stay out of the ruins..."
-[ZH] 他长长地喘了口气，像是肺都在呻吟。”既然你这么说，城里的事我也搞不明白了。”
+[ZH] 他长长地喘了口气，像是肺都在呻吟。“既然你这么说，城里的事我也搞不明白了。”
 
 他拿出一张褪色的地图，指向森林中的某处。“卡利班·里格就在这里。无论你在那里发现什么麻烦，拜托，尽可能安静地解决。而且……尽量别踏进遗迹深处……”</DefaultText>
       <FemaleText/>
@@ -145,7 +145,7 @@ He pulls out a faded map and points to a spot in the woods. "You'll find Clîaba
     <Entry>
       <ID>112</ID>
       <DefaultText>[EN] He shrinks back, scowling under his bushy eyebrows. He licks his lips. "Berath forgive my cowardice." He pulls out a faded map and jabs at a spot in the woods. "Here. You'll find the ruins here. And may the creatures dwelling inside make short work of you."
-[ZH] 他退缩了回去，皱了皱眉头。他舔了舔嘴唇。”贝拉斯，原谅我的懦弱。”他拿出一张褪色的地图，指向森林中的某处。”这里，就是你要找的遗迹，愿在遗迹里栖息的生物吞噬你。”</DefaultText>
+[ZH] 他退缩了回去，皱了皱眉头。他舔了舔嘴唇。“贝拉斯，原谅我的懦弱。”他拿出一张褪色的地图，指向森林中的某处。“这里，就是你要找的遗迹。愿栖息其中的生物狠狠干掉你。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -351,7 +351,7 @@ He pulls out a faded map and points to a spot in the woods. "You'll find Clîaba
     <Entry>
       <ID>150</ID>
       <DefaultText>[EN] "Thanks for the information."
-[ZH] “谢谢你的情报。”</DefaultText>
+[ZH] “多谢告知。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>

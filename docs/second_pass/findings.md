@@ -36,6 +36,22 @@ Do not use this file as a complete per-file changelog. Keep entries short and re
 
 ## Active Notes
 
+## 2026-03-30
+
+### Scope
+- `second_pass__00_dyrwood`
+
+### Findings
+- Small bark files still need full reads. Even three-line files can hide glossary drift and literal filler such as translating "keeping the candles lit" as physically watching candles instead of simply minding the temple.
+- When a glossary entry exists only as a titled form, keep the base name consistent with it rather than improvising a fresh transliteration mid-area.
+- Tiny ambient files are also where punctuation drift shows up most easily; mismatched Chinese quote marks are worth correcting during the same pass instead of leaving them as harmless-looking noise.
+- In Skaen-adjacent cult dialogue, title-like divine epithets need to sound like established cult names, not generic descriptors; plain renderings such as `阴谋家` weaken the religious register.
+- Once the pass moves from barks into full conversation files, it is worth resisting the urge to over-rewrite acceptable lines. The best return is still on clear image/meaning breaks, scene-register stiffness, and lines whose spoken force collapses in Chinese.
+
+### Handoff
+- Independent second-pass review resumed from `conversations/00_dyrwood/00_bs_celby.stringtable`.
+- Use `second_pass_review_files.txt` and `second_pass_review_done.txt` only; Claude-side trackers are separate.
+
 ## 2026-03-16
 
 ### Scope
@@ -124,3 +140,30 @@ Do not use this file as a complete per-file changelog. Keep entries short and re
 ### Handoff
 - Fresh validation checkpoint created at `second_pass__companions_fullread_validation`.
 - It reviewed the first 10 previously tested companion files from scratch and still found additional rewrite opportunities.
+
+## 2026-03-30
+
+### Scope
+- `conversations/00_dyrwood/00_cv_korgrak.stringtable`
+- `conversations/00_dyrwood/00_cv_leaden_key_agent_soul.stringtable`
+
+### Findings
+- `kith` should not default to transliteration. In most dialogue and lore contexts it reads more naturally as `凡民` or `凡人`, especially when gods, monsters, or other outsiders are referring to mortal peoples in general. Literal sound-matching to `基斯` tends to read like a placeholder term unless the context genuinely requires a technical category label.
+- Monster or outsider dialogue often loses force in second pass when the Chinese over-explains the line. Korgrak read better once suspicion, threat, and grievance lines were tightened back toward blunt spoken delivery.
+- Soul-memory / vision scenes degrade quickly if the Chinese turns too abstract. The strongest revisions in the Leaden Key soul file came from preserving concrete motion and body sensation instead of explanatory phrasing.
+
+### Open Questions
+- None from this batch.
+
+## 2026-03-31
+
+### Scope
+- Repo-wide `kith` terminology cleanup in localized text
+
+### Findings
+- Remaining uses of `基斯` were not confined to one quest line. They had propagated into dialogue, lore, interactables, item text, end slides, and UI/help text.
+- A targeted global pass was justified here because the issue was terminological rather than stylistic: the transliteration had been applied broadly enough to create repeated unnatural phrasing across unrelated files.
+- One false positive remained untouched: `奥斯基斯` is a proper noun, not the `kith` term.
+
+### Open Questions
+- Some technical/UI contexts may still benefit from a later style decision between `凡民`, `凡人`, and more explicit labels like `文明种族`, but the misleading transliteration itself has been cleared from the localized text.

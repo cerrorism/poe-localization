@@ -21,7 +21,7 @@ Yet as you draw closer, whispered instructions echo in your ears and anticipatio
 You'd heard rumors that some of your brethren were sent here months before. Yet you see no sign that anyone has been here - in fact, the cobblestones are covered in a fine layer of dust. Ash.
 
 You know suddenly what this will cost you. And you are ready.
-[ZH] 在幻景中，你看到了方才接近的那个石造机械，但是从不同的高度和角度，仿佛是通过他人之眼所看到的。
+[ZH] 在幻景中，你看见了方才接近的那座石造机械，但视角与高度都截然不同，仿佛正借着另一个人的眼睛去看。
 
 你曾听闻数月前有同袍被派遣至此，却始终未见他们的踪迹。而眼前的石板地布满了细尘。是灰烬。
 
@@ -32,7 +32,7 @@ You know suddenly what this will cost you. And you are ready.
     <Entry>
       <ID>3</ID>
       <DefaultText>[EN] You and your companions take up your positions. You share a final look of affirmation between yourselves. They don't know your name and you don't know theirs, but you know that you're doing the work of the gods together. None of the rest matters.
-[ZH] 你与其他同伴各就各位。彼此交换最后一眼肯定的目光。你们之间互不知名，但你们都明白，自己正在为诸神执行神圣的任务，其余的一切都不重要。</DefaultText>
+[ZH] 你与其他同伴各就各位，彼此交换最后一个确认的眼神。你们互不知晓姓名，却都明白自己正一同为诸神完成这项使命，除此之外的一切都不重要。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -41,7 +41,7 @@ You know suddenly what this will cost you. And you are ready.
       <DefaultText>[EN] Two carved bands of stone in the middle of the machine grind into motion. They rotate in opposite directions, picking up speed until they spin like freshly greased carriage wheels. 
 
 A wind shrieks through the cavern, accelerating with the stone rings. You press your hands to your ears and grit your teeth against the noise. You're about to shut your eyes when you glimpse new movement.
-[ZH] 机器中央两道刻有纹饰的石环开始转动，彼此方向相反，速度渐增，转动得如同刚上油的车轮。
+[ZH] 机器中央两道刻有纹饰的石环开始转动，彼此反向旋转，速度越来越快，如同刚上过油的车轮。
 
 风声在洞穴中尖啸着，随着石环的转速变得愈发刺耳。你双手捂住耳朵，咬紧牙关抵抗那震耳欲聋的噪音。正欲闭上双眼时，你瞥见机器出现新的变化。</DefaultText>
       <FemaleText/>
@@ -66,7 +66,7 @@ A wind shrieks through the cavern, accelerating with the stone rings. You press 
       <DefaultText>[EN] Rows of triangular flaps around the machine open like petals. You don't know what's happening in the machine, but you feel a tingling at your extremities. Searing pain spreads through your body, a hot knife separating every tissue and ligament within you.
 
 All the while, it feels as if you're falling toward the machine, your stomach mashed against your spine.
-[ZH] 环绕机体的三角形襟瓣宛如花瓣绽开。你无法理解机器内部正发生什么，但四肢开始刺痛，一股灼热的痛楚迅速蔓延──就像一把炙热的刀将你体内每一寸肌腱与组织切割开来。
+[ZH] 环绕机体的三角形叶片宛如花瓣般绽开。你无法理解机器内部究竟发生了什么，但四肢末端开始发麻刺痛，灼热的剧痛迅速蔓延，就像一把烧红的刀将你体内每一寸组织与韧带都切割开来。
 
 同时，你感觉自己正在坠入机器之中，胃部紧缩得仿佛被硬生生压入脊椎骨。</DefaultText>
       <FemaleText/>
@@ -104,7 +104,7 @@ As you catch your breath, you remember the strange scene you saw outside Cilant 
     <Entry>
       <ID>15</ID>
       <DefaultText>[EN] The orders were clear. The effects of the machine in Clîaban Rilag were wearing off - a child had been born not far from Dyrford recently, its soul intact. The machine would need to be reactivated.
-[ZH] 命令非常明确。卡利班·里格的机器效力正在消退——最近有婴儿在鹿滩附近的不远处诞生，并带着完整的灵魂。机器必须重新启动。</DefaultText>
+[ZH] 命令非常明确。卡利班·里格的机器效力正在消退——最近有个婴儿在鹿滩附近出生，而且灵魂完好无损。机器必须重新启动。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>

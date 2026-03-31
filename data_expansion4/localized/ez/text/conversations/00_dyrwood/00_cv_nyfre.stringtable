@@ -6,7 +6,7 @@
     <Entry>
       <ID>1</ID>
       <DefaultText>[EN] You come upon a small, hooded woman, clad in black. She mumbles quietly to herself, wringing her hands nervously. 
-[ZH] 你撞见一位娇小的黑衣女子，戴着兜帽。她喃喃自语，双手不安地绞动着。</DefaultText>
+[ZH] 你撞见一位身穿黑衣、身形娇小的兜帽女子。她低声喃喃着，双手不安地绞在一起。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -41,7 +41,7 @@
     <Entry>
       <ID>6</ID>
       <DefaultText>[EN] "So unless you and me have got business, you'd best be on your way." 
-[ZH] “没什么事找我的话，不然别打扰我。”</DefaultText>
+[ZH] “所以要是你我之间没什么事，你最好赶紧走人。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -83,7 +83,7 @@
     <Entry>
       <ID>12</ID>
       <DefaultText>[EN] The woman smiles thinly, her gaze lingering at your throat. "I'm Nyfre. Just a traveler, passing through." 
-[ZH] 女子勉强地笑了笑，她的目光游离着你的脖子。“我是奈芙薇。只是个路过的旅行者。”</DefaultText>
+[ZH] 女子勉强扯出一丝笑意，目光在你的喉咙处流连。“我是奈芙薇，只是个路过的旅人。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -104,7 +104,7 @@
     <Entry>
       <ID>15</ID>
       <DefaultText>[EN] "What's to be nervous about? Apart from strangers barging into my room." 
-[ZH] “有什么可紧张的？且不说陌生人闯进我的房间。”</DefaultText>
+[ZH] “有什么好紧张的？除了有陌生人闯进我房间这件事以外。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -146,7 +146,7 @@
     <Entry>
       <ID>22</ID>
       <DefaultText>[EN] "Hm. Could use someone to... even the odds."
-[ZH] “嗯。确实需要有人来……拉平一下悬殊。”</DefaultText>
+[ZH] “嗯。确实需要有人来……把天平重新扳平。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -195,7 +195,7 @@
     <Entry>
       <ID>30</ID>
       <DefaultText>[EN] Nyfre blinks at you, then smirks. "True enough."
-[ZH] 奈芙薇朝你眨了眨眼，然后得意地笑起来。”说得倒是。”</DefaultText>
+[ZH] 奈芙薇朝你眨了眨眼，随即露出一抹得意的笑。“这倒不假。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -209,7 +209,7 @@
     <Entry>
       <ID>32</ID>
       <DefaultText>[EN] Nyfre looks you up and down, considering. "Yeah... yeah, you seem capable enough." 
-[ZH] 奈芙薇仔细打量了你一番。”是啦……是啦，你看起来倒是有两下子。”</DefaultText>
+[ZH] 奈芙薇上下打量了你一番。“行吧……行吧，你看起来倒还算有两下子。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -286,7 +286,7 @@
     <Entry>
       <ID>46</ID>
       <DefaultText>[EN] "That's when throats start getting slit, and bodies start getting dumped in the river. You know how it goes." 
-[ZH] “一场厮杀不可避免，完了尸体被扔进河里。你懂的。”</DefaultText>
+[ZH] “到时候就是割喉放血，尸体往河里一扔。你知道这种事是怎么收场的。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -300,21 +300,21 @@
     <Entry>
       <ID>48</ID>
       <DefaultText>[EN] "Worth plenty to everyone else, too, seeing as there's a great big jewel nestled atop the thing." 
-[ZH] “对别人来说也值很多钱，考虑到权杖顶端安置了一颗大宝石。”</DefaultText>
+[ZH] “对旁人来说它也值大钱，毕竟那玩意儿顶上还嵌着一颗硕大的宝石。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
     <Entry>
       <ID>49</ID>
       <DefaultText>[EN] "Me, I just want to get paid. The sooner this thing is out of my hands, the better." 
-[ZH] “我，我只想赶紧把东西卖了。东西越早转手越好。”</DefaultText>
+[ZH] “我只想赶紧把东西脱手拿钱。那玩意儿越早离手越好。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
     <Entry>
       <ID>51</ID>
       <DefaultText>[EN] "Me, I'm here to get some rest. In private." 
-[ZH] “我，我是来休息的。请勿打扰。”</DefaultText>
+[ZH] “我是来休息的。别来烦我。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -370,7 +370,7 @@
     <Entry>
       <ID>59</ID>
       <DefaultText>[EN] "Medreth tried to sway me against you."
-[ZH] “麦德雷斯想动摇我背叛你。”</DefaultText>
+[ZH] “麦德雷斯想挑拨我，让我站到他那边对付你。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -391,14 +391,14 @@
     <Entry>
       <ID>64</ID>
       <DefaultText>[EN] "Did he, now? Doesn't speak well of his honesty, does it?" 
-[ZH] “是吗？不代表他真的会守信赴约，不是吗？”</DefaultText>
+[ZH] “是吗？那可真说明不了他有多守信，不是吗？”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
     <Entry>
       <ID>65</ID>
       <DefaultText>[EN] "Well, I've not come all this way to flee like an alley cat. This deal will set me up for a long time."
-[ZH] “好吧，总之我大老远过来不是为了像巷子猫一样逃跑的。这笔交易能让我快活好一阵子。”</DefaultText>
+[ZH] “好吧，总之我大老远跑到这儿，可不是为了像只巷猫似的仓皇逃命。这笔买卖够我舒舒服服过上好一阵子。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -419,21 +419,21 @@
     <Entry>
       <ID>71</ID>
       <DefaultText>[EN] "Oh, this is just what I needed! Curse on their whore mothers, they... they followed me here!"
-[ZH] “哦，运气真背！去他妈的，他们……他们跟踪我到这儿来了！”</DefaultText>
+[ZH] “哦，这下可真撞上霉运了！去他妈的，他们……他们一路跟到这儿来了！”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
     <Entry>
       <ID>72</ID>
       <DefaultText>[EN] "I killed those backstabbing bastards! Either someone else knew of their plan to steal the heirloom for themselves... or my old boss has his dirty black hands deep in this shit."
-[ZH] “我杀了那些背后捅刀的混蛋！要么还有人知道偷走遗物的计划……要么我之前的老板想独吞遗物。”</DefaultText>
+[ZH] “那些背后捅刀的杂种都被我宰了！要么是还有别人知道他们想独吞传家宝的计划……要么就是我以前那个老板也在这摊烂事里插了一手。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
     <Entry>
       <ID>73</ID>
       <DefaultText>[EN] "I can kiss the copper goodbye, but I'm not going to run like a scared cat - I'm going to meet this impostor and mark my name in his flesh."
-[ZH] “我可以跟卖遗物的钱说再见了，但我不打算像害怕的猫一样逃跑——我要见见这个冒牌货，再把自己的名字刻在他肉体上。”</DefaultText>
+[ZH] “这笔钱多半是拿不到了，可我也不会像只受惊的野猫一样夹着尾巴逃。我倒要去会会那个冒牌货，把我的名字刻进他皮肉里。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -454,7 +454,7 @@
     <Entry>
       <ID>76</ID>
       <DefaultText>[EN] "You'd better talk fast. Why is it you're here and he's not?" 
-[ZH] “你最好快说。来的为什么是你不是他？”</DefaultText>
+[ZH] “你最好快点说清楚。怎么来的是你，不是他？”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -510,7 +510,7 @@
     <Entry>
       <ID>84</ID>
       <DefaultText>[EN] The woman studies you from within her hood. She crosses her arms.
-[ZH] 女子从兜帽里揣摩了你一番。她环抱双臂。</DefaultText>
+[ZH] 女子从兜帽阴影下端详了你一会儿，然后抱起双臂。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -720,7 +720,7 @@
     <Entry>
       <ID>123</ID>
       <DefaultText>[EN] "Sentimental value, they said. Except it's pretty valuable to other people, too, seeing as there's a great big jewel nestled atop the thing." 
-[ZH] “据说有感情上的价值。但对别人来说也值很多钱，考虑到权杖顶端安置了一颗大宝石。”</DefaultText>
+[ZH] “据说它有点感情上的价值，不过对别人来说也值大钱，毕竟权杖顶上还嵌着一颗大宝石。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -853,7 +853,7 @@
     <Entry>
       <ID>142</ID>
       <DefaultText>[EN] [Attack] "I always feel terribly sincere before the killing starts."
-[ZH] [攻击]”每逢动手之前，我总觉得格外真诚。”</DefaultText>
+[ZH] [攻击]“每次动手前，我都觉得自己格外真诚。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -867,7 +867,7 @@
     <Entry>
       <ID>144</ID>
       <DefaultText>[EN] "My partners decided to kill me and keep the loot to themselves - I wasn't in the mood. They are now sleeping where they belong, with rats and shit under a gutter."
-[ZH] “我搭档决定杀了我并独吞赃物——我当时心情不好。他们现在睡在自己的归属地了，到处是耗子和屎的阴沟。”</DefaultText>
+[ZH] “我的搭档打算宰了我，好自己独吞赃物，可惜我那会儿心情不太好。现在他们都睡在该睡的地方了，在耗子和粪水横流的阴沟底下。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -881,7 +881,7 @@
     <Entry>
       <ID>146</ID>
       <DefaultText>[EN] "Looks like someone caught my trail and followed it all the way here. And now he hopes to impersonate the contact so that I give him the heirloom... and then I'll get my throat slit while I'm counting my copper.
-[ZH] “看起来有人找到踪迹一路跟踪我到这儿了。现在他希望冒充接头人收取遗物……然后在我数钱的时候被他干掉。”</DefaultText>
+[ZH] “看来有人顺着我的踪迹一路追到了这儿。现在那家伙想冒充接头人骗我把遗物交出去……然后趁我数钱的时候割开我的喉咙。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -1056,7 +1056,7 @@
     <Entry>
       <ID>173</ID>
       <DefaultText>[EN] "Medreth's a fake. He killed the real contact to impersonate him."
-[ZH] “麦德雷斯是个冒牌货。他杀了真正的接地人并假冒了他。”</DefaultText>
+[ZH] “麦德雷斯是个冒牌货。他杀了真正的接头人，然后顶替了他。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -1084,7 +1084,7 @@
     <Entry>
       <ID>181</ID>
       <DefaultText>[EN] "I'll take that scepter off your hands for you. Hand it over."
-[ZH] "我来帮你把这根权杖脱手。交出来。"</DefaultText>
+[ZH] “我来帮你把这根权杖脱手。交出来。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -1126,7 +1126,7 @@
     <Entry>
       <ID>191</ID>
       <DefaultText>[EN] Nyfre narrows her eyes. "Somewhere safe. He'll get it, so long as he brings the money." 
-[ZH] 奈芙薇眯起双眼。”安全的地方。他会找到的，只要他带了钱。”</DefaultText>
+[ZH] 奈芙薇眯起双眼。“在安全的地方。只要他把钱带来，自然就能拿到。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -1140,7 +1140,7 @@
     <Entry>
       <ID>193</ID>
       <DefaultText>[EN] "That's fair. Just keep the offer in mind." 
-[ZH] “挺公平。你可要记得履行你的报价。”</DefaultText>
+[ZH] “这还算公平。记着我这笔提议就行。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -1161,7 +1161,7 @@
     <Entry>
       <ID>196</ID>
       <DefaultText>[EN] (Attack) "I'll find it - after I deal with you." 
-[ZH] [攻击]”我会找到它的——不过我先得把你解决了。”</DefaultText>
+[ZH] [攻击]“我会找到它的，不过得先把你解决掉。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -1196,7 +1196,7 @@
     <Entry>
       <ID>202</ID>
       <DefaultText>[EN] "I..." Nyfre shakes her head. "Maybe not. But it's my one shot at getting something out of this whole mess." 
-[ZH] “我……”奈芙薇摇头。“如果不是呢。但这是我从这个乱摊子里有所收获的唯一机会了。”</DefaultText>
+[ZH] “我……”奈芙薇摇了摇头。“也许不是吧。但这是我能从这摊烂事里捞回点什么的唯一机会了。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -1210,7 +1210,7 @@
     <Entry>
       <ID>204</ID>
       <DefaultText>[EN] "If you say so. Let's talk about the meet, then." 
-[ZH] “既然话说到这份上。那就让我们谈谈见面的事。”</DefaultText>
+[ZH] “既然你都这么说了，那就来谈谈见面的事吧。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -1224,7 +1224,7 @@
     <Entry>
       <ID>207</ID>
       <DefaultText>[EN] "...Fine." Nyfre points to the corner of the room. "It's under the floorboard. Just... take it and get out. You won't see me again." 
-[ZH] “好吧。”奈芙薇指着角落旁的房间。“就在地板下面。你……你拿去吧，赶紧走人。你再也不会见到我了。”</DefaultText>
+[ZH] “好吧。”奈芙薇指向房间角落。“就在地板下面。你……你拿去，赶紧滚吧。你不会再见到我了。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -1238,14 +1238,14 @@
     <Entry>
       <ID>210</ID>
       <DefaultText>[EN] "...Fine." Nyfre points to the corner of the room. "It's under the floorboard. Just... take it and get out. You won't see me again." 
-[ZH] “……好吧。”奈芙薇指着角落旁的房间。“就在地板下面。你……你拿去吧，赶紧走人。你再也不会见到我了。”</DefaultText>
+[ZH] “……好吧。”奈芙薇指向房间角落。“就在地板下面。你……你拿去，赶紧滚吧。你不会再见到我了。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
     <Entry>
       <ID>211</ID>
       <DefaultText>[EN] Nyfre cries out in surprise. "F-fine! It's over there." She points at the corner of the room. "Just... just take it and get out. You won't see me again." 
-[ZH] 奈芙薇惊得大喊。“好、好吧！它就在那儿。”她指着角落旁的房间。“你……你拿去吧，赶紧走人。你再也不会见到我了。”</DefaultText>
+[ZH] 奈芙薇惊叫出声。“好、好吧！就在那边！”她指向房间角落。“你……你拿去，赶紧滚吧。你不会再见到我了。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -1273,7 +1273,7 @@
     <Entry>
       <ID>217</ID>
       <DefaultText>[EN] "What? I knew this was a trick! You've made a serious mistake, friend!" 
-[ZH] “什么？我就知道你在耍花招！你点子低啊，伙计！”</DefaultText>
+[ZH] “什么？我就知道你在耍花招！你可犯了个大错，伙计！”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
