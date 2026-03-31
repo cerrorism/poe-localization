@@ -8,7 +8,7 @@
       <DefaultText>[EN] The orlan hovers by the window, peering out of it every few seconds. As you enter the room, she watches you carefully, her hand hovering over her stiletto. She cranes her head to peer behind you. 
 
 "Anyone follow you? Who sent you?"
-[ZH] 一名绒精守在窗边，每隔几秒就探头张望一下。你一踏进房间，她立刻警觉地盯住你，一只手悬在小锥刺上。她探头朝你背后张望。
+[ZH] 一名绒精守在窗边，每隔几秒就朝外探头张望。你一踏进房间，她立刻警觉地盯住你，一只手悬在细匕首上。她还伸长脖子朝你身后张望。
 
 “有人跟着你来吗？谁派你来的？”</DefaultText>
       <FemaleText/>
@@ -38,7 +38,7 @@
     <Entry>
       <ID>5</ID>
       <DefaultText>[EN] The hand over her weapon relaxes, but she's still watching you closely. "Some... old friends from Defiance Bay are looking for me. We're not exactly friends anymore if you catch my drift. I'm just trying to lie low and mind my own business. Know what I mean?"
-[ZH] 她手从武器上稍稍移开，但眼神依然紧盯着你，“一些……老朋友从反抗湾找上门来了。不过嘛，我们现在已经不算是朋友了，你懂我意思吧。我只是想安分一点，低调过活，明白我的话没？”</DefaultText>
+[ZH] 她搭在武器上的手稍稍放松了些，但眼神依旧紧盯着你。“一些……反抗湾的老朋友在找我。不过嘛，我们现在可算不上朋友了，你懂我意思吧。我只是想低调点，安安静静过日子，明白吗？”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -52,7 +52,7 @@
     <Entry>
       <ID>7</ID>
       <DefaultText>[EN] "Boss." An aumaua looks at the orlan and jerks his head at you.
-[ZH] “老大。”一个海裔看了你一眼，对她示意了一下。</DefaultText>
+[ZH] “老大。”一个海裔看了你一眼，朝她偏了偏头。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -65,9 +65,9 @@
 "Just go take a look around town. Come back and let me know if the coast is clear or if you see any... suspicious figures."
 [ZH] “好啦好啦。”她向海裔举起一只手，然后转回看向你。
 
-“我朋友觉得你或许能帮上忙。我知道你应该也有别的事要忙，所以我会让你不白跑。”她丢给你几枚硬币。
+“我这位朋友觉得你或许能帮上忙。我知道你应该也有别的事要忙，所以不会让你白跑。”她朝你抛来几枚硬币。
 
-“去附近绕一圈看看。回来告诉我情况，有没有看到什么……可疑人物。”</DefaultText>
+“去镇上转一圈看看。回来告诉我情况，有没有瞧见什么……可疑人物。”</DefaultText>
       <FemaleText>[EN] "All right, all right." She raises a hand to the aumaua before turning back to you.
 
 "My friend here thinks you could maybe help us out. Now, I'm sure you're a busy woman. So I'll make it worth your time." She flips you a few coins. 
@@ -75,9 +75,9 @@
 "Just go take a look around town. Come back and let me know if the coast is clear or if you see any... suspicious figures."
 [ZH] “好啦好啦。”她向海裔举起一只手，然后转回看向你。
 
-“我朋友觉得你或许能帮上忙。我知道你应该也有别的事要忙，所以我会让你不白跑。”她丢给你几枚硬币。
+“我这位朋友觉得你或许能帮上忙。我知道你应该也有别的事要忙，所以不会让你白跑。”她朝你抛来几枚硬币。
 
-“去附近绕一圈看看。回来告诉我情况，有没有看到什么……可疑人物。”</FemaleText>
+“去镇上转一圈看看。回来告诉我情况，有没有瞧见什么……可疑人物。”</FemaleText>
       <GenderNeutralText/>
     </Entry>
     <Entry>
@@ -168,7 +168,7 @@
 She runs her hands under her hood and through her hair. "It was an honest mistake. I'm just trying to survive now. And if you spoke with Medreth, you know where he's waiting. Please, help me get out of here."
 [ZH] “什么说法？多伊门内家在追杀我！我只是碰巧抢劫错了地方。我怎么会知道那是他们的东西？”
 
-她的手伸进头巾并穿过发丝。“这是一场实实在在的误会。我现在只想活下来。如果你和麦德雷斯聊过，你就知道他在那里等着我。请带我离开这里吧。”</DefaultText>
+她把手伸进兜帽下，抓了抓头发。“这真的是场误会。我现在只想活命。如果你和麦德雷斯谈过，你就知道他正在哪儿等着我。求你帮我离开这里吧。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -227,7 +227,7 @@ She follows the hooded figures toward the stairs, giving you a final uncertain g
       <DefaultText>[EN] She heaves deep, gasping breaths, holding a hand out to steady herself. "I... gods, I'm free." She looks at the door. "For now. I've got to go while I have a head start. And I've got to shed some weight. Here." She reaches under her cloak and gives you a set of folded leathers. "If I move fast, I won't be needing this again. Take care."
 
 She and the rest of her companions hurry down the stairs.
-[ZH] 她呼呼地喘气，伸出一只手让自己镇静下来。“我……神啊，我解脱了。”她盯着大门。“现在，趁着先机我必须要出发了。我要卸掉一些重量。”她从斗篷下摸出一套折叠皮衣递给你。”动作快一点就用不上这东西了。多保重。”
+[ZH] 她大口喘着气，伸出一只手想稳住自己。“我……天啊，我自由了。”她盯着门口。“至少现在是。趁我还有这点先机，得赶紧走人了。还有些东西也得扔下。”她从斗篷下摸出一套叠好的皮甲递给你。“只要我跑得够快，这玩意儿就再也用不上了。多保重。”
 
 她和同伴们慌忙跑下了楼。</DefaultText>
       <FemaleText/>
@@ -291,7 +291,7 @@ She and the rest of her companions hurry down the stairs.
       <DefaultText>[EN] She nods. "You're right." She jerks her head at the other hooded figures. "Let's get out of here.
 
 "See if you can send him the other way. That should buy me some more time." She follows the hooded figures toward the stairs, giving you a final uncertain glance as she passes through the door.
-[ZH] 她点头。”你说的对。”她朝另一群戴兜帽的人扬了扬头。”我们走吧。
+[ZH] 她点了点头。“你说得对。”她朝另外那几名兜帽人偏了偏头。“我们走吧。
 
 “试着让他往别的方向走。那样能让我多争取点时间。”她跟着戴兜帽的人朝楼梯走去，经过门口时最后朝你投来一瞥，眼神透着不安。</DefaultText>
       <FemaleText/>
@@ -335,7 +335,7 @@ She and the rest of her companions hurry down the stairs.
     <Entry>
       <ID>42</ID>
       <DefaultText>[EN] She licks her lips, watching you intently. "An elf wearing a cloak? Brown hair, lean features? Were there others with him?" She watches you nod.
-[ZH] 她舔着嘴唇，仔细地注视了你一番。“一个穿斗篷的精灵？棕色头发，轮廓清瘦？有没有别人跟着他？”她看到你点头。</DefaultText>
+[ZH] 她舔了舔嘴唇，紧盯着你。“一个披着斗篷的精灵？棕色头发，脸瘦瘦的？他身边还有别人吗？”她看见你点了头。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -351,7 +351,7 @@ She and the rest of her companions hurry down the stairs.
       <DefaultText>[EN] "Let me guess. Was that someone named Medreth?" She draws her stiletto. "It's a lie, plain and simple. I got on the wrong side of his employers, and now he's after me.
 
 "But if you're here to do his dirty work, I won't make it easy on you."
-[ZH] “让我猜一下。他的名字是不是叫麦德雷斯？”她拔出了锥刺。”纯属谎言。我惹了他的雇主，现在他在追我。
+[ZH] “让我猜猜。那家伙是不是叫麦德雷斯？”她拔出锥刺。“纯粹是胡扯。我惹上了他的雇主，现在他正追着我不放。
 
 “但如果你是来干他的脏活，我可不会手下留情。”</DefaultText>
       <FemaleText/>
@@ -364,9 +364,9 @@ She and the rest of her companions hurry down the stairs.
 She shakes her head. "I got on the wrong side of his employers, and now he's after me.
 
 "But if you're here to do his dirty work, I won't make it easy on you."
-[ZH] “让我猜一下。那个人是叫麦德雷斯吗？”她拔出了自己的锥刺。“你在反抗湾是个大人物。假如我闹过乱子的话，你难道不认为你应该听说过吗？”
+[ZH] “让我猜猜。那个人是不是叫麦德雷斯？”她拔出自己的锥刺。“你在反抗湾也算个有头有脸的人物。要是我真在那边闹出过什么大乱子，你难道会一点风声都没听过吗？”
 
-她摇着头。“我惹了他的雇主，而现在他在追杀我。
+她摇了摇头。“我惹上了他的雇主，现在他正追着我不放。
 
 “但如果你是来干他的脏活，我可不会手下留情。”</DefaultText>
       <FemaleText/>
@@ -379,9 +379,9 @@ She shakes her head. "I got on the wrong side of his employers, and now he's aft
 She shakes her head. "I got on the wrong side of his employers, and now he's after me.
 
 "But if you're here to do his dirty work, I won't make it easy on you."
-[ZH] “让我猜一下。那个人是叫麦德雷斯吗？”她拔出了自己的锥刺。“你是个坩埚骑士的大人物。假如我闹过乱子的话，你难道不认为你应该听说过吗？”
+[ZH] “让我猜猜。那个人是不是叫麦德雷斯？”她拔出自己的锥刺。“你在坩埚骑士里也算个人物。要是我真闹出过什么乱子，你难道会没听说过吗？”
 
-她摇着头。“我惹了他的雇主，而现在他在追杀我。
+她摇了摇头。“我惹上了他的雇主，现在他正追着我不放。
 
 “但如果你是来干他的脏活，我可不会手下留情。”</DefaultText>
       <FemaleText/>
@@ -394,9 +394,9 @@ She shakes her head. "I got on the wrong side of his employers, and now he's aft
 She shakes her head. "I got on the wrong side of his employers, and now he's after me.
 
 "But if you're here to do his dirty work, I won't make it easy on you."
-[ZH] “让我猜一下。那个人是叫麦德雷斯吗？”她拔出了自己的锥刺。“你是个遁亚路的大人物。假如我闹过乱子的话，你难道不认为你应该听说过吗？”
+[ZH] “让我猜猜。那个人是不是叫麦德雷斯？”她拔出自己的锥刺。“你在遁亚路里也算个有头有脸的人物。要是我真闹出过什么乱子，你难道会没听说过吗？”
 
-她摇着头。“我惹了他的雇主，而现在他在追杀我。
+她摇了摇头。“我惹上了他的雇主，现在他正追着我不放。
 
 “但如果你是来干他的脏活，我可不会手下留情。”</DefaultText>
       <FemaleText/>

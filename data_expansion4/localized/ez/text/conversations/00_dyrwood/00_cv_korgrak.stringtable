@@ -8,9 +8,9 @@
       <DefaultText>[EN] As you advance into the darkness, the ground begins to tremble. You hear plodding footfalls, growling breaths, and bone-snapping crunches.
 
 An ogre steps out of the shadows, ten feet tall and bulging with muscle. He tears a mouthful from a hoofed, pink-fleshed limb and tosses it aside.
-[ZH] ​当你进入洞穴深处时，听到黑暗中传来了沉重的脚步声，地上的碎骨被踩得卡卡作响。
+[ZH] ​当你往洞穴深处走去时，地面开始微微震动。黑暗中传来沉重的脚步声、低沉的喘息，还有骨头被踩碎的脆响。
 
-伴随着滚石般沉重的喘息，一头巨魔从黑暗中踏出，身高十呎，肌肉虬结。它大口咬下一截粉红色带着蹄子的兽腿，随手扔到一旁。</DefaultText>
+伴随着滚石般沉重的喘息，一头巨魔从黑暗中踏出，身高十呎，肌肉虬结。他大口咬下一截粉红色、还带着蹄子的兽腿，随手扔到一旁。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -54,7 +54,7 @@ An ogre steps out of the shadows, ten feet tall and bulging with muscle. He tear
       <DefaultText>[EN] Korgrak's snarl reveals a row of large, stained teeth. "I've done my best to avoid kith. Especially the kind that might give rise to search parties."
 
 He scratches his knuckles and eyes you. "She never came here. Of that I'm sure."
-[ZH] ​寇格拉克咆哮着，露出一整排又大又脏的牙齿。”我已经尽可能地避开凡民，尤其是那种会招来搜索队的家伙。”
+[ZH] ​寇格拉克咆哮着，露出一整排又大又脏的牙齿。“我已经尽可能地避开凡民，尤其是那种会招来搜索队的家伙。”
 
 他挠了挠关节，看着你。“她从没来过。这一点我敢肯定。”</DefaultText>
       <FemaleText/>
@@ -77,7 +77,7 @@ He scratches his knuckles and eyes you. "She never came here. Of that I'm sure."
     <Entry>
       <ID>19</ID>
       <DefaultText>[EN] He rams a fist into the wall and roars. "Then I should have eaten the blazing farmer! I underestimated the love these villagers have for their swine."
-[ZH] ​他朝石壁猛锤了一拳，然后开始咆哮。”早知道我就该把那个该死的农民吃掉！没想到这些村民那么在意他们的猪。”</DefaultText>
+[ZH] ​他朝石壁猛锤了一拳，咆哮起来：“早知道我就该把那个该死的农民吃掉！没想到这些村民竟然这么在意那些猪。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -91,14 +91,14 @@ He scratches his knuckles and eyes you. "She never came here. Of that I'm sure."
     <Entry>
       <ID>24</ID>
       <DefaultText>[EN] "Then I'll look elsewhere. First, I want to ask you something more."
-[ZH] ​“那我会去其它地方看看。不过首先，我得问你一些其它事情。”</DefaultText>
+[ZH] ​“那我就去别处找找。不过在那之前，我还想问你点别的。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
     <Entry>
       <ID>25</ID>
       <DefaultText>[EN] The ogre grimaces, baring his teeth at you. "And it won't stop me from braining you and any other raider foolish enough to pursue me here."
-[ZH] ​巨魔扮了个鬼脸，露出他阴森的牙齿。“但不影响我敲碎你们这些愚蠢的掠袭者的脑袋！”</DefaultText>
+[ZH] ​巨魔龇牙咧嘴地瞪着你。“可这也不妨碍我把你，还有其他蠢到追进这里的劫掠者，脑袋全都敲碎！”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -127,7 +127,7 @@ Finally, he drops his club.
     <Entry>
       <ID>30</ID>
       <DefaultText>[EN] "What are you doing in this cave?"
-[ZH] ​”你为什么躲在这个山洞里？”</DefaultText>
+[ZH] ​“你为什么躲在这个山洞里？”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -179,9 +179,9 @@ He begins shuffling back into the shadows. "If you need me, you know where to fi
       <DefaultText>[EN] He watches you from under the thick ridge of his brows. "Too well-equipped to be a villager. A bandit from the road, then. Must be."
 
 The ogre snorts and tightens his grip around a club. "I've kept to myself. Killed no one but the fools reckless enough to chase me down here. Why have you come looking for me?"
-[ZH] ​他看着你。“你不是村民，你的装备太精良了。那就是路上的强盗，一定是这样没错。”
+[ZH] ​他隔着浓眉下方打量着你。“你不像村民，装备太精良了。那你就是路上的强盗。肯定没错。”
 
-巨魔轻蔑地冷哼一声，握紧了手里的棍棒。“我不与人类接触。除了杀了那些擅自闯进这里的混蛋外也不到处惹事。你要来找我干什么？”</DefaultText>
+巨魔轻蔑地冷哼一声，握紧了手里的棍棒。“我一向独来独往。除了那些蠢到追进这里来的家伙，我谁也没杀过。你来找我做什么？”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -251,7 +251,7 @@ The ogre snorts and tightens his grip around a club. "I've kept to myself. Kille
     <Entry>
       <ID>47</ID>
       <DefaultText>[EN] He smashes his club into the ground. "I told you! The kith on the road these days hunger for anything they can eat or sell. I wouldn't last a week wandering the open. Not by myself."
-[ZH] ​他把棍棒狠狠砸向地面。”我早告诉过你了！如今路上的凡民，见着能吃的、能卖的东西就扑上去。我一个人在外头游荡，连一周都活不过。”</DefaultText>
+[ZH] ​他把棍棒狠狠砸向地面。“我早告诉过你了！如今路上的凡民，见着能吃的、能卖的东西就扑上去。我一个人在外头游荡，连一周都活不过。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -265,7 +265,7 @@ The ogre snorts and tightens his grip around a club. "I've kept to myself. Kille
     <Entry>
       <ID>49</ID>
       <DefaultText>[EN] He bares his teeth. "They're not my concern. Nor are they yours now."
-[ZH] ​他露出牙齿。”与我无关。你现在也管不了他们了。”</DefaultText>
+[ZH] ​他露出牙齿。“他们不关我的事。你现在也管不着了。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -286,7 +286,7 @@ The ogre snorts and tightens his grip around a club. "I've kept to myself. Kille
     <Entry>
       <ID>56</ID>
       <DefaultText>[EN] He glares at a spot over your shoulder as if he expects to see someone lurking behind you. "Speak. Fast."
-[ZH] ​他盯着你肩后方的某处，似乎想看到藏在你身后的人。”说吧。快点。”</DefaultText>
+[ZH] ​他盯着你肩后方的某处，仿佛正等着看谁会藏在你身后。“说。快点。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -348,7 +348,7 @@ Hiravias shrugs and smiles in Korgrak's direction. "I don't think the druids wil
       <DefaultText>[EN] "Heard once from a traveler that out in Twin Elms they had some ogres living peaceful next to kith.
 
 "They'd probably rather have this ogre in their town than they would another Dyrwoodan, I'll say that."
-[ZH] ​“我曾听一个旅行者说过，据说在双榆城，巨魔可以和凡民友好相处。
+[ZH] ​“我曾听一个旅行者说过，据说在双榆城，巨魔可以和凡民和平共处。
 
 “我想他们宁愿让这些巨魔呆在自己的城镇里，也不愿意让一个鹿林人进来。”</DefaultText>
       <FemaleText/>
@@ -357,14 +357,14 @@ Hiravias shrugs and smiles in Korgrak's direction. "I don't think the druids wil
     <Entry>
       <ID>65</ID>
       <DefaultText>[EN] "You know, the Glanfathans are a little more tolerant of ogres. I've heard of a few living among them in Twin Elms. If... this one can behave peacefully, he might do the same."
-[ZH] ​“你知道的，格兰芬瑟人更能容忍巨魔。我听说在双榆城有些巨魔能跟人类共同生活。只要……够友善的话，他应该也能做到。”</DefaultText>
+[ZH] ​“你知道的，格兰芬瑟人对巨魔更宽容些。我听说在双榆城，有些巨魔就和他们住在一起。只要……他肯安分一点，应该也能做到。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
     <Entry>
       <ID>67</ID>
       <DefaultText>[EN] He eyes you suspiciously. "I'll follow the river for now. At least there's good hunting that way."
-[ZH] ​他怀疑地看着你。”我先沿着河走。那边猎物应该不少。”</DefaultText>
+[ZH] ​他怀疑地看着你。“我先沿着河走。那边猎物应该不少。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -467,7 +467,7 @@ He swings his club over his shoulder and looks at the cave mouth, baring his tee
     <Entry>
       <ID>80</ID>
       <DefaultText>[EN] "Thanks for the information."
-[ZH] ​”谢谢你告诉我这些。”</DefaultText>
+[ZH] ​“谢谢你告诉我这些。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -551,7 +551,7 @@ He swings his club over his shoulder and looks at the cave mouth, baring his tee
     <Entry>
       <ID>94</ID>
       <DefaultText>[EN] He clutches his club with both hands and draws it closer. "And you seem sensible enough to understand that now that you've found me here, I can't let you leave."
-[ZH] ​他双手握紧着棍棒。”你看着挺精明，想必也能明白——你既然找到这里，我就不能放你走。”</DefaultText>
+[ZH] ​他双手握紧棍棒，把它拉到身前。“你看着还算明白事理，想必也懂这个道理。既然你已经找到我，我就不能放你走。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -568,3 +568,4 @@ He clutches his club with both hands and draws it closer. "Now that you've found
     </Entry>
   </Entries>
 </StringTableFile>
+
