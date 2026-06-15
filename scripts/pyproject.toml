@@ -2,7 +2,7 @@
 name = "poe-localization-tools"
 version = "0.1.0"
 requires-python = ">=3.11"
-dependencies = ["lxml>=5.0"]
+dependencies = ["lxml>=6.1.0"]
 
 [dependency-groups]
 dev = []
