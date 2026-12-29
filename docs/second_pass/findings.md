@@ -186,3 +186,13 @@ Do not use this file as a complete per-file changelog. Keep entries short and re
 - Water tunnel 23–53 repeats success and failure for six party slots. Preserve both appearances of the same slot on success. The diving helmet route omits the struggle for breath. At 70 the swimmer kicks off the wall to return.
 - The Skaen bridge inspection describes what is visible across the gap before crossing. Keep the tunnel and stone bridge distinct. Check the single exception in fatigue messages against the list of named characters.
 - The three versions of “Lost, all lost” in the Eothas spirit lines have different pauses. Preserve them.
+
+## Short dialogue batch — Gilded Vale, Copperlane and First Fires
+
+Reviewed the next 117 short dialogue files in tracker order within the _bs_ category. The regular queue still starts at 07_cv_ambushers. The 103 files with player-facing edits cover 587 entry IDs. Two more files had internal residue only. Eleven clean controllers and 01_bs_welcome needed no edit.
+
+- Keep the combined 07_bs_gv_ambients lines in sync with the split conversations. The euphemism 浮标 also appears in the drunkard's story. The speaker deliberately interprets an objection as a dig at the lord's nobility.
+- 01_bs_crier 48 reports the outcome of Wymund's plan. Aelys is Harond's 外甥女. In 46–47 the hall offers adventurers to paying patrons, rather than recruiting adventurers.
+- 01_bs_tavern_patron variants tell conflicting stories on purpose. Retain the different rumors about Erol and Levi. Use 莱维的埃洛尔 for the full name. A separate long inn conversation still uses 列维的埃罗尔 and should be reconciled during its review.
+- In 01_bs_troupe 38–42 the juggling setup leads into a double entendre. In 02_bs_ducal_meeting_guard and 02_bs_guard_hearing_lower, the balcony is upstairs seating for observers.
+- 02_bs_ruins_vision repeats the same responses at 3/8, 5/9 and 7/10. Preserve that cadence.
