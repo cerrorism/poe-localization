@@ -167,3 +167,9 @@ Do not use this file as a complete per-file changelog. Keep entries short and re
 
 ### Open Questions
 - Some technical/UI contexts may still benefit from a later style decision between `凡民`, `凡人`, and more explicit labels like `文明种族`, but the misleading transliteration itself has been cleared from the localized text.
+
+## Dyrwood — Medreth's crew and Sevis
+
+- Read Sevis IDs 17, 20 and 43 together. The leader implies that shooting someone in the back is unsporting. Raolf thinks his aim is in question. Keep the pistol and the front/back contrast explicit in Chinese.
+- Keep the same price and fee language across IDs 18 and 45, including the FemaleText variant. ID 46 refers specifically to an angry drake (亚龙).
+- Blank ZH audit across 1,570 EZ files found seven DefaultText candidates after filtering. The Vithrack leader (33), companion god_chosen (1), sun_in_shadows_end (1–2), sun_in_shadows_intro (1) and Abbey guard mural (15) and outside (12) contain script notes or reserved dialogue. Left blank pending evidence of in-game use.
