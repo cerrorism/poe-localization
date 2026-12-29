@@ -6,35 +6,35 @@
     <Entry>
       <ID>1</ID>
       <DefaultText>[EN] "Hey, keep alert. At least pretend you're working, you lazy shit." 
-[ZH] “嘿，保持警惕。至少也装个样子，懒鬼。”</DefaultText>
+[ZH] “喂，警醒点！你个懒东西，好歹装出个站岗的样子来。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
     <Entry>
       <ID>2</ID>
       <DefaultText>[EN] "I'm not so sure about that. These walls have more holes in them than my boots." 
-[ZH] “我对那不是很确定。这些墙上的洞比我靴子的破洞还多。”</DefaultText>
+[ZH] “那可难说。这城墙上的窟窿比我靴子上的还多。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
     <Entry>
       <ID>3</ID>
       <DefaultText>[EN] "Shame, that. I could use some target practice." 
-[ZH] “可惜了，我还想练练手呢。”</DefaultText>
+[ZH] “可惜，我还想找几个靶子练练手呢。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
     <Entry>
       <ID>7</ID>
       <DefaultText>[EN] "Halt! You're on Lord Raedric's lands. Turn around before you get hurt."
-[ZH] “站住！你已经踏入瑞德利克领主的土地。掉头回去，否则别怪我们不客气。”</DefaultText>
+[ZH] “站住！这是瑞德利克领主的领地。不想受伤就回头。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
     <Entry>
       <ID>8</ID>
       <DefaultText>[EN] The guard fixes a glower on you. "You have no business here. Lord Raedric is not permitting any visitors, merchants, or traveling entertainers." He sneers. "Best turn right around."
-[ZH] 守卫瞪着你，眼神凶狠。“这里没你的事。瑞德利克领主禁止任何访客、商人或艺人入内。”他冷笑。“最好立刻掉头走人。”</DefaultText>
+[ZH] 守卫恶狠狠地瞪着你。“这地方不是你该来的。瑞德利克领主有令，访客、商贩、卖艺的，一概不准入内。”他冷笑一声。“识相的就赶紧回头。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -48,7 +48,7 @@
     <Entry>
       <ID>10</ID>
       <DefaultText>[EN] "Let's try this again: Step aside or die choking on your own innards."
-[ZH] “我再说一次：让开，不然我会挖出你的内脏。”</DefaultText>
+[ZH] “我再说一遍。让开，不然我就拿你自己的肠子塞进你嘴里，活活噎死你。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -62,42 +62,42 @@
     <Entry>
       <ID>13</ID>
       <DefaultText>[EN] The guard snorts. "Are you hard of hearing?" He draws his sword. "You've got one more chance to turn around. The guards inside won't be half so gentle." 
-[ZH] 守卫冷哼一声。“你耳朵有问题吗？”他拔出剑。“再给你一次机会转身离开。里面的守卫可不会这么客气。”</DefaultText>
+[ZH] 守卫哼了一声。“耳朵不好使？”他拔出剑。“再给你最后一次机会。回头吧，里头的守卫可没我一半好说话。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
     <Entry>
       <ID>17</ID>
       <DefaultText>[EN] [Attack] "Looks like you die first." 
-[ZH] [攻击]“看来你是第一个要死的人。”</DefaultText>
+[ZH] [攻击]“看来得先宰了你。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
     <Entry>
       <ID>18</ID>
       <DefaultText>[EN] The guardsman's eyes widen, and he stumbles into a ready position. "Alarm! Intruders at the gates!" 
-[ZH] 守卫睁大双眼，摆出作战姿势。“警报！有入侵者在城门！”</DefaultText>
+[ZH] 守卫瞪大了眼睛，踉跄着摆好架势。“快示警！有人闯城门！”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
     <Entry>
       <ID>19</ID>
       <DefaultText>[EN] "Ha - Think we'll catch a few more lads crawling through the sewers? Easiest pay this season." 
-[ZH] “哈——估计我们又会抓到那些从下水道爬进来的臭小子了？真是这年头最好挣的钱了。”</DefaultText>
+[ZH] “哈，你说还能不能再逮几个钻下水道的小子？这阵子就数那回的钱最好挣。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
     <Entry>
       <ID>20</ID>
       <DefaultText>[EN] "You didn't see that animancer in action. She chased them out like vermin. They're not trying that again." 
-[ZH] “你没看到那个铸魂师动手时的样子。她像驱赶害虫一样赶走了他们。他们再也不敢那么做了。”</DefaultText>
+[ZH] “你是没见过那铸魂师出手。她撵他们出去就跟撵耗子似的。他们哪还敢再来。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
     <Entry>
       <ID>22</ID>
       <DefaultText>[EN] The sellsword's grim expression wavers for a moment. He looks to his comrade, signaling with a nod, and raises his weapon. "Far as I can see you've misjudged your odds, friend. Bad luck for you." 
-[ZH] 佣兵原本那凶狠的表情，在这一刻出现了一丝动摇。他向同伴点了点头，示意对方做好准备，然后举起了武器。“看来你低估了我们的实力，伙计。运气不好的是你。”</DefaultText>
+[ZH] 佣兵绷着的脸上闪过一丝迟疑。他看向同伴，点头示意，随后举起武器。“朋友，依我看，你把自己的胜算估得太高了。算你倒霉。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -111,14 +111,14 @@
     <Entry>
       <ID>24</ID>
       <DefaultText>[EN] "The better part of valor!"
-[ZH] “要谨慎行事！”</DefaultText>
+[ZH] “好汉不吃眼前亏！”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
     <Entry>
       <ID>25</ID>
       <DefaultText>[EN] "Raedric didn't say we needed to chat with you. Move along." 
-[ZH] “瑞德利克没说过要我们和你谈话。滚。”</DefaultText>
+[ZH] “瑞德利克可没叫我们陪你闲聊。走吧。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -132,7 +132,7 @@
     <Entry>
       <ID>27</ID>
       <DefaultText>[EN] "So... You think Kolsc is the forgiving type?"
-[ZH] “所以……你认为寇沙是个宽宏大量的人？”</DefaultText>
+[ZH] “那个……你说寇沙这人，记不记仇？”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>

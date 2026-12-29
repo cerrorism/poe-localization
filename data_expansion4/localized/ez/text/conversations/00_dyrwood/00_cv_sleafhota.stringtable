@@ -6,14 +6,14 @@
     <Entry>
       <ID>1</ID>
       <DefaultText>[EN] He bares teeth that have been filed to fine points. "Back to your village, estramor. You are lucky the Three-Tusk Stelgaer hunt other quarry today."
-[ZH] 他露出经过锉磨的尖牙。“滚回你们的村子去，外来人。你今天运气好，三牙狮尾虎另有猎物要追。”</DefaultText>
+[ZH] 他龇出一口锉得尖尖的牙。“滚回你的村子去，外来人。算你走运，三牙狮尾虎今天另有猎物。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
     <Entry>
       <ID>5</ID>
       <DefaultText>[EN] "I go where I wish. Stand aside."
-[ZH] “我去哪你管不着，靠边站。”</DefaultText>
+[ZH] “我想去哪儿就去哪儿。让开。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -34,28 +34,28 @@
     <Entry>
       <ID>8</ID>
       <DefaultText>[EN] "It is a sacred place of the Builders, and neither your feet nor ours shall sully its stones. The grasses, however..." He grins and hefts his spear. "...I will gladly water with your blood."
-[ZH] “那是筑者的圣地，不容你我亵渎其石墙。至于这片草地嘛……”他咧着嘴笑并举起他的矛。“……我乐意用你的血来滋养它。”</DefaultText>
+[ZH] “那里是筑者的圣地。无论你我，都不得踏足，玷污那里的石头。至于这片草地嘛……”他咧嘴一笑，掂了掂手中的长矛。“……我倒很乐意拿你的血浇上一浇。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
     <Entry>
       <ID>9</ID>
       <DefaultText>[EN] His snarling grin widens. "Have the farmers grown too fearful to even mention our name? We are the fiercest of the six tribes of Eir Glanfath. And we are the guardians of the monument here."
-[ZH] 他龇牙咧嘴地笑得更大了。“那些农夫是不是怕得连我们的名字都不敢提了？我们是艾尔·格兰芬瑟六大部落中最凶猛的一支，也是此地神殿的守护者。”</DefaultText>
+[ZH] 他咧嘴笑得更开了，露出一口尖牙。“那帮种地的已经吓得连我们的名号都不敢提了？艾尔·格兰芬瑟六大部族，数我们最凶猛。这里的遗迹就由我们守护。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
     <Entry>
       <ID>10</ID>
       <DefaultText>[EN] "I'm looking for a group of people who may have already entered the ruin."
-[ZH] “我在找一群可能已经进入遗迹的人。”</DefaultText>
+[ZH] “我在找一伙人。他们可能已经进了遗迹。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
     <Entry>
       <ID>11</ID>
       <DefaultText>[EN] "So are we." He runs his thumb along the smooth wood of the spear. "That is why we wait here, estramor. And that is why I have decided to let you leave in peace."
-[ZH] “我们也是。”他用拇指轻拂短矛光滑的木柄。“这就是为什么我们在这里等，外来人。而这也是为什么我决定让你平安离开。”</DefaultText>
+[ZH] “我们也在找他们。”他的拇指沿着光滑的木制矛杆缓缓划过。“所以我们才守在这儿，外来人。也正因如此，我才决定放你安然离去。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -78,16 +78,16 @@
       <DefaultText>[EN] He makes an exasperated, clicking noise with his tongue. "They are known by other names in the heathen tongues of farm-folk. They are the ancients who built this place and many more like it.
 
 "And we of the six tribes guard their legacy."
-[ZH] 他不耐地啧了一声。“在你们农夫的异教语言里，他们另有其名。他们是古人，建造了这座遗迹与许多类似的地方。
+[ZH] 他不耐烦地咂了咂舌。“那帮种地的异教徒另有一套叫法。筑者就是建起此地的古人。像这样的地方，他们还建了许多。
 
-“我们六大部族负责守护他们的遗产。”</DefaultText>
+“而我们六大部族，世代守护他们留下的一切。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
     <Entry>
       <ID>18</ID>
       <DefaultText>[EN] "We will wait. If they are inside, they must come out. And when they do..." He slides a fingertip along the point of his spear and shows you the drop of blood.
-[ZH] “我们会等。他们若在里面，就一定得出来。而当他们出来时……”他指尖轻划过矛尖，随即举起一滴鲜血给你看。</DefaultText>
+[ZH] “等。他们要是在里面，迟早得出来。等他们一出来……”他用指尖在矛尖上轻轻一划，亮出指头上渗出的一滴血给你看。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -101,49 +101,49 @@
     <Entry>
       <ID>22</ID>
       <DefaultText>[EN] The warrior raises his spear. "Take another step and the crows will feast on your entrails."
-[ZH] 战士举起他的短矛。“你再靠近一步，我就让乌鸦尝尝你内脏的味道。”</DefaultText>
+[ZH] 战士举起长矛。“再往前走一步，我就拿你的肠子喂乌鸦。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
     <Entry>
       <ID>23</ID>
       <DefaultText>[EN] [Attack] "Prepare for the next life, dog."
-[ZH] [攻击]”准备好投胎吧，狗杂种。”</DefaultText>
+[ZH] [攻击]“准备投胎吧，狗杂种。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
     <Entry>
       <ID>24</ID>
       <DefaultText>[EN] "Let us pass. We have no quarrel."
-[ZH] “让我们过去。别起争执。”</DefaultText>
+[ZH] “让我们过去。我们跟你们无冤无仇。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
     <Entry>
       <ID>31</ID>
       <DefaultText>[EN] "Trespasser! You shall die for desecrating these stones."
-[ZH] “入侵者！你亵渎这些石头，那么你就必须死。”</DefaultText>
+[ZH] “擅闯圣地的家伙！你亵渎了这些圣石，拿命来偿吧！”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
     <Entry>
       <ID>39</ID>
       <DefaultText>[EN] "The time for words has ended, estramor. Go."
-[ZH] “没有时间听你废话了，外来者。走吧。”</DefaultText>
+[ZH] “该说的都说完了，外来人。走。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
     <Entry>
       <ID>40</ID>
       <DefaultText>[EN] A man stands before you, his face smeared with green and ochre dyes. Hides and furs cover his body, and he holds a spear in one hand.
-[ZH] 一个男人站在你前面，他的脸上涂满了绿色和赭色的染料。兽皮和毛皮覆盖他的身体，手上拿着一柄短矛。</DefaultText>
+[ZH] 一个男人挡在你面前，脸上涂着绿色和赭色的油彩。他裹着厚厚的兽皮，一手握着长矛。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
     <Entry>
       <ID>42</ID>
       <DefaultText>[EN] "You were warned, estramor."
-[ZH] “警告过你了，外来者。”</DefaultText>
+[ZH] “我警告过你了，外来人。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -157,35 +157,35 @@
     <Entry>
       <ID>50</ID>
       <DefaultText>[EN] "Turn away, or we will."
-[ZH] “走开，否则我们亲自动手把你赶走。”</DefaultText>
+[ZH] “自己回头，还是要我们动手？”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
     <Entry>
       <ID>51</ID>
       <DefaultText>[EN] "You defilers never listen."
-[ZH] “你们这些亵渎者是不会乖乖听话的。”</DefaultText>
+[ZH] “你们这些亵渎者，永远听不进人话。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
     <Entry>
       <ID>53</ID>
       <DefaultText>[EN] The warriors turn as you exit the ruin, their painted faces betraying shock and anger.
-[ZH] 战士随着你走出遗迹转过身来，他们涂着染料的脸上开始浮现出震惊和愤怒。</DefaultText>
+[ZH] 你一走出遗迹，战士们便转过身来，一张张涂着油彩的脸上满是惊愕与愤怒。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
     <Entry>
       <ID>55</ID>
       <DefaultText>[EN] "Defiler!" A young Glanfathan grabs the horn around his neck and sounds a bellowing call.
-[ZH] “亵渎者！”一名年轻的格兰芬瑟抓起脖子上挂着的号角，吹出一声长鸣。</DefaultText>
+[ZH] “亵渎者！”一个年轻的格兰芬瑟人一把抓起挂在颈间的号角，吹出一声浑厚的长鸣。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
     <Entry>
       <ID>56</ID>
       <DefaultText>[EN] Warriors splash across the stream, their weapons raised and their painted faces still and stony.
-[ZH] 战士们踏水冲过溪流，举起手中的武器，那些绘着彩绘的脸冷峻如石。</DefaultText>
+[ZH] 战士们高举武器，踏着飞溅的水花冲过溪流。那一张张涂着油彩的脸冷若岩石。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -199,7 +199,7 @@
     <Entry>
       <ID>58</ID>
       <DefaultText>[EN] "If not the toughest of the Glanfathan tribes," Hiravias mutters from behind you, his voice kept low for just you to hear, "the Three-Tusk are certainly the most belligerent and uncivilized. They tame stelgaers and ride them into battle - which tells you everything you need to know about their subtlety and self-preservation instincts."
-[ZH] “三牙未必是格兰芬瑟诸部中最强悍的，”席拉维亚斯在你身后低声嘀咕，只让你听见，”但肯定是最好斗、最没开化的。他们驯服狮尾虎当坐骑冲进战场——光凭这一点，就足以看出他们有多粗野、多不把命当回事。”</DefaultText>
+[ZH] “论强悍，三牙部未必排得上格兰芬瑟各部之首，”席拉维亚斯在你身后嘀咕着，声音低得只有你听得见，“可要论好斗、论野蛮，他们准是头一名。他们驯了狮尾虎，骑着它们上阵。你说，这帮人做事能有多细，能有多惜命？”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -213,7 +213,7 @@
     <Entry>
       <ID>60</ID>
       <DefaultText>[EN] He laughs. "And allow even more estramorwn to trample sacred ground? Certainly not."
-[ZH] 他大笑起来。“让更多外来人践踏神圣的土地？当然不行。”</DefaultText>
+[ZH] 他哈哈大笑。“再放几个外来人进去践踏圣地？想都别想。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -227,28 +227,28 @@
     <Entry>
       <ID>62</ID>
       <DefaultText>[EN] "Well you already messed up once. What's the harm of doing it again on our account, seeing as how we're probably much nicer people?"
-[ZH] “你们不是已经搞砸过一次了吗？那再搞砸一次又怎样？反正我们大概还比他们好一点吧？”</DefaultText>
+[ZH] “反正你们都失手一回了，就不能为我们再失手一回？怎么说，我们大概也比那帮人好相处多了吧？”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
     <Entry>
       <ID>63</ID>
       <DefaultText>[EN] "I see the famed mathematical aptitudes of the Glanfathans were not overestimated."
-[ZH] “我明白格兰芬瑟人著名的数学天赋没有被高估。”</DefaultText>
+[ZH] “格兰芬瑟人果然精于算术，名不虚传啊。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
     <Entry>
       <ID>64</ID>
       <DefaultText>[EN] "Never mind the fact that the ones inside are probably picking the place clean as we speak."
-[ZH] “况且里面那群人，此刻大概正趁我们说话的当口，把里面洗劫一空呢。”</DefaultText>
+[ZH] “咱们就别提里面那帮人了。说这几句话的工夫，他们怕是都快把那儿搬空了。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
     <Entry>
       <ID>66</ID>
       <DefaultText>[EN] "And do not come this way again."
-[ZH] “不要再来这了。”</DefaultText>
+[ZH] “别再往这边来了。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -262,7 +262,7 @@
     <Entry>
       <ID>68</ID>
       <DefaultText>[EN] "Let me pass. We have no quarrel."
-[ZH] “放我过去吧。我们没什么仇。”</DefaultText>
+[ZH] “让我过去。我跟你们无冤无仇。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>

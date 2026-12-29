@@ -173,3 +173,26 @@ Do not use this file as a complete per-file changelog. Keep entries short and re
 - Read Sevis IDs 17, 20 and 43 together. The leader implies that shooting someone in the back is unsporting. Raolf thinks his aim is in question. Keep the pistol and the front/back contrast explicit in Chinese.
 - Keep the same price and fee language across IDs 18 and 45, including the FemaleText variant. ID 46 refers specifically to an angry drake (亚龙).
 - Blank ZH audit across 1,570 EZ files found seven DefaultText candidates after filtering. The Vithrack leader (33), companion god_chosen (1), sun_in_shadows_end (1–2), sun_in_shadows_intro (1) and Abbey guard mural (15) and outside (12) contain script notes or reserved dialogue. Left blank pending evidence of in-game use.
+
+## Dyrwood — Sid at the Dracogen Inn
+
+- Preserve the setup in ID 43 and the echo in ID 46 (本该是). ID 44 describes the neighbors meeting more often.
+- ID 62 describes attrition over several months. Avoid implying that the surviving forces were wiped out in one battle.
+- IDs 6, 43, 63 and 64 distinguish landed lords from military ranks. Use 塞恩领主 and 塞伊努领主 here. Other conversations sometimes use 子爵 and 女子爵. Check the speaker and title before changing them elsewhere.
+
+## Dyrwood through Gilded Vale — Sleafhota to Forton bystanders
+
+- Wymund 106 identifies Aelys as the daughter of Harond's sister. Use 外甥女, 舅舅 and 舅母 in this family. The inn scene preserves the false account about his daughter. In 115 the final order targets the player and varies by gender.
+- Water tunnel 23–53 repeats success and failure for six party slots. Preserve both appearances of the same slot on success. The diving helmet route omits the struggle for breath. At 70 the swimmer kicks off the wall to return.
+- The Skaen bridge inspection describes what is visible across the gap before crossing. Keep the tunnel and stone bridge distinct. Check the single exception in fatigue messages against the list of named characters.
+- The three versions of “Lost, all lost” in the Eothas spirit lines have different pauses. Preserve them.
+
+## Short dialogue batch — Gilded Vale, Copperlane and First Fires
+
+Reviewed the next 117 short dialogue files in tracker order within the _bs_ category. The regular queue still starts at 07_cv_ambushers. The 103 files with player-facing edits cover 587 entry IDs. Two more files had internal residue only. Eleven clean controllers and 01_bs_welcome needed no edit.
+
+- Keep the combined 07_bs_gv_ambients lines in sync with the split conversations. The euphemism 浮标 also appears in the drunkard's story. The speaker deliberately interprets an objection as a dig at the lord's nobility.
+- 01_bs_crier 48 reports the outcome of Wymund's plan. Aelys is Harond's 外甥女. In 46–47 the hall offers adventurers to paying patrons, rather than recruiting adventurers.
+- 01_bs_tavern_patron variants tell conflicting stories on purpose. Retain the different rumors about Erol and Levi. Use 莱维的埃洛尔 for the full name. A separate long inn conversation still uses 列维的埃罗尔 and should be reconciled during its review.
+- In 01_bs_troupe 38–42 the juggling setup leads into a double entendre. In 02_bs_ducal_meeting_guard and 02_bs_guard_hearing_lower, the balcony is upstairs seating for observers.
+- 02_bs_ruins_vision repeats the same responses at 3/8, 5/9 and 7/10. Preserve that cadence.
