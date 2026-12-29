@@ -6,21 +6,21 @@
     <Entry>
       <ID>1</ID>
       <DefaultText>[EN] The path ends in a precipice. The remains of a ruined bridge lie on the other side of the chasm.
-[ZH] ​小径延伸到峡谷就没了。断桥剩下的部分横在峡谷的另一端。</DefaultText>
+[ZH] ​小径在悬崖边戛然而止。深渊对面还留着一截断桥。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
     <Entry>
       <ID>2</ID>
       <DefaultText>[EN] [Inspect the area.]
-[ZH] ​[仔细查看区域]</DefaultText>
+[ZH] ​[察看四周]</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
     <Entry>
       <ID>4</ID>
       <DefaultText>[EN] [Toss your rope and grappling hook across the chasm.]
-[ZH] ​[抛出你的绳索与爪钩越过峡谷]</DefaultText>
+[ZH] ​[将系着绳索的抓钩抛到对面]</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -36,65 +36,65 @@
       <DefaultText>[EN] The darkness below continues as far as you can see. Broken stone pillars, remnants of the missing bridge, rise from the abyss.
 
 Across the gap, you think you see a long stone bridge.
-[ZH] ​你低头一看是望不尽的黑暗。碎裂的石柱，残桥的遗迹，就那么立在深渊之上。
+[ZH] ​你向下望去，只有深不见底的黑暗。几根断裂的石柱从深渊中耸起，那是旧桥留下的桥墩。
 
-隔着缺口，你似乎隐约看见对面有一座长长的石桥。</DefaultText>
+隔着深渊，你隐约看见对面似乎有座长长的石桥。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
     <Entry>
       <ID>7</ID>
       <DefaultText>[EN] Wooden beams protrude from the stones on either side of the chasm. Despite their age, they look sturdy enough to hold a grappling hook and rope.
-[ZH] ​峡谷两侧的石壁间都伸出几根木梁。尽管年头久了些，看着倒还结实，足够挂住抓钩和绳索。</DefaultText>
+[ZH] ​深渊两侧的石壁上都伸出了几根木梁。木梁虽已年久，看上去却还结实，挂上抓钩、系牢绳索应该不成问题。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
     <Entry>
       <ID>11</ID>
       <DefaultText>[EN] You aim for the beams on the opposite side of the chasm and hurl your grappling hook across the gap.
-[ZH] ​你瞄准峡谷对面的木梁，把抓钩扔过了缺口。</DefaultText>
+[ZH] ​你瞄准深渊对面的木梁，用力抛出抓钩。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
     <Entry>
       <ID>12</ID>
       <DefaultText>[EN] It snags on one of the beams, digging into the wood as you pull. With a couple firm tugs, you determine that the connection is secure. You tie the free end of the rope to one of the beams next to you.
-[ZH] ​它钩住了其中一个木梁，你拉了拉绳子，确实紧紧钩住了木头。你又使劲拉了两下，确定连接安全没问题。你把绳子的这端系在了紧挨着你的木梁上。</DefaultText>
+[ZH] ​抓钩钩住了一根木梁。你一收绳，钩尖便深深咬进木头。你又使劲拽了两下，确认抓钩已经挂牢，便把绳子的另一头系在身旁的木梁上。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
     <Entry>
       <ID>13</ID>
       <DefaultText>[EN] The sound of labored breathing echoes across the chasm. Everyone is tiring.
-[ZH] ​吃力的呼吸声回荡在峡谷里。所有人都很累。</DefaultText>
+[ZH] ​沉重的喘息声在深渊里回荡。大家都开始乏力了。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
     <Entry>
       <ID>14</ID>
       <DefaultText>[EN] [Shimmy across the chasm.]
-[ZH] ​[攀着绳索挪过峡谷]</DefaultText>
+[ZH] ​[攀着绳索挪到对面]</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
     <Entry>
       <ID>21</ID>
       <DefaultText>[EN] The sound of labored breathing echoes across the chasm. [SkillCheck 0], [SkillCheck 1], [SkillCheck 2], and [SkillCheck 3] are tiring.
-[ZH] ​吃力的呼吸声回荡在峡谷里。[SkillCheck 0]，[SkillCheck 1]，[SkillCheck 2]，和[SkillCheck 3]都累了。</DefaultText>
+[ZH] ​沉重的喘息声在深渊里回荡。[SkillCheck 0]、[SkillCheck 1]、[SkillCheck 2]和[SkillCheck 3]都开始乏力了。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
     <Entry>
       <ID>22</ID>
       <DefaultText>[EN] The sound of labored breathing echoes across the chasm. Everyone but [SkillCheck 0] is tiring.
-[ZH] ​吃力的呼吸声回荡在峡谷里。除了[SkillCheck 0]大家都累了。</DefaultText>
+[ZH] ​沉重的喘息声在深渊里回荡。除了[SkillCheck 0]，大家都开始乏力了。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
     <Entry>
       <ID>31</ID>
       <DefaultText>[EN] You reach the other side, safe but exhausted.
-[ZH] ​你终于到达了另一端，安然无恙，但是已经精疲力尽。</DefaultText>
+[ZH] ​你平安抵达对面，却也累得筋疲力尽。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -103,9 +103,9 @@ Across the gap, you think you see a long stone bridge.
       <DefaultText>[EN] The rope remains taut under your weight, but you feel the tension and vibration of every movement as you shimmy across. The groans and creaks of the wooden beams echo in the abyss.
 
 You keep your progress slow and steady.
-[ZH] ​绳索在你的重量下绷得笔直，你每挪动一下，都能清楚感觉到它的拉力与震颤。木梁发出的吱嘎呻吟声在深渊中回荡。
+[ZH] ​绳索承着你的重量，绷得笔直。你每挪动一下，都能感觉到绳子在拉扯、震颤。木梁吱嘎作响，回声在深渊里久久不散。
 
-你放慢动作，一点一点稳稳向前挪去。</DefaultText>
+你稳住身子，一点点往前挪。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -114,37 +114,37 @@ You keep your progress slow and steady.
       <DefaultText>[EN] The path ends in a precipice. The remains of a ruined bridge lie on the other side of the chasm.
 
 Your rope stretches across the gap.
-[ZH] ​小径延伸到峡谷就没了。断桥剩下的部分横在峡谷的另一端。
+[ZH] ​小径在悬崖边戛然而止。深渊对面还留着一截断桥。
 
-你的绳子越过了缺口。</DefaultText>
+你架好的绳索横跨深渊。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
     <Entry>
       <ID>37</ID>
       <DefaultText>[EN] The sound of labored breathing echoes across the chasm. [SkillCheck 0], [SkillCheck 1], and [SkillCheck 2] are tiring.
-[ZH] ​吃力的呼吸声回荡在峡谷里。[SkillCheck 0]，[SkillCheck 1]，以及[SkillCheck 2]都累了。</DefaultText>
+[ZH] ​沉重的喘息声在深渊里回荡。[SkillCheck 0]、[SkillCheck 1]和[SkillCheck 2]都开始乏力了。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
     <Entry>
       <ID>38</ID>
       <DefaultText>[EN] You reach the other side without incident. The rope still feels taut and secure.
-[ZH] ​你平安到了对岸。绳索依旧绷得很紧，也挂得很稳。</DefaultText>
+[ZH] ​你顺利抵达对面。绳索依然绷得紧紧的，两头都很牢靠。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
     <Entry>
       <ID>39</ID>
       <DefaultText>[EN] The sound of labored breathing echoes across the chasm. [SkillCheck 0] and [SkillCheck 1] are tiring.
-[ZH] ​吃力的呼吸声回荡在峡谷里。[SkillCheck 0]和[SkillCheck 1]都累了。</DefaultText>
+[ZH] ​沉重的喘息声在深渊里回荡。[SkillCheck 0]和[SkillCheck 1]都开始乏力了。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
     <Entry>
       <ID>40</ID>
       <DefaultText>[EN] The sound of labored breathing echoes across the chasm. [SkillCheck 0] is tiring.
-[ZH] ​吃力的呼吸声回荡在峡谷里。[SkillCheck 0]累了。</DefaultText>
+[ZH] ​沉重的喘息声在深渊里回荡。[SkillCheck 0]开始乏力了。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>

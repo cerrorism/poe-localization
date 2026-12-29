@@ -179,3 +179,10 @@ Do not use this file as a complete per-file changelog. Keep entries short and re
 - Preserve the setup in ID 43 and the echo in ID 46 (本该是). ID 44 describes the neighbors meeting more often.
 - ID 62 describes attrition over several months. Avoid implying that the surviving forces were wiped out in one battle.
 - IDs 6, 43, 63 and 64 distinguish landed lords from military ranks. Use 塞恩领主 and 塞伊努领主 here. Other conversations sometimes use 子爵 and 女子爵. Check the speaker and title before changing them elsewhere.
+
+## Dyrwood through Gilded Vale — Sleafhota to Forton bystanders
+
+- Wymund 106 identifies Aelys as the daughter of Harond's sister. Use 外甥女, 舅舅 and 舅母 in this family. The inn scene preserves the false account about his daughter. In 115 the final order targets the player and varies by gender.
+- Water tunnel 23–53 repeats success and failure for six party slots. Preserve both appearances of the same slot on success. The diving helmet route omits the struggle for breath. At 70 the swimmer kicks off the wall to return.
+- The Skaen bridge inspection describes what is visible across the gap before crossing. Keep the tunnel and stone bridge distinct. Check the single exception in fatigue messages against the list of named characters.
+- The three versions of “Lost, all lost” in the Eothas spirit lines have different pauses. Preserve them.

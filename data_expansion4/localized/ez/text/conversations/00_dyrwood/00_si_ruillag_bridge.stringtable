@@ -8,16 +8,16 @@
       <DefaultText>[EN] A broken bridge lies before you. Most of it appears to have crumbled into the river centuries ago, leaving two jagged ledges on either side of the water.
 
 You see a yawning passage into the mountain on the other side. You might be able to jump across the gap.
-[ZH] ​你面前横卧着一座破桥。桥身大部分显然已经断裂落入河中，水岸两侧只剩下两块锯齿般的岩座。
+[ZH] ​面前是一座断桥。大半座桥似乎早在几百年前就塌进了河里，两岸各剩下一截断口参差的桥面。
 
-你看到另一边有一条巨大的地道通往山中。你或许可以直接跳过那个缺口。</DefaultText>
+对岸有个豁然敞开的洞口，直通山腹。这段缺口，你或许能跳过去。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
     <Entry>
       <ID>3</ID>
       <DefaultText>[EN] [Jump to the other side.]
-[ZH] ​[跳到另一边]</DefaultText>
+[ZH] ​[跳到对岸]</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -31,14 +31,14 @@ You see a yawning passage into the mountain on the other side. You might be able
     <Entry>
       <ID>5</ID>
       <DefaultText>[EN] You clear the gap without incident.
-[ZH] ​你平安无事地跳过了缺口。</DefaultText>
+[ZH] ​你顺利跃过了缺口。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
     <Entry>
       <ID>6</ID>
       <DefaultText>[EN] [SkillCheck 0] misjudges the gap and barely makes it across, spraining a wrist in the process.
-[ZH] ​[SkillCheck 0]错估了缺口的宽度，勉强跳了过去，不过扭伤了手腕。</DefaultText>
+[ZH] ​[SkillCheck 0]估错了缺口的宽度，勉强跳到对岸，却扭伤了手腕。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
