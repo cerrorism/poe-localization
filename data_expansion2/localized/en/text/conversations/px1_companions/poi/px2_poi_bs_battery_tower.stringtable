@@ -1,48 +1,63 @@
 <?xml version="1.0" encoding="utf-8"?>
 <StringTableFile xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
   <Name>conversations\px1_companions\poi\px2_poi_bs_battery_tower</Name>
-  <NextEntryID>1</NextEntryID>
   <EntryCount>8</EntryCount>
   <Entries>
     <Entry>
+      <Language>english</Language>
       <ID>1</ID>
       <DefaultText>Bank Node 1</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>2</ID>
       <DefaultText>"Long way down."</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>4</ID>
       <DefaultText>"Heard you could drop a pand from up here and it would kill a man."</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>5</ID>
       <DefaultText>"Here's a view that's worth the climb."</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>6</ID>
       <DefaultText>"What a sight! Up here it's all pretty as a painting."</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>7</ID>
       <DefaultText>"I have trouble guessing depth, but this seems high!"</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>9</ID>
       <DefaultText>"The aptapo built this to last. Longer than they did, anyway."</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>10</ID>
       <DefaultText>"That is a lot of snow."</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
   </Entries>
 </StringTableFile>

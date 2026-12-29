@@ -1,1004 +1,1401 @@
 <?xml version="1.0" encoding="utf-8"?>
 <StringTableFile xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
   <Name>game\gui</Name>
-  <NextEntryID>1</NextEntryID>
   <EntryCount>199</EntryCount>
   <Entries>
     <Entry>
+      <Language>english</Language>
       <ID>1410</ID>
       <DefaultText />
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>1411</ID>
       <DefaultText />
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>1905</ID>
       <DefaultText>Fishery</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>1940</ID>
       <DefaultText>Russetwood</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>1956</ID>
       <DefaultText>Frozen Storage Room</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>1957</ID>
       <DefaultText>Guards' Quarters</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>1958</ID>
       <DefaultText>War Room</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>1959</ID>
       <DefaultText>Feasthall</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>1966</ID>
       <DefaultText>Armory</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>1967</ID>
       <DefaultText>Mine</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>1970</ID>
       <DefaultText>Sleeping Quarters</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>1971</ID>
       <DefaultText>Eating Room</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>2001</ID>
       <DefaultText>Hall of Remembrance</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>2002</ID>
       <DefaultText>Workshop</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>2003</ID>
       <DefaultText>Mine Cart Tunnels</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>2004</ID>
       <DefaultText>The Foundry</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>2005</ID>
       <DefaultText>Great Hall</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>2006</ID>
       <DefaultText>Battle Chamber</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>2007</ID>
       <DefaultText>The Mines</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>2010</ID>
       <DefaultText>Armory</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>2011</ID>
       <DefaultText>White Forge</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>2013</ID>
       <DefaultText>Battery Watchtower</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>2014</ID>
       <DefaultText>The White March</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>2017</ID>
       <DefaultText>Wolf Cave</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>2021</ID>
       <DefaultText>Cavern</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>2022</ID>
       <DefaultText>Durgan's Battery</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>2023</ID>
       <DefaultText>Galvino's Cabin</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>2024</ID>
       <DefaultText>Caravan</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>2026</ID>
       <DefaultText>To Upper Cavern</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>2060</ID>
       <DefaultText>Fighters</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>2061</ID>
       <DefaultText>Rogues</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>2062</ID>
       <DefaultText>Priests</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>2063</ID>
       <DefaultText>Wizards</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>2064</ID>
       <DefaultText>Barbarians</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>2065</ID>
       <DefaultText>Rangers</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>2066</ID>
       <DefaultText>Druids</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>2067</ID>
       <DefaultText>Paladins</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>2068</ID>
       <DefaultText>Monks</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>2069</ID>
       <DefaultText>Ciphers</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>2070</ID>
       <DefaultText>Chanters</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>2071</ID>
       <DefaultText>Trolls</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>2072</ID>
       <DefaultText>Ogres</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>2073</ID>
       <DefaultText>Wolves</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>2074</ID>
       <DefaultText>Spiders</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>2075</ID>
       <DefaultText>Oozes</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>2079</ID>
       <DefaultText>Swamp Lurkers</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>2080</ID>
       <DefaultText>Eoten</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>2081</ID>
       <DefaultText>Xaurips</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>2082</ID>
       <DefaultText>Vithrack</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>2086</ID>
       <DefaultText>Wurms</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>2087</ID>
       <DefaultText>Skuldrs</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>2088</ID>
       <DefaultText>Drakes</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>2089</ID>
       <DefaultText>Sky Dragons</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>2090</ID>
       <DefaultText>Adra Dragons</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>2091</ID>
       <DefaultText>Blights</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>2094</ID>
       <DefaultText>Shadows</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>2095</ID>
       <DefaultText>Phantoms</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>2096</ID>
       <DefaultText>Cean Gŵla</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>2098</ID>
       <DefaultText>Revenants</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>2099</ID>
       <DefaultText>Guls</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>2100</ID>
       <DefaultText>Darguls</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>2101</ID>
       <DefaultText>Fampyrs</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>2103</ID>
       <DefaultText>Beetles</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>2105</ID>
       <DefaultText>Weak Enemies</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>2106</ID>
       <DefaultText>Heralds of Woedica</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>2107</ID>
       <DefaultText>Priests of Woedica</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>2108</ID>
       <DefaultText>Lagufaeth</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>2114</ID>
       <DefaultText>The White March</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>2115</ID>
       <DefaultText>The Steward of Caed Nua has received a letter for you.</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>2123</ID>
       <DefaultText />
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>2129</ID>
       <DefaultText>Talkers</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>2130</ID>
       <DefaultText>The Saint</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>2131</ID>
       <DefaultText>Witnesses</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>2132</ID>
       <DefaultText>Towers</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>2133</ID>
       <DefaultText>Godhammers</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>2134</ID>
       <DefaultText>The Dozen</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>2135</ID>
       <DefaultText>nothing</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>2137</ID>
       <DefaultText>the skin</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>2138</ID>
       <DefaultText>the ear</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>2139</ID>
       <DefaultText>the mouth</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>2140</ID>
       <DefaultText>the eye</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>2141</ID>
       <DefaultText>the nose</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>2142</ID>
       <DefaultText>{0}, value {1}</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>2144</ID>
       <DefaultText>Concelhaut's Chamber</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>2145</ID>
       <DefaultText>Tanoss' Lab</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>2146</ID>
       <DefaultText>Pelden's Lab</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>2155</ID>
       <DefaultText>Uariki's Lab</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>2168</ID>
       <DefaultText>Testing Ground</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>2169</ID>
       <DefaultText>Galvino's Study</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>2170</ID>
       <DefaultText>Stalwart Hot Springs</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>2172</ID>
       <DefaultText>Cause the {1} affliction {0} times with {2}</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>2173</ID>
       <DefaultText>Be revived during combat {0} times</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>2174</ID>
       <DefaultText>Deal {0} {2} damage to {1} with {3}</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>2182</ID>
       <DefaultText>Torn Pack</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>2183</ID>
       <DefaultText>Hot Springs</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>2184</ID>
       <DefaultText>Dwarven Ruins</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>2185</ID>
       <DefaultText>Dwarven Watchtower</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>2186</ID>
       <DefaultText>kith {0}</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>2189</ID>
       <DefaultText />
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>2195</ID>
       <DefaultText>Feasthall
 </DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>2196</ID>
       <DefaultText>Soulbound Weapon</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>2209</ID>
       <DefaultText>Command Tent</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>2210</ID>
       <DefaultText>Cave</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>2211</ID>
       <DefaultText>Field Infirmary</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>2212</ID>
       <DefaultText>Training Grounds</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>2213</ID>
       <DefaultText>Testing Grounds</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>2214</ID>
       <DefaultText>Laboratory</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>2215</ID>
       <DefaultText>Workroom</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>2216</ID>
       <DefaultText>Crägholdt</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>2220</ID>
       <DefaultText>Longwatch Falls</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>2231</ID>
       <DefaultText>Ladder</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>2232</ID>
       <DefaultText />
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>2240</ID>
       <DefaultText>Resonance</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>2265</ID>
       <DefaultText>Cayron's Scar</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>2266</ID>
       <DefaultText>Crystal</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>2271</ID>
       <DefaultText>Cayron's Scar</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>2272</ID>
       <DefaultText>White March</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>2275</ID>
       <DefaultText>Ondrite Shrine</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>2276</ID>
       <DefaultText>Ionni Brathr</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>2277</ID>
       <DefaultText>Ondrite Fanatic Camp</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>2278</ID>
       <DefaultText>Ice Floes</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>2282</ID>
       <DefaultText>Pool</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>2292</ID>
       <DefaultText>Stalwart Mines</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>2295</ID>
       <DefaultText>Command Post</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>2296</ID>
       <DefaultText>Kennels</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>2297</ID>
       <DefaultText>Drill Yard</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>2299</ID>
       <DefaultText>West Gate</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>2301</ID>
       <DefaultText>Front Gate</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>2337</ID>
       <DefaultText>Abbey of the Fallen Moon</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>2338</ID>
       <DefaultText>Halls of Presence</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>2339</ID>
       <DefaultText>Giant Skeleton's Hip</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>2340</ID>
       <DefaultText>Pool of the Anointed</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>2341</ID>
       <DefaultText>Chamber of Tears</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>2342</ID>
       <DefaultText>The Rising Waterway</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>2343</ID>
       <DefaultText>Halls of Silence</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>2344</ID>
       <DefaultText>Chamber of the Fallen Moon</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>2345</ID>
       <DefaultText>Hall of the Tidal Wave</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>2346</ID>
       <DefaultText>The Abbot's Quarters</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>2347</ID>
       <DefaultText>The Crested Quarters</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>2348</ID>
       <DefaultText>The Crested Hall</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>2349</ID>
       <DefaultText>The Library</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>2350</ID>
       <DefaultText>The Vault of Forgotten Thoughts</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>2351</ID>
       <DefaultText>The Veil of Tears</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>2352</ID>
       <DefaultText>The Reliquary</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>2353</ID>
       <DefaultText>Giant Skeleton's Ribcage</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>2354</ID>
       <DefaultText>Giant Skeleton's Hand</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>2355</ID>
       <DefaultText>Giant Skeleton's Leg</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>2356</ID>
       <DefaultText>The Passages of Ondra</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>2357</ID>
       <DefaultText>Whitestone Hollow</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>2358</ID>
       <DefaultText>Sinking Ruin</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>2359</ID>
       <DefaultText>Ancient Tower</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>2360</ID>
       <DefaultText>Cultist Settlement</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>2363</ID>
       <DefaultText>Ionni Brathr Fragment</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>2364</ID>
       <DefaultText>Ionni Brathr Fragment</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>2365</ID>
       <DefaultText>Frozen Eyeless</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>2374</ID>
       <DefaultText>Foreman's Quarters</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>2375</ID>
       <DefaultText>Sulfur Mines</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>2376</ID>
       <DefaultText>Sameth's Body</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>2377</ID>
       <DefaultText>Mining Shaft</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>2378</ID>
       <DefaultText>Cave In</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>2379</ID>
       <DefaultText>Whitestone Lake</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>2380</ID>
       <DefaultText>Haddi's House</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>2381</ID>
       <DefaultText>Scorched Barn</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>2382</ID>
       <DefaultText>Avalanche Site</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>2383</ID>
       <DefaultText>Isolated Pedestal</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>2384</ID>
       <DefaultText>Cave</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>2385</ID>
       <DefaultText>Looter Camp</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>2387</ID>
       <DefaultText>Pile of Logs</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>2390</ID>
       <DefaultText>Ionni Brathr Rubble</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>2393</ID>
       <DefaultText>Clearing</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>2394</ID>
       <DefaultText>Vithrack Common House</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>2395</ID>
       <DefaultText>Brute Quarters</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>2396</ID>
       <DefaultText>Vithrack Nests</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>2397</ID>
       <DefaultText>Strange Mushrooms</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>2398</ID>
       <DefaultText>Holding Chambers</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>2408</ID>
       <DefaultText>Dwarven Archive</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>2409</ID>
       <DefaultText>Roundshot Smithery</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>2410</ID>
       <DefaultText>Artillery Lift</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>2411</ID>
       <DefaultText>Patination Chamber</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>2412</ID>
       <DefaultText>Potionmaster's Quarters</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>2413</ID>
       <DefaultText>Maintenance Room</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>2414</ID>
       <DefaultText>Iron Flail Fort</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>2421</ID>
       <DefaultText>Raw</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>2422</ID>
       <DefaultText>The White March: Part 2</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>2424</ID>
       <DefaultText>Top of the Abbey</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>2425</ID>
       <DefaultText>Ramparts of the Abbey</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>2426</ID>
       <DefaultText />
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>2431</ID>
       <DefaultText>Cliffs of the Abbey</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>2438</ID>
       <DefaultText>You have installed Pillars of Eternity: The White March Part 2. It will be accessible to you once you have completed the main story of Part 1.</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>2439</ID>
       <DefaultText>You have completed Pillars of Eternity: The White March Part 1. To begin the next chapter of the story, rest in any location outside of the White March.</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>2440</ID>
       <DefaultText>Path North</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>2441</ID>
       <DefaultText>Common Room</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>2442</ID>
       <DefaultText>Stairs to Battery's Parapet</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>2445</ID>
       <DefaultText>Ritual Circle</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>2446</ID>
       <DefaultText>You may call upon the aid of crag ogres by using Beregan's Battle Horn in Cayron's Scar.</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>2447</ID>
       <DefaultText>You may call upon the cannons of Durgan's Battery by using the Heavy Cannon Blast ability in Cayron's Scar.</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>2448</ID>
       <DefaultText>You can call for the Readcerans' aid by using the Burning Pitch Trebuchet ability in Cayron's Scar.</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>2449</ID>
       <DefaultText>To West Tower</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>2450</ID>
       <DefaultText>Engraved Boiler</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
   </Entries>
 </StringTableFile>

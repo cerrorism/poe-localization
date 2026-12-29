@@ -1,423 +1,588 @@
 <?xml version="1.0" encoding="utf-8"?>
 <StringTableFile xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
   <Name>conversations\player_voice_set_f_kind</Name>
-  <NextEntryID>1</NextEntryID>
   <EntryCount>83</EntryCount>
   <Entries>
     <Entry>
+      <Language>english</Language>
       <ID>1</ID>
       <DefaultText>"Yes?"</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>2</ID>
       <DefaultText>"I'm here."</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>3</ID>
       <DefaultText>"Hmm?"</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>4</ID>
       <DefaultText>"Absolutely."</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>5</ID>
       <DefaultText>"At once."</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>6</ID>
       <DefaultText>"I'd be glad to."</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>7</ID>
       <DefaultText>"Aaaaarrggghh!"</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>8</ID>
       <DefaultText>"Stand together!"</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>9</ID>
       <DefaultText>"Yaaaaaaaah!"</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>10</ID>
       <DefaultText>[Coughing] "I'm all right."</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>11</ID>
       <DefaultText>"I can hold out."</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>12</ID>
       <DefaultText>"I'll make it."</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>13</ID>
       <DefaultText>[Grunt/cry]</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>14</ID>
       <DefaultText>[Grunt/cry]</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>15</ID>
       <DefaultText>[Grunt/cry]</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>16</ID>
       <DefaultText>[Death grunt/cry]</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>17</ID>
       <DefaultText>[Death grunt/cry]</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>18</ID>
       <DefaultText>[Death grunt/cry]</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>19</ID>
       <DefaultText>"Perhaps rest is in order."</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>20</ID>
       <DefaultText>"Rest might do us some good."</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>21</ID>
       <DefaultText>"Who's tired? Just me?"</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>22</ID>
       <DefaultText>"Oh no! NO!"</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>23</ID>
       <DefaultText>"Not like that!"</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>24</ID>
       <DefaultText>"No, it can't be!"</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>25</ID>
       <DefaultText>"Stay with us!"</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>26</ID>
       <DefaultText>"Damn it!"</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>27</ID>
       <DefaultText>"Come on!"</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>28</ID>
       <DefaultText>"It's no use!"</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>29</ID>
       <DefaultText>"That's for my friends!"</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>30</ID>
       <DefaultText>"That's on me."</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>31</ID>
       <DefaultText>"It's not that I don't want to carry more..."</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>32</ID>
       <DefaultText>"Quietly, now."</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>33</ID>
       <DefaultText>"Shh."</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>34</ID>
       <DefaultText>"Not a sound."</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>35</ID>
       <DefaultText>"Was that- was that necessary?"</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>36</ID>
       <DefaultText>"You didn't mean it."</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>37</ID>
       <DefaultText>"It's all right, it happens."</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>38</ID>
       <DefaultText>"Interesting."</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>39</ID>
       <DefaultText>"How about that?"</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>40</ID>
       <DefaultText>"Not sure how I feel about this."</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>41</ID>
       <DefaultText>[Effort grunt]</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>42</ID>
       <DefaultText>[Effort grunt]</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>43</ID>
       <DefaultText>[Effort grunt]</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>44</ID>
       <DefaultText>[Pained grunt]</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>45</ID>
       <DefaultText>[Pained grunt]</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>46</ID>
       <DefaultText>[Pained grunt]</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>47</ID>
       <DefaultText>[Coughing] "I feel... weak..."</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>48</ID>
       <DefaultText>"Sorry! I lost it!"</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>49</ID>
       <DefaultText>"I suppose it can't be helped."</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>50</ID>
       <DefaultText>"Hope that helps."</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>51</ID>
       <DefaultText>[Grunting] "I'm stuck!"</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>52</ID>
       <DefaultText>"I'm flattered."</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>53</ID>
       <DefaultText>"A ulu thenn."</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>54</ID>
       <DefaultText>"Moeith ixi anath."</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>55</ID>
       <DefaultText>"Lavaru bion sik."</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>56</ID>
       <DefaultText>"Brith u lichna."</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>57</ID>
       <DefaultText>"Athek werthan roth."</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>58</ID>
       <DefaultText>"Stand together!"</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>59</ID>
       <DefaultText>"Hold your ground!"</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>60</ID>
       <DefaultText>"Back! Back where you came from!"</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>61</ID>
       <DefaultText>"Craeft afyllath thyr lim..."</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>62</ID>
       <DefaultText>"Cwethe sealmes mihtum..."</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>63</ID>
       <DefaultText>"Werde byldan sawel..."</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>64</ID>
       <DefaultText>"Cro ak ten!"</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>65</ID>
       <DefaultText>"Sak ri thu!"</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>66</ID>
       <DefaultText>"Ix maru!"</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>67</ID>
       <DefaultText>[Unintelligible, layered whispers]</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>68</ID>
       <DefaultText>"You're... quite friendly, aren't you?"</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>69</ID>
       <DefaultText>"Nothing I can do!"</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>70</ID>
       <DefaultText>"Ugh, I'm no help here."</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>71</ID>
       <DefaultText>"Ha HA!"</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>72</ID>
       <DefaultText>"That one hit true!"</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>73</ID>
       <DefaultText>"That's embarrassing."</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>74</ID>
       <DefaultText>"Ugh! Come on!"</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>75</ID>
       <DefaultText>"Look there."</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>76</ID>
       <DefaultText>"It's no trouble."</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>77</ID>
       <DefaultText>"Lost the spell."</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>78</ID>
       <DefaultText>"That's not right."</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>79</ID>
       <DefaultText>"There you go."</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>80</ID>
       <DefaultText>"Hard... to move."</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>81</ID>
       <DefaultText>[Coughing] "Something's wrong with me."</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>82</ID>
       <DefaultText>"What can I do?"</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>83</ID>
       <DefaultText>"Certainly."</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
   </Entries>
 </StringTableFile>

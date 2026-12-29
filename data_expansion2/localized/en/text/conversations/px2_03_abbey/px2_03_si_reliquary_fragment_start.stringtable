@@ -1,28 +1,35 @@
 <?xml version="1.0" encoding="utf-8"?>
 <StringTableFile xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
   <Name>conversations\px2_03_abbey\px2_03_si_reliquary_fragment_start</Name>
-  <NextEntryID>1</NextEntryID>
   <EntryCount>4</EntryCount>
   <Entries>
     <Entry>
+      <Language>english</Language>
       <ID>1</ID>
       <DefaultText>Lodged between two</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>2</ID>
       <DefaultText>""</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>3</ID>
       <DefaultText>""</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>4</ID>
       <DefaultText>""</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
   </Entries>
 </StringTableFile>

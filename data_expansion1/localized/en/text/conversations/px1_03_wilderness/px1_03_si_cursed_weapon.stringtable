@@ -1,72 +1,96 @@
 <?xml version="1.0" encoding="utf-8"?>
 <StringTableFile xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
   <Name>conversations\px1_03_wilderness\px1_03_si_cursed_weapon</Name>
-  <NextEntryID>1</NextEntryID>
   <EntryCount>68</EntryCount>
   <Entries>
     <Entry>
+      <Language>english</Language>
       <ID>1</ID>
       <DefaultText>Behind a frigid curtain of water is an alcove, its walls flecked with ice. In the middle you see a rough stone pedestal, also glazed with ice from the falls.
 
 A cruciform hilt and a tapered blade protrude from the pedestal. Judging from the size of the hilt and the apparent length of the blade, you infer that it is an estoc.</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>2</ID>
       <DefaultText>[Grab the weapon and pull it out.]</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>3</ID>
       <DefaultText>[Tell [Slot 0] to grab the weapon and pull it out.]</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>4</ID>
       <DefaultText>[Tell [Slot 1] to grab the weapon and pull it out.]</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>5</ID>
       <DefaultText>[Tell [Slot 2] to grab the weapon and pull it out.]</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>6</ID>
       <DefaultText>[Tell [Slot 3] to grab the weapon and pull it out.]</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>7</ID>
       <DefaultText>[Tell [Slot 4] to grab the weapon and pull it out.]</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>8</ID>
       <DefaultText>[Tell [Slot 5] to grab the weapon and pull it out.]</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>9</ID>
       <DefaultText>[Leave.]</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>10</ID>
       <DefaultText>[Move in to pull the weapon from the stone.]</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>11</ID>
       <DefaultText>Who will go?</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>12</ID>
       <DefaultText>[Examine the area.]</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>13</ID>
       <DefaultText>The alcove and the stone pedestal are little more than dilapidated ruins. Ice pries cracks in the stone and coats the slick floor.
 
@@ -74,15 +98,19 @@ The estoc - what little of it you can see - appears to be in better condition. I
 
 However, as you get close to it, you hear what sound like the screams and shouts of tormented souls.</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>14</ID>
       <DefaultText>The alcove and the stone pedestal are little more than dilapidated ruins. Ice pries cracks in the stone and coats the slick floor.
 
 The estoc - what little of it you can see - appears to be in better condition.</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>15</ID>
       <DefaultText>[Specified 0] crosses under the falls, gasping beneath the cold water. Shivering breaths echo in the small chamber. 
 
@@ -90,8 +118,10 @@ Patterns of falling water flicker across the blade as [Specified 0] approaches i
 
 [Specified 0] grips the hilt.</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>16</ID>
       <DefaultText>The hate, fear, and violence of a dozen mad, gibbering voices fills [Specified 0]'s mind. 
 
@@ -99,15 +129,19 @@ Patterns of falling water flicker across the blade as [Specified 0] approaches i
 
 But [Specified 0] keeps a hold on the hilt and eventually regains a measure of focus.</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>17</ID>
       <DefaultText>The hate, fear, and violence of a dozen mad, gibbering voices fills [Specified 0]'s mind. 
 
 [Specified 0] shudders through a wave of mental pain, struggling to hold the voices back. Grunts and cries of agony ring through the tiny space.</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>18</ID>
       <DefaultText>You cross under the falls, gasping as the water douses you. Your breaths echo in the small chamber. 
 
@@ -115,8 +149,10 @@ As you approach the pedestal, you see the reflection of falling water running al
 
 You grip the hilt.</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>19</ID>
       <DefaultText>The hate, fear, and violence of a dozen mad, gibbering voices fills your mind. 
 
@@ -124,39 +160,51 @@ You shudder through a wave of mental pain, struggling to hold the voices back. G
 
 But you keep a hold on the hilt and eventually regain a measure of focus.</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>20</ID>
       <DefaultText>The hate, fear, and violence of a dozen mad, gibbering voices fills your mind. 
 
 You shudder through a wave of mental pain, struggling to hold the voices back. Grunts and cries of agony ring through the tiny space.</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>21</ID>
       <DefaultText>[Keep holding on.]</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>22</ID>
       <DefaultText>[Release the estoc.]</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>23</ID>
       <DefaultText>You try to let go of the hilt, but for a few seconds, your fingers seem frozen to it. 
 
 You struggle and tug and at last tear yourself free, flying backward and landing in the snow.</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>24</ID>
       <DefaultText>You maintain a tight grip on the sword, your arms shaking with effort.
 
 Eventually, you regain a measure of focus despite the clamoring voices.</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>25</ID>
       <DefaultText>Yet just as your breathing steadies and the cacophony subsides, something pulls your arms forward.
 
@@ -164,52 +212,70 @@ It suddenly feels as if you're holding a heavy - and painful - burden.
 
 You could probably pull the estoc free, but it will be taxing without careful effort.</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>26</ID>
       <DefaultText>[Draw the estoc from the stone.]</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>27</ID>
       <DefaultText>[Release the weapon.]</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>28</ID>
       <DefaultText>You rise and brush the snow off, trembling with exhaustion.</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>29</ID>
       <DefaultText>You try to let go, but something seems to bind your fingers to the hilt. 
 
 After a minute of fruitless struggle, you're still stuck to the estoc.</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>30</ID>
       <DefaultText>You rip the estoc from the stone in an impressive display of brute strength. The blade rings with the force of your effort.</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>31</ID>
       <DefaultText>After much straining and struggling, you pull the estoc free. Sweat covers your face and aching limbs.</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>32</ID>
       <DefaultText>Yet when you try to release the estoc, it remains stuck in your hand. You feel something within the weapon grasping at your soul and binding to it.
 
 When you look at the blade, you see new writing glowing from the metal.</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>33</ID>
       <DefaultText>[Keep holding on.]</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>34</ID>
       <DefaultText>Yet just as [Specified 0]'s breathing steadies and the cacophony subsides, something pulls [Specified 0]'s arms forward.
 
@@ -217,129 +283,173 @@ It suddenly looks as if [Specified 0] is holding a heavy - and painful - burden.
 
 [Specified 0] could probably pull the estoc free, but it will be taxing without careful effort.</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>35</ID>
       <DefaultText>[Draw the estoc from the stone.]</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>36</ID>
       <DefaultText>[Specified 0] rips the estoc from the stone in an impressive display of brute strength. The blade rings with the force of the effort.</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>37</ID>
       <DefaultText>After much straining and struggling, [Specified 0] pulls the estoc free. Sweat covers [Specified 0]'s face and shaking limbs.</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>38</ID>
       <DefaultText>Yet when [Specified 0] tries to release the weapon it remains stuck in [Specified 0]'s fingers. Something within the weapon grasps at [Specified 0]'s soul, binding to it.
 
 Some kind of writing glows from the blade.</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>39</ID>
       <DefaultText>[Specified 0] maintains a tight grip on the sword, arms shaking with effort.
 
 Eventually, [Specified 0] regains a measure of focus through the clamoring voices.</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>40</ID>
       <DefaultText>[Specified 0] tries to release the hilt, but for a few seconds, his fingers seem frozen to it. 
 
 He struggles and tugs and at last tears himself free, flying backward and landing in the snow.</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>41</ID>
       <DefaultText>[Specified 0] tries to release the hilt, but for a few seconds, her fingers seem frozen to it. 
 
 She struggles and tugs and at last tears herself free, flying backward and landing in the snow.</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>42</ID>
       <DefaultText>[Specified 0] rises and brushes the snow off, trembling with exhaustion.</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>43</ID>
       <DefaultText>[Brace against the pedestal to pull the estoc out.]</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>44</ID>
       <DefaultText>[Release the estoc.]</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>45</ID>
       <DefaultText>[Release the estoc.]</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>46</ID>
       <DefaultText>[Brace against the pedestal to pull the estoc out.]</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>47</ID>
       <DefaultText>You climb on top of the pedestal and adopt a wide stance for better leverage.</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>48</ID>
       <DefaultText>You try to let go of the hilt, but for a few seconds, your fingers seem frozen to it. 
 
 You struggle and tug and at last tear yourself free, flying backward and landing in the snow.</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>49</ID>
       <DefaultText>After working at the estoc, you're able to pull it free without too much difficulty.</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>50</ID>
       <DefaultText>After working at the estoc, [Specified 0] is able to pull it free without too much difficulty.</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>51</ID>
       <DefaultText>[Specified 0] tries to release the hilt, but for a few seconds, his fingers seem frozen to it. 
 
 He struggles and tugs and at last tears himself free, flying backward and landing in the snow.</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>52</ID>
       <DefaultText>[Specified 0] tries to let go, but something seems to bind your ally's fingers to the hilt. 
 
 After a minute of fruitless struggle, [Specified 0] is still stuck to the estoc.</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>53</ID>
       <DefaultText>[Specified 0] tries to release the hilt, but for a few seconds, her fingers seem frozen to it. 
 
 She struggles and tugs and at last tears herself free, flying backward and landing in the snow.</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>54</ID>
       <DefaultText>[Specified 0] climbs on top of the pedestal and adopts a wide stance for better leverage.</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>55</ID>
       <DefaultText>[Inspect the blade.]</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>56</ID>
       <DefaultText>The blade is of a fine, sturdy steel. Peering closer, [Specified 0] sees part of a poem written along the blade:
 
@@ -348,18 +458,24 @@ Whilst knowledge of his deed stays lodged within his breast.
 But earnest penance heals the sorrowful man
 And worthy actions stay the executioner's hand."</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>57</ID>
       <DefaultText>The blade is of a fine, sturdy steel. It seems odd that someone would have left it in this stone, but [Specified 0] doesn't see anything remarkable about it other than its high quality.</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>58</ID>
       <DefaultText>[Inspect the blade.]</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>59</ID>
       <DefaultText>The blade is of a fine, sturdy steel. Peering closer, you see part of a poem written along the blade:
 
@@ -368,59 +484,78 @@ Whilst knowledge of his deed stays lodged within his breast.
 But earnest penance heals the sorrowful man
 And worthy actions stay the executioner's hand."</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>60</ID>
       <DefaultText>The blade is of a fine, sturdy steel. It seems odd that someone would have left it in this stone, but you don't see anything remarkable about it other than its high quality.</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>61</ID>
       <DefaultText>[Cast Fan of Flames.]</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>62</ID>
       <DefaultText>[Wiggle the estoc loose.]</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>63</ID>
       <DefaultText>Heat radiates from [Specified 0]'s hands, melting the ice on the blade.
 
 This seems to loosen the estoc a little.</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>64</ID>
       <DefaultText>With a few skilled and precise movements, [Specified 0] manages to jostle the blade. 
 
 The hilt pops up a few inches, but the estoc is still tightly wedged in the stone.</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>65</ID>
       <DefaultText>[Cast Fan of Flames.]</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>66</ID>
       <DefaultText>Heat radiates from your hands, melting the ice on the blade.
 
 This seems to loosen the estoc a little.</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>67</ID>
       <DefaultText>[Wiggle the estoc loose.]</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>68</ID>
       <DefaultText>With a few skilled and precise movements, you manage to jostle the blade. 
 
 The hilt pops up a few inches, but the estoc is still tightly wedged in the stone.</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
   </Entries>
 </StringTableFile>

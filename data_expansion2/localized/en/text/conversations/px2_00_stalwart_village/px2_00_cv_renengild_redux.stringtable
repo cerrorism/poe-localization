@@ -1,60 +1,79 @@
 <?xml version="1.0" encoding="utf-8"?>
 <StringTableFile xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
   <Name>conversations\px2_00_stalwart_village\px2_00_cv_renengild_redux</Name>
-  <NextEntryID>1</NextEntryID>
   <EntryCount>10</EntryCount>
   <Entries>
     <Entry>
+      <Language>english</Language>
       <ID>1</ID>
       <DefaultText>"If it isn't the Hero of the White Forge." Renengild nods in greeting. She looks more relaxed than you've ever seen her.
 
 "You come back to check on your handiwork? Or are you just here to wish me a happy retirement?"</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>2</ID>
       <DefaultText>"Why did you retire?"</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>3</ID>
       <DefaultText>""</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>4</ID>
       <DefaultText>"What's on your mind?"</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>12</ID>
       <DefaultText>"And remember, I'm retired now." She winks.</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>13</ID>
       <DefaultText>[Leave] "Farewell."</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>15</ID>
       <DefaultText>"First ogres, then Readcerans, now this? I keep thinking we're due for a real break."</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>16</ID>
       <DefaultText>"You've done it again. Hopefully we can enjoy some real peace now."</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>17</ID>
       <DefaultText>She stretches. "I've had enough of politics and town quarrels for this lifetime. So when Tarfos told me he was tired of the mines, I asked if he was ready to really get his hands dirty."</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>18</ID>
       <DefaultText>She smiles. "Almost feel sorry for the guy."</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
   </Entries>
 </StringTableFile>

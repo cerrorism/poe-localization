@@ -4,36 +4,42 @@
   <EntryCount>13</EntryCount>
   <Entries>
     <Entry>
+      <Language>english</Language>
       <ID>4</ID>
       <DefaultText>A jagged adra pillar rises in front of you, encased in stonework and run through with copper veins. Unintelligible runes cover the panel.</DefaultText>
       <FemaleText />
       <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>6</ID>
       <DefaultText>[Inspect the machine.]</DefaultText>
       <FemaleText />
       <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>10</ID>
       <DefaultText>[Leave.]</DefaultText>
       <FemaleText />
       <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>11</ID>
       <DefaultText>[Choose "End."]</DefaultText>
       <FemaleText />
       <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>12</ID>
       <DefaultText>[Maximize the machine's throttle in hopes of overloading the device.]</DefaultText>
       <FemaleText />
       <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>14</ID>
       <DefaultText>As the command words leave your lips, the dial sinks into the adra under your hand. Something like a thunderclap sounds overhead.
 
@@ -42,6 +48,7 @@ The glow fades from the machine as it falls dormant.</DefaultText>
       <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>15</ID>
       <DefaultText>Muttering a command, you give the dial a violent twist. The moving spires spin faster and faster, wobbling from their axes. The light filling the machine quickly becomes too bright to behold.
 
@@ -50,6 +57,7 @@ You look away and cover your ears, but the thunderous crash that follows shakes 
       <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>21</ID>
       <DefaultText>A sunburst of copper filaments surrounds a dial that looks to be about twice the size of a hen's egg. The filaments cross and diverge, ending in bead-tipped nodes. Each wire has a point of origin somewhere along the edge of the dial.
 
@@ -58,12 +66,14 @@ Runes are inscribed around the dial.</DefaultText>
       <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>27</ID>
       <DefaultText>[Redirect the flow of essence to yourself according to Aldhelm's instructions.]</DefaultText>
       <FemaleText />
       <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>28</ID>
       <DefaultText>A jagged adra pillar rises in front of you, encased in stonework and run through with copper veins. The panel is covered with runes, which you can now understand.
 
@@ -72,18 +82,21 @@ You recognize words for "End," and for "Hold." The dial is currently fixed on "H
       <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>29</ID>
       <DefaultText>[Turn the dial.]</DefaultText>
       <FemaleText />
       <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>30</ID>
       <DefaultText>Nothing happens.</DefaultText>
       <FemaleText />
       <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>31</ID>
       <DefaultText>You look at the copper wires and recall what Aldhelm showed you. You twist the dial to the furthest set of nodes and command the machine to release the essence.
 

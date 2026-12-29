@@ -4,24 +4,28 @@
   <EntryCount>46</EntryCount>
   <Entries>
     <Entry>
+      <Language>english</Language>
       <ID>1</ID>
       <DefaultText>"Stop right there."</DefaultText>
       <FemaleText />
       <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>2</ID>
       <DefaultText>The phantom soldier raises his short sword to your chest. "You're in the wrong city... Inquisitor."</DefaultText>
       <FemaleText />
       <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>3</ID>
       <DefaultText>Trigger Conv Node 3</DefaultText>
       <FemaleText />
       <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>4</ID>
       <DefaultText>"Did you think you wouldn't be recognized here, in your old home? I have seen your trials with my own eyes. I have seen you light pyres with good people tied to them. People I'd known many a year."
 
@@ -30,6 +34,7 @@ He seizes you by the throat, and your airway tightens, whether real or imagined 
       <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>5</ID>
       <DefaultText>"Suros, what are you DOING?"
 
@@ -38,6 +43,7 @@ Startled, the soldier releases you immediately and turns to face the speaker, a 
       <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>6</ID>
       <DefaultText>"If he is so poor an assassin as to approach an armed guard in daylight, I should have nothing to fear. I would hear what this man has to say."
 
@@ -48,90 +54,105 @@ She stares him down until he can no longer face her. He turns away, sour-faced, 
       <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>7</ID>
       <DefaultText>"Why are you here, Inquisitor?"</DefaultText>
       <FemaleText />
       <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>8</ID>
       <DefaultText>"Do I... know you?"</DefaultText>
       <FemaleText />
       <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>9</ID>
       <DefaultText>Iovara's eyes widen as she sees your face for the first time. "My own brother, returned home! I never dreamed this day would come."</DefaultText>
       <FemaleText>Iovara's eyes widen as she sees your face for the first time. "My own sister, returned home! I never dreamed this day would come."</FemaleText>
       <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>10</ID>
       <DefaultText>Iovara's eyes widen as she sees your face for the first time. "Surely this is some trick of my mind. I did not expect to see you again."</DefaultText>
       <FemaleText />
       <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>11</ID>
       <DefaultText>"I had no right to expect it. Not the way we left things."</DefaultText>
       <FemaleText />
       <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>12</ID>
       <DefaultText>[Lie] "I just wanted to see you again."</DefaultText>
       <FemaleText />
       <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>13</ID>
       <DefaultText>[Lie] "I've come to help you in any way I can."</DefaultText>
       <FemaleText />
       <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>14</ID>
       <DefaultText>[Lie] "I've come to believe your teachings to be true."</DefaultText>
       <FemaleText />
       <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>15</ID>
       <DefaultText>[Lie] "The evils I've done in the name of the Inquisition are too great for me to bear. I want to help you to end it."</DefaultText>
       <FemaleText />
       <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>16</ID>
       <DefaultText>"Grand Inquisitor Thaos ix Arkannon dispatched me here to spy on you."</DefaultText>
       <FemaleText />
       <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>17</ID>
       <DefaultText>[Lie] "I hoped we might have a fresh start."</DefaultText>
       <FemaleText />
       <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>18</ID>
       <DefaultText>"A helpful inquisitor. A charming notion. If only all of you were so helpful."</DefaultText>
       <FemaleText />
       <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>19</ID>
       <DefaultText>"I... hoped there might be another reason. But you are here and that is good enough on its own."</DefaultText>
       <FemaleText />
       <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>20</ID>
       <DefaultText>"I realize there may be more to it than that for you, but I can't fault anyone for following their heart."</DefaultText>
       <FemaleText />
       <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>21</ID>
       <DefaultText>"You do realize that when your grand inquisitor told you to convert, he meant for you to convert other people?
 
@@ -140,54 +161,63 @@ She stares him down until he can no longer face her. He turns away, sour-faced, 
       <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>22</ID>
       <DefaultText>"It is... special to have an old pupil return to me. I must have done something right, even after having taught so much that was wrong."</DefaultText>
       <FemaleText />
       <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>23</ID>
       <DefaultText>"I made many mistakes in what I taught you in the past. I hope you will give me the chance to show you I've changed since then."</DefaultText>
       <FemaleText />
       <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>24</ID>
       <DefaultText>"It's good to have an old friend back, all the same. It's lonelier than you might expect, changing your friends for followers."</DefaultText>
       <FemaleText />
       <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>25</ID>
       <DefaultText>Iovara looks at you curiously. "This is a welcome surprise. It's been long since I've seen any of my old friends. And you, of all of them... I never would've expected."</DefaultText>
       <FemaleText />
       <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>26</ID>
       <DefaultText>"Whatever your reasons, I've missed you over all these years. Having you here now, at a time when I'm surrounded by strangers, is a wonderful gift."</DefaultText>
       <FemaleText />
       <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>27</ID>
       <DefaultText>"But there are few things stronger than the bonds of family. I should never have doubted we'd be reunited one day."</DefaultText>
       <FemaleText />
       <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>28</ID>
       <DefaultText>"I thought for sure you were lost to me forever when I learned Thaos had declared an inquisition. It's a great relief to see that our family was not so easily torn apart."</DefaultText>
       <FemaleText />
       <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>29</ID>
       <DefaultText>"If only there were a simple way to do that, short of converting the grand inquisitor himself. But maybe your coming here suggests we are not as far off as I'd thought."</DefaultText>
       <FemaleText />
       <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>30</ID>
       <DefaultText>"So much has happened since then. The Inquisition..."
 
@@ -198,30 +228,35 @@ She looks downward, lost in thought.
       <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>31</ID>
       <DefaultText>"You've put yourself in great danger to do this for my sake. I'd never have asked it of anyone, especially one whose safety means so much to me."</DefaultText>
       <FemaleText />
       <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>32</ID>
       <DefaultText>"I am... surprised you would go to such lengths for me. You know I'd never have asked it of you."</DefaultText>
       <FemaleText />
       <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>33</ID>
       <DefaultText>"Where are you from, Inquisitor?"</DefaultText>
       <FemaleText />
       <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>34</ID>
       <DefaultText>"Around here, actually."</DefaultText>
       <FemaleText />
       <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>35</ID>
       <DefaultText>"Is that so? I meet so few these days. Many of my followers journey from other cities and kingdoms. And most of these soldiers were conscripted from the surrounding countryside.
 
@@ -230,6 +265,7 @@ She looks downward, lost in thought.
       <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>36</ID>
       <DefaultText>She looks harder at you. "I DO remember you. It was years ago, when I was a missionary. Before all this." She shakes her head.
 
@@ -238,18 +274,21 @@ She looks downward, lost in thought.
       <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>37</ID>
       <DefaultText>"Few of my followers are actually from these parts. And the soldiers were mostly conscripted from the countryside. It's a welcome thought to have someone around who knew Creitum in better days."</DefaultText>
       <FemaleText />
       <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>38</ID>
       <DefaultText>"I would like for you to stay here in our camp as my guest."</DefaultText>
       <FemaleText />
       <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>39</ID>
       <DefaultText>No longer able to remain quiet, the soldier approaches Iovara and puts his hand on her shoulder, turning her aside. His voice is hushed but by no means private.
 
@@ -258,6 +297,7 @@ She looks downward, lost in thought.
       <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>40</ID>
       <DefaultText>She brushes his hand away with the calm grace of the resolute. "This is a missionary, same as I was. Taught the wrong things, as I was.
 
@@ -268,6 +308,7 @@ She looks downward, lost in thought.
       <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>41</ID>
       <DefaultText>"We have many former missionaries here. They are our most loyal, our most helpful. Many have died for us. These are not people we should be turning away.
 
@@ -276,6 +317,7 @@ She looks downward, lost in thought.
       <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>42</ID>
       <DefaultText>Iovara doesn't blink. "Are things as desperate as that over there? I'd never have known.
 
@@ -284,24 +326,28 @@ She looks downward, lost in thought.
       <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>43</ID>
       <DefaultText>Iovara beckons you somewhere behind her. "Come. We have much to talk about."</DefaultText>
       <FemaleText />
       <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>44</ID>
       <DefaultText>"An assassin sent by the Inquisition, My Lady. Daring to approach our camp."</DefaultText>
       <FemaleText />
       <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>45</ID>
       <DefaultText>"My Lady, he ADMITS being a spy!"</DefaultText>
       <FemaleText>"My Lady, she ADMITS being a spy!"</FemaleText>
       <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>46</ID>
       <DefaultText>"That should make him less of a threat, wouldn't you agree?
 

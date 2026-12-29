@@ -1,48 +1,63 @@
 <?xml version="1.0" encoding="utf-8"?>
 <StringTableFile xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
   <Name>quests\px1_bounties\px1_03_tsk_boss_gleaming_society</Name>
-  <NextEntryID>1</NextEntryID>
   <EntryCount>8</EntryCount>
   <Entries>
     <Entry>
+      <Language>english</Language>
       <ID>0</ID>
       <DefaultText>Bounty: The Gleaming Society</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>1</ID>
       <DefaultText>Kill Ulmar and take his head.</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>2</ID>
       <DefaultText>Return Ulmar's head to Tealdor.</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>10000</ID>
       <DefaultText>A group of radicals calling themselves the Gleaming Society have been targeting and assassinating political figures in both the Dyrwood and Readceras. A bounty has been put on the head of their leader, Ulmar.</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>10001</ID>
       <DefaultText>There are rumors that the Gleaming Society has taken refuge in the White March to lay low before their next attack. Some say that they can be found around Longwatch Falls, east of Stalwart.</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>10002</ID>
       <DefaultText>Ulmar has been slain. I can return his head to Tealdor for a reward.</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>30000</ID>
       <DefaultText>I claimed the bounty on Ulmar.</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>30001</ID>
       <DefaultText />
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
   </Entries>
 </StringTableFile>
