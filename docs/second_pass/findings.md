@@ -173,3 +173,9 @@ Do not use this file as a complete per-file changelog. Keep entries short and re
 - Read Sevis IDs 17, 20 and 43 together. The leader implies that shooting someone in the back is unsporting. Raolf thinks his aim is in question. Keep the pistol and the front/back contrast explicit in Chinese.
 - Keep the same price and fee language across IDs 18 and 45, including the FemaleText variant. ID 46 refers specifically to an angry drake (亚龙).
 - Blank ZH audit across 1,570 EZ files found seven DefaultText candidates after filtering. The Vithrack leader (33), companion god_chosen (1), sun_in_shadows_end (1–2), sun_in_shadows_intro (1) and Abbey guard mural (15) and outside (12) contain script notes or reserved dialogue. Left blank pending evidence of in-game use.
+
+## Dyrwood — Sid at the Dracogen Inn
+
+- Preserve the setup in ID 43 and the echo in ID 46 (本该是). ID 44 describes the neighbors meeting more often.
+- ID 62 describes attrition over several months. Avoid implying that the surviving forces were wiped out in one battle.
+- IDs 6, 43, 63 and 64 distinguish landed lords from military ranks. Use 塞恩领主 and 塞伊努领主 here. Other conversations sometimes use 子爵 and 女子爵. Check the speaker and title before changing them elsewhere.
