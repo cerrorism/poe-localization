@@ -15,12 +15,14 @@ Examples:
 
 from __future__ import annotations
 
+import json
 import sys
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).parent))
 from lib.paths import EZ_TEXT_DIR, LANGUAGE_REGISTRATION_DIR, PROJECT_ROOT
 from lib.stringtable import (
+    Entry,
     find_sc_file,
     get_en_entries_all_packages,
     merge_entries,
@@ -64,6 +66,14 @@ def create_ez_file(relative_path: str, force: bool = False) -> dict:
     sc_entries = read_stringtable(sc_path) if sc_path else {}
 
     bilingual = not relative_path.startswith("game/")
+    if not bilingual:
+        # Some old SC IDs now refer to unrelated controls in the English build.
+        overrides = Path(__file__).with_name("game_overrides.json")
+        translations = json.loads(overrides.read_text(encoding="utf-8"))
+        for key, text in translations.get(relative_path, {}).items():
+            eid = int(key)
+            sc_entries[eid] = Entry(eid, text)
+
     merged, missing_sc = merge_entries(en_entries, sc_entries, bilingual=bilingual)
     write_stringtable(ez_path, stringtable_name_from_path(relative_path), merged)
 

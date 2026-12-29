@@ -1,43 +1,56 @@
 <?xml version="1.0" encoding="utf-8"?>
 <StringTableFile xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
   <Name>conversations\px2_00_stalwart_village\px2_00_bs_stalwart_reactive</Name>
-  <NextEntryID>1</NextEntryID>
   <EntryCount>7</EntryCount>
   <Entries>
     <Entry>
+      <Language>english</Language>
       <ID>19</ID>
       <DefaultText>"Well met."</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>20</ID>
       <DefaultText>"Pleasure to see you."</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>21</ID>
       <DefaultText>"Do you mind?"</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>22</ID>
       <DefaultText>"Keep your distance."</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>23</ID>
       <DefaultText>"I'm busy."</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>24</ID>
       <DefaultText>"No one knows what to make of you."</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>25</ID>
       <DefaultText>"Ever thought of settling down here?"</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
   </Entries>
 </StringTableFile>

@@ -4,6 +4,7 @@
   <EntryCount>4</EntryCount>
   <Entries>
     <Entry>
+      <Language>english</Language>
       <ID>1</ID>
       <DefaultText>A woman with straw-colored, flyaway hair and a distant gaze raises her arms and delivers her diatribe to the sky. "I told him! I told that hot-tempered fool to let it go and thank the gods that ogre left our house standing! But no." 
 
@@ -12,6 +13,7 @@ She crosses her arms. It's unclear whether she even sees you. "He went on cursin
       <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>2</ID>
       <DefaultText>"And all the while he hardly took care of the poor pigs! Look at this runt." She finally turns to you, holding an undersized piglet. Its pink snout twitches as it looks at you. 
 
@@ -20,12 +22,14 @@ She crosses her arms. It's unclear whether she even sees you. "He went on cursin
       <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>3</ID>
       <DefaultText>"It's a lesson! Always be thankful for what the gods leave you, no matter how little."</DefaultText>
       <FemaleText />
       <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>4</ID>
       <DefaultText>"...but Rumbald, that hollering fool, where did his fury get him? Into an ogre's belly!"</DefaultText>
       <FemaleText />

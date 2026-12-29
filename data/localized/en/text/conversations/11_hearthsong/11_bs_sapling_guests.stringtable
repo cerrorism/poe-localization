@@ -4,6 +4,7 @@
   <EntryCount>3</EntryCount>
   <Entries>
     <Entry>
+      <Language>english</Language>
       <ID>1</ID>
       <DefaultText>"The drinks aren't as strong as the are in the taverns back home."
 </DefaultText>
@@ -11,12 +12,14 @@
       <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>2</ID>
       <DefaultText>"There's an armed vailian woman lingering near one of the guest rooms. What's she waiting for?"</DefaultText>
       <FemaleText />
       <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>3</ID>
       <DefaultText>"A tavern in a tree? Seems a recipe for someone to drunkenly fall to their death."</DefaultText>
       <FemaleText />

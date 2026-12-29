@@ -1,10 +1,10 @@
 <?xml version="1.0" encoding="utf-8"?>
 <StringTableFile xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
   <Name>conversations\px1_03_wilderness\px1_03_cv_cursed_estoc_progression</Name>
-  <NextEntryID>1</NextEntryID>
   <EntryCount>6</EntryCount>
   <Entries>
     <Entry>
+      <Language>english</Language>
       <ID>1</ID>
       <DefaultText>The estoc seems to hum as it nears the Engwithan machine. Something arcs between the steel blade and the adra core of the ancient device.
 
@@ -12,8 +12,10 @@ The voices in the estoc grow quieter, and the weapon feels more powerful.
 
 New writing appears along the blade.</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>2</ID>
       <DefaultText>The loamy soil squishes underfoot, and something invisible seems to rise from it. 
 
@@ -21,28 +23,37 @@ You detect essence, faint and barely perceptible, drifting up from the graveyard
 
 Another verse gleams in the steel.</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>3</ID>
       <DefaultText>A deep and mighty power emanates from the adra pillars. It resonates in the Grey Sleeper.</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>4</ID>
       <DefaultText>[Kneel.]</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>5</ID>
       <DefaultText>[Leave.]</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>6</ID>
       <DefaultText>As you kneel, the voices in the Grey Sleeper reach a low, peaceful harmony. A final surge of energy fills the blade, and the voices fall silent.
 
 You feel the curse snap like rotten cord.</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
   </Entries>
 </StringTableFile>

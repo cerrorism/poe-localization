@@ -4,6 +4,7 @@
   <EntryCount>11</EntryCount>
   <Entries>
     <Entry>
+      <Language>english</Language>
       <ID>1</ID>
       <DefaultText>A haze of essence lingers over the body, as faint and insubstantial as a dust plume in a rider's wake. 
 
@@ -12,6 +13,7 @@ Yet as you draw closer, whispered instructions echo in your ears and anticipatio
       <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>2</ID>
       <DefaultText>In a vision, you see the same stone machine you approached moments ago, but from a different height and angle, as if through different eyes. 
 
@@ -22,12 +24,14 @@ You know suddenly what this will cost you. And you are ready.</DefaultText>
       <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>3</ID>
       <DefaultText>You and your companions take up your positions. You share a final look of affirmation between yourselves. They don't know your name and you don't know theirs, but you know that you're doing the work of the gods together. None of the rest matters.</DefaultText>
       <FemaleText />
       <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>4</ID>
       <DefaultText>Two carved bands of stone in the middle of the machine grind into motion. They rotate in opposite directions, picking up speed until they spin like freshly greased carriage wheels. 
 
@@ -36,18 +40,21 @@ A wind shrieks through the cavern, accelerating with the stone rings. You press 
       <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>5</ID>
       <DefaultText>[Stay.]</DefaultText>
       <FemaleText />
       <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>6</ID>
       <DefaultText>[Leave.]</DefaultText>
       <FemaleText />
       <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>7</ID>
       <DefaultText>Rows of triangular flaps around the machine open like petals. You don't know what's happening in the machine, but you feel a tingling at your extremities. Searing pain spreads through your body, a hot knife separating every tissue and ligament within you.
 
@@ -56,6 +63,7 @@ All the while, it feels as if you're falling toward the machine, your stomach ma
       <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>8</ID>
       <DefaultText>What happens next is too fast to process. 
 
@@ -66,18 +74,21 @@ As you catch your breath, you remember the strange scene you saw outside Cilant 
       <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>9</ID>
       <DefaultText>Looking at the ash scattered across the cavern floor, it is apparent that the Leaden Key has been doing this - whatever it is - all over the Dyrwood.</DefaultText>
       <FemaleText />
       <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>14</ID>
       <DefaultText>Trigger Conv Node 14</DefaultText>
       <FemaleText />
       <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>15</ID>
       <DefaultText>The orders were clear. The effects of the machine in Clîaban Rilag were wearing off - a child had been born not far from Dyrford recently, its soul intact. The machine would need to be reactivated.</DefaultText>
       <FemaleText />

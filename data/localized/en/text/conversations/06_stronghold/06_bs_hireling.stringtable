@@ -4,18 +4,21 @@
   <EntryCount>3</EntryCount>
   <Entries>
     <Entry>
+      <Language>english</Language>
       <ID>1</ID>
       <DefaultText>"Waiting on your orders, m'lord." </DefaultText>
       <FemaleText>"Waiting on your orders, m'lady."</FemaleText>
       <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>2</ID>
       <DefaultText>"Everything seems to be in order." </DefaultText>
       <FemaleText />
       <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>3</ID>
       <DefaultText>"Something you want?" </DefaultText>
       <FemaleText />

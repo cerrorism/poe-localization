@@ -1,24 +1,28 @@
 <?xml version="1.0" encoding="utf-8"?>
 <StringTableFile xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
   <Name>conversations\px1_companions\px1_cm_cv_zahua_intro</Name>
-  <NextEntryID>1</NextEntryID>
   <EntryCount>80</EntryCount>
   <Entries>
     <Entry>
+      <Language>english</Language>
       <ID>1</ID>
       <DefaultText>The man who leapt from the barrel stands facing you, nearly naked save for a loincloth, and drizzled in fish viscera. 
 
 He is covered head-to-toe in scars - tears and punctures and the thorny imprints of lashings. Most are faded, like old memories.</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>2</ID>
       <DefaultText>Despite that, the condition of the man's body is remarkable, the drooping skin at his flanks and elbows the only evidence of his advanced age. 
 
 His face is placid, but the rest of him appears prepared for anything.</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>3</ID>
       <DefaultText>"You must forgive Zahua. I was not expecting you."
 
@@ -26,126 +30,172 @@ He looks you in the eye at first, but his gaze drifts now and then, settling on 
 
 If he is at all flustered, he gives no indication.</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>4</ID>
       <DefaultText>"What were you doing in that barrel?"</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>5</ID>
       <DefaultText>Zahua scratches behind his ear, dismayed.</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>6</ID>
       <DefaultText>"Resting my eyes, I thought. Waiting for the malcachoa to bring me insight."
 
 He shakes his head.</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>7</ID>
       <DefaultText>"It would seem I dozed. A good thing my master was not alive to see it."
 
 Zahua blinks, leaning in to get a better look at you. His enlarged pupils seem to crowd out his pale irises.</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>8</ID>
       <DefaultText>"You have a master, you said?"</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>9</ID>
       <DefaultText>"I still don't understand why you were in that barrel."</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>10</ID>
       <DefaultText>The man traces your inadvertent glance at his scars. He smiles politely.</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>11</ID>
       <DefaultText>"A teacher, not an owner. Zahua is a free man. Well... as free as any of us."</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>12</ID>
       <DefaultText>"I was freeing myself from vanity."</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>13</ID>
       <DefaultText>"Did he say 'sanity' or 'vanity'?"</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>14</ID>
       <DefaultText>"Consider, how can one be vain who is bathed in the smell of dead fish?"
 
 There is a proud glint in his eyes.</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>16</ID>
       <DefaultText>"I don't know."</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>17</ID>
       <DefaultText>"It helps to be this handsome."</DefaultText>
       <FemaleText>"It helps to be this beautiful."</FemaleText>
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>18</ID>
       <DefaultText>"Hard to argue with that."</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>19</ID>
       <DefaultText>"I hardly noticed the smell."</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>20</ID>
       <DefaultText>"The scars are probably just as effective."</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>21</ID>
       <DefaultText>"I had the idea when I passed this way earlier. I am pleased with the results so far."</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>22</ID>
       <DefaultText>He smiles at a woman whose head is swiveled towards him as she passes by, a look of revulsion on her face. Distracted, her toe catches on a stone and she nearly falls on her face.
 
 He claps his hands together.</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>23</ID>
       <DefaultText>He laughs triumphantly. "Yes. Quite pleased."</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>24</ID>
       <DefaultText>"Do you often smear yourself with fish?"</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>25</ID>
       <DefaultText>"Those scars are from battle?"</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>26</ID>
       <DefaultText>He chuckles. "Gods, no! What a way to travel the world."</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>27</ID>
       <DefaultText>"The usual way is to smear yourself with the ashes of the dead. 
 
@@ -153,84 +203,114 @@ He claps his hands together.</DefaultText>
 
 He sniffs the air.</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>28</ID>
       <DefaultText>Zahua glances down at his body.</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>29</ID>
       <DefaultText>"From battle, yes. I left them upon my enemies."
 
 He points at various patches of crisscrossing scars.</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>30</ID>
       <DefaultText>"These were struck against fear. These against pleasure. These against hatred. Those down there against greed and doubt.  And these-"
 
 He points to his face.</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>31</ID>
       <DefaultText>"These were for vanity."</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>32</ID>
       <DefaultText>"You made those scars?"</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>33</ID>
       <DefaultText>"Let me ask about something else."</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>34</ID>
       <DefaultText>"I cannot take credit for all of them. But I did most of the good ones."
 
 His mouth perks.</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>35</ID>
       <DefaultText>"I put them there in battle to remind myself what is real and what is not."</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>36</ID>
       <DefaultText>"Our worst enemies are inventions of the mind. Pleasure. Fear. When we see them for what they are, we become unstoppable."</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>37</ID>
       <DefaultText>"You don't seem like you're from around here."</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>38</ID>
       <DefaultText>"As you wish."</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>39</ID>
       <DefaultText>Trigger Conv Node 39</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>40</ID>
       <DefaultText>"And you have achieved this?"</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>41</ID>
       <DefaultText>"I feel I have been close. But never for more than an instant."</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>42</ID>
       <DefaultText>"In the moment when the pain is sharpest, the world becomes clear.
 
@@ -238,213 +318,292 @@ His mouth perks.</DefaultText>
 
 He gives a slow, assured nod.</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>45</ID>
       <DefaultText>"He carried a call for aid. Seeing that he would find no monks at the monastery, I chose to go in their place."</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>46</ID>
       <DefaultText>"Stalwart hired me as well."</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>47</ID>
       <DefaultText>He shrugs. "I would not say I am hired. I seek no wage and I promise no result."</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>48</ID>
       <DefaultText>"I have chosen a path, and my spoils come from walking it."</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>49</ID>
       <DefaultText>"Farewell."</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>50</ID>
       <DefaultText>"If you seek the White Forge as well, I could use the help of an experienced warrior."</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>51</ID>
       <DefaultText>"Hmm. The cold seems to conquer the smell. Even now, the scent hides itself. 
 
 "Disappointing."</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>53</ID>
       <DefaultText>"If one wishes to swim, it is no time to argue with the current."</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>54</ID>
       <DefaultText>"We both seek to end the threat to Stalwart. I could use the help of an experienced warrior."</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>55</ID>
       <DefaultText>"I could use the help of an experienced warrior."</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>56</ID>
       <DefaultText>"Malcachoa?"</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>57</ID>
       <DefaultText>"A small, white mushroom. I have heard it called 'snowcap' in these lands."</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>58</ID>
       <DefaultText>"It can reveal the true nature of many things."</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>59</ID>
       <DefaultText>"Are you- Are you real?"</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>60</ID>
       <DefaultText>"Yes."</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>61</ID>
       <DefaultText>"No."</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>62</ID>
       <DefaultText>"Now that you ask, I'm not so sure."</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>63</ID>
       <DefaultText>"There is no way to be certain."</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>64</ID>
       <DefaultText>"Of course. I meant no offense. But I find it is best to ask when malcachoa is involved."</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>65</ID>
       <DefaultText>[Lie] "Yes."</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>66</ID>
       <DefaultText>[Lie] "No."</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>67</ID>
       <DefaultText>"Hmm. We shall let the matter rest for now, then. Until the malcachoa wears off."</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>68</ID>
       <DefaultText>"We are here, together, in this moment because a perfect force has willed it. Who is Zahua to argue?"
 
 He looks you squarely in the eyes, and for once, they do not drift.</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>69</ID>
       <DefaultText>"There is something about you... You remind me of him."</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>70</ID>
       <DefaultText>"Hmm. A vision of the malcachoa, then. I was expecting something more unusual. A flaming bird, perhaps, or a talking gemstone."</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>71</ID>
       <DefaultText>"And this fortress, this Durgan's Battery... its people are gone. Zahua would know why."</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>72</ID>
       <DefaultText>"Zahua is no longer young, but in combat he is still the greatest of the Tacan people. It seemed only right that he should go."</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>73</ID>
       <DefaultText>Zahua's face tilts upward, his eyes fixing on the sky. He remains motionless, entranced. At length, he blinks as if awakening and looks back at you.
 
 He shrugs cheerily.</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>74</ID>
       <DefaultText>"I will walk with you so long as the gods wish it so."</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>75</ID>
       <DefaultText>"Let's be on our way."</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>76</ID>
       <DefaultText>"I was visiting a monastery not far from here. I found it empty, but I met a messenger as I left."</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>77</ID>
       <DefaultText>"Your wounds must have caused you to suffer greatly."</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>78</ID>
       <DefaultText>"Of course. I am fortunate to have suffered so much.
 
 "If I did not suffer, I would not aspire to free myself from it."</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>79</ID>
       <DefaultText>"I would wander from one unfulfilling goal to the next - more wealth, a better station. My soul would wither."</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>80</ID>
       <DefaultText>"But to search for a place beyond suffering's reach is to nurture the soul. To harden it against the elements."
 
 He clenches his fists in illustration.</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>81</ID>
       <DefaultText>"Suffering is the greatest gift the gods have given us. Their most beautiful, perfect creation. It is the hand that turns the Wheel."
 
 His eyes gleam as though looking upon an old and beloved friend.</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>83</ID>
       <DefaultText>Trigger Conv Node 83</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>84</ID>
       <DefaultText>Zahua gives you a nod of recognition.</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>85</ID>
       <DefaultText>An uneasy frown settles on his face, almost a wince.</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
   </Entries>
 </StringTableFile>

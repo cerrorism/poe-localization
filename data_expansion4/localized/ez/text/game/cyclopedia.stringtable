@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <StringTableFile xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
   <Name>game\cyclopedia</Name>
-  <EntryCount>338</EntryCount>
+  <EntryCount>341</EntryCount>
   <Entries>
     <Entry>
       <ID>0</ID>
@@ -904,7 +904,7 @@
     </Entry>
     <Entry>
       <ID>140</ID>
-      <DefaultText>高于100的攻击骰就会造成暴击。暴击​会使输出的总伤害增加50%。暴击​叠加​在持续效果（类似于​恶心​或​麻痹）上，会使持续时间增加50%。</DefaultText>
+      <DefaultText>攻击掷骰结果达到或超过[Crit Min Roll]即为暴击。若攻击造成伤害，总伤害提高50%。若攻击附带持续效果（通常为恶心、麻痹等负面状态），其持续时间延长50%。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -916,7 +916,7 @@
     </Entry>
     <Entry>
       <ID>142</ID>
-      <DefaultText>介于16到50之间的攻击骰就会造成擦伤。擦伤会使​伤害​和持续时间降低50%。</DefaultText>
+      <DefaultText>攻击掷骰结果介于[Graze Min Roll]和[Graze Max Roll]之间即为擦伤。擦伤使伤害和效果持续时间均降低50%。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -928,7 +928,7 @@
     </Entry>
     <Entry>
       <ID>144</ID>
-      <DefaultText>介于51到100之间的攻击骰就会造成命中。攻击命中目标时，会造成标准​伤害，且具有标准的持续时间。</DefaultText>
+      <DefaultText>攻击掷骰结果介于[Hit Min Roll]和[Hit Max Roll]之间即为命中。命中时，伤害和效果持续时间均为标准值。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -998,11 +998,11 @@
     </Entry>
     <Entry>
       <ID>154</ID>
-      <DefaultText>《永恒之柱》中的所有攻击都会将攻击者的精准值与下列四项防御属性之一进行对比：格挡（直接近身和远程攻击），强韧（诸如​毒素​和疾病之类的生理系统攻击），反射（效应范围伤害攻击）以及意志（心灵攻击）。
+      <DefaultText>《永恒之柱》中的每次攻击都会将攻击者的精准与目标的四项防御之一进行比较：格挡（直接近战和远程攻击）、强韧（毒素、疾病等侵袭身体的攻击）、反射（范围伤害）或意志（心灵攻击）。
 
-游戏会生成一个位于1到100之间的数字，然后加上精准与防御的差值，得出的便是攻击结果。小于或等于15=失手，16-50=擦伤，51-100=​命中，大于100=​暴击。
+游戏会随机生成一个1到100之间的数，加上精准与防御的差值，得出攻击结果。小于或等于[Miss Max Roll]为失手，[Graze Min Roll]至[Graze Max Roll]为擦伤，[Hit Min Roll]至[Hit Max Roll]为命中，高于[Hit Max Roll]为暴击。
 
-在攻防平衡的情况下，大部分攻击的结果是命中或失手。如果精准高于防御时，更有可能造成暴击。当防御高于精准时，更有可能造成失手。</DefaultText>
+攻防相当时，大多数攻击会命中或造成擦伤。精准高于防御时更容易暴击，防御高于精准时则更容易失手。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -1014,7 +1014,7 @@
     </Entry>
     <Entry>
       <ID>156</ID>
-      <DefaultText>15或以下的攻击骰就会造成失手。失手不会造成​伤害，也不会产生任何状态效果或​熬煎。</DefaultText>
+      <DefaultText>攻击掷骰结果小于或等于[Miss Max Roll]即为失手。失手不会造成伤害，也不会施加任何状态效果或负面状态。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -2225,6 +2225,38 @@
     <Entry>
       <ID>342</ID>
       <DefaultText>沼泽蝠与它们的蝠魔和变异蝠魔亲属有一些生理上的差异。其中最重要的是，沼泽蝠似乎在成熟之后也保持着它们的幼年形态。这给予了成年沼泽蝠飞行能力，但是这限制了它们能够独自打下的猎物类型。因此，沼泽蝠配备有毒性分泌物，喷向它们的受害者。沼泽蝠也会避开它们大型亲属的巨大公共族群。沼泽蝠通常以小群被人发现，经常因为食物，配偶和领土争吵。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>345</ID>
+      <DefaultText>回合制模式</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>346</ID>
+      <DefaultText>施法行动
+
+在回合制模式下，施法行动会消耗角色的行动点。角色会立即开始施放能力，并在本轮稍后完成施放。
+
+自由行动
+
+在回合制模式下，自由行动不消耗行动点。角色在自己的回合内，除了执行一次标准行动或施法行动，还可执行任意次自由行动。
+
+先攻值
+
+在回合制模式下，先攻值决定行动顺序。先攻值越低，角色越早行动，施法也越快完成。
+
+标准行动
+
+在回合制模式下，标准行动最为常见。标准行动会消耗角色本回合的行动点，并立即生效。</DefaultText>
+      <FemaleText/>
+      <GenderNeutralText/>
+    </Entry>
+    <Entry>
+      <ID>347</ID>
+      <DefaultText>在回合制模式下，先攻值决定行动顺序。先攻值越低，角色越早行动，施法也越快完成。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>

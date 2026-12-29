@@ -4,30 +4,35 @@
   <EntryCount>5</EntryCount>
   <Entries>
     <Entry>
+      <Language>english</Language>
       <ID>1</ID>
       <DefaultText>"Greetings, m'lord. Fancy a new blade? Maybe an axe? I've plenty here to take the fancy of any man of action." </DefaultText>
       <FemaleText>"Greetings, m'lady. Fancy a new blade? Maybe an axe? I've plenty here to take the fancy of any woman of action." </FemaleText>
       <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>2</ID>
       <DefaultText>"If it can be used to hurt someone, I have it here for sale." </DefaultText>
       <FemaleText />
       <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>3</ID>
       <DefaultText>"Show me your wares."</DefaultText>
       <FemaleText />
       <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>4</ID>
       <DefaultText>[Leave.]</DefaultText>
       <FemaleText />
       <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>5</ID>
       <DefaultText>"Want to have a look?" </DefaultText>
       <FemaleText />

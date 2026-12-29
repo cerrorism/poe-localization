@@ -4,6 +4,7 @@
   <EntryCount>5</EntryCount>
   <Entries>
     <Entry>
+      <Language>english</Language>
       <ID>1</ID>
       <DefaultText>A broken bridge lies before you. Most of it appears to have crumbled into the river centuries ago, leaving two jagged ledges on either side of the water.
 
@@ -12,24 +13,28 @@ You see a yawning passage into the mountain on the other side. You might be able
       <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>3</ID>
       <DefaultText>[Jump to the other side.]</DefaultText>
       <FemaleText />
       <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>4</ID>
       <DefaultText>[Leave.]</DefaultText>
       <FemaleText />
       <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>5</ID>
       <DefaultText>You clear the gap without incident.</DefaultText>
       <FemaleText />
       <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>6</ID>
       <DefaultText>[SkillCheck 0] misjudges the gap and barely makes it across, spraining a wrist in the process.</DefaultText>
       <FemaleText />

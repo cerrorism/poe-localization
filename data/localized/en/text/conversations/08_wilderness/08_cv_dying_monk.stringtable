@@ -4,6 +4,7 @@
   <EntryCount>36</EntryCount>
   <Entries>
     <Entry>
+      <Language>english</Language>
       <ID>1</ID>
       <DefaultText>"This must be delivered to my order." The monk weakly grasps for his satchel, drawing from it a messenger's scroll case. "Take it!" he rasps, waving the missive at you.
 
@@ -12,18 +13,21 @@
       <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>2</ID>
       <DefaultText>[Open the scroll case.]</DefaultText>
       <FemaleText />
       <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>3</ID>
       <DefaultText>[Stow the scroll case in your pack.]</DefaultText>
       <FemaleText />
       <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>4</ID>
       <DefaultText>The man on the ground gasps for air, clutching his chest as he struggles. On closer examination, you see his red cloak obscures the full extent of his injuries. His face whitens as blood pools around him. "Please. Traveler..."
 
@@ -32,30 +36,35 @@ He reaches out, arduously extending his hand to you.</DefaultText>
       <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>6</ID>
       <DefaultText>"What happened?"</DefaultText>
       <FemaleText />
       <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>7</ID>
       <DefaultText>"Be still, allow me to tend your wounds - or at least ease the pain."</DefaultText>
       <FemaleText />
       <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>8</ID>
       <DefaultText>"I'm not going to lie, your wounds look too severe to be helped."</DefaultText>
       <FemaleText />
       <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>9</ID>
       <DefaultText>[Put him out of his misery.] "This will be quick."</DefaultText>
       <FemaleText />
       <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>10</ID>
       <DefaultText>"Forgetful - so careless," he mutters, blood seeping from his lips. "Cuts on my knuckles from... from morning's practice." He holds his blood-soaked hand out in front of him. "The stelgaers - they smelled the blood on me, thought they found their next meal."
 
@@ -64,54 +73,63 @@ The man reaches down to clutch his left leg, his finger running along a jagged l
       <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>11</ID>
       <DefaultText>As you move close to help, the monk places his hand on yours, and gently rebuffs your efforts with his remaining strength. "Your intentions are kind, but I must embrace my suffering, and ready my soul for its next journey."</DefaultText>
       <FemaleText />
       <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>13</ID>
       <DefaultText>"No!" The monk holds up his hands, but the effort throws him into another coughing fit. "I wish to embrace my suffering until my final breath!"</DefaultText>
       <FemaleText />
       <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>16</ID>
       <DefaultText>The wax seals break easily under your fingers as you pry open the scroll case. You unroll the scroll, seeing an official watermark through the delicate parchment.</DefaultText>
       <FemaleText />
       <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>18</ID>
       <DefaultText>As you lean in, you hear no breathing. See no movement. Gently you close the monk's eyes before you glance at the mysterious package at your feet. The wooden scroll case is a bit dirty, but you can clearly see five wax seals running the length of the case.</DefaultText>
       <FemaleText />
       <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>19</ID>
       <DefaultText>[Leave him.]</DefaultText>
       <FemaleText />
       <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>20</ID>
       <DefaultText>"It's so cold..."</DefaultText>
       <FemaleText />
       <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>21</ID>
       <DefaultText>"Please, help... me."</DefaultText>
       <FemaleText />
       <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>22</ID>
       <DefaultText>[Examine the scroll case.]</DefaultText>
       <FemaleText />
       <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>23</ID>
       <DefaultText>The scroll case is crafted of darkly-stained oak in the likeness of a thin tower. Along its length, five wax seals adorn the case, each with its own symbol: a small flame, an open palm, a crescent moon, a shining sun, and a balanced scale.
 
@@ -120,12 +138,14 @@ The seals would more than likely break if you were to try and open the case.</De
       <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>24</ID>
       <DefaultText>Bank Node 24</DefaultText>
       <FemaleText />
       <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>25</ID>
       <DefaultText>The man lets out a long sigh and smiles at you with a slow, knowing nod.
 
@@ -134,6 +154,7 @@ The seals would more than likely break if you were to try and open the case.</De
       <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>26</ID>
       <DefaultText>The man stares at you intently for several moments before his eyes widen in recognition.
 
@@ -142,6 +163,7 @@ The seals would more than likely break if you were to try and open the case.</De
       <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>27</ID>
       <DefaultText>Through the pain, the man cracks a slight smile. "We know of you!" he yelps with excitement, the effort leaves him wheezing.
 
@@ -150,6 +172,7 @@ The seals would more than likely break if you were to try and open the case.</De
       <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>28</ID>
       <DefaultText>The man eyes you with a glimmer of recognition. "You... you are the Watcher! I am told you are dishonest, manipulative... but you are-" the man bites his lip, shaking as a wave of spasms rock his body.
 
@@ -158,12 +181,14 @@ The seals would more than likely break if you were to try and open the case.</De
       <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>30</ID>
       <DefaultText>"This is but mere suffering. Transcend the pain and draw strength from your injuries."</DefaultText>
       <FemaleText />
       <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>31</ID>
       <DefaultText>A pained smile creeps across the man's face. "I would comply, brother, but my injuries are too severe.
 
@@ -174,24 +199,28 @@ The seals would more than likely break if you were to try and open the case.</De
       <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>32</ID>
       <DefaultText>[Help the man get to his feet.]</DefaultText>
       <FemaleText />
       <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>33</ID>
       <DefaultText>"No!" he moans, slumping out of your grip. "Do not trouble yourself. This body is a ruined shell, but my soul will live on - that is all that matters."</DefaultText>
       <FemaleText />
       <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>34</ID>
       <DefaultText>"Tell me of your mission."</DefaultText>
       <FemaleText />
       <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>35</ID>
       <DefaultText>"Wait! Where-" he clutches his chest, blood oozing from the wound beneath his fingers. "Where are you going? Please, I need your help! This letter must-"
 
@@ -200,6 +229,7 @@ Blood erupts from the man's mouth, his body twitching as he drowns in his own hu
       <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>36</ID>
       <DefaultText>"I almost-" he points to a blood-soaked satchel laying next to him, "-made it. Almost delivered the message."
 
@@ -208,12 +238,14 @@ He locks eyes with you, "Please, carry this message the rest of the way."</Defau
       <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>37</ID>
       <DefaultText>He nods, "I have born upon my flesh countless injuries - and I know this time, I will not recover. The long walk of my life concludes here... but my soul is prepared."</DefaultText>
       <FemaleText />
       <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>38</ID>
       <DefaultText>"Do not open it!" his cries out, his voice cracking. "The contents are for my brothers only. If the seal is broken, they will-"
 
@@ -222,12 +254,14 @@ Blood erupts from the man's mouth, streams of red, oozing down his neck. His hea
       <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>39</ID>
       <DefaultText>[Very, VERY carefully open the scroll case, attempting to not break the seals.]</DefaultText>
       <FemaleText />
       <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>40</ID>
       <DefaultText>With a measured hand, you very slowly massage the wax seals until you feel each seal slowly give way without cracking. When you are done, each seal appears visibly intact, and only a small application of heat is needed to reseal the container and hide any evidence of tampering.
 
@@ -236,12 +270,14 @@ Before doing so, you read the scroll contained within...</DefaultText>
       <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>41</ID>
       <DefaultText>Rejoice, seekers. The judicious application of pain has loosened the tongue of our informant. The artifact we seek has recently been moved to Elm's Reach - it should be secured in a residence near the entrance of the settlement. The informant suggested it is likely stashed away under the floor. We have endured much in our pursuit of this hallowed relic - soon our efforts will come to fruition. The council of Archmartyrs awaits your triumphant return. Do not fail us.</DefaultText>
       <FemaleText />
       <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>42</ID>
       <DefaultText>You place the scroll case in your pack and venture onward.</DefaultText>
       <FemaleText />

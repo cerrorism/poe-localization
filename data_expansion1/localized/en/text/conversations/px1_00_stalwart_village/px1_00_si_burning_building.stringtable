@@ -1,1357 +1,1854 @@
 <?xml version="1.0" encoding="utf-8"?>
 <StringTableFile xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
   <Name>conversations\px1_00_stalwart_village\px1_00_si_burning_building</Name>
-  <NextEntryID>1</NextEntryID>
   <EntryCount>249</EntryCount>
   <Entries>
     <Entry>
+      <Language>english</Language>
       <ID>1</ID>
       <DefaultText>[Specified 0] leaps over the burning threshold, plunging out of sight behind a wall of smoke. 
 
 Inside the house, fire has pitted the walls and beams, and a thick haze rolls through the building. It is hard to see even a few feet ahead, save for the occasional glimpse of glowing embers.</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>2</ID>
       <DefaultText>Continue forward.</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>3</ID>
       <DefaultText>Crouch down to avoid the smoke.</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>4</ID>
       <DefaultText>[Retreat to the exit.]</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>5</ID>
       <DefaultText>The air is thick with acrid black smoke, but [Specified 0] presses on regardless, using a hand to filter the worst of it.</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>6</ID>
       <DefaultText>The air is thick with dark, billowing smoke. Tears stream from [Specified 0]'s eyes as the fire rages on, and the rippling heat of the blaze makes every breath painful.</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>7</ID>
       <DefaultText>[Specified 0] moves onward, through a haze of heat and soot. The hut groans and shifts as the blaze grows.</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>8</ID>
       <DefaultText>Above, a beam begins to sag, threatening to crash down into the corridor. From just ahead comes the faint sound of a voice, calling for help.</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>9</ID>
       <DefaultText>As the beam overhead finally gives way, [Specified 0] sprints forward and into a graceful roll, avoiding the burning logs that come crashing down.</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>10</ID>
       <DefaultText>Looking around quickly, [Specified 0] notices a piece of fallen timber that seems just tall enough to work. [Specified 0] heaves it up, and sets it against the sagging beam. 
 
 The makeshift prop holds for the moment, allowing safe passage.</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>11</ID>
       <DefaultText>[Prop up the beam with another log.]</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>12</ID>
       <DefaultText>[Run past.]</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>13</ID>
       <DefaultText>With a mighty groan, the burning beam comes crashing down. Caught off guard, [Specified 0] is pinned beneath the heavy log.</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>14</ID>
       <DefaultText>The air is thick with acrid black smoke. The smoke leaves [Specified 0] coughing and fatigued.</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>15</ID>
       <DefaultText>[Give up.] </DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>16</ID>
       <DefaultText>Looking around quickly, [Specified 0] notices a piece of fallen timber that seems just long enough to work. 
 
 However, the log proves too heavy to lift, and [Specified 0] struggles to drag it into place.</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>17</ID>
       <DefaultText>The air is thick with acrid black smoke. Tears stream from [Specified 0]'s eyes, and it becomes difficult to walk as fatigue sets in.</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>18</ID>
       <DefaultText>A beam overhead suddenly gives way with a crack. [Specified 0] sprints forward and into a graceful roll, avoiding the burning debris that comes crashing down.</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>19</ID>
       <DefaultText>Pressing forward, [Specified 0] comes at last to a wider room. To the left is a man, the source of the faint cries for help. He stands trapped behind a curtain of flame, arms raised to ward off the heat. It may be impossible to reach him without quenching the fires first.
 
 To the right, a woman lies unconscious beneath what appears to have once been the roof. She's small, but the rubble trapping her looks heavy. Smoke winds its way up and out into the open air, obscuring all sight of the outside.</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>20</ID>
       <DefaultText>[Try to lift the rubble off the woman.]</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>21</ID>
       <DefaultText>[Use a prybar to clear the rubble.] </DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>22</ID>
       <DefaultText>[Keep trying.]</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>23</ID>
       <DefaultText>The crossbeam has provided the woman with some protection against the scattered debris that fell alongside it. But the beam itself is now weighted down. 
 
 [Specified 0] grips the end of the beam and, using every ounce of strength, strains to lift it clear. After a period of fruitless struggle, the beam finally begins to rise by slow degrees.</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>24</ID>
       <DefaultText>The crossbeam has provided the woman with some protection against the scattered debris that fell alongside it. But the beam itself is now weighted down. 
 
 [Specified 0] grips the end of the beam and, using every ounce of strength, strains to lift it clear. The beam shifts slightly. </DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>25</ID>
       <DefaultText>With one great and final effort, [Specified 0] heaves the last of the rubble clear of the woman.</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>26</ID>
       <DefaultText>[Use the chant of "Rime and Frost".]</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>27</ID>
       <DefaultText>[Cast the spell of Chill Fog upon the flames.]</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>28</ID>
       <DefaultText>[Cast the spell of Winter Wind upon the flames.]</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>29</ID>
       <DefaultText>[Specified 0] fights to remain conscious, but exhaustion and lack of air do their work. [Specified 0] is soon overwhelmed, and collapses to the ground. Darkness descends.</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>30</ID>
       <DefaultText>In the hazy state of unconsciousness that follows, the sounds of shouting and the crash of burning timber drift in and out of hearing.
 
  [Specified 0] wakes some time later to find [SkillCheck 0] standing nearby, having dragged [Specified 0] to safety. </DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>31</ID>
       <DefaultText>With no allies to call upon, you have no one to rescue you from the consequences of your heroic attempt. The villagers of Stalwart can only look on in horror.
 
 In the end, death comes upon you quietly, for you succumb to the smoke long before the fire finds you. The Watcher's tale ends here.</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>32</ID>
       <DefaultText>In the hazy state of unconsciousness that follows, the sounds of shouting and the crash of burning timber drift in and out of hearing.
 
 [Specified 0] wakes some time later to find [SkillCheck 1] standing nearby, having dragged [Specified 0] to safety. </DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>33</ID>
       <DefaultText>Despite every effort, [Specified 0] is unable to push the beam aside. The impact has left [Specified 0] winded, and the debris is far too heavy.</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>34</ID>
       <DefaultText>[Wait for the beam to fall.]</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>35</ID>
       <DefaultText>Plumes of smoke are dragged down as the beam plummets and lands in a burst of embers. Smoke stings [Specified 0]'s eyes, and fouls every inhale with soot.</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>36</ID>
       <DefaultText>Even reeling from the impact, [Specified 0] is still able to heave the debris away with relative ease. [Specified 0] gets back upright, a little winded from the ordeal.</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>37</ID>
       <DefaultText>[Stop and examine the situation to the left.]</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>38</ID>
       <DefaultText>[Specified 0] attempts to begin chanting, but the smoke has done its work. Every word comes out a strangled wheeze, and in time all attempts devolve into fruitless coughing fits.</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>39</ID>
       <DefaultText>Though the smoke makes all speech an exercise in endurance, [Specified 0] is able to keep chanting long enough to pass through the flames. 
 
 The frost magic smothers the fires, and provides a merciful break in the stifling heat.</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>40</ID>
       <DefaultText>[Specified 0] sets the prybar against a section of the crossbeam and, using every ounce of strength, strains to lift it clear. 
 
 After a period of fruitless struggle, the beam finally begins to rise by slow degrees.</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>41</ID>
       <DefaultText>[Stop and examine the situation to the right.]</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>42</ID>
       <DefaultText>"Help! Please, help me here!" 
 
 A man, dressed in the haphazard armor of a local guard, stands trapped at one side of the house. Fire has worked its way across the floorboards, blocking all escape.</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>43</ID>
       <DefaultText>This woman is trapped beneath a considerable amount of rubble, including a heavy crossbeam. A purpling bruise on her temple suggests that she was struck as the debris fell.
 
 On her outflung hand, you can just make out the glint of a ring.</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>44</ID>
       <DefaultText>[Take the ring.] </DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>45</ID>
       <DefaultText>[Specified 0] pries the ring from the woman's finger, and tucks it away.</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>46</ID>
       <DefaultText>[Specified 0] concentrates on the sequence of words that will summon forth frost magic. 
 
 Under the chilly onslaught, the fires subside, providing a narrow escape route for the guard.</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>47</ID>
       <DefaultText>[Specified 0] sets the log back down, and the heap of rubble shifts back into place. </DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>48</ID>
       <DefaultText>After a period of fruitless struggle, the beam finally begins to rise by slow degrees.</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>49</ID>
       <DefaultText>Despite every effort, [Specified 0] is unable to move the beam any further.</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>50</ID>
       <DefaultText>"Gods bless you. I thought that was the end. Come on- we should both get clear of this place!" 
 
 He runs past [Specified 0], making a dash for the exit.</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>51</ID>
       <DefaultText>Though still unconscious, the woman is free of the rubble, and can now be moved.</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>52</ID>
       <DefaultText>[Carry the woman out.]</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>53</ID>
       <DefaultText>[Specified 0] approaches the other victim.</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>54</ID>
       <DefaultText>[Turn away to help the woman.]</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>55</ID>
       <DefaultText>[Turn away to help the man.]</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>56</ID>
       <DefaultText>[Specified 0] approaches the other victim.</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>57</ID>
       <DefaultText>The woman is of a slight frame, and carrying her proves easier than freeing her from the rubble. [Specified 0] hoists her carefully onto a shoulder.</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>58</ID>
       <DefaultText>Keeping a firm hold upon the unconscious woman, [Specified 0] turns for the exit. </DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>59</ID>
       <DefaultText>[Specified 0] turns for the exit, intent on escape. </DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>60</ID>
       <DefaultText>[Specified 0] turns to race for the exit, pushing past the smoke and flames and out into the mountain air. </DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>61</ID>
       <DefaultText>[Specified 0] clears the fallen beam with easy grace, avoiding the scattered embers and debris underfoot. </DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>62</ID>
       <DefaultText>[Specified 0] races past the unsteady beam for a second time. The timbers crash down a scant few seconds after [Specified 0] passes through.</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>63</ID>
       <DefaultText>Eyesight fouled by smoke, [Specified 0] stumbles on the debris scattered underfoot.</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>64</ID>
       <DefaultText>[Specified 0] clambers over the fallen beam with easy grace, avoiding the scattered embers and debris underfoot. </DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>65</ID>
       <DefaultText>The smoke clouds [Specified 0]'s vision and makes it difficult to breathe, but [Specified 0] staggers onward.</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>66</ID>
       <DefaultText>You leap over the burning threshold, plunging past a veil of smoke. 
 
 Inside the house, fire has pitted the walls and beams, and a thick haze rolls through the building. It is hard to see even a few feet ahead, save for the occasional glimpse of glowing embers.</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>67</ID>
       <DefaultText>Through the hut's threshold, you can see only billowing smoke. Fire roars as it climbs the timbers.
 
 The air feels thick and hot, and the building is a maze of flame. Withstanding the smoke and navigating the fire will be a challenge.</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>68</ID>
       <DefaultText>Enter the burning hut yourself.</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>69</ID>
       <DefaultText>Send [Slot 0].</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>70</ID>
       <DefaultText>Send [Slot 1].</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>71</ID>
       <DefaultText>Send [Slot 2].</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>72</ID>
       <DefaultText>Send [Slot 3].</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>73</ID>
       <DefaultText>Send [Slot 4].</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>74</ID>
       <DefaultText>Send [Slot 5].</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>75</ID>
       <DefaultText>Leave.</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>76</ID>
       <DefaultText>[Specified 0]'s vast reserves of endurance have dwindled, and escape has become critical.</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>77</ID>
       <DefaultText>"So, you aren't just a looter, then!" He gives a relieved laugh.
 
 "Thank you, whatever your reasons. Come on- we should both get clear of this place." He starts to move past [Specified 0], eager to be free. </DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>78</ID>
       <DefaultText>[Kick the man in the face.]</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>79</ID>
       <DefaultText>Catching him entirely off guard with this sudden violence, [Specified 0] lands a heavy kick. The man immediately crumples to the floor, landing like a sack of grain. </DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>80</ID>
       <DefaultText>[Push the beam away.]</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>82</ID>
       <DefaultText>[Call for help.]</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>83</ID>
       <DefaultText>[Do nothing.]</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>84</ID>
       <DefaultText>You shout for help, but the roar of the fire drowns out your weakened cries. It is soon clear that nobody is coming. </DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>85</ID>
       <DefaultText>The air is thick with acrid black smoke, but [Specified 0] is undaunted, striding forward without noticeable effect.</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>86</ID>
       <DefaultText>The stifling heat, the smoke, and the weight upon [Specified 0]'s shoulders all prove to be serious distractions. 
 
 But [Specified 0] manages to maintain focus, and soon feels the familiar chill of frost magic. The fires subside, providing a narrow escape route for the guard.</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>87</ID>
       <DefaultText>[Specified 0] tries to concentrate upon the sequence of words that will summon forth frost magic. 
 
 But the stifling heat, the smoke, and the literal weight upon [Specified 0]'s shoulders all prove to be serious distractions, and the spell never materializes.</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>88</ID>
       <DefaultText>[Specified 0] is rapidly losing strength, sustained only by vast reserves of endurance. With every passing moment, escape becomes more unlikely.</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>89</ID>
       <DefaultText>Beset by smoke-clogged air, blistering heat and burning debris, [Specified 0] is rapidly losing strength. With every passing moment, survival becomes more unlikely. </DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>90</ID>
       <DefaultText>Beset by smoke-clogged air and burning debris, [Specified 0] finds the ordeal taking its toll. Still [Specified 0] presses on, determined.</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>91</ID>
       <DefaultText>The ordeal has taken a meager toll, but [Specified 0] has fared well, retaining enough energy to press on. </DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>92</ID>
       <DefaultText>Despite the surrounding chaos, [Specified 0] has survived largely unharmed. </DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>93</ID>
       <DefaultText>[Specified 0] moves easily through the burning house, thus far unharmed.</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>94</ID>
       <DefaultText>[Pick her back up.]</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>95</ID>
       <DefaultText>[Leave her and rush to the exit.]</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>96</ID>
       <DefaultText>[Specified 0] drops the woman, who lands on the floor with a loud thump.</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>97</ID>
       <DefaultText>[Specified 0] bends to retrieve the woman once more, hefting her onto a shoulder. This time the effort saps considerably more energy. </DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>98</ID>
       <DefaultText>Beset by smoke-clogged air and burning debris, [Specified 0] struggles to keep upright as the ordeal takes its toll.</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>99</ID>
       <DefaultText>At last, [Specified 0] comes to the door, rushing out of the blaze and into the mountain air. </DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>100</ID>
       <DefaultText>The smoke clouds [Specified 0]'s vision and makes it difficult to breath.  [Specified 0] takes in the toxic gases pushing the rest of the way to the exit.</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>101</ID>
       <DefaultText>[Continue forward.]</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>102</ID>
       <DefaultText>[Crouch down to avoid the smoke.]</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>103</ID>
       <DefaultText>[Retreat to the exit.]</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>104</ID>
       <DefaultText>The air is thick with acrid black smoke, but you are undaunted, striding forward without noticeable effect. </DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>105</ID>
       <DefaultText>The air is thick with acrid black smoke, but you press on regardless, using a hand to filter the worst of it.  </DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>106</ID>
       <DefaultText>The air is thick with acrid black smoke. The smoke leaves you coughing and fatigued. </DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>107</ID>
       <DefaultText>The air is thick with acrid black smoke. Tears stream from your eyes, and it becomes difficult to walk as fatigue sets in.</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>108</ID>
       <DefaultText>The roof of this hut is almost entirely enveloped in flames, lighting the snow in stark orange hues. Several beams have been reduced to ember-dotted husks. </DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>110</ID>
       <DefaultText>In the hazy state of unconsciousness that follows, the sounds of shouting and the crash of burning timber drift in and out of your hearing.
 
 You wake some time later upon the cold snow, with a villager standing over you with an expression of concern. The house, nearby, is now little more than a bonfire, wholly consumed by the flames.</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>112</ID>
       <DefaultText>The air is thick with dark, billowing smoke. Tears stream from your eyes as the fire rages on, and the rippling heat of the blaze makes every breath painful. </DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>113</ID>
       <DefaultText>You move onward, through a haze of heat and soot. The hut groans and shifts as the blaze grows.</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>114</ID>
       <DefaultText>You fight to remain conscious, but exhaustion and lack of air do their work. You are soon overwhelmed, and collapse to the ground. Darkness descends.</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>115</ID>
       <DefaultText>In the hazy state of unconsciousness that follows, the sounds of shouting and the crash of burning timber drift in and out of your hearing.
 
  You wake some time later to find [SkillCheck 0] standing nearby, having dragged you to safety. </DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>116</ID>
       <DefaultText>In the hazy state of unconsciousness that follows, the sounds of shouting and the crash of burning timber drift in and out of your hearing.
 
 You wake some time later to find [SkillCheck 1] standing nearby, having dragged you to safety. </DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>117</ID>
       <DefaultText>With no allies to call upon, you have no one to rescue you from the consequences of your heroic attempt. The villagers of Stalwart can only look on in horror.
 
 In the end, death comes upon you quietly, for you succumb to the smoke long before the fire finds you. The Watcher's tale ends here.</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>118</ID>
       <DefaultText>In the hazy state of unconsciousness that follows, the sounds of shouting and the crash of burning timber drift in and out of your hearing.
 
 You wake some time later upon the cold snow, with a villager standing over you with an expression of concern. The house, nearby, is now little more than a bonfire, wholly consumed by the flames.</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>119</ID>
       <DefaultText>Above, a beam begins to sag, threatening to crash down into the corridor. From just ahead comes the faint sound of a voice, calling for help.</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>120</ID>
       <DefaultText>A beam overhead suddenly gives way with a crack. You sprint forward and into a graceful roll, avoiding the burning debris that comes crashing down. </DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>121</ID>
       <DefaultText>[Wait for the beam to fall.]</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>122</ID>
       <DefaultText>[Run past.]</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>123</ID>
       <DefaultText>[Prop up the beam with another log.]</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>124</ID>
       <DefaultText>Plumes of smoke are dragged down as the beam plummets and lands in a burst of embers. Smoke stings your eyes, and fouls every inhale with soot.</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>125</ID>
       <DefaultText>As the beam overhead finally gives way, you sprint forward and into a graceful roll, avoiding the burning logs that come crashing down.</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>126</ID>
       <DefaultText>With a mighty groan, the burning beam comes crashing down. Caught off guard, you are pinned beneath the heavy log.</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>127</ID>
       <DefaultText>[Push the beam away.]</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>128</ID>
       <DefaultText>[Call for help.]</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>129</ID>
       <DefaultText>[Do nothing.]</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>130</ID>
       <DefaultText>Even reeling from the impact, you are still able to heave the debris away with relative ease. You get back on your feet, a little winded from the ordeal.</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>131</ID>
       <DefaultText>Despite every effort, you are unable to push the beam aside. The impact has left you winded, and the debris is far too heavy.</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>132</ID>
       <DefaultText>Pressing forward, you come at last to a wider room. To the left is a man, the source of the faint cries for help. He stands trapped behind a curtain of flame, arms raised to ward off the heat. It may be impossible to reach him without quenching the fires first.
 
 To the right, a woman lies unconscious beneath what appears to have once been the roof. She's small, but the rubble trapping her looks heavy. Smoke winds its way up and out into the open air, obscuring all sight of the outside.</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>133</ID>
       <DefaultText>Looking around quickly, you notice a piece of fallen timber that seems just tall enough to work. You heave it up, and sets it against the sagging beam. 
 
 The makeshift prop holds for the moment, allowing safe passage.</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>134</ID>
       <DefaultText>Looking around quickly, you notice a piece of fallen timber that seems just long enough to work. 
 
 However, the log proves too heavy to lift, and you struggle to drag it into place.</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>135</ID>
       <DefaultText>[Stop and examine the situation to the left.]</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>136</ID>
       <DefaultText>[Stop and examine the situation to the right.]</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>137</ID>
       <DefaultText>"Help! Please, help me here!" 
 
 A man, dressed in the haphazard armor of a local guard, stands trapped at one side of the house. Fire has worked its way across the floorboards, blocking all escape.</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>138</ID>
       <DefaultText>[Use the chant of "Rime and Frost."]</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>139</ID>
       <DefaultText>[Cast the spell of Winter Wind upon the flames.]</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>140</ID>
       <DefaultText>[Cast the spell of Chill Fog upon the flames.]</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>141</ID>
       <DefaultText>[Turn away to help the woman.]</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>142</ID>
       <DefaultText>You attempt to begin chanting, but the smoke has done its work. Every word comes out a strangled wheeze, and in time all attempts devolve into fruitless coughing fits.</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>143</ID>
       <DefaultText>Though the smoke makes all speech an exercise in endurance, you are able to keep chanting long enough to pass through the flames. 
 
 The frost magic smothers the fires, and provides a merciful break in the stifling heat.</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>144</ID>
       <DefaultText>"So, you aren't just a looter, then!" He gives a relieved laugh.
 
 "Thank you, whatever your reasons. Come on- we should both get clear of this place." He starts to move past you, eager to be free. </DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>145</ID>
       <DefaultText>"Gods bless you. I thought that was the end. Come on- we should both get clear of this place!" 
 
 He runs past you, making a dash for the exit.</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>146</ID>
       <DefaultText>[Kick the man in the face.]</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>147</ID>
       <DefaultText>Catching him entirely off guard with this sudden violence, you land a heavy kick. The man immediately crumples to the floor, landing like a sack of grain. </DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>148</ID>
       <DefaultText>The stifling heat, the smoke, and the weight upon your shoulders all prove to be serious distractions. 
 
 But you manage to maintain focus, and soon feels the familiar chill of frost magic. The fires subside, providing a narrow escape route for the guard.</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>149</ID>
       <DefaultText>You try to concentrate upon the sequence of words that will summon forth frost magic.
 
 But the stifling heat, the smoke, and the literal weight upon your shoulders all prove to be serious distractions, and the spell never materializes.</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>150</ID>
       <DefaultText>You concentrate on the sequence of words that will summon forth frost magic. 
 
 Under the chilly onslaught, the fires subside, providing a narrow escape route for the guard.</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>151</ID>
       <DefaultText>You approach the other victim.</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>152</ID>
       <DefaultText>This woman is trapped beneath a considerable amount of rubble, including a heavy crossbeam. A purpling bruise on her temple suggests that she was struck as the debris fell.
 
 On her outflung hand, you can just make out the glint of a ring.</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>153</ID>
       <DefaultText>[Try to lift the rubble off the woman.]</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>154</ID>
       <DefaultText>[Use a prybar to clear the rubble.]</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>155</ID>
       <DefaultText>[Take the ring.]</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>156</ID>
       <DefaultText>[Turn away to help the man.]</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>157</ID>
       <DefaultText>You approach the other victim.</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>158</ID>
       <DefaultText>The crossbeam has provided the woman with some protection against the scattered debris that fell alongside it. But the beam itself is now weighted down. 
 
 You grip the end of the beam and, using every ounce of strength, strain to lift it clear. After a period of fruitless struggle, the beam finally begins to rise by slow degrees.</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>159</ID>
       <DefaultText>The crossbeam has provided the woman with some protection against the scattered debris that fell alongside it. But the beam itself is now weighted down. 
 
 You grip the end of the beam and, using every ounce of strength, strain to lift it clear. The beam shifts slightly. </DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>160</ID>
       <DefaultText>With one great and final effort, you heave the last of the rubble clear of the woman.</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>161</ID>
       <DefaultText>Though still unconscious, the woman is free of the rubble, and can now be moved.</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>162</ID>
       <DefaultText>[Carry the woman out.]</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>163</ID>
       <DefaultText>The woman is of a slight frame, and carrying her proves easier than freeing her from the rubble. You hoist her carefully onto your shoulder.</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>164</ID>
       <DefaultText>[Keep trying.]</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>165</ID>
       <DefaultText>[Give up.]</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>166</ID>
       <DefaultText>After a period of fruitless struggle, the beam finally begins to rise by slow degrees.</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>167</ID>
       <DefaultText>Despite every effort, you are unable to move the beam any further.</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>168</ID>
       <DefaultText>You set the log back down, and the heap of rubble shifts back into place. </DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>169</ID>
       <DefaultText>You set the prybar against a section of the crossbeam and, using every ounce of strength, strains to lift it clear. 
 
 After a period of fruitless struggle, the beam finally begins to rise by slow degrees.</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>170</ID>
       <DefaultText>You pry the ring from the woman's finger, and tuck it away.</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>171</ID>
       <DefaultText>Your vast reserves of endurance have dwindled, and escape has become critical.</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>172</ID>
       <DefaultText>You are rapidly losing strength, sustained only by vast reserves of endurance. With every passing moment, escape becomes more unlikely.</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>173</ID>
       <DefaultText>Beset by smoke-clogged air and burning debris, you struggle to keep upright as the ordeal takes its toll.</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>174</ID>
       <DefaultText>Beset by smoke-clogged air, blistering heat and burning debris, you are rapidly losing strength. With every passing moment, survival becomes more unlikely. </DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>175</ID>
       <DefaultText>Beset by smoke-clogged air and burning debris, you find the ordeal taking its toll. Still you press on, determined. </DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>176</ID>
       <DefaultText>The ordeal has taken a meager toll, but you have fared well, retaining enough energy to press on. </DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>177</ID>
       <DefaultText>Despite the surrounding chaos, you have survived largely unharmed. </DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>178</ID>
       <DefaultText>You move easily through the burning house, thus far unharmed.</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>179</ID>
       <DefaultText>Keeping a firm hold upon the unconscious woman, you turn for the exit. </DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>180</ID>
       <DefaultText>You turn for the exit, intent on escape. </DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>181</ID>
       <DefaultText>You turn to race for the exit, pushing past the smoke and flames and out into the mountain air.</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>182</ID>
       <DefaultText>You race past the unsteady beam for a second time. The timbers crash down a scant few seconds after you pass through.</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>183</ID>
       <DefaultText>You clear the fallen beam with easy grace, avoiding the scattered embers and debris underfoot. </DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>184</ID>
       <DefaultText>Eyesight fouled by smoke, you stumble on the debris scattered underfoot.</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>185</ID>
       <DefaultText>You clamber over the fallen beam with grace, avoiding the scattered embers and debris underfoot. </DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>186</ID>
       <DefaultText>The smoke clouds your vision and makes it difficult to breathe, but you stagger onward.</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>187</ID>
       <DefaultText>The smoke clouds your vision and makes it difficult to breath.  You take in the toxic gases as you push your way to the exit.</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>188</ID>
       <DefaultText>At last, you come to the door, rushing out of the blaze and into the mountain air. </DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>189</ID>
       <DefaultText>You drop the woman, who lands on the floor with a loud thump.</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>190</ID>
       <DefaultText>[Pick her back up.]</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>191</ID>
       <DefaultText>[Leave her and rush to the exit.]</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>192</ID>
       <DefaultText>You bend to retrieve the woman once more, hefting her onto a shoulder. This time the effort saps considerably more energy. </DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>628</ID>
       <DefaultText>The woman is of a slight frame, and carrying her proves easier than freeing her from the rubble. You hoist her carefully onto your shoulder.</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>629</ID>
       <DefaultText>"Gods bless you. I thought that was the end. Come on- we should both get clear of this place!" 
 
 He runs past you, making a dash for the exit.</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>630</ID>
       <DefaultText>"So, you aren't just a looter, then!" He gives a relieved laugh.
 
 "Thank you, whatever your reasons. Come on- we should both get clear of this place." He starts to move past you, eager to be free. </DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>631</ID>
       <DefaultText>The woman is of a slight frame, and carrying her proves easier than freeing her from the rubble. [Specified 0] hoists her carefully onto a shoulder.</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>632</ID>
       <DefaultText>"So, you aren't just a looter, then!" He gives a relieved laugh.
 
 "Thank you, whatever your reasons. Come on- we should both get clear of this place." He starts to move past [Specified 0], eager to be free. </DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>633</ID>
       <DefaultText>"Gods bless you. I thought that was the end. Come on- we should both get clear of this place!" 
 
 He runs past [Specified 0], making a dash for the exit.</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>634</ID>
       <DefaultText>Though still unconscious, the woman is free of the rubble, and can now be moved.</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>635</ID>
       <DefaultText>"So, you aren't just a looter, then!" He gives a relieved laugh.
 
 "Thank you, whatever your reasons. Come on- we should both get clear of this place." He starts to move past [Specified 0], eager to be free. </DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>636</ID>
       <DefaultText>"Gods bless you. I thought that was the end. Come on- we should both get clear of this place!" 
 
 He runs past [Specified 0], making a dash for the exit.</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>637</ID>
       <DefaultText>Though still unconscious, the woman is free of the rubble, and can now be moved.</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>638</ID>
       <DefaultText>"So, you aren't just a looter, then!" He gives a relieved laugh.
 
 "Thank you, whatever your reasons. Come on- we should both get clear of this place." He starts to move past you, eager to be free. </DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>639</ID>
       <DefaultText>"Gods bless you. I thought that was the end. Come on- we should both get clear of this place!" 
 
 He runs past you, making a dash for the exit.</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>671</ID>
       <DefaultText>In the hazy state of unconsciousness that follows, the sounds of shouting and the crash of burning timber drift in and out of hearing.
 
  [Specified 0] wakes some time later to find you standing nearby, having dragged [Specified 0] to safety.</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>679</ID>
       <DefaultText>This woman is trapped beneath a considerable amount of rubble, including a heavy crossbeam. A purpling bruise on her temple suggests that she was struck as the debris fell.</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>680</ID>
       <DefaultText>Bank Node 680</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>681</ID>
       <DefaultText>Smoke clogs your lungs, and the heat has become unbearable. You will collapse soon.</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>682</ID>
       <DefaultText>Bank Node 682</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>683</ID>
       <DefaultText>Bank Node 683</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>685</ID>
       <DefaultText>Your skin blisters with burns. You're growing dizzy and beginning to fade.</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>686</ID>
       <DefaultText>The building grows hotter, but you draw on a new reserve of energy and press on.</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>687</ID>
       <DefaultText>Smoke clogs your lungs, and the heat has become unbearable. You will collapse soon.</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>688</ID>
       <DefaultText>Flames rise and lick at you. You can keep going, but not for much longer.</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>689</ID>
       <DefaultText>A sudden flashover singes your arms. It doesn't stop you, but the pain steadily grows.</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>690</ID>
       <DefaultText>The smoke has gotten thick. You begin coughing but are able to press on.</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>691</ID>
       <DefaultText>Despite the smoke and flames, you remain unharmed and unhindered for the moment.</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>692</ID>
       <DefaultText>Bank Node 692</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>693</ID>
       <DefaultText>Smoke clogs your lungs, and the heat has become unbearable. You will collapse soon.</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>694</ID>
       <DefaultText>Your skin blisters with burns. You're growing dizzy and beginning to fade.</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>695</ID>
       <DefaultText>The building grows hotter, but you draw on a new reserve of energy and press on.</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>696</ID>
       <DefaultText>Smoke clogs your lungs, and the heat has become unbearable. You will collapse soon.</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>697</ID>
       <DefaultText>Flames rise and lick at you. You can keep going, but not for much longer.</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>698</ID>
       <DefaultText>A sudden flashover singes your arms. It doesn't stop you, but the pain steadily grows.</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>699</ID>
       <DefaultText>The smoke has gotten thick. You begin coughing but are able to press on.</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>700</ID>
       <DefaultText>Despite the smoke and flames, you remain unharmed and unhindered for the moment.</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>701</ID>
       <DefaultText>Bank Node 701</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>702</ID>
       <DefaultText>Smoke clogs [Specified 0]'s lungs, and the heat has become unbearable. [Specified 0] will collapse soon.</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>703</ID>
       <DefaultText>[Specified 0]'s skin blisters with burns. [Specified 0] grows dizzy and begins to fade.</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>704</ID>
       <DefaultText>The building grows hotter, but [Specified 0] draws on a new reserve of energy and presses on.</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>705</ID>
       <DefaultText>Smoke clogs [Specified 0]'s lungs, and the heat has become unbearable. [Specified 0] will collapse soon.</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>706</ID>
       <DefaultText>Flames rise and lick at [Specified 0]. [Specified 0] can keep going, but not for much longer.</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>707</ID>
       <DefaultText>A sudden flashover singes [Specified 0]'s arms. It doesn't stop [Specified 0], but the pain steadily grows.</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>708</ID>
       <DefaultText>The smoke has gotten thick. [Specified 0] begins coughing but is able to press on.</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>709</ID>
       <DefaultText>Despite the smoke and flames, [Specified 0] remains unharmed and unhindered for the moment.</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>710</ID>
       <DefaultText>Bank Node 710</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>711</ID>
       <DefaultText>Smoke clogs [Specified 0]'s lungs, and the heat has become unbearable. [Specified 0] will collapse soon.</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>712</ID>
       <DefaultText>[Specified 0]'s skin blisters with burns. [Specified 0] grows dizzy and begins to fade.</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>713</ID>
       <DefaultText>The building grows hotter, but [Specified 0] draws on a new reserve of energy and presses on.</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>714</ID>
       <DefaultText>Smoke clogs [Specified 0]'s lungs, and the heat has become unbearable. [Specified 0] will collapse soon.</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>715</ID>
       <DefaultText>Flames rise and lick at [Specified 0]. [Specified 0] can keep going, but not for much longer.</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>716</ID>
       <DefaultText>A sudden flashover singes [Specified 0]'s arms. It doesn't stop [Specified 0], but the pain steadily grows.</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>717</ID>
       <DefaultText>The smoke has gotten thick. [Specified 0] begins coughing but is able to press on.</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>718</ID>
       <DefaultText>Despite the smoke and flames, [Specified 0] remains unharmed and unhindered for the moment.</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>720</ID>
       <DefaultText>[Try to reach for the man through the flames.]</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>721</ID>
       <DefaultText>You move toward him, but the flames scald your arms. He also tries to move toward you, but the flames rise higher and block his path.</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>722</ID>
       <DefaultText>You hold your hand to the woman's mouth and feel nothing - not the faintest sigh of breath.
 
 Behind you, flame and smoke rise in front of the exit.</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>723</ID>
       <DefaultText>You hear a shriek of pain. You can see but the faintest outline of the man as he collapses and writhes, engulfed by flames.
 
 Behind you, fire and smoke rise in front of the exit.</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>724</ID>
       <DefaultText>[Specified 0] hears a shriek of pain. [Specified 0] can see but the faintest outline of the man as he collapses and writhes, engulfed by flames.
 
 Behind [Specified 0], fire and smoke rise in front of the exit.</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>725</ID>
       <DefaultText>[Specified 0] reaches toward the woman's mouth and feels nothing - not the faintest sigh of breath.
 
 Behind [Specified 0], flame and smoke rise in front of the exit.</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>726</ID>
       <DefaultText>[Try to reach for the man through the flames.]</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>727</ID>
       <DefaultText>[Specified 0] moves toward him, but the flames scald [Specified 0]'s arms. The man also tries to move toward [Specified 0], but the flames rise higher and block his path.</DefaultText>
       <FemaleText />
+      <GenderNeutralText />
     </Entry>
   </Entries>
 </StringTableFile>

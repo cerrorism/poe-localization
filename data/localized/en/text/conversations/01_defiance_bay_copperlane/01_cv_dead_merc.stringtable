@@ -4,6 +4,7 @@
   <EntryCount>6</EntryCount>
   <Entries>
     <Entry>
+      <Language>english</Language>
       <ID>1</ID>
       <DefaultText>As you approach the dead man, you can feel the faint traces of his soul lingering, a stunned uncertainty holding it in place.
 
@@ -12,6 +13,7 @@ When you near, without warning, the soul hurries toward you, as though you were 
       <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>9</ID>
       <DefaultText>Ahead is another figure dressed like you, traveling in the same direction. You don't know his name, and that's how it's supposed to be.
 
@@ -20,24 +22,28 @@ Out of the darkness, something monstrous grabs the other figure. You turn to fle
       <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>10</ID>
       <DefaultText>You snap yourself out of the dead man's memory. The corpse lies on the damp and grimy ground. His hood and mask are missing and his clothes are shredded.</DefaultText>
       <FemaleText />
       <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>12</ID>
       <DefaultText>[Leave.]</DefaultText>
       <FemaleText />
       <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>14</ID>
       <DefaultText>You are in a different body now, walking deeper into the catacombs, cloaked in a dark robe with a mask pulled over your face. You're following a familiar path along the canal, heading to a room built around a statue of a figure wearing a robe much like yours. Others await, clothed in hoods and shadows.</DefaultText>
       <FemaleText />
       <GenderNeutralText />
     </Entry>
     <Entry>
+      <Language>english</Language>
       <ID>15</ID>
       <DefaultText>Trigger Conv Node 15</DefaultText>
       <FemaleText />

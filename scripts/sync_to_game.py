@@ -1,5 +1,5 @@
 """
-sync_to_game.py — Copy changed EZ files and the font-enabled DLL to the game install.
+sync_to_game.py — Copy changed EZ files to the game install.
 
 EZ text is consolidated in data_expansion4/localized/ez/ (single output location).
 A language.xml stub in data/localized/ez/ is also synced so the game detects the
@@ -30,7 +30,7 @@ if sys.stdout.encoding != "utf-8":
 
 sys.path.insert(0, str(Path(__file__).parent))
 from lib.stringtable import EZ_OUTPUT_PACKAGE, file_hash
-from lib.paths import EZ_TEXT_DIR, LANGUAGE_REGISTRATION_DIR, MANAGED_DIR, resolve_game_root
+from lib.paths import EZ_TEXT_DIR, LANGUAGE_REGISTRATION_DIR, resolve_game_root
 
 
 def parse_args() -> argparse.Namespace:
@@ -53,9 +53,8 @@ def main() -> None:
         print("Provide --game-root <path> or set POE_GAME_DATA_DIR to your PillarsOfEternity_Data folder.")
         sys.exit(1)
 
-    if not game_root.exists():
-        print(f"WARNING: Game directory not found: {game_root}")
-        print("Destination hashes cannot be checked; all files will be marked for copy.\n")
+    if not (game_root / "data/localized/en/language.xml").is_file():
+        sys.exit(f"Expected PillarsOfEternity_Data with English localization: {game_root}")
 
     # Pairs of (source_dir, dest_dir) to sync.
     # The language.xml stub in data/ is required for the game to list the EZ language
@@ -94,25 +93,6 @@ def main() -> None:
                 print(f"  [copied]     {rel_fwd}  ({size:,} bytes)")
             copied += 1
             total_bytes += size
-
-    managed_src = MANAGED_DIR / "Assembly-CSharp.dll"
-    managed_dst = game_root / "Managed" / "Assembly-CSharp.dll"
-    if managed_src.exists():
-        needs_copy = not managed_dst.exists() or file_hash(managed_src) != file_hash(managed_dst)
-        if needs_copy:
-            size = managed_src.stat().st_size
-            total_bytes += size
-            if dry_run:
-                print(f"  [would copy] Managed/Assembly-CSharp.dll  ({size:,} bytes)")
-            else:
-                managed_dst.parent.mkdir(parents=True, exist_ok=True)
-                shutil.copy2(managed_src, managed_dst)
-                print(f"  [copied]     Managed/Assembly-CSharp.dll  ({size:,} bytes)")
-            copied += 1
-        else:
-            up_to_date += 1
-    else:
-        print(f"WARNING: Managed DLL not found: {managed_src}")
 
     print()
     print("=" * 60)
