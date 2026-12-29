@@ -25,7 +25,7 @@ For `game/`: write only the Chinese text with no prefix tags.
 - `uv run python scripts/lookup.py <relative_path>` — inspect EN+SC text for a file
 - `uv run python scripts/create_ez.py <relative_path> --force` — regenerate an EZ file cleanly from EN+SC
 - `uv run python scripts/batch_create_ez.py` — batch regenerate all EZ files
-- `uv run python scripts/sync_to_game.py --game-root <PillarsOfEternity_Data>` — sync EZ files and the DLL to the game installation
+- `uv run python scripts/sync_to_game.py --game-root <PillarsOfEternity_Data>` — sync only EZ localization files to the game installation
 - `uv run python scripts/extract_glossary.py` — regenerate glossary CSVs from EZ game strings
 
 ---

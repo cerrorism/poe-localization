@@ -15,7 +15,7 @@ Many thanks to the original author for the excellent groundwork. This repository
 ## Repository Layout
 
 - `data/`, `data_expansion1/`, `data_expansion2/`, `data_expansion4/`: source game localization files and generated `ez` output
-- `Managed/`: patched `Assembly-CSharp.dll` used to provide Chinese font support
+- `Managed/`: legacy font patch for older builds only
 - `scripts/`: automation for inspecting, generating, and syncing localization files
 - `docs/`: workflow notes, glossary files, and review documentation
 
@@ -47,15 +47,12 @@ You can also configure the game path with `POE_GAME_DATA_DIR` instead of passing
 
 ## Game Files and DLL Compatibility
 
-The `Managed` folder contains `Assembly-CSharp.dll`. That DLL must be copied together with the localization files, because it enables the Chinese fonts required for the game to render the text correctly.
-
-This DLL is the game's main managed assembly, so it is tightly coupled to the exact game version. If the DLL in this repository stops working after a game update, you may need to replace it with an updated version from the original Nexus Mods release.
+English sources match Steam build 26435298. Keep the installed game assembly intact. The legacy DLL in this repository predates turn-based combat. Installing it can break the game. The sync script only deploys localization files.
 
 The sync script copies:
 
 - `data/localized/ez/language.xml`
 - `data_expansion4/localized/ez/`
-- `Managed/Assembly-CSharp.dll`
 
 ## Contribution Notes
 

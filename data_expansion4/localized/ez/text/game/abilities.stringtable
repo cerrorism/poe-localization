@@ -2897,7 +2897,7 @@
     </Entry>
     <Entry>
       <ID>498</ID>
-      <DefaultText>牧师向敌人掷出一枚圣焰火球，消除其防护并加速其毁灭。5秒内持续造成​灼烧​伤害，并加快目标身上增益效果（除治疗外），以及任意持续伤害效果的计时。最多可弹跳到附近额外两个敌人身上。</DefaultText>
+      <DefaultText>牧师向敌人掷出一团圣火，破除其防护，加速其灭亡。圣火会在短时间内持续造成灼烧伤害，并加快目标身上所有增益效果（治疗除外）及持续伤害效果的计时。圣火最多还可弹向附近的两名敌人。</DefaultText>
       <FemaleText />
       <GenderNeutralText />
     </Entry>
@@ -5321,7 +5321,7 @@
     </Entry>
     <Entry>
       <ID>904</ID>
-      <DefaultText>圣武士的纯洁灵魂能抵御一切外来之力，从而增加对毒物和​疾病​以及​魅惑、受控、惊慌、恐惧​效果的防御力——同时这些效果将减少5秒持续时间。</DefaultText>
+      <DefaultText>圣武士纯净的灵魂能抵御外力侵袭，提高对毒物、疾病以及魅惑、受控、惊慌和恐惧效果的防御，并缩短这些效果的持续时间。</DefaultText>
       <FemaleText />
       <GenderNeutralText />
     </Entry>
@@ -8777,7 +8777,7 @@
     </Entry>
     <Entry>
       <ID>1481</ID>
-      <DefaultText>敌对目标穿过或在法术墙停留时，作用在他们身上的增益效果都将失去作用时间。同时法师自身增益效果的持续时间增加，增加的时间与敌人失去时间相同。</DefaultText>
+      <DefaultText>敌人穿过法术墙或在墙内停留时，身上增益效果的剩余时间会缩短。敌人每损失一段增益时间，法师自身的增益效果就会延长同样的时间。</DefaultText>
       <FemaleText />
       <GenderNeutralText />
     </Entry>

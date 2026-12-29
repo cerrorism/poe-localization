@@ -20,6 +20,7 @@ class Entry:
     default: str = ""
     female: str = ""
     neutral: str = ""
+    language: str | None = None
 
 
 def read_stringtable(file_path: Path | str) -> dict[int, Entry]:
@@ -32,7 +33,7 @@ def read_stringtable(file_path: Path | str) -> dict[int, Entry]:
         default = elem.findtext("DefaultText") or ""
         female = elem.findtext("FemaleText") or ""
         neutral = elem.findtext("GenderNeutralText") or ""
-        entries[eid] = Entry(id=eid, default=default, female=female, neutral=neutral)
+        entries[eid] = Entry(eid, default, female, neutral, elem.findtext("Language"))
     return entries
 
 
@@ -56,6 +57,8 @@ def write_stringtable(file_path: Path | str, name: str, entries: dict[int, Entry
     for eid in sorted(entries):
         e = entries[eid]
         entry_elem = etree.SubElement(entries_elem, "Entry")
+        if e.language is not None:
+            _sub(entry_elem, "Language", e.language)
         _sub(entry_elem, "ID", str(e.id))
         _sub(entry_elem, "DefaultText", e.default)
         female_elem = etree.SubElement(entry_elem, "FemaleText")
@@ -166,7 +169,7 @@ def merge_entries(en_entries: dict[int, Entry], sc_entries: dict[int, Entry], bi
         sc_entry = sc_entries.get(eid)
         sc_default = sc_entry.default if sc_entry else ""
         sc_female = sc_entry.female if sc_entry else ""
-        if not sc_default and not sc_female:
+        if (en_entry.default or en_entry.female) and not sc_default and not sc_female:
             missing += 1
 
         default_bi = fmt(en_entry.default, sc_default)

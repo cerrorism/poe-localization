@@ -68,7 +68,13 @@ uv run python scripts/batch_create_ez.py --force
 
 ### `sync_to_game.py` — Deploy to the game installation
 
-Copy changed EZ files and `Managed/Assembly-CSharp.dll` to the game installation.
+Copy changed EZ files to the game installation. The destination must contain `data/localized/en/language.xml`. Keep the installed DLL in place.
+
+### Steam build 26435298
+
+For game tables, `game_overrides.json` takes precedence over the legacy SC source. GUI IDs 2470–2475 have been reassigned from Royal Edition prompts to combat controls. Keep overrides and the corresponding EZ entries in sync. Avoid bulk regeneration with `--force` as it overwrites manual edits. The XML reader and writer preserve source Language tags. Generated EZ entries omit the English language tag.
+
+Run `uv run --project scripts python scripts/test_build.py` from the repository root to verify regeneration, placeholders and XML metadata.
 
 ```bash
 # Preview what would be copied:
@@ -85,7 +91,6 @@ Uses SHA-256 comparison — only copies files that have changed.
 The script syncs:
 - `data/localized/ez/language.xml`
 - `data_expansion4/localized/ez/`
-- `Managed/Assembly-CSharp.dll`
 
 ---
 
@@ -119,7 +124,7 @@ If SC translation is missing, the `[ZH]` line is left empty as a placeholder for
 2. **Check progress:** `status.py` to see what needs manual translation
 3. **Inspect entries:** `lookup.py` to view EN/SC for specific files
 4. **Edit manually:** Open `.stringtable` files in any text editor for entries missing SC
-5. **Deploy:** `sync_to_game.py` to copy changed files and the DLL to the game
+5. **Deploy:** `sync_to_game.py` to copy changed files to the game
 
 ---
 
