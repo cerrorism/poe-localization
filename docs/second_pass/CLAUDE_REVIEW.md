@@ -43,15 +43,15 @@ For every player-visible ZH line, assess:
 2. Read `claude_review_findings.md` for established patterns and open questions.
 3. Read `human-findings.md` for issues documented by the human reviewer — these complement Claude's automated pass and should inform what to watch for.
 4. Check `docs/glossary/` for terms likely to recur in the selected area before beginning.
-5. Run `uv run python scripts/next_review_file.py` to find the next unreviewed file.
+5. Run `pwsh -File scripts/Get-ReviewFile.ps1` to find the next unreviewed file.
 
 ### Resuming an interrupted session
 
-1. Run `uv run python scripts/next_review_file.py` — it always returns the correct next file.
+1. Run `pwsh -File scripts/Get-ReviewFile.ps1` — it always returns the correct next file.
 
 ### Ending a session
 
-1. Ensure all fully reviewed files are marked via `next_review_file.py --done`.
+1. Ensure all fully reviewed files are marked via `Get-ReviewFile.ps1 -Done`.
 2. Do NOT mark a partially reviewed file as done.
 3. Add a handoff note to `claude_review_findings.md` if there is anything the next session should know.
 
@@ -59,7 +59,7 @@ For every player-visible ZH line, assess:
 
 After each reviewed file:
 
-1. Run `uv run python scripts/next_review_file.py --done <path>` to append the file to `docs/second_pass/claude_review_done.txt`.
+1. Run `pwsh -File scripts/Get-ReviewFile.ps1 -Done <path>` to append the file to `docs/second_pass/claude_review_done.txt`.
 2. Log **issues and patterns** to `docs/second_pass/claude_review_findings.md`.
 3. If a pattern matches something in `human-findings.md`, note the cross-reference.
 
@@ -124,7 +124,7 @@ Process **8–10 files per round** using parallel analysis:
 
 5. **Mark each file done immediately after fixing it** — do NOT batch them at the end:
    ```
-   uv run python scripts/next_review_file.py --done conversations/area/file.stringtable
+   pwsh -File scripts/Get-ReviewFile.ps1 -Done conversations/area/file.stringtable
    ```
    This ensures that if the session is interrupted, every completed file is already recorded.
    A file is only "lost" if editing it was interrupted mid-way — and `just peek 10` will show it

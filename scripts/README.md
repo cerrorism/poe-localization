@@ -1,87 +1,91 @@
 # POE Localization Tools
 
-Scripts for creating and maintaining the **EZ (`ez`)** bilingual localization for Pillars of Eternity. Each in-game string shows English first, then Simplified Chinese — helping players learn English while playing.
+Scripts for creating and maintaining the **EZ (`ez`)** bilingual localization for Pillars of Eternity. Dialogues and quests show English and Simplified Chinese. Game UI tables use Chinese with English fallback.
 
 ## Setup
 
-```bash
-cd /path/to/poe-localization
-uv sync
-```
+Run from the repository root with PowerShell 7 (`pwsh`). No extra modules are needed. Install `just` for shortcuts and use `just` to list them. Git shortcuts need Git and `just pr` needs GitHub CLI.
 
-Requires [uv](https://github.com/astral-sh/uv) and Python 3.11+.
+## Review queues
 
----
+- `just next`, `just current`, `just peek 9`, `just done <file>`, and `just done-batch "file1 file2"` operate on the Claude review queue. Marking files done leaves the current pointer unchanged until the next `just next`.
+- `just second` and `just second-done <file>` use the independent second-pass queue. Use `pwsh -File scripts/Get-ReviewFile.ps1 -SecondPass -Stats` for counts. Adding `-MigrateFromMd` in place of `-Stats` replaces both second-pass lists from `docs/second_pass/review_progress.md` if you have restored that legacy tracker.
+- `just progress` reports unique files, duplicates and unmatched records for both queues.
+- `just coverage` checks generated files. Use `pwsh -File scripts/Get-TranslationStatus.ps1 -List` for blank translation candidates. `just status` shows Git status.
+- `just glossary` appends new bilingual game entries to glossary CSVs. Chinese-only entries have no English pair and are skipped.
+- `just test` runs the build regression checks. `just build <table>` and `just build-all` skip existing files. **Explicit -Force regeneration replaces manual edits.**
 
 ## Scripts
 
-### `lookup.py` — Inspect strings
+### `Find-Translation.ps1` — Inspect strings
 
 View EN + SC text for any stringtable before or during translation.
 
-```bash
-uv run python scripts/lookup.py <relative_path> [entry_id]
+```powershell
+pwsh -File scripts/Find-Translation.ps1 <relative_path> [entry_id]
 
 # Show all entries in a file:
-uv run python scripts/lookup.py conversations/00_dyrwood/00_bs_celby
+pwsh -File scripts/Find-Translation.ps1 conversations/00_dyrwood/00_bs_celby
 
 # Show a specific entry:
-uv run python scripts/lookup.py conversations/00_dyrwood/00_bs_celby 1
+pwsh -File scripts/Find-Translation.ps1 conversations/00_dyrwood/00_bs_celby 1
 
 # Game strings:
-uv run python scripts/lookup.py game/abilities
+pwsh -File scripts/Find-Translation.ps1 game/abilities
 ```
 
 ---
 
-### `create_ez.py` — Create one EZ file
+### `New-EzFile.ps1` — Create one EZ file
 
 Create or update a single EZ stringtable.
 
-```bash
-uv run python scripts/create_ez.py <relative_path> [--force]
+```powershell
+pwsh -File scripts/New-EzFile.ps1 <relative_path> [-Force]
 
 # Create EZ for a conversation:
-uv run python scripts/create_ez.py conversations/00_dyrwood/00_bs_celby
+pwsh -File scripts/New-EzFile.ps1 conversations/00_dyrwood/00_bs_celby
 
 # Create EZ for a game string table:
-uv run python scripts/create_ez.py game/abilities
+pwsh -File scripts/New-EzFile.ps1 game/abilities
 
 # Overwrite existing file:
-uv run python scripts/create_ez.py game/abilities --force
+pwsh -File scripts/New-EzFile.ps1 game/abilities -Force
 ```
 
 ---
 
-### `batch_create_ez.py` — Create all EZ files
+### `New-EzFile.ps1 -All` — Create all EZ files
 
 Process all EN stringtables across all packages (or one package).
 
-```bash
-uv run python scripts/batch_create_ez.py
+```powershell
+pwsh -File scripts/New-EzFile.ps1 -All
 
 # Overwrite existing EZ files:
-uv run python scripts/batch_create_ez.py --force
+pwsh -File scripts/New-EzFile.ps1 -All -Force
 ```
 
 ---
 
-### `sync_to_game.py` — Deploy to the game installation
+### `Sync-ToGame.ps1` — Deploy to the game installation
 
 Copy changed EZ files to the game installation. The destination must contain `data/localized/en/language.xml`. Keep the installed DLL in place.
 
 ### Steam build 26435298
 
-For game tables, `game_overrides.json` takes precedence over the legacy SC source. GUI IDs 2470–2475 have been reassigned from Royal Edition prompts to combat controls. Keep overrides and the corresponding EZ entries in sync. Avoid bulk regeneration with `--force` as it overwrites manual edits. The XML reader and writer preserve source Language tags. Generated EZ entries omit the English language tag.
+For game tables, `game_overrides.json` takes precedence over the legacy SC source. GUI IDs 2470–2475 have been reassigned from Royal Edition prompts to combat controls. Keep overrides and the corresponding EZ entries in sync. Avoid bulk regeneration with `-Force` as it overwrites manual edits. The XML reader and writer preserve source Language tags. Generated EZ entries omit the English language tag.
 
-Run `uv run --project scripts python scripts/test_build.py` from the repository root to verify regeneration, placeholders and XML metadata.
+Run `pwsh -File scripts/Test-Build.ps1` from the repository root to verify regeneration, placeholders and XML metadata.
 
-```bash
+```powershell
 # Preview what would be copied:
-uv run python scripts/sync_to_game.py --dry-run --game-root "/path/to/PillarsOfEternity_Data"
+pwsh -File scripts/Sync-ToGame.ps1 -DryRun -GameRoot "/path/to/PillarsOfEternity_Data"
 
 # Deploy using an environment variable:
-POE_GAME_DATA_DIR="/path/to/PillarsOfEternity_Data" uv run python scripts/sync_to_game.py
+$env:POE_GAME_DATA_DIR = "D:\Games\PillarsOfEternity_Data"
+just sync-preview
+just sync
 ```
 
 Uses SHA-256 comparison — only copies files that have changed.
@@ -94,12 +98,12 @@ The script syncs:
 
 ---
 
-### `status.py` — Check progress
+### `Get-TranslationStatus.ps1` — Check progress
 
-Overview of EZ localization completion per package.
+Overview of EZ localization completion across packages.
 
-```bash
-uv run python scripts/status.py
+```powershell
+pwsh -File scripts/Get-TranslationStatus.ps1
 ```
 
 Shows EN file count, EZ files created, files needing manual translation, and completion percentage.
@@ -108,7 +112,7 @@ Shows EN file count, EZ files created, files needing manual translation, and com
 
 ## Bilingual Format
 
-Each string entry uses:
+Conversation and quest entries use this format. Game UI tables use Chinese with English fallback.
 ```
 [EN] Original English text here.
 [ZH] 对应的中文翻译。
@@ -120,14 +124,14 @@ If SC translation is missing, the `[ZH]` line is left empty as a placeholder for
 
 ## Workflow
 
-1. **First run:** `batch_create_ez.py` to create all EZ files
-2. **Check progress:** `status.py` to see what needs manual translation
-3. **Inspect entries:** `lookup.py` to view EN/SC for specific files
+1. **First run:** `New-EzFile.ps1 -All` to create all EZ files
+2. **Check progress:** `Get-TranslationStatus.ps1` to see what needs manual translation
+3. **Inspect entries:** `Find-Translation.ps1` to view EN/SC for specific files
 4. **Edit manually:** Open `.stringtable` files in any text editor for entries missing SC
-5. **Deploy:** `sync_to_game.py` to copy changed files to the game
+5. **Deploy:** `Sync-ToGame.ps1` to copy changed files to the game
 
 ---
 
 ## SC Text Source
 
-All Simplified Chinese text comes from `data_expansion4/localized/sc/text/` — this master SC folder covers all game content including base game and all expansions.
+The base Simplified Chinese translations come from `data_expansion4/localized/sc/text/` — this master SC folder covers all game content including base game and all expansions.

@@ -10,8 +10,8 @@ For quality criteria, scope, and findings format, see `CLAUDE_REVIEW.md`.
 
 Always use the script — never scan checkpoints or file lists manually:
 
-```bash
-uv run python scripts/next_review_file.py
+```powershell
+pwsh -File scripts/Get-ReviewFile.ps1
 ```
 
 This prints the next unreviewed file path and the overall progress count.
@@ -32,14 +32,14 @@ Follow the per-file workflow in `CLAUDE_REVIEW.md`:
 
 Immediately after finishing a file, run:
 
-```bash
-uv run python scripts/next_review_file.py --done <file-path>
+```powershell
+pwsh -File scripts/Get-ReviewFile.ps1 -Done <file-path>
 ```
 
 Example:
 
-```bash
-uv run python scripts/next_review_file.py --done conversations/00_dyrwood/00_bs_cultists_01.stringtable
+```powershell
+pwsh -File scripts/Get-ReviewFile.ps1 -Done conversations/00_dyrwood/00_bs_cultists_01.stringtable
 ```
 
 This appends the path to `claude_review_done.txt`.
@@ -113,8 +113,8 @@ Then start the next batch on a fresh branch off the updated `main`, following th
 
 | Step | Action | Command |
 |------|--------|---------|
-| Find next file | Run script | `uv run python scripts/next_review_file.py` |
-| Mark done | Run script with --done | `uv run python scripts/next_review_file.py --done <path>` |
+| Find next file | Run script | `pwsh -File scripts/Get-ReviewFile.ps1` |
+| Mark done | Run script with -Done | `pwsh -File scripts/Get-ReviewFile.ps1 -Done <path>` |
 | Check diff size | Git stat | `git diff --stat -- 'data_expansion4/**'` |
 | Create branch | Git checkout | `git checkout -b review/<area>-<seq>` |
 | Create PR | gh CLI | `gh pr create ...` |
