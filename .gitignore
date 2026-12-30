@@ -49,12 +49,6 @@ data_expansion4/localized/pl/
 data_expansion4/localized/ru/
 data_expansion4/localized/tw/
 
-# ── Python ────────────────────────────────────────────────────────────────────
-__pycache__/
-*.pyc
-*.pyo
-.venv/
-
 # ── Generated reports ─────────────────────────────────────────────────────────
 missing_sc_report.txt
 

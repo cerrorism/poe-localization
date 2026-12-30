@@ -137,14 +137,12 @@ The EZ localization uses **two different text formats** depending on where the s
 
 **Fallback rule:** When a `game/` entry has no SC translation, the EN text is used as-is (never left blank).
 
-**Enforced by scripts:** `scripts/create_ez.py` and `scripts/lib/stringtable.py` automatically apply the correct format based on whether `relative_path.startswith("game/")`. Do not manually mix formats — always regenerate via the scripts.
+**Enforced by scripts:** `scripts/New-EzFile.ps1` and `scripts/lib/StringTable.psm1` automatically apply the correct format based on whether `relative_path.startswith("game/")`. Do not manually mix formats — always regenerate via the scripts.
 
 ## Scripting Conventions
 
-- **All Python scripts live in `scripts/`** — never create `.py` files in the project root or elsewhere.
-- **Use `uv` to run scripts** — always `uv run python scripts/<script>.py`, never `python` or `python3` directly. This ensures the correct virtualenv is used without touching the global Python environment.
-- **Prefer named scripts over ad-hoc code** — if a task might need repeating, write it as a proper script in `scripts/` rather than an inline command. One-off exploration can use `uv run python -c "..."` but anything reusable must be a file.
-- **Library code goes in `scripts/lib/`** — shared helpers (e.g., `stringtable.py`) live there; individual scripts import from `scripts.lib`.
+- Keep reusable PowerShell 7 scripts in `scripts/` and shared modules in `scripts/lib/`.
+- Use `just` shortcuts or `pwsh -NoProfile -File scripts/<script>.ps1`. Prefer built-in cmdlets and .NET libraries.
 
 ## Key Relationships
 

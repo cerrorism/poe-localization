@@ -22,11 +22,11 @@ For `game/`: write only the Chinese text with no prefix tags.
 **Output location:** `data_expansion4/localized/ez/text/`
 
 **Tooling:**
-- `uv run python scripts/lookup.py <relative_path>` — inspect EN+SC text for a file
-- `uv run python scripts/create_ez.py <relative_path> --force` — regenerate an EZ file cleanly from EN+SC
-- `uv run python scripts/batch_create_ez.py` — batch regenerate all EZ files
-- `uv run python scripts/sync_to_game.py --game-root <PillarsOfEternity_Data>` — sync only EZ localization files to the game installation
-- `uv run python scripts/extract_glossary.py` — regenerate glossary CSVs from EZ game strings
+- `pwsh -File scripts/Find-Translation.ps1 <relative_path>` — inspect EN+SC text for a file
+- `pwsh -File scripts/New-EzFile.ps1 <relative_path> -Force` — regenerate an EZ file cleanly from EN+SC
+- `pwsh -File scripts/New-EzFile.ps1 -All` — batch regenerate all EZ files
+- `pwsh -File scripts/Sync-ToGame.ps1 -GameRoot <PillarsOfEternity_Data>` — sync only EZ localization files to the game installation
+- `pwsh -File scripts/Export-Glossary.ps1` — regenerate glossary CSVs from EZ game strings
 
 ---
 
@@ -133,7 +133,7 @@ Keep factual and clear. Quest journals are player notes, not flavor prose.
 For each file to translate:
 
 1. IDENTIFY scope
-   - Run: uv run python scripts/lookup.py <relative_path>
+   - Run: pwsh -File scripts/Find-Translation.ps1 <relative_path>
    - Note which entries have empty [ZH] (need translation) vs filled [ZH] (review only)
 
 2. LOAD context
@@ -161,7 +161,7 @@ For each file to translate:
    - Edit the EZ .stringtable file directly (it's XML; preserve structure)
    - For conversations/quests: only change [ZH] content inside <DefaultText>
    - For game/: replace the full <DefaultText> with bare ZH text
-   - Run: uv run python scripts/create_ez.py <relative_path> --force
+   - Run: pwsh -File scripts/New-EzFile.ps1 <relative_path> -Force
      to regenerate cleanly if needed
 ```
 

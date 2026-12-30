@@ -21,29 +21,28 @@ Many thanks to the original author for the excellent groundwork. This repository
 
 ## Requirements
 
-- Python 3.11+
-- [`uv`](https://github.com/astral-sh/uv)
+- PowerShell 7 (`pwsh`)
+- Optional `just` for shortcuts
 - A local Pillars of Eternity installation if you want to test in-game
 
 ## Quick Start
 
-From the repository root:
+From the repository root, run `just` to list shortcuts or invoke scripts directly. See [script usage](scripts/README.md) for review commands and overwrite behavior.
 
-```bash
-uv sync
-uv run python scripts/status.py
+```powershell
+pwsh -File scripts/Get-TranslationStatus.ps1
 ```
 
 Useful commands:
 
-```bash
-uv run python scripts/lookup.py conversations/00_dyrwood/00_bs_celby
-uv run python scripts/create_ez.py game/abilities --force
-uv run python scripts/batch_create_ez.py
-uv run python scripts/sync_to_game.py --game-root "/path/to/PillarsOfEternity_Data"
+```powershell
+pwsh -File scripts/Find-Translation.ps1 conversations/00_dyrwood/00_bs_celby
+pwsh -File scripts/New-EzFile.ps1 game/abilities
+pwsh -File scripts/New-EzFile.ps1 -All
+pwsh -File scripts/Sync-ToGame.ps1 -GameRoot "/path/to/PillarsOfEternity_Data"
 ```
 
-You can also configure the game path with `POE_GAME_DATA_DIR` instead of passing `--game-root` every time.
+You can also configure the game path with `POE_GAME_DATA_DIR` instead of passing `-GameRoot` every time.
 
 ## Game Files and DLL Compatibility
 

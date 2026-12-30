@@ -31,7 +31,7 @@ Second-pass work currently covers only the Stage 3 and Stage 4 scope already mig
 - [second_pass_review_files.txt](/D:/Projects/poe-localization/docs/second_pass/second_pass_review_files.txt)
 - [second_pass_review_done.txt](/D:/Projects/poe-localization/docs/second_pass/second_pass_review_done.txt)
 
-Use those two files, together with [next_second_pass_review_file.py](/D:/Projects/poe-localization/scripts/next_second_pass_review_file.py), as the source of truth for file selection and completion state.
+Use those two files, together with [Get-ReviewFile.ps1](../../scripts/Get-ReviewFile.ps1), as the source of truth for file selection and completion state.
 
 Use the shared notes file at [findings.md](/D:/Projects/poe-localization/docs/second_pass/findings.md) to record reusable findings, style decisions, open questions, and rewrite ideas for future agents.
 
@@ -43,7 +43,7 @@ Read these before editing:
 - [TRANSLATION_WORKFLOW.md](/D:/Projects/poe-localization/docs/TRANSLATION_WORKFLOW.md)
 - [second_pass_review_files.txt](/D:/Projects/poe-localization/docs/second_pass/second_pass_review_files.txt)
 - [second_pass_review_done.txt](/D:/Projects/poe-localization/docs/second_pass/second_pass_review_done.txt)
-- [next_second_pass_review_file.py](/D:/Projects/poe-localization/scripts/next_second_pass_review_file.py)
+- [Get-ReviewFile.ps1](../../scripts/Get-ReviewFile.ps1)
 
 Style authority for the rewrite pass:
 
@@ -123,7 +123,7 @@ Do not pull in:
 At the beginning of every second-pass session:
 
 1. Read [SECOND_PASS_WORKFLOW.md](/D:/Projects/poe-localization/docs/second_pass/SECOND_PASS_WORKFLOW.md) and [findings.md](/D:/Projects/poe-localization/docs/second_pass/findings.md).
-2. Run `uv run python scripts/next_second_pass_review_file.py` to find the next unreviewed file.
+2. Run `pwsh -File scripts/Get-ReviewFile.ps1 -SecondPass` to find the next unreviewed file.
 3. Review glossary terms that are likely to recur in the area, and note any missing high-frequency terms before starting file work.
 
 The txt files (`second_pass_review_files.txt` + `second_pass_review_done.txt`) are the sole source of truth. The script always returns the correct next file; do not pick files manually or rely on memory.
@@ -134,7 +134,7 @@ Sample-only review is not allowed. Once a file is selected for review, the entir
 
 For each file:
 
-1. Run `uv run python scripts/next_second_pass_review_file.py` to get the next file. Never pick files manually.
+1. Run `pwsh -File scripts/Get-ReviewFile.ps1 -SecondPass` to get the next file. Never pick files manually.
 
 2. Check the file for proper nouns, cultures, locations, factions, and recurring terms against `docs/glossary/`.
    If a term is missing, add it to the appropriate glossary CSV before applying broad rewrites in the file.
@@ -174,7 +174,7 @@ For each file:
 - no edits to `[EN]`
 - no skipped entry ranges
 
-10. Mark the file done immediately: `uv run python scripts/next_second_pass_review_file.py --done <relative_path>`.
+10. Mark the file done immediately: `pwsh -File scripts/Get-ReviewFile.ps1 -SecondPass -Done <relative_path>`.
 
 11. If the file produced a reusable insight, add a short note to [findings.md](/D:/Projects/poe-localization/docs/second_pass/findings.md).
 
@@ -282,7 +282,7 @@ If a glossary term appears wrong, flag it separately instead of silently changin
 
 After each completed file:
 
-1. Mark done: `uv run python scripts/next_second_pass_review_file.py --done <relative_path>`
+1. Mark done: `pwsh -File scripts/Get-ReviewFile.ps1 -SecondPass -Done <relative_path>`
 2. Add a short note to [findings.md](/D:/Projects/poe-localization/docs/second_pass/findings.md) only if there was something notable or reusable.
 
 If a session stops mid-area, leave the done list accurate to the last fully completed file only.

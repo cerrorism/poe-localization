@@ -1,31 +1,55 @@
-# Pillars of Eternity EZ localization review helpers
+set windows-shell := ["pwsh", "-NoLogo", "-NoProfile", "-Command"]
 
-# Show available recipes
 default:
     @just --list
 
-# Show next unreviewed file
 next:
-    uv run python scripts/next_review_file.py
+    @./scripts/Get-ReviewFile.ps1
 
-# Show current in-progress file without advancing
 current:
-    uv run python scripts/next_review_file.py --current
+    @./scripts/Get-ReviewFile.ps1 -Current
 
-# Mark a file as done and show next
-# Usage: just done conversations/07_gilded_vale/07_cv_foo.stringtable
-done path:
-    uv run python scripts/next_review_file.py --done {{path}}
+done $file:
+    @./scripts/Get-ReviewFile.ps1 -Done $env:file
 
-# Peek at next N upcoming files without changing state (default: 9)
-# Usage: just peek 9
-peek n="9":
-    uv run python scripts/next_review_file.py --peek {{n}}
+peek $n="9":
+    @./scripts/Get-ReviewFile.ps1 -Peek $env:n
 
-# Mark multiple files done at once (space-separated, clears in-progress)
-# Usage: just done-batch "file1 file2 file3"
-done-batch paths:
-    uv run python scripts/next_review_file.py --done-batch "{{paths}}"
+done-batch $paths:
+    @./scripts/Get-ReviewFile.ps1 -DoneBatch $env:paths
+
+second:
+    @./scripts/Get-ReviewFile.ps1 -SecondPass
+
+second-done $file:
+    @./scripts/Get-ReviewFile.ps1 -SecondPass -Done $env:file
+
+progress:
+    @./scripts/Get-ReviewProgress.ps1
+
+lookup $table $id="":
+    @if ($env:id) { ./scripts/Find-Translation.ps1 $env:table $env:id } else { ./scripts/Find-Translation.ps1 $env:table }
+
+build $table:
+    @./scripts/New-EzFile.ps1 $env:table
+
+build-all:
+    @./scripts/New-EzFile.ps1 -All
+
+coverage:
+    @./scripts/Get-TranslationStatus.ps1
+
+glossary:
+    @./scripts/Export-Glossary.ps1
+
+sync-preview:
+    @./scripts/Sync-ToGame.ps1 -DryRun
+
+sync:
+    @./scripts/Sync-ToGame.ps1
+
+test:
+    @./scripts/Test-Build.ps1
 
 # Check diff stats on EZ stringtable files (to gauge PR size)
 diff:
@@ -41,16 +65,16 @@ log:
 
 # Create a new review branch
 # Usage: just branch 07-gilded-vale-05
-branch name:
-    git checkout -b review/{{name}}
+branch $name:
+    git checkout -b review/$env:name
 
 # Stage all review-related changes and commit
 # Usage: just commit "review(07_gilded_vale): fix 23 lines across 8 files"
-commit msg:
+commit $msg:
     git add data_expansion4/localized/ez/text/conversations/
     git add docs/second_pass/claude_review_done.txt
     git add docs/second_pass/claude_review_findings.md
-    git commit -m "{{msg}}"
+    git commit -m $env:msg
 
 # Push current branch and set upstream
 push:
