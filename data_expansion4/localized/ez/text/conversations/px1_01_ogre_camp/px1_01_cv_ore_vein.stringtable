@@ -6,14 +6,14 @@
     <Entry>
       <ID>1</ID>
       <DefaultText>[EN] Gemstones glitter between the veins of iron ore. They're deeply embedded within the cave wall, and extracting them all intact would require a hammer and chisel as well as a deft touch.
-[ZH] ​宝石在铁矿的贴图之中闪闪发光。它们深深的嵌在山洞璧里，而且如果要完整把它们取下需要锤子，凿子以及熟练的技艺。</DefaultText>
+[ZH] ​铁矿脉之间，颗颗宝石闪闪发光。它们深嵌在洞壁里，要想把它们全都完好无损地取出来，除了锤子和凿子，还得有一双巧手。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
     <Entry>
       <ID>2</ID>
       <DefaultText>[EN] [Use a hammer and chisel to carve the gemstones out of the wall.]
-[ZH] ​[使用锤子和凿子将宝石从墙上切下]</DefaultText>
+[ZH] ​[用锤子和凿子从洞壁上凿下宝石]</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -27,7 +27,7 @@
     <Entry>
       <ID>4</ID>
       <DefaultText>[EN] You manage to retrieve all of the gemstones without damaging any of them.
-[ZH] ​你成功的并且毫发无损的取得了所有宝石。</DefaultText>
+[ZH] ​你取出了所有宝石，一颗也没弄坏。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -36,9 +36,9 @@
       <DefaultText>[EN] The chisel keeps slipping from your grip, and your careless hammer blows destroy some of the more valuable gems.
 
 Fortunately, you're able to retrieve the rest without any trouble.
-[ZH] ​你难以握紧凿子，而且在锤击时不小心毁坏了一些珍贵的宝石。
+[ZH] ​凿子在你手里直打滑，你一时失手，几锤下去砸碎了几颗价值不菲的宝石。
 
-幸运的是你成功的取得了剩余的宝石。</DefaultText>
+好在剩下的宝石都顺利取了出来。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
