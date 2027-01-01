@@ -27,7 +27,7 @@
     <Entry>
       <ID>4</ID>
       <DefaultText>[EN] [Climb down the rope.]
-[ZH] [从绳子上爬下]</DefaultText>
+[ZH] [顺着绳索往下爬]</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -36,9 +36,9 @@
       <DefaultText>[EN] Despite the lure of treasure, you continue your descent down the chute. The open cavern narrows again to an inclined tunnel. 
 
 Light from below glazes the ice in aquamarine hues. You are near the exit.
-[ZH] ​抵御了宝藏的诱惑之后，你继续顺着斜道而下。开阔的洞穴再次收窄，变成一条倾斜的隧道。
+[ZH] ​你抵挡住了宝藏的诱惑，继续沿竖井往下爬。开阔的洞穴再次收窄，变成一条倾斜的隧道。
 
-下方传来的光线将冰层映照成海蓝色。你快要到出口了。</DefaultText>
+下方透来的光将冰层映成了碧蓝色。出口就在前面。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -47,9 +47,9 @@ Light from below glazes the ice in aquamarine hues. You are near the exit.
       <DefaultText>[EN] The walls of the chute close around you as you approach the exit. The footholds become slick and sparse once more.
 
 [SkillCheck 0], barely managing to hold onto the rope, wrenches a shoulder before emerging from the tunnel into an open cavern.
-[ZH] ​在接近出口时，斜道的墙壁也渐渐向你围拢。脚下的立足点再次变得光滑而稀落。
+[ZH] ​越接近出口，竖井就越窄。能落脚的地方又少了起来，脚下也越来越滑。
 
-[SkillCheck 0]勉强抓着绳索，在脱离隧道进入开阔洞穴前，扭伤了一边肩膀。</DefaultText>
+[SkillCheck 0]勉强抓住绳索，却在爬出隧道、进入开阔的洞穴前扭伤了肩膀。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -58,23 +58,23 @@ Light from below glazes the ice in aquamarine hues. You are near the exit.
       <DefaultText>[EN] You secure your hook to a thick, solid-looking stalagmite, giving the rope a tug for good measure.
 
 It holds, and you cast the free end into the darkness of the chute.
-[ZH] ​你将爪钩牢牢系在那根坚实的石笋上，反复拉紧确认稳固无虞。
+[ZH] ​你把爪钩固定在一根看起来很结实的粗大石笋上，又拉了拉绳索试试牢不牢。
 
-它稳稳地固定住了，你将绳索的另一端甩入滑道的黑暗深处。</DefaultText>
+爪钩纹丝不动。你把绳索的另一端抛进漆黑的竖井。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
     <Entry>
       <ID>8</ID>
       <DefaultText>[EN] [Attempt a free hand descent down the chute.]
-[ZH] [试图徒手下到斜道]</DefaultText>
+[ZH] [尝试徒手爬下竖井]</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
     <Entry>
       <ID>9</ID>
       <DefaultText>[EN] You find enough cracks and burrs in the ice to pick your way down, reaching the bottom without incident.
-[ZH] ​你在冰上找到了足够多的裂痕和支点让你能够挑选下降的路线，并且安全地到达了底部。</DefaultText>
+[ZH] ​冰面上有不少裂缝和凸起，你借着这些地方落脚，一路小心地爬到了井底，平安无事。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -83,9 +83,9 @@ It holds, and you cast the free end into the darkness of the chute.
       <DefaultText>[EN] You continue your descent down the chute. The open cavern narrows again to an inclined tunnel. 
 
 Light from below glazes the ice in aquamarine hues. You are near the exit.
-[ZH] ​你继续顺着斜道而下。宽广的洞穴再一次缩小成了倾斜的地道。
+[ZH] ​你继续沿竖井往下爬。开阔的洞穴再次收窄，变成一条倾斜的隧道。
 
-下方传来的光线将冰层映照成海蓝色。你快要到出口了。</DefaultText>
+下方透来的光将冰层映成了碧蓝色。出口就在前面。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -94,9 +94,9 @@ Light from below glazes the ice in aquamarine hues. You are near the exit.
       <DefaultText>[EN] Yet the chute disappears into darkness. Peering into the depths, all you can see are shattered bones and streaks of frozen sludge stuck in the ice.
 
 A rancid odor of rotted meat wafts from the chute.
-[ZH] ​然而斜道消失在了黑暗之中。朝着深处窥视，你能看到的只有零散的枯骨和结冰的污泥。
+[ZH] ​然而，竖井深处一片漆黑。你探头往下看，只见冰层里嵌着碎骨和一道道冻硬的污泥。
 
-从斜道飘来了一股腐肉的恶臭。</DefaultText>
+井里飘出一股腐肉的恶臭。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -112,9 +112,9 @@ A rancid odor of rotted meat wafts from the chute.
       <DefaultText>[EN] The ice that varnishes the chute feels slick and smooth - it won't offer any traction. The faint echoes from the depths suggest that it's a long way down.
 
 However, you notice a thick stalagmite nearby. It looks sturdy enough to hold a rope and grappling hook.
-[ZH] ​冰层覆盖着竖井内壁，光滑而湿冷，难以抓稳。深处传来微弱的回音，显示井底极为深远。
+[ZH] ​井壁上覆着一层冰，摸上去光溜溜的，根本借不上力。听那从下方传来的微弱回声，井底恐怕还远得很。
 
-然而，你注意到附近有一根粗壮的石笋。它看起来足够坚固，可以固定住绳索和爪钩。</DefaultText>
+不过，你发现附近有一根粗大的石笋，看上去够结实，能用来固定绳索和爪钩。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -123,9 +123,9 @@ However, you notice a thick stalagmite nearby. It looks sturdy enough to hold a 
       <DefaultText>[EN] You grab the rope and plant your feet as best you can against the slippery ice. You lower yourself slowly, seeking out rough patches and ribs in the marbled and filth-streaked ice. 
 
 After several minutes, the mouth of the chute disappears above you.
-[ZH] ​你抓住绳索，双脚试图踩稳滑不留足的冰面，小心翼翼地往下移动，寻找冰壁上粗糙或凹凸的地方落脚。
+[ZH] ​你抓住绳索，双脚尽量在湿滑的冰面上踩稳。冰壁上纹理斑驳，满是污痕。你缓缓下滑，在粗糙的冰面和凸起的冰棱上寻找落脚处。
 
-几分钟后，井口已完全消失在头顶之上。</DefaultText>
+几分钟后，抬头已望不见井口。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -136,32 +136,32 @@ After several minutes, the mouth of the chute disappears above you.
 Until the chute opens into a wide cavern around you. You lower yourself hand-over-hand, keeping your half-numbed fingers wrapped around the rope. You still can't see the bottom.
 
 But as you look around, a glint of light catches your eye.
-[ZH] ​这趟下行考验的不是体力，而是耐心，你必须精挑细选每一步落脚处。
+[ZH] ​一路往下爬，比起体力，更考验耐心。每落一脚，你都得仔细挑好地方。
 
-直到竖井逐渐敞开为一座宽广的洞窟，你依然一寸寸往下移动，半麻木的手指紧紧缠绕着绳索。你仍然看不到底部。
+终于，四周豁然开朗，竖井通入了一座宽阔的洞穴。你用冻得半麻的手指攥紧绳索，双手交替着往下挪，却依旧望不见底。
 
-但当你环顾四周时，一道微光从你侧边闪过，引起你的注意。</DefaultText>
+就在你环顾四周时，一点闪光吸引了你的目光。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
     <Entry>
       <ID>17</ID>
       <DefaultText>[EN] [Climb back up to the chute's opening.]
-[ZH] [爬回斜道缺口]</DefaultText>
+[ZH] [爬回井口]</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
     <Entry>
       <ID>18</ID>
       <DefaultText>[EN] [Swing on the rope to make a grab for the ledge.]
-[ZH] [荡绳抓住岩棚]</DefaultText>
+[ZH] [抓着绳索荡过去，试着抓住岩棚]</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
     <Entry>
       <ID>19</ID>
       <DefaultText>[EN] [Climb down the rope.]
-[ZH] [从绳子上爬下]</DefaultText>
+[ZH] [顺着绳索往下爬]</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -172,11 +172,11 @@ But as you look around, a glint of light catches your eye.
 Light from above guides your ascent, and you find steady footholds and grips on your way back up.
 
 Minutes later, you're back in the cavern with steady ground beneath you and the chute at your back.
-[ZH] ​你决定爬回绳索。
+[ZH] ​你决定顺着绳索爬回去。
 
-头顶的亮光指引着你，并且你在回去的路上找到了稳定的立足点。
+循着上方的亮光，你一路都能找到稳当的地方攀附落脚。
 
-几分钟后，你回到了洞穴，脚下是安稳的地面，身后则是斜道。</DefaultText>
+几分钟后，你回到了洞穴里，脚下又是坚实的地面，竖井就在身后。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -187,11 +187,11 @@ Minutes later, you're back in the cavern with steady ground beneath you and the 
 You swing once more. 
 
 As your fingers brush the outcropping, a loud crack resonates down the chute and the rope gives beneath your weight.
-[ZH] ​你左右摆动身体，积蓄动量。绳索在不断增大的压力下嘎吱作响，但岩棚几乎触手可及。
+[ZH] ​你左右摆动身体，越荡越高。绳索越绷越紧，嘎吱作响，眼看就要够到岩棚了。
 
-你再次荡出。
+你又荡了一次。
 
-当你的手指刷过突出岩架时，一声巨响沿着滑道回荡而下，绳索在你的体重下松脱了。</DefaultText>
+指尖刚擦过岩棚，咔嚓一声巨响便在竖井里回荡开来。绳索不堪重负，猛地一松。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -200,16 +200,16 @@ As your fingers brush the outcropping, a loud crack resonates down the chute and
       <DefaultText>[EN] You see a small outcropping clinging to the wall nearby. Skeletal remains cluster on the ledge, and between the bones, you detect a glimmer.
 
 The edge of the outcropping is just close enough that you might be able to swing toward it.
-[ZH] ​你望向井壁，发现一处突出的岩棚隐匿于侧壁，几具骸骨堆积于其上，骨缝间有什么东西在闪光。
+[ZH] ​不远处的井壁上突出一小块岩棚。岩棚上堆着几具骸骨，骨头之间隐约有什么东西在发光。
 
-那岩棚的边缘与你相距不远，你或许可以荡过去。</DefaultText>
+岩棚边缘离你不算远，或许荡过去就能够到。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
     <Entry>
       <ID>23</ID>
       <DefaultText>[EN] [Try to reach the ledge again.]
-[ZH] [再次尝试够到岩架]</DefaultText>
+[ZH] [再试一次，看能不能够到岩棚]</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -220,11 +220,11 @@ The edge of the outcropping is just close enough that you might be able to swing
 You quickly pick up speed, and soon the outcropping looms within reach. 
 
 At last you seize the edge and pull yourself up, next to the tangled skeletons.
-[ZH] ​在确信绳索足够坚固之后，你蹬起脚让绳索再次摆荡起来。
+[ZH] ​你确信绳索已经固定牢靠，便用力摆动双腿，让绳索再次荡了起来。
 
-你加快了速度，并且不一会凸起部分就到了差不多够得着的范围。
+你越荡越快，转眼间，岩棚已近在咫尺。
 
-最后你抓住了边缘把自己拉了起来，就在一堆骷髅旁边。</DefaultText>
+你终于抓住岩棚边缘，撑起身子爬了上去，身旁就是那堆交错的骸骨。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -235,18 +235,18 @@ At last you seize the edge and pull yourself up, next to the tangled skeletons.
 Quickly picking up speed, you prepare to reach for the outcropping. 
 
 A metallic clang echoes above you.
-[ZH] ​尽管有风险，你还是决定再次尝试够到岩架。你用力摆动双腿，让绳索再次荡起来。
+[ZH] ​尽管有危险，你还是决定再试一次。你用力摆动双腿，让绳索再次荡了起来。
 
-你迅速加快速度，准备伸手去抓突出岩架。
+你越荡越快，正准备伸手去抓岩棚。
 
-上方传来一声金属碰撞的巨响。</DefaultText>
+头顶传来一声金属碰撞的巨响，久久回荡。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
     <Entry>
       <ID>26</ID>
       <DefaultText>[EN] [Carefully climb up the rope to secure it once more.]
-[ZH] ​[小心地爬上绳索并重新固定钩子]</DefaultText>
+[ZH] ​[小心地顺着绳索爬上去，重新固定绳索]</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -257,11 +257,11 @@ A metallic clang echoes above you.
 From here, you can't tell how secure the rope is, but you suspect that any sudden weight change or fumbling about could dislodge the rope and send you crashing down.
 
 Who will you send to climb the rope and secure the grappling hook?
-[ZH] ​你决定将钩子固定到一个新的支撑点上。
+[ZH] ​你决定另找地方固定爪钩。
 
-从这里你无法判断绳索是否牢固，但你怀疑任何突然的重心变化或摸索都可能让绳索松脱，让你坠落下去。
+从这里看不出绳索系得有多牢，但你估计，只要重心突然一偏，或是手脚稍有闪失，绳索就可能松脱，让你重重摔下去。
 
-你会派谁去爬绳索并固定爪钩？</DefaultText>
+你要派谁顺着绳索爬上去固定爪钩？</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -317,7 +317,7 @@ Who will you send to climb the rope and secure the grappling hook?
     <Entry>
       <ID>35</ID>
       <DefaultText>[EN] [Do something else.]
-[ZH] [干别的事]</DefaultText>
+[ZH] [另想办法]</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -328,11 +328,11 @@ Who will you send to climb the rope and secure the grappling hook?
 It creaks and moans at every pull, but your deft hands and agile movements keep it steady. 
 
 After a tremendous effort, you reach the top of the chute.
-[ZH] ​你开始沿着绳索向上攀爬。
+[ZH] ​你开始顺着绳索往上爬。
 
-绳索在每一次拉动下都嘎吱作响，但你灵巧的双手和敏捷的动作使其保持稳定。
+每拉一下，绳索就嘎吱作响。好在你手脚灵活，稳住了绳索。
 
-经过巨大的努力，你到达了滑道顶部。</DefaultText>
+你费了好大的劲，终于爬到了井口。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -341,9 +341,9 @@ After a tremendous effort, you reach the top of the chute.
       <DefaultText>[EN] The top of the stalagmite has broken off, and your grappling hook is barely holding on to the remainder.
 
 You ease the hook down and into the thick base of the stalagmite, wedging it firmly into place.
-[ZH] ​石笋的顶端已经断裂，你的爪钩勉强挂在残余部分上。
+[ZH] ​石笋顶端已经断了，爪钩勉强挂在断茬上。
 
-你小心地将钩子放低，插入石笋厚实的底部，将其牢固地楔入到位。</DefaultText>
+你小心地把爪钩往下挪，牢牢卡在石笋粗壮的根部。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -354,9 +354,9 @@ You ease the hook down and into the thick base of the stalagmite, wedging it fir
 It creaks and moans at every pull. You do your best to keep the rope steady, but you feel it swing and shift as you scramble upwards.
 
 Suddenly, it slips from the anchor above.
-[ZH] ​你开始沿着绳索向上攀爬。
+[ZH] ​你开始顺着绳索往上爬。
 
-绳索在每一次拉动下都嘎吱作响。你尽力保持绳索稳定，但当你奋力向上爬时，仍感觉它在晃动和移位。
+每拉一下，绳索就嘎吱作响。你拼命往上爬，尽力稳住绳索，却仍能感觉到它在来回晃动，一点点滑移。
 
 突然，绳索从上方的固定点滑脱了。</DefaultText>
       <FemaleText/>
@@ -369,11 +369,11 @@ Suddenly, it slips from the anchor above.
 It creaks and moans at every pull, but [Slot 0]'s deft hands and agile movements keep it steady. 
 
 After a tremendous effort, [Slot 0] reaches the top of the chute.
-[ZH] ​[Slot 0]开始沿着绳索向上攀爬。
+[ZH] ​[Slot 0]开始顺着绳索往上爬。
 
-绳索在每一次拉动下都嘎吱作响，但[Slot 0]灵巧的双手和敏捷的动作使其保持稳定。
+每拉一下，绳索就嘎吱作响。好在[Slot 0]手脚灵活，稳住了绳索。
 
-经过巨大的努力，[Slot 0]到达了斜道的顶部。</DefaultText>
+[Slot 0]费了好大的劲，终于爬到了井口。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -382,9 +382,9 @@ After a tremendous effort, [Slot 0] reaches the top of the chute.
       <DefaultText>[EN] The top of the stalagmite has broken off, and the grappling hook is barely holding on to the remainder. 
 
 [Slot 0] eases the hook down and into the thick base of the stalagmite, wedging it firmly into place.
-[ZH] ​石笋的顶端已经断裂，爪钩勉强挂在残余部分上。
+[ZH] ​石笋顶端已经断了，爪钩勉强挂在断茬上。
 
-[Slot 0]小心地将钩子放低，插入石笋厚实的底部，将其牢固地楔入到位。</DefaultText>
+[Slot 0]小心地把爪钩往下挪，牢牢卡在石笋粗壮的根部。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -395,11 +395,11 @@ After a tremendous effort, [Slot 0] reaches the top of the chute.
 You pick up speed, wind whistling past your ears and a scream tearing from your throat.
 
 You slam against jagged rocks and hard ice, tumbling down the narrow tunnel as the world spins around you. With a final crash, the chute spits you out into an open cavern.
-[ZH] ​钩子从你上方的固定点脱落。
-            
-你速度越来越快，风声在耳边呼啸，一声尖叫从喉咙里撕裂而出。
+[ZH] ​头顶的爪钩从固定处脱落，翻滚着掉了下来。
 
-你猛烈撞上锯齿状的岩石和坚硬的冰层，在狭窄的隧道中翻滚下坠，周围的世界天旋地转。随着最后一声巨响，滑道将你甩进了一个开阔的洞穴。</DefaultText>
+你越坠越快，耳边风声呼啸，你不由得尖叫起来。
+
+你重重撞上尖利的岩石和坚硬的冰层，沿着狭窄的隧道一路翻滚而下，眼前一阵天旋地转。最后，随着一声巨响，你被甩出竖井，摔进一座开阔的洞穴。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -410,11 +410,11 @@ You slam against jagged rocks and hard ice, tumbling down the narrow tunnel as t
 It creaks and moans at every pull. [Slot 0] tries to keep the rope steady, but it swings wildly. 
 
 Suddenly, the rope slips. You hear [Slot 0] curse.
-[ZH] ​你看着[Slot 0]沿着绳索向上爬。
+[ZH] ​你看着[Slot 0]顺着绳索往上爬。
 
-绳索在每一次拉动下都嘎吱作响。[Slot 0]试图保持绳索稳定，但它剧烈地晃动着。
+每拉一下，绳索就嘎吱作响。[Slot 0]试着稳住绳索，可绳索还是晃得厉害。
 
-突然，绳索滑脱了。你听到[Slot 0]咒骂了一声。</DefaultText>
+突然，绳索滑脱了。你听见[Slot 0]骂了一声。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -425,11 +425,11 @@ Suddenly, the rope slips. You hear [Slot 0] curse.
 It creaks and moans at every pull, but [Slot 1]'s deft hands and agile movements keep it steady. 
 
 After a tremendous effort, [Slot 1] reaches the top of the chute.
-[ZH] ​[Slot 1]开始沿着绳索向上攀爬。
+[ZH] ​[Slot 1]开始顺着绳索往上爬。
 
-它每次拉扯都会嘎吱作响，但[Slot 1]灵巧的双手和敏捷的动作使其保持稳定。
+每拉一下，绳索就嘎吱作响。好在[Slot 1]手脚灵活，稳住了绳索。
 
-经过巨大的努力，[Slot 1]到达了斜道的顶部。</DefaultText>
+[Slot 1]费了好大的劲，终于爬到了井口。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -438,9 +438,9 @@ After a tremendous effort, [Slot 1] reaches the top of the chute.
       <DefaultText>[EN] The top of the stalagmite has broken off, and the grappling hook is barely holding on to the remainder. 
 
 [Slot 1] eases the hook down and into the thick base of the stalagmite, wedging it firmly into place.
-[ZH] ​石笋的顶端已经断裂，爪钩勉强挂在残余部分上。
+[ZH] ​石笋顶端已经断了，爪钩勉强挂在断茬上。
 
-[Slot 1]小心地将钩子放低，插入石笋厚实的底部，将其牢固地楔入到位。</DefaultText>
+[Slot 1]小心地把爪钩往下挪，牢牢卡在石笋粗壮的根部。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -451,11 +451,11 @@ After a tremendous effort, [Slot 1] reaches the top of the chute.
 It creaks and moans at every pull. [Slot 1] tries to keep the rope steady, but it swings wildly. 
 
 Suddenly, the rope slips. You hear [Slot 1] curse.
-[ZH] ​你看着[Slot 1]沿着绳索向上爬。
+[ZH] ​你看着[Slot 1]顺着绳索往上爬。
 
-绳索在每一次拉动下都嘎吱作响。[Slot 1]试图保持绳索稳定，但它剧烈地晃动着。
+每拉一下，绳索就嘎吱作响。[Slot 1]试着稳住绳索，可绳索还是晃得厉害。
 
-突然，绳索滑脱了。你听到[Slot 1]咒骂了一声。</DefaultText>
+突然，绳索滑脱了。你听见[Slot 1]骂了一声。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -466,11 +466,11 @@ Suddenly, the rope slips. You hear [Slot 1] curse.
 It creaks and moans at every pull, but [Slot 2]'s deft hands and agile movements keep it steady. 
 
 After a tremendous effort, [Slot 2] reaches the top of the chute.
-[ZH] ​[Slot 2]开始沿着绳索向上攀爬。
+[ZH] ​[Slot 2]开始顺着绳索往上爬。
 
-它每次拉扯都会嘎吱作响，但[Slot 2]灵巧的双手和敏捷的动作使其保持稳定。
+每拉一下，绳索就嘎吱作响。好在[Slot 2]手脚灵活，稳住了绳索。
 
-经过巨大的努力，[Slot 2]到达了斜道的顶部。</DefaultText>
+[Slot 2]费了好大的劲，终于爬到了井口。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -479,9 +479,9 @@ After a tremendous effort, [Slot 2] reaches the top of the chute.
       <DefaultText>[EN] The top of the stalagmite has broken off, and the grappling hook is barely holding on to the remainder. 
 
 [Slot 2] eases the hook down and into the thick base of the stalagmite, wedging it firmly into place.
-[ZH] ​石笋的顶端已经断裂，爪钩勉强挂在残余部分上。
+[ZH] ​石笋顶端已经断了，爪钩勉强挂在断茬上。
 
-[Slot 2]小心地将钩子放低，插入石笋厚实的底部，将其牢固地楔入到位。</DefaultText>
+[Slot 2]小心地把爪钩往下挪，牢牢卡在石笋粗壮的根部。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -492,11 +492,11 @@ After a tremendous effort, [Slot 2] reaches the top of the chute.
 It creaks and moans at every pull. [Slot 2] tries to keep the rope steady, but it swings wildly. 
 
 Suddenly, the rope slips. You hear [Slot 2] curse.
-[ZH] ​你看着[Slot 2]沿着绳索向上爬。
+[ZH] ​你看着[Slot 2]顺着绳索往上爬。
 
-绳索在每一次拉动下都嘎吱作响。[Slot 2]试图保持绳索稳定，但它剧烈地晃动着。
+每拉一下，绳索就嘎吱作响。[Slot 2]试着稳住绳索，可绳索还是晃得厉害。
 
-突然，绳索滑脱了。你听到[Slot 2]咒骂了一声。</DefaultText>
+突然，绳索滑脱了。你听见[Slot 2]骂了一声。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -507,11 +507,11 @@ Suddenly, the rope slips. You hear [Slot 2] curse.
 It creaks and moans at every pull, but [Slot 3]'s deft hands and agile movements keep it steady. 
 
 After a tremendous effort, [Slot 3] reaches the top of the chute.
-[ZH] ​[Slot 3]开始沿着绳索向上攀爬。
+[ZH] ​[Slot 3]开始顺着绳索往上爬。
 
-它每次拉扯都会嘎吱作响，但[Slot 3]灵巧的双手和敏捷的动作使其保持稳定。
+每拉一下，绳索就嘎吱作响。好在[Slot 3]手脚灵活，稳住了绳索。
 
-经过巨大的努力，[Slot 3]到达了斜道的顶部。</DefaultText>
+[Slot 3]费了好大的劲，终于爬到了井口。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -520,9 +520,9 @@ After a tremendous effort, [Slot 3] reaches the top of the chute.
       <DefaultText>[EN] The top of the stalagmite has broken off, and the grappling hook is barely holding on to the remainder. 
 
 [Slot 3] eases the hook down and into the thick base of the stalagmite, wedging it firmly into place.
-[ZH] ​石笋的顶端已经断裂，爪钩勉强挂在残余部分上。
+[ZH] ​石笋顶端已经断了，爪钩勉强挂在断茬上。
 
-[Slot 3]小心地将钩子放低，插入石笋厚实的底部，将其牢固地楔入到位。</DefaultText>
+[Slot 3]小心地把爪钩往下挪，牢牢卡在石笋粗壮的根部。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -533,11 +533,11 @@ After a tremendous effort, [Slot 3] reaches the top of the chute.
 It creaks and moans at every pull. [Slot 3] tries to keep the rope steady, but it swings wildly. 
 
 Suddenly, the rope slips. You hear [Slot 3] curse.
-[ZH] ​你看着[Slot 3]沿着绳索向上爬。
+[ZH] ​你看着[Slot 3]顺着绳索往上爬。
 
-绳索在每一次拉动下都嘎吱作响。[Slot 3]试图保持绳索稳定，但它剧烈地晃动着。
+每拉一下，绳索就嘎吱作响。[Slot 3]试着稳住绳索，可绳索还是晃得厉害。
 
-突然，绳索滑脱了。你听到[Slot 3]咒骂了一声。</DefaultText>
+突然，绳索滑脱了。你听见[Slot 3]骂了一声。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -548,11 +548,11 @@ Suddenly, the rope slips. You hear [Slot 3] curse.
 It creaks and moans at every pull, but [Slot 4]'s deft hands and agile movements keep it steady. 
 
 After a tremendous effort, [Slot 4] reaches the top of the chute.
-[ZH] ​[Slot 4]开始沿着绳索向上攀爬。
+[ZH] ​[Slot 4]开始顺着绳索往上爬。
 
-它每次拉扯都会嘎吱作响，但[Slot 4]灵巧的双手和敏捷的动作使其保持稳定。
+每拉一下，绳索就嘎吱作响。好在[Slot 4]手脚灵活，稳住了绳索。
 
-经过巨大的努力，[Slot 4]到达了斜道的顶部。</DefaultText>
+[Slot 4]费了好大的劲，终于爬到了井口。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -561,9 +561,9 @@ After a tremendous effort, [Slot 4] reaches the top of the chute.
       <DefaultText>[EN] The top of the stalagmite has broken off, and the grappling hook is barely holding on to the remainder. 
 
 [Slot 4] eases the hook down and into the thick base of the stalagmite, wedging it firmly into place.
-[ZH] ​石笋的顶端已经断裂，爪钩勉强挂在残余部分上。
+[ZH] ​石笋顶端已经断了，爪钩勉强挂在断茬上。
 
-[Slot 4]小心地将钩子放低，插入石笋厚实的底部，将其牢固地楔入到位。</DefaultText>
+[Slot 4]小心地把爪钩往下挪，牢牢卡在石笋粗壮的根部。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -574,11 +574,11 @@ After a tremendous effort, [Slot 4] reaches the top of the chute.
 It creaks and moans at every pull. [Slot 4] tries to keep the rope steady, but it swings wildly. 
 
 Suddenly, the rope slips. You hear [Slot 4] curse.
-[ZH] ​你看着[Slot 4]沿着绳索向上爬。
+[ZH] ​你看着[Slot 4]顺着绳索往上爬。
 
-绳索在每一次拉动下都嘎吱作响。[Slot 4]试图保持绳索稳定，但它剧烈地晃动着。
+每拉一下，绳索就嘎吱作响。[Slot 4]试着稳住绳索，可绳索还是晃得厉害。
 
-突然，绳索滑脱了。你听到[Slot 4]咒骂了一声。</DefaultText>
+突然，绳索滑脱了。你听见[Slot 4]骂了一声。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -589,11 +589,11 @@ Suddenly, the rope slips. You hear [Slot 4] curse.
 It creaks and moans at every pull, but [Slot 5]'s deft hands and agile movements keep it steady. 
 
 After a tremendous effort, [Slot 5] reaches the top of the chute.
-[ZH] ​[Slot 5]开始沿着绳索向上攀爬。
+[ZH] ​[Slot 5]开始顺着绳索往上爬。
 
-它每次拉扯都会嘎吱作响，但[Slot 5]灵巧的双手和敏捷的动作使其保持稳定。
+每拉一下，绳索就嘎吱作响。好在[Slot 5]手脚灵活，稳住了绳索。
 
-经过巨大的努力，[Slot 5]到达了斜道的顶部。</DefaultText>
+[Slot 5]费了好大的劲，终于爬到了井口。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -602,9 +602,9 @@ After a tremendous effort, [Slot 5] reaches the top of the chute.
       <DefaultText>[EN] The top of the stalagmite has broken off, and the grappling hook is barely holding on to the remainder. 
 
 [Slot 5] eases the hook down and into the thick base of the stalagmite, wedging it firmly into place.
-[ZH] ​石笋的顶端已经断裂，爪钩勉强挂在残余部分上。
+[ZH] ​石笋顶端已经断了，爪钩勉强挂在断茬上。
 
-[Slot 5]小心地将钩子放低，插入石笋厚实的底部，将其牢固地楔入到位。</DefaultText>
+[Slot 5]小心地把爪钩往下挪，牢牢卡在石笋粗壮的根部。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -615,11 +615,11 @@ After a tremendous effort, [Slot 5] reaches the top of the chute.
 It creaks and moans at every pull. [Slot 5] tries to keep the rope steady, but it swings wildly. 
 
 Suddenly, the rope slips. You hear [Slot 5] curse.
-[ZH] ​你看着[Slot 5]沿着绳索向上爬。
+[ZH] ​你看着[Slot 5]顺着绳索往上爬。
 
-绳索在每一次拉动下都嘎吱作响。[Slot 5]试图保持绳索稳定，但它剧烈地晃动着。
+每拉一下，绳索就嘎吱作响。[Slot 5]试着稳住绳索，可绳索还是晃得厉害。
 
-突然，绳索滑脱了。你听到[Slot 5]咒骂了一声。</DefaultText>
+突然，绳索滑脱了。你听见[Slot 5]骂了一声。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -630,11 +630,11 @@ Suddenly, the rope slips. You hear [Slot 5] curse.
 The rope swings and groans as your party climbs. Suddenly, you feel it jerk.
 
 The rope drops a few inches. It catches again, but you don't think it will hold if you all attempt to climb out at once.
-[ZH] ​你不确定绳索还能撑多久，决定将所有人带出井口。
+[ZH] ​你不知道绳索还能撑多久，决定带所有人爬出竖井。
 
-当你的队伍攀爬时，绳索晃动着并嘎吱作响。突然，你感觉它猛地一抖。
+众人往上爬时，绳索一边晃动，一边嘎吱作响。突然，你感觉绳索猛地一抖。
 
-绳索下滑了几寸。它再次固定住了，但你认为如果你们同时尝试爬出去，它将无法承受。</DefaultText>
+绳索往下滑了几寸，又卡住了。可照你看，要是大家一起往上爬，它恐怕撑不住。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -645,18 +645,18 @@ The rope drops a few inches. It catches again, but you don't think it will hold 
 It swings and groans as you climb. Suddenly, you feel it jerk.
 
 The rope drops a few inches. It catches again, but you don't think it will hold under a clumsy ascent.
-[ZH] ​你不确定绳索还能撑多久，决定爬回上面。
+[ZH] ​你不知道绳索还能撑多久，决定爬回去。
 
-当你攀爬时，绳索晃动着并嘎吱作响。突然，你感觉它猛地一抖。
+你往上爬时，绳索一边晃动，一边嘎吱作响。突然，你感觉绳索猛地一抖。
 
-绳索下滑了几寸。它再次固定住了，但你不认为它能承受一次笨拙的攀爬。</DefaultText>
+绳索往下滑了几寸，又卡住了。可照你看，往上爬时只要手脚稍有不慎，它恐怕就撑不住了。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
     <Entry>
       <ID>60</ID>
       <DefaultText>[EN] [Carefully climb up to leave the chute.]
-[ZH] ​[小心地爬升并离开斜道]</DefaultText>
+[ZH] ​[小心地爬出竖井]</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -667,11 +667,11 @@ The rope drops a few inches. It catches again, but you don't think it will hold 
 It creaks and moans at every pull, but your deft hands and agile movements keep it steady. 
 
 After a tremendous effort, you reach the top of the chute.
-[ZH] ​你开始沿着绳索向上攀爬。
+[ZH] ​你开始顺着绳索往上爬。
 
-绳索在每一次拉动下都嘎吱作响，但是你灵巧的双手和敏捷的动作使其保持稳定。
+每拉一下，绳索就嘎吱作响。好在你手脚灵活，稳住了绳索。
 
-经过巨大的努力，你到达了斜道的顶部。</DefaultText>
+你费了好大的劲，终于爬到了井口。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -682,11 +682,11 @@ After a tremendous effort, you reach the top of the chute.
 While you can't see all the way to the mouth of the chute, you guess that your grappling hook dug its claws into a ridge in the ice just in time.
 
 It's holding. For now.
-[ZH] ​你经历了一段惊慌失措的自由落体，随后绳索再次被卡住。
+[ZH] ​你猛地往下坠，正惊慌失措，绳索忽然又挂住了。
 
-你看不到井口顶部，但你猜测你的爪钩刚好钩住了上方冰层的某处边缘。
+虽然看不见井口，但你猜爪钩是在千钧一发之际勾住了上方的一道冰棱。
 
-它撑住了。至少现在是。</DefaultText>
+总算撑住了。暂时而已。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -697,11 +697,11 @@ It's holding. For now.
 You carefully slide down the rope while trying to keep it steady. It seems to hold. The open cavern narrows again to an inclined tunnel. 
 
 Light from below glazes the ice in aquamarine hues. You are near the exit.
-[ZH] ​鉴于你的爪钩在上方的冰层上抓得不牢，你决定尽快下降。
+[ZH] ​上方的爪钩勾在冰上，随时可能松脱。你决定尽快下去。
 
-你小心翼翼地沿着绳索滑下，同时努力保持稳定。绳索似乎撑住了。开阔的洞穴再次收窄，变成一条倾斜的隧道。
+你小心地顺着绳索往下滑，尽量不让它晃动。看来绳索撑住了。开阔的洞穴再次收窄，变成一条倾斜的隧道。
 
-下方传来的光线将冰层映照成海蓝色。你快要到出口了。</DefaultText>
+下方透来的光将冰层映成了碧蓝色。出口就在前面。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -710,9 +710,9 @@ Light from below glazes the ice in aquamarine hues. You are near the exit.
       <DefaultText>[EN] The walls of the chute close around you as you approach the exit. The footholds become slick and sparse once more.
 
 [SkillCheck 0] slips on the ice. The sudden movement jerks the rope. It groans, and a metallic clang booms in the distance above you.
-[ZH] ​当你接近出口时，滑道墙壁再次在你周围收拢。落脚点再次变得湿滑而稀疏。
+[ZH] ​越接近出口，竖井就越窄。能落脚的地方又少了起来，脚下也越来越滑。
 
-[SkillCheck 0]在冰上滑了一跤。突如其来的动作猛地拉扯了绳索。绳索嘎吱作响，上方远处传来一声金属巨响。</DefaultText>
+[SkillCheck 0]在冰上一滑，绳索跟着猛地一抖。绳索嘎吱作响，头顶远处传来一声金属碰撞的巨响。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -723,32 +723,32 @@ Light from below glazes the ice in aquamarine hues. You are near the exit.
 You fall, wind whistling past your ears and a scream tearing from your throat.
 
 You slam against jagged rocks and hard ice, tumbling down the narrow tunnel as the world spins around you. With a final crash, the chute spits you out into an open cavern.
-[ZH] ​钩子松脱了。
+[ZH] ​爪钩松脱了。
 
-你向下坠落，风声在耳边呼啸，一声尖叫从喉咙里撕裂而出。
+你往下坠去，耳边风声呼啸，你不由得尖叫起来。
 
-你猛烈撞上锯齿状的岩石和坚硬的冰层，在狭窄的隧道中翻滚下坠，周围的世界天旋地转。随着最后一声巨响，滑道将你甩进了一个开阔的洞穴。</DefaultText>
+你重重撞上尖利的岩石和坚硬的冰层，沿着狭窄的隧道一路翻滚而下，眼前一阵天旋地转。最后，随着一声巨响，你被甩出竖井，摔进一座开阔的洞穴。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
     <Entry>
       <ID>66</ID>
       <DefaultText>[EN] You approach the chute at the end of the cavern.
-[ZH] ​你向洞穴尽头的斜道靠近。</DefaultText>
+[ZH] ​你走近洞穴尽头的竖井。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
     <Entry>
       <ID>67</ID>
       <DefaultText>[EN] You approach the chute at the end of the cavern. A jagged stump is all that remains of the stalagmite you dislodged, and there's no other suitable anchor in sight.
-[ZH] ​你向洞穴尽头的斜道靠近。你取出的只有一些石笋粗糙的剩余部分，并且附近也没有合适的支点。</DefaultText>
+[ZH] ​你走近洞穴尽头的竖井。先前被你弄断的石笋只剩一截参差不齐的断茬，放眼望去，四周再没有适合固定绳索的地方。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
     <Entry>
       <ID>68</ID>
       <DefaultText>[EN] You tighten your grip about the rope and consider your options as the rope creaks softly overhead.
-[ZH] ​你握紧绳索，思考着对策，同时头顶的绳索微微作响。</DefaultText>
+[ZH] ​头顶的绳索轻轻作响。你攥紧绳索，思索着下一步该怎么办。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -759,60 +759,60 @@ You slam against jagged rocks and hard ice, tumbling down the narrow tunnel as t
 You pick it up and stash it away. 
 
 With your prize secured, you give the rope a gentle tug and climb onto it once more.
-[ZH] ​骨头下半埋着一个皮袋，里面有东西正在发光。
+[ZH] ​一个皮袋半埋在骸骨下，里面有什么东西在发光。
 
-你捡起它并收好。
+你捡起皮袋，收了起来。
 
-珍宝到手后，你轻轻拉了拉绳索，再次爬了上去。</DefaultText>
+宝物到手，你轻轻拉了拉绳索，又攀了上去。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
     <Entry>
       <ID>70</ID>
       <DefaultText>[EN] With your hook secured, you climb back down to the widest point in the chute, where you saw the outcropping. 
-[ZH] ​爪钩固定好后，你沿着绳索爬回到滑道最宽阔的地方，也就是你看到突出岩棚的地方。</DefaultText>
+[ZH] ​固定好爪钩后，你又爬下竖井，回到井里最宽敞的地方。你先前就是在这里看见岩棚的。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
     <Entry>
       <ID>71</ID>
       <DefaultText>[EN] With the hook secured, [Slot 0] climbs back down to join you.
-[ZH] ​爪钩固定好后，[Slot 0]与你会合。</DefaultText>
+[ZH] ​固定好爪钩后，[Slot 0]爬下来与你会合。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
     <Entry>
       <ID>72</ID>
       <DefaultText>[EN] With the hook secured, [Slot 1] climbs back down to join you.
-[ZH] ​爪钩固定好后，[Slot 1]与你会合。</DefaultText>
+[ZH] ​固定好爪钩后，[Slot 1]爬下来与你会合。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
     <Entry>
       <ID>73</ID>
       <DefaultText>[EN] With the hook secured, [Slot 2] climbs back down to join you.
-[ZH] ​爪钩固定好后，[Slot 2]与你会合。</DefaultText>
+[ZH] ​固定好爪钩后，[Slot 2]爬下来与你会合。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
     <Entry>
       <ID>74</ID>
       <DefaultText>[EN] With the hook secured, [Slot 3] climbs back down to join you.
-[ZH] ​爪钩固定好后，[Slot 3]与你会合。</DefaultText>
+[ZH] ​固定好爪钩后，[Slot 3]爬下来与你会合。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
     <Entry>
       <ID>75</ID>
       <DefaultText>[EN] With the hook secured, [Slot 4] climbs back down to join you.
-[ZH] ​爪钩固定好后，[Slot 4]与你会合。</DefaultText>
+[ZH] ​固定好爪钩后，[Slot 4]爬下来与你会合。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
     <Entry>
       <ID>76</ID>
       <DefaultText>[EN] With the hook secured, [Slot 5] climbs back down to join you.
-[ZH] ​爪钩固定好后，[Slot 5]与你会合。</DefaultText>
+[ZH] ​固定好爪钩后，[Slot 5]爬下来与你会合。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -823,11 +823,11 @@ With your prize secured, you give the rope a gentle tug and climb onto it once m
 It creaks under your considerable weight, but your agility and reflexes allow you to keep it steady. 
 
 After a tremendous effort, you reach the top of the chute.
-[ZH] ​你开始了攀爬绳索。
+[ZH] ​你开始顺着绳索往上爬。
 
-绳索在你的体重下嘎吱作响，但是因为你的敏捷与反应能力你成功地稳住了绳索。
+你身子沉，绳索被坠得嘎吱作响。好在你身手敏捷、反应迅速，稳住了绳索。
 
-经过巨大的努力，你到达了斜道的顶部。</DefaultText>
+你费了好大的劲，终于爬到了井口。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -838,11 +838,11 @@ After a tremendous effort, you reach the top of the chute.
 It creaks and moans, but your light weight and nimble movements allow you to keep it steady. 
 
 After a quick ascent, you reach the top of the chute.
-[ZH] ​你开始了攀爬绳索。
+[ZH] ​你开始顺着绳索往上爬。
 
-绳索在你的体重下嘎吱作响，但是因为你较轻的体重和灵活的动作你成功地稳住了绳索。
+绳索嘎吱作响，好在你身子轻，动作又灵巧，稳住了绳索。
 
-经过一段快速的爬升之后，你到达了斜道的顶部。</DefaultText>
+没一会儿，你就爬到了井口。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -853,11 +853,11 @@ After a quick ascent, you reach the top of the chute.
 It creaks and moans, but your light weight and nimble movements allow you to keep it steady. 
 
 After a quick ascent, you reach the top of the chute.
-[ZH] ​你开始了攀爬绳索。
+[ZH] ​你开始顺着绳索往上爬。
 
-绳索在你的体重下嘎吱作响，但是因为你较轻的体重和灵活的动作你成功地稳住了绳索。
+绳索嘎吱作响，好在你身子轻，动作又灵巧，稳住了绳索。
 
-经过一段快速的爬升之后，你到达了斜道的顶部。</DefaultText>
+没一会儿，你就爬到了井口。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -868,11 +868,11 @@ After a quick ascent, you reach the top of the chute.
 It creaks under your considerable weight, but your agility and reflexes allow you to keep it steady. 
 
 After a tremendous effort, you reach the top of the chute.
-[ZH] ​你开始了攀爬绳索。
+[ZH] ​你开始顺着绳索往上爬。
 
-绳索在你的体重下嘎吱作响，但是因为你的敏捷与反应能力你成功地稳住了绳索。
+你身子沉，绳索被坠得嘎吱作响。好在你身手敏捷、反应迅速，稳住了绳索。
 
-经过巨大的努力，你到达了斜道的顶部。</DefaultText>
+你费了好大的劲，终于爬到了井口。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -881,23 +881,23 @@ After a tremendous effort, you reach the top of the chute.
       <DefaultText>[EN] You're familiar with the footholds on the descent, and you quickly make your way down to the cavern with the outcropping.
 
 Once there, you stop to consider your options.
-[ZH] ​你熟悉下降路线上的立脚点，很快便到了露出地表的洞穴下方。
+[ZH] ​你已经摸清了沿途的落脚处，很快就爬到了那座有岩棚的洞穴。
 
-在那里，你停了下来，考虑你的选择。</DefaultText>
+你停下来，盘算下一步该怎么办。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
     <Entry>
       <ID>82</ID>
       <DefaultText>[EN] [Secure the grappling hook to the broken stalagmite.]
-[ZH] ​[把爪钩固定在损坏的石笋上]</DefaultText>
+[ZH] ​[把爪钩固定在断裂的石笋上]</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
     <Entry>
       <ID>83</ID>
       <DefaultText>[EN] The grappling hook barely holds onto the stalagmite, its top shattered by the weight of your descent. You push the hook down the shaft of the stone formation and manage to lodge it firmly to its base.
-[ZH] ​爪钩勉强的固定在石笋上，石笋的顶部由于你下降时的重量而开始破碎。你把爪钩推下石阵形成的竖井，成功的把它稳定的固定在石阵基层上。</DefaultText>
+[ZH] ​你往下爬时，石笋顶端承受不住重量，已经碎裂，爪钩勉强还挂在上面。你顺着石笋把爪钩往下推，总算将它牢牢卡在了根部。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -906,7 +906,7 @@ Once there, you stop to consider your options.
       <DefaultText>[EN] As you begin to plummet, you experience a brief moment of clarity and the chance to take decisive action.
 
 What do you do?
-[ZH] ​当你开始急速坠落时，脑中闪过一丝清明，并有机会采取果断行动。
+[ZH] ​急速下坠的那一刻，你的头脑格外清醒。你还有机会出手，但必须当机立断。
 
 你要怎么做？</DefaultText>
       <FemaleText/>
@@ -922,98 +922,98 @@ What do you do?
     <Entry>
       <ID>86</ID>
       <DefaultText>[EN] [Call on [Slot 0] to shield the party with Armor of Faith.]
-[ZH] [召唤[Slot 0]施放信念护甲保护队伍]</DefaultText>
+[ZH] [让[Slot 0]施放信念护甲，保护全队]</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
     <Entry>
       <ID>87</ID>
       <DefaultText>[EN] [Call on [Slot 1] to shield the party with Armor of Faith.]
-[ZH] [召唤[Slot 1]施放信念护甲保护队伍]</DefaultText>
+[ZH] [让[Slot 1]施放信念护甲，保护全队]</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
     <Entry>
       <ID>88</ID>
       <DefaultText>[EN] [Call on [Slot 2] to shield the party with Armor of Faith.]
-[ZH] [召唤[Slot 2]施放信念护甲保护队伍]</DefaultText>
+[ZH] [让[Slot 2]施放信念护甲，保护全队]</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
     <Entry>
       <ID>89</ID>
       <DefaultText>[EN] [Call on [Slot 3] to shield the party with Armor of Faith.]
-[ZH] [召唤[Slot 3]施放信念护甲保护队伍]</DefaultText>
+[ZH] [让[Slot 3]施放信念护甲，保护全队]</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
     <Entry>
       <ID>90</ID>
       <DefaultText>[EN] [Call on [Slot 4] to shield the party with Armor of Faith.]
-[ZH] [召唤[Slot 4]施放信念护甲保护队伍]</DefaultText>
+[ZH] [让[Slot 4]施放信念护甲，保护全队]</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
     <Entry>
       <ID>91</ID>
       <DefaultText>[EN] [Call on [Slot 5] to shield the party with Armor of Faith.]
-[ZH] [召唤[Slot 5]施放信念护甲保护队伍]</DefaultText>
+[ZH] [让[Slot 5]施放信念护甲，保护全队]</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
     <Entry>
       <ID>92</ID>
       <DefaultText>[EN] [Brace for impact.]
-[ZH] [做好撞击准备]</DefaultText>
+[ZH] [绷紧身体，准备迎接撞击]</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
     <Entry>
       <ID>93</ID>
       <DefaultText>[EN] As you fall, you call on your divine power to cast Armor of Faith.
-[ZH] ​下落过程中，你召唤出你的神圣力量来施放信念护甲。</DefaultText>
+[ZH] ​坠落时，你借助神力施放了信念护甲。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
     <Entry>
       <ID>94</ID>
       <DefaultText>[EN] As you fall, [Slot 0] manages to cast Armor of Faith on the party.
-[ZH] ​下落过程中，[Slot 0]施放出信念护甲来保护队伍。</DefaultText>
+[ZH] ​[Slot 0]在坠落途中设法为全队施放了信念护甲。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
     <Entry>
       <ID>95</ID>
       <DefaultText>[EN] As you fall, [Slot 1] manages to cast Armor of Faith on the party.
-[ZH] ​下落过程中，[Slot 1]施放出信念护甲来保护队伍。</DefaultText>
+[ZH] ​[Slot 1]在坠落途中设法为全队施放了信念护甲。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
     <Entry>
       <ID>96</ID>
       <DefaultText>[EN] As you fall, [Slot 2] manages to cast Armor of Faith on the party.
-[ZH] ​下落过程中，[Slot 2]施放出信念护甲来保护队伍。</DefaultText>
+[ZH] ​[Slot 2]在坠落途中设法为全队施放了信念护甲。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
     <Entry>
       <ID>97</ID>
       <DefaultText>[EN] As you fall, [Slot 3] manages to cast Armor of Faith on the party.
-[ZH] ​下落过程中，[Slot 3]施放出信念护甲来保护队伍。</DefaultText>
+[ZH] ​[Slot 3]在坠落途中设法为全队施放了信念护甲。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
     <Entry>
       <ID>98</ID>
       <DefaultText>[EN] As you fall, [Slot 4] manages to cast Armor of Faith on the party.
-[ZH] ​下落过程中，[Slot 4]施放出信念护甲来保护队伍。</DefaultText>
+[ZH] ​[Slot 4]在坠落途中设法为全队施放了信念护甲。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
     <Entry>
       <ID>99</ID>
       <DefaultText>[EN] As you fall, [Slot 5] manages to cast Armor of Faith on the party.
-[ZH] ​下落过程中，[Slot 5]施放出信念护甲来保护队伍。</DefaultText>
+[ZH] ​[Slot 5]在坠落途中设法为全队施放了信念护甲。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -1024,11 +1024,11 @@ What do you do?
 You pick up speed, wind whistling past your ears and a scream tearing from your throat.
 
 You slam against jagged rocks and hard ice, tumbling down the narrow tunnel as the world spins around you. With a final crash, the chute spits you out into an open cavern. Fortunately, your divine protection has absorbed the brunt of the damage.
-[ZH] ​爪钩从你上方的固定点脱落。
+[ZH] ​头顶的爪钩从固定处脱落，翻滚着掉了下来。
 
-你速度越来越快，风声在耳边呼啸，一声尖叫从喉咙里撕裂而出。
+你越坠越快，耳边风声呼啸，你不由得尖叫起来。
 
-你猛烈撞上锯齿状的岩石和坚硬的冰层，在狭窄的隧道中翻滚下坠，周围的世界天旋地转。随着最后一声巨响，滑道将你甩进了一个开阔的洞穴。幸运的是，你的神圣防护吸收了大部分的伤害。</DefaultText>
+你重重撞上尖利的岩石和坚硬的冰层，沿着狭窄的隧道一路翻滚而下，眼前一阵天旋地转。最后，随着一声巨响，你被甩出竖井，摔进一座开阔的洞穴。幸好有神力庇护，你免去了大半伤害。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -1044,9 +1044,9 @@ You slam against jagged rocks and hard ice, tumbling down the narrow tunnel as t
       <DefaultText>[EN] As you fall, your blood quickens and your muscles tense with supernatural strength. 
 
 You curl into landing position, confident that your power will let you absorb the impact of the fall.
-[ZH] ​当你坠落时，血液加速流动，肌肉因超自然的力量而紧绷。
+[ZH] ​坠落时，你血脉贲张，肌肉在一股超凡力量的作用下骤然绷紧。
 
-你蜷缩成着地姿势，自信你的力量将能吸收这次坠落的冲击。</DefaultText>
+你蜷起身子，做好着地的准备。你确信凭自己的力量，足以化解落地时的冲击。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -1057,11 +1057,11 @@ You curl into landing position, confident that your power will let you absorb th
 You pick up speed, wind whistling past your ears and a scream tearing from your throat.
 
 You slam against jagged rocks and hard ice, tumbling down the narrow tunnel as the world spins around you. With a final crash, the chute spits you out into an open cavern. Fortunately, your power has absorbed the brunt of the damage.
-[ZH] ​爪钩从你上方的固定点脱落。
+[ZH] ​头顶的爪钩从固定处脱落，翻滚着掉了下来。
 
-你速度越来越快，风声在耳边呼啸，一声尖叫从喉咙里撕裂而出。
+你越坠越快，耳边风声呼啸，你不由得尖叫起来。
 
-你猛烈撞上锯齿状的岩石和坚硬的冰层，在狭窄的隧道中翻滚下坠，周围的世界天旋地转。随着最后一声巨响，滑道将你甩进了一个开阔的洞穴。幸运的是，你的力量吸收了大部分的伤害。</DefaultText>
+你重重撞上尖利的岩石和坚硬的冰层，沿着狭窄的隧道一路翻滚而下，眼前一阵天旋地转。最后，随着一声巨响，你被甩出竖井，摔进一座开阔的洞穴。幸好你的力量抵消了大半伤害。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -1072,9 +1072,9 @@ You slam against jagged rocks and hard ice, tumbling down the narrow tunnel as t
 It creaks under your considerable weight, swinging wildly as you scramble and flounder.
 
 Suddenly, it slips from the anchor above.
-[ZH] ​你开始沿着绳索向上攀爬。
+[ZH] ​你开始顺着绳索往上爬。
 
-绳索在你沉重的体重下嘎吱作响，你奋力攀爬却又手足无措地晃动着。
+你身子沉，绳索被坠得嘎吱作响。你手忙脚乱地往上爬，绳索也跟着剧烈摇晃。
 
 突然，绳索从上方的固定点滑脱了。</DefaultText>
       <FemaleText/>
@@ -1083,7 +1083,7 @@ Suddenly, it slips from the anchor above.
     <Entry>
       <ID>105</ID>
       <DefaultText>[EN] You reach the cavern below without incident.
-[ZH] ​你安然无恙的抵达了下方洞穴。</DefaultText>
+[ZH] ​你平安抵达了下方的洞穴。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
