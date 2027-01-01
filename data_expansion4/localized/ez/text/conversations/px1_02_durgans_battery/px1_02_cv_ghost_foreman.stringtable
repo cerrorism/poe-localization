@@ -17,7 +17,7 @@ Essence drifts nearby, hanging in the stale air like dust motes.
     <Entry>
       <ID>2</ID>
       <DefaultText>[EN] [Reach out to the essence.]
-[ZH] [探出并触及精粹]</DefaultText>
+[ZH] [试着接触精粹]</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -40,9 +40,9 @@ Essence drifts nearby, hanging in the stale air like dust motes.
       <DefaultText>[EN] A key glints in the dirt next to the corpse's femur.
 
 As you examine it, the nearby spirits grow restless, growling and fidgeting.
-[ZH] 在矮人股骨旁的尘土里，一把钥匙隐隐反光。
+[ZH] 矮人的大腿骨旁，一把钥匙在尘土中隐隐发亮。
 
-你刚伸手去取，四周的灵魂便躁动起来。</DefaultText>
+你端详钥匙时，附近的灵体躁动起来，低吼着扭动不安。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -51,9 +51,9 @@ As you examine it, the nearby spirits grow restless, growling and fidgeting.
       <DefaultText>[EN] It takes a little additional effort, but you manage to gather the floating essence to you.
 
 You work your way into it and suddenly find yourself immersed in the soul's memory. The shock hits you with an almost physical force. Your heart hammers within your chest.
-[ZH] 你花了点功夫，终于将那漂浮的精粹拉向自己。
+[ZH] 你又费了些力气，才把飘浮的精粹聚到身边。
 
-你意识随之沉入那灵魂的记忆，冲击如实体重击，你心脏骤然狂跳。</DefaultText>
+你的意识探入其中，突然间便沉入了这个灵魂的记忆。那一瞬间的震撼犹如当胸一击，你的心在胸膛里怦怦狂跳。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -62,9 +62,9 @@ You work your way into it and suddenly find yourself immersed in the soul's memo
       <DefaultText>[EN] Other Pargrunen rush past you, retreating or attacking. It's gotten hard to tell. You're running along a dark tunnel, pushing your overtaxed body as fast as it will go. Your heart pounds harder with each step.
 
 Concussive thumps echo above you. Each one seems to resound in your heaving chest.
-[ZH] 其他帕格伦从你身旁奔过，是溃退还是冲锋？你已分不清。你沿着昏暗的隧道奔跑，逼迫早已透支的身体再撑下去。每踏出一步，心跳便更剧烈。
+[ZH] 其他帕格伦从你身旁奔过，是在撤退还是在冲锋？你已分不清了。你沿着昏暗的隧道狂奔，早已精疲力竭，却仍逼着自己跑得再快些。每踏出一步，心跳便更剧烈。
 
-地面上方传来连串震响，每一下仿佛也在你胸口轰击。</DefaultText>
+头顶上方回荡着一声声震耳的闷响，仿佛每一声都在你起伏的胸腔里激荡。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -73,9 +73,9 @@ Concussive thumps echo above you. Each one seems to resound in your heaving ches
       <DefaultText>[EN] You pass the mines and reach the main hall. It's packed full of shouting, shoving, panicking dwarves. Even if you could reach the door at the other end without getting trampled or beaten to death first, something in the fever of the crowd tells you it's already locked...
 
 The tunnel behind you rings with screams.
-[ZH] 你穿过矿井，抵达大厅。那里挤满了叫喊、推搡、惊恐万状的矮人。即使不被踩死或打死，你也不信自己能冲到对面的门口……人群的疯狂已然说明，那扇门早就锁上了。
+[ZH] 你跑过矿井，来到大厅。这里挤满了惊慌失措的矮人，他们大声叫喊，互相推搡。就算你能冲到对面的门口，没在半路上被人踩死或打死，看人群这副疯狂的样子，那扇门恐怕也早就锁上了……
 
-隧道后方响起尖叫。</DefaultText>
+身后的隧道里响起阵阵尖叫。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -86,11 +86,11 @@ The tunnel behind you rings with screams.
 The sounds of battle grow closer.
 
 You race to the mines, ignoring the building pressure in your chest. 
-[ZH] 你原本还有一枚通往下层锻炉之门的圆盘，但它被锁在工坊里——就在路障的另一侧。
+[ZH] 你还有一枚能打开下层锻炉大门的圆盘，可它锁在工坊里。就在路障的另一头。
 
-战斗的声音愈来愈近。
+厮杀声越来越近。
 
-你转身奔向矿坑，胸口的压迫感却愈来愈强。</DefaultText>
+你顾不上胸口越来越强的压迫感，拔腿奔向矿井。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -101,18 +101,18 @@ You race to the mines, ignoring the building pressure in your chest.
 You stumble and fall. You try to pull yourself up, but your arm is dull with pain. Even though you've stopped, you can't quite catch your breath. For the first time, you notice a squeezing agony in your chest. 
 
 Darkness gathers around you.
-[ZH] 你钻入更深的坑道，渐渐迷失了方向。四周的信道仿佛也在关闭、收束。
+[ZH] 你慌忙往矿井深处跑去，渐渐迷了路。坑道的四壁仿佛正朝你挤来。
 
-你绊倒，重重摔落。想撑起身子时，整条手臂只剩麻木的痛楚。你停下脚步，却仍无法喘过气来。这时你才真正感觉到胸膛深处那一股紧缩的剧痛。
+你脚下一绊，摔倒在地。你想撑起身子，手臂却痛得发麻。明明已经停了下来，你还是喘不上气。这时你才发觉，胸口像被什么紧紧攥住一般，剧痛难当。
 
-黑暗，迅速聚拢而至。</DefaultText>
+黑暗从四面八方涌来。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
     <Entry>
       <ID>12</ID>
       <DefaultText>[EN] You pull back from the memory, gulping for air.
-[ZH] 你猛然从记忆中脱离出来，猛吸几口气。</DefaultText>
+[ZH] 你从记忆中抽身，大口喘着气。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -133,7 +133,7 @@ Darkness gathers around you.
     <Entry>
       <ID>15</ID>
       <DefaultText>[EN] As you do, you hear screams of horror and fury. The dead of Durgan's Battery converge on you, their unnatural teeth and claws bared.
-[ZH] 就在这时，恐惧与愤怒的尖啸响起。锻钢要塞的亡灵们向你扑来，裸露獠牙利爪，龇牙裂嘴。</DefaultText>
+[ZH] 就在这时，你听见一阵惊恐而愤怒的尖啸。锻钢要塞的亡灵亮出骇人的獠牙和利爪，从四面八方向你扑来。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>

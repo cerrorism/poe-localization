@@ -8,16 +8,16 @@
       <DefaultText>[EN] The Giftbearer holds in her hand a gem the size of a fist. She draws a curved line in the air over it, then tosses it into the water.
 
 As the gem hits the water, it disappears from sight, as though it had dissolved.
-[ZH] 巡礼者手中拿着一个拳头大小的宝石。她在空中画了一条曲线，然后把它扔进水中。
+[ZH] 巡礼者手里托着一颗拳头大的宝石。她在宝石上方凌空划了道弧线，随即将它抛入池中。
 
-宝石掉进水中的时候便消失不见，就好像融化了一样。</DefaultText>
+宝石一沾水就消失了，仿佛溶在了水里。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
     <Entry>
       <ID>2</ID>
       <DefaultText>[EN] "What happened to that gem?"
-[ZH] “那个宝石怎么了？”</DefaultText>
+[ZH] “那颗宝石怎么了？”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -31,7 +31,7 @@ As the gem hits the water, it disappears from sight, as though it had dissolved.
     <Entry>
       <ID>6</ID>
       <DefaultText>[EN] "The gem you tossed into the pool."
-[ZH] “那个你扔进水里的宝石。”</DefaultText>
+[ZH] “就是你扔进池子里的那颗。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -45,14 +45,14 @@ As the gem hits the water, it disappears from sight, as though it had dissolved.
     <Entry>
       <ID>8</ID>
       <DefaultText>[EN] "You tossed it in. How could you have forgotten?"
-[ZH] “你把它扔了出去，你怎么不记得了呢？”</DefaultText>
+[ZH] “明明是你亲手扔进去的，怎么转眼就忘了？”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
     <Entry>
       <ID>9</ID>
       <DefaultText>[EN] "This pool is blessed by Ondra, Tidebringer."
-[ZH] “这个水池受到昂德拉的保护，潮引使。”</DefaultText>
+[ZH] “潮引使，这池水受过昂德拉的祝福。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -84,7 +84,7 @@ She stares into the pool, entranced.
     <Entry>
       <ID>13</ID>
       <DefaultText>[EN] The Giftbearer ignores you. She stares at the surface of the pool.
-[ZH] 巡礼者忽视了你。她盯着水池表面。</DefaultText>
+[ZH] 巡礼者只顾盯着水面，没理会你。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -105,7 +105,7 @@ She stares into the pool, entranced.
     <Entry>
       <ID>16</ID>
       <DefaultText>[EN] "Are you INSANE? You had a HUGE GEM and you threw it into the water and now it's GONE!"
-[ZH] “你疯了吗？你有一个很大的宝石，然后你把它扔进了水里！”</DefaultText>
+[ZH] “你疯了吗？那么大一颗宝石，你就这么扔进水里，现在连影子都没了！”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -119,7 +119,7 @@ She stares into the pool, entranced.
     <Entry>
       <ID>18</ID>
       <DefaultText>[EN] The Giftbearer watches the pool in apparent contemplation.
-[ZH] 巡礼者沉思地看着水池。</DefaultText>
+[ZH] 巡礼者凝望着水池，若有所思。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -154,21 +154,21 @@ She stares into the pool, entranced.
     <Entry>
       <ID>23</ID>
       <DefaultText>[EN] You notice you have begun to draw wary stares from other Ondrites nearby. Some of their hands drift toward weapons.
-[ZH] 你注意到，你引起了附近其他月神教信徒的注意。有些人手中还拿着武器。</DefaultText>
+[ZH] 你察觉到附近的月神教信徒正警惕地盯着你。有几个人的手已经悄悄伸向了武器。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
     <Entry>
       <ID>24</ID>
       <DefaultText>[EN] You feel the frowning gazes of Ondrites coming from all directions.
-[ZH] 你感觉到月神教信徒的目光来自四面八方。</DefaultText>
+[ZH] 四周的月神教信徒都皱着眉头看向你。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
     <Entry>
       <ID>25</ID>
       <DefaultText>[EN] Angry shouts come from all sides as Ondrites move in to defend the Giftbearer.
-[ZH] 月神教信徒发出愤怒的吼叫声，他们随时准备防御巡礼者。</DefaultText>
+[ZH] 四下里怒喝声此起彼伏，月神教信徒纷纷围上来保护巡礼者。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>

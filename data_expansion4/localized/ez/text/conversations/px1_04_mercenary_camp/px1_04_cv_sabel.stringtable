@@ -8,9 +8,9 @@
       <DefaultText>[EN] The dwarf whirls to face you. Her face and throat are twisted with fresh scar tissue.
 
 Her remaining eye narrows as she assesses you.
-[ZH] ​矮人猛地转身面向你，她的脸和喉咙因新生的疤痕组织而扭曲。
+[ZH] ​女矮人猛地转身面对你。新长出的伤疤扭曲了她的脸和脖颈。
 
-她仅存的眼睛眯起，审视着你。</DefaultText>
+她眯起仅剩的那只眼睛，打量着你。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -19,9 +19,9 @@ Her remaining eye narrows as she assesses you.
       <DefaultText>[EN] Sabel glares at you.
 
 Her hand rests on her grimoire.
-[ZH] ​莎贝尔瞪向了你。
+[ZH] ​莎贝尔怒视着你。
 
-她的手放在她的魔典上。</DefaultText>
+她一只手按在魔典上。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -30,16 +30,16 @@ Her hand rests on her grimoire.
       <DefaultText>[EN] "Tanoss." The word is little more than a gravelly hiss from the scarred dwarf's throat. 
 
 She reaches for her grimoire.
-[ZH] ​“塔诺斯。”话语细微的从带着伤疤的喉咙里发出。
+[ZH] ​“塔诺斯。”这两个字从女矮人伤痕累累的喉咙里挤出来，几乎只剩一阵沙哑的嘶声。
 
-她把手伸向了她的魔典。</DefaultText>
+她伸手去拿魔典。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
     <Entry>
       <ID>4</ID>
       <DefaultText>[EN] "Tanoss made me a deal to get your part of the key. Maybe you could make me a better deal."
-[ZH] ​“塔诺斯和我做了个交易，取得你那部分钥匙。也许你能和我做个更好的交易。”</DefaultText>
+[ZH] ​“塔诺斯开了个价，要我来拿你手里那部分钥匙。也许你能开个更好的价钱。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -53,21 +53,21 @@ She reaches for her grimoire.
     <Entry>
       <ID>6</ID>
       <DefaultText>[EN] She utters a choking, mangled laugh and raises her grimoire.
-[ZH] ​她如同哽咽地发出断断续续的笑声，并且举起了她的魔典。</DefaultText>
+[ZH] ​她喉间挤出一阵断断续续的怪笑，随即举起魔典。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
     <Entry>
       <ID>7</ID>
       <DefaultText>[EN] "Hand over your part of the key and I'll let you live."
-[ZH] ​“交出你那部分钥匙我就让你活下去。”</DefaultText>
+[ZH] ​“交出你手里那部分钥匙，我就饶你一命。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
     <Entry>
       <ID>8</ID>
       <DefaultText>[EN] She sneers and says she won't be intimidated into surrender. She attacks.
-[ZH] ​她讥笑道她是不受威胁也不会投降的。她发起了攻击。</DefaultText>
+[ZH] ​她冷笑一声，说休想靠威胁逼她投降。话音刚落，她便发动了攻击。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -81,7 +81,7 @@ She reaches for her grimoire.
     <Entry>
       <ID>10</ID>
       <DefaultText>[EN] She has no interest in talking, and isn't taking any chances with the player. She attacks.
-[ZH] ​她对对话并不感兴趣，并且也不准备给玩家任何机会。她发起了攻击。</DefaultText>
+[ZH] ​她无意交谈，也不愿冒险给玩家可乘之机。她发动了攻击。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -102,21 +102,21 @@ She reaches for her grimoire.
     <Entry>
       <ID>13</ID>
       <DefaultText>[EN] She hisses and gestures angrily at the door.
-[ZH] ​她一边唏嘘，一边愤怒地指向门。</DefaultText>
+[ZH] ​她嘶了一声，愤怒地指向门口。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
     <Entry>
       <ID>14</ID>
       <DefaultText>[EN] The woman hisses 
-[ZH] ​那个女人嘘道</DefaultText>
+[ZH] ​那女人发出一声嘶鸣。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
     <Entry>
       <ID>15</ID>
       <DefaultText>[EN] "Out." Her voice is little more than a croak as she points you to the door.
-[ZH] ​“滚。”她的声音几乎是沙哑的，指向门口。</DefaultText>
+[ZH] ​“滚。”她指着门口，嗓子哑得几乎发不出声。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -139,16 +139,16 @@ She reaches for her grimoire.
       <DefaultText>[EN] She holds up her right hand, three fingers extended. As you watch, she lowers one. Then another.
 
 She looks from you to the door.
-[ZH] ​她举起右手，伸出三根手指。你看到她放下一根。然后又一根。
+[ZH] ​她举起右手，伸出三根手指。当着你的面，她收起一根，又收起一根。
 
-她看了看你，又看了门一眼。</DefaultText>
+她看了看你，又看了看门口。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
     <Entry>
       <ID>19</ID>
       <DefaultText>[EN] "I really want to see what happens at three."
-[ZH] ​“我真的很想看看三的时候会发生什么。”</DefaultText>
+[ZH] ​“我倒想看看，数到三会怎么样。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>

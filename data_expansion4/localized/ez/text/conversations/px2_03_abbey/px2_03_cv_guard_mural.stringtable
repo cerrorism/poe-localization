@@ -13,21 +13,21 @@
     <Entry>
       <ID>2</ID>
       <DefaultText>[EN] "The high abbot assured me that after completing the recitation, I had his blessing to examine the works of the abbey."
-[ZH] “院长保证过，在我完成吟诵后，我能获得他的准许检查修道院的作品。”</DefaultText>
+[ZH] “院长亲口答应过我，等我诵读完毕，就准我观赏修道院里的作品。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
     <Entry>
       <ID>3</ID>
       <DefaultText>[EN] "You are here to observe the mural, then?"
-[ZH] “那么，你是来这儿观察壁画的？”</DefaultText>
+[ZH] “这么说，你是来观赏壁画的？”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
     <Entry>
       <ID>4</ID>
       <DefaultText>[EN] "Very well. But you must not go beyond it. You will be observed, Tidebringer."
-[ZH] “那好吧。但是不能向前了。我们会盯着你，潮引使。”</DefaultText>
+[ZH] “好吧。但你只能走到壁画跟前。潮引使，我们会盯着你的。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -41,7 +41,7 @@
     <Entry>
       <ID>6</ID>
       <DefaultText>[EN] "Forgive me, Tidebringer, but it is not in my power to allow you to pass. You will need the high abbot's consent."
-[ZH] “原谅我，潮引使，但是我没有让你通行的权力。你需要得到院长的同意。”</DefaultText>
+[ZH] “请见谅，潮引使。我无权放行，你得先征得院长同意。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -69,7 +69,7 @@
     <Entry>
       <ID>10</ID>
       <DefaultText>[EN] [Leave] I'll be going, then.
-[ZH] [离开]那么，我走了。</DefaultText>
+[ZH] [离开]“那我就先走了。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -83,7 +83,7 @@
     <Entry>
       <ID>12</ID>
       <DefaultText>[EN] [Leave] "My mistake. I'm leaving."
-[ZH] [离开]“请原谅。这就离开。”</DefaultText>
+[ZH] [离开]“是我弄错了。我这就走。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -104,14 +104,14 @@
     <Entry>
       <ID>15</ID>
       <DefaultText>[EN] "Is there something else?" Question node, if we determine the guards need to provide more info
-[ZH] </DefaultText>
+[ZH] “还有别的事吗？”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
     <Entry>
       <ID>16</ID>
       <DefaultText>[EN] "You were warned! Step away. Now."
-[ZH] “你听到警告了！退后。立刻。”</DefaultText>
+[ZH] “已经警告过你了！马上退后！”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -132,21 +132,21 @@
     <Entry>
       <ID>19</ID>
       <DefaultText>[EN] The guard marvels at the sight of Ondra's Witness, dumbstruck.
-[ZH] 守卫目瞪口呆着看着昂德拉的见证。</DefaultText>
+[ZH] 守卫望着昂德拉的见证，惊得说不出话来。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
     <Entry>
       <ID>20</ID>
       <DefaultText>[EN] "Traitorous cur!"
-[ZH] “狗杂种叛徒！”</DefaultText>
+[ZH] “你这条背信弃义的狗！”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
     <Entry>
       <ID>21</ID>
       <DefaultText>[EN] "We are honored to take our place among the Low Tide."
-[ZH] “成为枯潮派一员，我们感到荣耀。”</DefaultText>
+[ZH] “能成为枯潮派的一员，我们深感荣幸。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -160,7 +160,7 @@
     <Entry>
       <ID>23</ID>
       <DefaultText>[EN] "So it begins. You may continue, Tidebringer."
-[ZH] “那么，它已经开始咯。你可以继续了，潮引使。”</DefaultText>
+[ZH] “这就开始了。潮引使，请继续吧。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
