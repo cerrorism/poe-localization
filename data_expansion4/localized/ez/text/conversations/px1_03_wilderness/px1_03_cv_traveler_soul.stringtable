@@ -8,23 +8,23 @@
       <DefaultText>[EN] A few odds and ends lie scattered by the path. There appears to have been a struggle here, but the evidence is half-buried under a thin blanket of snow.
 
 Wisps of essence hover in the chilly air.
-[ZH] 小径边散落着几样杂物，似乎曾经发生过一场挣扎，但现场的痕迹已被薄雪半掩。
+[ZH] 小径旁散落着几样杂物。这里似乎发生过一场搏斗，痕迹已被薄雪半掩。
 
-一缕灵魂精粹悬浮在寒风中。</DefaultText>
+几缕灵魂精粹悬浮在寒冷的空气里。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
     <Entry>
       <ID>2</ID>
       <DefaultText>[EN] [Reach out to the essence.]
-[ZH] [探出并触及灵魂精粹]</DefaultText>
+[ZH] [试着接触灵魂精粹]</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
     <Entry>
       <ID>4</ID>
       <DefaultText>[EN] [Inspect the area.]
-[ZH] [仔细查看区域]</DefaultText>
+[ZH] [查看四周]</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -35,11 +35,11 @@ Wisps of essence hover in the chilly air.
 Also, muddy tracks churn the ground. They're three-toed and webbed, and you count over a dozen separate pairs, all leading north.
 
 They look recent.
-[ZH] 一个空背包躺在雪里，被刀刃——或是利爪——撕裂。
+[ZH] 雪地里躺着一个空背包，被刀子划破了。也可能是利爪。
 
-泥泞的足迹搅乱地面，印痕呈三趾且有蹼，你数了一下，至少有十几对，皆往北方延伸。
+地上满是凌乱的泥脚印。每个脚印都有三根脚趾，趾间有蹼。你数了数，留下脚印的足有十几双脚，全都往北去了。
 
-这些痕迹看来很新。</DefaultText>
+脚印看起来还很新。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -48,9 +48,9 @@ They look recent.
       <DefaultText>[EN] An empty pack lies in the snow. It's been torn nearly in two.
 
 Also, muddy tracks churn the ground. It's difficult to discern their shape or number, but they appear to lead north.
-[ZH] &gt;一个空背包躺在雪里，几乎被撕成两半。
+[ZH] 雪地里躺着一个空背包，几乎被撕成两半。
 
-泥泞踩得乱七八糟，形状与数量难辨，但足迹皆朝向北方。</DefaultText>
+地上满是凌乱的泥脚印，形状难辨，数目也看不清，但似乎都朝北去了。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -68,11 +68,11 @@ Also, muddy tracks churn the ground. It's difficult to discern their shape or nu
 The air is too thin, your clothes are too light, and you've barely got another three days' worth of food with you.
 
 But you've never felt better.
-[ZH] 你叫伊伽德，从未离家超过二十哩，更遑论来到白际山这等地方——但你已一路向高处攀登了整整一周。
+[ZH] 你叫伊伽德。以前你连离家二十英里以外的地方都没去过，更别提白际山了。可如今，你已整整一周都在往高处爬。
 
-空气太稀薄，衣物太单薄，手上粮食也只够撑三天。
+空气太稀薄，衣服太单薄，随身的口粮也只够勉强撑上三天。
 
-可你从未感觉如此良好。</DefaultText>
+可你从没觉得这么好过。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -81,9 +81,9 @@ But you've never felt better.
       <DefaultText>[EN] You've only had a handful of fainting spells since you began your journey - you've had as many in a single day before. 
 
 But the dreams have been the best part. Despite the frozen, rocky ground and the screeching winds, sleep has found you each night and brought you visions of majestic peaks wrapped in snow. The cold is but a sweet ache in your bones.
-[ZH] 自踏上旅程以来，你只昏厥过几次——而在过去，这样的发作有时一天能有好几次。
+[ZH] 自打上路以来，你总共才昏倒过几次。以往光是一天就能发作这么多回。
 
-但最美的，是那些梦。尽管地面冰冷坚硬，狂风尖啸难眠，每晚你仍能安然入睡，梦见雪覆群峰，那些梦境中壮丽的山峦仿佛在呼唤你。寒冷只是骨子里一种甘甜的酸痛。</DefaultText>
+最美妙的还是那些梦。尽管身下是冰冷坚硬的岩石，耳畔狂风呼啸，你每晚都能安然入睡，梦见白雪环绕的巍峨群峰。寒意入骨，也不过是一阵甜美的酸痛。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -94,11 +94,11 @@ But the dreams have been the best part. Despite the frozen, rocky ground and the
 Your soul twin.
 
 A stranger whose soul mirrors your own. One of the few people in Eora who could understand the constant torment of a split soul, and the only person who could help you relieve it.
-[ZH] 而当你迎着风行走，那股酸痛渐渐蔓延，伴随着一股确信——你正在靠近他，或她。
+[ZH] 你迎风跋涉，酸痛渐渐蔓延，你也越来越确信，自己正一步步接近他。又或者是她。
 
 你的灵魂双胞胎。
 
-一位和你拥有同样灵魂的陌生人。是在艾欧拉少数能理解灵魂分裂之苦的人，唯一能解你折磨之人。</DefaultText>
+一个素未谋面的人，灵魂却与你的互为镜像。在艾欧拉，极少有人能体会灵魂分裂带来的无尽折磨，而这个人不仅懂得这份痛苦，更是唯一能帮你摆脱它的人。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -137,7 +137,7 @@ You feel a throbbing presence like a heartbeat through linen, and you know-
     <Entry>
       <ID>18</ID>
       <DefaultText>[EN] As his essence fades from you, you feel his eagerness dissolve into disappointment until all that remains is the emptiness of a meaningless death.
-[ZH] 当他残余的灵魂精粹从你身上消散，他的渴望也随之溃散，最后只剩下毫无意义的死亡。</DefaultText>
+[ZH] 随着他的灵魂精粹离你而去，你感觉到他的热切期盼一点点化作失望，最后只剩下死得毫无意义的空虚。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>

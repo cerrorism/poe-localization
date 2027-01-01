@@ -45,7 +45,7 @@ Under a dusting of frost, you note a rectangular section of the altar's surface 
     <Entry>
       <ID>6</ID>
       <DefaultText>[EN] The altar does not appear to have been touched since your last visit. Wind whistles softly past the arcing bones. 
-[ZH] 祭坛自你上次来访后似乎未被动过。风声低回，拂过那双弓形兽骨。</DefaultText>
+[ZH] 自你上次来过，祭坛似乎就没人碰过。风从两根弯曲的兽骨间吹过，发出轻轻的呜咽声。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -54,9 +54,9 @@ Under a dusting of frost, you note a rectangular section of the altar's surface 
       <DefaultText>[EN] As you set the totem back down onto the shrine, the wind suddenly picks up, lifting powdery snow and leaves into the air. 
 
 You hear the distant baying of hounds upon the breeze, and the air grows thick with the scent and taste of copper and gunpowder.
-[ZH] 当你将图腾再次放回祭坛，风势骤起，卷起细雪与落叶于空中翻飞。
+[ZH] 你刚把图腾放回祭坛，风势便陡然转强，细雪和落叶被卷上半空。
 
-你听见远方传来猎犬的嗥声，空气中弥漫着铜和火药的气味。</DefaultText>
+风中隐约传来远处猎犬的吠声，浓重的铜腥味和火药味充斥口鼻。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -65,9 +65,9 @@ You hear the distant baying of hounds upon the breeze, and the air grows thick w
       <DefaultText>[EN] The bear carving's eyes seem to gleam, pinpoints of crimson against a sudden, growing darkness. 
 
 Lean shadows prowl against the backdrop of the stone altar, and for one timeless moment you feel as if you are being pulled away by a current of fear and ferocity, the thrill of chasing and the panic of  being pursued. 
-[ZH] 熊形雕刻的眼中似有红光一闪，如余烬中残存的火星。
+[ZH] 四周突然暗了下来，黑暗越来越浓。熊雕的双眼似乎亮了起来，在黑暗中映出两点猩红。
 
-石坛背后，一道道瘦长的影子低伏而行。于那无声的瞬间，你被某种由恐惧与凶性交织而成的暗流拉扯，既有追猎的快感，也有被猎时的惊慌。</DefaultText>
+石坛前，瘦长的黑影低伏徘徊。这一刻，时间仿佛凝滞了，你仿佛被一股交织着恐惧与凶性的暗流卷走，既感到追猎的兴奋，又尝到了被追逐的惊慌。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -104,9 +104,9 @@ Lean shadows prowl against the backdrop of the stone altar, and for one timeless
       <DefaultText>[EN] Then, you hear a sudden, low growl, quickly joined by more. A vision strikes you like a sudden memory, though it is unbound by time or place. 
 
 Within a sea of darkness, you see a great beast, formless save for its gleaming fangs. 
-[ZH] 然后，一声低沉的咆哮倏然响起，随即有更多的咆哮呼应而至。一段如梦似幻的幻象猛然袭来，仿佛记忆，但又无所属之时空。
+[ZH] 忽然，一声低吼响起，紧接着又有几声应和。一幅景象像陡然浮起的记忆般闯入你的脑海，却不属于任何特定的时间或地点。
 
-在一片无边的黑暗之中，你见到一头巨兽——形体模糊不清，唯独其闪烁獠牙尤为明晰。</DefaultText>
+在无边的黑暗中，你看见一头巨兽。除了闪着寒光的獠牙，它全无形体。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -115,37 +115,37 @@ Within a sea of darkness, you see a great beast, formless save for its gleaming 
       <DefaultText>[EN] It growls and snaps with increasing desperation and savagery, and for a moment you feel its rage as your own - a possessive fury that tears at you. 
 
 Something has been taken, your territory threatened, and the price for it will be blood...
-[ZH] 它发出阵阵低吼，暴躁而急促，凶性渐盛。转瞬之间，那怒火如野兽附体，焚烧你的心志。
+[ZH] 巨兽低吼着，张口猛咬，越来越绝望，也越来越凶狠。有那么一刻，它的怒火竟成了你的怒火。那是自己的东西遭人觊觎时的狂怒，几乎要把你撕裂。
 
-有什么被夺走了。你的地盘遭人践踏，必得以血偿还……</DefaultText>
+有什么东西被夺走了，你的地盘受到了威胁。为此，有人必须付出血的代价……</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
     <Entry>
       <ID>16</ID>
       <DefaultText>[EN] The vision fades just as swiftly as it came. The altar stands silent and still, and the air fills again with the occasional trill of birdsong.
-[ZH] 幻象如其来时般骤然消退。祭坛依旧静默无声，鸟鸣声重新填满耳际。</DefaultText>
+[ZH] 幻象来得快，去得也快。祭坛寂然不动，四下里又能听见偶尔传来的几声婉转鸟鸣。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
     <Entry>
       <ID>17</ID>
       <DefaultText>[EN] At last, it releases you, and the shadows melt away under the moonlight.
-[ZH] 终于，那力量将你释放，暗影也随日光消融而去。</DefaultText>
+[ZH] 那股力量终于放开了你，黑影也在月光下消融。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
     <Entry>
       <ID>18</ID>
       <DefaultText>[EN] At last, it releases you, and the shadows melt away under the day's light.
-[ZH] 终于，那力量将你释放，暗影也随日光消融而去。</DefaultText>
+[ZH] 那股力量终于放开了你，黑影也在日光下消融。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
     <Entry>
       <ID>20</ID>
       <DefaultText>[EN] The vision fades just as swiftly as it came. The altar stands silent and still, and the air fills again with the occasional trill of birdsong.
-[ZH] 幻象如其来时般骤然消退。祭坛依旧静默无声，鸟鸣声重新填满耳际。</DefaultText>
+[ZH] 幻象来得快，去得也快。祭坛寂然不动，四下里又能听见偶尔传来的几声婉转鸟鸣。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>

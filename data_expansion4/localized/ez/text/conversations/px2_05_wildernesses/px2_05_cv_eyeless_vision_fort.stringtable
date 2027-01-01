@@ -8,9 +8,9 @@
       <DefaultText>[EN] As the last maegfolc falls, a tide of essence sweeps through the ether.
 
 It washes over you, and you find yourself in the memories of the Eyeless.
-[ZH] ​当最后一个巨灵倒下后倒下，一股强烈的精粹洪流席卷以太。
+[ZH] ​最后一个巨灵倒下时，一股精粹洪流席卷以太。
 
-它席卷而来，将你吞没，你发现自己置身于无眼使徒的记忆之中。</DefaultText>
+洪流漫过你的身体，你发现自己置身于无眼使徒的记忆中。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -19,9 +19,9 @@ It washes over you, and you find yourself in the memories of the Eyeless.
       <DefaultText>[EN] The hulking creatures surround you, their sinew-wrapped skeletons clanking and screeching in the semidarkness. Their bodies fill the air with the tang of metal and the musk of sweat.
 
 The cavern in which you stand - it looks like a cavern, anyway - glows with a dim, ambient light. Steel flashes as the Eyeless shift and stir. They stamp their feet and groan in rasping, metallic voices. Their restless energy prickles at the back of your neck.
-[ZH] ​这些庞然巨物将你围住，筋肉缠绕的骨架在半明半暗的空间中咔啦作响。他们的身躯散发着金属的气味与浓重的汗臭。
+[ZH] ​一群庞然大物将你团团围住。昏暗中，筋腱缠绕的骨架碰撞摩擦，发出刺耳的铿锵声。它们身上散发出的金属腥气和浓重的汗味弥漫在空气中。
 
-你所站之处——看起来像是一座洞窟——被微弱的环境光笼罩。当无眼使徒移动、躁动时，钢铁闪烁。它们踏地低吼，声音沙哑金属，回音直刺你的神经。</DefaultText>
+你所在的地方像是个洞窟，四下泛着微光。无眼使徒躁动不安，挪动间不时闪过钢铁的寒光。它们跺着脚，发出金属摩擦般沙哑的呻吟。那股躁动劲儿让你后颈阵阵发麻。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -32,11 +32,11 @@ The cavern in which you stand - it looks like a cavern, anyway - glows with a di
 Ahead, you see a glint of light. It might be an exit.
 
 Already, however, the vision is starting to fade.
-[ZH] ​你不由地想到底有多少无眼使徒围绕着你。恐怕不只是数十，甚至可能更多。这洞窟有多深难以分辨，也无从得知这里究竟在哪里。
+[ZH] ​你不禁猜想，挤在你周围的无眼使徒究竟有多少？少说也有几十个，也许还不止。这洞窟有多深，你看不出来。就连身在何处，你也说不上来。
 
-前方，有一道微光闪烁。也许是出口。
+前方闪过一道微光。那儿或许是个出口。
 
-然而幻象已开始渐渐淡去。</DefaultText>
+可幻象已经开始消退了。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -73,9 +73,9 @@ Already, however, the vision is starting to fade.
       <DefaultText>[EN] The light up ahead is blinding after the dark of the cave. You rush toward it even as it fades into a pale blur.
 
 You can't see where you are, but you hear a cold wind whistling through the gap and feel a spray of moisture sting your cheeks.
-[ZH] ​在黑暗的洞窟中，那道光让人几乎睁不开眼。你朝它奔去，哪怕它正迅速变得模糊。
+[ZH] ​看惯了洞里的黑暗，前方的光亮格外刺眼。即使那光已逐渐淡成一团白影，你还是朝它奔去。
 
-你看不清自己身在何处，但你听见冷风在缝隙间呼啸，感受到湿润的雾气打在脸颊上。</DefaultText>
+你看不清自己身在何处，只听见寒风呼啸着穿过缝隙，飞溅的水珠打得脸颊生疼。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -84,16 +84,16 @@ You can't see where you are, but you hear a cold wind whistling through the gap 
       <DefaultText>[EN] The cavern broadens before you. It swells with echoes until you hear the growling, grinding sounds of the Eyeless all around. You pull yourself onto a glowing, crystalline outcropping and survey the expanse of blunt heads and piston arms. 
 
 There aren't scores of them. There are hundreds.
-[ZH] ​洞窟在你眼前拓宽，回音震荡四方，无眼使徒低吼与齿轮咬合声响彻整个空间。你攀上一块闪耀着光芒的水晶岩脉，俯瞰整片钝头与活塞手臂的海洋。
+[ZH] ​眼前的洞窟豁然开朗。回声越来越响，四面八方都是无眼使徒的低吼声和刺耳的摩擦声。你攀上一块突出的发光晶岩，放眼望去，尽是浑圆的脑袋和活塞般来回伸缩的手臂。
 
-这里何止有几十个。这里有上百个。</DefaultText>
+岂止几十个。这里足有几百个。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
     <Entry>
       <ID>11</ID>
       <DefaultText>[EN] The vision ends, returning you to the frozen and blood-churned mud of the fort.
-[ZH] ​幻象结束了，你回到了那冰冷、泥泞混着鲜血的筑垒之中。</DefaultText>
+[ZH] ​幻象消散，你又回到了堡垒，脚下是混着鲜血、已然冻硬的烂泥。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -102,9 +102,9 @@ There aren't scores of them. There are hundreds.
       <DefaultText>[EN] And in the echoing rumble, you hear something familiar. 
 
 It's the pounding noise from your dream. The harbinger of a terrible army.
-[ZH] ​在那低沉的回响中，你听到了某种熟悉的声音。
+[ZH] ​回荡不休的轰鸣中，你听到了一种熟悉的声音。
 
-正是你梦中听到的敲击声，那预示可怕军势的声响。</DefaultText>
+正是梦中那一声声重击，预示着一支可怕的大军即将来临。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>

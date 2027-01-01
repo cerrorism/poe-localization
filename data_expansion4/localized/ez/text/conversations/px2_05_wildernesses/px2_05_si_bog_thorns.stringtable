@@ -8,9 +8,9 @@
       <DefaultText>[EN] A wall of thick vines rises from the mud of the bog. They grow in unnatural, twining cords, bristling with thorns. 
 
 Though there are gaps between the vines, maneuvering through will take some care- and time.
-[ZH] ​一堵由浓密藤蔓组成的墙从沼泽的泥地中升起。它们以不自然的扭曲绳索状生长，满布尖刺。
+[ZH] ​粗壮的藤蔓从沼泽的烂泥里长出来，耸立成墙。它们怪异地缠成一股股粗绳，上面满是尖刺。
 
-虽然藤蔓之间有些缝隙，但要穿过去需要小心谨慎——而且得花点时间。</DefaultText>
+藤蔓之间虽有空隙，要钻过去还得小心些——也得花点时间。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -33,16 +33,16 @@ Though there are gaps between the vines, maneuvering through will take some care
       <DefaultText>[EN] As you approach the vines, they shudder and pull away from you- forming a clear path through which to cross.
 
 You pass safely- only to hear rustling behind you as the vines bar passage, curling into a tight knot of thorns and vegetation.
-[ZH] ​当你靠近藤蔓时，它们颤抖着从你面前退开，形成一条清晰的信道让你通过。
+[ZH] ​你刚一走近，藤蔓便颤动着向两边退开，让出一条路来。
 
-你安全地通过了——却听到身后传来沙沙声，藤蔓重新封锁了信道，卷曲成一团紧密的荆棘与植被。</DefaultText>
+你安然穿过，身后却传来一阵沙沙声。带刺的藤蔓又紧紧缠在一起，封死了来路。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
     <Entry>
       <ID>5</ID>
       <DefaultText>[EN] Though tall and imposing, the vines appear to have lost their uncanny mobility. Gaps in the thorny brambles allow passage.
-[ZH] ​虽然藤蔓高大且气势逼人，但它们似乎已失去了那种诡异的移动能力。荆棘丛中的缝隙允许通行。</DefaultText>
+[ZH] ​藤蔓依然高耸逼人，却似乎已经不会像先前那样诡异地移动了。荆棘间的空隙足够让人通过。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -56,7 +56,7 @@ You pass safely- only to hear rustling behind you as the vines bar passage, curl
     <Entry>
       <ID>7</ID>
       <DefaultText>[EN] Taking some care to avoid the thorns, you pass through the vines without incident.
-[ZH] ​小心避开尖刺，你安然地穿过了藤蔓。</DefaultText>
+[ZH] ​你小心避开尖刺，顺利穿过了藤蔓丛。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>

@@ -17,7 +17,7 @@ The essence here is already faint, and fading fast.
     <Entry>
       <ID>2</ID>
       <DefaultText>[EN] [Reach out.]
-[ZH] [探出并触及]</DefaultText>
+[ZH] [试着触碰她的灵魂]</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -33,23 +33,23 @@ The essence here is already faint, and fading fast.
       <DefaultText>[EN] You plunge into a cold darkness, scattered images sliding past before you can grasp more than an echo.
 
 And then, light -
-[ZH] 你坠入一片冰冷的黑暗，零星的影像在你能抓住更多细节前滑过，只留下回音。
+[ZH] 你坠入冰冷的黑暗。零星的画面飞掠而过，你只来得及捕捉到一丝余韵。
 
-接着，光芒乍现——</DefaultText>
+紧接着，眼前一亮——</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
     <Entry>
       <ID>5</ID>
       <DefaultText>[EN] Sunlight filters down through gaps in the canopy, illuminating short stretches of the bog. Mud and knee-deep water foul each step. Your legs are already tired, and you've barely started.
-[ZH] 阳光透过树冠的缝隙洒下，照亮了沼泽中的短暂路径。泥泞和及膝的积水让每一步都艰难异常。你的双腿早已疲惫，而旅程才刚开始。</DefaultText>
+[ZH] 阳光从树冠的缝隙间洒下，照亮了沼泽中一小段又一小段路。脚下全是烂泥，积水深及膝盖，每迈一步都费劲。才刚出发，你的双腿就已经酸了。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
     <Entry>
       <ID>6</ID>
       <DefaultText>[EN] The memory slips away, returning you to the familiar sight of Stalwart village. Perhaps stirred into flight by your perusal, the soul essence begins to dissipate, fading from your sight.
-[ZH] 记忆悄然逝去，你回到了熟悉的坚忍村景象。或许是你的探查惊扰了它，精粹开始消散，从你的视线中淡去。</DefaultText>
+[ZH] 记忆悄然消退，眼前又是熟悉的坚忍村。或许是你的探查惊扰了这缕灵魂精粹，它开始消散，渐渐淡出你的视野。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -70,7 +70,7 @@ And then, light -
     <Entry>
       <ID>9</ID>
       <DefaultText>[EN] The memory slips away, returning you to the familiar sight of Stalwart village. Perhaps stirred into flight by your perusal, the soul essence begins to dissipate, fading from your sight.
-[ZH] 记忆悄然逝去，你回到了熟悉的坚忍村景象。或许是你的探查惊扰了它，精粹开始消散，从你的视线中淡去。</DefaultText>
+[ZH] 记忆悄然消退，眼前又是熟悉的坚忍村。或许是你的探查惊扰了这缕灵魂精粹，它开始消散，渐渐淡出你的视野。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -79,35 +79,35 @@ And then, light -
       <DefaultText>[EN] You must resign yourself to discomfort. You'll come to the river soon enough, follow it as it bends north.
 
 It is a mantra in your thoughts: Reach Stalwart. Find the Watcher. Follow him. Retrieve the phylactery.
-[ZH] 你必须接受这份不适。很快你就会抵达河边，顺着它向北转弯。
+[ZH] 再难受也得忍着。很快就能走到河边了，到时顺着河道转向北方就行。
 
-这是你心中的咒语：抵达坚忍村。找到灵视者。跟随他。取回经匣。</DefaultText>
+你心里一遍遍默念着这几句话。赶到坚忍村。找到灵视者。跟紧他。取回经匣。</DefaultText>
       <FemaleText>[EN] You must resign yourself to discomfort. You'll come to the river soon enough, follow it as it bends north.
 
 It is a mantra in your thoughts: Reach Stalwart. Find the Watcher. Follow her. Retrieve the phylactery.
-[ZH] 你必须接受这份不适。很快你就会抵达河边，顺着它向北转弯。
+[ZH] 再难受也得忍着。很快就能走到河边了，到时顺着河道转向北方就行。
 
-这是你心中的咒语：抵达坚忍村。找到灵视者。跟随她。取回经匣。</FemaleText>
+你心里一遍遍默念着这几句话。赶到坚忍村。找到灵视者。跟紧她。取回经匣。</FemaleText>
       <GenderNeutralText/>
     </Entry>
     <Entry>
       <ID>13</ID>
       <DefaultText>[EN] Concelhaut's killer will not fall easily. But if you are careful, that task will not fall to you alone. Your master will deal with the Watcher. It is only a matter of time.
-[ZH] 杀了康赛豪的人不会轻易倒下。但若你小心行事，这任务就不会仅由你一人承担。你的主人将会对付灵视者。这只是时间问题。</DefaultText>
+[ZH] 能杀死康赛豪的人，没那么容易对付。不过，只要行事谨慎，你就不必独自面对这个对手。主人迟早会出手收拾灵视者。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
     <Entry>
       <ID>14</ID>
       <DefaultText>[EN] The memory of the dead woman's journey lingers with you, however. To the southwest, beyond the White March, there lies a bog - and an enemy awaits you there.
-[ZH] 然而，死去女人的旅程记忆依然萦绕在你心头。在西南方向，越过白际山，便是一片沼泽——那里有一个敌人正在等待着你。</DefaultText>
+[ZH] 可那女人生前赶路的情景依然萦绕在你心头。往西南越过白际山，有一片沼泽。一个敌人正在那里等着你。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
     <Entry>
       <ID>15</ID>
       <DefaultText>[EN] The memory of the dead woman's journey lingers with you, however. To the southwest, beyond the White March, there lies a bog - and an enemy awaits you there.
-[ZH] 然而，死去女人的旅程记忆依然萦绕在你心头。在西南方向，越过白际山，便是一片沼泽——那里有一个敌人正在等待着你。</DefaultText>
+[ZH] 可那女人生前赶路的情景依然萦绕在你心头。往西南越过白际山，有一片沼泽。一个敌人正在那里等着你。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -121,7 +121,7 @@ It is a mantra in your thoughts: Reach Stalwart. Find the Watcher. Follow her. R
     <Entry>
       <ID>17</ID>
       <DefaultText>[EN] Your search turns up only a small, unassuming vial, full of a dark liquid. 
-[ZH] 你只找到了一个小小的瓶子，里面装满了深色的液体。</DefaultText>
+[ZH] 你只搜出一个不起眼的小瓶，里面装满了深色液体。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
