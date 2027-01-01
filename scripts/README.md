@@ -137,3 +137,4 @@ If SC translation is missing, the `[ZH]` line is left empty as a placeholder for
 ## SC Text Source
 
 The base Simplified Chinese translations come from `data_expansion4/localized/sc/text/` — this master SC folder covers all game content including base game and all expansions.
+`just context-packs` 批量生成[本体同伴任务的前情、分支与结局索引](../docs/second_pass/COMPANION_PACKS.md)。

@@ -269,6 +269,8 @@ fn audit(logic: &Path, table: &Path) -> Result<(Vec<Id>, Vec<Id>)> {
     Ok((dangling, unmatched))
 }
 
+mod packs;
+
 fn main() -> Result<()> {
     let args: Vec<_> = env::args().skip(1).collect();
     let game = PathBuf::from(
@@ -279,6 +281,9 @@ fn main() -> Result<()> {
         game.join("data/conversations").is_dir(),
         "Invalid game data directory"
     );
+    if args == ["--packs"] {
+        return packs::build(&game);
+    }
     if args == ["--coverage"] {
         let mut total = 0;
         let mut matched = 0;
