@@ -206,7 +206,7 @@ Several feet along the wall, you also see a broad crack. It appears to lead to a
     <Entry>
       <ID>30</ID>
       <DefaultText>[EN] [Bash through the wall.]
-[ZH] ​[猛力击打墙面]</DefaultText>
+[ZH] ​[撞破墙壁]</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -297,14 +297,14 @@ Several feet along the wall, you also see a broad crack. It appears to lead to a
     <Entry>
       <ID>44</ID>
       <DefaultText>[EN] You continue into the newly-cleared room.
-[ZH] ​你进入刚清理完的房间。</DefaultText>
+[ZH] ​你进入毒气刚刚散尽的房间。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
     <Entry>
       <ID>45</ID>
       <DefaultText>[EN] The party continues into the newly-cleared room.
-[ZH] ​队伍进入刚清理完的房间。</DefaultText>
+[ZH] ​队伍进入毒气刚刚散尽的房间。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
