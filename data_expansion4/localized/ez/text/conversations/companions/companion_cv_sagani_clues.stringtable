@@ -705,30 +705,30 @@ You feel a presence in the beast, something ancient and familiar. Before you can
       <DefaultText>[EN] "I was going to tell him about the years of abundance in Massuk. How his granddaughters have hunted caribou and his grandsons made our walls strong.
 
 "But he'll be gone in minutes."
-[ZH] “我要告诉他关于马苏克丰富的历史。他的孙女们如何捕杀驯鹿，他的孙子们又如何加固我们的墙壁。
+[ZH] “我本想跟他说说马苏克那些年过的好日子，说说他的孙女们是怎么猎驯鹿的，孙子们又是怎么加固村墙的。”
 
-“可再过几分钟，他就要走了。”</DefaultText>
+“可他只剩几分钟了。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
     <Entry>
       <ID>96</ID>
       <DefaultText>[EN] "It doesn't matter what you say. He's dying, and you're doing this for your village."
-[ZH] “不管你说什么，他要死了，你这样做是为了你的村庄。”</DefaultText>
+[ZH] “说什么都无所谓了。他就快死了，你这么做是为了村里人。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
     <Entry>
       <ID>97</ID>
       <DefaultText>[EN] "Remind him of his impact on Massuk."
-[ZH] “提醒他对马苏克的影响。”</DefaultText>
+[ZH] “跟他说说他给马苏克带来了哪些改变。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
     <Entry>
       <ID>98</ID>
       <DefaultText>[EN] "Tell him about his family."
-[ZH] “告诉他关于他的家庭。”</DefaultText>
+[ZH] “跟他说说家里人的近况吧。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -742,21 +742,21 @@ You feel a presence in the beast, something ancient and familiar. Before you can
     <Entry>
       <ID>100</ID>
       <DefaultText>[EN] Her face grows still. She kneels by the fallen stag. Placing her hand on its head, she begins speaking.
-[ZH] 她的脸变得平静。她跪在垂死的牡鹿面前，把她的手放在它的头上，她开始说话。</DefaultText>
+[ZH] 她脸上的神情凝住了。她在倒地的牡鹿身旁跪下，把手放在鹿头上，开口说了起来。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
     <Entry>
       <ID>101</ID>
       <DefaultText>[EN] The stag takes a final shuddering breath and falls still.
-[ZH] 牡鹿战栗着呼出了最后一口气，慢慢停止了动作。</DefaultText>
+[ZH] 牡鹿颤抖着咽下最后一口气，便一动不动了。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
     <Entry>
       <ID>102</ID>
       <DefaultText>[EN] As Sagani rises, one of the hunters turns to her. "If you've finished your chanting, we need to get to work before the meat spoils."
-[ZH] 随着萨佳妮站起来，其中一个猎人转向她。“如果你念完你的经了，我们就要在肉腐烂前开始干活了。”</DefaultText>
+[ZH] 萨佳妮刚站起身，一名猎人就转向她。“你要是念叨完了，咱们就得赶在肉坏掉之前动手了。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -765,9 +765,9 @@ You feel a presence in the beast, something ancient and familiar. Before you can
       <DefaultText>[EN] She looks up, and for a moment, horror and anger flash through her eyes. 
 
 But as she looks at the dead deer, she shrugs and turns, leaving the lusterless adra figurine in the dirt. 
-[ZH] 她抬起头，有那么一会，恐惧和愤怒闪过她的眼睛。
+[ZH] 她抬起头，眼里闪过一丝惊恐和愤怒。
 
-但是她看了看死去的鹿，然后耸耸肩转身离开，将失去光泽的魂珀小雕像留在了地上。</DefaultText>
+可她看了看死去的牡鹿，只是耸耸肩，转身走了，把那尊失去光泽的魂珀雕像留在了泥地上。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -781,7 +781,7 @@ But as she looks at the dead deer, she shrugs and turns, leaving the lusterless 
     <Entry>
       <ID>105</ID>
       <DefaultText>[EN] She kneels by the fallen stag. Placing her hand on its head, she begins speaking.
-[ZH] 她跪在垂死的牡鹿面前，把她的手放在它的头上，她开始说话。</DefaultText>
+[ZH] 她在倒地的牡鹿身旁跪下，把手放在鹿头上，开口说了起来。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -915,21 +915,21 @@ Hiravias points a finger at Sagani, stabbing at the air for emphasis. "Persoq me
     <Entry>
       <ID>123</ID>
       <DefaultText>[EN] She kneels by the fallen stag. Placing her hand on its head, she begins speaking.
-[ZH] 她跪在垂死的牡鹿面前，把她的手放在它的头上，她开始说话。</DefaultText>
+[ZH] 她在倒地的牡鹿身旁跪下，把手放在鹿头上，开口说了起来。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
     <Entry>
       <ID>124</ID>
       <DefaultText>[EN] She tells Persoq of the families his own children have raised, of his sons and daughters who have become respected elders in their own right. She describes the hunts his granddaughters have led, the homes his grandsons have built, and the dozen great-grandchildren between the lot of them.
-[ZH] 她告诉佩索克他孙辈的家庭，他的儿子和女儿自身都已经成为受人尊敬的长老。她描述了他孙女们领导的捕猎，孙子们建造的房屋，还有很多曾孙辈的事。</DefaultText>
+[ZH] 她告诉佩索克，他的儿女们如何成家育儿，如今也都成了受人敬重的长者。她说起孙女们带队打猎的情形，孙子们盖起的房屋，还说他如今已有十二个曾孙辈了。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
     <Entry>
       <ID>125</ID>
       <DefaultText>[EN] She tells Persoq of prosperous decades, of the grain trade that has sustained them through long winters. She recites the stories told about him and speaks of the new elders who have followed in his footsteps. 
-[ZH] 她告诉佩索克这繁荣的几十年，他们通过粮食贸易度过漫长的冬季。她背诵讲述他和追随他脚步的新长老的故事。</DefaultText>
+[ZH] 她向佩索克讲起这几十年来村里兴旺的光景，讲起村民如何靠粮食买卖熬过一个个漫长的冬天。她复述了村里流传的关于他的故事，又说起那些追随他脚步的新一代长者。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -938,9 +938,9 @@ Hiravias points a finger at Sagani, stabbing at the air for emphasis. "Persoq me
       <DefaultText>[EN] Her voice is steady and measured, and her words are guttural and unfamiliar. At first, you think she's reciting a poem in her native language. After a moment, you realize that she's listing the names of every person in her village.
 
 At last, you hear her speak her own name.
-[ZH] 她的声音稳定而慎重，发出的喉音十分陌生。一开始你觉得她用母语背诵一首诗。过了一会儿，你意识到她在念出她村庄每个人的名字。
+[ZH] 她说得沉稳而有节奏，喉间发出的音节你从未听过。起初你以为她在用母语吟诗，听了一会儿才意识到，她在逐一念出全村人的名字。
 
-最后，你听到她说她自己的名字。</DefaultText>
+最后，你听见她念出了自己的名字。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -949,9 +949,9 @@ At last, you hear her speak her own name.
       <DefaultText>[EN] She takes a deep breath. "He should hear about his family."
 
 She kneels by the fallen stag. Placing her hand on its head, she begins speaking.
-[ZH] 她做了一个深呼吸。“他应该听到关于他的家庭。”
+[ZH] 她深吸一口气。“该让他听听家里人的近况。”
 
-她跪在垂死的牡鹿面前，把手放在它的头上。她开始说话。</DefaultText>
+她在倒地的牡鹿身旁跪下，把手放在鹿头上，开口说了起来。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -960,9 +960,9 @@ She kneels by the fallen stag. Placing her hand on its head, she begins speaking
       <DefaultText>[EN] She takes a deep breath. "He must know that Massuk remembers him."
 
 She kneels by the fallen stag. Placing her hand on its head, she begins speaking.
-[ZH] 她做了一个深呼吸。“他必须知道马苏克人还记得他。”
+[ZH] 她深吸一口气。“得让他知道，马苏克人还记得他。”
 
-她跪在垂死的牡鹿面前，把手放在它的头上。她开始说话。</DefaultText>
+她在倒地的牡鹿身旁跪下，把手放在鹿头上，开口说了起来。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -971,9 +971,9 @@ She kneels by the fallen stag. Placing her hand on its head, she begins speaking
       <DefaultText>[EN] She takes a deep breath. "There's no point to any of this, is there?"
 
 She kneels by the fallen stag. Placing her hand on its head, she begins speaking.
-[ZH] 她做了一个深呼吸。“这没有什么意义，对吧？”
+[ZH] 她深吸一口气。“做这些根本没意义，对吧？”
 
-她跪在垂死的牡鹿面前，把手放在它的头上。她开始说话。</DefaultText>
+她在倒地的牡鹿身旁跪下，把手放在鹿头上，开口说了起来。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -1073,9 +1073,9 @@ She kneels by the fallen stag. Placing her hand on its head, she begins speaking
       <DefaultText>[EN] "I guess that depends on who he is now. I'd like to think that traveling for five years entitles me to give him a solid earful about all of it.
 
 "But what really matters to someone in Persoq's position? The village he left behind? The family he likely won't remember?"
-[ZH] “我猜这取决于他是谁了。我想五年的旅行让我对他有不少怨言了。
+[ZH] “我想，那得看他如今是谁了。找了他整整五年，总该让我把这些事都跟他唠叨个够吧。”
 
-“但对佩索克来说什么才是真正重要的？他留下的村庄？他可能已经不记得的家庭？”</DefaultText>
+“可对如今的佩索克来说，什么才真正要紧呢？是他离开的村子？还是他多半已经不记得的家人？”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
