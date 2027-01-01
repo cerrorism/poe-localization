@@ -59,7 +59,7 @@ In the room is a pool. It's small but deep enough that you can't see the bottom.
     <Entry>
       <ID>96</ID>
       <DefaultText>[EN] "And I thought you'd be diving in by now."
-[ZH] “而我还以为你已经急不及待要跳进去了呢。”</DefaultText>
+[ZH] “我还以为你早就迫不及待想跳下去了呢。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -169,7 +169,7 @@ Striding forward, she steps into the pool.
     <Entry>
       <ID>110</ID>
       <DefaultText>[EN] "Your suffering helps no one. Forget the massacre so that you can have peace."
-[ZH] “你的痛苦帮不到任何人。忘记那场屠杀，从容让你得到安宁吧。”</DefaultText>
+[ZH] “你受苦对谁都没有好处。忘掉那场屠杀，让自己得个安宁吧。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -190,7 +190,7 @@ Striding forward, she steps into the pool.
     <Entry>
       <ID>113</ID>
       <DefaultText>[EN] "The problem has never been your memory. It's the part of your soul that led you to massacre those people."
-[ZH] “问题从来不在于你的记忆，而是在于你灵魂中那个导致你屠杀那些人的部分。”</DefaultText>
+[ZH] “问题从来都不在记忆上。真正的问题藏在你的灵魂里，是它驱使你屠杀了那些人。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -438,21 +438,21 @@ She shouts as it pulls her under.
     <Entry>
       <ID>141</ID>
       <DefaultText>[EN] [Slot 0] grabs your arm and pulls you back before you fall in, too.
-[ZH] [Slot 0]抓住你的胳膊，在你自己也掉进水里之前把自己拉回来。</DefaultText>
+[ZH] [Slot 0]一把抓住你的胳膊，赶在你也掉进池里之前把你拉了回来。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
     <Entry>
       <ID>142</ID>
       <DefaultText>[EN] [Slot 1] grabs your arm and pulls you back before you fall in, too.
-[ZH] [Slot 1]抓住你的胳膊，在你自己也掉进水里之前把自己拉回来。</DefaultText>
+[ZH] [Slot 1]一把抓住你的胳膊，赶在你也掉进池里之前把你拉了回来。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
     <Entry>
       <ID>143</ID>
       <DefaultText>[EN] [Slot 2] grabs your arm and pulls you back before you fall in, too.
-[ZH] [Slot 2]抓住你的胳膊，在你自己也掉进水里之前把自己拉回来。</DefaultText>
+[ZH] [Slot 2]一把抓住你的胳膊，赶在你也掉进池里之前把你拉了回来。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -517,7 +517,7 @@ The seconds crawl by.
 Her face is strangely slack, and her eyes are bloodshot.
 [ZH] 玛奈哈冒出水面，喘着气，浑身颤抖。
 
-她的脸色异常松弛，双眼布满血丝。</DefaultText>
+她脸上的肌肉异样地松弛，双眼布满血丝。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -619,7 +619,7 @@ She looks back at the Salt Well.
     <Entry>
       <ID>165</ID>
       <DefaultText>[EN] She tilts her head to one side and wiggles a finger in her ear until spurt of water streams out.
-[ZH] 她歪着头，将一根手指伸进耳朵摇动，直到一股水流从耳中喷出。</DefaultText>
+[ZH] 她歪着头，把一根手指伸进耳朵里晃了晃，直到耳朵里淌出一股水来。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -640,7 +640,7 @@ She looks back at the Salt Well.
     <Entry>
       <ID>168</ID>
       <DefaultText>[EN] She tilts her head to one side and wiggles a finger in her ear until spurt of water streams out.
-[ZH] 她歪着头，将一根手指伸进耳朵摇动，直到一股水流从耳中喷出。</DefaultText>
+[ZH] 她歪着头，把一根手指伸进耳朵里晃了晃，直到耳朵里淌出一股水来。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -679,7 +679,7 @@ She takes the folded cloth - the one she'd wrapped the wine bottle in - from the
     <Entry>
       <ID>173</ID>
       <DefaultText>[EN] She tilts her head to one side and wiggles a finger in her ear until spurt of water streams out.
-[ZH] 她歪着头，将一根手指伸进耳朵摇动，直到一股水流从耳中喷出。</DefaultText>
+[ZH] 她歪着头，把一根手指伸进耳朵里晃了晃，直到耳朵里淌出一股水来。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -830,9 +830,9 @@ At last, she shakes her head.
       <DefaultText>[EN] "You spend so much time searching for a way to fix what's broken, you don't see that the fixing would only break something else."
 
 She kicks a pebble into the pool. It falls in without so much as a ripple.
-[ZH] “你花了太多时间寻找办法来修复损坏的东西，但是你不明白修复只会损坏其它某些东西。”
+[ZH] “你一心想着怎么把坏掉的东西修好，到头来却没看见，修好这一样，又会弄坏另一样。”
 
-她把一颗鹅卵石踢到水池里。石头掉入水中，没有泛起太大的涟漪。</DefaultText>
+她把一颗鹅卵石踢到水池里。石子落进水里，连一丝涟漪都没泛起。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -902,7 +902,7 @@ After a long, slow drink, she smacks her lips.
       <DefaultText>[EN] "A few years past its peak. Good thing we're enjoying it now."
 
 She swirls the wine in the bottle before holding it out to you.
-[ZH] “离它的巅峰已经过去几年了。好事是我们现在正在享用它。”
+[ZH] “这酒早过了最好的年份。幸亏咱们今天就开了。”
 
 她晃转着瓶子里的酒，然后给了你。</DefaultText>
       <FemaleText/>
@@ -949,7 +949,7 @@ Maneha passes you the bottle. An unpleasant sharpness has crept into the wine, b
 Together, you finish the bottle.
 [ZH] “最沉的担子，分着扛反而最好。”
 
-玛奈哈把瓶子递给你。酒中参杂了一丝不愉快的尖锐口感，但是依然非常好喝。
+玛奈哈把瓶子递给你。酒里带了点刺喉的酸味，喝起来却依旧可口。
 
 你们一起喝完了这瓶酒。</DefaultText>
       <FemaleText/>
@@ -1056,14 +1056,14 @@ Together, you finish the bottle.
     <Entry>
       <ID>228</ID>
       <DefaultText>[EN] "This is agonizing! Are we really just going to stand here?"
-[ZH] “真是让人担心！我们就真的就这么站着吗？”</DefaultText>
+[ZH] “真是急死人了！咱们就这么傻站着吗？”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
     <Entry>
       <ID>229</ID>
       <DefaultText>[EN] "We must not linger in this place of foul mysteries."
-[ZH] “我们不能在这个有着肮脏秘密的地方逗留下去了。”</DefaultText>
+[ZH] “这地方处处透着邪气，我们不宜久留。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>

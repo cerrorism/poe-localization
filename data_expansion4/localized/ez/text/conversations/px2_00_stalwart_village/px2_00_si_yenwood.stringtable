@@ -10,14 +10,14 @@
 Marshal Forywn approaches. "You've arrived just in time. Lord Gathbin's forces are beginning to move - an attack is imminent."
 [ZH] ​你登上一座小山峰，俯瞰望林郡战场。加斯宾领主的军队正忙忙碌碌地奔来跑去。即使相隔甚远，你也能听到战鼓的隆隆声，那是为了震慑敌人，同时组织军队列阵。
 
-弗洛温司令走上前来。“你来得正是时候。加斯宾的军队开始行动了——攻击即将发起。”</DefaultText>
+弗洛温元帅走上前来。“你来得正是时候。加斯宾的军队开始行动了——他们马上就要进攻了。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
     <Entry>
       <ID>8</ID>
       <DefaultText>[EN] "[Player Name]!" Lord Gathbin strides through the carnage, his elite guard accompanying him. "The day can still be mine if I take your head. Come now, it's time I put you down like the dog you are!"
-[ZH] ​“[Player Name]！”加斯宾领主大步走过血腥的战场，他的菁英守卫紧随其后。“只要砍下你的头颅，这场胜利仍然属于我。来吧，让我像宰杀狗一样把你打倒在地！”</DefaultText>
+[ZH] ​“[Player Name]！”加斯宾领主大步走过血腥的战场，他的菁英守卫紧随其后。“只要砍下你的头颅，这场胜利仍然属于我。来吧，看我宰了你这条狗！”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -31,7 +31,7 @@ Marshal Forywn approaches. "You've arrived just in time. Lord Gathbin's forces a
     <Entry>
       <ID>77</ID>
       <DefaultText>[EN] Local militia constitutes the majority of the rank and file. As you walk the unorganized ranks, young faces look to you with hope and determination. The fear in the air is palpable as many fidget with unfamiliar weaponry and armor.
-[ZH] ​军队的主力由当地民兵组成。当你走过杂乱无章的军队时，年轻的脸庞带着希望和决心地看着你。空气中弥漫着恐惧的气息，许多人不安地摆弄着不熟悉的武器和盔甲。</DefaultText>
+[ZH] ​军队的主力由当地民兵组成。当你走过杂乱无章的军队时，一张张年轻的脸庞转向你，眼中满是希望和决心。空气中弥漫着恐惧的气息，许多人不安地摆弄着不熟悉的武器和盔甲。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -45,7 +45,7 @@ Marshal Forywn approaches. "You've arrived just in time. Lord Gathbin's forces a
     <Entry>
       <ID>124</ID>
       <DefaultText>[EN] Local militia constitutes the majority of the army, but veteran soldiers have organized the ranks and walk amongst the young, unseasoned warriors offering advice or the occasional joke. They cheer, striking sword to shield as you pass, in thunderous approval of their lord.
-[ZH] ​士兵们大多是当地的民兵，但经验丰富的老兵已经将队伍列队整理。他们穿梭在这些年轻士兵之间，提供建议或偶尔开个玩笑。在你经过时，他们欢呼雀跃，用剑柄敲击盾牌，表达对领主的热烈支持。</DefaultText>
+[ZH] ​士兵们大多是当地的民兵，但经验丰富的老兵已经整顿好队列。他们穿梭在这些年轻士兵之间，提供建议或偶尔开个玩笑。在你经过时，他们欢呼雀跃，用剑柄敲击盾牌，表达对领主的热烈支持。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -59,7 +59,7 @@ Marshal Forywn approaches. "You've arrived just in time. Lord Gathbin's forces a
     <Entry>
       <ID>126</ID>
       <DefaultText>[EN] Marshal Forwyn strokes his chin. "His ultimate objective is to face you in battle and to be seen defeating you. I doubt he is foolish enough to challenge you to single combat, of course."
-[ZH] ​弗洛温元帅托着下巴。“他的最终目的是和你交战，然后当众打败你。当然，我认为他不会愚蠢到向你挑战单挑。”</DefaultText>
+[ZH] ​弗洛温元帅托着下巴。“他的最终目的是和你交战，然后当众打败你。当然，我认为他不会愚蠢到找你单挑。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -101,21 +101,21 @@ Marshal Forywn approaches. "You've arrived just in time. Lord Gathbin's forces a
     <Entry>
       <ID>133</ID>
       <DefaultText>[EN] The fighting is fierce and the screams of the dying numerous. Your troops fight bravely, but they're their inexperience is leading to heavy losses. Within a few moments it is clear that Gathbin's troops have the advantage as your forces are slowly being pushed back.
-[ZH] ​战况惨烈，死者的惨叫声此起彼伏。你的士兵英勇奋战，但他们的缺乏经验导致了重大伤亡。短短片刻，加斯宾的军队显然占据了优势，你的部队正缓慢地被击退。</DefaultText>
+[ZH] ​战况惨烈，垂死者的惨叫声此起彼伏。你的士兵英勇奋战，却因经验不足而伤亡惨重。短短片刻，加斯宾的军队显然占据了优势，你的部队正缓慢地被击退。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
     <Entry>
       <ID>134</ID>
       <DefaultText>[EN] The fighting is fierce and the screams of the dying numerous. Led by veteran warriors rallied to your cause, the troops fight valiantly and appear to be holding their ground. The battle thus far appears to be a stalemate.
-[ZH] ​战况惨烈，死者的惨叫声此起彼伏。在你号召下集结而来的老兵带领下，士兵们英勇作战，似乎正在坚守阵地。到目前为止，这场战斗似乎陷入了僵局。</DefaultText>
+[ZH] ​战况惨烈，垂死者的惨叫声此起彼伏。在你号召下集结而来的老兵带领下，士兵们英勇作战，似乎正在坚守阵地。到目前为止，这场战斗似乎陷入了僵局。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
     <Entry>
       <ID>135</ID>
       <DefaultText>[EN] Then, a group of Aedyran Battlemages emerges from behind the enemy lines. They begin weaving their hands in unison with practiced precision. Suddenly, waves of arcane fire erupt among your troops. The acrid smell of smoke and burning flesh is nearly overwhelming.
-[ZH] ​这时，一群聚鹿战法师从敌军阵线后方现身。他们以娴熟的精准度，开始同时挥舞着手。突然，你的部队中爆发出一波波的奥术之火。烟雾和烧焦肉体的刺鼻气味几乎令人窒息。</DefaultText>
+[ZH] ​这时，一群聚鹿战法师从敌军阵线后方现身。他们熟练地打起施法手势，动作精准，整齐划一。突然，你的部队中爆发出一波波的奥术之火。烟雾和烧焦肉体的刺鼻气味几乎令人窒息。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -157,7 +157,7 @@ Marshal Forywn approaches. "You've arrived just in time. Lord Gathbin's forces a
     <Entry>
       <ID>141</ID>
       <DefaultText>[EN] The Knights of the Crucible form a shieldwall to reinforce the crumbling left flank. Rauatai berserkers throw themselves against the wall with reckless abandon. Each time a knight falls, another steps into the breach, shield held high and spear at the ready. The berserkers losses are many, and within a few minutes, it is clear the wall will hold.
-[ZH] ​坩埚骑士组成盾墙，以巩固摇摇欲坠的左翼。努瓦泰狂战士们悍不畏死地撞击盾墙。每当一位骑士倒下，另一个马上顶替上去，高举盾牌，长矛蓄势待发。狂战士伤亡惨重，仅仅几分钟之内，就清楚了盾墙将要守住。</DefaultText>
+[ZH] ​坩埚骑士组成盾墙，以巩固摇摇欲坠的左翼。努瓦泰狂战士们悍不畏死地撞击盾墙。每当一位骑士倒下，另一个马上顶替上去，高举盾牌，长矛蓄势待发。狂战士伤亡惨重，短短几分钟后，便可看出这道盾墙守得住。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -171,7 +171,7 @@ Marshal Forywn approaches. "You've arrived just in time. Lord Gathbin's forces a
     <Entry>
       <ID>143</ID>
       <DefaultText>[EN] The arquebusiers quickly form a line and unleash a salvo of gunfire on the charging berserkers. Bullets tear through their plate armor and the berserkers fall by the score. By the time the berserkers realize the danger and attempt to charge the gunmen, another volley rips most of them to pieces. Those left standing quickly retreat. While the line has held, you spot dozens of your own troops killed by the gunfire.
-[ZH] ​火枪手们迅速排成一线，对冲锋的狂战士们猛烈开火。子弹穿透他们的板甲，狂战士们成片倒下。等到狂战士们意识到危险，试图向枪手们冲锋时，另一轮齐射粉碎了他们的想法。剩下的残兵败将则迅速撤退。虽然守住了防线，你看到你自己的士兵中有几十人被枪火击毙。</DefaultText>
+[ZH] ​火枪手们迅速排成一线，对冲锋的狂战士们猛烈开火。子弹穿透他们的板甲，狂战士们成片倒下。等到狂战士们意识到危险，试图向枪手们冲锋时，又一轮齐射已将其中大半人撕成碎片。剩下的残兵败将则迅速撤退。虽然守住了防线，你看到你自己的士兵中有几十人被枪火击毙。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -185,7 +185,7 @@ Marshal Forywn approaches. "You've arrived just in time. Lord Gathbin's forces a
     <Entry>
       <ID>145</ID>
       <DefaultText>[EN] The Doemenel saboteurs reveal themselves from within Gathbin's ranks. They quickly dispatch the leader of the berserkers and unleash arcane traps on the unsuspecting Rauatai. Leaderless and trapped between two enemies, the berserkers are quickly routed.
-[ZH] ​多伊门内破坏者现身于加斯宾的部队的内部。他们俐落地干掉了狂战士的首领，并对毫无防备的努瓦泰人发动了奥术陷阱。失去领导，又陷于两面夹击的狂战士很快溃败。</DefaultText>
+[ZH] ​潜伏在加斯宾军中的多伊门内破坏者现出身来。他们俐落地干掉了狂战士的首领，并对毫无防备的努瓦泰人发动了奥术陷阱。失去领导，又陷于两面夹击的狂战士很快溃败。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -297,21 +297,21 @@ Marshal Forywn approaches. "You've arrived just in time. Lord Gathbin's forces a
     <Entry>
       <ID>162</ID>
       <DefaultText>[EN] The knights lock shields and drive forward in a wedge formation through the enemy lines. The formation allows them to penetrate the line quickly but leads to heavy losses. As they reach the battlemages the formation falls apart. The battlemages cease their magical attack against your lines, as the remaining knights put them to the sword, but you fear the maneuver has sealed a grisly fate for the last of the knights.
-[ZH] ​骑士们撑起护盾，以楔形阵型向前冲击敌军防线。这种阵型可以快速突破防线，但也会造成重大伤亡。当他们到达战法师面前时，阵型开始瓦解。战法师们停止了他们对你军队的魔法攻击，因为剩下的骑士将他们一一斩杀，但你担心这次行动让剩下的骑士们命运堪忧。</DefaultText>
+[ZH] ​骑士们将盾牌紧紧相接，以楔形阵型向前冲击敌军防线。这种阵型可以快速突破防线，但也会造成重大伤亡。当他们到达战法师面前时，阵型开始瓦解。幸存的骑士将战法师一一斩杀，袭向你方阵线的法术终于停了下来。可你担心，最后这批骑士恐怕也凶多吉少。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
     <Entry>
       <ID>163</ID>
       <DefaultText>[EN] The arquebusiers quickly form a line and unleash a salvo of gunfire into the battlemage ranks. Bullets tear through their magical defenses and the wizards fall by the score. Fearing the gunfire, the unit breaks and retreats from the battlefield.
-[ZH] ​火枪手们迅速排成一线，对战法师猛烈开火。子弹穿透了他们的魔法防御，法师们成片倒下。由于害怕枪火，这支部队崩溃并撤退战场。</DefaultText>
+[ZH] ​火枪手们迅速排成一线，对战法师猛烈开火。子弹穿透了他们的魔法防御，法师们成片倒下。由于害怕枪火，这支部队溃不成军，撤出了战场。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
     <Entry>
       <ID>164</ID>
       <DefaultText>[EN] The Doemenel saboteurs reveal themselves from within Gathbin's ranks. They quickly dispatch the leader of the battlemages and one by one, the mages fall to daggers in their backs.
-[ZH] ​多伊门内破坏者现身于加斯宾的部队的内部。他们俐落地干掉了战法师的首领，然后一个个法师都倒在了背刺的匕首下。</DefaultText>
+[ZH] ​潜伏在加斯宾军中的多伊门内破坏者现出身来。他们俐落地干掉了战法师的首领，然后一个个法师都倒在了背刺的匕首下。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -333,7 +333,7 @@ A high-pitched scream permeates the din of battle as you see an unarmed ogre lif
 The survivors retreat from the battle and move out of range, but not before hurling a volley of fireballs into your archers' ranks. The screams of the dying echo in your ears as the Readcerans are set afire.
 [ZH] ​瑞德赛拉斯寻路者精准的箭术扰乱了敌人的战法师队伍，并射倒了许多人，但魔法防御挡住了不少箭矢。
 
-幸存的战法师撤退并脱离了射程，不过在这之前他们发射了很多火球。随着瑞德赛拉斯人被点燃，你耳边回荡着临死者的尖叫声。</DefaultText>
+幸存的战法师撤退并脱离了射程，不过临走前，他们朝你的弓箭手队列投出了一轮火球。随着瑞德赛拉斯人被点燃，你耳边回荡着临死者的尖叫声。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -368,7 +368,7 @@ The survivors retreat from the battle and move out of range, but not before hurl
     <Entry>
       <ID>171</ID>
       <DefaultText>[EN] At the sound of Marshal Forwyn's horn, the leader of Crucible Knights, a justiciar with a long, greying beard, issues a challenge to the Bleak Walker Captain.The steel clad formations clash and battle furiously. Both heavily-armored units fair well against the other, but the Crucible Knights appear to have the upper hand.
-[ZH] ​随着弗洛温元帅的号角声响起，坩埚骑士团的领袖，一位留着长长灰胡子的正法士，向荒芜行者队长发起了挑战。身披钢铁的阵型猛烈碰撞，战斗激烈。双方都是重甲部队，打得难分胜负，但坩埚骑士似乎略占上风。</DefaultText>
+[ZH] ​随着弗洛温元帅的号角声响起，坩埚骑士团的领袖，一位留着长长灰胡子的正法士，向荒芜行者队长发起了挑战。两支身披钢甲的队伍猛地撞在一起，展开激战。双方都是重甲部队，打得难分胜负，但坩埚骑士似乎略占上风。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -422,14 +422,14 @@ This doesn't stop the Pathfinders from launching volley after volley into both t
     <Entry>
       <ID>177</ID>
       <DefaultText>[EN] As the battle rages your forces fight valiantly, pressing ever forward. Casualties on both sides are high and victory remains elusive for either side.
-[ZH] ​战斗仍在继续，你的部队越战越勇，继续前进。双方伤亡都十分惨重，都有可能获得胜利。</DefaultText>
+[ZH] ​战斗仍在继续，你的部队越战越勇，继续前进。双方伤亡惨重，谁也看不到胜利的希望。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
     <Entry>
       <ID>178</ID>
       <DefaultText>[EN] As the battle rages your forces are clearly winning the day. Gathbin's army begins to collapse.
-[ZH] ​战斗仍在继续，你们获胜的可能性更大。加斯宾的部队开始崩溃。</DefaultText>
+[ZH] ​激战仍在继续，你方已明显占据上风。加斯宾的部队开始崩溃。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -466,7 +466,7 @@ She fells one foe after another, pausing briefly at one point to salute you with
 
 你认出了身穿黑色盔甲、冲锋陷阵的艾梅莉队长。她一枪击毙了加斯宾的士兵，然后用闪亮的细剑刺穿了另一名士兵。
 
-她接连杀死敌人，在某一时刻还停下来，用剑向你横扫致意。</DefaultText>
+她接连杀死敌人，在某一时刻还停下来，隔着战场向你举剑致意。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -487,7 +487,7 @@ She fells one foe after another, pausing briefly at one point to salute you with
     <Entry>
       <ID>187</ID>
       <DefaultText>[EN] Your troops fight bravely and your lines are holding for the moment. Gathbin's army is slowly pushing you back and casualties are mounting. Defeat is likely.
-[ZH] ​你的部队勇敢战斗，战线得以守住。加斯宾的部队慢慢向你推进，伤亡不断增加，似乎注定要失败了。</DefaultText>
+[ZH] ​你的部队勇敢战斗，战线得以守住。加斯宾的部队逼得你方步步后退，伤亡不断增加。此战你方恐怕要败。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -529,7 +529,7 @@ She fells one foe after another, pausing briefly at one point to salute you with
     <Entry>
       <ID>193</ID>
       <DefaultText>[EN] Among the troops, a small group of warriors shine brighter than the others. Crucible Knights, standing tall in gleaming plate armor and armed with spear and shield. They stand at attention, spear centered, as you pass.
-[ZH] ​在部队中，一小队武士比其他人更显眼。坩埚骑士穿着闪闪发光的板甲，手拿短矛和护盾。他们聚精会神，长矛时刻准备着。</DefaultText>
+[ZH] ​在部队中，一小队武士比其他人更显眼。坩埚骑士穿着闪闪发光的板甲，手持长矛和盾牌。你经过时，他们立正站好，将长矛竖在身前。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -545,9 +545,9 @@ She fells one foe after another, pausing briefly at one point to salute you with
       <DefaultText>[EN] A lone man approaches. He leans in close and clasps your hand with a firm grip. 
 
 "Fear not, milord. The others are already in place- just point at who you want dead. House Doemenel is with you." He inclines his head at Gathbin's army, a crooked smile on his face.
-[ZH] ​一个孤独的人走了过来，他紧紧握住了你的手。
+[ZH] ​一名男子独自走来，俯身靠近你，紧紧握住你的手。
 
-“别怕，大人。其他人都已经准备好了，你要谁死，只要说一声就行。多伊门内家族与你同在。”他对加斯宾的军队挥了挥手，脸上带着骄傲的微笑。</DefaultText>
+“别怕，大人。其他人都已经准备好了，你要谁死，只要说一声就行。多伊门内家族与你同在。”他朝加斯宾的军队偏了偏头，嘴角勾起一抹歪笑。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -607,7 +607,7 @@ She fells one foe after another, pausing briefly at one point to salute you with
     <Entry>
       <ID>205</ID>
       <DefaultText>[EN] "Tonight, the ravens will feast on our enemies while we drink, fuck and revel in glorious victory!"
-[ZH] ​“今晚，乌鸦将吃掉我们的敌人，而我们，将尽情享受胜利的乐趣！”</DefaultText>
+[ZH] ​“今晚，就让乌鸦拿敌人的尸体饱餐一顿，咱们痛饮、快活，狂欢庆祝这场光荣的胜利！”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -649,21 +649,21 @@ She fells one foe after another, pausing briefly at one point to salute you with
     <Entry>
       <ID>219</ID>
       <DefaultText>[EN] "[Player Name]!" Lord Gathbin strides through the carnage, his elite guard accompanying him. "I'll not have you take this victory from me. It's time I put you down like the dog you are!"
-[ZH] ​“[Player Name]！”加斯宾领主大步走过血腥的战场，他的菁英守卫紧随其后。“我不会让你获得胜利的，让我像宰杀狗一样把你打倒在地！”</DefaultText>
+[ZH] ​“[Player Name]！”加斯宾领主大步走过血腥的战场，他的菁英守卫紧随其后。“我不会让你获得胜利的，看我宰了你这条狗！”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
     <Entry>
       <ID>220</ID>
       <DefaultText>[EN] "[Player Name]!" Lord Gathbin strides through the carnage, his elite guard accompanying him. "We both knew it must come to this. Come now, it's time I put you down like the dog you are!"
-[ZH] ​“[Player Name]！”加斯宾领主大步走过血腥的战场，他的菁英守卫紧随其后。“我们都知道，这一刻迟早会来。来吧，让我像宰杀狗一样把你打倒在地！”</DefaultText>
+[ZH] ​“[Player Name]！”加斯宾领主大步走过血腥的战场，他的菁英守卫紧随其后。“我们都知道，这一刻迟早会来。来吧，看我宰了你这条狗！”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
     <Entry>
       <ID>221</ID>
       <DefaultText>[EN] "[Player Name]!" Lord Gathbin strides through the carnage, his elite guard accompanying him. "You thought to defeat me with this rabble? Come now, it's time I put you down like the dog you are!"
-[ZH] ​“[Player Name]！”加斯宾领主大步走过血腥的战场，他的菁英守卫紧随其后。“你以为凭借这群乌合之众就能打败我了？来吧，让我像宰杀狗一样把你打倒在地！”</DefaultText>
+[ZH] ​“[Player Name]！”加斯宾领主大步走过血腥的战场，他的菁英守卫紧随其后。“你以为凭借这群乌合之众就能打败我了？来吧，看我宰了你这条狗！”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>

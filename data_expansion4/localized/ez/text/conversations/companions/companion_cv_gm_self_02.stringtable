@@ -22,7 +22,7 @@
       <DefaultText>[EN] "My face... is like the caul of a newborn, hiding the face beneath, and for my body... I am able to wrap myself as a mother cradling her child. 
 
 "I am here, as you see me, but to them, their eyes see only the cloak that I wear, a peasant mother, dirty, shabby, not worth knowing..."
-[ZH] “我的脸……就像新生儿的羊膜。而我的身躯……我能将自己包裹，如同母亲怀抱婴儿。
+[ZH] “我的脸……就像包裹新生儿的胎膜，遮住了底下真正的面容。而我的身躯……我能将自己包裹，如同母亲怀抱婴儿。
 
 “我就在这里，如你所见，但对其他人来说，他们眼中所见的只有我穿的外衣──一个农妇，肮脏、寒酸、不值一顾……”</DefaultText>
       <FemaleText/>
@@ -31,14 +31,14 @@
     <Entry>
       <ID>7</ID>
       <DefaultText>[EN] "I'm not sure I understand."
-[ZH] “我不确定我理解。”</DefaultText>
+[ZH] “我好像没听明白。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
     <Entry>
       <ID>14</ID>
       <DefaultText>[EN] "As a Watcher, you see more than others... to the eyes of most, I am as unseen as the spirits you share memories with."
-[ZH] “身为灵视者，你看得比常人更多……在多数人眼中，我就如你与之对话的灵魂一般，无形无声。”</DefaultText>
+[ZH] “身为灵视者，你看得比常人更多……在多数人眼中，我就如与你共享记忆的灵魂一般，无形无声。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -123,7 +123,7 @@
     <Entry>
       <ID>45</ID>
       <DefaultText>[EN] "I... welcome your questions. It is a strange sensation, after so long."
-[ZH] “我……欢迎你的问题。这是一种奇怪感觉，好久没有了。”</DefaultText>
+[ZH] “我……欢迎你的问题。这么久没被人问过了，感觉真奇怪。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -152,7 +152,7 @@
 As the words take shape, they seem to tumble from her... and the wave is great, rushing into your mind. To your surprise, you feel as if you've been touched by the bîaŵac again... and behind it, cutting through the torrent like a knife are the thoughts of the Grieving Mother.
 [ZH] “你一定也曾感受到、见过它……它有着无数的名字，如同它所带来的无尽痛苦。”
 
-她吐出的字句像是从灵魂深处倾泄而出，宛如一股洪流冲进我的心神。出乎意料地，那感觉就像再次被别瓦寇扫过……而在那股洪流之后，一道锐利的思绪如刀划般劈开浪潮，那是哀悼之母的意念。</DefaultText>
+她吐出的字句像是从灵魂深处倾泻而出，宛如一股洪流冲进你的脑海。出乎意料地，那感觉就像再次被别瓦寇扫过……而在那股洪流之后，一道锐利的思绪如刀划般劈开浪潮，那是哀悼之母的意念。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -182,7 +182,7 @@ As the words take shape, they seem to tumble from her... and the wave is great, 
       <DefaultText>[EN] "The word..." There is a slowness of thoughts, as if the word is being weighed... accepted. It doesn't feel natural to her, you can sense it. "...was once unknown to me... as was much of what unfolded in the outside world. 
 
 "When the curse came upon us... I thought it a... smaller thing, a thing of communities and hearths..."
-[ZH] “这个词……”她的思绪变得迟缓，仿佛在衡量、接受这个名称。你能感觉到，那对她而言并不自然。“……对我来说，那曾是个陌生的词汇……就像大部分在外部世界的发生东西一样。
+[ZH] “这个词……”她的思绪变得迟缓，仿佛在衡量、接受这个名称。你能感觉到，那对她而言并不自然。“……对我来说，那曾是个陌生的词汇……就像外界发生的大多数事一样。
 
 “当诅咒降临……我曾以为那只是……一件小事，只影响几个社群、几户人家……”</DefaultText>
       <FemaleText/>
@@ -233,9 +233,9 @@ As the words take shape, they seem to tumble from her... and the wave is great, 
       <DefaultText>[EN] "Your eyes will track the cause, find the path, and I will be beside you. There is no wound that cannot be healed, and if you are truly a Watcher... then this wound may be seen for what it is.
 
 "You saw me where I hid. Whoever's hands have stilled the world... you shall see them, too."
-[ZH] “你的双眼会追踪其来路，寻出那条道路，而我会与你同行。没有伤口是无法愈合的，若你真的是一名灵视者……那么这道创口将会被看见。
+[ZH] “你的双眼会追踪其来路，寻出那条道路，而我会与你同行。没有伤口是无法愈合的，若你真的是一名灵视者……那么你或许能看清这道创口的真面目。
 
-“你能看见我藏匿之处……将世界推向静止的那双手，你也必能看见。”</DefaultText>
+“我藏得那么深，你也看见了我……将世界推向静止的那双手，你也必能看见。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -280,7 +280,7 @@ As the words take shape, they seem to tumble from her... and the wave is great, 
       <DefaultText>[EN] "Those titles are markings on a map, and channel people's minds... in violent directions. 
 
 "Such things are... a threadbare blanket cast over the world where men and women seek more importance than simply being."
-[ZH] “那些名号只是地图上的标记，引导人的心思……导向暴力的方向。
+[ZH] “那些名号只是地图上的标记，引导着人们的思绪……走向暴力。
 
 “这类东西……只不过是旧毯残絮，盖在人们身上，好让他们误以为自身有着超越‘存在’本身的价值。”</DefaultText>
       <FemaleText/>
@@ -300,7 +300,7 @@ As the words take shape, they seem to tumble from her... and the wave is great, 
 "Berath's Wheel has slowed, perhaps stopped altogether. Whatever words, titles, laws, and blades not devoted to carving away the harm - or healing that wound - holds little importance for me."
 [ZH] “世界是一片灵魂之田，由贝拉斯之轮翻耕。文化与疆界……对我而言无关紧要。我关心的是播种与收割。
 
-“贝拉斯之轮已然缓慢……或许已经停转。凡是不致力于切除伤害，或愈合创伤的言语、头衔、法令与刀刃……对我而言，皆无意义。”</DefaultText>
+“贝拉斯之轮已越转越慢……或许已经停转。凡是不致力于切除伤害，或愈合创伤的言语、头衔、法令与刀刃……对我而言，皆无意义。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -322,7 +322,7 @@ As the words take shape, they seem to tumble from her... and the wave is great, 
 "The memory is lost. But I do not feel as if the memory I hold is... the same as home."
 [ZH] 话语渐渐远去，而铃声回荡在你的脑海，似乎遥相呼应……就像掉进了一条长长的石头裂缝……深不见底。寒冷仅仅又停留了一会儿……然后就消失了。
 
-“我想不起来了。但我不觉得我的记忆……像是回家去了。”</DefaultText>
+“我想不起来了。但我总觉得，我记忆中的那个地方……并不是故乡。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -350,7 +350,7 @@ As the words take shape, they seem to tumble from her... and the wave is great, 
     <Entry>
       <ID>73</ID>
       <DefaultText>[EN] “Then... I suppose we must tend to each other as best we can. And endure. Your question carries wisdom, Watcher - to do further harm in an effort to heal the irrevocable would be a great tragedy, indeed.”
-[ZH] “那么……我想我们只能尽力照顾彼此，并且承受下去。你的问题包含着智慧，灵视者——为了不可挽回的过去而对现在造成进一步伤害，这的确是个大悲剧。”</DefaultText>
+[ZH] “那么……我想我们只能尽力照顾彼此，并且承受下去。你的问题包含着智慧，灵视者——为了治愈无法愈合的创伤，反倒造成更大的伤害，这的确是个大悲剧。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>

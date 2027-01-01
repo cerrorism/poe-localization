@@ -65,9 +65,9 @@ You see Odema's campsite, ravaged by the bîawac. The halls of Caed Nua.
       <DefaultText>[EN] "Yes. Those were my men you slaughtered out there, you-"
 
 Adaryc's words die in his throat, his expression frozen mid-snarl. It isn't clear what's happened - not until you start to feel it, too.
-[ZH] “是的。你正在屠杀我的人，你——”
+[ZH] “没错。你在外面杀的都是我的部下，你这——”
 
-厄达克的话还没说完就死了，他的表情定格在咆哮的样子。到底发生了什么，还不清楚——直到你也开始感觉到了。</DefaultText>
+厄达克的声音戛然而止，怒容凝固在脸上。直到你也有了同样的感觉，才明白发生了什么。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -81,7 +81,7 @@ Adaryc's words die in his throat, his expression frozen mid-snarl. It isn't clea
     <Entry>
       <ID>15</ID>
       <DefaultText>[EN] "Guess you weren't expecting that."
-[ZH] “我猜你没有预料那个。”</DefaultText>
+[ZH] “没想到吧？”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -95,7 +95,7 @@ Adaryc's words die in his throat, his expression frozen mid-snarl. It isn't clea
     <Entry>
       <ID>17</ID>
       <DefaultText>[EN] "That's not-" Adaryc glances around the room, his face coloring. 
-[ZH] “那个——”厄达克扫视房内，他的脸变了颜色。</DefaultText>
+[ZH] “那不是——”厄达克环顾四周，脸涨红了。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -137,7 +137,7 @@ Adaryc's words die in his throat, his expression frozen mid-snarl. It isn't clea
     <Entry>
       <ID>28</ID>
       <DefaultText>[EN] "Think. What if you're wrong? You're losing men and resources fighting people who aren't your enemies."
-[ZH] “想想。要是你是错的怎么办？你正在因为与不是你的敌人的人战斗而损失人马和资源。”</DefaultText>
+[ZH] “想想看，万一你错了呢？你在跟一群根本就不是敌人的人交战，白白损兵耗财。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -199,16 +199,16 @@ Then, you hear the scrape of metal as Adaryc takes up his sword, only to lay it 
       <DefaultText>[EN] For several moments there is nothing but silence in the cabin. 
 
 A ripple of soul energy moves through the air, and you hear the scrape of metal as Adaryc hefts his blade.
-[ZH] 小屋里一时间陷入了寂静。
+[ZH] 小屋里一时寂静无声。
 
-预估灵魂能量在空气中移动，你听到金属的声音，厄达克拿起了他的剑。</DefaultText>
+空气中泛起一阵灵魂能量的涟漪。厄达克提起剑，你听见一声金属摩擦的响动。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
     <Entry>
       <ID>40</ID>
       <DefaultText>[EN] "With the Battery's cannons, we can hold the pass."
-[ZH] “有了要塞的大炮，我们就能守住这条关口。”</DefaultText>
+[ZH] “有了要塞的大炮，我们就能守住这道关口。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -224,15 +224,15 @@ A ripple of soul energy moves through the air, and you hear the scrape of metal 
       <DefaultText>[EN] Adaryc draws his blade.
 
 "Cut him down, men! We'll send his head back to Stalwart!"
-[ZH] 厄达克拔出了剑。
+[ZH] 厄达克拔出剑。
 
-“弟兄们，砍死他！我们要把拿他的脑袋送回坚忍村！”</DefaultText>
+“弟兄们，砍死他！把他的脑袋送回坚忍村！”</DefaultText>
       <FemaleText>[EN] Adaryc draws his blade.
 
 "Cut her down, men! We'll send her head back to Stalwart!"
-[ZH] 厄达克拔出了剑。
+[ZH] 厄达克拔出剑。
 
-“砍死她，伙计！我们要把她的脑袋送回坚忍村！”</FemaleText>
+“弟兄们，砍死她！把她的脑袋送回坚忍村！”</FemaleText>
       <GenderNeutralText/>
     </Entry>
     <Entry>
@@ -277,14 +277,14 @@ Adaryc looks startled, his face ashen.
     <Entry>
       <ID>50</ID>
       <DefaultText>[EN] "That's me."
-[ZH] “那是我的。”</DefaultText>
+[ZH] “就是我。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
     <Entry>
       <ID>51</ID>
       <DefaultText>[EN] Adaryc's lip curls in irritation. He shakes his head.
-[ZH] 厄达克的嘴唇愤怒的卷了起来。他摇着头。</DefaultText>
+[ZH] 厄达克恼火地撇了撇嘴，摇了摇头。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -298,21 +298,21 @@ Adaryc looks startled, his face ashen.
     <Entry>
       <ID>55</ID>
       <DefaultText>[EN] "I had a vision too. In mine, I saw Caed Nua reduced to rubble by an army that shook the earth."
-[ZH] “我也有过一个幻景。我看见反抗湾和努亚堡被一支震天动地的军队夷为平地。”</DefaultText>
+[ZH] “我也见过幻象。我看见一支撼天动地的大军将努亚堡夷为平地。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
     <Entry>
       <ID>57</ID>
       <DefaultText>[EN] Doubt creases Adaryc's brow. His men exchange looks, waiting tensely for orders.
-[ZH] 厄达克因的眉头蹙起，眼中浮现怀疑。他的部下彼此对望，紧张地等着他的指令。</DefaultText>
+[ZH] 厄达克疑惑地皱起眉头。他的部下们面面相觑，紧张地等待命令。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
     <Entry>
       <ID>58</ID>
       <DefaultText>[EN] [Attack] "If you're determined to fight, so be it."
-[ZH] [攻击]“要是你决心战斗，那就那就来吧。”</DefaultText>
+[ZH] [攻击]既然你执意要打，那就来吧。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -362,7 +362,7 @@ He draws his blade, and his men follow suit.
     <Entry>
       <ID>64</ID>
       <DefaultText>[EN] A murmur ripples through the gathered soldiers. Adaryc glances back at them, uneasy.
-[ZH] 聚集起来的士兵们开始低声说起来。厄达克不安的盯着他们。</DefaultText>
+[ZH] 士兵们交头接耳，厄达克不安地回头看了他们一眼。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -473,7 +473,7 @@ Deeper still, a fanged maw parts like a wound in the world...
     <Entry>
       <ID>91</ID>
       <DefaultText>[EN] "A diversion while the rest of them went crawling to you for assistance?"
-[ZH] “在剩下的人爬过去寻求你的帮助的同时在这里吸引注意力吗？”</DefaultText>
+[ZH] “他们在这里引开我们的注意，好让其他人去低声下气地求你帮忙？”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -516,7 +516,7 @@ Deeper still, a fanged maw parts like a wound in the world...
     <Entry>
       <ID>97</ID>
       <DefaultText>[EN] "Just to talk, then? Like Stalwart's messengers. I've tired of their lies. I don't need yours adding to them."
-[ZH] “那么，来说话而已？和坚忍村的信使一样。我听够了他们的谎言。我不需要你来帮他们。”</DefaultText>
+[ZH] “只是来谈谈？就像坚忍村的使者那样？他们的谎话我听够了，你就别再添油加醋了。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -541,7 +541,7 @@ Adaryc spits. "I'll take an honest challenge over false remorse."
     <Entry>
       <ID>101</ID>
       <DefaultText>[EN] "Black-hearted trickster! You set the Battery on my gates, then feign regret?"
-[ZH] “黑心的骗子！你把要塞设置到我的大门口，然后还假装后悔？”</DefaultText>
+[ZH] “黑心的骗子！你用要塞的大炮轰我的大门，现在还装出一副后悔的样子？”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -623,7 +623,7 @@ For an instant you share in his emotion, and a sourceless desperation rattles ab
     <Entry>
       <ID>115</ID>
       <DefaultText>[EN] You feel hot air waft across your face as you stand before the White Forge, and watch its spectral guardians take form by the light of molten streams of ore.
-[ZH] 你站在白铸炉前面，感受着热风吹拂着你的脸庞，看着它的幽鬼守护者由融化了的矿石绽放出来的光芒构成的形态。</DefaultText>
+[ZH] 你站在白铸炉前，热风拂面。熔化的矿石汇成一道道耀眼的溪流，映出守护锻炉的幽魂逐渐成形的身影。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -632,9 +632,9 @@ For an instant you share in his emotion, and a sourceless desperation rattles ab
       <DefaultText>[EN] You wrest yourself free from the soul-reading, thrown back into your own, solitary awareness.
 
 Nearby, Adaryc looks startled, his face ashen.
-[ZH] 你强行停止了灵魂阅读，回到了自己的身体，孤独的意识。
+[ZH] 你奋力挣脱了灵魂的窥探，猛然回到了只属于自己的意识中。
 
-在附近，厄达克受到了惊吓，面色苍白。</DefaultText>
+一旁的厄达克一脸惊愕，面如死灰。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -707,7 +707,7 @@ There is a ripple of soul energy in the air, there and gone. Adaryc looks pained
     <Entry>
       <ID>132</ID>
       <DefaultText>[EN] "If we fight, you die here. What good are you to Readceras then?"
-[ZH] “要是我们战斗，你死在这里。那你对瑞德赛拉斯有什么好处？”</DefaultText>
+[ZH] “一旦动手，你就得死在这里。到时候你还能为瑞德赛拉斯做什么？”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -760,7 +760,7 @@ You hear the creak of armor as his soldiers ready their weapons.
     <Entry>
       <ID>142</ID>
       <DefaultText>[EN] "That I have more to fear in you than any Dyrwoodan."
-[ZH] “我比任何鹿林人都要怕你。”</DefaultText>
+[ZH] “比起任何一个鹿林人，你更让我忌惮。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -832,7 +832,7 @@ You hear the creak of armor as his soldiers ready their weapons.
     <Entry>
       <ID>151</ID>
       <DefaultText>[EN] "What we have lost... We have been abandoned. If there is ever to be a better land for our children, it will take the whole of our lives."
-[ZH] “我们所失去的……我们被抛弃了。我们得用生命才能给我们孩子换来一片净土。”</DefaultText>
+[ZH] “我们失去了那么多……我们被抛弃了。要想为孩子们建起更好的家园，我们得耗尽一生的心血。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -846,7 +846,7 @@ You hear the creak of armor as his soldiers ready their weapons.
     <Entry>
       <ID>153</ID>
       <DefaultText>[EN] "What did these people do to make you throw them in a pit?"
-[ZH] “这些人做了什么让你这样把他们抛弃在坑里？”</DefaultText>
+[ZH] “这些人犯了什么事，你要把他们扔进坑里？”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -878,7 +878,7 @@ Adaryc paces a few steps before he gets hold of himself.
     <Entry>
       <ID>165</ID>
       <DefaultText>[EN] "My people are here because there's nothing left for them in Readceras. But they would secure a better life for their children, if they can."
-[ZH] “我的人在这是因为，在瑞德赛拉斯什么都不剩了。但如果可以的话，他们是想要给孩子更好的生活的。”</DefaultText>
+[ZH] “我的部下之所以来这里，是因为他们在瑞德赛拉斯已经一无所有了。只要还有一线希望，他们就想让孩子过上好日子。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -924,7 +924,7 @@ Adaryc swallows, and looks unsure.
     <Entry>
       <ID>181</ID>
       <DefaultText>[EN] "...We won't survive an attack from the Dyrwood, when it comes. Not unless we act."
-[ZH] “……当攻击来临时，我们是无法从鹿林的攻击中活下来的。除非我们先动手。”</DefaultText>
+[ZH] “……鹿林一旦攻来，我们就死定了。除非我们先下手。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -938,7 +938,7 @@ Adaryc swallows, and looks unsure.
     <Entry>
       <ID>185</ID>
       <DefaultText>[EN] "Ha. All that chaos, outside... For an instant I believed you, woman." His boot comes down hard on the grate.
-[ZH] “哈。外面所有的混乱……有一刻我都信了你。”他的靴子踩上壁炉。</DefaultText>
+[ZH] “哈。外面闹成那样……女人，我还真有那么一刻信了你的话。”他一脚重重跺在铁栅上。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -974,7 +974,7 @@ The Iron Flail commander is a younger man, lean in build. His brown hair is unke
 Adaryc's words die in his throat, his expression frozen mid-snarl. It isn't clear what's happened - not until you start to feel it, too.
 [ZH] “是的。你就是那个在我营地偷偷摸摸的——”
 
-厄达克没继续说下去，他愤怒的表情也似乎冻结了。你都没来得及搞清楚发生了什么。</DefaultText>
+厄达克的声音戛然而止，怒容凝固在脸上。直到你也有了同样的感觉，才明白发生了什么。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -985,7 +985,7 @@ Adaryc's words die in his throat, his expression frozen mid-snarl. It isn't clea
 Adaryc's words die in his throat, his expression frozen mid-snarl. It isn't clear what's happened - not until you start to feel it, too.
 [ZH] “想要说些什么吗？放下你的——”
 
-厄达克没继续说下去，他愤怒的表情也似乎冻结了。你都没来得及搞清楚发生了什么。</DefaultText>
+厄达克的声音戛然而止，怒容凝固在脸上。直到你也有了同样的感觉，才明白发生了什么。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -996,7 +996,7 @@ Adaryc's words die in his throat, his expression frozen mid-snarl. It isn't clea
 Adaryc's words die in his throat, his expression frozen mid-snarl. It isn't clear what's happened - not until you start to feel it, too.
 [ZH] “你会为此付出惨痛代价的——”
 
-厄达克没继续说下去，他愤怒的表情也似乎冻结了。你都没来得及搞清楚发生了什么。</DefaultText>
+厄达克的声音戛然而止，怒容凝固在脸上。直到你也有了同样的感觉，才明白发生了什么。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -1007,7 +1007,7 @@ Adaryc's words die in his throat, his expression frozen mid-snarl. It isn't clea
 Adaryc's words die in his throat, his expression frozen mid-snarl. It isn't clear what's happened - not until you start to feel it, too.
 [ZH] “废物！我就该——”
 
-厄达克没继续说下去，他愤怒的表情也似乎冻结了。你都没来得及搞清楚发生了什么。</DefaultText>
+厄达克的声音戛然而止，怒容凝固在脸上。直到你也有了同样的感觉，才明白发生了什么。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -1046,7 +1046,7 @@ Adaryc touches his brow, expression pained.
     <Entry>
       <ID>202</ID>
       <DefaultText>[EN] "About our... mutual condition..."
-[ZH] “关于，我们的共同的情况……”</DefaultText>
+[ZH] “关于我们俩……共同的困扰……”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -1060,7 +1060,7 @@ Adaryc touches his brow, expression pained.
     <Entry>
       <ID>204</ID>
       <DefaultText>[EN] "Deryan mentioned you had a vision."
-[ZH] “德瑞安说你有幻景未知的能力。”</DefaultText>
+[ZH] “德瑞安说你见过幻象。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -1121,7 +1121,7 @@ Adaryc scowls.
     <Entry>
       <ID>211</ID>
       <DefaultText>[EN] "I was exploring, and happened across the fort."
-[ZH] “我当时正在探索，然后偶然间发现了这个筑垒。”</DefaultText>
+[ZH] “我在附近探路，偶然发现了这座营寨。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -1146,7 +1146,7 @@ Adaryc shakes his head.
     <Entry>
       <ID>214</ID>
       <DefaultText>[EN] "What do you want with Stalwart, anyway?"
-[ZH] “话回来，那你究竟想从坚忍村得到什么？”</DefaultText>
+[ZH] “说起来，你到底想从坚忍村得到什么？”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -1280,14 +1280,14 @@ The prospect seems to trouble him.
     <Entry>
       <ID>250</ID>
       <DefaultText>[EN] "Understand what?" 
-[ZH] “懂了么？”</DefaultText>
+[ZH] “明白什么？”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
     <Entry>
       <ID>251</ID>
       <DefaultText>[EN] "What it was to be a Watcher. Why it was inflicted upon me. How to do my duty, despite it." 
-[ZH] “理解身为灵视者的意义。为什么这会降临在我身上。以及如何尽管如此，仍然履行我的职责。”</DefaultText>
+[ZH] “明白身为灵视者意味着什么，为什么偏偏是我遭此厄运，还有该怎样克服它，恪尽职守。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -1308,7 +1308,7 @@ The prospect seems to trouble him.
     <Entry>
       <ID>255</ID>
       <DefaultText>[EN] "Let the fools at Stalwart mock me all they wish. I know what I saw. If they had seen the same, they'd understand."
-[ZH] “就让坚忍村的傻瓜们如他们所愿嘲讽我啊。我知道我看见了什么了。如果他们也看见了这个，他们会理解的。”</DefaultText>
+[ZH] “坚忍村那帮蠢货爱怎么挖苦我就怎么挖苦吧。我清楚自己看见了什么。要是他们也看到了，自然就会明白。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -1419,21 +1419,21 @@ Adaryc's gaze is distant.
     <Entry>
       <ID>272</ID>
       <DefaultText>[EN] "...This mountain range, the pass, provides a clear path between Readceras and the Dyrwood. A strategic location, and one of the many reasons the dwarves built the Battery here."
-[ZH] “……这座山绵延千里，在瑞德赛拉斯和鹿林间有条很畅通的小径。这是个兵家必争之地，也正是矮人在这建造要塞的原因之一。”</DefaultText>
+[ZH] “……这片山脉中的关口是连通瑞德赛拉斯和鹿林的要道。这里地势险要，这也是矮人选择在此建造要塞的原因之一。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
     <Entry>
       <ID>273</ID>
       <DefaultText>[EN] "I've seen it. Like a memory plucked from the dead. But this, this was a warning from the gods. I can't sit back and do nothing!"
-[ZH] “我看见了。就像从一个死者临死前嘴里传出的一个噩耗。但是，这又感觉像是来自众神的警告。我不能坐视不管了！”</DefaultText>
+[ZH] “我亲眼看见了。就像从死者的灵魂中抽出的一段记忆。可这次，这是众神给我的警告。我不能坐视不理！”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
     <Entry>
       <ID>274</ID>
       <DefaultText>[EN] "I remember thunder, and a hundred eyes gazing back at me. Any of that sound familiar?" 
-[ZH] “我记得轰鸣声，还有上百只眼睛回望着我。这听起似曾相识吗？”</DefaultText>
+[ZH] “我记得有雷鸣般的轰响，还有上百只眼睛回望着我。听起来耳熟吗？”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -1454,7 +1454,7 @@ Adaryc's gaze is distant.
     <Entry>
       <ID>277</ID>
       <DefaultText>[EN] "You'd be the first person to accuse me of protecting Stalwart. I'm here for my own sake."
-[ZH] “你会是第一个控告我保护坚忍村的人。我来这是有我自己原因的。”</DefaultText>
+[ZH] “说我袒护坚忍村，你还是头一个。我来这儿是为了我自己。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -1475,14 +1475,14 @@ Adaryc's gaze is distant.
     <Entry>
       <ID>280</ID>
       <DefaultText>[EN] "You want to keep Readceras safe? I'd like Caed Nua to stay in one piece. We both win."
-[ZH] “你想要让瑞德赛拉斯安全吗？我想要努亚堡守口如瓶。这是双赢。”</DefaultText>
+[ZH] “你想保住瑞德赛拉斯，我也想让努亚堡安然无恙。我们联手，双方都能得利。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
     <Entry>
       <ID>281</ID>
       <DefaultText>[EN] "If the gods sent us both a warning, it's because they believe we can stop this."
-[ZH] “如果神给我们两发出警告，是因为他们相信我们能阻止这个。”</DefaultText>
+[ZH] “既然众神向我们俩发出了警告，就说明他们相信我们能阻止这场灾难。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -1496,7 +1496,7 @@ Adaryc's gaze is distant.
     <Entry>
       <ID>283</ID>
       <DefaultText>[EN] "So I believed. ...Hoped, maybe. But that only means they're angry. They'll look for someone to blame. An enemy to fight."
-[ZH] “我也听说了……但愿吧。但这只说明他们很愤怒。他们会找替罪羊的。找个敌人来批斗。”</DefaultText>
+[ZH] “我原来也这么想。……也许只是希望如此。可这只会让他们怒火中烧。他们会找个替罪羊，找个敌人开战。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -1524,21 +1524,21 @@ Adaryc's gaze is distant.
     <Entry>
       <ID>288</ID>
       <DefaultText>[EN] "Some of the men are here for gold and good steel, and I promised them their share. But I came here for cannons."
-[ZH] “有些人是为了钱财和好钢而来，我答应会分他们一杯羹。但我来这里，是为了大砲。”</DefaultText>
+[ZH] “有些人是冲着金子和好钢来的，我答应过会分给他们应得的那份。但我来这里是为了大炮。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
     <Entry>
       <ID>289</ID>
       <DefaultText>[EN] "You've seen those cannons at work. If we hold the Battery, we'll have an easier time of holding the pass."
-[ZH] “你应该见识过那些大砲的威力。只要我们拿下要塞的话，守住这条关口就容易多了。”</DefaultText>
+[ZH] “你见识过那些大炮的威力。只要拿下要塞，守住关口就容易多了。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
     <Entry>
       <ID>290</ID>
       <DefaultText>[EN] "Well, they told me you're some kind of mad prophet."
-[ZH] “唔，他们告诉过你一些疯狂的先知。”</DefaultText>
+[ZH] “嗯，他们跟我说，你是个疯疯癫癫的先知。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -1574,7 +1574,7 @@ Anger seems to have steadied him.
     <Entry>
       <ID>295</ID>
       <DefaultText>[EN] "You saw to that! You'd dare blame their deaths on me?"
-[ZH] “你自己说的！你敢把他们的死亡怪罪于我？”</DefaultText>
+[ZH] “明明是你一手造成的！你还敢把他们的死怪到我头上？”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -1602,7 +1602,7 @@ Anger seems to have steadied him.
     <Entry>
       <ID>299</ID>
       <DefaultText>[EN] Agitated by the shouting, his soldiers watch you both all the more closely.
-[ZH] 被大喊声吸引，他的士兵更接近地看着你们两。</DefaultText>
+[ZH] 吼声让士兵们紧张起来，他们愈发警惕地盯着你们俩。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -1704,7 +1704,7 @@ A shrill voice suddenly rises up from the pit. Adaryc stomps down angrily on the
     <Entry>
       <ID>314</ID>
       <DefaultText>[EN] "I would speak to the people who have seen these wild visions... to...  ah... compare notes."
-[ZH] “我会和那些见过这些疯狂幻景的人……呃……对一对笔记。”</DefaultText>
+[ZH] “我想跟那些见过离奇幻象的人谈谈……好……呃……互相印证一下。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>

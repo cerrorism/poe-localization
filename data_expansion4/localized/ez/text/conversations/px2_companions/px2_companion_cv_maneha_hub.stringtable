@@ -55,14 +55,14 @@
     <Entry>
       <ID>11</ID>
       <DefaultText>[EN] She gives you a sly grin. "The abbey's all about forgetting. Wouldn't be much forgetting if I told you about it, would there?"
-[ZH] 她给了你狡猾的一笑。“修道院只有遗忘。如果我告诉你了只会产生更多遗忘，是吗？”</DefaultText>
+[ZH] 她冲你狡黠一笑。“去修道院就是为了忘掉那些事。我都告诉你了，那还怎么忘得掉？”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
     <Entry>
       <ID>12</ID>
       <DefaultText>[EN] Her smile falters briefly.
-[ZH] 她慌张的简单一笑。</DefaultText>
+[ZH] 她的笑容僵了一瞬。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -76,7 +76,7 @@
     <Entry>
       <ID>14</ID>
       <DefaultText>[EN] "But you want something really good and forgotten, you take it to the abbey." She nods.
-[ZH] “不过你想要又好又被遗忘的东西，你把它带到了修道院。”她点点头。</DefaultText>
+[ZH] “可要是想把一件事忘个干干净净，就得把信物带去修道院。”她点点头。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -129,7 +129,7 @@ She tilts her head up and starts counting items off on her fingers.
     <Entry>
       <ID>21</ID>
       <DefaultText>[EN] "Why so much travel?"
-[ZH] “为什么做了这么多旅行？”</DefaultText>
+[ZH] “你怎么跑了这么多地方？”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -224,14 +224,14 @@ She gives you a breezy smile, but it looks forced.
     <Entry>
       <ID>37</ID>
       <DefaultText>[EN] "I heard about the order from some missionaries while I was in the Living Lands."
-[ZH] “我在盎然之地的之后听说了来自一些传教士的命令。”</DefaultText>
+[ZH] “我在盎然之地的时候，听几个传教士说起过这个教团。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
     <Entry>
       <ID>38</ID>
       <DefaultText>[EN] "I'd heard Ondra's doctrine before, but the way they talked about the peace of forgetting, washing the old away with the tide..."
-[ZH] “我之前听说过昂德拉教条，但他们谈论遗忘的和平方式，用浪潮洗掉过去……”</DefaultText>
+[ZH] “昂德拉的教义我早就听过，可他们说起遗忘能带来的安宁，说潮水能冲走往事……”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -245,7 +245,7 @@ She gives you a breezy smile, but it looks forced.
     <Entry>
       <ID>40</ID>
       <DefaultText>[EN] "Kept hoping I'd find a way for me to lose my burden along the way."
-[ZH] “继续希望我能沿途找到方法卸下我自己的负担。”</DefaultText>
+[ZH] “我一直盼着，路上也能找到办法卸下自己的担子。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -259,7 +259,7 @@ She gives you a breezy smile, but it looks forced.
     <Entry>
       <ID>42</ID>
       <DefaultText>[EN] "Grand. A skirmish every day and a feast at another comte or marceso's keep every night."
-[ZH] “宏大。每天一场冲突，以及每晚在其他伯爵或侯爵的要塞有一场宴会。”</DefaultText>
+[ZH] “气派得很。白天总有仗打，晚上总有哪位伯爵或侯爵在自家城堡里设宴。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -273,7 +273,7 @@ She gives you a breezy smile, but it looks forced.
     <Entry>
       <ID>44</ID>
       <DefaultText>[EN] "I have questions about some of the lands you visited."
-[ZH] “有关于你去过的地方我有些问题。”</DefaultText>
+[ZH] “我想打听一下你去过的那些地方。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -308,7 +308,7 @@ She gives you a breezy smile, but it looks forced.
     <Entry>
       <ID>49</ID>
       <DefaultText>[EN] "Short. That place is too cold for anything but leaving."
-[ZH] “时间很短。那个地方太冷了，除了离开别无选择。”</DefaultText>
+[ZH] “没待多久。那地方冷得让人只想赶紧走。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -398,7 +398,7 @@ She chuckles.
       <DefaultText>[EN] "Part of what rankled before was trying to escape and hitting one dead end after another."
 
 She crosses her arms and nods to herself.
-[ZH] “之前发炎的一部分，试图逃脱，而一次又一次地走到死胡同。”
+[ZH] “以前让我难受的一个原因，就是我一心想逃，却一次次走进死胡同。”
 
 她交叉手臂并点点头。</DefaultText>
       <FemaleText/>
@@ -420,7 +420,7 @@ She pauses, running her fingers around a gold cuff on her arm.
       <DefaultText>[EN] "Can't say that believing in a reason dulls the memory, but it's given me the strength to face it."
 
 She smiles and puts a hand on your shoulder.
-[ZH] “不能说相信一个理由能使记忆变得迟钝，但是它给了我面对的力量。”
+[ZH] “相信这一切自有缘由，倒没让那段记忆淡去，却给了我面对它的勇气。”
 
 她微笑着把手放到你的肩上。</DefaultText>
       <FemaleText/>
@@ -468,7 +468,7 @@ She smiles at the thought.
     <Entry>
       <ID>70</ID>
       <DefaultText>[EN] "I'm in good company, and that's enough for me." She gives Pallegina a sly grin.
-[ZH] “我有很好的伙伴，这就够了。”她给了帕蕾吉娜狡猾的一笑。</DefaultText>
+[ZH] “我有很好的伙伴，这就够了。”她冲帕蕾吉娜狡黠一笑。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -629,7 +629,7 @@ She smiles at the thought.
     <Entry>
       <ID>94</ID>
       <DefaultText>[EN] "Like I said, it's one of Ondra's most ancient temples. And her followers aren't really known for their records-keeping."
-[ZH] “就像我说的，它是昂德拉最古老的神殿之一。而她的追随者们并没有很多记录保留。”</DefaultText>
+[ZH] “我说过，那是昂德拉最古老的神殿之一。她的信徒又不怎么爱留记录。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>

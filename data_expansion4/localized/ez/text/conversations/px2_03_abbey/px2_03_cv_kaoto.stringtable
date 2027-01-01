@@ -20,14 +20,14 @@
     <Entry>
       <ID>3</ID>
       <DefaultText>[EN] "The Veil of Tears is only to be crossed by the High Abbot. Ondra's Witness is the key."
-[ZH] “圣泪之幕只有院长可以穿过。昂德拉的见证是钥匙。”</DefaultText>
+[ZH] “只有大院长才能穿过圣泪之幕。钥匙就是昂德拉的见证。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
     <Entry>
       <ID>4</ID>
       <DefaultText>[EN] The high abbot's soul remains close to his body. It radiates a warmth only you can feel.
-[ZH] 院长的灵魂离他的躯体很近。只有你能感觉到温暖。</DefaultText>
+[ZH] 大院长的灵魂仍在遗体附近徘徊，散发出一股只有你能感受到的暖意。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -108,7 +108,7 @@ He eyes you curiously.
     <Entry>
       <ID>16</ID>
       <DefaultText>[EN] "Yes of course. I would not pass my station to you without passing that knowledge as well. It is the abbey's most sacred chamber."
-[ZH] “是的，当然。我把地位传给你之前，不会不把那个知识也传给你的。它是修道院最神圣的房间。”</DefaultText>
+[ZH] “当然。我既然要把职位传给你，自然也会把这件事告诉你。那里是整座修道院最神圣的殿堂。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -267,14 +267,14 @@ He winks.
     <Entry>
       <ID>41</ID>
       <DefaultText>[EN] "On the level beneath us in the Halls of Silence, our Low Tide brothers and sisters have lived for many years, sealed by their own will."
-[ZH] “在我们下方‘静修堂’的楼层中，我们的‘枯潮派’弟兄姊妹已在那封闭自守多年。”</DefaultText>
+[ZH] “我们脚下那层就是静修堂。枯潮派的弟兄姊妹自愿将自己封闭在那里，已经住了许多年。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
     <Entry>
       <ID>42</ID>
       <DefaultText>[EN] "In the halls below, you will find a relic, Ondra's Witness. An aspergillum for dispensing holy water, but also something more."
-[ZH] “在下面的众厅中，你会找到一个圣物：‘昂德拉的见证’。那是一柄洒圣水的喷洒器，但同时也是更不凡的存在。”</DefaultText>
+[ZH] “在下方的殿堂里，你会找到一件圣物，名叫‘昂德拉的见证’。那是一柄用来洒圣水的洒水器，但它的用途远不止于此。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -313,7 +313,7 @@ He smoothes back his thick stalks of hair with one hand. A gray strand sticks to
     <Entry>
       <ID>47</ID>
       <DefaultText>[EN] "The High Tide is to replace the Low, and stand vigil in the Halls of Silence until the next Rising."
-[ZH] “满潮代替枯潮，在静修堂中等到下一次升潮。”</DefaultText>
+[ZH] “满潮派将接替枯潮派，在静修堂守夜，直到下一次升潮。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -334,7 +334,7 @@ He smoothes back his thick stalks of hair with one hand. A gray strand sticks to
     <Entry>
       <ID>50</ID>
       <DefaultText>[EN] "The device it operates is a simple valve mechanism. It will be clear to you when you see it."
-[ZH] “它所操控的设备是一个简单的阀门设备。你看到就会明白了。”</DefaultText>
+[ZH] “它控制的是一套简单的阀门机关。你一看便知。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -376,7 +376,7 @@ He smoothes back his thick stalks of hair with one hand. A gray strand sticks to
     <Entry>
       <ID>57</ID>
       <DefaultText>[EN] "I met Farentis. He said the Halls of Silence were torturous and that they live in terror."
-[ZH] “我遇到法伦提斯。他说静修堂是折磨人的，他们都生活在恐怖中。”</DefaultText>
+[ZH] “我见过法伦提斯。他说待在静修堂里简直是种折磨，他们整天活在恐惧中。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -487,9 +487,9 @@ He clears his throat.
       <DefaultText>[EN] You project your essence outward, and when it makes contact, you feel yourself suddenly plummeting through the moments and sensations of another life.
 
 You see beneath you in a memory glowing brightly, and as you pass it you latch on and pull yourself inside.
-[ZH] 你把自己的灵魂精粹向外投射，当它发生了接触，你感觉自己突然下跌，穿过另一个生命的时刻和感受。
+[ZH] 你将自己的精粹向外延伸。触及他的灵魂时，你突然急速下坠，掠过另一个人生命中的一幕幕情景，感受着他的悲欢。
 
-你看见在你下面有记忆在发光，当你经过它时你把自己拉入其中。</DefaultText>
+下方有一段记忆格外明亮。你在掠过时抓住了它，顺势钻入其中。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -498,9 +498,9 @@ You see beneath you in a memory glowing brightly, and as you pass it you latch o
       <DefaultText>[EN] You walk briskly through a hallway flanked by small, gated rooms. It has the feel of a prison, but the architecture is consistent with the abbey. 
 
 Your heart races.
-[ZH] 你走路轻快地穿过走廊两侧的小而闭门的房间。它有监狱的感觉，但建筑结构和教堂是一致的。
+[ZH] 你快步穿过一条走廊，两边都是装着栅门的小房间。这里像座监牢，建筑风格却与修道院一致。
 
-你心跳加速。</DefaultText>
+你的心怦怦直跳。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -509,9 +509,9 @@ Your heart races.
       <DefaultText>[EN] You pause at an array of panels, too blurry to read. You rearrange them, and a hidden tile slides back in the wall.
 
 In that spot, you make a strange sign with your hands, and the way ahead opens for you.
-[ZH] 你在一排面板上停住了，模糊得无法阅读。你重新安排它们，然后墙上有一个隐藏的砖片滑动后退。
+[ZH] 你在几块石板前停下，板上的图案模糊不清。你将石板重新排好，墙上一块暗砖随即向后滑开。
 
-在那个位置，你用手做出一个奇怪的符号，接着前面的道路为你打开。</DefaultText>
+你对着那里做了个古怪的手势，前方顿时敞开了一条通道。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -525,7 +525,7 @@ In that spot, you make a strange sign with your hands, and the way ahead opens f
     <Entry>
       <ID>76</ID>
       <DefaultText>[EN] "I don't blame you. I'm losing my mind as well. I'd do anything to stop it."
-[ZH] “我不责怪你。我也丧失信念了。我也会不惜一切停止它的。”</DefaultText>
+[ZH] “我不怪你。我也快要失去理智了。只要能阻止这一切，我什么都愿意做。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -567,7 +567,7 @@ In that spot, you make a strange sign with your hands, and the way ahead opens f
     <Entry>
       <ID>82</ID>
       <DefaultText>[EN] He looks back up, noticing your company, and nods.
-[ZH] 他抬眼注意到我的同伴，点了点头。</DefaultText>
+[ZH] 他再度抬起头，看见你的同伴，点了点头。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -581,7 +581,7 @@ In that spot, you make a strange sign with your hands, and the way ahead opens f
     <Entry>
       <ID>85</ID>
       <DefaultText>[EN] "But of course, they sent you abroad in dangerous lands. The less you were told, the less we risked."
-[ZH] “但是当然了，他们把你派出海外，到危险的地方。你知道的越少，我们所冒的风险就越少。”</DefaultText>
+[ZH] “当然，他们派你远赴险境。告诉你的事情越少，我们冒的风险就越小。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -680,7 +680,7 @@ He looks at you sidelong.
     <Entry>
       <ID>99</ID>
       <DefaultText>[EN] "In truth, I came here to enter your reliquary and call off the Eyeless."
-[ZH] “事实上，我来这里是进入你的圣物区并驱走无眼使徒。”</DefaultText>
+[ZH] “其实我来这里是为了进入圣物区，召回无眼使徒。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -722,7 +722,7 @@ He looks at you sidelong.
     <Entry>
       <ID>105</ID>
       <DefaultText>[EN] "One day it will be a new Tidebringer's turn to call the flood when I am down there. And then another for you."
-[ZH] “当我在下面那里的时候，有一天会有一名新的潮引使召来洪水。而以后，还会有另一个为你。”</DefaultText>
+[ZH] “等我到了下面，总有一天，新的潮引使会来召唤洪水。再后来，也会有另一位为你召来洪水。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -790,7 +790,7 @@ The other Ondrites look at each other with furrowed brows.
     <Entry>
       <ID>113</ID>
       <DefaultText>[EN] "The only way I will allow you to become the high abbot is if you can kill me, and those who stand with me, here and now."
-[ZH] “你想让取代我的唯一办法，就是必须杀了我，还有此时此地站在我这边的所有人。”</DefaultText>
+[ZH] “想让我承认你是大院长，只有一个办法。就在此时此地，杀了我，杀了所有站在我这边的人。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -881,7 +881,7 @@ The other Ondrites look at each other with furrowed brows.
     <Entry>
       <ID>129</ID>
       <DefaultText>[EN] [Background] "I was practically raised at sea."
-[ZH] [背景]“我事实上就是在海边长大的。”</DefaultText>
+[ZH] [背景]“我几乎是在海上长大的。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -909,7 +909,7 @@ The other Ondrites look at each other with furrowed brows.
     <Entry>
       <ID>134</ID>
       <DefaultText>[EN] "Then perhaps you will relate."
-[ZH] “那么或许你会发现联系的。”</DefaultText>
+[ZH] “那你或许能体会我的感受。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -923,14 +923,14 @@ The other Ondrites look at each other with furrowed brows.
     <Entry>
       <ID>136</ID>
       <DefaultText>[EN] "When I was a young man in Rauatai I would paddle out in a small kayak and go spearfishing in the gulf."
-[ZH] “当我还是年轻人的时候在努瓦泰，我会划着小艇去捕鱼。”</DefaultText>
+[ZH] “年轻时我住在努瓦泰，常划着小艇到海湾里去叉鱼。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
     <Entry>
       <ID>137</ID>
       <DefaultText>[EN] "One day when I was swimming, I was caught in a rip current and pulled miles from my boat."
-[ZH] “有一天我正在游泳，我卷进了激流并被拉到离我的船几里之外。”</DefaultText>
+[ZH] “有一天，我游泳时遇上离岸流，被卷到了离船几英里远的地方。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -944,7 +944,7 @@ The other Ondrites look at each other with furrowed brows.
     <Entry>
       <ID>139</ID>
       <DefaultText>[EN] "Then there came a glow beneath me. It was a moonray the size of a caravel, if you can imagine such a creature."
-[ZH] “然后在我下面出现了光亮。是一只有着小船的大小的月光鱼，如果你能想像出这种生物。”</DefaultText>
+[ZH] “就在这时，身下亮起了一道光。那是一条足有轻帆船那么大的月光鱼。你能想象吗？”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -1025,7 +1025,7 @@ The other Ondrites look at each other with furrowed brows.
     <Entry>
       <ID>150</ID>
       <DefaultText>[EN] "But now that it is here, I cannot see it. Not for me."
-[ZH] “但是它在这里。我看不到。不是给我的。”</DefaultText>
+[ZH] “可如今轮到我自己，我却看不出这有什么仁慈可言。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -1055,9 +1055,9 @@ The other Ondrites look at each other with furrowed brows.
       <DefaultText>[EN] "In the Halls of Silence, memory itself fragments, until it is no more. The Halls are a reprieve from a Giftbearer's burden."
 
 He nods.
-[ZH] “在静修堂中，记忆本身持续破碎，直到什么都不剩。众厅是对巡礼者们的负担的一种暂时缓解。”
+[ZH] “在静修堂，记忆会一点点破碎，直至消失殆尽。巡礼者终于能在那里暂时卸下重担。”
 
-他点头。</DefaultText>
+他点了点头。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -1089,7 +1089,7 @@ The aumaua notices an age spot on his arm as he gestures. He licks a finger and 
     <Entry>
       <ID>158</ID>
       <DefaultText>[EN] "In the end, the Halls take all memory. But the process takes a toll, as you might imagine."
-[ZH] “最终，众厅会带走所有的记忆。但是你大概可以想像得到，这个过程会收取一笔‘过路费’。”</DefaultText>
+[ZH] “静修堂终将带走所有记忆。但你大概也想得到，这个过程会让人付出沉重的代价。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -1103,7 +1103,7 @@ The aumaua notices an age spot on his arm as he gestures. He licks a finger and 
     <Entry>
       <ID>161</ID>
       <DefaultText>[EN] "I think you have me confused for someone else."
-[ZH] “我想你把我为误认为别的什么人了。”</DefaultText>
+[ZH] “我想你是把我当成别人了。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -1132,7 +1132,7 @@ The aumaua notices an age spot on his arm as he gestures. He licks a finger and 
       <ID>166</ID>
       <DefaultText>[EN] "Our library is open to you, as are the grounds outside. There is a beautiful mural out there that you should see, if you haven't yet."
 
-[ZH] “我们的图书馆，以及外面的地上区域，都向你开放。那里有精美的壁画，如果你还没有看过，那么应当瞧一瞧。”</DefaultText>
+[ZH] “我们的图书馆和院区都向你开放。外头有一幅精美的壁画——若你还没看过，应该去看看。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -1168,7 +1168,7 @@ Then, with his left hand, he traces an arc, from center to end, simultaneously w
     <Entry>
       <ID>183</ID>
       <DefaultText>[EN] "Has it been so long since you were a Giftbearer yourself, Tidebringer? You are encouraged to speak with others if it helps to refresh your memory."
-[ZH] “你做巡礼者是不是太长时间了，潮引使？如果你需要唤起记忆，建议你与其他人谈谈。”</DefaultText>
+[ZH] “潮引使，距离你上次担任巡礼者已经过去那么久了吗？不妨和别人谈谈，也许能帮你想起来。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -1281,14 +1281,14 @@ He takes a breath and composes himself.
     <Entry>
       <ID>199</ID>
       <DefaultText>[EN] "I give a single copper piece."
-[ZH] “我献出单单一块铜片。”</DefaultText>
+[ZH] “我献上一枚铜币。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
     <Entry>
       <ID>200</ID>
       <DefaultText>[EN] "I carry the pain of being separated from my god, and long to be reunited."
-[ZH] “我背负着与神分离的痛苦，要很久才能再见。”</DefaultText>
+[ZH] “我背负着与神分离的痛苦，渴望与神重逢。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -1341,14 +1341,14 @@ Water flows over an archway like a waterfall without a source. You look in your 
     <Entry>
       <ID>207</ID>
       <DefaultText>[EN] "In the halls below, you will find a relic, Ondra's Witness. An aspergillum for dispensing holy water, but also something more."
-[ZH] “在下面的众厅中，你会找到一个圣物，昂德拉的见证。是一个喷洒圣水的洒水器，但也不仅如此。”</DefaultText>
+[ZH] “在下方的殿堂里，你会找到一件圣物，名叫‘昂德拉的见证’。那是一柄用来洒圣水的洒水器，但它的用途远不止于此。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
     <Entry>
       <ID>208</ID>
       <DefaultText>[EN] "It is set into a device it operates, atop a flight of steps."
-[ZH] “把它放进一个设备中，然后运行，出现了一段台阶。”</DefaultText>
+[ZH] “它就嵌在它所控制的机关上，沿着台阶走到顶便能找到。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -1401,7 +1401,7 @@ He looks you in the eye, his face stern.
     <Entry>
       <ID>215</ID>
       <DefaultText>[EN] "I know you will not disappoint, when the time comes."
-[ZH] “到时候我不会让你失望的。”</DefaultText>
+[ZH] “我相信到时候你一定不会让我失望。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -1452,7 +1452,7 @@ Kaoto turns back and locks eyes with you.
     <Entry>
       <ID>220</ID>
       <DefaultText>[EN] "Monks of Ondra, you are right to doubt your leader's words. He no longer follows the will of our goddess."
-[ZH] “昂德拉的僧侣们，你们有权质疑你们领导者说的话。他不再追随我们的女神的旨意了。”</DefaultText>
+[ZH] “昂德拉的修士们，你们怀疑领袖的话是对的。他已经背离了女神的旨意。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -1544,7 +1544,7 @@ Kaoto turns back and locks eyes with you.
     <Entry>
       <ID>233</ID>
       <DefaultText>[EN] "I was never big on doctrine, but there ought to be something 'round here to help us. Wouldn't be much of an abbey without stacks of old books."
-[ZH] “我不善于教义，但是这里应该有东西能帮到我们。教堂里不可能没有古老书籍。”</DefaultText>
+[ZH] “我对教义一向没什么兴趣，不过这附近应该有能帮上忙的东西。没有成堆的古书，还叫什么修道院？”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>

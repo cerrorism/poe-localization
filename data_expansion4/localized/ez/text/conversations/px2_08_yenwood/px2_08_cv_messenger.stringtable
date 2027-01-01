@@ -49,7 +49,7 @@
     <Entry>
       <ID>8</ID>
       <DefaultText>[EN] "The chancellor will await you in the records room of the ducal palace in First Fires." The messenger bows then strides away.
-[ZH] “大臣会在火源区的公爵宫的档案室等你。”信使鞠躬并退下了。</DefaultText>
+[ZH] “大臣会在火源区公爵宫的档案室等您。”信使鞠了一躬，大步离去。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -100,7 +100,7 @@
     <Entry>
       <ID>15</ID>
       <DefaultText>[EN] "Perhaps the chancellor is meeting with you in an unofficial capacity. It happens from time to time."
-[ZH] “也许大臣想要以非官方的方式和你见一见，这种做法很常见。”</DefaultText>
+[ZH] “也许大臣想以私人身份见您。偶尔也会有这样的事。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -121,7 +121,7 @@
     <Entry>
       <ID>18</ID>
       <DefaultText>[EN] "An old Aedyran lineage, I believe." He looks around the Great Hall. "The former lord of this stronghold, a distant relative of Lord Gathbin, allied himself with the losing side during the War of Defiance."
-[ZH] “一个显赫的聚鹿家族成员。”他看着周围的主厅。“这一要塞的前任统治者，加斯宾领主的远亲，他们曾在反抗之战中互为盟友。”</DefaultText>
+[ZH] “我记得他出身于一个古老的聚鹿家族。”他环顾主厅。“这座要塞的前任领主是加斯宾领主的远亲，反抗之战时站在了战败的那一方。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -170,21 +170,21 @@
     <Entry>
       <ID>26</ID>
       <DefaultText>[EN] You notice a bead of sweat trickle from the messenger's brow.
-[ZH] 在信使鞠躬时，你发现他的额头在流汗。</DefaultText>
+[ZH] 你注意到一滴汗珠从信使额头滑落。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
     <Entry>
       <ID>27</ID>
       <DefaultText>[EN] The messenger stares at the ground, avoiding eye contact.
-[ZH] 信使站在一旁，避免和你进行眼神交流。</DefaultText>
+[ZH] 信使盯着地面，不敢与你对视。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
     <Entry>
       <ID>28</ID>
       <DefaultText>[EN] The messenger bows stiffly. As he exits the chamber he gives an audible sigh of relief before the doors slam shut behind him.
-[ZH] 信使轻轻鞠了一躬。当他离开房间，身后房门关上的时候，他松了一口气。</DefaultText>
+[ZH] 信使僵硬地鞠了一躬。他走出房间时，你听见他如释重负地长舒了一口气，随即大门在他身后砰然关上。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>

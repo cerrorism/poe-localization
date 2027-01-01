@@ -76,7 +76,7 @@
     <Entry>
       <ID>11</ID>
       <DefaultText>[EN] Debug Grieving Mother
-[ZH] DebugGrievingMother</DefaultText>
+[ZH] 调试哀悼之母</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -125,14 +125,14 @@
     <Entry>
       <ID>18</ID>
       <DefaultText>[EN] Set Spoke to Caldara.
-[ZH] SetSpoketo卡塔尔菈.</DefaultText>
+[ZH] 标记为已与卡塔尔菈交谈。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
     <Entry>
       <ID>19</ID>
       <DefaultText>[EN] Set finished Maerwald.
-[ZH] 设置终极版梅沃德。</DefaultText>
+[ZH] 标记为已完成梅沃德剧情。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -146,7 +146,7 @@
     <Entry>
       <ID>21</ID>
       <DefaultText>[EN] "Found Standard."
-[ZH] “创建标准。”</DefaultText>
+[ZH] “已找到军旗。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -167,7 +167,7 @@
     <Entry>
       <ID>24</ID>
       <DefaultText>[EN] Play Records Keeper Dialogue
-[ZH] 游戏记录保持者对话</DefaultText>
+[ZH] 播放档案管理员对话</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -181,7 +181,7 @@
     <Entry>
       <ID>26</ID>
       <DefaultText>[EN] Post Standard OnRested Dialogue
-[ZH] 精力对话岗位标准</DefaultText>
+[ZH] 找到军旗后的休息对话</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -216,14 +216,14 @@
     <Entry>
       <ID>31</ID>
       <DefaultText>[EN] Set Intro Complete
-[ZH] 设置介绍完整度</DefaultText>
+[ZH] 标记为已完成初次见面</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
     <Entry>
       <ID>32</ID>
       <DefaultText>[EN] Trigger Godhammer Vision
-[ZH] Trigger神锤Vision</DefaultText>
+[ZH] 触发神锤幻象</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -237,7 +237,7 @@
     <Entry>
       <ID>34</ID>
       <DefaultText>[EN] Set knows Woedica involved.
-[ZH] 设置娥狄卡相应知识。</DefaultText>
+[ZH] 标记为已知娥狄卡参与其中。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -251,7 +251,7 @@
     <Entry>
       <ID>37</ID>
       <DefaultText>[EN] Trigger Magran/Symbol Vision
-[ZH] 触发玛珈岚/视觉符号Magran/SymbolVision</DefaultText>
+[ZH] 触发玛珈岚与圣徽的幻象</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -265,7 +265,7 @@
     <Entry>
       <ID>39</ID>
       <DefaultText>[EN] Advance to Act 2
-[ZH] 提升为2号行动</DefaultText>
+[ZH] 推进到第二幕</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -384,7 +384,7 @@
     <Entry>
       <ID>56</ID>
       <DefaultText>[EN] Persoq wrap-up.
-[ZH] 佩索克短信</DefaultText>
+[ZH] 佩索克剧情收尾</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -426,7 +426,7 @@
     <Entry>
       <ID>62</ID>
       <DefaultText>[EN] Play Arc Conversations.
-[ZH] 打开Arc对话模式。</DefaultText>
+[ZH] 播放个人剧情对话。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -510,7 +510,7 @@
     <Entry>
       <ID>75</ID>
       <DefaultText>[EN] Test the permanent dismissal option.
-[ZH] 测试永久出局选项。</DefaultText>
+[ZH] 测试永久遣散选项。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>

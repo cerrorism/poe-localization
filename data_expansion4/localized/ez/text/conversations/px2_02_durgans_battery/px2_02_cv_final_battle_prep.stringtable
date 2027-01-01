@@ -19,9 +19,9 @@ Adaryc bows slightly, and steps away.
       <DefaultText>[EN] Adaryc's face colors, expression stony.
 
 "The pity of it is, I thought you at least might be different. Wiser. I see I was wrong."
-[ZH] 厄达克的脸色发青，表情僵硬。
+[ZH] 厄达克涨红了脸，神情冷峻。
 
-“这真是遗憾，我还以为至少你会稍微有点不同呢。更明智些。看来我错了。”</DefaultText>
+“真可惜。我还以为至少你会跟他们不一样，会明智些。看来我错了。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -48,9 +48,9 @@ With that, Adaryc turns on his heel and walks away.
       <DefaultText>[EN] "The destruction my dreams warned me of." Beregan's gaze is distant with horror.
 
 Suddenly, she rounds on Wengra and Deryan.
-[ZH] “我的梦警告过我这场毁灭。”贝拉刚恐惧地凝视着远方。
+[ZH] “这就是梦中警告过我的那场浩劫。”贝拉刚惊恐地望向远处。
 
-突然，她开始责骂翁格拉和德瑞安。</DefaultText>
+她猛地转向翁格拉和德瑞安。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -61,11 +61,11 @@ Suddenly, she rounds on Wengra and Deryan.
 She rolls her shoulders back and bares her teeth at the two villagers. Rage hangs around her like a musk.
 
 Deryan and Wengra each take a step back and square off against the ogres.
-[ZH] “而你们的贪婪和鲁莽招来了他们，要害死我们所有人。”
+[ZH] “是你们的贪婪和鲁莽给大家招来了这些东西。”
 
-她将肩膀往后收，并对着两个村民露出牙齿。她的愤怒像麝香一样散发了出来。
+她双肩一展，冲两个村民龇出牙齿。那股怒气仿佛浓烈的兽味，弥漫在她周身。
 
-德瑞安和翁格拉都往后退了一步，然后摆好了架势应对这个巨魔。</DefaultText>
+德瑞安和翁格拉各退一步，摆好架势与巨魔们对峙。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -79,14 +79,14 @@ Deryan and Wengra each take a step back and square off against the ogres.
     <Entry>
       <ID>82</ID>
       <DefaultText>[EN] "Beregan's right. You wanted something you didn't understand, and it's brought trouble."
-[ZH] “贝拉刚是对的。如果你想要一些你不理解的东西，那么它只会带来麻烦。”</DefaultText>
+[ZH] “贝拉刚说得对。你们一心想得到自己根本不了解的东西，结果惹出了麻烦。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
     <Entry>
       <ID>83</ID>
       <DefaultText>[EN] "You burning our village didn't help matters none." Wengra's feral grimace exposes needle-sharp teeth.
-[ZH] “你烧光了我们的村子，这可一点也不有助于事情。”翁格拉的可怕鬼脸露出了尖锐的牙齿。</DefaultText>
+[ZH] “你们放火烧村子又能好到哪儿去？”翁格拉凶狠地龇出针尖般的利齿。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -100,14 +100,14 @@ Deryan and Wengra each take a step back and square off against the ogres.
     <Entry>
       <ID>85</ID>
       <DefaultText>[EN] "No difference. One ogre stinks as bad as the next."
-[ZH] “没有区别。一个巨魔的恶臭跟另一个都同样糟。”</DefaultText>
+[ZH] “有区别吗？巨魔全都一样臭。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
     <Entry>
       <ID>86</ID>
       <DefaultText>[EN] "Your interests have never aligned with Stalwart's, Beregan. I doubt that's changed."
-[ZH] “你们的利益从来没有与坚忍村的达成一致，贝拉刚。我不认为那有所改变。”</DefaultText>
+[ZH] “贝拉刚，你们和坚忍村从来就不是一条心。现在恐怕也一样。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -139,14 +139,14 @@ At last, she snorts.
     <Entry>
       <ID>91</ID>
       <DefaultText>[EN] Wengra and Deryan gape at each other in disbelief.
-[ZH] 翁格拉和德瑞安带着怀疑打量着对方。</DefaultText>
+[ZH] 翁格拉和德瑞安面面相觑，惊得合不拢嘴。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
     <Entry>
       <ID>92</ID>
       <DefaultText>[EN] "That lake's notorious! Folk never come back from that-" She breaks off, her eyes suddenly wide.
-[ZH] “那个湖可是个臭名昭著啊！从来没有人能从那里回来——”她打住了，突然睁大了眼睛。</DefaultText>
+[ZH] “那湖可是出了名的凶险！去那儿的人没一个能活着回——”她突然住了口，瞪大双眼。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -180,9 +180,9 @@ The sounds of an argument reach you from the stairs. Deryan marches into the roo
       <DefaultText>[EN] "Something killed a whole crew of hunters out in the wood. Tore 'em apart like dolls. Insects." 
 
 Despite his steady posture, his eyes flit and flicker like flies, and his upper lip shines with sweat.
-[ZH] “有东西杀光了外面树林中的一整队的猎人。把他们撕成几块，就像布娃娃、虫子。”
+[ZH] “林子里有东西杀光了整队猎人，把他们撕得粉碎，就跟撕布娃娃似的。就跟撕虫子似的。”
 
-尽管他身子姿势稳定，他的眼睛像苍蝇一样飞掠并闪烁着，并且他的上嘴唇带着汗珠而发亮。</DefaultText>
+他站得稳稳当当，眼珠却像苍蝇般四处乱转，上唇沁出一层亮晶晶的汗珠。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -238,7 +238,7 @@ Despite his steady posture, his eyes flit and flicker like flies, and his upper 
     <Entry>
       <ID>130</ID>
       <DefaultText>[EN] "But what they are isn't important. What matters is that they'll destroy us all - and more - if they aren't stopped."
-[ZH] “但他们是什么，并不重要。重要的是，他们会杀光我们所有人——以及更多人——如果不阻止他们的话。”</DefaultText>
+[ZH] “它们是什么并不重要。重要的是，如果不阻止它们，大家都得死，遭殃的还远不止我们。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -274,14 +274,14 @@ Despite his steady posture, his eyes flit and flicker like flies, and his upper 
     <Entry>
       <ID>136</ID>
       <DefaultText>[EN] "You'll need all the help you can get. I have fewer men to offer than I would like, but the Iron Flail stands ready. Our siege weapons are at your disposal."
-[ZH] “你会需要你能得到的所有帮助的。我只能提供不太多的人了，但是铁枷团已经准备就绪。我们的攻城武器任你调遣。”</DefaultText>
+[ZH] “这一仗，能多个人帮忙总是好的。我能派的人手比预想的少，但铁枷团已经准备好了。我们的攻城器械任你调用。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
     <Entry>
       <ID>137</ID>
       <DefaultText>[EN] Deryan bristles. "The same ones you threw at the Battery's walls?"
-[ZH] 德瑞安恼怒道。“跟你扔向要塞墙壁的是一样的武器？”</DefaultText>
+[ZH] 德瑞安勃然大怒。“就是你们拿来轰要塞城墙的那些？”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -320,7 +320,7 @@ He looks to you and nods.
     <Entry>
       <ID>144</ID>
       <DefaultText>[EN] "Deryan, I KNOW you didn't just tell me what to do. Adaryc stays, and that's final."
-[ZH] “德瑞安，我*知道*你刚刚并不是在告诉我，我该做什么吧。厄达克留下，就这么定了。”</DefaultText>
+[ZH] “德瑞安，你刚才该不会是在教我做事吧？厄达克留下，就这么定了。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -410,14 +410,14 @@ You also recognize Adaryc following them. His shoulders are rigid and his arms a
     <Entry>
       <ID>155</ID>
       <DefaultText>[EN] "The gods sent them as punishment for your bickering."
-[ZH] “众神派遣它们来作为对你争吵的惩罚。”</DefaultText>
+[ZH] “你们吵个没完，众神才派它们来惩罚你们。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
     <Entry>
       <ID>156</ID>
       <DefaultText>[EN] "Enough! You're all idiots, arguing over ancient history at a time like this."
-[ZH] “够了！你们全都是傻瓜，每次都像这样争论着古代历史。”</DefaultText>
+[ZH] “够了！都什么时候了，还在翻陈年旧账，一群蠢货！”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -440,9 +440,9 @@ You also recognize Adaryc following them. His shoulders are rigid and his arms a
       <DefaultText>[EN] She folds her hands. "I came to offer my clan's help."
 
 The others gawk at her.
-[ZH] 她合上双手。“我来这是为了提供我的氏族的帮助的。”
+[ZH] 她交握双手。“我是来替族人表态的。我们愿意出手相助。”
 
-其他人呆呆地看着她。</DefaultText>
+其他人目瞪口呆地望着她。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -460,7 +460,7 @@ The ogres flanking her grunt their assent.
     <Entry>
       <ID>161</ID>
       <DefaultText>[EN] "Your aid would be welcome."
-[ZH] “欢迎你的帮助。”</DefaultText>
+[ZH] “有你们相助再好不过。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -474,7 +474,7 @@ The ogres flanking her grunt their assent.
     <Entry>
       <ID>163</ID>
       <DefaultText>[EN] She presents an ancient, banded horn in both of her callused hands, holding it out to you.
-[ZH] 她用长满老茧的手拿出一个古老的、扎着带子的号角，将它交给了你。</DefaultText>
+[ZH] 她用布满老茧的双手捧起一支古老的号角，递到你面前。号角上箍着一道道圆环。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -483,9 +483,9 @@ The ogres flanking her grunt their assent.
       <DefaultText>[EN] "Sound it anywhere in the White March, and three of my best warriors will be at your side."
 
 She bows. "Your battles become ours."
-[ZH] “你可以在白际山的任何地方吹响它，而我的三个最好的战士会来到你身边。”
+[ZH] “在白际山，无论身在何处，只要吹响它，我麾下三名最出色的战士就会赶来助你。”
 
-她鞠了一躬。“你的战斗已经成了我们的战斗。”</DefaultText>
+她躬身行礼。“你的仗，我们一起打。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -577,7 +577,7 @@ After a pause, Beregan steps forward.
     <Entry>
       <ID>176</ID>
       <DefaultText>[EN] Knots form at the corners of his jaw.
-[ZH] 在他鼓起下巴。</DefaultText>
+[ZH] 他咬紧牙关，两腮的肌肉都绷了起来。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -626,14 +626,14 @@ After a pause, Beregan steps forward.
     <Entry>
       <ID>183</ID>
       <DefaultText>[EN] "It's not much, but it's good enough to make the old Pargrunen smiths proud."
-[ZH] “虽然不多，但是品质好得够以让老帕格伦铁匠们骄傲了。”</DefaultText>
+[ZH] “虽然不多，但这成色，连当年的帕格伦铁匠见了都会引以为傲。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
     <Entry>
       <ID>185</ID>
       <DefaultText>[EN] "You know, if you could ready those heavy cannons, I might could back you up with some extra firepower." She grins, a mischievous twinkle in her eye.
-[ZH] “你知道的，如果你准备好这些重型大炮，我也许可以回来带给你一些额外的火力。”她笑了笑，淘气的眨了眨眼睛。</DefaultText>
+[ZH] “要是你能让那些重炮运转起来，我兴许还能给你添点火力。”她咧嘴一笑，眼里闪着顽皮的光。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>

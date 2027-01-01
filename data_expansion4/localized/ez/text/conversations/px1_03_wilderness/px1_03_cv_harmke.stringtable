@@ -8,7 +8,7 @@
       <DefaultText>[EN] "How goes it." The elven man emerges into the clearing and freezes, staring at the Devil of Caroc. For an elf, he's tall and rangy, with a weather-beaten face beneath stringy, greasy hair.
 
 The others with him turn, glaring and gaping at the bronze golem.
-[ZH] “怎么了么。”一名精灵男子从树林中走了出来，踏进林间空地。他看着卡洛克恶魔，整个人僵住了。以精灵来说，他身形高瘦，脸庞被风吹得粗糙，头发油腻稀疏地贴在头皮上。
+[ZH] “你们好啊。”一名精灵男子从树林中走了出来，踏进林间空地。他看着卡洛克恶魔，整个人僵住了。以精灵来说，他身形高瘦，脸庞被风吹得粗糙，头发油腻稀疏地贴在头皮上。
 
 其他人跟着他一同转过来，盯着青铜魔像。</DefaultText>
       <FemaleText/>
@@ -106,7 +106,7 @@ The Devil sways on her feet, her whole body moving around the axes of her ankles
     <Entry>
       <ID>14</ID>
       <DefaultText>[EN] He steps away from you, but your awareness reaches through his trembling skin and the feeble resistance of his fear.
-[ZH] 他往后退了半步，但你意识穿过他颤抖的皮肤，穿透他恐惧微弱的抵抗。</DefaultText>
+[ZH] 他往后退了半步，但你的意识穿过他颤抖的皮肤，轻易突破了他因恐惧而生的微弱抵抗。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -140,7 +140,7 @@ There are other moments, too, recollections that flare up like a hearth's welcom
 Together, you scatter winterbloom petals on a grave.
 [ZH] 你看到了他的记忆。积雪覆盖的森林，倒下的松与杉将林地划分。日子用斧头的摆动来计算。
 
-还有其他片段，像炉火温暖地燃起。几个孩子，和你一样发育不良，但仍然有年轻的力气吵吵闹闹。
+还有其他片段，像炉火温暖地燃起。几个孩子，跟你一样瘦高灵活，还带着少年人那股吵闹的活力。
 
 你们一起，在某个坟墓上洒下冬绽花瓣。</DefaultText>
       <FemaleText/>
@@ -157,7 +157,7 @@ Rage billows off of the others. It's been a fever in your blood for days now, ex
 
 倒退几年。你左手握着火炬，火光灼热地照亮脸庞与肩膀。你四周是其他手持火炬的男女，山间空气充满烟与汗的刺鼻气味。
 
-怒火从众人身上升腾，也在你血中翻涌。它像场病灶，既令你虚弱，又令人振奋。</DefaultText>
+怒火从众人身上升腾，也在你血中翻涌。这股怒火已在你血液里烧了好几天，既让你筋疲力尽，又让你精神亢奋。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -266,14 +266,14 @@ She watches as Harmke runs and stumbles away. As he disappears, she turns back, 
     <Entry>
       <ID>57</ID>
       <DefaultText>[EN] "Just a woodcutter! Ask anyone in Stalwart - they'll tell you."
-[ZH] “我只是个樵夫！你去坚忍村的人都知道。”</DefaultText>
+[ZH] “我只是个樵夫！去坚忍村随便找个人问问就知道了。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
     <Entry>
       <ID>58</ID>
       <DefaultText>[EN] "What are you dallying for?! See what's written on the bastard's soul!" Her essence boils and froths.
-[ZH] “你们还闲扯什么？！去看那个混蛋的灵魂上到底写着什么！”她的灵魂精粹气势汹汹地说道。</DefaultText>
+[ZH] “你们还闲扯什么？！去看那个混蛋的灵魂上到底写着什么！”她的灵魂精粹剧烈翻腾，沸腾起泡。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -287,7 +287,7 @@ She watches as Harmke runs and stumbles away. As he disappears, she turns back, 
     <Entry>
       <ID>68</ID>
       <DefaultText>[EN] "He's not responsible for what happened to your family."
-[ZH] “他不能对你家里发生的事情负责。”</DefaultText>
+[ZH] “你家人的遭遇不是他的错。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -303,7 +303,7 @@ She watches as Harmke runs and stumbles away. As he disappears, she turns back, 
       <DefaultText>[EN] "Don't give me that greasy horseshit! You looked into the squalid dregs of his soul. Tell me what you saw."
 
 She steps toward you, strangely clumsy. Heat patterns streak and flare across her body. The snow melts around her feet.
-[ZH] “别再跟他哼哼唧唧！你去看那个人渣肮脏的灵魂。告诉我你看到了什么。”
+[ZH] “少拿这些鬼话糊弄我！你已经看过那混蛋的灵魂深处了。告诉我你看到了什么。”
 
 她向你逼近，脚步奇怪地笨拙。她的全身各处冒出热气和电光。她脚边的雪在融化。</DefaultText>
       <FemaleText/>
@@ -319,7 +319,7 @@ She steps toward you, strangely clumsy. Heat patterns streak and flare across he
     <Entry>
       <ID>72</ID>
       <DefaultText>[EN] "But I remember him! How can you be sure?" Her fists clang down onto her knees.
-[ZH] “但我认得他！你怎么能确定呢？”她放下了拳头。</DefaultText>
+[ZH] “但我认得他！你怎么能确定呢？”她双拳砸在膝头，哐当一响。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -373,14 +373,14 @@ Beads of sweat have formed on his forehead despite the chilly air.
     <Entry>
       <ID>80</ID>
       <DefaultText>[EN] "Are you mad? With that murderer?"
-[ZH] “你生气吗？对那个杀人犯？”</DefaultText>
+[ZH] “你疯了吗？跟那个杀人犯一起？”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
     <Entry>
       <ID>81</ID>
       <DefaultText>[EN] "Says the chinless cur who burnt down a village."
-[ZH] “说是这个下巴没肉的狗杂种烧毁了一个村子。”</DefaultText>
+[ZH] “这话居然出自一条没下巴、烧了整个村子的狗嘴里。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -394,7 +394,7 @@ Beads of sweat have formed on his forehead despite the chilly air.
     <Entry>
       <ID>83</ID>
       <DefaultText>[EN] "You'd best get a handle on her, [Player Name]." His eyes fly wide in alarm.
-[ZH] “你最好让她处理，[Player Name]。”他给了你一个警告的眼神。</DefaultText>
+[ZH] “你最好管住她，[Player Name]。”他惊恐地瞪大了眼睛。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -415,7 +415,7 @@ Beads of sweat have formed on his forehead despite the chilly air.
     <Entry>
       <ID>86</ID>
       <DefaultText>[EN] "I've got an arrow ready. For whichever one of them needs it."
-[ZH] “我的箭已经做好了准备。有人需要尽管说。”</DefaultText>
+[ZH] “我的箭已经上弦了。他们俩谁该挨这一箭，我就射谁。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -429,14 +429,14 @@ Beads of sweat have formed on his forehead despite the chilly air.
     <Entry>
       <ID>88</ID>
       <DefaultText>[EN] "Well he won't be the most impressive hunting trophy, but we don't have to mount the knees."
-[ZH] “好吧，他虽不会是最让人印象深刻的狩猎战利品，但我们也不用再‘骑着’两条腿乱跑了。”</DefaultText>
+[ZH] “好吧，他虽不会是最让人印象深刻的狩猎战利品，不过也没必要把他的膝盖骨挂上墙。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
     <Entry>
       <ID>90</ID>
       <DefaultText>[EN] "I want answers [Player Name]! If he don't stop his mewling, so help me, I'll rip them out of his head myself!"
-[ZH] “告诉我答案[Player Name]！如果他再不停止装可怜，那就帮我，我亲手会从他的脑袋中把答案挖出来！”</DefaultText>
+[ZH] “告诉我答案[Player Name]！如果他再不停止装可怜，我发誓，我会亲手从他脑袋里把答案挖出来！”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>

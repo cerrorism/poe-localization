@@ -56,7 +56,7 @@ His eyes widen.
     <Entry>
       <ID>7</ID>
       <DefaultText>[EN] "No - I've come here to find something. A reliquary."
-[ZH] “不——我来这是为了找个东西。找圣物区。”</DefaultText>
+[ZH] “不，我是来找东西的。我要找圣物区。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -119,7 +119,7 @@ His eyes widen.
     <Entry>
       <ID>17</ID>
       <DefaultText>[EN] "The Tidebringer comes to replace the high abbot. The ritual is called... it is called... the... the Rising. Yes."
-[ZH] “潮引使是来取代大院长。那个仪式叫做……叫做……升潮。是的。”</DefaultText>
+[ZH] “潮引使是来接替大院长的。仪式叫……叫什么来着……升……升潮。对。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -182,14 +182,14 @@ His eyes widen.
     <Entry>
       <ID>26</ID>
       <DefaultText>[EN] "I... no one has asked me in... I don't know how long. I was... who was I? I was... the high abbot, wasn't it?"
-[ZH] “我……已经没有人问过我这个问题……我不知有多久了。我曾是……我是谁来着？我是……大院长，是吧？”</DefaultText>
+[ZH] “我……都不记得上次有人这么问我是多久以前了。我曾经是……我是谁来着？我曾经是……大院长，对吧？”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
     <Entry>
       <ID>27</ID>
       <DefaultText>[EN] "High Abbot... Farentis. That was me. Or the one before me, if not. No longer, though. I am just another brother of the Low Tide."
-[ZH] “大院长……法伦提斯。那是我。或者说，是在我之前的那一位？如今不再是了。我只是枯潮派中中的一员罢了。”</DefaultText>
+[ZH] “法伦提斯……大院长。那就是我。要不，就是我的前任。反正现在不是了。我如今只是枯潮派的一名普通修士。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -253,14 +253,14 @@ He thinks for a while with a pained expression, his lips mouthing words.
     <Entry>
       <ID>35</ID>
       <DefaultText>[EN] "It is down here, but... I don't recall how to reach it. The high abbot knows."
-[ZH] “它在这下面，但是……我已不记得怎么到达那里了。大院长知道。”</DefaultText>
+[ZH] “它就在这下面，可是……我不记得该怎么过去了。大院长知道。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
     <Entry>
       <ID>36</ID>
       <DefaultText>[EN] "Are you certain it's wise to release the Low Tide in this condition?"
-[ZH] “如此情况下，释放枯潮派，你确定这明智吗？”</DefaultText>
+[ZH] “枯潮派如今这副模样，你确定放他们出去是明智之举？”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -308,9 +308,9 @@ Farentis looks around, lost.
       <DefaultText>[EN] "Ah. Hello."
 
 Farentis smiles. It is unclear whether he recognizes you.
-[ZH] “啊。你好。”
+[ZH] “啊，你好。”
 
-法伦提斯微笑着。还不明确他是否认出了你。</DefaultText>
+法伦提斯微笑着，瞧不出他有没有认出你来。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -331,7 +331,7 @@ Farentis smiles. It is unclear whether he recognizes you.
     <Entry>
       <ID>48</ID>
       <DefaultText>[EN] "Few of us know friend from foe anymore. I may be the only one left who can still speak for us."
-[ZH] “我们之中已鲜有人能分辨敌友。我或许是仅存仍能代众言语的一人。”</DefaultText>
+[ZH] “我们已经没几个人分得清敌友了。兴许只剩我还能替大伙儿说上几句话。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -381,7 +381,7 @@ Farentis smiles. It is unclear whether he recognizes you.
     <Entry>
       <ID>54</ID>
       <DefaultText>[EN] [Leave] "I'll see what I can do."
-[ZH] [离开]“看看我能做点啥。”</DefaultText>
+[ZH] [离开]“我想想办法。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -395,14 +395,14 @@ Farentis smiles. It is unclear whether he recognizes you.
     <Entry>
       <ID>56</ID>
       <DefaultText>[EN] "I don't know... We had this old fella in Gilded Vale. Looked harmless, couldn't talk. But he'd bite you if you tried to steal his steak when no one was looking."
-[ZH] “我不知道……我们在饰金谷看到过这个老伙计。看起来人畜无害，不能讲话。但是如果你想偷他的牛排，他会趁人不注意的时候咬你。”</DefaultText>
+[ZH] “这可难说……饰金谷以前有个老头，看起来人畜无害，连话都不会说。可你要是趁人不注意偷他的牛排，他就会咬你。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
     <Entry>
       <ID>57</ID>
       <DefaultText>[EN] "This one is lost in the labyrinth of his own mind."
-[ZH] “这个人迷失在自己的幻象里了。”</DefaultText>
+[ZH] “这人迷失在了自己心中的迷宫里。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -423,7 +423,7 @@ Farentis smiles. It is unclear whether he recognizes you.
     <Entry>
       <ID>60</ID>
       <DefaultText>[EN] "I see this man's mind, shattered, crumbling even as we stand here."
-[ZH] “我看到这个人的精神，破碎不堪，即使我们站在这儿的时候，也都一直在崩溃中。”</DefaultText>
+[ZH] “我看见他破碎的心灵。就在你我站在这里的这一刻，它还在不断崩塌。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>

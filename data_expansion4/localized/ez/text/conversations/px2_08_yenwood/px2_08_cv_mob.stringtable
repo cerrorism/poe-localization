@@ -49,7 +49,7 @@
     <Entry>
       <ID>7</ID>
       <DefaultText>[EN] "We don't need help, we just want you to leave us alone! We want justice!"
-[ZH] “我们不需要帮忙！我们只想你别再来折磨我们！”</DefaultText>
+[ZH] “我们不需要帮忙，只想让你放过我们！我们要讨个公道！”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -98,9 +98,9 @@
     <Entry>
       <ID>14</ID>
       <DefaultText>[EN] "They said they were acting on orders from the lord of Caed Nua. That's you!"
-[ZH] “他们说自己是努亚堡领主领主派来的——那不就是你吗！”</DefaultText>
+[ZH] “他们说是奉努亚堡领主的命令行事。那不就是你吗！”</DefaultText>
       <FemaleText>[EN] "They said they were acting on orders from the lady of Caed Nua. That's you!"
-[ZH] “他们说自己是努亚堡女主人派来的——那不就是你吗！”</FemaleText>
+[ZH] “他们说是奉努亚堡女领主的命令行事。那不就是你吗！”</FemaleText>
       <GenderNeutralText/>
     </Entry>
     <Entry>
@@ -148,9 +148,9 @@
     <Entry>
       <ID>21</ID>
       <DefaultText>[EN] "Thank you, milord." The coins are quickly distributed among the villagers. The villagers bow to you, then disperse.
-[ZH] “谢谢你，大人。”钱币很快就被村民们分发了。村民向你鞠躬，然后离开了。</DefaultText>
+[ZH] “谢谢您，大人。”村民们很快分完钱，向你鞠躬后便散去了。</DefaultText>
       <FemaleText>[EN] "Thank you, milady." The coins are quickly distributed among the villagers. The villagers bow to you, then disperse.
-[ZH] “谢谢你，女士。”钱币很快就被村民们分发了。村民向你鞠躬，然后离开了。</FemaleText>
+[ZH] “谢谢您，大人。”村民们很快分完钱，向你鞠躬后便散去了。</FemaleText>
       <GenderNeutralText/>
     </Entry>
     <Entry>
@@ -177,7 +177,7 @@
     <Entry>
       <ID>25</ID>
       <DefaultText>[EN] The crowd mutters but avoids meeting your eyes as they disperse.
-[ZH] 人们小声抱怨着，不过散开的时候躲过了和你眼神接触。</DefaultText>
+[ZH] 人们低声嘟囔着散去，谁也不敢与你对视。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -193,7 +193,7 @@
       <DefaultText>[EN] "Most generous of you, milord." The villagers nod and smile at you, uttering thanks as they distribute the coins between them.
 [ZH] “哎呀，领主大人您真是仁厚。”村民们点头致谢，脸上露出些微笑意，开始将铜板分发给彼此。</DefaultText>
       <FemaleText>[EN] "Most generous of you, milady." The villagers nod and smile at you, uttering thanks as they distribute the coins between them.
-[ZH] “哎呀，领主夫人您真是仁厚。”村民们点头致谢，脸上露出些微笑意，开始将铜板分发给彼此。</FemaleText>
+[ZH] “领主大人，您真慷慨。”村民们微笑着向你点头，边道谢边把钱分了。</FemaleText>
       <GenderNeutralText/>
     </Entry>
     <Entry>
@@ -206,7 +206,7 @@
     <Entry>
       <ID>29</ID>
       <DefaultText>[EN] He looks like he's about to say something, but thinks better of it and settles for a curt bow instead. The coins are quickly distributed among the crowd and they disperse without another word.
-[ZH] 他似乎想说点什么，不过稍作思考后仅仅鞠了一躬。人群很快就把钱币分完了，然后他们便消失了，一句话也没有说。</DefaultText>
+[ZH] 他似乎还想说些什么，转念一想，只匆匆鞠了一躬。众人很快分完钱，一言不发地散去了。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>

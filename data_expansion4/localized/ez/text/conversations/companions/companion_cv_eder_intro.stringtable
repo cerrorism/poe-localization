@@ -125,7 +125,7 @@ He looks you up and down and grimaces. "Don't think I'd put you much higher than
       <DefaultText>[EN] He glances about quickly, then leans in. "Careful, friend. Best not use that word 'round here. Could be any number of Raedric bootlickers within earshot.
 
 "Ciphers, animancers, Watchers... same thing in the eyes of folks around here, Raedric especially. They come through these parts all the time with their 'cures,' preying on the desperate. None of them are who they claim to be."
-[ZH] 他迅速扫视四周，然后凑近我说：“小心点，朋友，在这里最好别用那个词。附近可能有不少瑞德利克的走狗在偷听。
+[ZH] 他迅速扫视四周，然后凑近你说：“小心点，朋友，在这里最好别用那个词。附近可能有不少瑞德利克的走狗在偷听。
 
 “译灵使、铸魂师、灵视者……在这里的人眼里都是一回事，尤其是瑞德利克。他们总是一个劲儿地到这儿来实施他们的‘治疗手段’，剥削绝望的人们。他们没有一个是他们所声称的那样。”</DefaultText>
       <FemaleText/>
@@ -206,7 +206,7 @@ He looks you up and down and grimaces. "Don't think I'd put you much higher than
     <Entry>
       <ID>25</ID>
       <DefaultText>[EN] "This town's had it in for me for a long time now. Only fella who ever stuck up for me, well... he's number eighteen up there. My headman on the farm. Used to be my captain during the war."
-[ZH] “这镇上的人早就看我不爽了。唯一一个曾经挺我的人，嗯……他是上面那第十八个。我的农场管工。以前在战争期间是我的队长。”</DefaultText>
+[ZH] “这镇上的人早就看我不爽了。唯一一个曾经挺我的人，嗯……他是上面那第十八个。我在农场的工头。以前在战争期间是我的队长。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -255,7 +255,7 @@ He looks you up and down and grimaces. "Don't think I'd put you much higher than
     <Entry>
       <ID>32</ID>
       <DefaultText>[EN] "Why was your headman hanged?"
-[ZH] “你的组长为什么被吊死？”</DefaultText>
+[ZH] “你的工头为什么被吊死？”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -349,7 +349,7 @@ He looks you up and down and grimaces. "Don't think I'd put you much higher than
       <DefaultText>[EN] "No one was coming forward. So Swithin - that's my headman - he steps up and says it's him.
 
 "They took him at his word."
-[ZH] “没人站出来。所以施维信——我的组长——他站出来说是他。
+[ZH] “没人站出来。所以施维信——我的工头——他站出来说是他。
 
 “而他们信了他的话。”</DefaultText>
       <FemaleText/>
@@ -396,9 +396,9 @@ He looks you up and down and grimaces. "Don't think I'd put you much higher than
       <DefaultText>[EN] "After the war, people took to punishing Eothas worshipers. Accusing them of treason. Got real ugly, especially after the Legacy started. Folks needed someone to blame."
 
 "I was safe because I fought, but then this rumor starts that my brother, that he was on the wrong side. Then I wasn't so safe anymore - not till my headman stepped in, said they'd have to hang him to get to me."
-[ZH] “战争结束后，人们严惩俄撒斯的信徒，指控他们叛国。在’遗祸’开始后，情况变得更加糟糕。人们总是喜欢找替罪羊。
+[ZH] “战争结束后，人们严惩俄撒斯的信徒，指控他们叛国。在‘遗祸’开始后，情况变得更加糟糕。人们总是喜欢找替罪羊。
 
-“因为我参加过战争，所以还算安全，但后来有谣言说我哥哥站错了边。然后我也不安全了——一直到我的组长挺身而出，说他们要对付我，得先过他这一关。”</DefaultText>
+“因为我参加过战争，所以还算安全，但后来有谣言说我哥哥站错了边。然后我也不安全了——一直到我的工头挺身而出，说他们要对付我，得先过他这一关。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -519,7 +519,7 @@ He glances briefly at the tree. "Long as you're not the one picking the sights."
     <Entry>
       <ID>69</ID>
       <DefaultText>[EN] "Looking for anyone who can help me feel better."
-[ZH] “在找能帮助我的人。”</DefaultText>
+[ZH] “在找能治好我这毛病的人。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -537,7 +537,7 @@ He glances briefly at the tree. "Long as you're not the one picking the sights."
 He exhales and turns his attention away, watching the village around him.
 [ZH] 他对着烟斗吸了长长的一口，表示理解地点点头。“深表同情。”
 
-他吐出烟，转移了注意力，而观察起身边的村子。</DefaultText>
+他吐出一口烟，转头打量起四周的村舍。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -576,7 +576,7 @@ He turns his attention away, watching the village around him.
     <Entry>
       <ID>76</ID>
       <DefaultText>[EN] "I'm looking for someone who can help me feel better."
-[ZH] “我在找能帮助我的人。”</DefaultText>
+[ZH] “我在找能治好我这毛病的人。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -645,7 +645,7 @@ He turns his attention away, watching the village around him.
       <DefaultText>[EN] The smell of pipe smoke, at once earthy and sweet, winds its way into your nostrils. Your eyes trace the smoke to its origin, where you find a broad man with straw-colored hair leaning against a mossy rock wall, his pipe held to his lips with one meaty hand.
 
 He looks you directly in the eye, but the look is not aggressive. He regards you with a peculiar smirk.
-[ZH] 一股泥土和甜味混合的烟草味飘进你的鼻腔。你循着烟味望去，只见一个身材魁梧的男人，倚靠着一堵长满苔藓的石墙，用一只粗壮的手将烟斗放在嘴边。
+[ZH] 一股泥土和甜味混合的烟草味飘进你的鼻腔。你循着烟味望去，只见一个身材魁梧、头发呈麦秆色的男人，倚靠着一堵长满苔藓的石墙，用一只粗壮的手将烟斗放在嘴边。
 
 他直直地看着你的眼睛，但眼神并不咄咄逼人。他带着一丝奇怪的笑容看着你。</DefaultText>
       <FemaleText/>
@@ -691,9 +691,9 @@ He looks you directly in the eye, but the look is not aggressive. He regards you
       <DefaultText>[EN] "Thing about Woden was, he always knew what was right, and that's what he'd do. One day he set out to fight for Dyrwood against a man claiming to be our god. So I knew that's what I had to do too. It was right.
 
 "Hearing claims that he died fighting for Readceras, that got me worried. Not that he'd chosen the wrong side, but that I had. Didn't seem right, what Waidwen had in store, but if he really was Eothas..." He shakes his head.
-[ZH] “沃登那家伙，他总知道什么才是对的，然后就去做。所以他为了鹿林挺身而出，对抗与一个自称是我们的神的人。所以我知道我也得这么做，那才是正确的选择。
+[ZH] “沃登那家伙，他总知道什么才是对的，然后就去做。所以他为了鹿林挺身而出，对抗一个自称是我们信奉的神的家伙。所以我知道我也得这么做，那才是正确的选择。
 
-“可听说他为了瑞德赛拉斯战死，这可把我愁坏了。不是说他选错边了，而是我是不是选错了。维德温那套玩盘算怎样看都不对劲儿，可要是他真是俄撒斯的话……”他摇摇头。</DefaultText>
+“可听说他为了瑞德赛拉斯战死，这可把我愁坏了。不是说他选错边了，而是我是不是选错了。维德温的打算怎么看都不对劲儿，可要是他真是俄撒斯的话……”他摇摇头。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -726,7 +726,7 @@ He glances briefly at the tree. "Long as you're not the one picking the sights."
 
 “那好吧。那我就去观光一下。”
 
-他朝那棵树瞟了一眼。“只要你不是由你挑选景色就行。”他朝前面扬了下头，并给你一个嘲弄的表情。</DefaultText>
+他朝那棵树瞟了一眼。“只要你不是那个挑景点的人就好。”他朝前面扬了下头，并给你一个嘲弄的表情。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>

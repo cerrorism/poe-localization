@@ -25,7 +25,7 @@ You close your eyes, feeling the ether for some trace of Persoq's presence. The 
 Something looms out of the trees ahead of you. Persoq finally stops in front of an adra arch.
 [ZH] 这一次你感觉到佩索克正奔跑于森林之中，跃过岩石、穿梭树林。他所见的景致飞快掠过，你无法分辨那些模糊的绿意。
 
-一个庞然的轮廓从树林间显现。最终佩索克终于停下脚步，站在一道魂珀拱门前。</DefaultText>
+一个庞然的轮廓从树林间显现。佩索克终于停下脚步，站在一道魂珀拱门前。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -123,7 +123,7 @@ Something looms out of the trees ahead of you. Persoq finally stops in front of 
     <Entry>
       <ID>16</ID>
       <DefaultText>[EN] Sagani chuckles. "Nothing against these stuffy forests, but you haven't seen the southern lights over Naasitaq."
-[ZH] 萨佳妮轻笑一声。“这片闷热的森林我没什么好抱怨的，但你要是看过纳斯塔寇上空的极光，就知道什么才叫风景 。”</DefaultText>
+[ZH] 萨佳妮轻笑一声。“这片闷热的森林我没什么好抱怨的，但你要是看过纳斯塔寇上空的极光，就知道什么才叫风景。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -188,7 +188,7 @@ Something looms out of the trees ahead of you. Persoq finally stops in front of 
       <DefaultText>[EN] "That depends on who you ask." She kicks a pebble over the cliff and watches it plummet.
 
 "I talked to everyone in Massuk before I left. I heard he was a strong leader, a dependable builder, a caring grandfather, a wise elder, a generous neighbor, a cunning negotiator..." She shrugs.
-[ZH] “这你要看问谁了。”她将一块鹅卵石踢下悬崖，看着它直线下降。
+[ZH] “那得看你问谁了。”她将一块鹅卵石踢下悬崖，看着它直线下降。
 
 “在离开马苏克之前我跟村子里的人都有谈过。有说他是一个强有力的领导者、可靠的建设者、充满爱心的祖父、睿智的长者、慷慨的邻居、狡猾的谈判家……”她耸耸肩。</DefaultText>
       <FemaleText/>
@@ -220,7 +220,7 @@ Something looms out of the trees ahead of you. Persoq finally stops in front of 
       <DefaultText>[EN] "The odd thing is, many in Massuk weren't much older than me when Persoq passed. And yet everyone wanted to make sure he heard about something in particular - our trade with the aumaua, our successful hunts, peace with neighboring villages."
 
 She kicks another pebble over the edge. Itumaak follows its arc, his ears forward.
-[ZH] “奇怪的是，马苏克里许多人在佩索克去世时并不比我大多少。但每个人都想让我转达给他的事情都不同——与海裔的贸易，满载而归的狩猎，与邻村的友好关系。”
+[ZH] “奇怪的是，马苏克里许多人在佩索克去世时并不比我大多少。可每个人想让我转告他的事都不一样——与海裔的贸易，满载而归的狩猎，与邻村的友好关系。”
 
 她又将一颗石子踢下悬崖。伊图马克盯着它在空中划出的弧线，两只耳朵向前竖起。</DefaultText>
       <FemaleText/>
@@ -344,7 +344,7 @@ Between and amidst it all are elves and orlans, their faces painted and their bo
 
 你缓缓穿行于树林和散落在其中的遗迹之间。石柱和断裂的拱门，展示着某座被毁建筑的骨架。
 
-在这一切之中，以及其间，皆是脸上涂着彩绘、弓已上弦的精灵和绒精。</DefaultText>
+林间和废墟里，到处都是脸上涂着彩绘、弓已上弦的精灵和绒精。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -561,7 +561,7 @@ Meanwhile, the hunters turn and notice you. Their bows are drawn.
     <Entry>
       <ID>77</ID>
       <DefaultText>[EN] "What kind of estramor foolishness is this?"
-[ZH] “这是何等的外来者一般的愚蠢？”</DefaultText>
+[ZH] “你们外来者又在犯什么傻？”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -707,7 +707,7 @@ You feel a presence in the beast, something ancient and familiar. Before you can
 "But he'll be gone in minutes."
 [ZH] “我要告诉他关于马苏克丰富的历史。他的孙女们如何捕杀驯鹿，他的孙子们又如何加固我们的墙壁。
 
-“但在几分钟内他会就消逝。”</DefaultText>
+“可再过几分钟，他就要走了。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -799,14 +799,14 @@ She takes the lusterless adra figurine.
     <Entry>
       <ID>107</ID>
       <DefaultText>[EN] "And it's gone now. What's left is our kill."
-[ZH] “现在它死了。剩下的轮到我们来杀生了。”</DefaultText>
+[ZH] “可那个灵魂已经走了。剩下的是我们的猎物。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
     <Entry>
       <ID>108</ID>
       <DefaultText>[EN] She draws her hunting knife. "Coming from people who revere stones and long-dead adra."
-[ZH] 她掏出了猎刀。“来自敬畏石头和灭绝很久的魂珀的人们。”</DefaultText>
+[ZH] 她拔出猎刀。“你们这群人连石头和死了不知多少年的魂珀都要拜，倒好意思说这话。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -1168,9 +1168,9 @@ She kneels by the fallen stag. Placing her hand on its head, she begins speaking
       <DefaultText>[EN] Hiravias starts to chuckle but covers his mouth and his good eye in his hand. His laugh suppressed, he looks up at you and shakes his head.
 
 "And I thought I was the inappropriate one..."
-[ZH] 席拉维亚斯开始笑，用手摀住了嘴和双眼。他的笑声戛然而止，他抬头看了看你，然后摇了摇头。
+[ZH] 席拉维亚斯开始笑，用手捂住了嘴和仅剩的那只眼睛。他的笑声戛然而止，他抬头看了看你，然后摇了摇头。
 
-“我以为我并不合适……”</DefaultText>
+“我还以为咱们当中就我说话没分寸呢……”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -1408,7 +1408,7 @@ She kneels by the fallen stag. Placing her hand on its head, she begins speaking
     <Entry>
       <ID>197</ID>
       <DefaultText>[EN] "Any closer and you'll bleed out next to him." Her voice is low and tremulous.
-[ZH] “再靠近一步，你就会跟他一样血流尽而死。”她的声音低沉而颤抖。</DefaultText>
+[ZH] “再靠近一步，你就会跟他一样流干了血死在这儿。”她的声音低沉而颤抖。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>

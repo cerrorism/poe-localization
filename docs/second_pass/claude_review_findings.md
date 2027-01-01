@@ -529,3 +529,21 @@ Log every issue or pattern here as you go. Keep entries file-specific and concis
 - **ID 100**: [MEANING] "制作出这么多货物" (produce goods) ≠ "make that much" (earn that much money) → "赚那么多钱"
 - **ID 103**: [MEANING] "几个月之前" (months ago) ≠ "a few months from now" (future) → "再过几个月，我们就要结婚了"
 
+### FILE: conversations/companions/companion_cv_kana_od_nua.stringtable
+- **ID 149, 203**: [MEANING] The two encounter branches dropped Kana's challenge to the assassins. Both now refer to their four failed attempts and invite a fifth.
+- **ID 186**: [VOICE] Kana interrupts himself at the sight of books, even when looking at a dragon's hoard.
+
+### FILE: conversations/px1_companions/px2_cm_cv_zahua_quest.stringtable
+- **ID 123**: [MEANING] The conversion artifact “体记忆体在着” obscured the survival of Tacan culture through Zahua. Check future imports for “记忆体” inside ordinary prose.
+
+### FILE: conversations/px2_companions/px2_companion_cv_maneha_quest_2.stringtable
+- **ID 141–143**: [MEANING] The companion pulls the player back from the pool. Keep each branch's original slot token.
+
+### FILE: conversations/px2_companions/px2_companion_cv_maneha_quest_3.stringtable
+- **ID 46**: [MEANING] The player blames Thaos for the torment and anticipates revenge. The old translation reversed the relationship.
+
+### FILE: conversations/px2_00_stalwart_village/px2_00_cv_terenat.stringtable
+- **ID 8, 9, 45**: [MEANING] Restored [Player Race] in direct address. Token checks need to include spaces as well as digits.
+
+### FILE: conversations/px1_02_durgans_battery/px1_02_si_chasm_rescue_redux.stringtable
+- **ID 97, 108, 132, 133, 146, 162, 166**: Adjusted repeated [Specified 0] tokens to keep the climber and the rescued villager distinct.

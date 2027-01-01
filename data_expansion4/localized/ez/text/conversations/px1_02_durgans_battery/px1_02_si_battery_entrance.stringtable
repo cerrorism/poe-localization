@@ -12,7 +12,7 @@ Gilded panels are arranged in columns along the doors. Though most depict scenes
 It's a relief showing a crenelated wall and, above it, an indentation in the shape of an anvil.
 [ZH] ​虽然风雪长年侵蚀，在墙上撬出一道道又深又长的裂缝，这扇门依旧坚固如初——冷得像座冰川。
 
-门上镶着一整排镀金浮雕板，大多描绘着矮人日常生活的场景：凿掘岩壁、推运矿车，或在长桌前大快朵颐——但其中一块与你视线齐平的浮雕板引起了你的注意。
+门上镶着一列列镀金浮雕板，大多描绘着矮人日常生活的场景：凿掘岩壁、推运矿车，或在长桌前大快朵颐——但其中一块与你视线齐平的浮雕板引起了你的注意。
 
 那是一幅带有城垛的墙，其上方有一个铁砧形状的凹槽。</DefaultText>
       <FemaleText/>
@@ -56,7 +56,7 @@ It's a relief showing a crenelated wall and, above it, an indentation in the sha
     <Entry>
       <ID>7</ID>
       <DefaultText>[EN] Distantly, you hear the melodic chime of metal on metal and the low chorus of a work song.
-[ZH] ​你隐约听见远方传来金属交击的悦耳声响，还有低沈和声的工歌。</DefaultText>
+[ZH] ​你隐约听见远方传来金属交击的悦耳声响，还有众人低声合唱的劳动号子。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -77,7 +77,7 @@ It's a relief showing a crenelated wall and, above it, an indentation in the sha
     <Entry>
       <ID>10</ID>
       <DefaultText>[EN] Nothing happens.
-[ZH] ​什么也发生。</DefaultText>
+[ZH] ​什么也没发生。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -187,14 +187,14 @@ The tiny figures move and dance, animated by the flicker and blaze of an unseen 
     <Entry>
       <ID>27</ID>
       <DefaultText>[EN] The hot metal burns your hand. The warriors continue their martial dance. 
-[ZH] ​灼热的金属烫伤你的手。战士们依然在战舞中起舞。</DefaultText>
+[ZH] ​灼热的金属烫伤你的手。战士们依然跳着战舞。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
     <Entry>
       <ID>29</ID>
       <DefaultText>[EN] Nothing happens.
-[ZH] ​什么也发生。</DefaultText>
+[ZH] ​什么也没发生。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -335,7 +335,7 @@ You accidentally inhale some of the vapor. It's odorless, but it leaves you ligh
     <Entry>
       <ID>52</ID>
       <DefaultText>[EN] Nothing happens.
-[ZH] ​什么也发生。</DefaultText>
+[ZH] ​什么也没发生。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -414,7 +414,7 @@ Furthermore, you see well-worn grooves alongside the anvil socket.
 
 从凹槽的深度来看，这应该是用来置放一片镶块或者某种浮雕。
 
-而且，你还发现铁砧凹槽旁边有磨损的痕迹。</DefaultText>
+而且，你还发现铁砧凹槽旁边有几道磨得发亮的沟槽。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -438,7 +438,7 @@ In fact, you notice well-worn grooves running alongside the anvil pane.
 The relief is pitted from centuries of exposure, yet the metal feels warmish to your hands.
 [ZH] ​这面板虽不若其他浮雕明亮细致，却展现出精工巧艺——每一道线条与刻痕都笔直均匀。
 
-实际上，你还发现铁砧凹槽旁边有磨损的痕迹。
+实际上，你还发现铁砧凹槽旁边有几道磨得发亮的沟槽。
 
 虽经历数百年的风蚀洗礼，这片金属摸起来却仍隐隐带着暖意。</DefaultText>
       <FemaleText/>
@@ -510,7 +510,7 @@ The relief is pitted from centuries of exposure, yet the metal feels warmish to 
     <Entry>
       <ID>77</ID>
       <DefaultText>[EN] [Press the dragon's tongue to light a fire in the mouth.]
-[ZH] [按下龙舌以在口中点火]</DefaultText>
+[ZH] [按下龙舌，在龙口中点火]</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>

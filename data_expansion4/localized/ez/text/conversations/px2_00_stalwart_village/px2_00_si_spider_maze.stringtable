@@ -6,7 +6,7 @@
     <Entry>
       <ID>1</ID>
       <DefaultText>[EN] You find yourself at a crossroads, where the tunnel splits off in three directions. Two tunnels lead to the left and right, while the third stretches on ahead of you.
-[ZH] ​你发现自己身处岔口，地道裂成了3道，通往3个不同方向。两条地道一左一右，第三道则延展在你眼前。</DefaultText>
+[ZH] ​你来到一个岔路口。地道在这里分成三条，一条向左，一条向右，第三条则笔直向前延伸。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -41,35 +41,35 @@
     <Entry>
       <ID>6</ID>
       <DefaultText>[EN] [Retrace your steps to the Stalwart Mines.]
-[ZH] ​[返回至坚忍村采矿场处]</DefaultText>
+[ZH] ​[原路返回坚忍村采矿场]</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
     <Entry>
       <ID>7</ID>
       <DefaultText>[EN] Walking on, you come to a fork in the road. The tunnel splits here, curving away to the left and right. 
-[ZH] ​你继续前行，走至交叉路口。地道在此分割，弯曲得通向左右侧。</DefaultText>
+[ZH] ​你继续前行，来到一个岔路口。地道在这里分成两条，分别向左右两侧弯去。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
     <Entry>
       <ID>8</ID>
       <DefaultText>[EN] You come to what you initially mistake for a wall. A thick tangle of pale, twisting roots stretches across this tunnel, blocking further passage.
-[ZH] ​你到达起先以为是墙壁的地方。一大团苍白，扭曲的根茎横穿过地道，挡住了去路。</DefaultText>
+[ZH] ​你起初以为前面是堵墙。走近一看，才发现是一大团苍白的树根，盘根错节地横在地道里，挡住了去路。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
     <Entry>
       <ID>9</ID>
       <DefaultText>[EN] Walking on, you come to a fork in the road. The tunnel splits here, curving away to the left and right. 
-[ZH] ​你继续前行，走至交叉路口。地道在此分割，弯曲得通向左右侧。</DefaultText>
+[ZH] ​你继续前行，来到一个岔路口。地道在这里分成两条，分别向左右两侧弯去。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
     <Entry>
       <ID>10</ID>
       <DefaultText>[EN] You step clear of the burrow, and found yourself back within the Stalwart mines.
-[ZH] ​你绕过地洞，发现自己又回到坚忍村采矿场。</DefaultText>
+[ZH] ​你走出地洞，发现自己又回到坚忍村采矿场。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -141,7 +141,7 @@
       <DefaultText>[EN] This dark burrow extends deep into the wall of the mines. Unlike the miners' tunnels, the walls here have an almost slick texture, interspersed with damp, pressed earth. 
 
 A few paces past the entrance, the tunnel widens considerably. 
-[ZH] ​这黑暗地洞延展至矿井墙壁深处。不同于其他矿道，这里的墙壁贴图光滑，其上还有些潮湿的泥土。
+[ZH] ​这黑暗地洞延展至矿井墙壁深处。不同于其他矿道，这里的洞壁摸起来几乎有些滑腻，间或露出几块压实的湿土。
 
 过入口不久，地道越发宽广了起来。</DefaultText>
       <FemaleText/>
@@ -150,7 +150,7 @@ A few paces past the entrance, the tunnel widens considerably.
     <Entry>
       <ID>21</ID>
       <DefaultText>[EN] You find yourself at a crossroads, where the tunnel splits off in three directions. Two tunnels lead to the left and right, while the third stretches on ahead of you.
-[ZH] ​你发现自己身处岔口，地道裂成了3道，通往3个不同方向。两条地道一左一右，第三道则延展在你眼前。</DefaultText>
+[ZH] ​你来到一个岔路口。地道在这里分成三条，一条向左，一条向右，第三条则笔直向前延伸。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -194,7 +194,7 @@ A few paces past the entrance, the tunnel widens considerably.
       <DefaultText>[EN] At the end of the path, you find yourself facing a dead end. A pile of boulders and dirt has fallen into the passage, blocking your way.
 
 You notice gaps between some of the rocks, though these are too narrow to pass through.
-[ZH] ​在道路尽头，你发现你已无路可走。一堆巨石和泥土落入信道，堵住了道路。
+[ZH] ​在道路尽头，你发现你已无路可走。一堆巨石和泥土落入通道，堵住了道路。
 
 你发现岩石间的缺口，但是太窄了，无法穿过。</DefaultText>
       <FemaleText/>
@@ -207,14 +207,14 @@ You notice gaps between some of the rocks, though these are too narrow to pass t
 It hisses fearsomely at you, brandishing its fangs.
 [ZH] ​你深入地道，发现有只幼蛛附在洞穴墙壁上。
 
-它朝你嘶声着，挥动着尖牙。</DefaultText>
+它亮出尖牙，朝你发出骇人的嘶嘶声。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
     <Entry>
       <ID>29</ID>
       <DefaultText>[EN] You trudge gamely down the path, only to find that the cavern eventually comes to a dead stop. The only way forward is behind you.
-[ZH] ​你艰难得跋涉着，却发现洞穴到了尽头。唯一的道路只有回头。</DefaultText>
+[ZH] ​你鼓足干劲，艰难前行，却发现洞穴到了尽头。你只能原路返回。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -249,7 +249,7 @@ It hisses fearsomely at you, brandishing its fangs.
     <Entry>
       <ID>34</ID>
       <DefaultText>[EN] You find yourself at a crossroads, where the tunnel splits off in three directions. Two tunnels lead to the left and right, while the third stretches on ahead of you.
-[ZH] ​你发现自己身处岔口，地道裂成了3道，通往3个不同方向。两条地道一左一右，第三道则延展在你眼前。</DefaultText>
+[ZH] ​你来到一个岔路口。地道在这里分成三条，一条向左，一条向右，第三条则笔直向前延伸。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -284,7 +284,7 @@ It hisses fearsomely at you, brandishing its fangs.
     <Entry>
       <ID>39</ID>
       <DefaultText>[EN] Walking on, you come to a fork in the road. The tunnel splits here, curving away to the left and right. 
-[ZH] ​你继续前行，走至交叉路口。地道在此分割，弯曲得通向左右侧。</DefaultText>
+[ZH] ​你继续前行，来到一个岔路口。地道在这里分成两条，分别向左右两侧弯去。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -319,7 +319,7 @@ It hisses fearsomely at you, brandishing its fangs.
     <Entry>
       <ID>44</ID>
       <DefaultText>[EN] Walking on, you come to a fork in the road. The tunnel splits here, curving away to the left and right. 
-[ZH] ​你继续前行，走至交叉路口。地道在此分割，弯曲得通向左右侧。</DefaultText>
+[ZH] ​你继续前行，来到一个岔路口。地道在这里分成两条，分别向左右两侧弯去。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -361,7 +361,7 @@ It hisses fearsomely at you, brandishing its fangs.
     <Entry>
       <ID>50</ID>
       <DefaultText>[EN] Walking on, you come to a fork in the road. The tunnel splits here, curving away to the left and right. 
-[ZH] ​你继续前行，走至交叉路口。地道在此分割，弯曲得通向左右侧。</DefaultText>
+[ZH] ​你继续前行，来到一个岔路口。地道在这里分成两条，分别向左右两侧弯去。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -389,7 +389,7 @@ It hisses fearsomely at you, brandishing its fangs.
     <Entry>
       <ID>54</ID>
       <DefaultText>[EN] Walking on, you come to a fork in the road. The tunnel splits here, curving away to the left and right. 
-[ZH] ​你继续前行，走至交叉路口。地道在此分割，弯曲得通向左右侧。</DefaultText>
+[ZH] ​你继续前行，来到一个岔路口。地道在这里分成两条，分别向左右两侧弯去。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -417,7 +417,7 @@ It hisses fearsomely at you, brandishing its fangs.
     <Entry>
       <ID>58</ID>
       <DefaultText>[EN] Walking on, you come to a fork in the road. The tunnel splits here, curving away to the left and right. 
-[ZH] ​你继续前行，走至交叉路口。地道在此分割，弯曲得通向左右侧。</DefaultText>
+[ZH] ​你继续前行，来到一个岔路口。地道在这里分成两条，分别向左右两侧弯去。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -463,7 +463,7 @@ The long fangs narrowly miss, but during the desperate struggle that follows, th
     <Entry>
       <ID>65</ID>
       <DefaultText>[EN] Walking on, you come to a fork in the road. The tunnel splits here, curving away to the left and right. 
-[ZH] ​你继续前行，走至交叉路口。地道在此分割，弯曲得通向左右侧。</DefaultText>
+[ZH] ​你继续前行，来到一个岔路口。地道在这里分成两条，分别向左右两侧弯去。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -491,7 +491,7 @@ The long fangs narrowly miss, but during the desperate struggle that follows, th
     <Entry>
       <ID>69</ID>
       <DefaultText>[EN] Walking on, you come to a fork in the road. The tunnel splits here, curving away to the left and right. 
-[ZH] ​你继续前行，走至交叉路口。地道在此分割，弯曲得通向左右侧。</DefaultText>
+[ZH] ​你继续前行，来到一个岔路口。地道在这里分成两条，分别向左右两侧弯去。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -584,7 +584,7 @@ The long fangs narrowly miss, but during the desperate struggle that follows, th
       <DefaultText>[EN] You head down the tunnel- and nearly stumble headlong into a massive spider. You catch the glint of its mandibles as it rears. A claw-tipped leg smashes painfully across your temple. 
 
 You reel away, dazed, and the beast scuttles away into the darkness.
-[ZH] ​你深入地道——差点撞到一只巨型蜘蛛。你看到它下腭闪着的尖光。它那带尖爪的后肢击中了你的太阳穴。
+[ZH] ​你深入地道——差点撞到一只巨型蜘蛛。它昂起身子，你瞥见它的口器闪着寒光。它那带尖爪的后肢击中了你的太阳穴。
 
 你朝后跌倒，觉得头晕目眩，而那野兽已窜逃回黑暗深处。</DefaultText>
       <FemaleText/>
@@ -635,7 +635,7 @@ You reel away, dazed, and the beast scuttles away into the darkness.
     <Entry>
       <ID>89</ID>
       <DefaultText>[EN] Walking on, you come to a fork in the road. The tunnel splits here, curving away to the left and right. 
-[ZH] ​你继续前行，走至交叉路口。地道在此分割，弯曲得通向左右侧。</DefaultText>
+[ZH] ​你继续前行，来到一个岔路口。地道在这里分成两条，分别向左右两侧弯去。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -684,21 +684,21 @@ You reel away, dazed, and the beast scuttles away into the darkness.
     <Entry>
       <ID>96</ID>
       <DefaultText>[EN] Walking on, you come to a fork in the road. The tunnel splits here, curving away to the left and right. 
-[ZH] ​你继续前行，走至交叉路口。地道在此分割，弯曲得通向左右侧。</DefaultText>
+[ZH] ​你继续前行，来到一个岔路口。地道在这里分成两条，分别向左右两侧弯去。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
     <Entry>
       <ID>97</ID>
       <DefaultText>[EN] Walking on, you come to a fork in the road. The tunnel splits here, curving away to the left and right. 
-[ZH] ​你继续前行，走至交叉路口。地道在此分割，弯曲得通向左右侧。</DefaultText>
+[ZH] ​你继续前行，来到一个岔路口。地道在这里分成两条，分别向左右两侧弯去。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
     <Entry>
       <ID>98</ID>
       <DefaultText>[EN] You stumble upon a skeleton propped up against a small chest, tatters of its old clothes tell you this person may have been a miner.
-[ZH] ​你踩到一具靠着小箱子的骷髅，骨头上面的旧衣服暗示你这人可能是名矿工。</DefaultText>
+[ZH] ​你偶然发现一具倚着小箱子的骸骨。从残存的破旧衣物来看，死者可能是名矿工。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -747,7 +747,7 @@ You reel away, dazed, and the beast scuttles away into the darkness.
     <Entry>
       <ID>105</ID>
       <DefaultText>[EN] Walking on, you come to a fork in the road. The tunnel splits here, curving away to the left and right. 
-[ZH] ​你继续前行，走至交叉路口。地道在此分割，弯曲得通向左右侧。</DefaultText>
+[ZH] ​你继续前行，来到一个岔路口。地道在这里分成两条，分别向左右两侧弯去。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -796,7 +796,7 @@ You reel away, dazed, and the beast scuttles away into the darkness.
     <Entry>
       <ID>112</ID>
       <DefaultText>[EN] Walking on, you come to a fork in the road. The tunnel splits here, curving away to the left and right. 
-[ZH] ​你继续前行，走至交叉路口。地道在此分割，弯曲得通向左右侧。</DefaultText>
+[ZH] ​你继续前行，来到一个岔路口。地道在这里分成两条，分别向左右两侧弯去。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -915,14 +915,14 @@ You reel away, dazed, and the beast scuttles away into the darkness.
     <Entry>
       <ID>129</ID>
       <DefaultText>[EN] The floor rises sharply beneath your feet here, forcing you into a near-crawl. But it gives way just as sharply a short distance ahead.
-[ZH] ​脚下的地板忽然升起，使得你只能匍匐。但在一小段距离后，你发现了道路。</DefaultText>
+[ZH] ​脚下的地面陡然升高，逼得你几乎要趴下爬行。没走多远，地面又陡然下陷。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
     <Entry>
       <ID>130</ID>
       <DefaultText>[EN] You trudge briskly past a long, empty stretch of tunnel.
-[ZH] ​你敏捷地穿过长长的空地道。</DefaultText>
+[ZH] ​你快步穿过一段漫长而空旷的地道。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -950,7 +950,7 @@ You reel away, dazed, and the beast scuttles away into the darkness.
     <Entry>
       <ID>134</ID>
       <DefaultText>[EN] You hear faint rustling down the tunnel to your left, and the repetitive tap tap tap of bristly legs striking the cavern floor.
-[ZH] ​你听到左侧有轻微的瑟瑟声，以及粗硬肢干不断打击洞穴地面的敲击声。</DefaultText>
+[ZH] ​你听到左侧有轻微的窸窣声，还有长满硬毛的蛛腿敲在地面上的嗒嗒声。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -985,7 +985,7 @@ You reel away, dazed, and the beast scuttles away into the darkness.
     <Entry>
       <ID>139</ID>
       <DefaultText>[EN] A damp but not entirely unpleasant breeze flows towards you from the tunnel to your left.
-[ZH] ​一股潮湿、稍使人不快的微风从左侧地道吹向你。</DefaultText>
+[ZH] ​一股潮湿却不算难受的微风从左侧地道吹向你。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -1006,7 +1006,7 @@ You reel away, dazed, and the beast scuttles away into the darkness.
     <Entry>
       <ID>142</ID>
       <DefaultText>[EN] You hear faint rustling down the tunnel to your left, and the repetitive tap tap tap of bristly legs striking the cavern floor.
-[ZH] ​你听到左侧有轻微的瑟瑟声，以及粗硬肢干不断打击洞穴地面的敲击声。</DefaultText>
+[ZH] ​你听到左侧有轻微的窸窣声，还有长满硬毛的蛛腿敲在地面上的嗒嗒声。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -1027,14 +1027,14 @@ You reel away, dazed, and the beast scuttles away into the darkness.
     <Entry>
       <ID>145</ID>
       <DefaultText>[EN] Walking on, you come to a fork in the road. The tunnel splits here, curving away to the left and right. 
-[ZH] ​你继续前行，走至交叉路口。地道在此分割，弯曲得通向左右侧。</DefaultText>
+[ZH] ​你继续前行，来到一个岔路口。地道在这里分成两条，分别向左右两侧弯去。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
     <Entry>
       <ID>147</ID>
       <DefaultText>[EN] You see a faint light ahead as the tunnel comes to an end. You step clear of the burrow and onto the root-covered floor of the vithrack common house.
-[ZH] ​地道逐渐抵达尽头，你看到了一丝光亮。你绕过地洞，抵达地板上满是根茎的蛛人平房。</DefaultText>
+[ZH] ​地道逐渐抵达尽头，你看到了一丝光亮。你走出地洞，踏上蛛人活动室里布满树根的地面。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -1043,7 +1043,7 @@ You reel away, dazed, and the beast scuttles away into the darkness.
       <DefaultText>[EN] At the end of the path, you find yourself facing a dead end. A pile of boulders and dirt has fallen into the passage, blocking your way.
 
 You notice gaps between some of the rocks, though these are too narrow to pass through.
-[ZH] ​在道路尽头，你发现你已无路可走。一堆巨石和泥土落入信道，堵住了道路。
+[ZH] ​在道路尽头，你发现你已无路可走。一堆巨石和泥土落入通道，堵住了道路。
 
 你发现岩石间的缺口，但是太窄了，无法穿过。</DefaultText>
       <FemaleText/>
@@ -1052,7 +1052,7 @@ You notice gaps between some of the rocks, though these are too narrow to pass t
     <Entry>
       <ID>149</ID>
       <DefaultText>[EN] [Use a hammer and chisel to widen the crack.]
-[ZH] ​[使用锤凿加阔裂隙]</DefaultText>
+[ZH] ​[用锤子和凿子凿宽裂隙]</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -1068,7 +1068,7 @@ You notice gaps between some of the rocks, though these are too narrow to pass t
       <DefaultText>[EN] You chip determinedly away at the stone. After a long period of heavy toil, you manage to break one of the smaller boulders. 
 
 Several rocks tumble away, clearing a path just wide enough to pass through.
-[ZH] ​你坚定不移得凿着石头。经过长时间努力，你终于松动了其中一块小石块。
+[ZH] ​你一刻不停地凿着石头。经过长时间的苦干，你终于凿碎了其中一块较小的岩石。
 
 许多石头随之落下，露出了一条勉强能通过的窄道来。</DefaultText>
       <FemaleText/>
@@ -1079,7 +1079,7 @@ Several rocks tumble away, clearing a path just wide enough to pass through.
       <DefaultText>[EN] You chip determinedly away at the stone. After a long period of heavy toil, you manage to break one of the smaller boulders. 
 
 Several rocks tumble away, clearing a path just wide enough to pass through.
-[ZH] ​你坚定不移得凿着石头。经过长时间努力，你终于松动了其中一块小石块。
+[ZH] ​你一刻不停地凿着石头。经过长时间的苦干，你终于凿碎了其中一块较小的岩石。
 
 许多石头随之落下，露出了一条勉强能通过的窄道来。</DefaultText>
       <FemaleText/>
@@ -1109,14 +1109,14 @@ Several rocks tumble away, clearing a path just wide enough to pass through.
     <Entry>
       <ID>156</ID>
       <DefaultText>[EN] You step clear of the burrow, and found yourself back within the Stalwart mines.
-[ZH] ​你绕过地洞，发现自己又回到坚忍村采矿场。</DefaultText>
+[ZH] ​你走出地洞，发现自己又回到坚忍村采矿场。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
     <Entry>
       <ID>157</ID>
       <DefaultText>[EN] You see a faint light ahead as the tunnel comes to an end. You step clear of the burrow and onto the root-covered floor of the vithrack common house.
-[ZH] ​地道逐渐抵达尽头，你看到了一丝光亮。你绕过地洞，抵达地板上满是根茎的蛛人平房。</DefaultText>
+[ZH] ​地道逐渐抵达尽头，你看到了一丝光亮。你走出地洞，踏上蛛人活动室里布满树根的地面。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -1139,7 +1139,7 @@ Several rocks tumble away, clearing a path just wide enough to pass through.
       <DefaultText>[EN] Undeterred, you hiss back.
 
 The spiderling turns and flees into the darkness. 
-[ZH] ​你没被吓住，朝它嘶声回去。
+[ZH] ​你没被吓住，也朝它嘶了一声。
 
 幼蛛转身，逃回至黑暗处。</DefaultText>
       <FemaleText/>
@@ -1222,7 +1222,7 @@ The spiderling turns and flees into the darkness.
     <Entry>
       <ID>171</ID>
       <DefaultText>[EN] [Retrace your steps to the vithrack common house.]
-[ZH] ​[返回蛛人平房]</DefaultText>
+[ZH] ​[返回蛛人活动室]</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -1243,7 +1243,7 @@ The spiderling turns and flees into the darkness.
     <Entry>
       <ID>174</ID>
       <DefaultText>[EN] You find yourself at a crossroads, where the tunnel splits off in three directions. Two tunnels lead to the left and right, while the third stretches on ahead of you.
-[ZH] ​你发现自己身处岔口，地道裂成了3道，通往3个不同方向。两条地道一左一右，第三道则延展在你眼前。</DefaultText>
+[ZH] ​你来到一个岔路口。地道在这里分成三条，一条向左，一条向右，第三条则笔直向前延伸。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -1264,35 +1264,35 @@ The spiderling turns and flees into the darkness.
     <Entry>
       <ID>177</ID>
       <DefaultText>[EN] You hear faint rustling from just down the tunnel to your right, and the repetitive tap tap tap of bristly legs striking the cavern floor.
-[ZH] ​你听到右侧地道发着轻微的瑟瑟声，以及粗硬肢干不断打击洞穴地面的敲击声。</DefaultText>
+[ZH] ​你听到右侧地道发着轻微的窸窣声，还有长满硬毛的蛛腿敲在地面上的嗒嗒声。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
     <Entry>
       <ID>178</ID>
       <DefaultText>[EN] You hear faint rustling from just down the tunnel to your right, and the repetitive tap tap tap of bristly legs striking the cavern floor.
-[ZH] ​你听到右侧地道发着轻微的瑟瑟声，以及粗硬肢干不断打击洞穴地面的敲击声。</DefaultText>
+[ZH] ​你听到右侧地道发着轻微的窸窣声，还有长满硬毛的蛛腿敲在地面上的嗒嗒声。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
     <Entry>
       <ID>179</ID>
       <DefaultText>[EN] You hear faint rustling down the tunnel to your left, and the repetitive tap tap tap of bristly legs striking the cavern floor.
-[ZH] ​你听到左侧有轻微的瑟瑟声，以及粗硬肢干不断打击洞穴地面的敲击声。</DefaultText>
+[ZH] ​你听到左侧有轻微的窸窣声，还有长满硬毛的蛛腿敲在地面上的嗒嗒声。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
     <Entry>
       <ID>180</ID>
       <DefaultText>[EN] A damp but not entirely unpleasant breeze flows towards you from the tunnel to your left.
-[ZH] ​一股潮湿、稍使人不快的微风从左侧地道吹向你。</DefaultText>
+[ZH] ​一股潮湿却不算难受的微风从左侧地道吹向你。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
     <Entry>
       <ID>181</ID>
       <DefaultText>[EN] A damp but not entirely unpleasant breeze flows towards you from the tunnel to your left.
-[ZH] ​一股潮湿、稍使人不快的微风从左侧地道吹向你。</DefaultText>
+[ZH] ​一股潮湿却不算难受的微风从左侧地道吹向你。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -1341,7 +1341,7 @@ The spiderling turns and flees into the darkness.
     <Entry>
       <ID>188</ID>
       <DefaultText>[EN] A damp but not entirely unpleasant breeze flows towards you from the tunnel to your left.
-[ZH] ​一股潮湿、稍使人不快的微风从左侧地道吹向你。</DefaultText>
+[ZH] ​一股潮湿却不算难受的微风从左侧地道吹向你。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -1376,7 +1376,7 @@ The spiderling turns and flees into the darkness.
     <Entry>
       <ID>193</ID>
       <DefaultText>[EN] A damp but not entirely unpleasant breeze flows towards you from the tunnel to your left.
-[ZH] ​一股潮湿、稍使人不快的微风从左侧地道吹向你。</DefaultText>
+[ZH] ​一股潮湿却不算难受的微风从左侧地道吹向你。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -1390,7 +1390,7 @@ The spiderling turns and flees into the darkness.
     <Entry>
       <ID>195</ID>
       <DefaultText>[EN] A damp but not entirely unpleasant breeze flows towards you from the tunnel to your left.
-[ZH] ​一股潮湿、稍使人不快的微风从左侧地道吹向你。</DefaultText>
+[ZH] ​一股潮湿却不算难受的微风从左侧地道吹向你。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -1404,14 +1404,14 @@ The spiderling turns and flees into the darkness.
     <Entry>
       <ID>197</ID>
       <DefaultText>[EN] Walking on, you come to a fork in the road. The tunnel splits here, curving away to the left and right. 
-[ZH] ​你继续前行，走至交叉路口。地道在此分割，弯曲得通向左右侧。</DefaultText>
+[ZH] ​你继续前行，来到一个岔路口。地道在这里分成两条，分别向左右两侧弯去。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
     <Entry>
       <ID>198</ID>
       <DefaultText>[EN] Walking on, you come to a fork in the road. The tunnel splits here, curving away to the left and right. 
-[ZH] ​你继续前行，走至交叉路口。地道在此分割，弯曲得通向左右侧。</DefaultText>
+[ZH] ​你继续前行，来到一个岔路口。地道在这里分成两条，分别向左右两侧弯去。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>

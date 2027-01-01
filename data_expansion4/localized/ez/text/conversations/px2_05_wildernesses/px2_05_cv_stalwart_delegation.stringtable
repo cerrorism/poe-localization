@@ -110,9 +110,9 @@ One of the delegates points an accusing finger at another, a woman standing apar
       <DefaultText>[EN] With desperate speed, the woman suddenly lunges sidelong, towards a nearby rack - and seizes a dagger lying there.
 
 She sets the blade to her own throat.
-[ZH] ​那女子突然绝望地向旁边的架子扑去——并抓起那里的一把匕首。
+[ZH] ​女子突然拼命朝旁边的架子扑去，一把抓起架上的匕首。
 
-她将刀刃刺进自己的喉咙。</DefaultText>
+她将刀刃抵住自己的喉咙。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -276,9 +276,9 @@ Under the brute terror of death, you find a comforting thread of resolve, of sat
       <DefaultText>[EN] Unseen to all but yourself, the dying woman's soul essence coils in thin wisps about her body. It only grows brighter as her corpse stills.
 
 The remaining delegates stare in horror at her pooling blood.
-[ZH] ​除了你以外，无人可见，一缕缕微弱的灵魂精粹盘绕在这名垂死女子的躯体四周。随着她尸体的静止，这些光芒却愈发明亮。
+[ZH] ​垂死的女子周身缭绕着一缕缕灵魂精粹。只有你看得见。她的身体渐渐静止，那些细丝却越来越亮。
 
-其余的使节惊恐地望着她流淌出的鲜血。</DefaultText>
+其余使节惊恐地盯着她身下越积越多的鲜血。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -294,9 +294,9 @@ The remaining delegates stare in horror at her pooling blood.
       <DefaultText>[EN] The words jar you loose from the memory, flinging you back into the moment of the woman's death, and then into your own skin.
 
 But traces of her memory join yours - you know the path to the abbey to which she was to return, buried in the mountains to the north.
-[ZH] ​这些话语将你从记忆中猛然甩回，回到女人的临终时刻，接着回到你自己的身体之中。
+[ZH] ​这些话将你猛地拽出记忆，甩回女子临死的那一刻，接着又把你抛回自己的身体。
 
-但她的记忆有一部分与你融合——你现在知道她原本要返回的修道院之路，那座修道院位于北方群山之中，被埋藏于其中。</DefaultText>
+她的一部分记忆却留在了你脑海中。她原本要回的修道院藏在北方群山深处，如今你知道该怎么走了。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -310,7 +310,7 @@ But traces of her memory join yours - you know the path to the abbey to which sh
     <Entry>
       <ID>46</ID>
       <DefaultText>[EN] "She was sent to drive out the Readcerans."
-[ZH] ​“她是被派来赶走瑞德赛拉斯人。”</DefaultText>
+[ZH] ​“有人派她来赶走瑞德赛拉斯人。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -324,7 +324,7 @@ But traces of her memory join yours - you know the path to the abbey to which sh
     <Entry>
       <ID>48</ID>
       <DefaultText>[EN] [Examine your surroundings.] 
-[ZH] ​[检查你的周围]</DefaultText>
+[ZH] ​[观察四周]</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -534,7 +534,7 @@ The delegate points to the dead woman.
     <Entry>
       <ID>81</ID>
       <DefaultText>[EN] "What, another one? Gods, it feels like everyone on Eora is after the Battery now."
-[ZH] ​“什么，又一个？天啊，感觉像是现在全艾欧拉的所有人都与要塞为敌。”</DefaultText>
+[ZH] ​“什么，又一支军队？天哪，怎么感觉整个艾欧拉的人都在打要塞的主意？”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -639,7 +639,7 @@ The delegate points to the dead woman.
     <Entry>
       <ID>96</ID>
       <DefaultText>[EN] "I'll get in without getting spotted."
-[ZH] ​“我会不被发现的潜入进去。”</DefaultText>
+[ZH] ​“我会悄悄潜进去，不让人发现。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -653,7 +653,7 @@ The delegate points to the dead woman.
     <Entry>
       <ID>98</ID>
       <DefaultText>[EN] "He's an aumaua, like you- and very polite, considering he's apparently the leader of some fanatical sect."
-[ZH] ​“他是个海裔，和你一样——而且相当有礼貌，考虑到他好像是某个狂热教派的领袖。”</DefaultText>
+[ZH] ​“他和你一样是个海裔。看他似乎是某个狂热教派的头目，待人倒是出奇地客气。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -667,7 +667,7 @@ The delegate points to the dead woman.
     <Entry>
       <ID>100</ID>
       <DefaultText>[EN] "He's an aumaua. Tall fellow. Very polite, considering he's apparently the leader of some fanatical sect."
-[ZH] ​“他是个海裔，十分高大。相当有礼貌，考虑到他好像是某个狂热教派的领袖。”</DefaultText>
+[ZH] ​“他是个海裔，高个子。看他似乎是某个狂热教派的头目，待人倒是出奇地客气。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>

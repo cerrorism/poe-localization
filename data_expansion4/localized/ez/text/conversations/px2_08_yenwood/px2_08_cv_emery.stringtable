@@ -6,7 +6,7 @@
     <Entry>
       <ID>2</ID>
       <DefaultText>[EN] "Now that the sheep have been herded from their pen, you and I can conduct our business, unfortunate as it may be."
-[ZH] “碍事的人都滚蛋了，咱们可以谈正事了。”</DefaultText>
+[ZH] “既然羊群都赶出圈了，你我也该办正事了，虽说这事不怎么愉快。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -48,7 +48,7 @@
     <Entry>
       <ID>8</ID>
       <DefaultText>[EN] "And I you." She grins. "I'll admit, you seem quite... interesting. Alas, duty calls." 
-[ZH] “还有你。”她笑道。“我承认，你看上去……很有趣。很抱歉，职责所在。”</DefaultText>
+[ZH] “我也记得你。”她咧嘴一笑。“我得承认，你看起来挺……有意思的。可惜，职责所在。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -62,7 +62,7 @@
     <Entry>
       <ID>10</ID>
       <DefaultText>[EN] She scoffs. "I'm a professional. Dead townsfolk tend to draw unwanted attention."
-[ZH] 她嘲笑道。“我是一名专家。死者的尸体可是会引来不必要的关注。”</DefaultText>
+[ZH] 她嗤笑一声。“我可是个行家。死几个镇民会招来不必要的注意。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -104,21 +104,21 @@
     <Entry>
       <ID>16</ID>
       <DefaultText>[EN] "Lord Gathbin's orders. You don't dare disobey."
-[ZH] “这是加斯宾领主的命令。你不可违逆。”</DefaultText>
+[ZH] “加斯宾领主的命令。谁敢违抗？”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
     <Entry>
       <ID>17</ID>
       <DefaultText>[EN] "Gathbin sounds like a terrible employer. Why keep working for him?"
-[ZH] “加斯宾听上去不像是个好老板。为什呢你还要继续为他卖命？”</DefaultText>
+[ZH] “加斯宾听起来是个糟透了的雇主。为什么还要替他卖命？”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
     <Entry>
       <ID>18</ID>
       <DefaultText>[EN] "Can't leave." She shakes her head. "Lord Gathbin would hurt family. Friends."
-[ZH] “这也是没有办法。”她摇了摇头。“加斯宾领主会以家人、朋友的性命来要挟。”</DefaultText>
+[ZH] “走不了。”她摇了摇头。“加斯宾领主会对我的家人下手。还有朋友。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -161,16 +161,16 @@
     <Entry>
       <ID>23</ID>
       <DefaultText>[EN] "The man is swine, albeit noble, wealthy swine." Her lip curls in feigned disgust. "Were I to do it again, I doubt I'd have taken in with him. But, what's done is done. And Lord Gathbin is as ruthless as he is arrogant. He'll go to great lengths to avenge a betrayal."
-[ZH] “这个人是头猪，不过是头很富有的猪。”她的嘴角露出一丝厌恶。“如果再给我一个选择，我也不知道会不会站在他这边。但事情已经这样了。现在说什么都没有用了。加斯宾领主不仅无情而且很自大。他不会放过背叛他的人。”</DefaultText>
+[ZH] “那家伙就是头猪，虽说是头出身高贵、家财万贯的猪。”她故作嫌恶地撇了撇嘴。“要能重来，我大概不会跟着他干。可事已至此。加斯宾领主有多傲慢，就有多狠毒。谁背叛了他，他会不惜一切代价报复。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
     <Entry>
       <ID>24</ID>
       <DefaultText>[EN] "A better life, serving an honorable lord."
-[ZH] “一个更好的生活，为一个更高尚的领主效力。”</DefaultText>
+[ZH] “为一位正直的领主效力，过上更好的日子。”</DefaultText>
       <FemaleText>[EN] "A better life, working for an honorable lady."
-[ZH] “一个更好的生活，为一个更高尚的女主人效力。”</FemaleText>
+[ZH] “为一位正直的女领主效力，过上更好的日子。”</FemaleText>
       <GenderNeutralText/>
     </Entry>
     <Entry>
@@ -218,14 +218,14 @@
     <Entry>
       <ID>31</ID>
       <DefaultText>[EN] "I like it. Nobody gets hurt, especially me, and everyone seems to get what they want. All right - I agree to your proposal." She holsters her pistol.
-[ZH] “我觉得不错。没人会受伤，尤其是我没有受伤。而且所有人似乎都得到了想要的东西。好吧，我接受你的提议。”她收起了她的手枪。</DefaultText>
+[ZH] “我喜欢这主意。没人受伤，尤其是我。看样子大家都能如愿。好，我答应你。”她把手枪收回枪套。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
     <Entry>
       <ID>32</ID>
       <DefaultText>[EN] "It's a pretty flimsy story, but given your reputation, I'm willing to take a chance on you." She holsters her pistol.
-[ZH] “这个故事有点不靠谱，不过它与你的名声很相符。我愿意赌一把。”她收起了她的手枪。</DefaultText>
+[ZH] “这说辞可站不住脚。不过冲着你的名声，我愿意赌一把。”她把手枪收回枪套。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -283,23 +283,23 @@
       <DefaultText>[EN] The woman leading the armed group lowers her cowl with one hand while keeping the other on a pistol tucked into her belt. 
 
 You immediately recognize Gathbin's captain.
-[ZH] 带头的女人用一只手放下自己的帽子，另一只手放在要带上的枪上。
+[ZH] 领头的女人一手拉下兜帽，另一只手仍按在腰带间的手枪上。
 
-你立即认出了她就是加斯宾的队长。</DefaultText>
+你一眼就认出她是加斯宾手下的队长。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
     <Entry>
       <ID>41</ID>
       <DefaultText>[EN] "And I you." She grins. "I'll admit, with your reputation, I expected someone a little... taller."
-[ZH] “你和我。”她笑道。“我得承认，根据你的名声，我还以为你会……高一点呢。”</DefaultText>
+[ZH] “我也记得你。”她咧嘴一笑。“说实话，听了你那些事迹，我本以为你会……再高那么一点。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
     <Entry>
       <ID>42</ID>
       <DefaultText>[EN] "And I you." She grins. "The whole 'essence of a god thing' tends to be easily remembered. I must say, you wear it well."
-[ZH] “你和我。”她笑道。“所谓的‘神之灵魂精粹’真是让人难忘。我承认，你做得很不错。”</DefaultText>
+[ZH] “我也记得你。”她咧嘴一笑。“身上带着神明的精粹，想忘都难。不得不说，这模样挺衬你。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>

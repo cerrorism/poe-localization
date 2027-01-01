@@ -34,7 +34,7 @@
     <Entry>
       <ID>5</ID>
       <DefaultText>[EN] "What do you know about the victim, Sameth?" 
-[ZH] “你有多了解受害者，萨梅斯？”</DefaultText>
+[ZH] “关于受害人萨梅斯，你知道些什么？”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -83,14 +83,14 @@
     <Entry>
       <ID>13</ID>
       <DefaultText>[EN] "Don't know him so well. Certainly never pegged him for a killer. I'd say you're better off questioning him yourself. See if he'll tell you where he stashed the corpses."
-[ZH] “不是很了解他。从没识破他是个杀手。我得说，你最好亲自去问问他。看看他是否会告诉你他把尸体藏在哪里。”</DefaultText>
+[ZH] “不是很了解他。真没想到他会杀人。我得说，你最好亲自去问问他。看看他是否会告诉你他把尸体藏在哪里。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
     <Entry>
       <ID>14</ID>
       <DefaultText>[EN] "Looks like it. We found Gamel by the body of another miner, Sameth. But that's not quite the end of it."
-[ZH] “看看这个。我们在另一个矿工盖梅尔的尸体旁边发现了萨梅斯。但事情还没结束。”</DefaultText>
+[ZH] “看样子是。我们发现盖梅尔时，他就在另一个矿工萨梅斯的尸体旁边。但事情还没结束。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -104,7 +104,7 @@
     <Entry>
       <ID>17</ID>
       <DefaultText>[EN] "I need someone to look into it for me. I've got my hands full just trying to keep this place from falling apart. You find out what's happened to my miners, and I'll set aside a cut of our next payment for you."
-[ZH] “我需要有人帮我进行调查。我已经为了防止这个地方变得四分五裂已经忙得焦头烂额了。如果你查出我的矿工发生了什么，我会拨一些我们的款项给你。”</DefaultText>
+[ZH] “我需要有人帮我进行调查。光是维持这里的运转就够我忙的了。你要是能查清矿工们的遭遇，等下笔款子到了，我就分你一份。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -132,7 +132,7 @@
     <Entry>
       <ID>21</ID>
       <DefaultText>[EN] "Nesta mentioned someone would be coming along."
-[ZH] “奈斯塔说过有人回来。”</DefaultText>
+[ZH] “奈斯塔说过会有人来。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -174,14 +174,14 @@
     <Entry>
       <ID>28</ID>
       <DefaultText>[EN] "Tell me about this murder."
-[ZH] “跟我说说凶手的事情。”</DefaultText>
+[ZH] “跟我说说这桩谋杀案。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
     <Entry>
       <ID>31</ID>
       <DefaultText>[EN] "Not one for small talk, I see."
-[ZH] “说来话长了。”</DefaultText>
+[ZH] “看来你不喜欢闲聊。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -251,21 +251,21 @@
     <Entry>
       <ID>41</ID>
       <DefaultText>[EN] "We've lost quite a few miners recently. Most just vanished. Sameth's the first corpse to stick around. We may have caught Gamel, but we haven't been able to find the bodies."
-[ZH] “最近我们失去了不少矿工。大多数直接失踪了。萨梅斯的尸体是一开始出现的。我们可能抓到过盖梅尔，但是我们一直没能找到他的尸体。”</DefaultText>
+[ZH] “最近我们已经少了好几名矿工。大多是就这么消失不见了。萨梅斯是第一具留下的尸体。我们总算抓到了盖梅尔，但其他人的遗体到现在还没找到。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
     <Entry>
       <ID>42</ID>
       <DefaultText>[EN] "A lot better now that you've helped us along. We've reinforced some of the supports, in case the tremors get worse, but otherwise these mines are fully operational."
-[ZH] “有了你的帮助，情况好多了。我们加派了些人手，以防震动变大，不过这些矿井眼下也都在全力运作。”</DefaultText>
+[ZH] “有了你的帮助，情况好多了。我们加固了一些支架，以防震动变大，不过这些矿井眼下也都在全力运作。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
     <Entry>
       <ID>43</ID>
       <DefaultText>[EN] "The beasts aren't going away anytime soon. Now that Gamel's gone and killed somebody, folks are probably starting to think we should just abandon these tunnels again."
-[ZH] “野兽短时间内是不会离开的。既然盖梅尔跑了并杀了某个人，大家或许会开始想，我们应该再次遗弃这些地道算了。”</DefaultText>
+[ZH] “野兽短时间内是不会离开的。现在盖梅尔又杀了人，大家或许会开始想，我们应该再次遗弃这些地道算了。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -321,7 +321,7 @@
     <Entry>
       <ID>51</ID>
       <DefaultText>[EN] "I know it's not what you signed on for, but those Vithrack have to go. These mines are too important to Stalwart now."
-[ZH] “我知道你受雇不是做这些的，但是那些蛛人别虚必须离开。这些矿井对坚忍村来说非常重要。”</DefaultText>
+[ZH] “我知道你受雇不是做这些的，但是那些蛛人必须得清走。这些矿井对坚忍村来说非常重要。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -349,7 +349,7 @@
     <Entry>
       <ID>55</ID>
       <DefaultText>[EN] "I found a Vithrack colony underneath the mines. A malicious fungus infected their people. The spore was behind all these attacks and disappearances."
-[ZH] “我发现蛛人的殖民地就在矿井之下。一种恶毒的霉菌感染了蛛人。这一切的幕后主使就是孢子，而它们都消失了。”</DefaultText>
+[ZH] “我发现蛛人的殖民地就在矿井之下。一种恶毒的霉菌感染了蛛人。所有这些袭击和失踪事件，都是那只孢子怪一手造成的。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -370,7 +370,7 @@
     <Entry>
       <ID>58</ID>
       <DefaultText>[EN] "Which leaves me with the decision of what to do with Gamel."
-[ZH] “这也让我决定该怎么处理盖梅尔。”</DefaultText>
+[ZH] “那我还得决定怎么处置盖梅尔。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -419,14 +419,14 @@
     <Entry>
       <ID>65</ID>
       <DefaultText>[EN] "Murder tends to be inconvenient."
-[ZH] “凶手想要引起麻烦。”</DefaultText>
+[ZH] “出了人命，总免不了有点麻烦。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
     <Entry>
       <ID>66</ID>
       <DefaultText>[EN] "Folks in Stalwart have their share of feuds and arguments, but this is something else." 
-[ZH] “坚忍村的人民都加入到憎恨与争论中，但是这是另外一码事。”</DefaultText>
+[ZH] “坚忍村的人也免不了吵架结仇，可这是另一回事。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -440,7 +440,7 @@
     <Entry>
       <ID>68</ID>
       <DefaultText>[EN] "What do you know about the victim, Sameth?" 
-[ZH] “你有多了解受害者，萨梅斯？”</DefaultText>
+[ZH] “关于受害人萨梅斯，你知道些什么？”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -461,7 +461,7 @@
     <Entry>
       <ID>71</ID>
       <DefaultText>[EN] "Don't know him so well. Certainly never pegged him for a killer. I'd say you're better off questioning him yourself. See if he'll tell you where he stashed the corpses."
-[ZH] “不是很了解他。从没识破他是个杀手。我得说，你最好亲自去问问他。看看他是否会告诉你他把尸体藏在哪里。”</DefaultText>
+[ZH] “不是很了解他。真没想到他会杀人。我得说，你最好亲自去问问他。看看他是否会告诉你他把尸体藏在哪里。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -587,7 +587,7 @@
     <Entry>
       <ID>91</ID>
       <DefaultText>[EN] "Well, if you're half as good as they say, we could definitely use your help."
-[ZH] “唔，如果你由他们说的一半那么厉害，我们肯定就会让你帮忙了。”</DefaultText>
+[ZH] “唔，如果你有传言中一半的本事，我们肯定就会让你帮忙了。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>

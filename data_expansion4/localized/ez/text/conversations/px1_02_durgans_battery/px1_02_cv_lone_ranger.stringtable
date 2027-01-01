@@ -6,7 +6,7 @@
     <Entry>
       <ID>1</ID>
       <DefaultText>[EN] "Hello, there. Always good to see more kith on the road. You can relax, for the time being - Ingot here will let me know if any ogres come up on us."
-[ZH] ​“嘿，你好啊。能在路上碰到其他人类真好。眼下这段时间里，你可以放松——英格会提醒我们有没有巨魔过来。”</DefaultText>
+[ZH] ​“嘿，你好啊。路上能碰到别的旅人总是好事。眼下这段时间里，你可以放松——英格会提醒我们有没有巨魔过来。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -90,14 +90,14 @@
     <Entry>
       <ID>13</ID>
       <DefaultText>[EN] "Name's Taragaer. I come up to Stalwart sometimes to trade. Nothing fancy, like Yduran has. Just supplies, ingredients."
-[ZH] ​“我叫塔拉伽。我有时会到坚忍村做生意。我的货都很普通，和依德兰的差不多。就是些补给品和原材料。”</DefaultText>
+[ZH] ​“我叫塔拉伽。我有时会到坚忍村做生意。我这儿可没有依德兰手里那些高档货。就是些补给品和原材料。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
     <Entry>
       <ID>14</ID>
       <DefaultText>[EN] "Came out here to get some air after the raid. Never been much of one for towns."
-[ZH] ​“在那场袭击后我出来透透气。走过了这么多城镇，这还是头一遭。”</DefaultText>
+[ZH] ​“在那场袭击后我出来透透气。我一向不大喜欢待在镇子里。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -111,7 +111,7 @@
     <Entry>
       <ID>16</ID>
       <DefaultText>[EN] "Don't go too far north, though. Got bandits crawling all over the road into the pass."
-[ZH] ​“不要向北深入过多。那里都是强盗猖獗的地段。”</DefaultText>
+[ZH] ​“不过别往北走太远。通往山口的路上到处是强盗。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -125,14 +125,14 @@
     <Entry>
       <ID>18</ID>
       <DefaultText>[EN] "Sure do. Most of the caravans have to take the one road down into the pass. Group of bandits set up shop just north of here, before the bend."
-[ZH] ​“当然知道。绝大部分商队不得不走这唯一的一条路。有几群强盗就在北边转弯前设卡，等着商队经过。”</DefaultText>
+[ZH] ​“当然知道。绝大部分商队不得不走这唯一的一条路。有一伙强盗就在北边转弯前设卡，等着商队经过。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
     <Entry>
       <ID>19</ID>
       <DefaultText>[EN] "They'll just take a toll on good days, your head most others. I keep clear of them, myself, and they don't usually come down the mountain."
-[ZH] ​“他们只是收取一些过路费。我是不会去招惹他们的，他们通常也不会下山来。”</DefaultText>
+[ZH] ​“运气好，他们只收过路费。可大多数时候，他们收的是你的人头。我是不会去招惹他们的，他们通常也不会下山来。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -146,14 +146,14 @@
     <Entry>
       <ID>21</ID>
       <DefaultText>[EN] "Sorry, no. Guess me and him never got around to trading. I bet someone in Stalwart could tell you, if he's a local." 
-[ZH] ​“不好意思，我不知道，估计我在这儿附近从来没碰见过他。如果他是本地人的话，我敢打赌坚忍村中肯定有人认识他。”</DefaultText>
+[ZH] ​“不好意思，我不知道，我想我没跟他做过买卖。如果他是本地人的话，我敢打赌坚忍村中肯定有人认识他。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
     <Entry>
       <ID>22</ID>
       <DefaultText>[EN] "Do you know anything about the caravan that came through here recently?" 
-[ZH] ​“你知道什么关于那个最近经过这里的那个商队的事情吗？”</DefaultText>
+[ZH] ​“最近有支商队打这儿经过，你知道些什么吗？”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -162,7 +162,7 @@
       <DefaultText>[EN] "Saw what was left of it, anyway. You can find a few of the wagons just up the steps, if you head toward the Battery." 
 
 He points to the northwest.
-[ZH] ​“起码，我见过它所剩下的残骸。如果你往要塞去的话，应该可以看见一些散落的货车。”
+[ZH] ​“起码，我见过它所剩下的残骸。朝要塞的方向走，上了台阶就能看见几辆货车。”
 
 他指向西北。</DefaultText>
       <FemaleText/>

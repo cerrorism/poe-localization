@@ -6,7 +6,7 @@
     <Entry>
       <ID>1</ID>
       <DefaultText>[EN] Columns of water rise up from the pool in front of you, shifting and writhing, whipping air around them in a vortex.
-[ZH] 水池前，数道水柱直冲而起，翻腾扭动，将气流搅成漩涡。</DefaultText>
+[ZH] 你面前的池子里腾起数道水柱，翻腾扭动，将周围的空气搅成漩涡。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -41,7 +41,7 @@
     <Entry>
       <ID>6</ID>
       <DefaultText>[EN] "I didn't expect it to be easy."
-[ZH] “我并没有期待它会很容易。”</DefaultText>
+[ZH] “我本来就没指望能有多轻松。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -62,7 +62,7 @@
     <Entry>
       <ID>10</ID>
       <DefaultText>[EN] "Running through the core of this rock is a large growth of crystal. You will know it when you see it."
-[ZH] “这巨岩洞深处生长着一株巨大的水晶，你见到时自会明白。”</DefaultText>
+[ZH] “这块巨岩的核心贯穿着一大片晶体。一见到它，你就会明白。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -104,7 +104,7 @@
     <Entry>
       <ID>16</ID>
       <DefaultText>[EN] "Strike the crystal with Abydon's hammer. The Eyeless will wake and come to its call. Join in striking the crystal."
-[ZH] “用亚拜登之锤击打水晶。无眼使徒会被唤醒，跟着一起砸。”</DefaultText>
+[ZH] “用亚拜登之锤敲击水晶。无眼使徒会苏醒，循着锤声而来，和你一起敲击水晶。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -146,7 +146,7 @@
     <Entry>
       <ID>22</ID>
       <DefaultText>[EN] "They will not attack as long as they are fixated on the sound of Abydon's hammer. But that is where the problem lies."
-[ZH] “只要它们被亚拜登之锤的声音牢牢着吸引注意，它们就不会攻击。但这就是问题所在。”</DefaultText>
+[ZH] “只要亚拜登之锤的声音还吸引着它们，它们就不会攻击你。可问题也恰恰在这里。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -195,7 +195,7 @@
     <Entry>
       <ID>31</ID>
       <DefaultText>[EN] "What has to be done has not changed. That you are so close makes it more likely you will accept it."
-[ZH] “必须做的事并没有改变。你已经如此地接近了，这使得你更可能会接受它。”</DefaultText>
+[ZH] “你必须做的事始终没变。只是如今你离目标仅一步之遥，自然更容易接受。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -216,7 +216,7 @@
     <Entry>
       <ID>34</ID>
       <DefaultText>[EN] "The Eyeless cannot be reasoned with or fled from. One day, not far from now, they would kill you and level the Dyrwood."
-[ZH] “无眼使徒既不能沟通，也逃不掉。不久之后，它们就会杀了你，还会把鹿林夷平。”</DefaultText>
+[ZH] “你既没法跟无眼使徒讲道理，也逃不过它们的追杀。用不了多久，它们就会杀了你，夷平鹿林。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -255,16 +255,16 @@
       <DefaultText>[EN] "I have realized it is best that they should be ended, for within each of them is a small piece of Abydon himself.
 
 "Upon their deaths those fragments and the memories they contain will be safely dispersed."
-[ZH] “我已经明白，它们必须被终结，因为它们体内都有亚拜登的一小片碎片。
+[ZH] “我如今才明白，最好还是让它们灭亡，因为每个无眼使徒体内都有亚拜登本人的一小块碎片。
 
-“等它们死去，这些碎片和里面的记忆才会散开，真正安息。”</DefaultText>
+它们死后，那些碎片和其中的记忆就会消散，不再构成威胁。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
     <Entry>
       <ID>40</ID>
       <DefaultText>[EN] "YEARS?!"
-[ZH] “年？！”</DefaultText>
+[ZH] “好几年？！”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -320,7 +320,7 @@
     <Entry>
       <ID>48</ID>
       <DefaultText>[EN] "Bah - a tidy ending for the sea queen! But we'll write our own! Right?"
-[ZH] “呸——一个对海女王而言很干净的结局！但我们会书写我们自己的结局！对吧？”</DefaultText>
+[ZH] “呸，海后倒是落了个干净利落！可咱们的结局得由咱们自己写，对吧？”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -348,21 +348,21 @@
     <Entry>
       <ID>52</ID>
       <DefaultText>[EN] "Ain't that convenient."
-[ZH] “没那么方便。”</DefaultText>
+[ZH] “这可真省事啊。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
     <Entry>
       <ID>53</ID>
       <DefaultText>[EN] "A great sacrifice for a greater good."
-[ZH] “一个为了更伟大的目标的伟大的牺牲。”</DefaultText>
+[ZH] “为了更大的福祉，做出巨大的牺牲。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
     <Entry>
       <ID>54</ID>
       <DefaultText>[EN] "A clean slate for us and the world? Maybe that's not such a bad thing."
-[ZH] “对我们和世界的一次彻底清洗吗？也许，那不是一件多坏的事。”</DefaultText>
+[ZH] “我们和这世界都能从头来过？或许也没那么糟。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -383,7 +383,7 @@
     <Entry>
       <ID>57</ID>
       <DefaultText>[EN] A column of water rises up from the pool in front of you, shifting and writhing, whipping air around it in a vortex.
-[ZH] 水池前，一道水柱直冲而起，翻腾扭动，将气流搅成漩涡。</DefaultText>
+[ZH] 你面前的池子里腾起一道水柱，翻腾扭动，将周围的空气搅成漩涡。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>

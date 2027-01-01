@@ -20,7 +20,7 @@
     <Entry>
       <ID>3</ID>
       <DefaultText>[EN] "My thoughts wander often to the lost builders of this fortress we seek. They were erased from the world."
-[ZH] “我时常想到这座我们在寻找的要塞的已经消失的建造者。他们被从世界抹去了。”</DefaultText>
+[ZH] “我时常想起建造那座要塞的人。我们还在寻找那座要塞，建造它的人却已从世上消失了。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -306,7 +306,7 @@ Zahua speaks as one recalling a fantastic dream.
 He runs his fingers over the puckered remnants of a gash on his left forearm.
 [ZH] “他们看到这么多的伤疤，心想伤疤之下的这个人为什么没被打垮？”
 
-他用手指了下它前臂上的一条深深的切口。</DefaultText>
+他用手指抚过左前臂上一道皱起的旧伤疤。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -327,14 +327,14 @@ He runs his fingers over the puckered remnants of a gash on his left forearm.
     <Entry>
       <ID>46</ID>
       <DefaultText>[EN] "The malcachoa? At any time, it is rare that I have not eaten some."
-[ZH] “马卡菇么？任何时刻，都很少见到我没有吃一些。”</DefaultText>
+[ZH] “马卡菇？你什么时候见我没吃过几朵？”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
     <Entry>
       <ID>47</ID>
       <DefaultText>[EN] "When you first try it, it seems a beautiful fantasy. You see colors you have never seen, meet creatures that are not there."
-[ZH] “当你第一尝试的时候，它就像是美好的幻想。你可以看到从未见过的颜色，遇见不存在那里的生物。”</DefaultText>
+[ZH] “初尝时，眼前仿佛展开一场美梦。你会看见从未见过的颜色，遇到本不在那里的生灵。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -415,7 +415,7 @@ He leans in conspiratorially.
     <Entry>
       <ID>59</ID>
       <DefaultText>[EN] "All that time spent dreaming, and I had not thought to prepare. I was lazy, uncoordinated, overweight."
-[ZH] “我光顾著作梦，根本没好好准备。我那时懒散、笨拙，还超重。”</DefaultText>
+[ZH] “我光顾着做梦，根本没好好准备。我那时懒散、笨拙，还超重。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -489,7 +489,7 @@ The last word twists his mouth as though he'd eaten something spoiled.
     <Entry>
       <ID>73</ID>
       <DefaultText>[EN] "So the timing was right. The next day they brought me before Ixepillo, the great master of the Nalpazca, and I became his pupil."
-[ZH] “所以时机正好。隔天他们就把我带到灵现的大师伊舍匹罗，我成了他的弟子。”</DefaultText>
+[ZH] “正好赶上那个时候。第二天，他们就把我带到灵现大师伊舍匹罗面前，我便拜他为师了。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -752,7 +752,7 @@ He shakes his head.
     <Entry>
       <ID>109</ID>
       <DefaultText>[EN] "What we had always done. I gathered my Nalpazca warriors and led a charge into the belly of their army."
-[ZH] “我们做了历来所做的。我集结了我的灵现武士，率队直冲敌军内核。”</DefaultText>
+[ZH] “和历来一样。我召集灵现武士，率领他们直冲敌军腹地。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -868,7 +868,7 @@ He flicks his fingertips casually across his throat.
     <Entry>
       <ID>125</ID>
       <DefaultText>[EN] "In my lowest moment, I released my grip on many worldly things I had come to embrace since my master's death. The pain made the world clear again."
-[ZH] “在我最痛苦的时刻，我放下了自我——那些自从师父死后，我开始执著于的世间执念。痛苦让世界再次明朗。”</DefaultText>
+[ZH] “在我最痛苦的时刻，我放下了自我——那些师父死后一直叫我放不下的尘世牵挂。痛苦让世界再次明朗。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -942,7 +942,7 @@ He mimes the interrupted swing.
     <Entry>
       <ID>138</ID>
       <DefaultText>[EN] "If I did not know better, I would think you were some demon sent by the malcachoa, come to tempt me to tell stories and forget my purpose."
-[ZH] “如果我不了解情况。我还真会以为你是马卡菇派来的恶魔，引诱我讲故事，好让我忘了初衷。”</DefaultText>
+[ZH] “要不是知道内情，我还真会以为你是马卡菇派来的恶魔，引诱我讲故事，好让我忘了初衷。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -1047,7 +1047,7 @@ He mimes the interrupted swing.
     <Entry>
       <ID>154</ID>
       <DefaultText>[EN] "Then the Tacan will be no worse off than they are now."
-[ZH] “那么塔詹也不会比现在过的更糟。”</DefaultText>
+[ZH] “那么塔詹的处境也不会比现在更糟。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -1160,7 +1160,7 @@ The mirth on Zahua's face buries itself suddenly, as though evading capture.
     <Entry>
       <ID>169</ID>
       <DefaultText>[EN] "Our practices are suited to our enemies, the things we hold to in fear of their opposites. Things like pleasure and vanity, even our own lives."
-[ZH] “我们的练习针对于我们的敌人。它们是我们由于对其相反面的畏惧而牢牢不放的东西。例如快乐、虚荣、甚至我们自己的生命。”</DefaultText>
+[ZH] “修行是为了对付我们的敌人。我们害怕痛苦，便紧抓着享乐不放。虚荣乃至性命也是如此。凡是因畏惧其反面而不肯放手的，都是我们的敌人。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -1169,7 +1169,7 @@ The mirth on Zahua's face buries itself suddenly, as though evading capture.
       <DefaultText>[EN] "We embrace discomfort. I knew a Nalpazca, Tamin, who slept on sharp boulders and kept his arm raised above his head for two years."
 
 Zahua demonstrates with one arm.
-[ZH] “居安思危。我认识一个叫塔敏的灵现，他曾经睡在尖石上并且举起手臂高过头顶，长达两年之久。”
+[ZH] “我们主动去吃苦。我认识一个叫塔敏的灵现，他曾经睡在尖石上并且举起手臂高过头顶，长达两年之久。”
 
 扎奥华示范了一下手臂的姿势。</DefaultText>
       <FemaleText/>
@@ -1203,14 +1203,14 @@ He curls his fingers like worms and presses them into his forearm in illustratio
     <Entry>
       <ID>174</ID>
       <DefaultText>[EN] "So it is with all our enemies."
-[ZH] “我们的所有敌人们也同样会死亡。”</DefaultText>
+[ZH] “对付其他敌人，也是一样的道理。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
     <Entry>
       <ID>175</ID>
       <DefaultText>[EN] "When I completed my trial, my master had me placed at the bottom of a mass grave, to make sure his point was clear."
-[ZH] “当我完成了考验后，为了清楚地表达他的观点，师父把我放到了巨大墓穴的底部。”</DefaultText>
+[ZH] “我完成试炼后，师父为了让我彻底明白这个道理，还特意叫人把我放到乱葬坑底。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -1272,7 +1272,7 @@ He curls his fingers like worms and presses them into his forearm in illustratio
       <DefaultText>[EN] "I was even beaten for it without having to ask. Work well done is truly its own reward."
 
 He beams.
-[ZH] “我不用请求，就如愿以偿地挨揍了。求仁得仁的本身就是一种奖赏。”
+[ZH] “都不用我开口，他们就揍了我一顿。事情办得漂亮，果然自有回报。”
 
 他微笑着。</DefaultText>
       <FemaleText/>
@@ -1671,7 +1671,7 @@ Zahua distributes his blend of mushrooms and herbs once more. You chew and swall
 "In my journey to Stalwart, I passed through a place that put my soul on edge."
 [ZH] “也许就是这里。
 
-“在我去坚忍村的旅途中，我经过了一个地方，差点丢掉我的灵魂。”</DefaultText>
+“去坚忍村的路上，我经过一个地方，那里的气息让我灵魂不安。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>

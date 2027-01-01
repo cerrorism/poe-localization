@@ -58,7 +58,7 @@ The beast bares its teeth.
       <DefaultText>[EN] It snorts. "I've no patience for trespassing vermin. Go, or I'll gnaw the living flesh from your bones."
 
 It pulls its lips into a snarl. You see something femur-shaped stuck between its teeth.
-[ZH] 它喷着鼻息。“我没耐心应付入侵的害虫。滚，否则我就咬碎你的骨头。”
+[ZH] 它喷着鼻息。“我没耐心应付入侵的害虫。滚，否则我就活活啃光你身上的肉。”
 
 它龇牙咧嘴地发出嘶吼。你看到它牙齿间卡着一块大腿骨形状的东西。</DefaultText>
       <FemaleText/>
@@ -81,7 +81,7 @@ It pulls its lips into a snarl. You see something femur-shaped stuck between its
     <Entry>
       <ID>10</ID>
       <DefaultText>[EN] "You're barely staying on your feet. I think you're too weak to fight me."
-[ZH] “你几乎都站不起来。我不认为你能打的过我。”</DefaultText>
+[ZH] “你几乎都站不起来。我不认为你能打得过我。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -172,7 +172,7 @@ It pulls its lips into a snarl. You see something femur-shaped stuck between its
     <Entry>
       <ID>23</ID>
       <DefaultText>[EN] "Since I was a wurm. Sudden fits of agony and terror would paralyze me. I was a prisoner to experiences that weren't mine." The dragon's tail slowly coils and uncoils.
-[ZH] “自从我是一个幼龙开始。突然一阵阵的痛苦和恐怖麻痹着我。我成了那些不属于我的痛苦的囚徒。”龙的尾巴一卷一卷的。</DefaultText>
+[ZH] “从我还是条幼龙时就这样了。突如其来的剧痛与恐惧常让我动弹不得。我成了他人经历的囚徒。”龙的尾巴一卷一卷的。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -197,7 +197,7 @@ Its slitted pupils widen at the memory.
     <Entry>
       <ID>26</ID>
       <DefaultText>[EN] "Could you have grown stronger by uniting with your soul twins?"
-[ZH] “你能和你的灵魂双胞胎一起变强吗？”</DefaultText>
+[ZH] “要是和你的灵魂双胞胎合为一体，你会不会变得更强？”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -243,14 +243,14 @@ The dragon coughs, spattering the ice with crimson droplets. You see something f
     <Entry>
       <ID>33</ID>
       <DefaultText>[EN] "Wait, were you his soul twin?"
-[ZH] “等等，你就是他的灵魂双生？”</DefaultText>
+[ZH] “等等，你就是他的灵魂双胞胎？”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
     <Entry>
       <ID>34</ID>
       <DefaultText>[EN] "But his soul shared a connection with mine. One that left me strained. Briefly." It fixes its slit-pupiled eyes on you.
-[ZH] “简单地说，他的灵魂与我相连。我会持续感受到他的回馈。”它眯起眼睛看着你。</DefaultText>
+[ZH] “可他的灵魂与我相连。这联系让我有些虚弱。只是暂时的。”它眯起眼睛看着你。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -271,7 +271,7 @@ The dragon coughs, spattering the ice with crimson droplets. You see something f
     <Entry>
       <ID>37</ID>
       <DefaultText>[EN] "How did you become linked with your siblings?"
-[ZH] “你是怎么把这个与你的同类联系起来的？”</DefaultText>
+[ZH] “你和同胞手足之间怎么会有这种联系？”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -280,7 +280,7 @@ The dragon coughs, spattering the ice with crimson droplets. You see something f
       <DefaultText>[EN] It snorts. "I don't waste my time with the mysteries of souls - what sunders them and how the turning of the Wheel apportions them.
 
 "What matters is power. Survival."
-[ZH] 它冷哼一声。“我可不想浪费时间讨论灵魂的奥秘——它们是怎么诞生的，神轮又是怎么分派它们的。
+[ZH] 它冷哼一声。“我可不想浪费时间讨论灵魂的奥秘——是什么把灵魂分裂开来，神轮又是怎么分派它们的。
 
 “重要的是它的力量。生存。”</DefaultText>
       <FemaleText/>
@@ -300,7 +300,7 @@ The dragon coughs, spattering the ice with crimson droplets. You see something f
 The dragon picks at its teeth with a claw and finally pops the leg bone free. It chews on the morsel, its eyes fixed on you.
 [ZH] “虽然挺有趣，但我不想再多说了。”
 
-最终龙吐出了腿骨。它咬了一口，然后盯着你。</DefaultText>
+巨龙用爪子剔着牙，终于把那根腿骨拨了出来。它一边嚼着这口零食，一边盯着你。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -335,21 +335,21 @@ The dragon picks at its teeth with a claw and finally pops the leg bone free. It
     <Entry>
       <ID>45</ID>
       <DefaultText>[EN] "I slaughtered and devoured, and the scent of blood drove my siblings into a frenzy. Our nest became a maelstrom of chaos as we fought, dying and feeding together."
-[ZH] “我只会屠杀和吞噬，鲜血的气味会令我的同胞们狂暴。我们的巢穴由于战斗变成了混沌的漩涡，混合著死亡和进食。”</DefaultText>
+[ZH] “我大肆杀戮吞食，血腥味让我的同胞陷入疯狂。巢里乱成一团，我们相互厮杀，相继死去，又彼此吞食。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
     <Entry>
       <ID>46</ID>
       <DefaultText>[EN] "At last, only a handful of us were left. We were sickened by all we'd consumed and suffered." The spines along its head flatten.
-[ZH] “最终，只剩下了少数几只。我们由于吞噬的一切而患病，备受折磨。”它低下了头。</DefaultText>
+[ZH] “最终，只剩下了少数几只。我们由于吞噬的一切而患病，备受折磨。”它头上的棘刺耷拉下来。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
     <Entry>
       <ID>47</ID>
       <DefaultText>[EN] "I eventually hunted down some of my missing siblings. Others returned to me in other skins and other lives. As that boy did."
-[ZH] “我终于开始猎杀我缺失的兄弟姐妹。他们会以不同的模样和生命形式出现在我面前。正如那个男孩那样。”</DefaultText>
+[ZH] “后来，我追杀了一些失散的同胞。另一些则转世投胎，换了副皮囊回到我面前。正如那个男孩那样。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -407,9 +407,9 @@ The dragon picks at its teeth with a claw and finally pops the leg bone free. It
       <DefaultText>[EN] As the dragon falls dead, essence erupts from its corpse. It seems as if many lives - or fragments of them - are returning to the Wheel all at once.
 
 The freshest of these gives you the brief impression of a young man trekking through the mountains in search of-
-[ZH] 龙死后，灵魂精粹从它的尸体上散了出来。看起来很多生命——或者说生命的片段——又要进行新的神轮了。
+[ZH] 龙死后，灵魂精粹从它的尸体上散了出来。看起来许多生命——或者说生命的碎片——正一同重归神轮。
 
-其中最显眼的给你一种感觉：一个年轻的小伙子跋山涉水的来寻找——</DefaultText>
+其中最新鲜的一缕让你依稀看见一个年轻人翻山越岭，寻找着——</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -430,7 +430,7 @@ The freshest of these gives you the brief impression of a young man trekking thr
     <Entry>
       <ID>59</ID>
       <DefaultText>[EN] "I could still kill you for this annoyance." Its four crimson eyes follow you.
-[ZH] “因为这次骚扰，我还是要把你杀了。”它深红的眼睛一直盯着你。</DefaultText>
+[ZH] “冲你这么烦人，我现在照样可以杀了你。”它四只猩红的眼睛一直盯着你。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -455,7 +455,7 @@ Finally, it swallows the jagged mess.
     <Entry>
       <ID>62</ID>
       <DefaultText>[EN] "So cautious now. What was it you said about striking first?" It roars, flashing its fangs and claws as it prepares to attack.
-[ZH] “那么现在还是谨慎点。你说先发制人会怎样来着？”它咆哮着，它的尖牙和利爪闪烁着，看起来随时它准备发动攻击。</DefaultText>
+[ZH] “那么现在还是谨慎点。你说先发制人会怎样来着？”它咆哮着亮出獠牙和利爪，作势欲扑。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -491,7 +491,7 @@ Finally, it swallows the jagged mess.
 "The more I hear, the less I trust." It roars, flashing its fangs and claws as it prepares to attack.
 [ZH] “不久之前你还谴责我的行为，现在却又唱起了反调。
 
-“我听到的越多，就越不敢相信。”它咆哮着，它的尖牙和利爪闪烁着，看起来它随时准备发动攻击。</DefaultText>
+“我听到的越多，就越不敢相信。”它咆哮着亮出獠牙和利爪，作势欲扑。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -520,7 +520,7 @@ The dragon snorts.
     <Entry>
       <ID>70</ID>
       <DefaultText>[EN] "I'll take my chances."
-[ZH] “我会把握住机会的。”</DefaultText>
+[ZH] “我愿意冒这个险。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -559,7 +559,7 @@ Finally, it swallows the jagged mess.
     <Entry>
       <ID>75</ID>
       <DefaultText>[EN] "Go, then. Or stay. Just let me rest." The dragon keeps its eyes on you even while it gouges a broad trough into the soft snow.
-[ZH] “走不走。随便吧。我要休息了。”龙的眼睛一直盯着你尽管上面都落了一层雪。</DefaultText>
+[ZH] “去留随你。让我歇会儿。”巨龙在松软的雪地里刨出一道宽沟，双眼始终盯着你。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -591,21 +591,21 @@ Finally, it swallows the jagged mess.
     <Entry>
       <ID>79</ID>
       <DefaultText>[EN] "I'll spare your life, worm."
-[ZH] “我会绕你一命，虫子。”</DefaultText>
+[ZH] “我会饶你一命，虫子。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
     <Entry>
       <ID>80</ID>
       <DefaultText>[EN] "As a Watcher, I could sever your connection with your soul twins."
-[ZH] “作为灵视者，我可以切开你跟你的灵魂双胞胎的联系。”</DefaultText>
+[ZH] “作为灵视者，我可以切断你和灵魂双胞胎之间的联系。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
     <Entry>
       <ID>81</ID>
       <DefaultText>[EN] "I've gathered plenty of treasure on my travels. I'll give you a share of it."
-[ZH] “我在旅途中收集了大量的财宝。我把他们都给你。”</DefaultText>
+[ZH] “我在旅途中收集了大量的财宝。我可以分你一份。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -626,14 +626,14 @@ Finally, it swallows the jagged mess.
     <Entry>
       <ID>84</ID>
       <DefaultText>[EN] "If you can offer me nothing better, then at least you'll satisfy my hunger." It roars, flashing its fangs and claws as it prepares to attack.
-[ZH] “如果你只能提供这些，那至少就让你填报我的肚子吧。”它咆哮着，它的尖牙和利爪闪烁着，看起来随时它准备发动攻击。</DefaultText>
+[ZH] “如果你只能提供这些，那至少就让你填饱我的肚子吧。”它咆哮着亮出獠牙和利爪，作势欲扑。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
     <Entry>
       <ID>85</ID>
       <DefaultText>[EN] "Lies! You would make me vulnerable. How foolish I was to nearly fall for your tricks!" The dragon hisses and recoils.
-[ZH] “说谎！你会让我变得脆弱。你认为我会蠢到上你的当吗！”龙发出嘶嘶声。</DefaultText>
+[ZH] “说谎！你会让我变得脆弱。我真蠢，差点就上了你的当！”龙发出嘶嘶声。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -668,14 +668,14 @@ Finally, it swallows the jagged mess.
     <Entry>
       <ID>90</ID>
       <DefaultText>[EN] The dragon roars, flashing its fangs and claws as it prepares to attack.
-[ZH] 它咆哮着，它的尖牙和利爪闪烁着，看起来它随时准备发动攻击。</DefaultText>
+[ZH] 它咆哮着亮出獠牙和利爪，作势欲扑。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
     <Entry>
       <ID>91</ID>
       <DefaultText>[EN] The spines along its back relax, and it lowers its outstretched wings.
-[ZH] 它趴了下来，收起了翅膀。</DefaultText>
+[ZH] 它背上的棘刺松弛下来，张开的双翼也垂了下去。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -691,9 +691,9 @@ Finally, it swallows the jagged mess.
       <DefaultText>[EN] As you draw close, you feel the shape of the dragon's soul. Something about it seems broken, and you feel a place that leaks essence like blood.
 
 Gathering the energy of your own essence, you extend yourself to the wound in the dragon's soul and cauterize it.
-[ZH] 当你离近时，你感受到了龙的灵魂。有什么东西似乎破碎了，你感到有个地方正在泄露精粹。
+[ZH] 你走近巨龙，感知到它灵魂的形态。那里似乎有道裂口，精粹如鲜血般从中流出。
 
-你用自己的精粹能量，填补了龙的灵魂上的伤口。</DefaultText>
+你凝聚自身精粹的力量，探入巨龙的灵魂，灼封那道伤口。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -709,7 +709,7 @@ Gathering the energy of your own essence, you extend yourself to the wound in th
       <DefaultText>[EN] But you hold on, and as the wound in the dragon's essence fuses shut, you hear its shriek recede. 
 
 At last, you pull back and feel the physical world take shape around you once more.
-[ZH] 你停下来，而随着巨龙的精粹的伤口熔接般地愈合，尖叫也渐渐消失了。
+[ZH] 你坚持着没有松手。随着巨龙精粹上的伤口熔合封闭，尖叫声也渐渐远去。
 
 终于，你恢复过来，再次感受到了真实的世界。</DefaultText>
       <FemaleText/>

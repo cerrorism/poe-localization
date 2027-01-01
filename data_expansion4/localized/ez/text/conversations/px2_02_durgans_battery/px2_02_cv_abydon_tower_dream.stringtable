@@ -28,7 +28,7 @@ As you acclimate to the soot-choked air, you see flames leaping in the distance.
     <Entry>
       <ID>3</ID>
       <DefaultText>[EN] It's dark and shiny with heat, but you see every bone, muscle, and tendon working in harmony beneath the bronzed flesh. The hand's owner is hidden behind clouds of smoke, but the hand itself is wrapped around a pole as thick and sturdy as a tree trunk.
-[ZH] ​它炙热泛光，黝黑的表面泛着光泽，却能清楚看见其下骨骼、肌腱与肌肉协同运作的节奏。这只手紧握着一根如树干粗壮的长杆，而它的主人仍隐没于浓烟之中。</DefaultText>
+[ZH] ​那只手黝黑发亮，热气腾腾，古铜色的皮肤下，每一根骨头、每一块肌肉、每一条肌腱都协调地活动着。浓烟遮住了手的主人，你只看见那只手紧握着一根树干般粗壮的长杆。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -37,9 +37,9 @@ As you acclimate to the soot-choked air, you see flames leaping in the distance.
       <DefaultText>[EN] It swings back down in a perfect arc. A tower of metal smashes down ahead of you, raining sparks and glints of essence as another deep, ringing note sounds.
 
 You realize that you're looking at an enormous hammer. The head glows with heat and essence, though the purple luster fades as soul energy is sucked from the hammer and into the work under it.
-[ZH] ​它以完美的弧线挥落。一座金属巨塔般的物体砸落在你面前，火花与精粹之光四溅，又一次沉沉的钟鸣响起。
+[ZH] ​长杆划出一道完美的弧线，猛然挥落。一座铁塔般的巨物砸在你面前，火星和精粹的微光如雨点般洒落，又是一声低沉悠长的铿鸣。
 
-你这才意识到，那是一把巨大的铁锤。锤头在高温与灵能的灌注下闪耀着光芒，而那紫色的光辉正逐渐黯淡——因为灵魂的能量正被锤子吸走，灌注进它所打造的事物之中。</DefaultText>
+你这才看清，那是一柄巨锤。高温和精粹让锤头熠熠生辉。随着灵魂能量从锤中被吸入锤下的造物，紫色的光泽渐渐黯淡。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -79,7 +79,7 @@ Recovering your bearings, you find yourself looking at an enormous hand.
     <Entry>
       <ID>8</ID>
       <DefaultText>[EN] As the hammer rises once more, you dart forward to see what lies beneath it.
-[ZH] ​随着再次举起锤子，你想要看看下面藏了什么。</DefaultText>
+[ZH] ​巨锤再度扬起，你趁机冲上前去，想看清锤下到底是什么。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -113,23 +113,23 @@ Air rushes at your back. You look up and see the hammer, its head once more glow
       <DefaultText>[EN] You recognize it as the same hammer you saw in the vision at the Abbey of the Fallen Moon. 
 
 The same hammer of which you now hold a piece.
-[ZH] ​你认出它是跟你在陨月修道院时看到铁锤的是一样。
+[ZH] ​你认出这正是你在陨月修道院的幻象中见过的那柄巨锤。
 
-一把相同的而现在你只握住一部分的锤子。</DefaultText>
+如今，你手中就握着它的一块碎片。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
     <Entry>
       <ID>13</ID>
       <DefaultText>[EN] [Follow the pole.]
-[ZH] ​[跟随杆子]</DefaultText>
+[ZH] ​[顺着长杆往前走]</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
     <Entry>
       <ID>14</ID>
       <DefaultText>[EN] [Follow the arm.]
-[ZH] ​[跟随手臂]</DefaultText>
+[ZH] ​[顺着手臂往前走]</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -150,7 +150,7 @@ The same hammer of which you now hold a piece.
     <Entry>
       <ID>17</ID>
       <DefaultText>[EN] [Examine your surroundings.]
-[ZH] ​[检查你的周围]</DefaultText>
+[ZH] ​[观察四周]</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -173,9 +173,9 @@ The same hammer of which you now hold a piece.
       <DefaultText>[EN] It's a block of black steel, as dark as a starless night and shiny enough that you can see your reflection in it. 
 
 It's a work of art itself, a study of simple yet perfect design.
-[ZH] ​那是一块黑钢所铸的巨锤，黑得如无星之夜，表面却光滑如镜，能映出你的倒影。
+[ZH] ​那是一整块黑钢，黑得如同没有星辰的夜空，光亮得能映出你的倒影。
 
-它本身就是一件艺术品，一种诠释了简单但完美的设计。</DefaultText>
+它本身就是一件艺术品，设计简洁而完美。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>

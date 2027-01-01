@@ -20,7 +20,7 @@
     <Entry>
       <ID>3</ID>
       <DefaultText>[EN] "You're in the wrong place. No one passes without the blessing of the high abbot."
-[ZH] “你来错地方了。没有院长的允许，没人能通过这里。”</DefaultText>
+[ZH] “你来错地方了。没有大院长的允许，没人能通过这里。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -83,14 +83,14 @@
     <Entry>
       <ID>12</ID>
       <DefaultText>[EN] "How may I assist you?" Question node. Reserved for any knowledge the player might need that isn't otherwise accounted for.
-[ZH] </DefaultText>
+[ZH] “有什么能为你效劳的？”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
     <Entry>
       <ID>13</ID>
       <DefaultText>[EN] "Forgive my caution. We were told to expect you. The high abbot awaits you inside."
-[ZH] “原谅我的小心谨慎。我们被告知过你会来。院长在里面正等着你。”</DefaultText>
+[ZH] “请恕我过于谨慎。上头交代过，说你会来。大院长正在里面等你。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -118,14 +118,14 @@
     <Entry>
       <ID>17</ID>
       <DefaultText>[EN] "I am here to replace the high abbot. If you do not let me pass, I will see to it that your bed is moved out here."
-[ZH] “我是来这儿接替院长的。如果不让我通过，我保证会让你卷铺盖走人。”</DefaultText>
+[ZH] “我是来接替大院长的。你要是不放我过去，我就让人把你的床搬到外头来。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
     <Entry>
       <ID>18</ID>
       <DefaultText>[EN] "You don't get many visitors, do you? Who else would choose to come here but the Tidebringer?"
-[ZH] “这并没有很多访客，不是吗？除了潮引使，谁还会来这？”</DefaultText>
+[ZH] “你们这儿没多少访客吧？除了潮引使，还有谁会特意跑到这里来？”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -146,7 +146,7 @@
     <Entry>
       <ID>21</ID>
       <DefaultText>[EN] The guard's eyes bulge. He puts his hands up in apology.
-[ZH] 守卫眼睛凸起。他举手表示抱歉。</DefaultText>
+[ZH] 守卫瞪大了眼睛，举起双手以示歉意。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -181,7 +181,7 @@
     <Entry>
       <ID>26</ID>
       <DefaultText>[EN] "So it begins. You may continue, Tidebringer."
-[ZH] “那么，它已经开始咯。你可以继续了，潮引使。”</DefaultText>
+[ZH] “这就开始了。潮引使，请继续吧。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>

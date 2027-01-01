@@ -70,7 +70,7 @@ It is as if its hide were holding in a tempest of soul essence, fierce and all-c
 The beast leaps away from the hunters, stumbling in its panic. But the wolves surge forward, snarling. 
 [ZH] 你把火炬扔向它，火把触碰到它的皮毛时，野兽发出一声尖叫。
 
-野兽从猎人身边跳开，惊慌失措中被绊倒。但是大量狼群涌了上来。</DefaultText>
+野兽从猎人身边跳开，惊慌失措中被绊倒。狼群却咆哮着冲了上来。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -79,7 +79,7 @@ The beast leaps away from the hunters, stumbling in its panic. But the wolves su
       <DefaultText>[EN] It takes little effort, before the beast's soul threatens to overwhelm you with its intensity. 
 
 Wrath and hunger buffet you on all sides, until you reach through the storm to find a smaller, dimmer pulse of light - and are swept headlong into a memory...
-[ZH] 几乎不费吹灰之力，你便感受到那野兽灵魂的汹涌涌入心神。
+[ZH] 你才稍一探查，那野兽强大的灵魂就几乎将你吞没。
 
 愤怒与饥渴四面袭来，几欲将你淹没——直到你从这狂潮深处，触及一道微弱的光芒，并随之被卷入记忆之中……</DefaultText>
       <FemaleText/>
@@ -125,9 +125,9 @@ Wrath and hunger buffet you on all sides, until you reach through the storm to f
       <DefaultText>[EN] This young man nearly vanishes within his tattered furs. Both man and hide are covered in patches of grime and dried blood. 
 
 His head snaps up immediately as you enter, and you find yourself on the receiving end of a  fearful, one-eyed gaze.
-[ZH] 这个年轻人身上的毛发几乎把他给淹没了。身上到处都是污垢和血迹。
+[ZH] 年轻人几乎整个埋在破烂的皮衣里，身上和皮衣上都沾满了污垢和干涸的血迹。
 
-你进去的时候，他突然抬起头，露出一只眼睛，用可怕的眼神盯着你。</DefaultText>
+你进去的时候，他突然抬起头，露出一只眼睛，惊恐地盯着你。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -166,7 +166,7 @@ He reaches up to touch the skin around his blind eye, gingerly.
     <Entry>
       <ID>46</ID>
       <DefaultText>[EN] "You don't remember? That's convenient."
-[ZH] “你不记得了？那样非常方便。”</DefaultText>
+[ZH] “你不记得了？倒真会挑时候忘事。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -180,7 +180,7 @@ He reaches up to touch the skin around his blind eye, gingerly.
     <Entry>
       <ID>48</ID>
       <DefaultText>[EN] The beast turns from its wounded prey to face you, lunging forward with claws outstretched.
-[ZH] 野兽放下受伤的猎物，转而扑向你，但是够不着。</DefaultText>
+[ZH] 野兽转身离开受伤的猎物，伸出利爪朝你扑来。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -194,7 +194,7 @@ He reaches up to touch the skin around his blind eye, gingerly.
     <Entry>
       <ID>50</ID>
       <DefaultText>[EN] "Galawain- The totem! I took it to gift to father, and then the ogre attacked. I changed- and it was like I was shackled to someone else. He wanted to chase, to hunt, forever."
-[ZH] “伽拉温——图腾！我把它作为礼物送给父亲，然后巨魔发起攻击。我变身了，就好像被束缚在别人体内。他想去追逐，打猎。”</DefaultText>
+[ZH] “伽拉温——图腾！我拿了它想送给父亲，然后巨魔发起攻击。我变身了，就好像被束缚在别人体内。他只想追逐、狩猎，永无止境。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -215,7 +215,7 @@ He reaches up to touch the skin around his blind eye, gingerly.
     <Entry>
       <ID>53</ID>
       <DefaultText>[EN] The chill bites into your cheeks, and your lungs burn a little from the run. You look down at the little wooden carving in your hand, and run your thumb along the edge of the carved bear's spine. 
-[ZH] 寒冷像锋利的刀一样，你的肺似乎快要灼烧起来了。你看着自己手中的木头雕刻，用大拇指摸着这只木熊的脊椎。</DefaultText>
+[ZH] 寒风刺得你脸颊生疼，一路跑来，肺里微微发烫。你看着自己手中的木头雕刻，用大拇指摸着这只木熊的脊椎。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -322,7 +322,7 @@ But something is wrong.
     <Entry>
       <ID>68</ID>
       <DefaultText>[EN] "I- I should have stayed a monster! I should have died a monster, on some hunter's spear!" He turns to you. "You! You'll regret waking me!" 
-[ZH] “我——我应该继续当怪物的！我应该作为怪物死掉的！”他转而对着你，“你！你会后悔唤醒我的！”</DefaultText>
+[ZH] “我——我应该继续当怪物的！我就该一直当个怪物，死在哪个猎人的长矛下！”他转而对着你，“你！你会后悔唤醒我的！”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -357,7 +357,7 @@ But something is wrong.
     <Entry>
       <ID>73</ID>
       <DefaultText>[EN] "You can't make amends for your actions out here. You should help Stalwart."
-[ZH] “你在这样是偿还不了你的债，回去帮助坚忍村吧。”</DefaultText>
+[ZH] “留在这儿没法弥补你的过错。回去帮帮坚忍村吧。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -385,7 +385,7 @@ But something is wrong.
     <Entry>
       <ID>77</ID>
       <DefaultText>[EN] "Thank you. That is kind of you to say. I wish that it helped. Even so, perhaps I can make amends, somehow. If I return." 
-[ZH] “谢谢，你人真好，希望这有帮助，甚至可以作出一点儿补偿，如果我真的可以还去。”</DefaultText>
+[ZH] “谢谢，你能这么说，真是好心。要是这能让我好受些就好了。不过，要是我回去，或许还能想办法做些补偿。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -396,7 +396,7 @@ But something is wrong.
 He lifts an amulet over his head, and hands it to you.
 [ZH] “我会回家，请求父亲的原谅。我把这个给你，这是我最珍贵的东西。”
 
-他除下一一个护符并交了给你。</DefaultText>
+他从颈上摘下一枚护符，递给你。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -531,9 +531,9 @@ He lifts an amulet over his head, and hands it to you.
       <DefaultText>[EN] As you draw back, one of the winter wolves suddenly leaps in front of the hunters, taking up a defensive posture. 
 
 By the way it favors its leg, you recognize the wolf you helped in the wilds.
-[ZH] 你退后时，一只狼跳到猎人面前，摆好了防御姿势。
+[ZH] 你退后时，一只冬狼跳到猎人面前，摆好了防御姿势。
 
-你看着它的腿，想起这是那只你在荒野帮过的狼。</DefaultText>
+看它小心护着伤腿的样子，你认出它就是你在荒野里救过的那只狼。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>

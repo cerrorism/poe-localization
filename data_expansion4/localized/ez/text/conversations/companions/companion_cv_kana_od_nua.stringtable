@@ -66,14 +66,14 @@ Kana pauses. "Well, up here this is all Aedyran, of course, but should we descen
     <Entry>
       <ID>9</ID>
       <DefaultText>[EN] "Only sick to death of your questions." 
-[ZH] “你的问题才有病。”</DefaultText>
+[ZH] “就是被你的问题烦得快吐了。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
     <Entry>
       <ID>10</ID>
       <DefaultText>[EN] "No, I feel fine. Why do you ask?" 
-[ZH] “不，我感觉好吧。你为什么问这个？”</DefaultText>
+[ZH] “没有，我感觉挺好的。怎么了？”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -101,7 +101,7 @@ Kana pauses. "Well, up here this is all Aedyran, of course, but should we descen
     <Entry>
       <ID>14</ID>
       <DefaultText>[EN] "Fascinating! I have never heard these words before... 'Beneath the... elderly'? No, that can't be right." 
-[ZH] “太迷人了！我从来没有听过这些……在老的……下面’？不，那不可能是正确的。”</DefaultText>
+[ZH] “真有意思！这些词我从没听过……‘在……老者之下’？不对，不可能是这个意思。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -136,14 +136,14 @@ Kana pauses. "Well, up here this is all Aedyran, of course, but should we descen
     <Entry>
       <ID>19</ID>
       <DefaultText>[EN] "Met... met him? How would- you mean you spoke to him? Od Nua himself?" Kana Rua sputters, briefly lost for words. "But what did he say? Did he tell you anything about the Engwithans? Their great discoveries?" 
-[ZH] “遇到……遇到他？你怎么——你的意思是你和他说话勒？奥德·努亚本人？”卡纳·露瓦几乎语无伦次地说了一大堆话。“但他说了什么？他有告诉你任何关于英格维仙人的事吗？他们的伟大发现？”</DefaultText>
+[ZH] “遇到……遇到他？你怎么——你的意思是你跟他说过话了？奥德·努亚本人？”卡纳·露瓦几乎语无伦次地说了一大堆话。“但他说了什么？他有告诉你任何关于英格维仙人的事吗？他们的伟大发现？”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
     <Entry>
       <ID>20</ID>
       <DefaultText>[EN] "He was in possession of the Tanvii ora Toha - or whatever form of it preceded the one we know. I've seen it in ruins, alongside Gabrannos' name - scraps of the same symbols and verses we know in Rauatai. He must have held the words in high regard. Or perhaps he was even the author..." 
-[ZH] “他拥有《谭威·欧拉·托哈》——或先于我们知道的任何形态。我在废墟中见过它，在伽布兰诺斯名字的旁边——和我们在努瓦泰知道的符号和诗句相同。他一定备受尊敬。也许他就是作者……”</DefaultText>
+[ZH] “他手里有《谭威·欧拉·托哈》，或者说，是我们熟悉的那个版本的前身。我在遗迹里见过，就在伽布兰诺斯的名字旁边，残留着一些跟努瓦泰流传下来的一模一样的符号和诗句。他一定很看重这些文字。说不定，他自己就是作者……”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -234,7 +234,7 @@ Kana pauses. "Well, up here this is all Aedyran, of course, but should we descen
     <Entry>
       <ID>33</ID>
       <DefaultText>[EN] "If my sources are correct, Gabrannos will have brought the text with him. It will probably be within a library... or a tomb, perhaps. It tends to be one of the two." 
-[ZH] “如果我的消息来源没错，伽布兰诺斯可能会带着文本。它可能会在图书馆……或着也许是坟墓。就这一两个地方。”</DefaultText>
+[ZH] “如果我的消息来源没错，伽布兰诺斯可能会带着文本。它可能会在图书馆……也可能在墓室里。总归是这两处之一。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -283,7 +283,7 @@ Kana pauses. "Well, up here this is all Aedyran, of course, but should we descen
     <Entry>
       <ID>40</ID>
       <DefaultText>[EN] "That one's easy enough - but there are many verses, and... many interpretations. I would keep to the one that leads us into greatness, rather than into war. We're already viewed with suspicion abroad... At the very least, trade goes better when you don't sink all the ships, right?" 
-[ZH] “这个很容易——但是有很多诗句，……多解释。我会保留那些让我们繁荣下去的诗句，而不是战争。我们已经在怀疑国外……至少有船就有货，对吧？”</DefaultText>
+[ZH] “这一句倒好懂。可经文那么多，解读也……各有不同。我宁愿相信能让我们走向强盛的那种解释，免得走上战争之路。外邦人本就对我们心存疑虑……再怎么说，只要别把船全击沉，生意总好做些，对吧？”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -325,7 +325,7 @@ Kana pauses. "Well, up here this is all Aedyran, of course, but should we descen
     <Entry>
       <ID>47</ID>
       <DefaultText>[EN] "Look, you can see... there's his name, and these symbols - 'virtue'... Gods, the rest is too worn away. There must be something! A verse. Even a word. 'Be like unto the waves.' 'Be wrathful as the sea.' Anything!" 
-[ZH] “瞧，你可以看到……有他的名字，还有这些符号——‘美德’……神啊，其它的都看不清了。一定有些什么吧！一个字节。甚至一个单词。‘像在海浪之上。’‘像大海一样愤怒。’任何东西！”</DefaultText>
+[ZH] “瞧，你可以看到……有他的名字，还有这些符号——‘美德’……神啊，其它的都看不清了。总该还剩下点什么吧！一句诗也好，哪怕就一个词。‘像在海浪之上。’‘像大海一样愤怒。’任何东西！”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -350,7 +350,7 @@ He bends over the shattered fragments, pulling the largest of them together. Rem
     <Entry>
       <ID>50</ID>
       <DefaultText>[EN] "Is there a sadder sight than a morose historian?" 
-[ZH] “还有比郁闷的历史学家更悲伤的景像吗？”</DefaultText>
+[ZH] “还有比垂头丧气的历史学家更叫人心酸的景象吗？”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -364,14 +364,14 @@ He bends over the shattered fragments, pulling the largest of them together. Rem
     <Entry>
       <ID>52</ID>
       <DefaultText>[EN] "Maybe you can salvage some small part of it. Isn't it enough that you found it?" 
-[ZH] “也许你可以救助一小部分。明白这一点还不够吗？”</DefaultText>
+[ZH] “说不定还能抢救出一小段来。能找到它，难道还不够吗？”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
     <Entry>
       <ID>53</ID>
       <DefaultText>[EN] "Rauatai faces troubled times. Once, we were a unified people - but that's changing. And the Tanvii ora Toha is at the heart of that." 
-[ZH] “努瓦泰正在面临困难时期。我们曾团结一心——但现在改变了。《谭威·欧拉·托哈》是那个的内核。”</DefaultText>
+[ZH] “努瓦泰正值多事之秋。我们曾经团结一心，如今人心却渐渐散了。争端的核心正是《谭威·欧拉·托哈》。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -399,7 +399,7 @@ He bends over the shattered fragments, pulling the largest of them together. Rem
     <Entry>
       <ID>57</ID>
       <DefaultText>[EN] "This was Gabrannos?" Kana looks down at the heap of shattered bones. "This was the great scholar I was looking for?" 
-[ZH] “这就是伽布兰诺斯吗？”卡纳低头看着堆破碎的骨头。“这就是我在寻找的伟大的学者？”</DefaultText>
+[ZH] “这就是伽布兰诺斯吗？”卡纳低头看着那堆碎骨。“这就是我在寻找的伟大的学者？”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -532,7 +532,7 @@ He bends over the shattered fragments, pulling the largest of them together. Rem
     <Entry>
       <ID>76</ID>
       <DefaultText>[EN] "Nothing's worth this much death." 
-[ZH] “没什么值得这么多死亡。”</DefaultText>
+[ZH] “为了什么都不值得死这么多人。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -541,7 +541,7 @@ He bends over the shattered fragments, pulling the largest of them together. Rem
       <DefaultText>[EN] "Maybe. But I was wrong about him, for certain. I took him for an inspiration. I wanted - oh, never mind." 
 
 Kana sighs. "Let's find the tablet, and get out of here." 
-[ZH] “也许吧。但肯定的是我对他的看法错了。我以他为我的灵感，我想——唉，算了。”
+[ZH] “也许吧。但肯定的是我对他的看法错了。我一直视他为榜样，我想——唉，算了。”
 
 卡纳叹了一口气。“我们找到石碑就离开吧。”</DefaultText>
       <FemaleText/>
@@ -551,7 +551,7 @@ Kana sighs. "Let's find the tablet, and get out of here."
       <ID>78</ID>
       <DefaultText>[EN] "Perhaps. But I was wrong about him, for certain. I took him for an inspiration. I wanted - oh, never mind." 
 
-[ZH] “也许吧。但肯定的是我对他的看法错了。我以他为我的灵感。我想——唉，算了。”</DefaultText>
+[ZH] “也许吧。但肯定的是我对他的看法错了。我一直视他为榜样。我想——唉，算了。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -622,7 +622,7 @@ Kana sighs. "Let's find the tablet, and get out of here."
     <Entry>
       <ID>87</ID>
       <DefaultText>[EN] He laughs, bleakly. "And here it is. The tablet. I might as well bring back an empty piece of parchment. There's no answer here." 
-[ZH] 他阴郁地笑了“然后就在这里，石碑。我还不如带一片空白的羊皮纸回去。这里没有答案。”</DefaultText>
+[ZH] 他苦笑一声。“这就是了。咱们要找的石碑。我还不如带一片空白的羊皮纸回去。这里没有答案。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -700,7 +700,7 @@ He eyes you curiously. "You speak Engwithan. Perhaps when do we find his work, y
     <Entry>
       <ID>97</ID>
       <DefaultText>[EN] "For how long? There will always be some larger army. A weak general, or a run of bad luck. But if you aim to be an example to others, if your strength comes from the contribution of your neighbors, then their strength is your own." 
-[ZH] “多长时间？生活中总会有一些更强者。很一般，或运气不佳。但如果你想做其他人的榜样，如果你的力量来自于你邻居的贡献，那么他们的力量就是你自己的。”</DefaultText>
+[ZH] “能维持多久呢？总会碰上兵力更强的敌人。也许哪天出了个庸将，又或者接连走霉运。可要是你立志为人表率，让邻邦也来为你的强盛出力，那他们的力量就是你的力量。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -756,7 +756,7 @@ He eyes you curiously. "You speak Engwithan. Perhaps when do we find his work, y
     <Entry>
       <ID>105</ID>
       <DefaultText>[EN] "But think of what we've learned! We are the first people in two thousand years to descend this far." 
-[ZH] “但是想想我们学到了什么！我们是第一群在二千年后下到这的人。”</DefaultText>
+[ZH] “可想想咱们学到了什么！两千年来，我们是头一批走到这里的人。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -945,14 +945,14 @@ He eyes you curiously. "You speak Engwithan. Perhaps when do we find his work, y
     <Entry>
       <ID>128</ID>
       <DefaultText>[EN] Another robed figure, a woman, looks at you. "So this is the Watcher. You made this very convenient, running to ground in the same place."
-[ZH] 另一名身穿长袍的人影，一位女性，看着你。“那么你就是灵视者。你跑到同一个地方来，真是方便了我们。”</DefaultText>
+[ZH] 另一名身披长袍的女子望向你。“原来这就是灵视者。你们两个偏偏躲到了同一个地方，倒省了我们不少事。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
     <Entry>
       <ID>129</ID>
       <DefaultText>[EN] "Our hunting parties have joined, and we have the advantage of numbers. Make this easy on yourself and surrender. We'll end it quickly." 
-[ZH] “我们的狩猎小队也加入了，我们有数量上的优势。放弃反抗投降吧。这会很快结束的。”</DefaultText>
+[ZH] “我们两支追兵已经会合，现在人多的是我们。别自讨苦吃了，投降吧。我们会给你个痛快。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -973,7 +973,7 @@ He eyes you curiously. "You speak Engwithan. Perhaps when do we find his work, y
     <Entry>
       <ID>132</ID>
       <DefaultText>[EN] "You're a little late. The tablet we were looking for is rubble." 
-[ZH] “你来晚了。我们要找的石碑已经变成碎石了。”</DefaultText>
+[ZH] “你们来晚了一步。我们要找的石碑已经碎成一堆石头了。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -1008,7 +1008,7 @@ He eyes you curiously. "You speak Engwithan. Perhaps when do we find his work, y
     <Entry>
       <ID>137</ID>
       <DefaultText>[EN] "Wait! There's no need to fight. We haven't found anything." 
-[ZH] “等等！不要打，我们还什么都没找到。”</DefaultText>
+[ZH] “等等！没必要动手。我们什么都没找到。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -1057,7 +1057,7 @@ He eyes you curiously. "You speak Engwithan. Perhaps when do we find his work, y
     <Entry>
       <ID>144</ID>
       <DefaultText>[EN] "I see you've done our work for us." The robed man smiles unpleasantly under his hood. "I won't pretend to know your motives, but you have our gratitude all the same."
-[ZH] “我看到你已经替我们做了工作。”长袍男子在兜帽下令人不愉快地微笑。“我不会装做知道你的动机，但我们照样对你十分感激。”</DefaultText>
+[ZH] “看来你们已经替我们把活儿干了。”兜帽下，长袍男子露出一丝令人不快的笑容。“我不敢说知道你们的用意，不过，还是得谢谢你们。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -1071,9 +1071,9 @@ He eyes you curiously. "You speak Engwithan. Perhaps when do we find his work, y
     <Entry>
       <ID>146</ID>
       <DefaultText>[EN] "We seek the company of shadows, that our labors may remain secret." The man smiles again. "Kill him." 
-[ZH] “我们寻求阴影中的同伴，这样我们的努力便可以保持为秘密。”那人笑了。“杀了他。”</DefaultText>
+[ZH] “我们与阴影为伴，为的就是不让人知道我们在做什么。”那人笑了。“杀了他。”</DefaultText>
       <FemaleText>[EN] "We seek the company of shadows, that our labors may remain secret." The man smiles again. "Kill her." 
-[ZH] “我们寻求阴影中的同伴，这样我们的努力便可以保持为秘密。”那人笑了。“杀了她。”</FemaleText>
+[ZH] “我们与阴影为伴，为的就是不让人知道我们在做什么。”那人笑了。“杀了她。”</FemaleText>
       <GenderNeutralText/>
     </Entry>
     <Entry>
@@ -1086,14 +1086,14 @@ He eyes you curiously. "You speak Engwithan. Perhaps when do we find his work, y
     <Entry>
       <ID>148</ID>
       <DefaultText>[EN] "We seek the company of shadows, that our labors may remain secret." The man smiles again. "Kill them all." 
-[ZH] “我们寻求阴影中的同伴，这样我们的努力便可以保持为秘密。”那人笑了。“杀光他们。”</DefaultText>
+[ZH] “我们与阴影为伴，为的就是不让人知道我们在做什么。”那人笑了。“杀光他们。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
     <Entry>
       <ID>149</ID>
       <DefaultText>[EN] "That's what they wanted. They would have smashed it themselves." Kana pulls himself up to his full height. "Come on, then. You failed the other four times. Let's make it five." 
-[ZH] “这就是他们想要的。他们自己会打碎它。”卡纳站起身来。“来吧。从哪跌倒就从哪爬起来。”</DefaultText>
+[ZH] “这就是他们想要的。他们自己会打碎它。”卡纳站起身来。“来吧。前四次你们都失手了。咱们凑个五次吧。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -1135,7 +1135,7 @@ He eyes you curiously. "You speak Engwithan. Perhaps when do we find his work, y
     <Entry>
       <ID>155</ID>
       <DefaultText>[EN] Aloth's eyes burn, and he reaches for his wand. "Careful."
-[ZH] 亚洛斯眼中在灼烧，他拿到了他的魔杖。“小心。”</DefaultText>
+[ZH] 亚洛斯眼中怒火一闪，伸手去拿魔杖。“小心。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -1304,7 +1304,7 @@ He frowns. "So if we are, as you say, on the right path - what's at the end of i
 "I hope you find what you're looking for." With that, Kana bows, and trudges away without another look.
 [ZH] 卡纳眨眨眼，吓了一跳。“但……还以为……”他扭头看向别处。“如果这就是你想要的。我会登上下一艘去北方的船。也许是时候该回家了。
 
-“我希望你会找到你寻找的东西。”，卡纳鞠了一躬，头也不回地走了。</DefaultText>
+“愿你找到自己追寻的东西。”卡纳鞠了一躬，头也不回地走了。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -1332,7 +1332,7 @@ He frowns. "So if we are, as you say, on the right path - what's at the end of i
     <Entry>
       <ID>186</ID>
       <DefaultText>[EN] "Gold enough to sate even a drag- are those books?" 
-[ZH] “真是值得回味的经典啊，就连龙——这些是书吗？”</DefaultText>
+[ZH] “这么多金子，连巨龙都能喂饱——那是书吗？”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -1353,7 +1353,7 @@ He frowns. "So if we are, as you say, on the right path - what's at the end of i
     <Entry>
       <ID>190</ID>
       <DefaultText>[EN] "I see you've done our work for us." The robed man smiles unpleasantly under his hood. "I won't pretend to know your motives, but you have our gratitude all the same."
-[ZH] “我看到了你为我们所做的工作。”长袍男子在兜帽下令人不愉快地微笑。“我不会假装知道你的动机，但我们对你十分感激。”</DefaultText>
+[ZH] “看来你们已经替我们把活儿干了。”兜帽下，长袍男子露出一丝令人不快的笑容。“我不敢说知道你们的用意，不过，还是得谢谢你们。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -1367,21 +1367,21 @@ He frowns. "So if we are, as you say, on the right path - what's at the end of i
     <Entry>
       <ID>192</ID>
       <DefaultText>[EN] Another robed figure, a woman, looks at you. "So this is the Watcher. You made this very convenient, running to ground in the same place."
-[ZH] 另一个穿着长袍的女人在看着你。“那么你就是灵视者。你很方便在同一个地方刨根问底啊。”</DefaultText>
+[ZH] 另一名身披长袍的女子望向你。“原来这就是灵视者。你们两个偏偏躲到了同一个地方，倒省了我们不少事。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
     <Entry>
       <ID>193</ID>
       <DefaultText>[EN] Aloth's eyes burn, and he reaches for his wand. "Careful."
-[ZH] 亚洛斯眼中在灼烧，他拿到了他的魔杖。“小心。”</DefaultText>
+[ZH] 亚洛斯眼中怒火一闪，伸手去拿魔杖。“小心。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
     <Entry>
       <ID>194</ID>
       <DefaultText>[EN] "Our hunting parties have joined, and we have the advantage of numbers. Make this easy on yourself and surrender. We'll end it quickly." 
-[ZH] “我们的狩猎小队们也汇合了，我们有数量上的优势。放弃反抗，投降吧。这会很快结束的。”</DefaultText>
+[ZH] “我们两支追兵已经会合，现在人多的是我们。别自讨苦吃了，投降吧。我们会给你个痛快。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -1395,15 +1395,15 @@ He frowns. "So if we are, as you say, on the right path - what's at the end of i
     <Entry>
       <ID>196</ID>
       <DefaultText>[EN] "We seek the company of shadows, that our labors may remain secret." The man smiles again. "Kill him." 
-[ZH] “我们跟阴影作伴，这样我们的努力便可以保持为秘密。”那人笑了。“杀了他。”</DefaultText>
+[ZH] “我们与阴影为伴，为的就是不让人知道我们在做什么。”那人笑了。“杀了他。”</DefaultText>
       <FemaleText>[EN] "We seek the company of shadows, that our labors may remain secret." The man smiles again. "Kill her." 
-[ZH] “我们跟阴影作伴，这样我们的努力便可以保持为秘密。”那人笑了。“杀了她。”</FemaleText>
+[ZH] “我们与阴影为伴，为的就是不让人知道我们在做什么。”那人笑了。“杀了她。”</FemaleText>
       <GenderNeutralText/>
     </Entry>
     <Entry>
       <ID>197</ID>
       <DefaultText>[EN] "We seek the company of shadows, that our labors may remain secret." The man smiles again. "Kill them all." 
-[ZH] “我们跟阴影作伴，这样我们的努力便可以保持秘密。”那人笑了。“杀光他们。”</DefaultText>
+[ZH] “我们与阴影为伴，为的就是不让人知道我们在做什么。”那人笑了。“杀光他们。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -1431,7 +1431,7 @@ He frowns. "So if we are, as you say, on the right path - what's at the end of i
     <Entry>
       <ID>201</ID>
       <DefaultText>[EN] "You're a little late. The tablet we were looking for is rubble." 
-[ZH] “你来迟了一点。我们正在寻找的石碑成了碎石块。”</DefaultText>
+[ZH] “你们来晚了一步。我们要找的石碑已经碎成一堆石头了。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -1445,14 +1445,14 @@ He frowns. "So if we are, as you say, on the right path - what's at the end of i
     <Entry>
       <ID>203</ID>
       <DefaultText>[EN] "That's what they wanted. They would have smashed it themselves." Kana pulls himself up to his full height. "Come on, then. You failed the other four times. Let's make it five." 
-[ZH] “这就是他们想要的。他们自己会打碎它。”卡纳站起身来。“来吧。从哪跌倒就从哪爬起来。”</DefaultText>
+[ZH] “这就是他们想要的。他们自己会打碎它。”卡纳站起身来。“来吧。前四次你们都失手了。咱们凑个五次吧。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
     <Entry>
       <ID>204</ID>
       <DefaultText>[EN] "Wait! There's no need to fight. We haven't found anything." 
-[ZH] “等等！不需要战斗。我们还没有找到任何东西。”</DefaultText>
+[ZH] “等等！没必要动手。我们什么都没找到。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>

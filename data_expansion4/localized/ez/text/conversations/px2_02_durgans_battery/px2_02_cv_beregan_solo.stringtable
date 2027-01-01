@@ -8,9 +8,9 @@
       <DefaultText>[EN] Beregan approaches from the snow, flanked by two warriors. Their hide garments are in tatters, and fresh scars cross the wandering lines of their tattoos.
 
 Beregan sees you and bares her jagged teeth.
-[ZH] ​贝拉刚从雪地靠了过来，两侧是两名战士。他们的毛皮衣服十分破烂，新的伤口满布在他们的纹身上。
+[ZH] ​贝拉刚在两名战士的护卫下踏雪而来。他们身上的兽皮衣破烂不堪，一道道新疤横穿过蜿蜒的刺青。
 
-贝拉刚看到了你并露出了她层次不齐的牙齿。</DefaultText>
+贝拉刚看见了你，龇出参差不齐的牙齿。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -19,23 +19,23 @@ Beregan sees you and bares her jagged teeth.
       <DefaultText>[EN] "I once dreamed of strange, terrible things. Now, I see them."
 
 She continues plodding toward you. Her hair is disheveled and caked with ashes.
-[ZH] ​“我曾梦到过奇怪，可怕的东西。现在，它们成真了。”
+[ZH] ​“我曾梦见过一些古怪而可怕的东西。如今，我亲眼见到了。”
 
-她继续缓慢的走向你。她的头发很凌乱并粘着厚厚的灰。</DefaultText>
+她继续迈着沉重的步子朝你走来。乱蓬蓬的头发上结着厚厚的灰烬。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
     <Entry>
       <ID>3</ID>
       <DefaultText>[EN] "I should have trusted my dreams. Not the clever words of ignorant kith."
-[ZH] ​“我本该相信自己的梦的。而不是一个无知人类的漂亮话。”</DefaultText>
+[ZH] ​“我早该相信自己的梦，哪能听信无知之辈的花言巧语。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
     <Entry>
       <ID>4</ID>
       <DefaultText>[EN] "Allowing your fear to rule you would have been a bigger one."
-[ZH] ​“如果任由你的恐惧来支配你的话，你只会更恐惧。”</DefaultText>
+[ZH] ​“要是任由恐惧支配你，那才是更大的错误。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -49,35 +49,35 @@ She continues plodding toward you. Her hair is disheveled and caked with ashes.
     <Entry>
       <ID>6</ID>
       <DefaultText>[EN] "That place has done people a lot of good, too."
-[ZH] ​“那个地方也能够给人们带来很多的利益。”</DefaultText>
+[ZH] ​“那地方也给许多人带来了好处。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
     <Entry>
       <ID>7</ID>
       <DefaultText>[EN] "And I wouldn't be watching the decimation of my clan." Her eyes flash.
-[ZH] ​“而我也不用看着我的氏族被屠戮。”她的眼中闪着泪光。</DefaultText>
+[ZH] ​“那我也就不用眼睁睁看着族人惨遭屠戮了。”她眼中精光一闪。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
     <Entry>
       <ID>8</ID>
       <DefaultText>[EN] "Someone else would have found a way in. Something that big can't stay hidden forever."
-[ZH] ​“其他人可能已经找到办法那样大的东西没有办法永远隐藏下去。”</DefaultText>
+[ZH] ​“总会有别人找到进去的办法。那地方那么大，哪能永远藏得住？”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
     <Entry>
       <ID>9</ID>
       <DefaultText>[EN] "Would you rather fix this now or jaw about what's already done?"
-[ZH] ​“你是想要修好这个还是继续唠叨已经发生的事情？”</DefaultText>
+[ZH] ​“你是想现在解决问题，还是想揪着过去的事唠叨个没完？”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
     <Entry>
       <ID>10</ID>
       <DefaultText>[EN] "Then this calamity would have been theirs to suffer. Instead, it's ours." Her eyes flash.
-[ZH] ​“这种灾难本来会让他们承受巨大的痛苦。然而，现在却是我们。”她的眼中闪着泪光。</DefaultText>
+[ZH] ​“那就该由他们承受这场灾祸了。可如今，遭殃的是我们。”她眼中精光一闪。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -112,7 +112,7 @@ She continues plodding toward you. Her hair is disheveled and caked with ashes.
     <Entry>
       <ID>15</ID>
       <DefaultText>[EN] "If you truly believe you can stop them, then the Flames-That-Whisper will stand with you."
-[ZH] ​“如果你真的相信你可以阻止他们，那么细语之火将会与你一起。”</DefaultText>
+[ZH] ​“你若真有把握阻止它们，细语之火就与你并肩作战。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -126,7 +126,7 @@ She continues plodding toward you. Her hair is disheveled and caked with ashes.
     <Entry>
       <ID>17</ID>
       <DefaultText>[EN] She presents an ancient, banded horn in both of her callused hands, holding it out to you.
-[ZH] ​她用长满老茧的手拿出一个古代的，扎着带子的号角，将它交给了你。</DefaultText>
+[ZH] ​她用布满老茧的双手捧起一支古老的号角，递到你面前。号角上箍着一道道圆环。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -146,23 +146,23 @@ At last, she snorts.
       <DefaultText>[EN] "They stalk the forests where we hunt. They slay my people and leave their mangled corpses for the rest of us to find."
 
 One of her escorts growls.
-[ZH] ​“它们潜入了我们狩猎的森林。他们杀了我的人留下他们血肉模糊的尸体好让我们其他人可以发现。”
+[ZH] ​“它们在我们狩猎的林子里出没，杀害我的族人，留下血肉模糊的尸体，等着我们去发现。”
 
-她的一个护卫咆哮道。</DefaultText>
+她的一名护卫低吼了一声。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
     <Entry>
       <ID>20</ID>
       <DefaultText>[EN] "You're talking about the Eyeless."
-[ZH] ​“你正在与无眼使徒交谈。”</DefaultText>
+[ZH] ​“你说的是无眼使徒。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
     <Entry>
       <ID>21</ID>
       <DefaultText>[EN] "They'll spread beyond the White March if they aren't stopped."
-[ZH] ​“如果不阻止的话他们会在白际山散播开的。”</DefaultText>
+[ZH] ​“要是不拦住它们，它们迟早会越过白际山。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -176,21 +176,21 @@ One of her escorts growls.
     <Entry>
       <ID>23</ID>
       <DefaultText>[EN] "I did! I saw chaos. Death sweeping these mountains like a blizzard." She squints into the distance as if trying to conjure back her dreams.
-[ZH] ​“我有！我见过混沌。死亡像暴风雪一样席卷了这些山脉。”她向远方斜视好像要回忆起她的梦。</DefaultText>
+[ZH] ​“我就预见到了！我看见一片混乱。死亡像暴风雪一样席卷群山。”她眯眼望向远方，仿佛想重现当时的梦境。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
     <Entry>
       <ID>24</ID>
       <DefaultText>[EN] She snarls, echoed by the ogres at her side.
-[ZH] ​她咆哮着，受到了旁边巨魔的回应。</DefaultText>
+[ZH] ​她发出一声怒吼，身旁的巨魔也跟着吼了起来。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
     <Entry>
       <ID>25</ID>
       <DefaultText>[EN] "The monsters you called upon us." Her eyes are wild with grief and fury.
-[ZH] ​“这些怪物是你召唤至我们这的。”她的眼神因为悲伤和愤怒而变得疯狂。</DefaultText>
+[ZH] ​“那些怪物是你招来的。”悲痛与愤怒让她的眼神近乎疯狂。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -211,7 +211,7 @@ One of her escorts growls.
     <Entry>
       <ID>29</ID>
       <DefaultText>[EN] "Freaks with bodies of iron and flesh! Mindless engines of destruction."
-[ZH] ​“由钢铁和血肉组成身体的怪胎！没有思想的毁灭引擎。”</DefaultText>
+[ZH] ​“钢铁与血肉拼成的怪物！没有心智，只知道毁灭。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -232,7 +232,7 @@ One of her escorts growls.
     <Entry>
       <ID>32</ID>
       <DefaultText>[EN] "Just stay out of my way."
-[ZH] ​“赶快从我面前消失。”</DefaultText>
+[ZH] ​“别挡我的路就行。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -246,7 +246,7 @@ One of her escorts growls.
     <Entry>
       <ID>34</ID>
       <DefaultText>[EN] "Funny, I didn't think a clan matron would scare so easily."
-[ZH] ​“真有趣，我不认为一个氏族的主母会这么轻易就害怕了。”</DefaultText>
+[ZH] ​“真有意思，堂堂一族的主母，居然这么不经吓。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -255,9 +255,9 @@ One of her escorts growls.
       <DefaultText>[EN] "Sound it anywhere in the White March, and three of my best warriors will be at your side."
 
 She bows. "Your battles become ours."
-[ZH] ​“你可以在白际山的任何地方吹响它，而我的三个最好的战士会来到你身边。”
+[ZH] ​“在白际山，无论身在何处，只要吹响它，我麾下三名最出色的战士就会赶来助你。”
 
-她鞠了躬。“你的战斗也是我们的。”</DefaultText>
+她躬身行礼。“你的仗，我们一起打。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -266,37 +266,37 @@ She bows. "Your battles become ours."
       <DefaultText>[EN] "Letting you near that foul ruin was a mistake."
 
 Her companions edge toward you, gnashing their teeth and groping at their weapons.
-[ZH] ​“让你靠近不洁的遗迹真是一种错误。”
+[ZH] ​“我就不该让你靠近那座邪门的废墟。”
 
-她的同伴走向了你，生气的咬着牙齿抓着他们的武器。</DefaultText>
+她的同伴咬牙切齿地向你逼近，手摸向各自的武器。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
     <Entry>
       <ID>37</ID>
       <DefaultText>[EN] "I'm not explaining myself to you."
-[ZH] ​“我不是在为自己辩解。”</DefaultText>
+[ZH] ​“我没必要向你解释。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
     <Entry>
       <ID>38</ID>
       <DefaultText>[EN] She eyes you quietly for several moments. Finally, she sighs a long plume into the cold air.
-[ZH] ​她默默地看了你一会。最后，她向寒冷的空气长舒了一口气。</DefaultText>
+[ZH] ​她默默打量了你片刻，终于长叹一声，在寒气中吐出一道白雾。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
     <Entry>
       <ID>39</ID>
       <DefaultText>[EN] "Your aid would be welcome."
-[ZH] ​“欢迎你的帮助。”</DefaultText>
+[ZH] ​“有你们相助再好不过。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
     <Entry>
       <ID>40</ID>
       <DefaultText>[EN] "Then I won't spill more of my clan's blood over your folly. Farewell." She and her escort trudge away without a backwards glance.
-[ZH] ​“但是我再也不会因为你的愚蠢而使我的氏族流血的。再会吧。”她和她的护卫迈着沉重的步伐离开了没有回头看一眼。</DefaultText>
+[ZH] ​“那我就不让族人再为你的愚蠢流血了。再会。”她和护卫迈着沉重的步子离去，头也没回。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -319,23 +319,23 @@ Her companions edge toward you, gnashing their teeth and groping at their weapon
       <DefaultText>[EN] She grunts. "You've done enough harm already. No more."
 
 She signals her companions, and they attack.
-[ZH] ​她嘟囔着。“你已经带来了足够多的伤害了。不要带来更多。”
+[ZH] ​她哼了一声。“你害得我们够惨了。到此为止吧。”
 
-她示意她的同伴，然后发动了进攻。</DefaultText>
+她向同伴一示意，他们便发动了攻击。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
     <Entry>
       <ID>44</ID>
       <DefaultText>[EN] "Yet it would have kept us alive." Her eyes flash.
-[ZH] ​“至少这能让我们活下去。”她的眼中闪着泪光。</DefaultText>
+[ZH] ​“可那样我们至少能活下来。”她眼中精光一闪。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
     <Entry>
       <ID>45</ID>
       <DefaultText>[EN] "What will that matter when those monsters have ground us all into dust?" Her eyes flash.
-[ZH] ​“当这些怪物把我们都碾成灰烬时这些又有什么用呢？”她的眼中闪着泪光。</DefaultText>
+[ZH] ​“等那些怪物把我们都碾成了粉末，这些还有什么用？”她眼中精光一闪。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>

@@ -8,7 +8,7 @@
       <DefaultText>[EN] "Gently with the fingers! They're the best part. I don't want-" A slow smile creeps across her face at your approach.
 
 The other men and women turn to look at you, their mouths filthy with blood and gobbets of flesh.
-[ZH] ​“手指温柔点！这些是最好的部分。我不想——”看着你接近，她脸上慢慢露出了骇人的笑。
+[ZH] ​“手指可得轻着点儿！那是最好吃的地方。我不想——”看着你接近，她脸上慢慢露出了骇人的笑。
 
 其他的男人和女人转身看着你，嘴里塞满了污秽的血肉。</DefaultText>
       <FemaleText/>
@@ -24,7 +24,7 @@ The other men and women turn to look at you, their mouths filthy with blood and 
     <Entry>
       <ID>3</ID>
       <DefaultText>[EN] "We won't stay long. More ogres are sure to show up eventually."
-[ZH] ​“我们不会花太久的。一会儿绝对会出现更多巨魔的。”</DefaultText>
+[ZH] ​“我们不会久留。一会儿绝对会出现更多巨魔的。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -198,7 +198,7 @@ Her companions glance at each other and lower their eyes in respect.
 "We have an arrangement with them. Preexisting. Afraid you're on your own with her."
 [ZH] ​“奴隶贩子？你是说狄珐拉那伙人。
 
-“我们已经安排过了。早就安排了。恐怕你只能自己对付她了。”</DefaultText>
+“我们和他们有约在先。早就说好了。恐怕你只能自己对付她了。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -219,7 +219,7 @@ Her companions glance at each other and lower their eyes in respect.
     <Entry>
       <ID>30</ID>
       <DefaultText>[EN] "The ones in front of the cave north of here?" She purses her lips. "Ogres are no simple matter, but if it's Berath's will..." She looks at you questioningly.
-[ZH] ​“那些北部山洞前的？”她撅起嘴唇。“巨魔不好对付，但如果这是贝拉斯的意思……”她怀疑地看着你。</DefaultText>
+[ZH] ​“那些北部山洞前的？”她撅起嘴唇。“巨魔不好对付，但如果这是贝拉斯的意思……”她用询问的目光望着你。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -321,7 +321,7 @@ Hiravias shifts his eyes back and forth. "I should think more before I talk. Rem
     <Entry>
       <ID>44</ID>
       <DefaultText>[EN] "After this long in the Dyrwood? Whiteleaf and beer, more like."
-[ZH] ​“在鹿林待了这么久才知道？白叶和啤酒，一回事。”</DefaultText>
+[ZH] ​“在鹿林待了这么久？我尝起来怕是更像白叶和啤酒。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -335,7 +335,7 @@ Hiravias shifts his eyes back and forth. "I should think more before I talk. Rem
     <Entry>
       <ID>46</ID>
       <DefaultText>[EN] "I'll take the stout, but let's leave it at that."
-[ZH] ​“我要烈性黑啤酒，但我们先别管了。”</DefaultText>
+[ZH] ​“黑啤酒我就笑纳了，别的就免了吧。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -349,7 +349,7 @@ Hiravias shifts his eyes back and forth. "I should think more before I talk. Rem
     <Entry>
       <ID>48</ID>
       <DefaultText>[EN] "The god of death has willed that we are to remain here as servants of the Pallid Knight. There is a path to the Wheel that some stray from. Patrons of animancy. The very old. The blindly lucky."
-[ZH] ​“死亡之神要求我们留在这里，作为苍白骑士的仆人。有一条通往神轮的路，而某些人却偏离了。铸魂学的赞助者。非常老的人。盲目地幸运者。”</DefaultText>
+[ZH] ​“死亡之神要求我们留在这里，作为苍白骑士的仆人。有一条通往神轮的路，而某些人却偏离了。铸魂学的赞助者。非常老的人。走了狗屎运的人。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -358,7 +358,7 @@ Hiravias shifts his eyes back and forth. "I should think more before I talk. Rem
       <DefaultText>[EN] "We set them right, and Berath allows us to consume them, that we might continue his work until it is decided that we, too, have overstayed.
 
 "But until then, we relish the journey."
-[ZH] ​“我们调整好他们，然后贝拉斯允许我们使用，我们可以一直进行他的工作，除非他决定我们也不该待在这里了。
+[ZH] ​“我们送他们重归正途，贝拉斯则准许我们吃掉他们，好让我们继续为他效劳，直到他认定我们也已在世间逗留太久。
 
 “但到那时以前，我们会享受旅程。”</DefaultText>
       <FemaleText/>

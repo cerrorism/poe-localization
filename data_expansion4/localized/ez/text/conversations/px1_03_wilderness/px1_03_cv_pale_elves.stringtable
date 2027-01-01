@@ -6,7 +6,7 @@
     <Entry>
       <ID>1</ID>
       <DefaultText>[EN] "This is pointless, beast! You won't get anywhere being stubborn!"
-[ZH] ​“这毫无意义，野兽！你哪到去不了！”</DefaultText>
+[ZH] ​“这毫无意义，野兽！再怎么犟也没用！”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -24,7 +24,7 @@ One of the elves has turned to look at you, motioning at the man occupied with t
     <Entry>
       <ID>3</ID>
       <DefaultText>[EN] The elves turn to look at you, hands falling to their weapons. Vamrel gives a final sharp yank on the rope before he turns as well.
-[ZH] ​精灵们转身看着你，手放在武器上。维姆用尽最后的力气拉了一下绳子。</DefaultText>
+[ZH] ​精灵们转身看着你，手放在武器上。维姆最后猛拽了一把绳子，也转过身来。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -121,7 +121,7 @@ Vamrel's eyes brighten.
     <Entry>
       <ID>14</ID>
       <DefaultText>[EN] [Punch the nearest elf.]
-[ZH] ​[攻击离你最近的精灵]</DefaultText>
+[ZH] ​[挥拳打向离你最近的精灵]</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -137,7 +137,7 @@ Vamrel's eyes brighten.
       <DefaultText>[EN] You stride forward purposefully, and knock the elf flat with one solid blow to the jaw. 
 
 The other elves turn, startled.
-[ZH] ​你径直走到一个精灵面前，对着他的下巴就是一拳。
+[ZH] ​你径直走到一个精灵面前，一拳击中他的下巴，把他打翻在地。
 
 其他精灵吓了一跳。</DefaultText>
       <FemaleText/>
@@ -155,7 +155,7 @@ The other elves turn, startled.
       <DefaultText>[EN] As they heft their weapons, the bound ogre takes advantage of the commotion, and hauls backward, tearing the rope free of his captor's hands. 
 
 With a triumphant roar, the ogre pulls apart the bindings on his arms.
-[ZH] ​在他们忙着掏出武器的时候，被绑住地巨魔趁乱挣脱了出来。
+[ZH] ​在他们忙着掏出武器的时候，被绑住的巨魔趁乱挣脱了出来。
 
 巨魔带着胜利的咆哮声撑开了身上的绳子。</DefaultText>
       <FemaleText/>
@@ -184,7 +184,7 @@ With a triumphant roar, the ogre pulls apart the bindings on his arms.
       <DefaultText>[EN] "Oh, we'll be further from it still tomorrow. Just picking up some help along the way." 
 
 He looks up at the ogre.
-[ZH] ​“噢，我们明天还会走得更远呢。就是沿路挑拣着一些帮助。”
+[ZH] ​“噢，我们明天还会走得更远呢。眼下只是顺路找个帮手。”
 
 他抬头看着巨魔。</DefaultText>
       <FemaleText/>
@@ -207,28 +207,28 @@ He looks up at the ogre.
     <Entry>
       <ID>24</ID>
       <DefaultText>[EN] "A kind offer, but we have it under control. The beast came along meekly enough before- I'll have it so again shortly."
-[ZH] ​“有点小麻烦，但我们已经控制了局势。这畜生以前还都挺逆来顺受的——我很快就会将它重新听话的。”</DefaultText>
+[ZH] ​“多谢好意，不过我们应付得来。这畜生以前还都挺逆来顺受的——我很快就会让它重新听话的。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
     <Entry>
       <ID>25</ID>
       <DefaultText>[EN] "There! All it needed was to vent some aggression!"
-[ZH] ​“对了！它只是想对侵略发泄一下不满！”</DefaultText>
+[ZH] ​“对了！它只需要发泄一下怒气！”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
     <Entry>
       <ID>27</ID>
       <DefaultText>[EN] You aim a solid punch at the elf's face, but there is little strength behind the blow. The elf is more startled than hurt, and she recovers quickly. 
-[ZH] ​你对着精灵的脸就是一拳，但这一击并没有造成多大的效果。与受到的伤害相比，他更吃惊于你的举动，但她很快就恢复了过来。</DefaultText>
+[ZH] ​你对着精灵的脸就是一拳，但这一击并没有造成多大的效果。她受的惊吓远比伤重，很快就缓过神来。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
     <Entry>
       <ID>28</ID>
       <DefaultText>[EN] With a triumphant roar, the ogre pulls the rest of his fetters away, and lunges toward his captors.
-[ZH] ​巨魔带着胜利的咆哮撑开了身上的绳子。</DefaultText>
+[ZH] ​巨魔得意地咆哮一声，挣脱剩下的束缚，扑向抓住他的精灵。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -248,9 +248,9 @@ The ogre's already impressive scowl deepens.
       <DefaultText>[EN] "I purchased him from some slave-hunters, not far from here. Looking to recoup their expenses, I expect." 
 
 He grunts. "Not sure he's worth quite so much coin."
-[ZH] ​“我从离这不远的奴隶猎人那购买到他的。我希望，能收回本金。”
+[ZH] ​“我从离这不远的奴隶猎人那购买到他的。我猜他们是想收回本钱。”
 
-他咕哝道。“我不知道他值多少钱币。”</DefaultText>
+他咕哝道。“我都不知道他值不值这么多钱。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -279,7 +279,7 @@ Vamrel chuckles. "We'll be further along still tomorrow. Just picking up some he
       <DefaultText>[EN] "It's the elves who should be ashamed. This is slavery, I don't care if it's a violent monster!"
 
 Hiravias balls his fists.
-[ZH] ​“这些精灵应该感到羞耻。竟然用这种对待奴隶的行为，我才不管它是否是个凶恶的怪物！”
+[ZH] ​“这些精灵应该感到羞耻。这就是奴役，我才不管它是否是个凶恶的怪物！”
 
 席拉维亚斯握紧了拳头。</DefaultText>
       <FemaleText/>
@@ -288,7 +288,7 @@ Hiravias balls his fists.
     <Entry>
       <ID>39</ID>
       <DefaultText>[EN] "Oh, dear. I think that worked a little too well."
-[ZH] ​“哦，亲爱的。我觉得那个有点过了。”</DefaultText>
+[ZH] ​“哎呀，这招好像有点太管用了。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>

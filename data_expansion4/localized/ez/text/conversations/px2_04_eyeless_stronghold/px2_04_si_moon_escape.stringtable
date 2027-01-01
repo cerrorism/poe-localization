@@ -8,9 +8,9 @@
       <DefaultText>[EN] An enormous crystal juts from the wall like a spearhead protruding from a wound. 
 
 An army of reflections stares back at you from the crystal's perfect facets. It echoes the sound of your footsteps in soft, ringing hums.
-[ZH] ​一块巨大的水晶从墙壁突出，仿佛从伤口中刺出的矛头。
+[ZH] ​一块巨大的水晶从岩壁中斜刺而出，宛如从伤口中探出的矛尖。
 
-一个军队的镜像反射，从这个水晶的完美平面上与你对视着。它以柔和的、铃声般的嗡鸣，回响着你的脚步声。</DefaultText>
+水晶的切面完美无瑕，无数个你正从中回望着你。你的脚步声在晶体中回荡，化作轻柔清越的嗡鸣。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -90,9 +90,9 @@ Whom do you choose?
       <DefaultText>[EN] You gather a handful of pebbles - several gray and one white - and distribute them at random. 
 
 Everyone opens their hands to see who has drawn the white pebble.
-[ZH] ​你捡起一把鹅卵石——几颗灰的和一颗白的——然后随机分发给他们。
+[ZH] ​你捡起一把卵石，几颗灰的，一颗白的，随手分给众人。
 
-每个人都打开他们的手，看看谁抽中了白色的鹅卵石。</DefaultText>
+大家摊开手掌，看看谁抽中了白色的那颗。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -141,9 +141,9 @@ He swings at the crystal.
       <DefaultText>[EN] You give the diving helmet to [Specified 0]. Just in case.
 
 [Specified 0] smiles in grim thanks.
-[ZH] ​你将潜水头盔交给[Specified 0]。以防万一。
+[ZH] ​你把潜水头盔交给[Specified 0]，以防万一。
 
-[Specified 0]带着沉重的感谢，微笑了一下。</DefaultText>
+[Specified 0]勉强挤出一丝微笑，向你致谢。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -213,7 +213,7 @@ Meanwhile, the water level is rising.
       <DefaultText>[EN] You thrash in the dark water until the cold locks your muscles. You can't tell up from down, and all around you feel the sharp, slick angles of stone.
 
 You are trapped.
-[ZH] ​你在黑水中逆行，直到严寒冻住你的肌肉。你不能分辨上下方向，在你的周围你只感觉到石头尖锐光滑的角。
+[ZH] ​你在漆黑的水中拼命挣扎，直到肌肉冻得僵硬。你分不清上下，四下摸到的尽是湿滑锋利的石棱。
 
 你被困住了。</DefaultText>
       <FemaleText/>
@@ -224,9 +224,9 @@ You are trapped.
       <DefaultText>[EN] The others dash across the lake. The ice squeals and crackles, rocking dangerously underfoot.
 
 The sinking moon groans. Long fissures race across the ice.
-[ZH] ​其他人飞奔穿过湖面。冰面吱吱作响，裂开的声音在脚下危险地摇晃。
+[ZH] ​其他人飞奔过湖。脚下的冰面吱嘎作响，摇晃不定，随时可能碎裂。
 
-正在下沉的月亮发出低鸣。长长的裂缝在冰面上飞速蔓延。</DefaultText>
+下沉的月亮发出低沉的呻吟，长长的裂缝在冰面上飞速蔓延。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -289,11 +289,11 @@ Still, it's better than drowning.
 [Specified 0] sinks into the lake alongside the dark shapes of moon fragments and crushed Eyeless. 
 
 [Specified 0]'s lungs burn. Sparks flicker across [Specified 0]'s vision.
-[ZH] ​世界似乎在慢动作中分崩离析。
+[ZH] ​世界仿佛正缓缓崩塌。
 
-[Specified 0]和月亮碎片的暗影以及粉碎的无眼使徒一起沉入湖中。
+月亮的碎片和被碾碎的无眼使徒化作一团团黑影，伴着[Specified 0]沉入湖中。
 
-[Specified 0]的肺灼烧。火花闪烁着穿过[Specified 0]的视野。</DefaultText>
+[Specified 0]的肺像火烧一样。[Specified 0]眼前火星闪烁。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -318,7 +318,7 @@ You are trapped.
     <Entry>
       <ID>37</ID>
       <DefaultText>[EN] "And I used to say I never got picked for anything."
-[ZH] ​“我过去常说，我从来没有被选上做任何事。”</DefaultText>
+[ZH] ​“亏我以前还老说，什么事都选不上我。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -349,16 +349,16 @@ You are trapped.
       <DefaultText>[EN] "Uh... best two out of three?"
 
 He looks up at the ceiling a moment, takes a breath, then looks back at you. He nods, resigned.
-[ZH] ​“呃……最好的三件事中的两件？”
+[ZH] ​“呃……要不，三局两胜？”
 
-他抬头看了看天花板，吸了一口气，然后回头看着你。他点点头，放弃了。</DefaultText>
+他仰头望了望洞顶，深吸一口气，又看向你，认命地点了点头。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
     <Entry>
       <ID>41</ID>
       <DefaultText>[EN] "This is it, then. A dramatic end to a grand adventure. Won't the lore chanters be surprised? ...Remember me, my friend. That's all I ask."
-[ZH] ​“那么，就这样了。一次盛大的冒险的一个戏剧性的结局。博学咏者们不会感到吃惊？……记住我，我的朋友。那就是我的要求。”</DefaultText>
+[ZH] ​“那么，就到这里了。一场伟大的冒险，配上一个出人意料的结局。那些传唱史诗的咏者准得大吃一惊吧？……记住我，我的朋友。我只求这一件事。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -367,9 +367,9 @@ He looks up at the ceiling a moment, takes a breath, then looks back at you. He 
       <DefaultText>[EN] "I've followed too many orders without understanding them. But this I shall be proud to do.
 
 "Farewell, [Player Name]."
-[ZH] ​“我已经服从了太多不理解的命令了。但是，这是我将很自豪的去做的事。
+[ZH] ​“我服从过太多自己不明白的命令。但这一次，我将引以为荣。”
 
-“永别了，[Player Name]”。</DefaultText>
+“永别了，[Player Name]。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -378,9 +378,9 @@ He looks up at the ceiling a moment, takes a breath, then looks back at you. He 
       <DefaultText>[EN] "Not exactly what I thought I'd be signing up for when we met back in Ondra's Gift." 
 
 Her lips crack a sad smile, quickly replaced with a determined scowl.
-[ZH] ​“当我们当初在昂德拉福地碰面时，我可没想到我所报名做的事会包括这个。”
+[ZH] ​“当初咱们在昂德拉福地相遇时，我可没想到跟着你还得干这个。”
 
-她的嘴唇挤出悲伤的微笑，很快被下定决心的愁容所替代。</DefaultText>
+她唇边浮起一丝苦笑，随即眉头一紧，神情变得坚定起来。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -389,9 +389,9 @@ Her lips crack a sad smile, quickly replaced with a determined scowl.
       <DefaultText>[EN] "Do not take this for your absolution. Your soul will be put to the fire yet, even if I am not there to see it. 
 
 "Let this be a lesson by example."
-[ZH] ​“别把这个当成你的赦免。你的灵魂扔将被投入到火里，虽然我没有机会亲眼看到了。
+[ZH] ​“别以为这样就能赦免你的罪。即便我无法亲眼见证，你的灵魂也终将经受烈火的考验。”
 
-“让我这成为一个学习的榜样吧。”</DefaultText>
+“这一次，就让我以身作则，给你上一课吧。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -407,9 +407,9 @@ Her lips crack a sad smile, quickly replaced with a determined scowl.
       <DefaultText>[EN] She nods. "Send word to Kallu and the kids. And look after Itumaak." 
 
 She points Itumaak toward you, but the fox lies down at her feet. She sighs in acceptance.
-[ZH] ​她点点头。“带话给卡鲁和孩子们。照顾好伊图马克。”
+[ZH] ​她点点头。“给卡鲁和孩子们捎个信。还有，照顾好伊图马克。”
 
-她向伊图马克指出你，但那只狐狸躺在她的脚下。她叹了口气接受。</DefaultText>
+她示意伊图马克到你身边去，狐狸却趴在了她脚下。她叹了口气，随它去了。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -432,9 +432,9 @@ She points Itumaak toward you, but the fox lies down at her feet. She sighs in a
       <DefaultText>[EN] "It's been a good journey. Shorter than I was hoping. 
 
 "But Wael made it interesting, and that was more than I dreamed of."
-[ZH] ​“这是一个很好的旅程。比我希望的短。
+[ZH] ​“这一路真不错。就是比我盼的短了些。”
 
-“但沃艾珥使它变得很有趣，比我梦寐以求的还有趣。”</DefaultText>
+“不过，多亏沃艾珥，这趟旅程比我做梦能想到的还有趣。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -595,9 +595,9 @@ The creatures stagger to the rhythm of the hammer thuds below. Yet they crane th
       <DefaultText>[EN] Your likenesses appear along the tunnel.
 
 The Eyeless roar and lunge fruitlessly at the images.
-[ZH] ​你的几个相似体出现在地道中。
+[ZH] ​地道里出现了好几个你的镜像。
 
-无眼使徒咆哮着，徒劳地扑向镜像。</DefaultText>
+无眼使徒咆哮着扑向镜像，却扑了个空。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -606,9 +606,9 @@ The Eyeless roar and lunge fruitlessly at the images.
       <DefaultText>[EN] [Specified 1]'s likenesses appear along the tunnel.
 
 The Eyeless roar and lunge fruitlessly at the images.
-[ZH] ​[Specified 1]的几个相似体出现在地道中。
+[ZH] ​地道里出现了好几个[Specified 1]的镜像。
 
-无眼使徒咆哮着，徒劳地扑向镜像。</DefaultText>
+无眼使徒咆哮着扑向镜像，却扑了个空。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -687,9 +687,9 @@ The Eyeless roar and lunge fruitlessly at the images.
       <DefaultText>[EN] A pocket of Eyeless near the middle of the procession roar and turn on their neighbors.
 
 Chaos ripples down the line as the Eyeless turn toward the commotion.
-[ZH] ​在队列中间附近的少数几个无眼使徒咆哮起来，煽动了附近的无眼使徒们。
+[ZH] ​队列中段的几个无眼使徒咆哮着向身边的同伴发起攻击。
 
-当无眼使徒转向骚动的方向，混乱沿着队列传递开来。</DefaultText>
+其余无眼使徒纷纷转向骚动传来的方向，混乱很快蔓延至整支队伍。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -882,7 +882,7 @@ They continue toward the cavern.
     <Entry>
       <ID>111</ID>
       <DefaultText>[EN] A cloud of smoke erupts in the middle of the tunnel. The Eyeless stumble into one another with heavy clanking sounds.
-[ZH] ​一团烟雾在地道的中间喷发。发出重重的叮当声，无眼使徒彼此撞到一起。</DefaultText>
+[ZH] ​一团浓烟在地道中央炸开。无眼使徒踉跄着撞作一团，发出沉重的金属撞击声。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -967,16 +967,16 @@ The distant sound of rushing water echoes from the cavern.
       <DefaultText>[EN] The debris thins toward the top of the pile - it might be possible to dig a passage there.
 
 Still, it will be exhausting work.
-[ZH] ​石堆顶端要薄一些——也许可以在那里挖出一条信道出来。
+[ZH] ​石堆顶端较薄，也许能从那里挖出一条通道。
 
-不过，依然还是一项很累人的工作。</DefaultText>
+不过，这活儿可得费不少力气。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
     <Entry>
       <ID>121</ID>
       <DefaultText>[EN] Who will clear the way?
-[ZH] ​谁能一下子把道路清理干净？</DefaultText>
+[ZH] ​谁来清理道路？</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -1039,7 +1039,7 @@ Still, it will be exhausting work.
     <Entry>
       <ID>130</ID>
       <DefaultText>[EN] [Lever the rubble with the prybar.]
-[ZH] ​[用杠杆翘走碎石]</DefaultText>
+[ZH] ​[用撬棍撬开碎石]</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -1081,14 +1081,14 @@ Still, it will be exhausting work.
     <Entry>
       <ID>136</ID>
       <DefaultText>[EN] Everyone attacks the rubble together, tearing at the boulders with desperate strength.
-[ZH] ​所有人一起攻击碎石，用绝望的气力撕开石块。</DefaultText>
+[ZH] ​众人一起扑向石堆，拼了命地扒开巨石。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
     <Entry>
       <ID>137</ID>
       <DefaultText>[EN] You attack the rubble, tearing at the boulders with desperate strength.
-[ZH] ​你对碎石进行攻击，用绝望的气力撕开石块。</DefaultText>
+[ZH] ​你扑向石堆，拼了命地扒开巨石。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -1097,9 +1097,9 @@ Still, it will be exhausting work.
       <DefaultText>[EN] A roar of shattering rock rises from the depths, and the moon drops several more feet.
 
 A few minutes of furious work finally clear the passage.
-[ZH] ​从深处传来了一阵岩石破碎的轰鸣声，月亮又下沉了几呎。
+[ZH] ​深处传来岩石崩裂的轰鸣声，月亮又下沉了几英尺。
 
-几分钟狂怒的工程之后，道路终于畅通了。</DefaultText>
+一番拼命挖掘之后，通道终于在几分钟后打通了。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -1108,9 +1108,9 @@ A few minutes of furious work finally clear the passage.
       <DefaultText>[EN] But [SkillCheck 0] is wounded and exhausted from the exertion. 
 
 [SkillCheck 0] takes ragged, pained breaths and cradles one arm stiffly.
-[ZH] ​但是[SkillCheck 0]受伤了，并且已经精疲力竭。
+[ZH] ​可[SkillCheck 0]用力过猛，既受了伤，又耗尽了体力。
 
-[SkillCheck 0]痛苦而不规则地喘息着，并且一支胳膊僵硬地摇摆着。</DefaultText>
+[SkillCheck 0]僵硬地托着一条胳膊，痛苦地喘着粗气。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -1285,7 +1285,7 @@ A few minutes of furious work finally clear the passage.
     <Entry>
       <ID>166</ID>
       <DefaultText>[EN] By the time you've carved an exit, your arms are shaking, and your back feels like it's been broken twice.
-[ZH] ​等你刨出了一个出口时，你的手臂已经在发抖，你的背感觉就像是被反复折断两次了似的。</DefaultText>
+[ZH] ​等你挖出一条出路时，你的双臂已抖个不停，腰背像是断了两回。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -1294,23 +1294,23 @@ A few minutes of furious work finally clear the passage.
       <DefaultText>[EN] You work fast while the moon groans around you.
 
 You're barely winded by the time you've carved an exit.
-[ZH] ​你在月亮的低吼声中，迅速工作着。
+[ZH] ​月亮在四周呻吟，你手上片刻不停。
 
-当你刨出一个出口之后，已经几乎喘不过气来了。</DefaultText>
+挖出一条出路时，你连气都没怎么喘。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
     <Entry>
       <ID>168</ID>
       <DefaultText>[EN] [Specified 1] works fast, carving an exit while the moon groans.
-[ZH] ​[Specified 1]在月亮的低吼声中，迅速工作着。</DefaultText>
+[ZH] ​伴着月亮的呻吟声，[Specified 1]很快便挖出了一条出路。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
     <Entry>
       <ID>169</ID>
       <DefaultText>[EN] [Specified 1] finally carves an exit. By the end of it, [Specified 1]'s arms and back look like they've been broken twice over.
-[ZH] ​[Specified 1]终于刨出一个出口。等它完成时，[Specified 1]的手臂和后背感觉就像是被反复折断两次了似的。</DefaultText>
+[ZH] ​[Specified 1]终于挖出了一条出路。看那模样，[Specified 1]的双臂和腰背简直像是断了两回。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -1366,16 +1366,16 @@ You bash a path through the rubble.
       <DefaultText>[EN] You notice a loose boulder and wedge the prybar beneath it. 
 
 A gentle nudge knocks it loose and sends the rubble rolling away.
-[ZH] ​你发现了一个松动的圆石，然后把杠杆插在了它底下。
+[ZH] ​你发现一块松动的巨石，将撬棍楔到石头底下。
 
-轻轻推动了一下之后，圆石就滚开了。</DefaultText>
+只轻轻一撬，巨石便松脱了，碎石随之滚落。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
     <Entry>
       <ID>176</ID>
       <DefaultText>[EN] You wedge the prybar into several different nooks, but you can't seem to find a leverage point.
-[ZH] ​你在几个不同的角度上试着插入杠杆，但是好像没法找到一个支点。</DefaultText>
+[ZH] ​你试着把撬棍插进好几处石缝，却始终找不到合适的支点。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -1384,16 +1384,16 @@ A gentle nudge knocks it loose and sends the rubble rolling away.
       <DefaultText>[EN] [Specified 1] notices a loose boulder and wedges the prybar beneath it. 
 
 A gentle nudge knocks it loose and sends the rubble rolling away.
-[ZH] ​[Specified 1]发现了一个松动的圆石，然后把杠杆插在了它底下。
+[ZH] ​[Specified 1]发现一块松动的巨石，将撬棍楔到石头底下。
 
-轻轻推动了一下之后，圆石就滚开了。</DefaultText>
+只轻轻一撬，巨石便松脱了，碎石随之滚落。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
     <Entry>
       <ID>178</ID>
       <DefaultText>[EN] [Specified 1] wedges the prybar into several different nooks but can't seem to find a leverage point.
-[ZH] ​[Specified 1]在几个不同的角度上试着插入杠杆，但是好像没法找到一个支点。</DefaultText>
+[ZH] ​[Specified 1]试着把撬棍插进好几处石缝，却始终找不到合适的支点。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -1411,7 +1411,7 @@ Meanwhile, the water level is rising.
     <Entry>
       <ID>180</ID>
       <DefaultText>[EN] A skull-splitting crack rends the air, and a surge of water knocks [Specified 0] from his feet.
-[ZH] ​一声撕裂头颅的巨响划破空气，一股涌水将[Specified 0]从脚下击倒。</DefaultText>
+[ZH] ​一声震耳欲聋的爆裂声划破长空，汹涌的水流将[Specified 0]冲倒在地。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -1420,9 +1420,9 @@ Meanwhile, the water level is rising.
       <DefaultText>[EN] A skull-splitting crack rends the air, and a surge of water knocks you from your feet.
 
 The entire cavern rotates, plunging you into a freezing soup of jagged metal, torn flesh, and stone.
-[ZH] ​一声撕裂头颅的巨响划破空气，一股涌水将你从脚下击倒。
+[ZH] ​一声震耳欲聋的爆裂声划破长空，汹涌的水流将你冲倒在地。
 
-整个洞穴开始旋转，你被抛入一片冰冷刺骨的混杂物中——锋利的金属碎片、撕裂的血肉与石块。</DefaultText>
+整个洞穴翻转过来，你一头栽进刺骨的冰水里，四周尽是锋利的金属碎片、残破的血肉和石块。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -1737,9 +1737,9 @@ All seems well until the party is halfway to shore.
       <DefaultText>[EN] The ice breaks without warning, dumping everyone into the freezing lake.
 
 They climb out, numb and trembling.
-[ZH] ​冰毫无征兆的碎开，把每个人都扔进了冰冷的湖中。
+[ZH] ​冰面毫无征兆地碎裂，所有人都掉进了冰冷的湖水中。
 
-他们爬了出来，浑身发抖，麻木。</DefaultText>
+众人爬出水面，浑身冻得发麻，直打哆嗦。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -1748,9 +1748,9 @@ They climb out, numb and trembling.
       <DefaultText>[EN] The ice breaks without warning, dumping you into the freezing lake.
 
 You climb out, numb and trembling. 
-[ZH] ​冰毫无征兆的碎开，把你扔进了冰冷的湖中。
+[ZH] ​冰面毫无征兆地碎裂，你掉进了冰冷的湖水中。
 
-你爬了出来，浑身发抖，麻木。</DefaultText>
+你爬出水面，浑身冻得发麻，直打哆嗦。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -1774,9 +1774,9 @@ You watch in silence as it sinks into the depths.
       <DefaultText>[EN] You dash across the lake. The ice squeals and crackles, rocking dangerously underfoot.
 
 The sinking moon groans. Long fissures race across the ice.
-[ZH] ​你飞奔穿过湖面。冰面吱吱作响，裂开的声音在脚下危险地摇晃。
+[ZH] ​你飞奔过湖。脚下的冰面吱嘎作响，摇晃不定，随时可能碎裂。
 
-正在下沉的月亮发出低鸣。长长的裂缝在冰面上飞速蔓延。</DefaultText>
+下沉的月亮发出低沉的呻吟，长长的裂缝在冰面上飞速蔓延。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -1815,28 +1815,28 @@ All seems well until you're halfway to shore.
     <Entry>
       <ID>233</ID>
       <DefaultText>[EN] The words fill the party with vigor. Everyone speeds ahead while the ice cracks harmlessly behind them.
-[ZH] ​话语让队伍充满了活力。他们加速前进，冰面在他们身后开裂但没有危害。</DefaultText>
+[ZH] ​吟唱声让众人精神一振，加快脚步冲向前方。冰面在身后破裂，众人有惊无险。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
     <Entry>
       <ID>234</ID>
       <DefaultText>[EN] The words fill you with vigor. You speed ahead while the ice cracks harmlessly behind you.
-[ZH] ​话语让你们充满了活力。你们加速前进，冰面在你们身后开裂但没有危害。</DefaultText>
+[ZH] ​吟唱声让你精神一振，加快脚步冲向前方。冰面在你身后破裂，有惊无险。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
     <Entry>
       <ID>237</ID>
       <DefaultText>[EN] Everyone runs as fast as they can while sheets of ice fracture and splinter all around.
-[ZH] ​随着身边的冰块不断的碎裂，每个人都竭尽全力的奔跑。</DefaultText>
+[ZH] ​四周的冰层接连碎裂，众人拼命狂奔。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
     <Entry>
       <ID>238</ID>
       <DefaultText>[EN] You run as fast as you can while sheets of ice fracture and splinter around you.
-[ZH] ​随着身边的冰块不断的碎裂，你竭尽全力的奔跑。</DefaultText>
+[ZH] ​四周的冰层接连碎裂，你拼命狂奔。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -1937,9 +1937,9 @@ Your limbs ache and your lungs burn. Sparks flicker across your vision.
       <DefaultText>[EN] Lagufaeth gather in front of [Specified 0], who notices something unusual in their iridescent eyes. A flicker of uncommon intelligence.
 
 [Specified 0] hears a whisper.
-[ZH] ​鱼人在你[Specified 0]面前聚集，[Specified 0]注意到它们虹彩般的眼中闪烁着某种不寻常的光芒。一抹异乎寻常的智慧火花。
+[ZH] ​鱼人聚到[Specified 0]面前，虹彩斑斓的眼中闪过一道异样的光芒。那是非同寻常的智慧之光。
 
-[Specified 0]的脑海中响起一阵低语。</DefaultText>
+[Specified 0]听见一阵低语。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -2014,7 +2014,7 @@ The lagufaeth, possessed by the spirits of Marunn and some of the other Pargrune
     <Entry>
       <ID>256</ID>
       <DefaultText>[EN] "I... Everyone will know what you've done for us. I'll tell everyone I know. Not even the Sea Queen herself could stop me."
-[ZH] ​“我……每个人都会知道你为我们的所作所为。我会告诉我认识的所有人。就算是海洋女王本人也别想阻拦我。”</DefaultText>
+[ZH] ​“我……所有人都会知道你为我们做了什么。我会把这件事告诉我认识的每一个人。就算海洋女王亲自来，也别想拦住我。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -2048,9 +2048,9 @@ The lagufaeth, possessed by the spirits of Marunn and some of the other Pargrune
       <DefaultText>[EN] "Straight into the fire, then. Your chances aren't favorable, but at least you've learned to embrace the test.
 
 "I told you I'd be good for you, Watcher."
-[ZH] ​“那么，直着走向火焰吧。你的机会不乐观，但是至少你已经学会了拥抱考验。
+[ZH] ​“那就迎着烈火上吧。你生还的希望不大，但至少你已经学会坦然接受考验了。”
 
-“我就说过，我会对你有好的，灵视者。”</DefaultText>
+“我早说过，有我在对你有好处，灵视者。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -2117,7 +2117,7 @@ The lagufaeth, possessed by the spirits of Marunn and some of the other Pargrune
     <Entry>
       <ID>269</ID>
       <DefaultText>[EN] A skull-splitting crack rends the air, and a surge of water knocks [Specified 0] from her feet.
-[ZH] ​一声撕裂头颅的巨响划破空气，一股涌水将[Specified 0]从脚下击倒。</DefaultText>
+[ZH] ​一声震耳欲聋的爆裂声划破长空，汹涌的水流将[Specified 0]冲倒在地。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -2153,7 +2153,7 @@ The water pushes you like a hand toward the ghostly light of the surface.
     <Entry>
       <ID>273</ID>
       <DefaultText>[EN] Not sparks. Scales.
-[ZH] ​没有火花。天平。</DefaultText>
+[ZH] ​那不是火星。是鱼鳞。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -2300,21 +2300,21 @@ The water pushes you like a hand toward the ghostly light of the surface.
     <Entry>
       <ID>298</ID>
       <DefaultText>[EN] "The gods really have it in for you. Your next life, they owe you something fancy."
-[ZH] ​“众神们还真是跟你过意不去啊。在你的来生，他们欠你一些神奇。”</DefaultText>
+[ZH] ​“众神还真是跟你过不去。等你投胎转世，他们可得好好补偿你。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
     <Entry>
       <ID>299</ID>
       <DefaultText>[EN] "Figured my days were numbered. Least now I got a good cause."
-[ZH] ​“我估计过我时日无多了。至少现在我还有了个好理由。”</DefaultText>
+[ZH] ​“我早就觉得自己时日无多了。至少现在能死得其所。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
     <Entry>
       <ID>300</ID>
       <DefaultText>[EN] "But if this can prevent the Eyeless from overrunning the Eastern Reach, I'll do what needs to be done. Ado vidòrio."
-[ZH] ​“但是如果这能阻止无眼使徒侵袭艾欧拉东域，我会做我必须做的。祝你们胜利.”</DefaultText>
+[ZH] ​“不过，既然这样能阻止无眼使徒席卷艾欧拉东域，那我就义不容辞。祝你们胜利。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -2339,7 +2339,7 @@ The water pushes you like a hand toward the ghostly light of the surface.
     <Entry>
       <ID>303</ID>
       <DefaultText>[EN] "Let me do this. I've spent so long regretting my choices, it would be good to balance the scales."
-[ZH] ​“让我来吧。我为自己的选择已经懊悔太久了，这正好能平衡一下。”</DefaultText>
+[ZH] ​“让我来吧。我为当初的选择后悔了这么久，也该做点什么来弥补了。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>

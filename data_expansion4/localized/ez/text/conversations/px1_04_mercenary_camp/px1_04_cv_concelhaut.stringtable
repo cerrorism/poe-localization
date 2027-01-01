@@ -45,7 +45,7 @@ It turns, twisting wasted skin and tendons around its bones. Two eyes burn from 
     <Entry>
       <ID>6</ID>
       <DefaultText>[EN] "Your spells have transformed the arcane arts. I came to learn."
-[ZH] ​“你的魔法已经成为了奥术艺术。我是来学习的。”</DefaultText>
+[ZH] ​“你的法术彻底改变了奥术。我是来学习的。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -63,11 +63,11 @@ It turns, twisting wasted skin and tendons around its bones. Two eyes burn from 
 "I can deal with whatever pathetic mercenary band my rivals have sent after my phylactery."
 
 He runs a bony finger along his cheek. His eyes dim thoughtfully.
-[ZH] ​巫妖的喉咙发出一阵干燥的笑声。
+[ZH] ​巫妖喉中滚出一阵干哑的笑声。
 
 “无论我的敌人派什么雇佣兵来寻找我的经匣，我都应付得了。”
 
-他瘦骨嶙峋的手从划过脸颊。他的眼睛闪着光，若有所思。</DefaultText>
+他用枯瘦的手指划过脸颊，若有所思，眼中光芒暗了下来。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -87,7 +87,7 @@ A dry croak of laughter tumbles from the lich's throat.
 "You would not be the first to try."
 [ZH] ​“你想要偷走我的经匣，对吧？”
 
-巫妖的喉咙发出一阵干燥的笑声。
+巫妖喉中滚出一阵干哑的笑声。
 
 “你不是第一个前来尝试的人。”</DefaultText>
       <FemaleText/>
@@ -114,7 +114,7 @@ He cocks his head.
     <Entry>
       <ID>14</ID>
       <DefaultText>[EN] He cocks his head. "If you knew what it was, then you should have known better than to challenge the man who's mastered it."
-[ZH] ​他转过头。“如果你了解他，你就绝对不会轻易挑战一个复杂魔法的大师。”</DefaultText>
+[ZH] ​他转过头。“你要是知道经匣是什么，就不该来挑战掌握了这门法术的人。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -160,7 +160,7 @@ He cocks his head.
     <Entry>
       <ID>20</ID>
       <DefaultText>[EN] "Yet you bring nothing and expect me to share the knowledge I have worked a lifetime to attain?" Concelhaut's eyes glow with a strange hunger.
-[ZH] ​“而你两手空空而来，却想让我分你一杯我穷极一生才得之的知识？”康赛豪的眼睛闪烁着一种奇怪的饥渴。</DefaultText>
+[ZH] ​“而你两手空空而来，就指望我把毕生所学传授给你？”康赛豪的眼睛闪烁着一种奇怪的饥渴。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -301,21 +301,21 @@ He cocks his head.
     <Entry>
       <ID>40</ID>
       <DefaultText>[EN] "As it happens, there is something useful I can tell you." He grins, showing all of his teeth at once.
-[ZH] ​“碰巧的是，有某件有用的事情，我可以告诉你。”他露出满口齿列，咧嘴一笑。</DefaultText>
+[ZH] ​“正巧，我有件事能说给你听，保准有用。”他露出满口齿列，咧嘴一笑。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
     <Entry>
       <ID>41</ID>
       <DefaultText>[EN] "My wager's on Arkemyr or Llengrath, always hiding behind glamors and diversions. But it could have been any of my rivals."
-[ZH] ​“我打赌是亚柯弥和郎歌世，总藏在妖术和佯攻的背后。但也可能是我的任何一个对手。”</DefaultText>
+[ZH] ​“我猜是亚柯弥或郎歌世。他们总爱拿幻术和障眼法掩人耳目。但也可能是我的任何一个对手。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
     <Entry>
       <ID>43</ID>
       <DefaultText>[EN] "How far you've come from the silks and frills of your youth. Your kin would stand aghast to see you now." Concelhaut's eyes glitter.
-[ZH] ​“你的青春年华已经离你远去。连你的家人也都认不出来了。”康赛豪的眼睛闪着光。</DefaultText>
+[ZH] ​“你和年轻时那个身着绫罗、缀满花边的人真是判若两人。你的亲人若见到如今的你，定会大惊失色。”康赛豪的眼睛闪着光。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -340,14 +340,14 @@ He cocks his head.
     <Entry>
       <ID>46</ID>
       <DefaultText>[EN] "You're a far cry from the bookworm I had expected. But trial and travel have put calluses on those hands, have they not?" Concelhaut's eyes glitter.
-[ZH] ​“你和我想像中的书呆子相去甚远。时间和经历已经磨砺了你，是吗？”康赛豪的眼睛闪着光。</DefaultText>
+[ZH] ​“你和我想像中的书呆子相去甚远。一路奔波磨难，手上都磨出茧子了吧？”康赛豪的眼睛闪着光。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
     <Entry>
       <ID>47</ID>
       <DefaultText>[EN] "You're a far cry from the effete sensualist I had expected. But trial and travel have put calluses on those hands, have they not?" Concelhaut's eyes glitter.
-[ZH] ​“你和我想像中虚弱无力的凡人相去甚远。时间和经历已经磨砺了你，是吗？”康赛豪的眼睛闪着光。</DefaultText>
+[ZH] ​“你和我想象中那个沉溺享乐的软骨头相去甚远。一路奔波磨难，手上都磨出茧子了吧？”康赛豪的眼睛闪着光。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -361,7 +361,7 @@ He cocks his head.
     <Entry>
       <ID>49</ID>
       <DefaultText>[EN] "You have the soul of one who is always restless, always searching. I wonder, is that what brought you to me?" Concelhaut's eyes glitter.
-[ZH] ​“你的灵魂从不休息，总是在探索。我想知道，那就是你给我带来的东西吗？”康赛豪的眼睛闪着光。</DefaultText>
+[ZH] ​“你的灵魂从不休息，总是在探索。我想知道，是这份渴求把你带到了我面前吗？”康赛豪的眼睛闪着光。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -375,14 +375,14 @@ He cocks his head.
     <Entry>
       <ID>51</ID>
       <DefaultText>[EN] "Never satisfied, always looking for a way to smite the mighty. Is that why you came? To strike at one above you?" Concelhaut's eyes glitter.
-[ZH] ​“从不满足，总是想要获得力量。那不就是你来到这里的原因吗？来挑战一个比你强大的人？”康赛豪的眼睛闪着光。</DefaultText>
+[ZH] ​“永不满足，总想找机会打倒强者。那不就是你来到这里的原因吗？来挑战一个比你强大的人？”康赛豪的眼睛闪着光。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
     <Entry>
       <ID>52</ID>
       <DefaultText>[EN] "You don't carry the air or allure of greatness. But others have underestimated you to their own peril, have they not?" Concelhaut's eyes glitter.
-[ZH] ​“你并不具有伟人的魅力。但别人低估了你，不是吗？”康赛豪的眼睛闪着光。</DefaultText>
+[ZH] ​“你并不具有伟人的魅力。可那些小看你的人都为此吃尽了苦头，对吧？”康赛豪的眼睛闪着光。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -424,7 +424,7 @@ He cocks his head.
     <Entry>
       <ID>58</ID>
       <DefaultText>[EN] "What are you?"
-[ZH] ​“你做什么？”</DefaultText>
+[ZH] ​“你到底是什么？”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -445,7 +445,7 @@ He cocks his head.
     <Entry>
       <ID>61</ID>
       <DefaultText>[EN] "Weak or strong, the flesh expires. To survive, one must transcend it." His eyes dim as he watches you, waiting.
-[ZH] ​“无论强弱，肉体终会腐朽。想要生存下去，就得从中超脱出来。”当你看着他时，他的眼睛暗了下来，等待着。</DefaultText>
+[ZH] ​“无论强弱，肉体终会腐朽。想要生存下去，就得从中超脱出来。”他注视着你，等待你的回答，眼中光芒逐渐暗淡。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -501,7 +501,7 @@ He cocks his head.
     <Entry>
       <ID>69</ID>
       <DefaultText>[EN] "We've all shaped the study and practice of magic. Just not always to our mutual taste." He shrugs.
-[ZH] ​“我们创建起了魔法的学习和套用体系。但这往往不能满足所有人。”他耸了耸肩。</DefaultText>
+[ZH] ​“我们都曾影响魔法的研究和实践，只是彼此未必都欣赏对方的做法。”他耸了耸肩。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>

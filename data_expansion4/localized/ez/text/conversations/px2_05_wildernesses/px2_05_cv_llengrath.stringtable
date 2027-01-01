@@ -93,9 +93,9 @@ She bows slightly at the waist.
       <DefaultText>[EN] "Concelhaut's knowledge cannot outlive him."
 
 She looks at you pointedly.
-[ZH] “康赛豪的知识无法超越他的存在。”
+[ZH] “康赛豪一死，他的学识也必须随他而去。”
 
-她目光锐利地看着你。</DefaultText>
+她意味深长地看着你。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -123,7 +123,7 @@ She looks at you pointedly.
     <Entry>
       <ID>16</ID>
       <DefaultText>[EN] "More than that. To ensure it could never be replicated."
-[ZH] “不只是如此。是为了确保它永远无法被拷贝。”</DefaultText>
+[ZH] “不止如此。还要确保再也没人能仿制它。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -228,7 +228,7 @@ She looks at you pointedly.
     <Entry>
       <ID>31</ID>
       <DefaultText>[EN] "Someone else will simply follow in Concelhaut's footsteps."
-[ZH] “其他人可能只会简单地跟随康赛豪的足迹。”</DefaultText>
+[ZH] “总会有别人步康赛豪的后尘。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -242,7 +242,7 @@ She looks at you pointedly.
     <Entry>
       <ID>33</ID>
       <DefaultText>[EN] "What good has Concelhaut's knowledge brought to anyone? He was a coward, fleeing death, and you unmade him all the same."
-[ZH] “康赛豪的知识给任何人带来了幸福吗？他只不过是个懦夫，不断地逃离着死亡，而且尽管如此还是被你干掉了。”</DefaultText>
+[ZH] “康赛豪的学识给谁带来过好处？他不过是个一心逃避死亡的懦夫，到头来还不是死在了你手里。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -263,7 +263,7 @@ She looks at you pointedly.
     <Entry>
       <ID>36</ID>
       <DefaultText>[EN] "If copper wire and glass tubes were enough... Still, if the day ever comes that an animancer should rival Concelhaut's middling competence, I expect we will pay them a visit."
-[ZH] “如果有铜线和玻璃管就已经足够了的话……不过，如果日后又有铸魂师再度想要重蹈康赛豪的覆辙，我想我们还会去找他们的。”</DefaultText>
+[ZH] “要是靠铜丝和玻璃管就能办到……不过，哪天真有铸魂师能赶上康赛豪那点平庸的本事，我想我们自会登门拜访。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -277,7 +277,7 @@ She looks at you pointedly.
     <Entry>
       <ID>38</ID>
       <DefaultText>[EN] "And I have promised Gafonercos and Turisulfus an opportunity to pit their strength against one of the dragonslayers."
-[ZH] “而且我答应了伽弗勒克斯，让它们有机会与一位屠龙者较量。”</DefaultText>
+[ZH] “况且我答应过伽弗勒克斯和图利瑟法斯，要给它们一个与屠龙者一较高下的机会。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -351,7 +351,7 @@ She looks at you pointedly.
     <Entry>
       <ID>48</ID>
       <DefaultText>[EN] "And for killing him, at least, I do thank you. But you should not have interfered. Commander Baelorin would have brought me the phylactery. All of this could have been avoided."
-[ZH] “这至少我得感谢你杀了他。但你不该插手。橘欧林指挥官本会将经匣交给我。这一切原本都可以避免。”</DefaultText>
+[ZH] “至少你杀了他，这一点我确实要感谢你。但你本不该插手。橘欧林指挥官本会把经匣带给我。这一切原本都可以避免。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -386,7 +386,7 @@ She looks at you pointedly.
     <Entry>
       <ID>53</ID>
       <DefaultText>[EN] "But I don't even have the phylactery!"
-[ZH] “但我甚至没拿到经匣！”</DefaultText>
+[ZH] “可经匣根本不在我手上！”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -414,7 +414,7 @@ She looks at you pointedly.
     <Entry>
       <ID>57</ID>
       <DefaultText>[EN] "I aim only to counter the efforts of my less sensible colleagues. And clean up whatever mess they leave behind."
-[ZH] “我只不过想补偿一下我不懂事的同伴的所作所为。并收拾他们留下的烂摊子。”</DefaultText>
+[ZH] “我只想阻止那些不明事理的同行胡作非为，顺便收拾他们留下的烂摊子。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -449,7 +449,7 @@ She looks at you pointedly.
     <Entry>
       <ID>62</ID>
       <DefaultText>[EN] "Better luck on the next turn of the Wheel, my friend! I'm sure you'll be remembered."
-[ZH] “祝你下次神轮时好运，我的朋友！我肯定不会忘记你的。”</DefaultText>
+[ZH] “祝你下次轮回时运气好些，我的朋友！一定会有人记得你的。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -484,7 +484,7 @@ She looks at you pointedly.
     <Entry>
       <ID>67</ID>
       <DefaultText>[EN] "We could simply take it from you. After."
-[ZH] “我们可以简单的从你身上拿走。在杀了你之后。”</DefaultText>
+[ZH] “我们大可以从你身上拿走。等你死了以后。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -498,7 +498,7 @@ She looks at you pointedly.
     <Entry>
       <ID>69</ID>
       <DefaultText>[EN] "Knowing what you do, a mage of your caliber could easily replicate Concelhaut's accomplishments. I cannot allow you to leave."
-[ZH] “我了解你做的事，像你这样强大的法师能轻易拷贝康赛豪的成就。我不能让你离开。”</DefaultText>
+[ZH] “凭你掌握的知识，再加上你的法术造诣，要重现康赛豪的成果轻而易举。我不能让你离开。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -533,7 +533,7 @@ She looks at you pointedly.
     <Entry>
       <ID>74</ID>
       <DefaultText>[EN] "How did you become Llengrath?"
-[ZH] “你是怎么成为郎歌世？”</DefaultText>
+[ZH] “你是怎么成为郎歌世的？”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -568,14 +568,14 @@ She looks at you pointedly.
     <Entry>
       <ID>79</ID>
       <DefaultText>[EN] "Your arrival at Concelhaut's tower was an unforeseen complication. I'm simply cleaning up the mess."
-[ZH] “你到达康赛豪之塔是件没有被预料到的麻烦事。我只不过是在收拾烂摊子。”</DefaultText>
+[ZH] “我没料到你会去康赛豪的塔里横插一脚。我现在只是在收拾残局。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
     <Entry>
       <ID>80</ID>
       <DefaultText>[EN] "I really don't want to be responsible for killing every dragon in Dyrwood."
-[ZH] “我真不想为杀害鹿林所有的龙而负责。”</DefaultText>
+[ZH] “我可真不想把鹿林的龙全杀光。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -727,14 +727,14 @@ She laughs.
     <Entry>
       <ID>100</ID>
       <DefaultText>[EN] "That would be a pity."
-[ZH] “那挺可怜的。”</DefaultText>
+[ZH] “那就可惜了。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
     <Entry>
       <ID>101</ID>
       <DefaultText>[EN] "We are not frightened of this one."
-[ZH] “这次我们不怕。”</DefaultText>
+[ZH] “我们可不怕这家伙。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -832,14 +832,14 @@ She laughs.
     <Entry>
       <ID>115</ID>
       <DefaultText>[EN] "You've slain most of your fellow students. I'd say you've worn out your welcome."
-[ZH] “你几乎已经杀掉了你所有的学生。我要说你已经不受欢迎了。”</DefaultText>
+[ZH] “你把自己的准同门都杀得差不多了。我看这里已经没人欢迎你了。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
     <Entry>
       <ID>116</ID>
       <DefaultText>[EN] "Students of Llengrath train for years. They are committed entirely to our work. You are far too restless."
-[ZH] “郎歌世的学生训练多年。他们为我们的工作全心全力。你太过不安了。”</DefaultText>
+[ZH] “郎歌世的学生要苦修多年，全身心投入我们的事业。你太沉不住气了。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -888,7 +888,7 @@ She laughs.
     <Entry>
       <ID>123</ID>
       <DefaultText>[EN] "You would do that? You and I would be the only kith in all Eora to understand Concelhaut's work."
-[ZH] “你会那样做？你和我会是全艾欧拉唯一能理解康赛豪的工作的人类。”</DefaultText>
+[ZH] “你愿意这么做？那整个艾欧拉的凡民之中，就只有你我二人懂得康赛豪的研究了。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -979,7 +979,7 @@ She laughs.
     <Entry>
       <ID>137</ID>
       <DefaultText>[EN] "Intruders, mostly. How pleasant it would be to live in a world where nothing unfortunate ever happened to those who didn't deserve it, don't you think?"
-[ZH] “大多是闯入者。若能生活在一个从未有不幸降临于不该承受之人身上的世界，岂不美妙？你不觉得吗？”</DefaultText>
+[ZH] “大多是闯入者。要是世上的不幸只降临在罪有应得的人头上，那该多好，你说呢？”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -1049,7 +1049,7 @@ She laughs.
     <Entry>
       <ID>149</ID>
       <DefaultText>[EN] "It'd be a shame to die confused."
-[ZH] “困惑不清的死亡就太可惜了。”</DefaultText>
+[ZH] “死得不明不白，那就太可惜了。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -1084,7 +1084,7 @@ She laughs.
     <Entry>
       <ID>154</ID>
       <DefaultText>[EN] "You won't live to regret those words."
-[ZH] “你不会为这些话后悔的。”</DefaultText>
+[ZH] “你活不到为这番话后悔的时候了。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -1116,7 +1116,7 @@ She laughs.
 "Would that we had such things. Perhaps we'd all be at each other's throats less often. ...Or more often."
 [ZH] 郎歌世笑了。
 
-“如果我们有这样的东西。也许就不会这么势不两立……或者更加势不两立也说不定。”</DefaultText>
+“要是真有这种东西就好了。也许我们就能少些自相残杀。……也可能会杀得更凶。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -1296,7 +1296,7 @@ Llengrath appears unchanged, apart from her pleased smile.
     <Entry>
       <ID>182</ID>
       <DefaultText>[EN] "I'm getting used to having him around."
-[ZH] “我差不多习惯将他带着身边了。”</DefaultText>
+[ZH] “我都快习惯把他带在身边了。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -1324,7 +1324,7 @@ Llengrath appears unchanged, apart from her pleased smile.
     <Entry>
       <ID>186</ID>
       <DefaultText>[EN] "There's no greater aim than to leave behind a lasting legacy. To teach those who will learn."
-[ZH] “没有比留下永恒传承更崇高的目标。教导那些愿意学习的。”</DefaultText>
+[ZH] “把一身所学传给愿意学的人，让它世代流传。再没有比这更崇高的志向了。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -1338,7 +1338,7 @@ Llengrath appears unchanged, apart from her pleased smile.
     <Entry>
       <ID>188</ID>
       <DefaultText>[EN] "Don't underestimate the dangers of rampant incompetence, Llengrath."
-[ZH] “不要低估猖獗无能的威胁，郎歌世。”</DefaultText>
+[ZH] “郎歌世，别小看一群庸才胡来能惹出多大的祸。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -1352,7 +1352,7 @@ Llengrath appears unchanged, apart from her pleased smile.
     <Entry>
       <ID>190</ID>
       <DefaultText>[EN] "That's a feeble stance. You could have ignored Concelhaut from the start, left him to his own devices. You interfered of your own accord."
-[ZH] “那是个软弱的立场。你本可以从一开始就无视康赛豪，让他自生自灭。你破坏了自己的原则。”</DefaultText>
+[ZH] “这话可站不住脚。你大可以从一开始就不理会康赛豪，任他自行其是。是你自己决定插手的。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -1422,7 +1422,7 @@ Llengrath appears unchanged, apart from her pleased smile.
     <Entry>
       <ID>200</ID>
       <DefaultText>[EN] "The phylactery was to be Concelhaut's great triumph over death. All the evil that kith have done in search of falsehoods would pale in the face of what they will do for the truth."
-[ZH] “经匣原本是康赛豪对抗死亡的伟大胜利。凡民为了虚妄而犯下的所有罪恶，在面对真相时，将会显得微不足道。”</DefaultText>
+[ZH] “经匣本该是康赛豪战胜死亡的伟大成果。凡民为追求虚妄之物已犯下无数罪行，可一旦知道永生确有其事，他们做出的恶行将让以往的一切都相形见绌。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -1450,7 +1450,7 @@ Llengrath appears unchanged, apart from her pleased smile.
     <Entry>
       <ID>205</ID>
       <DefaultText>[EN] There are other memories in its place - not images or events, but a well of information, gleaned over decades, waiting to be recounted. In that moment of discovery you feel invigorated, powerful.
-[ZH] 它的位置上还有其他记忆——不是画面或者事件，而是一口消息之井，聚集了数十年的消息，等待着被刷新。发现的片刻你感到振奋和强大。</DefaultText>
+[ZH] 取而代之的是另一段记忆。里面没有画面，也没有往事，只有数十年积累的渊博学识，等着你一一道来。意识到这一点的瞬间，你精神一振，浑身充满力量。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>

@@ -10,14 +10,14 @@
 Standing on a narrow outcropping far below the edge of the chasm, a villager waves his arms frantically.
 [ZH] ​“救命啊！拜托，我在这下面！”
 
-一位村民站在悬崖边远处的一块冰石突起上，双臂剧烈挥舞。</DefaultText>
+远在崖边下方，一名村民站在一小块突出的冰棚上，拼命挥舞双臂。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
     <Entry>
       <ID>2</ID>
       <DefaultText>[EN] The villager is well out of reach, and the uneven, slick surface of the chasm would prove difficult to climb by hand. 
-[ZH] ​村民的位置离你太远，凭手爬下不太可能成功 —— 峭壁表面不但崎岖，还极其湿滑。</DefaultText>
+[ZH] ​村民的位置离你太远，徒手爬下去恐怕很难——峭壁表面不但崎岖，还极其湿滑。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -94,7 +94,7 @@ Standing on a narrow outcropping far below the edge of the chasm, a villager wav
     <Entry>
       <ID>13</ID>
       <DefaultText>[EN] [SkillCheck 0] has a solid grasp of knots, and steps forward to secure the line around your waist.
-[ZH] ​[SkillCheck 0]对绳结颇有心得，他走上前来，替你把绳子牢牢打好。</DefaultText>
+[ZH] ​[SkillCheck 0]精通绳结，走上前来，替你把绳子牢牢打好。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -157,7 +157,7 @@ Standing on a narrow outcropping far below the edge of the chasm, a villager wav
     <Entry>
       <ID>27</ID>
       <DefaultText>[EN] On the ledge, you have a moment to survey your surroundings. The trapped villager is almost directly beneath you, his frightened face turned up to watch your progress.
-[ZH] ​你来到支撑点上，稍稍有片刻可以观察周遭情况。那名村民几乎就在你正下方，满脸惊恐地仰头看着你。</DefaultText>
+[ZH] ​你来到支撑点上，有了片刻工夫打量四周。那名村民几乎就在你正下方，满脸惊恐地仰头看着你。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -284,7 +284,7 @@ Your feet crash through, and a cluster of icy shards comes crashing down. You he
 Nearby, there is a narrow hollow in the wall of the cavern that could provide some shelter until the winds die down again.
 [ZH] ​随着你通过这片脆弱冰层，寒风呼啸而起。凛冽的风势撕扯着你身上的衣物，在耳边呼啸不止。
 
-你瞥见附近岩壁上有个狭窄的凹陷，或许可以暂时避风。</DefaultText>
+你瞥见附近处的岩壁上有个狭窄的凹陷，或许可以暂时避风。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -307,9 +307,9 @@ Nearby, there is a narrow hollow in the wall of the cavern that could provide so
       <DefaultText>[EN] You take a firm hold of your rope, give it a few tugs to ensure it's still held fast, and leap away from the ledge. You are making good distance when you find yourself above what appears to be a thin sheet of ice.
 
 You adjust your grip, aiming for a more solid-looking section of rock, and neatly avoid the ice.
-[ZH] ​你紧紧抓住绳子，重新打上几个结，然后继续往下滑。你进展顺利，忽然发现自己的脚底碰触到一层薄冰。
+[ZH] ​你紧抓绳索，拉了几下确认绑得稳妥，然后从支撑点一跃而下。你顺利滑下一段，忽然发现脚下似乎有一片薄冰。
 
-你改变自己的方位，试图寻找坚固的石头，以避开冰层。</DefaultText>
+你调整握绳的姿势，瞄准一片看起来更结实的岩石，顺利避开了薄冰。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -323,7 +323,7 @@ You adjust your grip, aiming for a more solid-looking section of rock, and neatl
     <Entry>
       <ID>45</ID>
       <DefaultText>[EN] As you tug yourself free of the small hole you've made in the icy wall, you feel the wind begin to pick up. The freezing gusts tug fiercely at your clothing, howling past you. 
-[ZH] ​你一边从冰壁中那道暂时的藏身处挤出身体，一边又感受到寒风再次卷起。凛冽的风势撕扯着你身上的衣物，在耳边呼啸不止。</DefaultText>
+[ZH] ​你费力地从自己撞出的冰窟窿里挣脱出来，这时风开始大了。凛冽的风势撕扯着你身上的衣物，在耳边呼啸不止。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -376,7 +376,7 @@ You secure your footing against the chasm wall, and continue down.
     <Entry>
       <ID>52</ID>
       <DefaultText>[EN] At last, you come to within arms' reach of the trapped villager. He reaches out towards you. 
-[ZH] ​终于，你来到与村民咫尺之距。他伸手朝你抓来。</DefaultText>
+[ZH] ​终于，你爬到了伸手就能够着村民的地方。他伸手朝你抓来。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -390,14 +390,14 @@ You secure your footing against the chasm wall, and continue down.
     <Entry>
       <ID>54</ID>
       <DefaultText>[EN] You grab hold of the man and hoist him up. He wraps his arms around you, securing himself against your back. Sections of the ridge begin to crumble away into the darkness below.
-[ZH] ​你猛地伸手一把抓住他，将他拉起。他紧紧抱住你，双臂箍住你的背。脚下的冰缘则继续崩落，碎裂声不绝于耳。</DefaultText>
+[ZH] ​你猛地伸手一把抓住他，将他拉起。村民紧紧抱住救命恩人，伏在对方背上。脚下的冰棚一块块崩落，坠入下方的黑暗。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
     <Entry>
       <ID>55</ID>
       <DefaultText>[EN] You loosen your grip on the rope, quickly dropping down towards the falling man, and reach him just in time. The rope around your waist brings you both to a painful stop.
-[ZH] ​你放松绳索的抓握，顺势俯冲而下，赶在他坠入深渊前一把抓住他。绳子绷紧，猛然将你们双双吊住，剧烈的拉扯让你五脏六腑仿佛都要被撕裂。</DefaultText>
+[ZH] ​你稍稍松开握绳的手，顺势俯冲而下，赶在他坠入深渊前一把抓住他。绳子绷紧，猛然将你们双双吊住，剧烈的拉扯让你五脏六腑仿佛都要被撕裂。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -406,7 +406,7 @@ You secure your footing against the chasm wall, and continue down.
       <DefaultText>[EN] You loosen your grip on the rope, quickly dropping down towards the falling man, and reach him just in time. The rope around your waist brings you both to a jarring halt - and the knot in the rope comes undone. 
 
 In the moment's desperate panic, you clutch at the rope, halting your own fall. 
-[ZH] ​你放松绳索的抓握，顺势俯冲而下，赶在他坠入深渊前一把抓住他。绳子绷紧，猛然将你们双双吊住——但是绳结突然松开。
+[ZH] ​你稍稍松开握绳的手，顺势俯冲而下，赶在他坠入深渊前一把抓住他。绳子绷紧，猛然将你们双双吊住——但是绳结突然松开。
 
 千钧一发之际，你抓住了绳子，停止了下坠。</DefaultText>
       <FemaleText/>
@@ -429,7 +429,7 @@ In the moment's desperate panic, you clutch at the rope, halting your own fall.
     <Entry>
       <ID>59</ID>
       <DefaultText>[EN] You hear the man's screams long after he has plunged into the gloom below. After a few moments, a sickening crack echoes up the chasm.
-[ZH] ​他跌入幽暗的下方，而好久之后你才听见他的惨叫。然后好一阵子里，恶心的摔碎声在峡谷回响着。</DefaultText>
+[ZH] ​男子坠入下方的黑暗，惨叫声久久不散。片刻后，一声令人毛骨悚然的脆响从谷底传来。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -438,9 +438,9 @@ In the moment's desperate panic, you clutch at the rope, halting your own fall.
       <DefaultText>[EN] You loosen your grip on the rope, quickly dropping down towards the falling man, and reach him just in time. The rope around your waist brings you both to a jarring halt - and the knot comes undone. 
 
 You grab quickly for the rope with your free hand, refusing to release your grip on the villager. Tugged between two points, you feel a wrenching pain in your shoulder, but keep hold nonetheless.
-[ZH] ​你放开绳子，快速前冲恰恰抓住他的手。绑在你腰围上的绳子吊着你们不再往下坠——但是绳结终于脱落了。
+[ZH] ​你稍稍松开握绳的手，顺势俯冲而下，赶在他坠入深渊前一把抓住他。绳子绷紧，猛然将你们双双吊住——但是绳结突然松开。
 
-你用另一只手快速抓紧绳子，拒绝放开你另一只手抓住的村民。你感觉双臂在被撕裂，但依然坚持住。</DefaultText>
+你赶紧用空着的手抓住绳子，另一只手仍死死抓住村民。两头一扯，肩膀传来一阵撕裂般的剧痛，你却始终没有松手。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -461,35 +461,35 @@ You grab quickly for the rope with your free hand, refusing to release your grip
     <Entry>
       <ID>63</ID>
       <DefaultText>[EN] Concentrating hard, you cast a protective spell upon yourself. The chill winds slide harmlessly past you, and you continue your descent.
-[ZH] ​努力地专注着，你向自己释放了护身术。寒风吹过，你毫发无损，继续下滑。</DefaultText>
+[ZH] ​你集中精神，给自己施了个防护法术。寒风吹过，你毫发无损，继续下滑。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
     <Entry>
       <ID>65</ID>
       <DefaultText>[EN] Passenger in tow, you begin your ascent. 
-[ZH] ​拖着旅行者，你开始上升。</DefaultText>
+[ZH] ​你背着村民开始往上爬。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
     <Entry>
       <ID>66</ID>
       <DefaultText>[EN] Your wrenched shoulder hinders the climb. With every moment the pain grows worse. 
-[ZH] ​你受伤的手臂妨碍了攀爬。你的手臂越来越痛。</DefaultText>
+[ZH] ​扭伤的肩膀让你举步维艰，疼痛一刻比一刻剧烈。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
     <Entry>
       <ID>67</ID>
       <DefaultText>[EN] With every upward movement, the man on your back cries out in pain. You can feel his grip on you loosening.
-[ZH] ​随着时间的流逝，你背后的男子开始痛苦地呻吟。你感觉到他抱紧你的力量在松弛着。</DefaultText>
+[ZH] ​你每向上爬一步，背上的男子就痛叫一声。你感觉他抱得越来越松了。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
     <Entry>
       <ID>68</ID>
       <DefaultText>[EN] At last, you reach the top, and climb back over the side to safety.
-[ZH] ​终于，你爬回了上来，回到安全的地方。</DefaultText>
+[ZH] ​终于，你翻过崖顶，回到安全的地方。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -540,23 +540,23 @@ You grab quickly for the rope with your free hand, refusing to release your grip
       <DefaultText>[EN] You see familiar faces peering over the side of the chasm, and then moving away to pull at the rope. 
 
 You keep a firm grip on the rope, and find yourself pulled easily up to safety.
-[ZH] ​你瞧见熟悉的脸孔在往下看，然后移开去拉绳子。
+[ZH] ​几张熟悉的面孔从崖边探出来，随即缩回去拉绳子。
 
-你紧紧抓住绳子，轻松地被拉回上去。</DefaultText>
+你紧抓着绳子，同伴们轻松就把你拉回了安全地带。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
     <Entry>
       <ID>76</ID>
       <DefaultText>[EN] But your impressive strength allows you to keep on climbing at a steady pace. 
-[ZH] ​但你的惊人力量却让你以惊人的速度往上攀爬。</DefaultText>
+[ZH] ​不过你力气过人，依然能稳稳地往上爬。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
     <Entry>
       <ID>77</ID>
       <DefaultText>[EN] You race toward the top, attempting to outpace your own weariness. But in the rush you misjudge a foothold, and your foot slips against the icy cliffside. The sudden jerk shakes the man loose, and he starts to fall.
-[ZH] ​你加快速度往上爬，试图赶在精疲力尽前达到安全。但你不小心滑了一跤，导致背后的男子下落。</DefaultText>
+[ZH] ​你奋力往上爬，想赶在力竭前登顶。可匆忙间你看错了落脚点，脚在冰壁上一滑。猛地一晃，背上的男子便被甩脱，向下坠去。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -572,7 +572,7 @@ You keep a firm grip on the rope, and find yourself pulled easily up to safety.
       <DefaultText>[EN] You see a set of familiar faces peering over the side of the chasm, and then moving away to pull at the rope. 
 
 But even with their combined strength, they struggle to raise you. Your progress is painfully slow.
-[ZH] ​你瞧见熟悉的脸孔在往下看。然后开始抓住绳子拔河。
+[ZH] ​几张熟悉的面孔从崖边探出来，随即缩回去拉绳子。
 
 但即使齐心协力，他们依然难以拉你上来。你的进展极度缓慢。</DefaultText>
       <FemaleText/>
@@ -581,14 +581,14 @@ But even with their combined strength, they struggle to raise you. Your progress
     <Entry>
       <ID>80</ID>
       <DefaultText>[EN] You loosen your grip on the rope, quickly dropping down towards the falling man, and reach him just in time. The rope around your waist brings you both to a painful stop.
-[ZH] ​你放松绳索的抓握，顺势俯冲而下，赶在他坠入深渊前一把抓住他。绳子绷紧，猛然将你们双双吊住，剧烈的拉扯让你五脏六腑仿佛都要被撕裂。</DefaultText>
+[ZH] ​你稍稍松开握绳的手，顺势俯冲而下，赶在他坠入深渊前一把抓住他。绳子绷紧，猛然将你们双双吊住，剧烈的拉扯让你五脏六腑仿佛都要被撕裂。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
     <Entry>
       <ID>81</ID>
       <DefaultText>[EN] You reach out towards him, but a sudden flare of pain in your injured shoulder pulls your arm up short. The villager falls out of reach, into the gloom below. His screams echo up the chasm walls. 
-[ZH] ​你伸出手试图抓住他，但是你肩膀上的疼痛让你微微一缩。村民没有够到，落入了下方的黑暗中。他的尖叫声在峡谷墙壁间回响着。</DefaultText>
+[ZH] ​你伸出手试图抓住他，但是你肩膀上的疼痛让你微微一缩。村民已落到伸手不及的地方，坠入下方的黑暗。他的尖叫声在峡谷墙壁间回响着。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -604,9 +604,9 @@ But even with their combined strength, they struggle to raise you. Your progress
       <DefaultText>[EN] You loosen your grip on the rope, quickly dropping down towards the falling man, and reach him just in time. The rope around your waist brings you both to a jarring halt - and the knot comes undone. 
 
 You grab quickly for the rope with your free hand, refusing to release your grip on the villager. Tugged between two points, you feel a wrenching pain in your shoulder, but keep hold nonetheless.
-[ZH] ​你放松绳索的抓握，顺势俯冲而下，赶在他坠入深渊前一把抓住他。绳子绷紧，猛然将你们双双吊住——但是绳结突然松开。
+[ZH] ​你稍稍松开握绳的手，顺势俯冲而下，赶在他坠入深渊前一把抓住他。绳子绷紧，猛然将你们双双吊住——但是绳结突然松开。
 
-你用另一只手快速抓紧绳子，拒绝放开你另一只手抓住的村民。你感觉双臂在被撕裂，但依然坚持住。</DefaultText>
+你赶紧用空着的手抓住绳子，另一只手仍死死抓住村民。两头一扯，肩膀传来一阵撕裂般的剧痛，你却始终没有松手。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -615,7 +615,7 @@ You grab quickly for the rope with your free hand, refusing to release your grip
       <DefaultText>[EN] You loosen your grip on the rope, quickly dropping down towards the falling man, and reach him just in time. The rope around your waist brings you both to a jarring halt - and the knot in the rope comes undone. 
 
 In the moment's desperate panic, you clutch at the rope, halting your own fall. 
-[ZH] ​你放松绳索的抓握，顺势俯冲而下，赶在他坠入深渊前一把抓住他。绳子绷紧，猛然将你们双双吊住——但是绳结突然松开。
+[ZH] ​你稍稍松开握绳的手，顺势俯冲而下，赶在他坠入深渊前一把抓住他。绳子绷紧，猛然将你们双双吊住——但是绳结突然松开。
 
 千钧一发之际，你抓住了绳子，停止了下坠。</DefaultText>
       <FemaleText/>
@@ -631,7 +631,7 @@ In the moment's desperate panic, you clutch at the rope, halting your own fall.
     <Entry>
       <ID>86</ID>
       <DefaultText>[EN] You loop a length of rope around your boot, and then grab hold of the man's arm with one hand. Even climbing one-handed up the chasm, you make steady progress.
-[ZH] ​你将绳子绕着靴子缠了一圈，然后用单手抓着男子的肩膀。即使是单手攀爬，困难依然无法难倒你。</DefaultText>
+[ZH] ​你将绳子绕着靴子缠了一圈，再用一只手抓住男子的胳膊。即使只能单手攀爬，你也爬得很稳。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -651,7 +651,7 @@ The man's grip continues to weaken. Just as you near the top, he suddenly slips 
       <DefaultText>[EN] The man's grip continues to weaken. Just as you near the top, he suddenly slips from your back, plunging into the abyss below.
 
 You hear his scream echoing up the chasm walls.
-[ZH] ​那人的手劲持续减弱。那人的手劲持续减弱。就在你快要到达顶部时，他突然滑落，坠入下方的深渊。
+[ZH] ​那人的手劲持续减弱。就在你快要到达顶部时，他突然滑落，坠入下方的深渊。
 
 他的哭喊声在峡谷中向上回响。</DefaultText>
       <FemaleText/>
@@ -662,9 +662,9 @@ You hear his scream echoing up the chasm walls.
       <DefaultText>[EN] You see a set of familiar faces peering over the side of the chasm, and then moving away to pull at the rope. 
 
 You keep a firm grip on the rope, and find yourself pulled easily up to safety.
-[ZH] ​你瞧见熟悉的脸孔在往下看。然后开始抓住绳子拔河。
+[ZH] ​几张熟悉的面孔从崖边探出来，随即缩回去拉绳子。
 
-你紧紧抓住绳子，轻松地被拉回上去。</DefaultText>
+你紧抓着绳子，同伴们轻松就把你拉回了安全地带。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -673,16 +673,16 @@ You keep a firm grip on the rope, and find yourself pulled easily up to safety.
       <DefaultText>[EN] You see a set of familiar faces peering over the side of the chasm, and then moving away to pull at the rope. 
 
 You keep a firm grip on the rope, and find yourself pulled easily up to safety.
-[ZH] ​你瞧见熟悉的脸孔在往下看。然后开始抓住绳子拔河。
+[ZH] ​几张熟悉的面孔从崖边探出来，随即缩回去拉绳子。
 
-你紧紧抓住绳子，轻松地被拉回上去。</DefaultText>
+你紧抓着绳子，同伴们轻松就把你拉回了安全地带。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
     <Entry>
       <ID>91</ID>
       <DefaultText>[EN] You reach out towards him, but a sudden flare of pain in your injured shoulder pulls your arm up short. The villager falls out of reach into the gloom below. His screams echo up the chasm walls. 
-[ZH] ​你伸出手试图抓住他，但是你肩膀上的疼痛让你微微一缩。村民没有够到，落入了下方的黑暗中。他的尖叫声在峡谷墙壁间回响着。</DefaultText>
+[ZH] ​你伸出手试图抓住他，但是你肩膀上的疼痛让你微微一缩。村民已落到伸手不及的地方，坠入下方的黑暗。他的尖叫声在峡谷墙壁间回响着。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -696,7 +696,7 @@ You keep a firm grip on the rope, and find yourself pulled easily up to safety.
     <Entry>
       <ID>94</ID>
       <DefaultText>[EN] [SkillCheck 0] has a solid grasp of knots, and steps forward to secure the line with a sturdy knot.
-[ZH] ​[SkillCheck 0]对绳结颇有心得，他走上前来，把绳子牢牢打好。</DefaultText>
+[ZH] ​[SkillCheck 0]精通绳结，走上前来，把绳子牢牢打好。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -717,14 +717,14 @@ You keep a firm grip on the rope, and find yourself pulled easily up to safety.
     <Entry>
       <ID>97</ID>
       <DefaultText>[EN] Looking down, [Specified 0] can see another, smaller ledge further up along the side of the chasm. It is close enough to jump to, but it may not be able to support much weight.
-[ZH] ​往下一看，[Specified 0]发现峡谷侧壁上还有一处小支撑点。它离[Specified 0]不远，或许可以一跃而至，但那块冰可能撑不住重量。</DefaultText>
+[ZH] ​[Specified 0]低头望去，发现沿着裂谷侧壁再往前还有一处更小的岩台。距离倒是够近，纵身一跃就能跳过去，只怕那岩台承不了多重。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
     <Entry>
       <ID>98</ID>
       <DefaultText>[EN] [Jump down onto the nearest ledge.]
-[ZH] ​[跳下到最接近的突出物]</DefaultText>
+[ZH] ​[跳到最近的冰棚上]</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -749,7 +749,7 @@ You keep a firm grip on the rope, and find yourself pulled easily up to safety.
 You hear a heavy thud as he slips, and then the crack of ice - followed by a short, sharp scream as the man plunges into the abyss.
 [ZH] ​“等等！你要去哪里？！”你听见村民在下面呐喊，声音充满了绝望。“求求你，不要丢——”
 
-在他滑倒时你听见一声卡嚓声，然后冰块开始——随着一声尖锐的哭喊，男子坠入了黑暗中。</DefaultText>
+他失足滑倒，发出一声闷响，紧接着冰层咔嚓一声裂开了。伴着一声短促的尖叫，男子坠入深渊。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -760,7 +760,7 @@ You hear a heavy thud as he slips, and then the crack of ice - followed by a sho
 There is a heavy thud as he slips, and then the crack of ice - followed by a short, sharp scream as the man plunges into the abyss.
 [ZH] ​“等等！你要去哪里？！”你听见村民在下面呐喊，声音充满了绝望。“求求你，不要丢——”
 
-在他滑倒时你听见一声卡嚓声，然后冰块开始——随着一声尖锐的哭喊，男子坠入了黑暗中。</DefaultText>
+他失足滑倒，发出一声闷响，紧接着冰层咔嚓一声裂开了。伴着一声短促的尖叫，男子坠入深渊。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -808,9 +808,9 @@ The trapped man lets out an alarmed cry. "Hurry!"
       <DefaultText>[EN] [Specified 0] leaps into the chasm. [Specified 0] lands hard, boots slipping on the slick ice. [Specified 0] falls backwards, arms windmilling.  
 
 The back of [Specified 0]'s head slams into the ice with a loud thunk and a burst of pain, leaving [Specified 0] dazed. 
-[ZH] ​[Specified 0]跃进峡谷里。[Specified 0]重重落地，湿滑的冰面令[Specified 0]失足。[Specified 0]乱挥双臂，向后倒下。
+[ZH] ​[Specified 0]跃进峡谷里。[Specified 0]重重落地，靴底在光滑的冰面上一滑。[Specified 0]向后仰倒，双臂在空中乱抡。
 
-[Specified 0]后脑重重撞上冰层，剧烈的疼痛让[Specified 0]一时昏眩。</DefaultText>
+只听咚的一声，[Specified 0]的后脑重重撞上冰面。剧痛袭来，[Specified 0]一阵眩晕。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -882,7 +882,7 @@ The thin ice is pocked through with air bubbles, and moving too quickly across t
 [Specified 0]'s feet crash through, and a cluster of icy shards comes crashing down. The villager yelps in pain as he's buffeted by debris.
 [ZH] ​[Specified 0]紧抓住绳索，拉了几下确认绑得稳妥，然后从支撑点一跃而下。[Specified 0]进展顺利，忽然发现自己的脚底碰触到一层薄冰。
 
-[Specified 0]双脚穿破冰层，一大片碎冰如利刃般飞溅而下。那名村民惊叫，急忙闪避那些坠落的冰块。</DefaultText>
+[Specified 0]双脚穿破冰层，一大片碎冰如利刃般飞溅而下。碎冰砸在村民身上，他痛得尖叫起来。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -936,7 +936,7 @@ There is a faint clattering sound, and a sharp cry. Glancing down, [Specified 0]
 Nearby, there is a narrow hollow in the wall of the cavern that could provide some shelter until the winds die down again.
 [ZH] ​随着[Specified 0]通过这片脆弱冰层，寒风呼啸而起。凛冽的风势撕扯着[Specified 0]身上的衣物，在耳边呼啸不止。
 
-近岩壁上有个狭窄的凹陷，或许可以暂时避风。</DefaultText>
+近处的岩壁上有个狭窄的凹陷，或许可以暂时避风。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -971,7 +971,7 @@ Nearby, there is a narrow hollow in the wall of the cavern that could provide so
     <Entry>
       <ID>127</ID>
       <DefaultText>[EN] In the lull that follows, [Specified 0] presses onwards.
-[ZH] ​在平静的间隙时刻，[Specified 0]继续前进。</DefaultText>
+[ZH] ​趁着风势暂歇，[Specified 0]继续前进。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -999,7 +999,7 @@ Nearby, there is a narrow hollow in the wall of the cavern that could provide so
     <Entry>
       <ID>131</ID>
       <DefaultText>[EN] [Specified 0] clings desperately to the ice, but one especially powerful gust finally rips [Specified 0] from the wall of the chasm altogether.
-[ZH] ​[Specified 0]拚命爬向冰面，可是一阵强风吹过，把[Specified 0]和峡谷的墙壁一起吹落。</DefaultText>
+[ZH] ​[Specified 0]拼命攀住冰面，一阵格外猛烈的狂风却把[Specified 0]整个吹离了崖壁。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -1008,9 +1008,9 @@ Nearby, there is a narrow hollow in the wall of the cavern that could provide so
       <DefaultText>[EN] The rope jars up painfully against [Specified 0]'s sides as it's drawn taut, and [Specified 0] comes to a lurching halt. 
 
 The winds gradually seem to die down, and [Specified 0] continues the descent.
-[ZH] ​绳索猛地一拉，勒得[Specified 0]几乎喘不过气，但至少停住了。
+[ZH] ​绳索猛然绷紧，勒得[Specified 0]两肋生疼。[Specified 0]身子一晃，骤然停了下来。
 
-风渐渐平息，[Specified 0]继续下落。</DefaultText>
+风渐渐平息，[Specified 0]继续向下攀爬。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -1019,16 +1019,16 @@ The winds gradually seem to die down, and [Specified 0] continues the descent.
       <DefaultText>[EN] The rope jars up painfully against [Specified 0]'s sides as it's drawn taut, and [Specified 0] comes to a lurching halt. But the knot in the rope loosens, and [Specified 0] grabs quickly for the rope, wrenching a shoulder in the process. 
 
 The winds gradually seem to die down, and [Specified 0] continues the descent. 
-[ZH] ​绳索猛地一拉，勒得[Specified 0]几乎喘不过气，但至少停住了。绳结突然松脱，[Specified 0]急忙伸手抓绳，结果扭伤了肩膀。
+[ZH] ​绳索猛然绷紧，勒得[Specified 0]两肋生疼。[Specified 0]身子一晃，骤然停了下来。绳结突然松脱，[Specified 0]急忙伸手抓绳，结果扭伤了肩膀。
 
-风渐渐平息，[Specified 0]继续下落。</DefaultText>
+风渐渐平息，[Specified 0]继续向下攀爬。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
     <Entry>
       <ID>134</ID>
       <DefaultText>[EN] At last, [Specified 0] comes to within arms' reach of the trapped villager, and extends a hand toward him.
-[ZH] ​终于，[Specified 0]来到与村民咫尺之距。他伸出一只手。</DefaultText>
+[ZH] ​终于，[Specified 0]爬到了触手可及的地方，向受困的村民伸出手。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -1042,14 +1042,14 @@ The winds gradually seem to die down, and [Specified 0] continues the descent.
     <Entry>
       <ID>136</ID>
       <DefaultText>[EN] [Specified 0] grabs hold of the man and hoist him up. The villager wraps his arms tightly around his rescuer. Sections of the outcropping begin to crumble away into the darkness below.
-[ZH] ​[Specified 0]猛地伸手一把抓住他，将他拉起。他紧紧抱住你，双臂箍住你的背。脚下的冰缘则继续崩落，碎裂声不绝于耳。</DefaultText>
+[ZH] ​[Specified 0]猛地伸手一把抓住他，将他拉起。村民紧紧抱住救命恩人，伏在对方背上。脚下的冰棚一块块崩落，坠入下方的黑暗。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
     <Entry>
       <ID>137</ID>
       <DefaultText>[EN] Passenger in tow, [Specified 0] begins the ascent. 
-[ZH] ​拖着旅行者，[Specified 0]开始上升。</DefaultText>
+[ZH] ​[Specified 0]背着村民开始向上爬。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -1098,7 +1098,7 @@ The winds gradually seem to die down, and [Specified 0] continues the descent.
     <Entry>
       <ID>144</ID>
       <DefaultText>[EN] The man's screams can be heard long after he has plunged into the gloom below. After a few moments, a sickening crack echoes up the chasm.
-[ZH] ​这个人的尖叫在远处也能听到，一会之后，峡谷仍回荡着回声。</DefaultText>
+[ZH] ​男子坠入下方的黑暗，惨叫声久久不散。片刻后，一声令人毛骨悚然的脆响从谷底传来。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -1107,16 +1107,16 @@ The winds gradually seem to die down, and [Specified 0] continues the descent.
       <DefaultText>[EN] [Specified 0] grabs after him, but a sudden flare of pain pulls [Specified 0]'s arm up short.
 
 The villager falls out of reach into the gloom below. His screams echo up the chasm walls. 
-[ZH] ​[Specified 0]抓住他，但是突然感觉一阵剧痛，[Specified 0]的手往回缩了下。
+[ZH] ​[Specified 0]伸手去抓他，却突然感到一阵剧痛，[Specified 0]的手往回缩了下。
 
-村民没有够到，落入了下方的黑暗中。他的尖叫声在峡谷墙壁间回响着。</DefaultText>
+村民已落到伸手不及的地方，坠入下方的黑暗。他的尖叫声在峡谷墙壁间回响着。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
     <Entry>
       <ID>146</ID>
       <DefaultText>[EN] [Specified 0] drops down towards the falling man, and reaches him just in time. The rope around [Specified 0]'s waist brings both parties to a painful stop.
-[ZH] ​[Specified 0]俯冲而下，赶在他坠入深渊前一把抓住他。腰间绳子绷紧，猛然将[Specified 0]与村民双双吊住，剧烈的拉扯让[Specified 0]五脏六腑仿佛都要被撕裂。</DefaultText>
+[ZH] ​[Specified 0]迅速滑向正在坠落的男子，千钧一发之际抓住了他。[Specified 0]腰间的绳索猛地绷紧，两人同时止住了坠势，疼得够呛。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -1125,9 +1125,9 @@ The villager falls out of reach into the gloom below. His screams echo up the ch
       <DefaultText>[EN] [Specified 0] drops down towards the falling man, and reaches him just in time. The rope around [Specified 0]'s waist brings both parties to a jarring halt - and the knot comes undone. 
 
 [Specified 0] grabs quickly for the rope, other hand gripping the villager tightly. Tugged between two points, [Specified 0] feels a wrenching pain in one shoulder, but keeps hold nonetheless.
-[ZH] ​[Specified 0]俯冲而下，赶在他坠入深渊前一把抓住他。腰间绳子绷紧，猛然将[Specified 0]与村民双双吊住。
+[ZH] ​[Specified 0]俯冲而下，赶在他坠入深渊前一把抓住他。腰间绳子绷紧，猛然将[Specified 0]与村民双双吊住——但绳结突然松开了。
 
-[Specified 0]迅速抓住绳子，另一只手紧紧抓住村民。[Specified 0]用力抓住两边，感觉自己的肩膀传来剧痛。</DefaultText>
+[Specified 0]迅速抓住绳子，另一只手紧紧抓住村民。两头一扯，[Specified 0]肩膀上顿时传来剧痛，却始终没有松手。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -1219,7 +1219,7 @@ His scream echoes up the chasm walls.
     <Entry>
       <ID>160</ID>
       <DefaultText>[EN] [Specified 0] races for the top, attempting to outpace weariness. But in the rush [Specified 0] misjudges a foothold, slipping against the icy cliffside. The sudden jerk shakes the villager loose, and he starts to fall.
-[ZH] ​[Specified 0]到达顶部，疲劳得快要虚脱。匆忙之间，[Specified 0]对落支撑点判断失误，从冰面滑倒了。突如其来的震动导致村民放松了双手，掉了下去。</DefaultText>
+[ZH] ​为了赶在力竭前登顶，[Specified 0]拼命往上爬。匆忙间，[Specified 0]看错了落脚点，脚在冰壁上一滑。突如其来的震动导致村民放松了双手，掉了下去。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -1230,14 +1230,14 @@ His scream echoes up the chasm walls.
 The villager falls out of reach, into the gloom below. His screams echo up the chasm walls. 
 [ZH] ​[Specified 0]来到他身边，但是肩膀传来剧痛，[Specified 0]的手缩了回去。
 
-村民没有够到，落入了下方的黑暗中。他的尖叫声在峡谷墙壁间回响着。</DefaultText>
+村民已落到伸手不及的地方，坠入下方的黑暗。他的尖叫声在峡谷墙壁间回响着。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
     <Entry>
       <ID>162</ID>
       <DefaultText>[EN] [Specified 0] quickly drops down towards the falling man, reaching him just in time. The rope around [Specified 0]'s waist brings both parties to a painful stop.
-[ZH] ​[Specified 0]俯冲而下，赶在他坠入深渊前一把抓住他。腰间绳子绷紧，猛然将[Specified 0]与村民双双吊住，剧烈的拉扯让[Specified 0]五脏六腑仿佛都要被撕裂。</DefaultText>
+[ZH] ​[Specified 0]迅速滑向正在坠落的男子，千钧一发之际抓住了他。[Specified 0]腰间的绳索猛地绷紧，两人同时止住了坠势，疼得够呛。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -1248,7 +1248,7 @@ The villager falls out of reach, into the gloom below. His screams echo up the c
 [Specified 0] grabs quickly for the rope, other hand gripping the villager tightly. Tugged between two points, [Specified 0] feels a wrenching pain in one shoulder, but keeps hold nonetheless.
 [ZH] ​[Specified 0]俯冲而下，赶在他坠入深渊前一把抓住他。腰间绳子绷紧，猛然将[Specified 0]与村民双双吊住——但是绳结突然松开。
 
-[Specified 0]迅速抓住绳子，另一只手紧紧抓住村民。[Specified 0]用力抓住两边，感觉自己的肩膀传来剧痛。</DefaultText>
+[Specified 0]迅速抓住绳子，另一只手紧紧抓住村民。两头一扯，[Specified 0]肩膀上顿时传来剧痛，却始终没有松手。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -1266,7 +1266,7 @@ In the moment's desperate panic, [Specified 0] clutches at the rope with both ha
     <Entry>
       <ID>165</ID>
       <DefaultText>[EN] [Specified 0] loops some rope around one boot, and then grabs hold of the man's arm with one hand. Even climbing one-handed up the chasm, [Specified 0] makes steady progress.
-[ZH] ​[Specified 0]松了松一只靴子的绳子，然后用一只手抓住那个人。就算只用一只手向上爬，[Specified 0]的步伐仍然非常稳健。</DefaultText>
+[ZH] ​[Specified 0]将绳子绕在一只靴子上，再用一只手抓住男子的胳膊。就算只用一只手向上爬，[Specified 0]的步伐仍然非常稳健。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -1275,7 +1275,7 @@ In the moment's desperate panic, [Specified 0] clutches at the rope with both ha
       <DefaultText>[EN] [Specified 0] tries to keep hold of the man, but progress up the cliff slows to a near crawl. As [Specified 0] struggles to keep climbing, [Specified 0] finally gives way to fatigue and releases the villager to focus on the ascent.
 
 The man's grip continues to weaken. Just as [Specified 0] nears the top, he suddenly slips from [Specified 0]'s back, plunging into the abyss below.
-[ZH] ​[Specified 0]努力想抓住那人，但攀爬悬崖的速度慢如龟爬。随着[Specified 0]奋力向上爬，他最终还是抵挡不住疲惫，放开了村民，专注于攀爬。
+[ZH] ​[Specified 0]努力想抓住那人，但攀爬悬崖的速度慢如龟爬。[Specified 0]咬牙往上爬了一阵。最后，[Specified 0]实在撑不住了，只好松开村民，专心攀爬。
 
 那人的手劲持续减弱。就在[Specified 0]快要到达顶部时，他突然从[Specified 0]的背上滑落，坠入下方的深渊。</DefaultText>
       <FemaleText/>
@@ -1286,7 +1286,7 @@ The man's grip continues to weaken. Just as [Specified 0] nears the top, he sudd
       <DefaultText>[EN] Familiar faces peer over the side of the chasm, and then move away to pull at the rope. 
 
 [Specified 0] keeps a firm grip on the rope, and is pulled easily up to safety. 
-[ZH] ​熟悉的脸盯着峡谷，然后走开去拉绳子。
+[ZH] ​几张熟悉的面孔从崖边探出来，随即缩回去拉绳子。
 
 [Specified 0]紧紧抓着绳子，很容易就来到了安全的地方。</DefaultText>
       <FemaleText/>
@@ -1297,7 +1297,7 @@ The man's grip continues to weaken. Just as [Specified 0] nears the top, he sudd
       <DefaultText>[EN] Familiar faces peer over the side of the chasm, and then move away to pull at the rope. 
 
 [Specified 0] keeps a firm grip on the rope, and is pulled easily up to safety. 
-[ZH] ​熟悉的脸盯着峡谷，然后走开去拉绳子。
+[ZH] ​几张熟悉的面孔从崖边探出来，随即缩回去拉绳子。
 
 [Specified 0]紧紧抓着绳子，很容易就来到了安全的地方。</DefaultText>
       <FemaleText/>
@@ -1308,7 +1308,7 @@ The man's grip continues to weaken. Just as [Specified 0] nears the top, he sudd
       <DefaultText>[EN] Familiar faces peer over the side of the chasm, and then move away to pull at the rope. 
 
 [Specified 0] keeps a firm grip on the rope, and is pulled easily up to safety. 
-[ZH] ​熟悉的脸盯着峡谷，然后走开去拉绳子。
+[ZH] ​几张熟悉的面孔从崖边探出来，随即缩回去拉绳子。
 
 [Specified 0]紧紧抓着绳子，很容易就来到了安全的地方。</DefaultText>
       <FemaleText/>
@@ -1319,7 +1319,7 @@ The man's grip continues to weaken. Just as [Specified 0] nears the top, he sudd
       <DefaultText>[EN] Familiar faces peer over the side of the chasm, then move away to pull at the rope. 
 
 But even with their combined strength, they struggle to raise [Specified 0]. Progress is painfully slow.
-[ZH] ​熟悉的脸盯着峡谷，然后走开去拉绳子。
+[ZH] ​几张熟悉的面孔从崖边探出来，随即缩回去拉绳子。
 
 尽管他们联合想把[Specified 0]拉上来，可是过程非常缓慢。</DefaultText>
       <FemaleText/>

@@ -6,7 +6,7 @@
     <Entry>
       <ID>1</ID>
       <DefaultText>[EN] The soldiers watch you warily as you approach. Once you're within speaking distance, one of them gestures with his pistol.
-[ZH] ​士兵们在你走上前时谨慎地看着你。当你进入了谈话的距离时，其中一个挥舞着手枪示意道。</DefaultText>
+[ZH] ​你走近时，士兵们警惕地盯着你。等你走到能听清他们说话的距离，其中一人用手枪比画了一下。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -41,7 +41,7 @@
     <Entry>
       <ID>6</ID>
       <DefaultText>[EN] "I need to speak to whoever's in charge."
-[ZH] ​“我要和总管的人谈谈。”</DefaultText>
+[ZH] ​“我要和这里管事的人谈谈。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -69,9 +69,9 @@
     <Entry>
       <ID>10</ID>
       <DefaultText>[EN] "The Commander? I doubt it. But I might- if the Lord of Caed Nua keeps pestering me."
-[ZH] ​“指挥官？我不确定他是否愿意见你。不过——要是努亚堡的领主一直缠着我的话，我或许会和他见一面。”</DefaultText>
+[ZH] ​“指挥官？我看他没这打算。不过要是努亚堡领主再缠着我，我倒是想去攻一攻。”</DefaultText>
       <FemaleText>[EN] "The Commander? I doubt it. But I might- if the Lady of Caed Nua keeps pestering me."
-[ZH] “指挥官？我不确定她是否愿意见你。不过——要是努亚堡的女主人一直缠着我的话，我或许会和她见一面。”</FemaleText>
+[ZH] “指挥官？我看他没这打算。不过要是努亚堡女领主再缠着我，我倒是想去攻一攻。”</FemaleText>
       <GenderNeutralText/>
     </Entry>
     <Entry>
@@ -123,7 +123,7 @@ He looks you over, frowning.
     <Entry>
       <ID>17</ID>
       <DefaultText>[EN] "I came here of my own accord."
-[ZH] ​“我是来和谈的。”</DefaultText>
+[ZH] ​“我是自己来的。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -228,7 +228,7 @@ He looks you over, frowning.
     <Entry>
       <ID>32</ID>
       <DefaultText>[EN] "He had a vision?"
-[ZH] ​“他只是在梦里看到了？”</DefaultText>
+[ZH] ​“他看到了幻象？”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -256,7 +256,7 @@ He looks you over, frowning.
     <Entry>
       <ID>36</ID>
       <DefaultText>[EN] "Why else? We're to take the Battery, once the siege engines are complete. Adaryc hoped to convince Stalwart to negotiate peaceful terms."
-[ZH] ​“还有什么好说的？我们是来占领要塞的，只要拿下那里，一切都会准备就绪。厄达克希望能和坚忍村和平解决这个问题。”</DefaultText>
+[ZH] ​“还能为了什么？等攻城器械一造好，我们就要拿下要塞。厄达克原本想说服坚忍村坐下来谈和。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -291,9 +291,9 @@ He looks you over, frowning.
     <Entry>
       <ID>41</ID>
       <DefaultText>[EN] "Another spy, skulking about. Get him!"
-[ZH] ​“有一个间谍，在那里偷偷摸摸的。抓住他！”</DefaultText>
+[ZH] ​“又有奸细在这儿鬼鬼祟祟的。抓住他！”</DefaultText>
       <FemaleText>[EN] "Another spy, skulking about. Get her!"
-[ZH] “有一个间谍，在那里偷偷摸摸的。抓住她！”</FemaleText>
+[ZH] “又有奸细在这儿鬼鬼祟祟的。抓住她！”</FemaleText>
       <GenderNeutralText/>
     </Entry>
     <Entry>
@@ -334,14 +334,14 @@ He looks you over, frowning.
     <Entry>
       <ID>47</ID>
       <DefaultText>[EN] "You've asked more than enough questions. Go on, get out of here. I won't warn you again."
-[ZH] ​“你已经问的太多了。走吧，离开这里。下次我可就不会只是警告你了。”</DefaultText>
+[ZH] ​“你问得够多了。走吧，离开这里。我不会再警告你了。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
     <Entry>
       <ID>48</ID>
       <DefaultText>[EN] "Adaryc doesn't claim to be Waidwen reborn." The soldier's tone is clipped, offended.
-[ZH] ​“厄达克从未自称是维德温再世。”这名士兵一下子说不出话了，并且面有愠色。</DefaultText>
+[ZH] ​“厄达克从没自称是维德温再世。”士兵语气生硬，显然被冒犯了。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -383,7 +383,7 @@ He looks you over, frowning.
     <Entry>
       <ID>54</ID>
       <DefaultText>[EN] "A good man, with great hopes for Readceras. That's all I'll say."
-[ZH] ​“一个好人，他是瑞德赛拉斯的希望。我要说的就是这些。”</DefaultText>
+[ZH] ​“他是个好人，对瑞德赛拉斯寄予厚望。我只能说这么多。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>

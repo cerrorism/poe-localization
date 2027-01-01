@@ -8,7 +8,7 @@
       <DefaultText>[EN] "Watch it! Distract me again and you're like to lose an eye."
 
 Even as she speaks, the aumaua looks not at you, but at a row of weapons laid out on a table. 
-[ZH] “小心点！再扰乱我，我可不保证你还能保住双眼。”
+[ZH] “小心点！再让我分心，我可不保证你还能保住双眼。”
 
 说这话时，海裔甚至没有看你一眼，而是专注于桌子上摆放的一排武器。</DefaultText>
       <FemaleText/>
@@ -17,7 +17,7 @@ Even as she speaks, the aumaua looks not at you, but at a row of weapons laid ou
     <Entry>
       <ID>2</ID>
       <DefaultText>[EN] "Need something? I'm still busy here.'" She places a dagger on a scale and scrawls a note on the parchment beside her.
-[ZH] “需要什么吗？我这里还很忙。”她将一把匕首放上天平，在旁边的羊皮纸上潦草的写着。</DefaultText>
+[ZH] “需要什么吗？我这里还很忙。”她将一把匕首放上天平，在旁边的羊皮纸上潦草地记了一笔。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -26,7 +26,7 @@ Even as she speaks, the aumaua looks not at you, but at a row of weapons laid ou
       <DefaultText>[EN] "Watch it! Distract me again and you're like to lose an eye. Or... whatever it is you've got."
 
 Even as she speaks, the aumaua looks not at you, but at a row of weapons laid out on a table. 
-[ZH] “小心点！再扰乱我，我可不保证你还能保住双眼，或者……你那玩意儿。”
+[ZH] “小心点！再让我分心，我可不保证你还能保住双眼，或者……你那玩意儿。”
 
 说这话时，海裔甚至没有看你一眼，而是专注于桌子上摆放的一排武器。</DefaultText>
       <FemaleText/>
@@ -148,21 +148,21 @@ Even as she speaks, the aumaua looks not at you, but at a row of weapons laid ou
 She gives you a smart nod and returns to her work.
 [ZH] “所以如果你惹上麻烦，别指望我站在你那边。在我看来，我们的交易已经圆满结束了。”
 
-她很快的朝你点点头，回到了她的工作中。</DefaultText>
+她利落地朝你一点头，又埋头干起活来。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
     <Entry>
       <ID>20</ID>
       <DefaultText>[EN] "Like I said, leave me out of your business with Concelhaut."
-[ZH] “我说过，别把握扯进你和康赛豪的事情当中。”</DefaultText>
+[ZH] “我说过，别把我扯进你和康赛豪的事情当中。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
     <Entry>
       <ID>21</ID>
       <DefaultText>[EN] She scratches the back of her head. "He's not someone you want to cross. Or disappoint. You know, I really should get back to work."
-[ZH] 她抓抓脑后门。“他可不是一个好惹的人哪。也不能让他失望。那啥，我真的应该回去工作了。”</DefaultText>
+[ZH] 她挠了挠后脑勺。“他可不是一个好惹的人哪。也不能让他失望。那啥，我真的应该回去工作了。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -208,21 +208,21 @@ Uariki pauses. "And then you'd be dead, if you were lucky."
     <Entry>
       <ID>28</ID>
       <DefaultText>[EN] She turns to you, a puzzled frown on her face. "You've heard of Concelhaut, right? One of the greatest wizards in the world?" She gestures around her. "All this belongs to him."
-[ZH] 她转向你，脸上露出困惑的表情。“你听说过康赛豪，对吧？世界是最伟大的法师之一？”她指指周围。“所有这些都属于他。”</DefaultText>
+[ZH] 她转向你，脸上露出困惑的表情。“你听说过康赛豪，对吧？世上最伟大的法师之一？”她指指周围。“所有这些都属于他。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
     <Entry>
       <ID>29</ID>
       <DefaultText>[EN] "Aside from me, there are three other apprentices working on their own projects. I don't know anything about Sabel or Pelden, but stay away from Tanoss, the vithrack - there's something about him I don't trust."
-[ZH] “除我以外，另外还有三个学徒，进行着各自的项目。我一点不清楚莎贝尔或者裴登，但不要接近塔诺斯，那个蛛人——他有点怪，我不信任他。”</DefaultText>
+[ZH] “除我以外，另外还有三个学徒，进行着各自的项目。莎贝尔和裴登的事我不清楚，但不要接近塔诺斯，那个蛛人——他有点怪，我不信任他。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
     <Entry>
       <ID>30</ID>
       <DefaultText>[EN] "I don't believe it. You killed Concelhaut." She eyes you warily. "I had nothing to do with any of that, of course."
-[ZH] “不敢相信。你杀了康赛豪。”她警惕地看着你。“我和那一点关系都没有，当然的。”</DefaultText>
+[ZH] “不敢相信。你杀了康赛豪。”她警惕地看着你。“当然，这事可跟我半点关系也没有。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>

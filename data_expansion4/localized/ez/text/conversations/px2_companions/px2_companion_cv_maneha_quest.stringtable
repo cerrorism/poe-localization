@@ -45,7 +45,7 @@ Looking over, you see Maneha twitching and muttering in her sleep.
     <Entry>
       <ID>6</ID>
       <DefaultText>[EN] She sits bolt upright, roaring and reaching for her weapon.
-[ZH] 她坐起来，咆哮着和去拿她的武器。</DefaultText>
+[ZH] 她猛地坐起身，怒吼着伸手去抓武器。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -263,7 +263,7 @@ She grimaces and looks away, wiping her face.
     <Entry>
       <ID>141</ID>
       <DefaultText>[EN] "You don't mess around when you make enemies, do you?"
-[ZH] “你在树敌的时候没有到处乱搞吧？”</DefaultText>
+[ZH] “你连树敌都专挑厉害的来，是吧？”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -384,7 +384,7 @@ She grimaces and looks away, wiping her face.
       <DefaultText>[EN] "The others were roasting the last of the marceso's pigs in the feast hall, so I went to the wine cellars to fetch a few bottles."
 
 She works her fingers into a knot.
-[ZH] “其他人在宴会大厅烧烤最后的侯爵的猪，所以我去酒窖拿几瓶酒。”
+[ZH] “其他人在宴会厅里烤侯爵剩下的最后几头猪，我就去酒窖拿几瓶酒。”
 
 她交叉手指。</DefaultText>
       <FemaleText/>
@@ -472,7 +472,7 @@ She pauses.
     <Entry>
       <ID>225</ID>
       <DefaultText>[EN] "It's said that a person can enter it and leave their own memories behind." There's a distant, hungry look in her eyes.
-[ZH] “据说人进去再出来，就能把自己的记忆抛到身后。”她的眼睛里有着飘渺、渴望的眼神。</DefaultText>
+[ZH] “据说人只要走进去，就能把自己的记忆留在里面。”她目光悠远，眼里满是渴望。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -546,7 +546,7 @@ She pauses.
     <Entry>
       <ID>292</ID>
       <DefaultText>[EN] "Wasn't much more than children and the elderly left, but they spit on us when we marched into town." A scowl twists her face. Her eyes are cold.
-[ZH] “除了老人和孩子就没什么剩下的了，但是当我们进镇的时候，他们朝我们吐口水。”愁容扭曲了他的脸。她的眼神很冷。</DefaultText>
+[ZH] “镇上几乎只剩老人和孩子了，可我们列队进镇的时候，他们还朝我们吐唾沫。”她气得脸都扭曲了，眼神冰冷。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -613,7 +613,7 @@ She's quiet for a long time before she speaks again.
     <Entry>
       <ID>301</ID>
       <DefaultText>[EN] "And I've never drawn it on someone who didn't have his own in hand."
-[ZH] “我也没对手无寸铁之刃抽出过我的刀刃。”</DefaultText>
+[ZH] “我也从没对手无寸铁的人拔过刀。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -673,7 +673,7 @@ She wipes a slick of gore from her neck, sniffs at her blood-streaked hand, and 
     <Entry>
       <ID>364</ID>
       <DefaultText>[EN] "That's why they didn't."
-[ZH] “所以他们不这么叫。”</DefaultText>
+[ZH] “所以他们才没问你。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -892,9 +892,9 @@ She wipes a slick of gore from her neck, sniffs at her blood-streaked hand, and 
       <DefaultText>[EN] "In their defiance, I saw months more of pointless, bloody battle as we fought for the rest of the region.
 
 "I had to break them, and I had to send a message to the rest of the villages." Her hands shake as she raises them to cover her face.
-[ZH] “在他们的抵抗中，当我们为该地区其它地方而战的时候，我看到了数月的毫无意义的血腥战斗。
+[ZH] “看他们那股不肯低头的劲儿，我就知道，要拿下这一带剩余的地方，还得白白流上好几个月的血。
 
-“我不得不打垮他们，我不得不给其余的村庄传递一个消息。”她抬起手盖住脸，她的手在抖。</DefaultText>
+“我得摧垮他们的意志，也得让其他村子看看反抗的下场。”她抬起手盖住脸，她的手在抖。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -908,7 +908,7 @@ She wipes a slick of gore from her neck, sniffs at her blood-streaked hand, and 
     <Entry>
       <ID>401</ID>
       <DefaultText>[EN] "They barely got a flame going, but that wasn't the point."
-[ZH] “他们几乎没有点起多大的火焰，但这不是重点。”</DefaultText>
+[ZH] “他们连火都没怎么点起来，可这不是重点。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -1038,7 +1038,7 @@ She shoulders her pack, and you catch a glimpse of something unusual in it: a th
     <Entry>
       <ID>422</ID>
       <DefaultText>[EN] "I asked the other troops. None of them had seen her."
-[ZH] “我问了其他军队。他们都没见过她。”</DefaultText>
+[ZH] “我问过其他士兵，谁都没见过她。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -1119,7 +1119,7 @@ She pauses.
     <Entry>
       <ID>433</ID>
       <DefaultText>[EN] "It's said that a person can enter it and leave their own memories behind." There's a distant, hungry look in her eyes.
-[ZH] “据说进去的人能抛弃自己的记忆。”她的眼睛里有着飘渺、渴望的眼神。</DefaultText>
+[ZH] “据说人只要走进去，就能把自己的记忆留在里面。”她目光悠远，眼里满是渴望。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
