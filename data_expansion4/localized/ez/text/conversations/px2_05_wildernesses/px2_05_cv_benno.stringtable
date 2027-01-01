@@ -93,9 +93,9 @@ He looks behind you, searching.
       <DefaultText>[EN] "Yeah, it's a... wall, or something. Not sure what's going on, but it's got to be some kind of spell, right? I don't know the slightest thing about magic."
 
 He presses his palms against what seems to be thin air to demonstrate.
-[ZH] “是呀，是……一堵墙。其实我也不太清楚怎么回事，有点像法术一样，对吧？我对魔法一点也不了解啊。”
+[ZH] “是啊，这儿有堵……墙还是什么的。我也搞不清楚，肯定是某种法术吧？我对魔法一窍不通。”
 
-作为演示，他手掌按压在了看似稀薄的空气上。</DefaultText>
+他伸出双手，掌心按在一片看似空无一物的地方，示意你看。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -120,7 +120,7 @@ He presses his palms against what seems to be thin air to demonstrate.
     <Entry>
       <ID>15</ID>
       <DefaultText>[EN] "Look, never mind. I need help. You've got to get me out of here. I don't want to end up in some cultist's stew, or whatever they're planning."
-[ZH] “咳，无所谓。我需要帮助。你得带我离开这儿。我不想被某些异教徒吃了，或者不论他们在计划着的什么。”</DefaultText>
+[ZH] “算了，先别管那些。帮个忙，快把我弄出去。我可不想让那帮邪教徒拿去炖汤，谁知道他们打的什么主意。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -236,7 +236,7 @@ He shifts uncomfortably.
     <Entry>
       <ID>33</ID>
       <DefaultText>[EN] "Does it matter?" He sighs. "I'm a trader, right? We were delivering goods out to Stalwart. On top of a real nightmare of a trip, our cart got stuck in the mud."
-[ZH] “这重要吗？”他叹了口气。“我是个商人，看得出吧？我们当时正在把货物送往坚忍村。这次旅行简直是一场噩梦，而在它的最高点，我们的马车陷到了泥里。”</DefaultText>
+[ZH] “这重要吗？”他叹了口气。“我是个商人，看得出来吧？我们要运一批货去坚忍村。这一路本来就够倒霉了，偏偏货车还陷进了泥里。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -292,7 +292,7 @@ He shifts uncomfortably.
     <Entry>
       <ID>41</ID>
       <DefaultText>[EN] "You want me to beg? I'll beg! PLEASE let me out..."
-[ZH] “你想让我求你吗？我求你！请放出我去吧……”</DefaultText>
+[ZH] “要我求你？好，我求你了！快放我出去吧……”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -327,7 +327,7 @@ He shifts uncomfortably.
     <Entry>
       <ID>46</ID>
       <DefaultText>[EN] [Stomp out the symbols.]
-[ZH] [用脚踩出符号]</DefaultText>
+[ZH] [用脚抹去符号]</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -417,9 +417,9 @@ Past the barrier, Benno watches you with rapt interest.
       <DefaultText>[EN] "A-ah, shit. Look, I didn't mean to trespass or any of that, I just-"
 
 He trails off, squinting past the lights.
-[ZH] “啊啊，靠。咳，其实我不想闯入，我只是——”
+[ZH] “啊……糟了。我没想擅闯你们的地盘，我只是——”
 
-他一溜烟地穿过光线跑了。</DefaultText>
+他的声音越来越小，眯起眼睛朝光幕后望去。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -454,7 +454,7 @@ He trails off, squinting past the lights.
     <Entry>
       <ID>66</ID>
       <DefaultText>[EN] "What? What do you want to know? I'm stuck! Captive audience for your questions, I guess."
-[ZH] “什么？你想知道什么？我被困住了！我猜我也只好充当你的问题的听众了。”</DefaultText>
+[ZH] “什么？你想问什么？我还困在这儿呢！看来也只能老老实实听你问了。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -505,9 +505,9 @@ He trails off, squinting past the lights.
       <DefaultText>[EN] You spend a few moments looking around the vicinity, but can't sense any weak points in the barrier, nor spy any relevant details.
 
 Watching you anxiously, Benno finally sighs in disappointment.
-[ZH] 你在附近四处查看了许久，但还是找不出屏障的任何弱点。
+[ZH] 你在附近查看了一阵，既没感觉到屏障有什么薄弱之处，也没发现什么线索。
 
-焦急地看着你，本诺最终失望地叹息。</DefaultText>
+本诺眼巴巴地望着你，终于失望地叹了口气。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -648,28 +648,28 @@ Benno turns, looking around wildly.
     <Entry>
       <ID>92</ID>
       <DefaultText>[EN] [Stomp out the symbols.]
-[ZH] [踩坏这些符号]</DefaultText>
+[ZH] [用脚抹去符号]</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
     <Entry>
       <ID>93</ID>
       <DefaultText>[EN] You see the spell barrier ripple, and Benno looks up in excited anticipation.
-[ZH] 你看见魔法屏障发出涟漪，而本诺激动和期待地抬起头来。</DefaultText>
+[ZH] 法术屏障泛起涟漪，本诺激动地抬起头，眼中满是期待。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
     <Entry>
       <ID>94</ID>
       <DefaultText>[EN] But you sense too, a sudden energy in the air, an upswell in the soul essence bound to this place. The gathered spirits howl in thwarted frustration, and this time Benno flinches at the sound.
-[ZH] 但是你又感觉到，空中突现能量。有个肿起的灵魂精粹被束缚在了这个地方。因失败而受挫的灵体，聚集起来发出哀号。而这一次，本诺在这诡异的声音面前退缩了。</DefaultText>
+[ZH] 你还感觉到空气中突然涌起一股力量，束缚在此地的灵魂精粹正在激荡。聚集于此的灵体因受阻而愤怒地嗥叫起来。这一次，本诺也被这声音吓得一缩。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
     <Entry>
       <ID>95</ID>
       <DefaultText>[EN] "Those set before us freely. Those weakened by many turns upon the wheel. Yours has been strengthened by your journey, like tempered steel."
-[ZH] “那些曾经让我们自由的人。那些因无限的神轮而虚弱的人。你却由于你的旅程而变得如钢铁般强大。”</DefaultText>
+[ZH] “只有那些自愿交给我们的灵魂，还有那些在神轮上几经轮回、已然虚弱的灵魂。你的灵魂却在旅途中受尽锤炼，坚如精钢。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -718,7 +718,7 @@ Benno turns, looking around wildly.
     <Entry>
       <ID>102</ID>
       <DefaultText>[EN] You see the spell barrier ripple, and Benno looks up in excited anticipation.
-[ZH] 你看到魔法屏障泛起波纹，本诺抬起头，满怀期待地望着。</DefaultText>
+[ZH] 法术屏障泛起涟漪，本诺激动地抬起头，眼中满是期待。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>

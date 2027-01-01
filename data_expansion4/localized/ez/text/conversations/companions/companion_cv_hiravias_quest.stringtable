@@ -28,14 +28,14 @@
     <Entry>
       <ID>3</ID>
       <DefaultText>[EN] He look at you with a furrowed brow. "I suppose I get the argument - we all have to kill and eat, constantly for that matter, to live. This sounds like it's talking about the Blood Sands rituals - I wonder how, or even if, this is relevant to me."
-[ZH] 他皱着眉看着你。“我懂他们在说什么啦——活着就得不停杀生吃东西，这是事实。这段听起来像是在讲血沙仪式——但这跟我到底有什么关系。”</DefaultText>
+[ZH] 他皱着眉看着你。“我懂他们在说什么啦——活着就得不停杀生吃东西，这是事实。这段听起来像是在讲血沙仪式——可这跟我究竟有没有关系？又有什么关系呢？”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
     <Entry>
       <ID>5</ID>
       <DefaultText>[EN] "You wear an eyepatch of Wael - I thought you were supposed to love cryptic information like this."
-[ZH] “你戴着沃艾珥眼罩——不是说你们最爱这种神神秘秘的话吗。”</DefaultText>
+[ZH] “你戴着沃艾珥眼罩——不是说你们最爱这种神神秘秘的话吗？”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -157,7 +157,7 @@ Hiravias shrugs, his arms slump to his sides.
     <Entry>
       <ID>17</ID>
       <DefaultText>[EN] "Well enough pontification for the moment," he says, patting down a cowlick of hair. "I need to know more - let's look at those other tablets."
-[ZH] “感慨时间到此为止吧，”他说，顺了顺额前翘起的一撮毛发。“我得弄清楚更多事──我们去看看其石碑。”</DefaultText>
+[ZH] “感慨时间到此为止吧，”他说，顺了顺额前翘起的一撮毛发。“我得弄清楚更多事──我们去看看其他石碑。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -235,7 +235,7 @@ Hiravias shrugs, his arms slump to his sides.
       <DefaultText>[EN] "If and when we make it to the Burial Isle, I'd like to explore the area. The tablets suggest that many have gone there to be murdered - sorry, judged - by the beast."
 
 He clears his throat and gives you a nervous smile. "Not exactly dying to see it again, but Wael and Galawain both seem insistent on leading toward that event. So when you are ready, let's head to this Burial Isle."
-[ZH] “如果我们真的到了葬仪岛，我想仔细探索一下。那些石碑上暗示过，许多人去那里是为了——呃，不好意思，是为了被审判，而不是被杀。”
+[ZH] “如果我们真的到了葬仪岛，我想仔细探索一下。那些石碑上暗示过，许多人去那里是为了让那头野兽杀掉——抱歉，是接受它的审判。”
 
 他清了清喉咙，露出一抹略显不安的笑容。“我可没急着再见到它一面，但沃艾珥和伽拉温似乎都不约而同地把我往那一步推。所以，当你准备好后，我们就上路吧，前往葬仪岛。”</DefaultText>
       <FemaleText/>
@@ -274,7 +274,7 @@ He clears his throat and gives you a nervous smile. "Not exactly dying to see it
       <DefaultText>[EN] Hiravias' face squirms and he rocks his head side to side. "Well... yes... and no."
 
 His fists ball up and he releases a long sigh. "Yeah, this puts a lot of things into perspective. If you take a step back from it, Galawain must be having a great laugh over how slow a study I am to learn his lessons."
-[ZH] 席拉维亚斯的脸摇来摇去。”唔……是……也不是。”
+[ZH] 席拉维亚斯皱起脸，左右晃了晃脑袋。”唔……是……也不是。”
 
 他攥紧拳头，发出长长的叹息。”是呀，这件事让我想清楚了不少。退一步想，我这个笨学生悟道悟得这么慢，伽拉温只怕已经笑翻了。”</DefaultText>
       <FemaleText/>
@@ -330,7 +330,7 @@ He runs his hands along the scars near his eye, his posture becomes alive with n
     <Entry>
       <ID>39</ID>
       <DefaultText>[EN] "You seem so sad to have the spiritform of such a legendary beast. Don't tell me you never wished for power like that."
-[ZH] “你对自己能变形那么传奇的野兽看起来反而一脸哀伤。别告诉我你从来没渴望过那样的力量。”</DefaultText>
+[ZH] “你能化身为这样的传奇猛兽，怎么反倒一脸哀伤？别告诉我你从来没渴望过那样的力量。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -367,7 +367,7 @@ His anger subsides and he looks at you for a long moment as he attempts to put h
 "Sounds strange, but it makes sense when you think about how the population has risen in generations. It's kind of a mathematical necessity that some process like this is happening."
 [ZH] “嗯……‘众生源于一体’听起来很熟悉——我以前学到过，灵魂有时在死亡与重生之间会一分为二，变成两个完整独立的新灵魂。
 
-“听起来怪是怪了，但你仔细想也挺有道理——你看这几代人口越来越多，某种灵魂分裂的机制总得存在，才能让这数学凑得上。”</DefaultText>
+“听起来怪是怪了，但你仔细想也挺有道理——你看这几代人口越来越多，某种灵魂分裂的机制总得存在，这笔账才算得通。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -385,7 +385,7 @@ His anger subsides and he looks at you for a long moment as he attempts to put h
 "Well, I guess all of us - most of us - have a soul that has lived many lives and split at one or many points."
 [ZH] “我想……”席拉维亚斯停下来继续读石碑，嘴里默默地念着格兰芬瑟文字。
 
-“唔，我想我们所有人——我们大多数人的灵魂都已经活了很多代，并且分裂成了许多片。”</DefaultText>
+“唔，我想我们所有人——我们大多数人的灵魂都已经活了很多代，并且在此期间分裂过一次或多次。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -449,9 +449,9 @@ Hiravias stares at you, wide-eyed and silent for several moments.
       <DefaultText>[EN] Hiravias scratches at his ear stump as his gaze drags along the floor. "If that druid really wanted me to see this tablet... and if Wael really is guiding my quest for knowledge..."
 
 "There's someone out there who has the same 'soul past' as me? So what? That's probably true of most of us."
-[ZH] 席拉维亚斯抓了抓他的耳朵残迹，目光在地上游走。“如果那个德鲁伊真想让我看到这些……如果沃艾珥真的在引导我去追寻真相……
+[ZH] 席拉维亚斯挠了挠那半截耳朵，目光在地上游走。“如果那个德鲁伊真想让我看到这些……如果沃艾珥真的在引导我去追寻真相……
 
-“世上还有人与我有相同的‘过去的灵魂’？就算有，那对我们大多数人来说也不是什么罕见的事吧。”</DefaultText>
+“世上还有人与我有相同的‘灵魂的过往’？就算有，那对我们大多数人来说也不是什么罕见的事吧。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -479,7 +479,7 @@ Hiravias stares at you, wide-eyed and silent for several moments.
     <Entry>
       <ID>54</ID>
       <DefaultText>[EN] "That could be true," Hiravias mutters, "But I guess I don't know what to make of this. I've never - knowingly, at least - eaten ANYONE'S soul... maybe it's a trick I've yet to learn. Lucky me!"
-[ZH] “也许吧，”席拉维亚斯嘀咕着，“但我实在搞不懂。我从来没有——至少我知道的范围内——吃过谁的灵魂……也许这是我还不会招式？真是幸运呢！”</DefaultText>
+[ZH] “也许吧，”席拉维亚斯嘀咕着，“但我实在搞不懂。我从来没有——至少我知道的范围内——吃过谁的灵魂……也许这招我还没学会？真是幸运呢！”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -555,7 +555,7 @@ He smiles a nervous grin and shrugs. "Maybe I'll meet the prey Galawain wants me
     <Entry>
       <ID>63</ID>
       <DefaultText>[EN] Hiravias pants and wheezes, his one good eye locked on Scathden's corpse. Blood and sweat drip down his fur, and he rocks back and forth on the balls of his feet, as though expecting the body to stand back up.
-[ZH] 席拉维亚斯大口喘着气，他那只完好的眼睛紧盯着煞斯登的尸体。血和汗水从他的皮毛滴下，他来回踱着步，仿佛期待着尸体会自己站起来。</DefaultText>
+[ZH] 席拉维亚斯大口喘着气，他那只完好的眼睛紧盯着煞斯登的尸体。血和汗水从他的皮毛滴下，他踮起脚尖前后晃动着身子，仿佛提防着尸体会再站起来。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -657,7 +657,7 @@ He walks over to Scathden's corpse and places his hand in the dead man's mouth a
     <Entry>
       <ID>74</ID>
       <DefaultText>[EN] At last his body relaxes and he looks over at you and smiles. "Looks like he tangled with the wrong runt."
-[ZH] 最后他的身体放松，看着你微笑。”这次他算是遇上错的矮子了。”</DefaultText>
+[ZH] 最后他的身体放松，看着你微笑。”这回他可惹错矮子了。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>

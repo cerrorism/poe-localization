@@ -56,14 +56,14 @@
 "I'm a lore chanter in the college there. Or at least a student of lore and a chanter both."
 [ZH] “嗯，该说什么呢……？我是卡纳·露瓦，出生在由兰迦努伊统治的王城塔科瓦。嗯，这开场白够严肃了吧。”他咧开嘴，爽朗地笑了。
 
-“我是那个学院的一名博学咏者，或者，应该说我既是博学历史的学生，又是一名咏者。”</DefaultText>
+“我是那个学院的一名博学咏者，或者，应该说我既是研习史学的学生，又是一名咏者。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
     <Entry>
       <ID>9</ID>
       <DefaultText>[EN] "Invaders, I'm not so sure about. But perhaps I'm like the man who, being dry, throws off his rain cloak during a storm." Kana laughs. "So my mother would have me believe." 
-[ZH] “至于入侵者，我倒不太确定。但也许我像是那种人：明明身上是干的，还非要在暴风雨中脱下雨衣。”卡纳笑了。“我母亲就是这么教我的。”</DefaultText>
+[ZH] “至于入侵者，我倒不太确定。但也许我像是那种人：见自己没淋湿，就在暴风雨中脱了雨披。”卡纳笑了。“我母亲就是这么教我的。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -91,7 +91,7 @@
     <Entry>
       <ID>13</ID>
       <DefaultText>[EN] "I confess, I was hoping our meeting with Maerwald would go a little differently. But then, you have gained an entire keep. I don't think I've seen anyone inherit land that quickly since Kyne the Younger read her father's will." 
-[ZH] “说实话，我原本希望和梅沃德的会面能有不同的发展。但话说回来，你倒是直接获得了一座城堡。我还真没见过谁能这么快继承土地的，上次见还是凯恩小时候读她父亲的遗嘱的时候。”</DefaultText>
+[ZH] “说实话，我原本希望和梅沃德的会面能有不同的发展。但话说回来，你倒是直接获得了一座城堡。我还真没见过谁能这么快继承土地的，上次见还是小凯恩宣读父亲遗嘱的时候。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -126,7 +126,7 @@
     <Entry>
       <ID>18</ID>
       <DefaultText>[EN] "These poor people... This isn't the treatment that they were promised upstairs, by the cushioned seats and lush carpets." 
-[ZH] “这些可怜的人……这可不是原先许诺的待遇，原先说的可是有带靠软垫的座位和厚实的地毯。”</DefaultText>
+[ZH] “这些可怜的人……楼上那些铺着软垫的座椅和厚实的地毯，让人以为他们能得到的待遇可比这好多了。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -144,7 +144,7 @@ Kana coughs. "We might want to avoid discussing my research."
     <Entry>
       <ID>20</ID>
       <DefaultText>[EN] Kana studies you quietly, his broad shoulders set in a stiff line. "Perhaps Iovara did not have the final answer you sought, but still she revealed much." The edge of his mouth quirks upward in a pained smile. 
-[ZH] 卡纳安静地观察着你，他宽宽的肩膀呈一条直线。“也许爱欧瓦拉没有你所寻求最终的答案，但她还是揭示了不少。”他的嘴角露出苦笑。</DefaultText>
+[ZH] 卡纳安静地观察着你，他宽宽的肩膀呈一条直线。“也许爱欧瓦拉没有你所寻求的最终答案，但她还是揭示了不少。”他的嘴角露出苦笑。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -193,7 +193,7 @@ Kana coughs. "We might want to avoid discussing my research."
     <Entry>
       <ID>28</ID>
       <DefaultText>[EN] "Yes, my friend?" 
-[ZH] “怎么了,朋友？”</DefaultText>
+[ZH] “怎么了，朋友？”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -244,7 +244,7 @@ Kana coughs. "We might want to avoid discussing my research."
       <DefaultText>[EN] "My two brothers have taken up my father's work, and my mother encouraged my sisters to sail. It leaves me free to pursue other things. There is a wealth of knowledge just within the walls of the college. And beyond it, more than I could learn in ten lifetimes." 
 
 He laughs. "But I can try, all the same." 
-[ZH] “我两个哥哥继承了老爸的事业，我妈则鼓励我姊们去学航海。这样一来，我就可以自由去做别的事情了。光是学院里就有着丰富的知识，而学院外，还有更多是我十辈子都学不完的。” 
+[ZH] “我两个哥哥继承了老爸的事业，我妈则鼓励我的姐姐们去学航海。这样一来，我就可以自由去做别的事情了。光是学院里就有着丰富的知识，而学院外，还有更多是我十辈子都学不完的。”
 
 他笑了。“不过，我还是可以试试看。”</DefaultText>
       <FemaleText/>
@@ -267,7 +267,7 @@ He laughs. "But I can try, all the same."
     <Entry>
       <ID>38</ID>
       <DefaultText>[EN] "Hm? Oh, them. Yes, I ran into them in Aedyr. Or rather, they sought me out. In Aedyr there were many people who had observed the Engwithan ruins in the Dyrwood, and I spent some time conferring with experts." 
-[ZH] “嗯？哦，他们啊。是的，我在聚鹿偶然碰见过他们。或者说，他们在搜索我。在聚鹿有不少人很关心鹿林的英格维仙遗迹，我花了一些时间咨询了这方面的专家。”</DefaultText>
+[ZH] “嗯？哦，他们啊。是的，我在聚鹿偶然碰见过他们。或者说，他们主动找上了我。在聚鹿有不少人考察过鹿林的英格维仙遗迹，我花了一些时间咨询了这方面的专家。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -278,7 +278,7 @@ He laughs. "But I can try, all the same."
 "The college preserves what knowledge our people have gathered. I would have it said that the lore chanters are Rauatai, for without them, we would have no beginning - no sense of how far we've come. We would forget ourselves with every generation." 
 [ZH] “我的大哥以为我们整天都在唱歌、编花环。但事实比那乏味多了。
 
-“学院保存着我们人民智慧的结晶。我要说博学咏者就是努瓦泰，没有他们，我们将不知道我们从何而来——也不知道我们做过什么。我们只会懵懵懂懂地活着。”</DefaultText>
+“学院保存着我们人民智慧的结晶。我要说博学咏者就是努瓦泰，没有他们，我们将不知道我们从何而来——也不知道我们做过什么。每过一代，我们就会忘记自己是谁。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -294,7 +294,7 @@ He laughs. "But I can try, all the same."
       <DefaultText>[EN] "Ah, Rauatai. Shall I describe the pearl-white sands, the sapphire waters? The multi-hued tiles of the rooftops, like a mosaic upon the coast?"
 
 Kana chuckles. "Sorry." 
-[ZH] “啊，努瓦泰。我该跟你描述一下那梨白色的沙滩，那蓝宝石一样的大海吗？还有那些色彩缤纷的屋顶瓦片，就像海岸边的一幅马赛克画？”
+[ZH] “啊，努瓦泰。我该跟你描述一下那珍珠般洁白的沙滩，那蓝宝石一样的大海吗？还有那些色彩缤纷的屋顶瓦片，就像海岸边的一幅马赛克画？”
 
 卡纳咯咯地笑了。“抱歉。”</DefaultText>
       <FemaleText/>
@@ -331,7 +331,7 @@ Kana chuckles. "Sorry."
     <Entry>
       <ID>55</ID>
       <DefaultText>[EN] "I was on the usual path at first - theology, the traditions - when the Gate of Great Teeth was completed. It was all my father had hoped for - the greatest commission he had ever received." 
-[ZH] “一开始我可循规蹈矩，学神学那些老掉牙的东西，直到巨牙之门完工。那是我父亲梦寐以求的项目，是他接过的最大委托。”</DefaultText>
+[ZH] “一开始我可循规蹈矩，研习神学和传统习俗，直到巨牙之门完工。那是我父亲梦寐以求的项目，是他接过的最大委托。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -345,7 +345,7 @@ Kana chuckles. "Sorry."
     <Entry>
       <ID>57</ID>
       <DefaultText>[EN] "Caed Nua is a marvel! An ugly, crumbling marvel, but even so. It's overshadowed by what it sits upon, but the keep itself can tell you much about the Aedyran settlement. A very rigid people, I find." 
-[ZH] “努亚堡是一个奇迹！虽然它丑陋又破败，但仍然是个奇迹。纵然地基下的东西掩盖了它的光辉 ，但王堡主楼的确展现出了明显的聚鹿风格。真是一个刚硬的民族啊，我发现。”</DefaultText>
+[ZH] “努亚堡是一个奇迹！虽然它丑陋又破败，但仍然是个奇迹。纵然地基下的东西掩盖了它的，但王堡主楼的确展现出了明显的聚鹿风格。真是一个刚硬的民族啊，我发现。 光辉，但从城堡本身也能看出不少聚鹿人当年在这里定居的情形。依我看，他们可真刻板。 ，但王堡主楼的确展现出了明显的聚鹿风格。真是一个刚硬的民族啊，我发现。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -366,28 +366,28 @@ Kana chuckles. "Sorry."
     <Entry>
       <ID>60</ID>
       <DefaultText>[EN] "Not a thing. I'll take some notes!" 
-[ZH] “一件事都没有呢。我会做些笔记的！”</DefaultText>
+[ZH] “一无所知。我会做些笔记的！”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
     <Entry>
       <ID>61</ID>
       <DefaultText>[EN] "What don't I know!...Actually, quite a lot. There isn't very much known about the Endless Paths. By anyone, I mean. We're writing the history books as we speak. Or, er, walk." 
-[ZH] “我不知道的东西！……实际上，还不少。有关无终古径知道的不多。我的意思是，没人知道的多。我们说话这当儿就是在书写历史。或者，呃，走路也算。”</DefaultText>
+[ZH] “有什么是我不知道的！……其实还真不少。关于无终古径，我知道的不多。我的意思是，谁都知道得不多。我们说话这当儿就是在书写历史。或者，呃，走路也算。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
     <Entry>
       <ID>62</ID>
       <DefaultText>[EN] "What I do know is that Od Nua is said to have been a great king, ruling over a host of men and women, and he built this place as a monument. But the Paths have been here two thousand years. The Aedyrans claimed it after them, and after them in turn came a host of treasure hunters and explorers. I'd wager there are bones down here for every era." 
-[ZH] “据我所知，奥德·努亚是一位伟大的国王，麾下有许多臣民，他建造这个地方作为不朽功绩。但无终古径已经有2000年历史了。之后聚鹿人占有了这里，再之后就是大批的寻宝猎人和探险家。我敢打赌下面有分属各个时代的尸骨。”</DefaultText>
+[ZH] “据我所知，奥德·努亚是一位伟大的国王，麾下有许多臣民，他建造此地是为了纪念某人或某事。但无终古径已经有2000年历史了。之后聚鹿人占有了这里，再之后就是大批的寻宝猎人和探险家。我敢打赌下面有分属各个时代的尸骨。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
     <Entry>
       <ID>63</ID>
       <DefaultText>[EN] "All that time, dreaming of what the Endless Paths would be. I fashioned it into something grand, in my thoughts. A hidden kingdom, waiting under the earth for us to find it. What a fool I was!" 
-[ZH] “一直以来，幻想着无终古径可能的样子。在我的想像中，我把它美化成宏伟的某种东西。一个隐藏的王国，在地下等着我们去发现它。我多傻啊！”</DefaultText>
+[ZH] “我一直在想象无终古径的模样。我把它想得无比宏伟，仿佛那是个隐秘的王国，在地下等着我们去发现它。我多傻啊！”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -504,14 +504,14 @@ Kana chuckles. "Sorry."
     <Entry>
       <ID>78</ID>
       <DefaultText>[EN] "So you won't mind if I scrape the gold leaf off some of the walls, right?" 
-[ZH] “那么如果我从那些墙上刮掉点金叶子，你不会介意吧？”</DefaultText>
+[ZH] “那么如果我从那些墙上刮下点金箔，你不会介意吧？”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
     <Entry>
       <ID>79</ID>
       <DefaultText>[EN] "Fine, be maudlin. I'm only trying to cheer you up." 
-[ZH] “好吧，有点伤感。我只是想让你振作起来。”</DefaultText>
+[ZH] “好吧，你就继续伤感吧。我只是想让你振作起来。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -567,7 +567,7 @@ Kana chuckles. "Sorry."
       <DefaultText>[EN] "That's not..." Kana's jaw works, and he finally looks away. "No, you're right. I came looking for an easy answer. Something that could guide us." 
 
 "...I have to give this some thought. But thank you, for your words." 
-[ZH] “那不是……”卡纳双唇紧闭，终于，他把转移了目光。“不，你是对的。我是想找个简单的答案。能指引我们的答案。
+[ZH] “那不是……”卡纳双唇紧闭，终于，他移开了目光。“不，你是对的。我是想找个简单的答案。能指引我们的答案。
 
 “……我必须考虑一下。但还是要谢谢你说的那些。”</DefaultText>
       <FemaleText/>
@@ -604,9 +604,9 @@ Kana chuckles. "Sorry."
     <Entry>
       <ID>90</ID>
       <DefaultText>[EN] "I wonder. I think the Dyrwood will be slow to call you thayn, or even Lord. Not that you don't deserve the titles. But these things are always complicated. Still, in practice, you are king of the keep." 
-[ZH] “我倒不这么认为。鹿林人恐怕不会那么快称呼你为子爵、或者甚至是大人。倒不是说你不配这些称号，是因为这种事情通常总是很复杂。不过，实际上，你就是这座城堡的主人。”</DefaultText>
+[ZH] “我倒不这么认为。鹿林人恐怕不会那么快称呼你为子爵，甚至连大人都不一定肯叫。倒不是说你不配这些称号，是因为这种事情通常总是很复杂。不过，实际上，你就是这座城堡的主人。”</DefaultText>
       <FemaleText>[EN] "I wonder. I think the Dyrwood will be slow to call you thaynu, or even Lady. Not that you don't deserve the titles. But these things are always complicated. Still, in practice, you are king of the keep. ...Or is it queen, here?" 
-[ZH] “我倒不这么认为。鹿林人恐怕不会那么快称呼你为子爵、或者甚至是夫人。倒不是说你不配这些称号，是因为这种事情通常总是很复杂。不过，实际上，你就是这座城堡的主人。”</FemaleText>
+[ZH] “我倒不这么认为。鹿林人恐怕不会那么快称呼你为子爵，甚至连夫人都不一定肯叫。倒不是说你不配这些称号，只是这种事情总是很复杂。不过，实际上，你就是这座城堡的国王。……在这里，是不是该说女王？”</FemaleText>
       <GenderNeutralText/>
     </Entry>
     <Entry>
@@ -717,7 +717,7 @@ Kana chuckles. "Sorry."
     <Entry>
       <ID>106</ID>
       <DefaultText>[EN] "One that ends in madness, if Maerwald was any indication." 
-[ZH] “一个最后会发疯的人，如果梅沃德算是种参照的话。”</DefaultText>
+[ZH] “拿梅沃德的遭遇来看，这故事怕是要以疯狂收场。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -749,7 +749,7 @@ Kana chuckles. "Sorry."
 "Secret societies have always fascinated me. There have been famed groups made up of everything from dragon-hunters to angry farmers... What secrets bind this one together?" 
 [ZH] “是的，但似乎我们当时并未深谈。他们在很多方面都很神秘。
 
-“我总是对这种秘密团体很感兴趣。世上有着很多出人意料的团体，团体成员从猎龙者到愤怒的农夫不一而足……暗灰之钥的成员都是些什么人呢？”</DefaultText>
+“我总是对这种秘密团体很感兴趣。世上有着很多出人意料的团体，团体成员从猎龙者到愤怒的农夫不一而足……究竟是什么秘密把灰钥社的成员联系在一起的呢？”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -791,7 +791,7 @@ Kana chuckles. "Sorry."
     <Entry>
       <ID>116</ID>
       <DefaultText>[EN] "I'm not really sure what he had in mind, but I doubt that was it."
-[ZH] “我不大确定他当时脑中想什么，但我想不是我猜的那个原因”</DefaultText>
+[ZH] “我不太清楚他当时是怎么打算的，不过我想，他要的应该不是这个结果。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -835,7 +835,7 @@ Kana chuckles. "Sorry."
       <DefaultText>[EN] "The Pahari grow in influence. They'd have the ranga nui focus our efforts on expanding north, and close all the ports to foreigners from the south." 
 
 "Tâkowa, at least, feels smaller. With the Gate of Great Teeth finished, trade has diminished." 
-[ZH] “帕哈利人的影响力增加了。他们让兰迦努伊把目标放在向北扩张上，关闭了所有向南的港口。
+[ZH] “帕哈利人的影响力增加了。他们希望兰迦努伊集中力量向北扩张，并禁止来自南方的外国人进入任何港口。
 
 “塔科瓦，至少在感觉上更小了。随着巨牙之门的建成，贸易减少了。”</DefaultText>
       <FemaleText/>
@@ -925,14 +925,14 @@ Kana chuckles. "Sorry."
 "I find the Glanfathans a curious people. As dedicated to the preservation of knowledge as Rauatai - but ferociously insistent that it remain in their keeping alone." 
 [ZH] “双榆城。艾尔·格兰芬瑟六大部落的起源地。
 
-“我发现格兰芬瑟人是个古怪的民族。一方面象努瓦泰一样地致力于保存知识——另一方面极其偏执地独自保留，拒绝他人分享。”</DefaultText>
+“我发现格兰芬瑟人是个古怪的民族。他们和努瓦泰人一样致力于保存知识——却又坚决不许旁人染指。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
     <Entry>
       <ID>139</ID>
       <DefaultText>[EN] "One tribe, the Keepers of the Stone, claims to have been the first to make contact with the Engwith. There's little proof either way, but I can't fault their dedication to keeping records. If nothing else, they could give us accounts of Eir Glanfath dating back to the first Glanfathan ship to land on these shores." 
-[ZH] “一个部落，守石部，声称他们是最先与英格维仙接触的人。虽然这样说并没什么依据，但我不能否认他们为保存那些记录付出的努力。不说别的，他们至少在艾尔·格兰芬瑟的记录里提供了第一艘格兰芬瑟人的船只在这些海岸的登陆日期。”</DefaultText>
+[ZH] “一个部落，守石部，声称他们是最先与英格维仙接触的人。虽然这样说并没什么依据，但我不能否认他们为保存那些记录付出的努力。不说别的，他们对艾尔·格兰芬瑟的记载，至少可以追溯到第一艘格兰芬瑟船只在这片海岸登陆的时候。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -969,7 +969,7 @@ Kana chuckles. "Sorry."
       <DefaultText>[EN] "My two brothers have taken up my father's work, and my mother encouraged my sisters to sail. It left me free to pursue what I will." 
 
 "...Perhaps that ought to change, when I get back. I've been indulged a little too long." He gives you a tight smile.
-[ZH] “我两个哥哥继承了老爸的事业，我妈则鼓励我姊们去学航海。剩下了我可以随心所欲地做别的事情了。
+[ZH] “我两个哥哥继承了老爸的事业，我妈则鼓励我的姐姐们去学航海。这样一来，我就可以随心所欲地做别的事情了。
 
 “……或许等我回来之后，该有所改变了。我已经放纵自己太久了。”他勉强笑了笑。</DefaultText>
       <FemaleText/>
@@ -999,7 +999,7 @@ Kana chuckles. "Sorry."
     <Entry>
       <ID>148</ID>
       <DefaultText>[EN] "You'll see a few children nodding off in the middle, I grant you." Kana smiles. "...But the chant is not something taken lightly, and two factions vie for the king's ear." 
-[ZH] “你会看到孩子们听到一半就开始打瞌睡了，我敢保证。”卡纳微笑了。“……但吟唱并不是一种不可小看的技能，有两支不同派别正在国王面前激烈竞争。”</DefaultText>
+[ZH] “你会看到孩子们听到一半就开始打瞌睡了，我敢保证。”卡纳微笑了。“……不过，这首颂歌可不能等闲视之。眼下有两派人都在争取国王采纳自己的主张。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -1031,7 +1031,7 @@ Kana chuckles. "Sorry."
     <Entry>
       <ID>152</ID>
       <DefaultText>[EN] "I'd be lying if I said I'm not looking forward to seeing the look on everyone's faces when I get back. But in the long term, I just think that we can learn a lot from the Engwithans. A civilization like that is something to aspire to. A model for Rauatai as a whole, and not just its people." 
-[ZH] “我要是说我不想看到大家看到我回来时的脸色，那我就撒谎了。但从长远来看，我认为我们可以从英格维仙人那里学到很多东西。像这样的文明是值得我们向往的。是整个努瓦泰的榜样，而不仅仅是它的子民。”</DefaultText>
+[ZH] “我要是说我不期待回去时看到大家脸上的表情，那我就撒谎了。但从长远来看，我认为我们可以从英格维仙人那里学到很多东西。像这样的文明是值得我们向往的。是整个努瓦泰的榜样，而不仅仅是它的子民。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -1101,7 +1101,7 @@ Kana chuckles. "Sorry."
     <Entry>
       <ID>162</ID>
       <DefaultText>[EN] "Dutiful, learned, honest..." Kana shrugs a shoulder, his broad smile fading. "The sticking point is 'loyal'. Loyal to the people of Rauatai, above all others. Fearless in their defense, and bold in aspiration. Tireless in battle or industry, an inspiration to one's people..." 
-[ZH] “尽职尽责、学识渊博、诚实正直……”卡纳耸耸肩，他他那灿烂的笑容逐渐消失。“关键在于‘忠诚’。忠于努瓦泰人民，高于一切。在捍卫他们时无所畏惧，在追求理想时大胆进取。无论在战斗还是工作中都永不懈怠，是人民的榜样……”</DefaultText>
+[ZH] “尽职尽责、学识渊博、诚实正直……”卡纳耸耸肩，他那灿烂的笑容逐渐消失。“关键在于‘忠诚’。忠于努瓦泰人民，高于一切。在捍卫他们时无所畏惧，在追求理想时大胆进取。无论在战斗还是工作中都永不懈怠，是人民的榜样……”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -1124,7 +1124,7 @@ Kana chuckles. "Sorry."
       <DefaultText>[EN] "Much of Engwith's writing is lost to us, but an engraving would survive. I found several tablets, at the site in Ixamitl. The scholar Gabrannos, in particular, seems to have been fond of writing on the walls." 
 
 "...I may have to ask you to help me carry it, if it's a large stone." Kana laughs.
-[ZH] “英格维仙的许多作品都失传了，但有一幅雕刻却保留了下来。我在以撒密陀遗址发现了好几块石板，其中英格维仙的学者伽布兰诺斯，似乎特别喜欢在墙上写字。
+[ZH] “英格维仙的许多作品都失传了，但刻在石头上的文字应该能保存下来。我在以撒密陀遗址发现了好几块石板，其中英格维仙的学者伽布兰诺斯，似乎特别喜欢在墙上写字。
 
 “……如果碑很大的话，我可能得请你帮忙搬一下。”卡纳笑了。</DefaultText>
       <FemaleText/>
@@ -1133,7 +1133,7 @@ Kana chuckles. "Sorry."
     <Entry>
       <ID>166</ID>
       <DefaultText>[EN] "It reminds me of home, a little. Except that Ondra's Gift is not half so vast, of course." Kana winks. "But otherwise, much the same. Ships on all sides, and the smell of fish."
-[ZH] “有点使我想起了家。当然，昂德拉福地还没这一半大。”卡纳眨了下眼。“但除此之外，都很相似。四面八方都是船，还有鱼腥味。”</DefaultText>
+[ZH] “有点使我想起了家。当然，昂德拉福地连我家乡的一半大都没有。”卡纳眨了下眼。“但除此之外，都很相似。四面八方都是船，还有鱼腥味。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -1151,7 +1151,7 @@ Kana chuckles. "Sorry."
 "The Empire left a parting wound. They broke down the seawall as they retreated, and Ondra took back her gift." 
 [ZH] “那天卡塔尔沃德出现在天空中。随之而来的是爱人之潮，以及一场巨大风暴。海水骤然上升，将船只撞击在魂珀制的防波堤坝上。许多士兵淹死在海中。
 
-“帝国受到了极为沉重的打击。他们在撤退时拆除了海堤，而昂德拉收回了她的礼物。”</DefaultText>
+“帝国临走前却也给这座城留下了一道伤疤。他们在撤退时拆除了海堤，而昂德拉收回了她的礼物。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -1215,7 +1215,7 @@ Kana chuckles. "Sorry."
     <Entry>
       <ID>176</ID>
       <DefaultText>[EN] "They found more opportunity in Rauatai. My mother took to crafting cannons, aspiring pirate that she is. And my father's work with coral caught the eye of someone important, and then the ranga nui himself... The rest followed." 
-[ZH] “他们觉得在努瓦泰更有机会发展。我妈一心想造大砲，简直就是个海盗迷。而我爸用珊瑚建造各种建筑，引起了一些重要人物的注意，其中就包括兰迦努伊本人…… 之后就顺理成章了。”</DefaultText>
+[ZH] “他们觉得在努瓦泰更有机会发展。我妈一心想当海盗，就干起了造大炮的行当。而我爸用珊瑚建造各种建筑，引起了一些重要人物的注意，其中就包括兰迦努伊本人…… 之后就顺理成章了。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -1236,14 +1236,14 @@ Kana chuckles. "Sorry."
     <Entry>
       <ID>179</ID>
       <DefaultText>[EN] "This is the city's heart. Named after the sacred fires that burn in Magran's name, and home to Crucible Keep and the ducal palace. You'll note the increased number of Crucible Knights about as a result." 
-[ZH] “这是城市的中心，以玛珈岚之名神圣之火的圣火命名，也是坩埚堡和公爵宫的所有地。因此，你可以看到路上的坩埚骑士越来越多。”</DefaultText>
+[ZH] “这是城市的中心，得名于为玛珈岚燃起的圣火，坩埚堡和公爵宫都坐落在这里。因此，你可以看到路上的坩埚骑士越来越多。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
     <Entry>
       <ID>180</ID>
       <DefaultText>[EN] "Defiance Bay? If you aren't a child of the city, you may find it a little overwhelming. There are people here from every corner of the Dyrwood and beyond."
-[ZH] “反抗湾？如果你不是这座城市的土生土长，你可能会觉得它有点让人喘不过气来。这里有来自鹿林各地，甚至更远地方的人。”</DefaultText>
+[ZH] “反抗湾？如果你不是在这座城市土生土长的，你可能会觉得它有点让人喘不过气来。这里有来自鹿林各地，甚至更远地方的人。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -1257,7 +1257,7 @@ Kana chuckles. "Sorry."
     <Entry>
       <ID>182</ID>
       <DefaultText>[EN] "The Brackenbury district may be quieter than Copperlane, but there's just as much coin changing hands. You'll find your landed merchants and fallen nobility alike, here." 
-[ZH] “蕨堡区虽然不像铜板巷那么热闹，但来这里做交易的人可一点也不少。你会发现这里有地主商人，也有落魄贵。”</DefaultText>
+[ZH] “蕨堡区虽然不像铜板巷那么热闹，但来这里做交易的人可一点也不少。你会发现这里有地主商人，也有落魄贵族。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -1376,14 +1376,14 @@ Kana chuckles. "Sorry."
     <Entry>
       <ID>199</ID>
       <DefaultText>[EN] Kana inclines his head in agreement. "If you asked those in the Brackenbury Sanitarium, they might say the mad cannot help themselves." Kana sighs. "It makes for a sorry tale." 
-[ZH] 卡纳赞同地点了下头。“如果你问过那些蕨堡区疗养院的常驻人士，你就会知道疯狂于事无补。”卡纳叹了口气。“这就是一个遗憾的故事。”</DefaultText>
+[ZH] 卡纳赞同地点了下头。“要是你去问蕨堡区疗养院的人，他们也许会说，疯子没法控制自己的行为。”卡纳叹了口气。“这就是一个遗憾的故事。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
     <Entry>
       <ID>200</ID>
       <DefaultText>[EN] "He was strong enough to try. That's more than most can say." 
-[ZH] “他完全可以试试。那样可比嘴上说有用的多。”</DefaultText>
+[ZH] “他有实力放手一试。单凭这点，他就比大多数人强。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -1397,7 +1397,7 @@ Kana chuckles. "Sorry."
     <Entry>
       <ID>202</ID>
       <DefaultText>[EN] "You mean the Engwithans would be immortal." Kana Rua smiles thinly. "Perhaps our souls would never have had the chance to seek us out."
-[ZH] “你的意思是英格维仙人都会是不死之身了。”卡纳·露瓦淡淡一笑。“也许我们的灵魂永远无法看清自己。”</DefaultText>
+[ZH] “你的意思是英格维仙人都会是不死之身了。”卡纳·露瓦淡淡一笑。“说不定我们的灵魂就永远没机会找到我们了。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -1425,7 +1425,7 @@ Kana chuckles. "Sorry."
     <Entry>
       <ID>206</ID>
       <DefaultText>[EN] "I'll make it. Besides, Tâkowa women have an eye for scars. I'll finally be as popular as the cannoneers."
-[ZH] “我会做好的。此外，塔科瓦女人对有阅历的男人更有眼光。我会像大炮手那样到处受欢迎的。”</DefaultText>
+[ZH] “我挺得住。再说了，塔科瓦的姑娘就喜欢带伤疤的男人。这下我总算能跟炮手们一样受欢迎了。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -1487,7 +1487,7 @@ Kana chuckles. "Sorry."
       <DefaultText>[EN] "I decided that my third degree would be in history, and that I would study the Engwithans. They were at the heart of so much discussion abroad. So many discoveries." 
 
 "It drew some mockery. We'd watched Aedyr draw itself into several conflicts with the Glanfathans over these ruins. Tâkowa had its own concerns." 
-[ZH] “我于是我决定把第三个学位选成历史，专攻英威森英格维仙文明。他们简直是国外各种讨论的中心，新发现层出不穷。
+[ZH] “于是我决定攻读第三个学位，选的是历史，专门研究英格维仙人。他们简直是国外各种讨论的中心，新发现层出不穷。
 
 “当然，也有人嘲笑我。我们都看着聚鹿人为了这些遗迹跟格兰芬瑟人发生过好几次冲突，塔科瓦也有自己的麻烦要顾。”</DefaultText>
       <FemaleText/>
@@ -1525,7 +1525,7 @@ Kana chuckles. "Sorry."
 "They grew less enthusiastic about my studies, in time. If only because my theories are not always welcome at the college."
 [ZH] “一开始我进学院念书，他们可松了口气。大概觉得我终于要安分点了吧。
 
-“不过时间久了，他们对我念的那些东西就没那么热情了，毕竟学院里头可不怎接受我那些奇奇怪怪的理论。”</DefaultText>
+“不过时间久了，他们对我念的那些东西就没那么热情了，毕竟学院里头可不怎么接受我那些奇奇怪怪的理论。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -1534,7 +1534,7 @@ Kana chuckles. "Sorry."
       <DefaultText>[EN] "I don't get on very well with the other chanters, so I've had my share of squabbles. With our family so close to the king, even little embarrassments are dire affairs." 
 
 "So when your youngest son starts saying that he thinks the king's Pahari advisors have mistranslated a sacred text, well..." 
-[ZH] “我跟其他咏者相处得不算太好，经常吵吵闹闹的。我们家跟国王沾亲带故的，所以就算一点小尴尬事都不得了。
+[ZH] “我跟其他咏者相处得不算太好，经常吵吵闹闹的。我们家跟国王走得近，所以就算一点小尴尬事都不得了。
 
 “所以当你家小儿子开始宣扬国王的帕哈利顾问们翻译错了圣典，好嘛……”</DefaultText>
       <FemaleText/>
@@ -1610,9 +1610,9 @@ Kana smiles. "He may not believe what I'm saying, but at least he's willing to l
       <DefaultText>[EN] "What a campaign of conquest says about those responsible, you'll have to ask the Aedyrans.
 
 "In any case, yes, the reputation persists. Good if you want fighting work. Less so if you would like to be a cook." 
-[ZH] “一场征服战役会怎么谈论那些该负责的人，这个你可得问问聚鹿人。
+[ZH] “一场征服之战能看出征服者怎样的本性，这个你可得问问聚鹿人。
 
-“不管怎样，没错，名声还是有影响的。如果你想要战斗的活儿就得有个好名声。如果你想要成为厨师的话那就无所谓了。”</DefaultText>
+“不管怎样，没错，这名声一直跟着我们。要想靠打仗吃饭，这倒是好事。想当厨子就没那么妙了。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -1626,7 +1626,7 @@ Kana smiles. "He may not believe what I'm saying, but at least he's willing to l
     <Entry>
       <ID>239</ID>
       <DefaultText>[EN] "Whatever it was before, it makes a sorry sight now. Twice before the Dyrwood has slaughtered its animancers. I have to wonder if it will just keep happening." 
-[ZH] “不管那东西原来是什么，现在都只能让人徒增伤悲。在鹿林杀掉自己的铸魂师之前发生过两次。我不得不思考还是否会继续发生这样的事。”</DefaultText>
+[ZH] “不管那东西原来是什么，现在都只能让人徒增伤悲。鹿林人以前就屠杀过两次自己的铸魂师。真不知道这样的惨剧还会不会一再上演。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -1682,7 +1682,7 @@ Kana smiles. "He may not believe what I'm saying, but at least he's willing to l
     <Entry>
       <ID>247</ID>
       <DefaultText>[EN] "I had to play to the room. Once I had the Dozens and the duc on my side, I could turn them on Thaos." 
-[ZH] “我还得按规矩来。一旦十二人众和公爵站在我这一边，我就可以利用他们来对付撒奥斯。”</DefaultText>
+[ZH] “我得顺着在场众人的心思说话。一旦十二人众和公爵站在我这一边，我就可以利用他们来对付撒奥斯。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -1703,7 +1703,7 @@ Kana smiles. "He may not believe what I'm saying, but at least he's willing to l
     <Entry>
       <ID>250</ID>
       <DefaultText>[EN] "[Player Name]! Have you seen this place? What tales you could tell, if ever you escape it. If this is the Weald of Fates, I wonder if you could pluck a destiny of your choosing from the air." 
-[ZH] “[Player Name]！你认识这个地方吗？如果你能从这里面逃出去，你会讲述一个怎样的故事？如果这是命运旷野，我很好奇你是否凭空选择一个自己的命运。”</DefaultText>
+[ZH] “[Player Name]！你认识这个地方吗？如果你能从这里面逃出去，你会讲述一个怎样的故事？如果这是命运旷野，我很好奇你能否从空中摘下自己想要的命运。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -1724,49 +1724,49 @@ Kana smiles. "He may not believe what I'm saying, but at least he's willing to l
     <Entry>
       <ID>253</ID>
       <DefaultText>[EN] "There's a kind of... weight, here, to the quiet. Don't you think? I'd call it 'portentous', only that seems silly." 
-[ZH] “这里不说话的人感觉也……挺有份量的。你不觉得吗？我会把那叫做‘凶兆’，只不过听上去有点蠢。”</DefaultText>
+[ZH] “这里的寂静仿佛有种……沉甸甸的分量。你不觉得吗？我会把那叫做‘凶兆’，只不过听上去有点蠢。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
     <Entry>
       <ID>254</ID>
       <DefaultText>[EN] "All the hard-won lessons we have survived, I will carry back with me to Rauatai. I'll try to do justice by your story. It's both stranger and more exciting than anything I could have conjured up." 
-[ZH] “我们拼了命取得的战利品，我会把它们带回努瓦泰。我会努力公正地对待你的。这比我能想像到的事情都要更奇怪和刺激。”</DefaultText>
+[ZH] “我会把我们历尽艰险才学到的一切带回努瓦泰。我会尽力讲好你的故事。它比我能编出来的任何故事都更离奇、更精彩。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
     <Entry>
       <ID>255</ID>
       <DefaultText>[EN] "Perhaps we'll see each other again, someday. I will not stay in Rauatai long. If it means to change, I see there is nothing I can do to stop it. But there are many places yet to see. Mysteries to unravel." Kana smiles. "I'll try to keep to your example, shall I?" 
-[ZH] “也许我们会有再见面的一天的。我不会在努瓦泰呆很久的。如果那意味着改变，那我无能为力。但是还有很多我们没见过的地方。没有揭开的秘密。”卡纳笑了。“我会一直把你当榜样的，难道不应该吗？”</DefaultText>
+[ZH] “也许我们会有再见面的一天的。我不会在努瓦泰呆很久的。如果努瓦泰执意要变，我也无力阻止。但是还有很多我们没见过的地方。没有揭开的秘密。”卡纳笑了。“我会一直把你当榜样的，难道不应该吗？”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
     <Entry>
       <ID>256</ID>
       <DefaultText>[EN] "You have saved yourself, against all odds. I was never so stout-hearted. I fear something has... faded in me. Or else I simply have need of rest, after this long year... But I will remember your example." 
-[ZH] “你拯救了你自己，在如此困难的情况下。我从来都不是一个勇敢的人。我害怕我体内流失了……一些品质。也许我只是单纯地需要休息，毕竟都过了这多年了……但是我会记住你的榜样。”</DefaultText>
+[ZH] “你拯救了你自己，在如此困难的情况下。我从来都不是一个勇敢的人。我害怕我体内流失了……一些品质。也许我只是单纯地需要休息，毕竟这一年如此漫长……但是我会记住你的榜样。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
     <Entry>
       <ID>257</ID>
       <DefaultText>[EN] "I will not stay in Rauatai long, I think. If it means to change, I see there is nothing I can do to stop it. But there are many places yet to see. Mysteries to unravel." Kana inclines his head. "And while I cannot say I aspire to match your fierceness, I cannot deny it saved us on many occasions. I thank you." 
-[ZH] “我觉得我不会在努瓦泰呆很久的。如果那意味着改变，那我无能为力。但是还有很多我们没见过的地方。没有揭开的秘密。”卡纳点了点头。“虽然我并不是特别欣赏你的勇猛，但是我不能否认正是你的勇猛多次拯救了我们。谢谢你。”</DefaultText>
+[ZH] “我觉得我不会在努瓦泰呆很久的。如果努瓦泰执意要变，我也无力阻止。但是还有很多我们没见过的地方。没有揭开的秘密。”卡纳点了点头。“虽然我并不是特别欣赏你的勇猛，但是我不能否认正是你的勇猛多次拯救了我们。谢谢你。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
     <Entry>
       <ID>258</ID>
       <DefaultText>[EN] "Our paths may cross again, of course. I still have duties to fulfill, here in the Dyrwood." Kana smiles. "You, of course, are free of yours." 
-[ZH] “我们可能会再次相见，这是必然的。我在鹿林仍然还有任务需要完成。”卡纳笑了。“你，当然了，可以支配自己的时间。”</DefaultText>
+[ZH] “当然，我们也许还会再见。我在鹿林仍然还有任务需要完成。”卡纳笑了。“至于你，当然已经卸下重担了。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
     <Entry>
       <ID>259</ID>
       <DefaultText>[EN] "I will return, I think, to Rauatai. The Dyrwood can keep what mysteries it still holds. I miss my people. My family. Perhaps, in time, your own travels will take you further afield." 
-[ZH] “我想，我会回到努瓦泰的。鹿林能够保留自己原有的秘密。我想念我的人民。我的家人。也许到时候你自己会将自己带到更遥远的地方。”</DefaultText>
+[ZH] “我想，我会回到努瓦泰的。鹿林能够保留自己原有的秘密。我想念我的人民。我的家人。也许有一天，你也会远游到更遥远的地方。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -1780,7 +1780,7 @@ Kana smiles. "He may not believe what I'm saying, but at least he's willing to l
     <Entry>
       <ID>264</ID>
       <DefaultText>[EN] "I decided my third degree would be in history... that in studying the Engwithans I'd be studying all cultures at once."
-[ZH] “我决定要在历史方面获得我第三个学位……在学习英格维仙历史的同时我也能同时学习其他的一些文化。”</DefaultText>
+[ZH] “我决定要在历史方面获得我第三个学位……研究英格维仙人，就相当于同时研究所有文化。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -1819,7 +1819,7 @@ Kana eyes you. "They don't like the sea much, I've noticed."
     <Entry>
       <ID>269</ID>
       <DefaultText>[EN] "Wet fur isn't much fun." 
-[ZH] “把衣服弄湿可不是有意思的事儿。”</DefaultText>
+[ZH] “浑身的毛都湿透了可不好受。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -1875,14 +1875,14 @@ Kana eyes you. "They don't like the sea much, I've noticed."
     <Entry>
       <ID>278</ID>
       <DefaultText>[EN] He fixes a curious look on you. "I'm not sure how the duc would have ruled, in the end. There were a lot of different - and loud - opinions in there." 
-[ZH] 他用一种好奇的眼神打量着你。“我并不确定到最后公爵是不是会获得统治的权力。还有很多不同而且不可忽视的意见。”</DefaultText>
+[ZH] 他用一种好奇的眼神打量着你。“我也说不准公爵最后会怎么裁决。会场上各执一词，嗓门还都不小。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
     <Entry>
       <ID>279</ID>
       <DefaultText>[EN] "I wish I'd made a better case." 
-[ZH] “我希望我当时的论证更有力就好了。”</DefaultText>
+[ZH] “要是我当时说得再有说服力些就好了。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -1917,7 +1917,7 @@ Kana eyes you. "They don't like the sea much, I've noticed."
     <Entry>
       <ID>284</ID>
       <DefaultText>[EN] "I think it's hard for people to look past their own loss. It's easier to blame animancy for the Hollowborn than to accept that there's no explanation. No cure." 
-[ZH] “我觉得要让人们忘却自己失去的东西是很困难的。把空婴怪罪到铸魂学的头上要比没人可以怪罪好一些。没有解药。”</DefaultText>
+[ZH] “我觉得要让人们忘却自己失去的东西是很困难的。要他们接受空婴的出现既无从解释、又无药可救，远比把责任推给铸魂学难得多。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -1938,7 +1938,7 @@ Kana eyes you. "They don't like the sea much, I've noticed."
     <Entry>
       <ID>287</ID>
       <DefaultText>[EN] "Sensible enough. I fear you may have done Thaos' work, even so. I doubt anyone will dare speak in animancy's favor for a long time." 
-[ZH] “有道理。我害怕即使如此你也已经完成了撒奥斯的工作了。我估计最近一段时间都不会有人敢为铸魂学说好话了。”</DefaultText>
+[ZH] “有道理。可即便如此，我还是担心你帮撒奥斯达成了目的。我估计最近一段时间都不会有人敢为铸魂学说好话了。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -1952,14 +1952,14 @@ Kana eyes you. "They don't like the sea much, I've noticed."
     <Entry>
       <ID>289</ID>
       <DefaultText>[EN] "There's a jest in that somewhere." Kana clears his throat. "Whatever the case, it's clear that the Dyrwood means to burn out its animancers whenever they gain a foothold. It may be best to forbid the practice and be done."
-[ZH] “多多少少算是一个笑话。”卡纳清了清嗓子。“不管怎样，很明显鹿林想要在获得一个立足点之后立即抛弃它们的铸魂师。如果能够禁止这种行为那就是最好的了。”</DefaultText>
+[ZH] “多多少少算是一个笑话。”卡纳清了清嗓子。“不管怎样，看来铸魂师在鹿林每站稳一次脚跟，鹿林人就要把他们烧个精光。也许还不如干脆禁了铸魂术，一了百了。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
     <Entry>
       <ID>290</ID>
       <DefaultText>[EN] "Nor can animancy give them one, it seems. Which raises the question of its value." Kana lets out a breath. "The Dyrwood has clearly come to its own conclusions on that point." 
-[ZH] “看起来铸魂学也不能。因此关于它的价值的问题就出来了。”卡纳吐了一口气。“鹿林很明显已经在这个问题上做出了决定。”</DefaultText>
+[ZH] “看来铸魂学也给不了他们答案。这样一来，铸魂学究竟有多大价值，就值得商榷了。”卡纳吐了一口气。“鹿林很明显已经在这个问题上做出了决定。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -1980,7 +1980,7 @@ Kana eyes you. "They don't like the sea much, I've noticed."
     <Entry>
       <ID>293</ID>
       <DefaultText>[EN] "Some may even question why an animancer would slay the duc at the moment of victory. I like to think that the truth will make itself known."
-[ZH] “一些人可能会之一为什么铸魂师在获得胜利的时候会杀掉公爵。而我则认为事实会不言自明。”</DefaultText>
+[ZH] “也许还会有人质疑，铸魂师为什么偏要在胜利在望时杀死公爵？而我则认为事实会不言自明。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -2039,9 +2039,9 @@ Kana eyes you. "They don't like the sea much, I've noticed."
       <DefaultText>[EN] "Rauatai has a lot of artillery. We've made great advances with explosives. One of our artillery masters advised on the Godhammer Bomb during the Saints' War, actually. In Rauatai itself our efforts are more modest - bombards, cannons. We're having some luck with mortars." 
 
 "You might ask my sister, if you ever visit Tâkowa. She captains the Ratuwhana. She knows far more than I do, and enjoys great fame for it." 
-[ZH] “努瓦泰有非常多火炮。我们在炸药上做出了很多改良。在圣战中，我们的火炮大师之一为神锤炸弹做过顾问。而在努瓦泰我们的成果更低调些——轰炸机、大炮。我们在迫击炮方面取得了一些成功。
+[ZH] “努瓦泰有非常多火炮。我们在炸药上做出了很多改良。在圣战中，我们的火炮大师之一为神锤炸弹做过顾问。而在努瓦泰我们的成果更低调些——射石炮、加农炮。我们在迫击炮方面取得了一些成功。
 
-“如果你有机会塔科瓦，可以去见见我的妹妹。她是拉图胡亚纳号的船长。她比我知道的多得多，而且也很有声望。”</DefaultText>
+“如果你有机会去塔科瓦，可以问问我姐姐。她是拉图胡亚纳号的船长。她比我知道的多得多，而且也很有声望。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -2062,7 +2062,7 @@ Kana eyes you. "They don't like the sea much, I've noticed."
     <Entry>
       <ID>305</ID>
       <DefaultText>[EN] "These are lunatics and wastrels. At least here they serve some purpose." 
-[ZH] “这些都是疯子和败家子。至少他们还派的上用场。”</DefaultText>
+[ZH] “这些都是疯子和败家子。至少他们还派得上用场。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -2104,7 +2104,7 @@ Kana eyes you. "They don't like the sea much, I've noticed."
     <Entry>
       <ID>311</ID>
       <DefaultText>[EN] "The gods, and all that they have bestowed... just another Engwithan lie." Kana snorts. "I wonder if we have inherited more falsehoods from them than useful truths. Now we suffer for it." 
-[ZH] “诸神，还有他们所被赐予的一切……只不过是又一个英格维仙谎言罢了。”卡纳冷哼一声。“我很好奇是否我们从他们身上获得的错误要比有用的事实更多。现在我们在付出代价。”</DefaultText>
+[ZH] “诸神，还有他们赐予的一切……只不过是又一个英格维仙谎言罢了。”卡纳冷哼一声。“我很好奇是否我们从他们身上获得的错误要比有用的事实更多。现在我们在付出代价。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -2125,7 +2125,7 @@ Kana eyes you. "They don't like the sea much, I've noticed."
     <Entry>
       <ID>314</ID>
       <DefaultText>[EN] "A student for life, as my sister jests." Kana smiles ruefully. "I'm hardly the only one. If one wants to be a lore chanter - not merely a student, I mean - then one must take a broader approach to learning." 
-[ZH] “我妹妹笑话我是个被判了学习无期徒刑的学生。”卡纳悲伤地笑了笑。“我算不上是唯一一个。如果有人想要成为博学咏者——我的意思是不只是一个学生——那么他就必须博学强记。”</DefaultText>
+[ZH] “我姐姐笑话我是个被判了学习无期徒刑的学生。”卡纳悲伤地笑了笑。“我算不上是唯一一个。如果有人想要成为博学咏者——我的意思是不只是一个学生——那么他就必须博学强记。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -2146,21 +2146,21 @@ Kana eyes you. "They don't like the sea much, I've noticed."
     <Entry>
       <ID>317</ID>
       <DefaultText>[EN] "But do their patients? I don't know... This all seems aimless, in this light. Experiments for their own sake." 
-[ZH] “但他们的病人呢？我不知道……这样看这些都是毫无意义的。为他们利益而进行的实验。”</DefaultText>
+[ZH] “但他们的病人呢？我不知道……这样看这些都是毫无意义的。不过是为了实验而实验。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
     <Entry>
       <ID>318</ID>
       <DefaultText>[EN] "Here's the source of all that knowledge you were so giddy about." 
-[ZH] “这些就是那些让你头疼不已的知识的来源。”</DefaultText>
+[ZH] “这就是那些曾让你兴奋不已的知识的来源。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
     <Entry>
       <ID>319</ID>
       <DefaultText>[EN] "But... if all were treated like this, the sanitarium would never survive. What did these patients do to warrant such conditions?" 
-[ZH] “但是……如果所有东西都被这样对待的话，那疗养院就永远都不会存活下去了。这些病人做了什么来证明这种情况呢？”</DefaultText>
+[ZH] “但是……要是人人都受到这种对待，疗养院根本开不下去。这些病人究竟做错了什么，要受这样的罪？”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -2174,7 +2174,7 @@ Kana eyes you. "They don't like the sea much, I've noticed."
     <Entry>
       <ID>321</ID>
       <DefaultText>[EN] Kana glances at you. "Do you see purpose in this? This all seems aimless to me, in this light. Experiments for their own sake." 
-[ZH] 卡纳瞥了你一眼。“你能看出这么做的目的吗？对我来说，为了他们自己做实验似乎都毫无意义。”</DefaultText>
+[ZH] 卡纳瞥了你一眼。“你能看出这么做的目的吗？依我看，这一切毫无目的，不过是为了实验而实验。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -2202,7 +2202,7 @@ Kana eyes you. "They don't like the sea much, I've noticed."
     <Entry>
       <ID>325</ID>
       <DefaultText>[EN] "The animancers justify their sadism with false cures and charlatan's tricks. Any 'good' they've done is a coincidence." 
-[ZH] “铸魂师们为他们的错误疗法和庸医把戏所造成的残忍虐待辩护。任何他们做过的‘好事儿’都成了巧合。”</DefaultText>
+[ZH] “铸魂师们拿虚假的疗法和江湖骗子的把戏为自己的暴行开脱。任何他们做过的‘好事儿’都成了巧合。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -2223,14 +2223,14 @@ Kana eyes you. "They don't like the sea much, I've noticed."
     <Entry>
       <ID>328</ID>
       <DefaultText>[EN] "There are just as many who come here and are cured of their ills. People who would otherwise be cast aside." 
-[ZH] “有多少人来这里就有多少人从病中痊愈。那些其他的人将被抛弃。”</DefaultText>
+[ZH] “同样也有不少人来这里治好了病。要是没有这里，他们早就被人抛弃了。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
     <Entry>
       <ID>329</ID>
       <DefaultText>[EN] "I hope so." Kana takes a deep breath. "You're probably right. It's just... hard to see. Let's be on our way. This place gnaws at the soul." 
-[ZH] “我希望如此。”卡纳深深的吸了口气。“你大概是对的。这只不过……很难看出。我们上路吧。这个地方折磨人的灵魂。”</DefaultText>
+[ZH] “我希望如此。”卡纳深深地吸了口气。“你大概是对的。只是这场面……让人不忍心看。我们上路吧。这个地方折磨人的灵魂。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -2244,7 +2244,7 @@ Kana eyes you. "They don't like the sea much, I've noticed."
     <Entry>
       <ID>331</ID>
       <DefaultText>[EN] "Then as discoveries go it is among the most expensive. But... perhaps an understanding of the soul's fabric is worth the price. I hope so." Kana looks around, and shudders. "Let's be on our way. Whatever its worth, this place gnaws at the soul." 
-[ZH] “然后随着发现的进展它成为代价最大的一员。但……或许一个对灵魂的构造的理解值这个价。我希望如此。”卡纳看着四周，颤栗着。“我们上路吧。不论它有什么价值，这个地方折磨人的灵魂。”</DefaultText>
+[ZH] “那这可算得上代价最昂贵的发现之一了。但……要是能借此弄清灵魂的构造，也许还算值得。我希望如此。”卡纳看着四周，颤栗着。“我们上路吧。不论它有什么价值，这个地方折磨人的灵魂。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -2265,7 +2265,7 @@ Kana eyes you. "They don't like the sea much, I've noticed."
     <Entry>
       <ID>334</ID>
       <DefaultText>[EN] "I see. I wondered about something else." 
-[ZH] “我明白了。我怀疑有其它的什么。”</DefaultText>
+[ZH] “我明白了。我还想问点别的。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -2279,7 +2279,7 @@ Kana eyes you. "They don't like the sea much, I've noticed."
     <Entry>
       <ID>336</ID>
       <DefaultText>[EN] "Oh, I'm a regular firebrand, if you ask the other chanters. I don't see why I can't appreciate our traditions AND chart a better future, but so goes the debate." 
-[ZH] “嗨，要是你问其他吟游诗人，我会说是个激进派。我不明白为什么我不能欣赏我们的传统，同时也为未来开辟更好的道路，但这就是争论的焦点。”</DefaultText>
+[ZH] “嗨，要是你问其他咏者，他们准会说我是个十足的激进派。我不明白为什么我不能欣赏我们的传统，同时也为未来开辟更好的道路，但这就是争论的焦点。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -2321,7 +2321,7 @@ Kana eyes you. "They don't like the sea much, I've noticed."
     <Entry>
       <ID>342</ID>
       <DefaultText>[EN] "They'll call you a dragonslayer, now! A slayer of adra dragons, no less. What a trophy it will make. What a tale, for that matter! Perhaps I'll compose a song about it." 
-[ZH] “他们现在会叫你屠龙者了！而且还是魂珀龙的屠龙，这会是多么棒的殊荣。说到这个，这也会是多么精彩的故事！或许我该为此谱写一首歌曲。”</DefaultText>
+[ZH] “他们现在会叫你屠龙者了！而且你屠的还是魂珀龙。多棒的战利品啊。说到这个，这也会是多么精彩的故事！或许我该为此谱写一首歌曲。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -2440,14 +2440,14 @@ Kana eyes you. "They don't like the sea much, I've noticed."
     <Entry>
       <ID>359</ID>
       <DefaultText>[EN] "The gods frame our lives, and give them meaning. We can't lose that." 
-[ZH] “诸神创造了我们的生命，并赋予它们意义。我们不能遗弃它们。”</DefaultText>
+[ZH] “诸神塑造了我们的生活，赋予它意义。我们不能失去这一切。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
     <Entry>
       <ID>360</ID>
       <DefaultText>[EN] "The gods were born out of mortal ideals. Whatever guidance they can provide, we already possessed." 
-[ZH] “诸神生于理想化的凡人。无论他们能提供什么样的指导，我们都已经拥有了。”</DefaultText>
+[ZH] “诸神诞生于凡人的理想。无论他们能提供什么样的指导，我们都已经拥有了。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -2496,7 +2496,7 @@ Kana eyes you. "They don't like the sea much, I've noticed."
     <Entry>
       <ID>367</ID>
       <DefaultText>[EN] "No. Nor should you be." Kana takes a deep breath. "Let's go, then - and make your case for freedom." 
-[ZH] “不。你也不应是。”卡纳深深的吸了口气。“那么，我们走——证实你追求自由的立场。”</DefaultText>
+[ZH] “不。你也不应是。”卡纳深深地吸了口气。“那么，我们走——证实你追求自由的立场。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -2510,14 +2510,14 @@ Kana eyes you. "They don't like the sea much, I've noticed."
     <Entry>
       <ID>369</ID>
       <DefaultText>[EN] "A touch of the divine in all of us, then?" Kana laughs quietly. "Then let's press on, and prove our worth." 
-[ZH] “接下来，是一个对我们所有人的体内神性的触及？”卡纳静静地笑了。“那么让我们前进，并证实我们的价值。”</DefaultText>
+[ZH] “这么说，我们每个人身上都有一丝神性？”卡纳静静地笑了。“那么让我们前进，并证实我们的价值。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
     <Entry>
       <ID>370</ID>
       <DefaultText>[EN] "And by that same measure, they have caused war and suffering." Kana nods. "Perhaps we're best free of them." 
-[ZH] “再就同一点来说，他们导致了战争和苦难。”卡纳点头。“或许我们最好该摆脱他们。”</DefaultText>
+[ZH] “可照这么说，他们同样带来了战争和苦难。”卡纳点头。“或许我们最好该摆脱他们。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -2531,7 +2531,7 @@ Kana eyes you. "They don't like the sea much, I've noticed."
     <Entry>
       <ID>372</ID>
       <DefaultText>[EN] "Do you think meaning within our grasp, still? Then let's press on, and see what comes." 
-[ZH] “你仍然觉得意义还在你的掌握中吗？那么我们前进，再看看来的是什么。”</DefaultText>
+[ZH] “你觉得我们仍能找到意义吗？那么我们前进，再看看来的是什么。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -2545,7 +2545,7 @@ Kana eyes you. "They don't like the sea much, I've noticed."
     <Entry>
       <ID>374</ID>
       <DefaultText>[EN] "Anslög's Compass? Put simply, it's named for that rock over by the water. But there's a tale behind the name, as there always is. Anslög was a man, you see, with a rather sad fate."
-[ZH] “安斯罗格的罗经？简单来说，它命名于水上那块岩石。但是那名字背后有个故事，正像所有名字一样，背后总有故事。安斯罗格，要知道，他是个命运挺悲惨的男人。”</DefaultText>
+[ZH] “安斯罗格的罗经？简单来说，这地方得名于水边的那块岩石。但是那名字背后有个故事，正像所有名字一样，背后总有故事。安斯罗格，要知道，他是个命运挺悲惨的男人。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -2559,7 +2559,7 @@ Kana eyes you. "They don't like the sea much, I've noticed."
     <Entry>
       <ID>376</ID>
       <DefaultText>[EN] "For he'd stolen the enchanted compass of an irate ship captain, and was cursed for it. It would lead him always to the most beautiful places in the world - and there he would inevitably find misfortune." 
-[ZH] “因为偷了一个暴躁船长的附魔的罗盘，他受到了诅咒。它总会把他引导到世界上最美丽的地方——然后在那儿他必将发生灾祸。”</DefaultText>
+[ZH] “因为偷了一个暴躁船长的附魔的罗盘，他受到了诅咒。它总会把他引导到世界上最美丽的地方——而他每次都会在那里遭遇不幸。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -2573,7 +2573,7 @@ Kana eyes you. "They don't like the sea much, I've noticed."
     <Entry>
       <ID>378</ID>
       <DefaultText>[EN] "And so too these pretty waters draw in foolish captains, and the rocks shatter ships to pieces." He grins. "But it's a pleasant enough place for a walk, isn't it?" 
-[ZH] “同样地是这些漂亮的水域也引来一些傻瓜船长，让他们在岩石上把船撞碎。”他咧嘴一笑。“但对于步行来说，这是个不错的地方，不对吧？”</DefaultText>
+[ZH] “同样，这片美丽的海域也吸引了不少愚蠢的船长，他们的船都在礁石上撞得粉碎。”他咧嘴一笑。“但这里倒挺适合散步的，对吧？”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>

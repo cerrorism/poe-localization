@@ -72,9 +72,9 @@ His men glance at each other, smirking.
       <DefaultText>[EN] "Only if you'd like to be remembered as something other than 'the fool that wandered into our camp'."
 
 "But that's all right. I'm sure we'll have it out of you soon enough." 
-[ZH] “只要你不是‘冲进我们营地的傻瓜’就行。
+[ZH] “要是你不想只落个‘误闯我们营地的傻瓜’的名号，那就有关系。
 
-“没有关系。我相信我们很快就会妥善处理这件事的。”</DefaultText>
+“不过没关系。我相信很快就能撬开你的嘴。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -92,9 +92,9 @@ His men glance at each other, smirking.
     <Entry>
       <ID>11</ID>
       <DefaultText>[EN] "Hah. Leagues from the city and here's a civil tongue. Good man."  
-[ZH] “哈。距离城市的这么远，居然来了一个有礼貌的。不错的男人。”</DefaultText>
+[ZH] “哈。离城这么远，居然来了一个有礼貌的。不错的男人。”</DefaultText>
       <FemaleText>[EN] "Hah. Leagues from the city and here's a civil tongue. Good woman."  
-[ZH] “哈。距离城市的这么远，居然来了一个有礼貌的。不错的女人。”</FemaleText>
+[ZH] “哈。离城这么远，居然来了一个有礼貌的。不错的女人。”</FemaleText>
       <GenderNeutralText/>
     </Entry>
     <Entry>
@@ -140,7 +140,7 @@ His men glance at each other, smirking.
 "You and half the Dyrwood. Makes a tempting prize for lords and bandits alike." 
 [ZH] 橘欧林缓慢地点点头，毫不惊讶。
 
-“你和鹿林一半的人。都被悬赏了，而且价钱很高。”</DefaultText>
+“半个鹿林的人都跟你一样。那可是件连领主和强盗都眼馋的宝贝。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -157,7 +157,7 @@ His men glance at each other, smirking.
 
 He gestures to the guards. 
 "Think that's about the end of it. You ready? I'll make it quick for you." 
-[ZH] “但神器是我们的。如果有人不这么认为，那么他错了。没人能来到我们的营地还能活下来。”
+[ZH] “但神器是我们的。不管是谁把这消息透露给你的，都把你害惨了。没人能来到我们的营地还能活下来。”
 
 他对守卫举手示意。
 
@@ -172,7 +172,7 @@ He gestures to the guards.
 "Well, fuck me sideways. Didn't think there were too many people outside this camp that knew just what we're after."
 [ZH] 橘欧林露出一丝惊讶。
 
-“好吧，真是该死。没想到外面有这么多人知道我们的目的。”</DefaultText>
+“好吧，真是该死。我还以为营地外头没几个人知道我们到底在找什么。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -199,7 +199,7 @@ He gestures to the guards.
       <DefaultText>[EN] "Ah. You're, what, rushing to the defense of an old man?" 
 
 Baelorin chuckles. "Concelhaut's got any number of treasures in that tower of his. But he never got the hang of making allies." 
-[ZH] “啊。你要，什么，攻击一个老人？”
+[ZH] “怎么，你是赶来保护一个老头的？”
 
 橘欧林大笑。“康赛豪在塔楼中有很多宝藏。但他不知如何与他人联盟。”</DefaultText>
       <FemaleText/>
@@ -208,7 +208,7 @@ Baelorin chuckles. "Concelhaut's got any number of treasures in that tower of hi
     <Entry>
       <ID>24</ID>
       <DefaultText>[EN] "That so? Real noble of you. Coming down  here to risk death at the hands of the Torn Bannermen for... what? Concelhaut's books? His alembics? A fucking mortar and pestle?"
-[ZH] “那又如何？你真是高尚。你冒着生命危险替裂旗团来到这下面……为了什么？康赛豪的书？他的蒸馏器？研钵和杵？”</DefaultText>
+[ZH] “那又如何？你真是高尚。你冒着死在裂旗团手里的危险跑到这儿来……为了什么？康赛豪的书？他的蒸馏器？研钵和杵？”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -233,7 +233,7 @@ Baelorin chuckles. "Concelhaut's got any number of treasures in that tower of hi
 "Suppose there's no harm in that.  I don't promise I'll answer."
 
 He motions for you to continue.
-[ZH] 橘欧林考虑着你的观点。然后他耸了耸肩。
+[ZH] 橘欧林打量了你好一阵。然后他耸了耸肩。
 
 “那样也应该没什么坏处。我不保证我能提供答案。”
 
@@ -308,7 +308,7 @@ Baelorin grunts. "Was going well enough at first. But the moment we cracked open
 "Could prop your corpse up somewhere, after. You could scare off the looters." 
 [ZH] “等援军一到，我们就会强攻这个要塞。只是时间问题。
 
-“之后，可以把你的尸体运到上面的某个地方。用来吓跑别的劫掠者。”</DefaultText>
+“事后倒是可以把你的尸体立在什么地方。用来吓跑别的劫掠者。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -317,7 +317,7 @@ Baelorin grunts. "Was going well enough at first. But the moment we cracked open
       <DefaultText>[EN] "You slaughter my fucking men, and then come begging after work? They'd have my guts for bowstrings if I took you on, and I'd deserve it."
 
 "You came ready to kill. Don't lose your nerve now." 
-[ZH] “你杀了我的人，然后来讨要工作？如果我接纳了你，他们杀掉我就是罪有应得。
+[ZH] “你杀了我的人，然后来讨要工作？我要是收了你，他们非得抽出我的肠子当弓弦不可。那也是我活该。
 
 “你来这儿就是为了杀戮。那现在就别怂。”</DefaultText>
       <FemaleText/>
@@ -326,7 +326,7 @@ Baelorin grunts. "Was going well enough at first. But the moment we cracked open
     <Entry>
       <ID>40</ID>
       <DefaultText>[EN] "Shame of it is, I might have welcomed you under the banner, under different circumstances. But the contract's clear- no outside elements. You understand." 
-[ZH] “真是遗憾，如果情况不同，我说不定会接受你。但合同写得很清楚——不能节外生枝。你明白的。”</DefaultText>
+[ZH] “真是遗憾，如果情况不同，我说不定会接受你。但合同写得很清楚——不准外人插手。你明白的。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -337,7 +337,7 @@ Baelorin grunts. "Was going well enough at first. But the moment we cracked open
 "Someone without much love for Concelhaut, eh? Let's just say they have a lot of coin to throw around, and high standards. Thing is, discretion's included in the service."
 [ZH] 橘欧林轻笑道。
 
-“一个不喜欢康赛豪的人，是吧？这么说吧，他们愿意出很多钱，同时要求也很高。而现场作出决定也是服务的一项。”</DefaultText>
+“一个不喜欢康赛豪的人，是吧？这么说吧，他们愿意出很多钱，同时要求也很高。不过，替雇主保密也是我们分内的事。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -351,7 +351,7 @@ Baelorin grunts. "Was going well enough at first. But the moment we cracked open
     <Entry>
       <ID>43</ID>
       <DefaultText>[EN] "Good question. No one's got a clear sense of that. We haven't seen him on the field of battle."
-[ZH] “问的好。没人清楚他的情况。我们没在战场上见到他。”</DefaultText>
+[ZH] “问得好。没人清楚他的情况。我们没在战场上见到他。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -435,7 +435,7 @@ The man before you has the bearing of authority, and his casual command has the 
       <FemaleText>[EN] "Hold, hold. She's got this far, I ought to have a look at her at least." 
 
 The man before you has the bearing of authority, and his casual command has the guards immediately lowering their weapons. Even so, they continue to watch you warily. 
-[ZH] “打住，打住。他已经走了这么远，我至少应该看她一眼。”
+[ZH] “打住，打住。她都闯到这儿了，我至少也得见见她。”
 
 在你面前的那个人有着权威的派头，而他随便一个命令便让守卫立刻放低了手里的兵器。即使这样，他们依然警惕地看着你。</FemaleText>
       <GenderNeutralText/>

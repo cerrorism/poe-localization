@@ -6,9 +6,9 @@
     <Entry>
       <ID>1</ID>
       <DefaultText>[EN] "You've got an uncanny sense of timing, Lord [Player Name]. This one here's been after you all day."
-[ZH] “你的时机感真是神准，[Player Name]大人。这家伙找了你一整天。”</DefaultText>
+[ZH] “[Player Name]大人，你来得可真巧。这位找了你一整天。”</DefaultText>
       <FemaleText>[EN] "You've got an uncanny sense of timing, Lady [Player Name]. This one here's been after you all day."
-[ZH] “你的时机感真是神准，[Player Name]女士。这家伙找了你一整天。”</FemaleText>
+[ZH] “[Player Name]大人，你来得可真巧。这位找了你一整天。”</FemaleText>
       <GenderNeutralText/>
     </Entry>
     <Entry>
@@ -35,14 +35,14 @@
     <Entry>
       <ID>5</ID>
       <DefaultText>[EN] "Call it a hunch." Ogne's mouth twitches with the urge to smile.
-[ZH] “就把它当作是个肉瘤吧。”奥格内的嘴角抽动着，极力想要摆出一副笑脸。</DefaultText>
+[ZH] “就当是直觉吧。”奥格内强忍着笑，嘴角微微抽动。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
     <Entry>
       <ID>6</ID>
       <DefaultText>[EN] "Hate to break your heart here, but there aren't so many orlans of means in Stalwart. Not hard to keep track."
-[ZH] “这么说可能会让你有些失望，不过在坚忍村，有门道的绒精并不多。要查起来并不困难。”</DefaultText>
+[ZH] “说了你可别难过，坚忍村有钱的绒精可没几个。想认出你并不难。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -56,7 +56,7 @@
     <Entry>
       <ID>8</ID>
       <DefaultText>[EN] "Well, whoever this specimen was, she had the description of you down pretty good. And half the town starts whispering the moment you walk past. That helps."
-[ZH] “无论这个实验体到底是谁，反正她有关于你的详细描述。当你经过这里的时候，半个镇子的人都已经开始议论纷纷了。这算是给她帮了大忙。”</DefaultText>
+[ZH] “不管这位是什么来头，她倒是把你的长相说得挺准。再说，你一走过，半个镇子的人就开始交头接耳，这也帮了我大忙。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -72,9 +72,9 @@
       <DefaultText>[EN] "Right..." Ogne gives you a confused look, then shrugs. 
 
 "Not sure popular's the word- seems like she had it out for you."
-[ZH] “是啊……”奥格内迷惑地看了你一眼，然后耸了耸肩。
+[ZH] “这样啊……”奥格内困惑地看了你一眼，耸耸肩。
 
-“我不知道具体的传言到底是什么，不过看来她已经给你弄出了不小的动静。”</DefaultText>
+“说‘受欢迎’不太合适吧。她好像恨不得要你的命。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -83,9 +83,9 @@
       <DefaultText>[EN] "Seems like they're not the only ones you've managed to tick off."
 
 Ogne toes at the nearby corpse with a boot.
-[ZH] “看来他们并不是唯一你想甩掉的对象。”
+[ZH] “看来你惹恼的还不止他们。”
 
-奥格内用靴子戳了戳旁边的尸体。</DefaultText>
+奥格内用靴尖碰了碰旁边的尸体。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -134,7 +134,7 @@ Ogne toes at the nearby corpse with a boot.
     <Entry>
       <ID>18</ID>
       <DefaultText>[EN] "Doubt you missed out on much there. I'd suggest having a look at what she was carrying. See if you recognize anything."
-[ZH] “我也不知道你到底知道多少。不过，我建议你看看她携带的东西，说不定你还能想起点什么。”</DefaultText>
+[ZH] “没见过也没什么可惜的。我建议你看看她身上带了什么，说不定能认出点东西。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -165,9 +165,9 @@ Ogne toes at the nearby corpse with a boot.
       <DefaultText>[EN] "Not anymore, you mean." Ogne shrugs.
 
 "Just thought you deserved a warning. Looks like someone out there has it in for you."
-[ZH] “没别的了么？”奥格内耸了耸肩。
+[ZH] “你是说，现在不关你的事了。”奥格内耸了耸肩。
 
-“我只是觉得应该给你提个醒。看来有什么人和你有过节。”</DefaultText>
+“我就是想给你提个醒。看来有人想要你的命。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -213,7 +213,7 @@ Ogne toes at the nearby corpse with a boot.
     <Entry>
       <ID>27</ID>
       <DefaultText>[EN] A few town guards stand arrayed around a sprawled corpse. One of them turns as you approach, giving you a nod.
-[ZH] 几名城镇守卫卫兵围绕着一具摊倒在地上的尸体站成一圈。其中一名卫兵在你走近时转过身，向你点了点头。</DefaultText>
+[ZH] 几名镇卫兵围着一具横在地上的尸体。见你走近，其中一人转身向你点了点头。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -241,7 +241,7 @@ Ogne toes at the nearby corpse with a boot.
     <Entry>
       <ID>31</ID>
       <DefaultText>[EN] Sagani squints at the corpse. "Looks bigger than the last one."
-[ZH] 萨佳妮斜眼看了一眼尸体。“看上去要比上次的大。”</DefaultText>
+[ZH] 萨佳妮眯起眼打量着尸体。“看着比上一个还壮实。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>

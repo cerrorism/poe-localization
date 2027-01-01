@@ -130,9 +130,9 @@
       <DefaultText>[EN] "Thing about Woden was, he always knew what was right, and that's what he'd do. One day he set out to fight for Dyrwood against a man claiming to be our god. So I knew that's what I had to do too. It was right.
 
 "Hearing claims that he died fighting for Readceras, that got me worried. Not that he'd chosen the wrong side, but that I had. Didn't seem right, what Waidwen had in store, but if he really was Eothas..." He shakes his head.
-[ZH] “沃登那家伙，他总知道什么才是对的，然后就去做。所以他为了鹿林挺身而出，对抗与一个自称是我们的神的人。所以我知道我也得这么做，那才是正确的选择。
+[ZH] “沃登那家伙，他总知道什么才是对的，然后就去做。所以他为了鹿林挺身而出，对抗一个自称是我们信奉的神的家伙。所以我知道我也得这么做，那才是正确的选择。
 
-“可听说他为了瑞德赛拉斯战死，这可把我愁坏了。不是说他选错边了，而是我是不是选错了。维德温那套玩盘算怎样看都不对劲儿，可要是他真是俄撒斯的话……”他摇摇头。</DefaultText>
+“可听说他为了瑞德赛拉斯战死，这可把我愁坏了。不是说他选错边了，而是我是不是选错了。维德温的打算怎么看都不对劲儿，可要是他真是俄撒斯的话……”他摇摇头。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -196,7 +196,7 @@
 Edér scans the lush landscape before you in all directions. He presses his lips together.
 
 "Wish I could tell you what we're looking for."
-[ZH] “就是这个地方了。我那大哥哥最后的战场。”
+[ZH] “就是这个地方了。我哥打最后一仗的地方。”
 
 艾德尔默不作声地把这块草木繁茂的地方四处查看了一遍。
 
@@ -239,7 +239,7 @@ He looks at you. "You see my brother's ghost, you gimme a holler, all right?" He
     <Entry>
       <ID>32</ID>
       <DefaultText>[EN] "Nothing over here. Guess they cleaned up real good after the battle. This is... embarrassing."
-[ZH] “这儿什么也没有。他们战场打扫的真不错。这……真尴尬啊。”</DefaultText>
+[ZH] “这儿什么也没有。他们把战场打扫得真干净。这……真尴尬啊。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -294,7 +294,7 @@ He takes it from you and looks it over, flipping it over and over in his hand. "
     <Entry>
       <ID>38</ID>
       <DefaultText>[EN] "I'm good with objects. I might be able to glean something from it."
-[ZH] “我擅长解读物品。我能弄清它是什么。”</DefaultText>
+[ZH] “我擅长解读物品。也许能从中找到点线索。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -417,7 +417,7 @@ Upon the throne sits a man whose head is pure, blinding light, and as its gaze t
 You see a young man in Readceran armor with Edér's straw-colored hair race toward the standard and lift it, the path you've been following clear to see beneath his feet, and as his hand brushes the steel tip you can hear his thoughts racing in a blur and they are of his god and his country and a brother he hopes is far away from this place.
 [ZH] 在一处战场上，那记忆印痕异常鲜明：你看见一面瑞德赛拉斯军旗，上方正是这枚钢铁太阳，紧握在一名倒下的士兵手中。
 
-你看见一个穿着瑞德赛拉斯军甲的年轻人冲向那面旗帜——他有着与艾德尔一样的稻草色发色。他捡起旗帜，而你追随的路径就在他脚下清晰可见。当他的手触碰到钢铁尖端时，你听见他心中思绪纷飞，全是关于他的神、他的国家、以及他那希望永远远离战场的弟弟。</DefaultText>
+你看见一个穿着瑞德赛拉斯军甲的年轻人冲向那面旗帜——他有着与艾德尔一样的稻草色发色。他捡起旗帜，而你追随的路径就在他脚下清晰可见。当他的手触碰到钢铁尖端时，你听见他心中思绪纷飞，全是关于他的神、他的国家、还有他的弟弟，他只盼弟弟此刻离这片战场远远的。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -567,7 +567,7 @@ His voice is barely a whisper.
 "What would we do? Look for more war relics? We were lucky to find this one.
 
 "The soldiers that fought with him are long dead. The battle was a massacre. And whatever Eothas knows, he's not talking to anyone."
-[ZH] “我不觉得我们找得到了。”艾德尔的神情变了，像灰烬般死灰般无光。
+[ZH] “我不觉得我们找得到了。”艾德尔的神情变了，像灰烬一样黯淡、死寂。
 
 “我们还能做什么？去找更多战场遗物？连这个我们都只是碰运气才找到的。
 
@@ -596,7 +596,7 @@ His voice is barely a whisper.
     <Entry>
       <ID>79</ID>
       <DefaultText>[EN] "Hope I didn't seem ungrateful back there on the battlefield. You went out of your way."
-[ZH] “希望在战场上那会儿我没让你觉得我忘恩负义。你已经做了很多帮助。”</DefaultText>
+[ZH] “希望在战场上那会儿我没让你觉得我忘恩负义。你特意为我跑了这一趟。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -644,7 +644,7 @@ His voice is barely a whisper.
       <DefaultText>[EN] "Foolish of course. Why should I get answers? There's a world of Eothasians out there, don't know if their god's been blown up.
 
 "Still, a man can't help looking back."
-[ZH] “当然很愚蠢。为什么就我能得到答案？天下还有那么多的俄撒斯信徒，不知道他们的神已经被炸飞了。
+[ZH] “当然很愚蠢。为什么就我能得到答案？天下还有那么多的俄撒斯信徒，不知道他们的神到底有没有被炸死。
 
 “不过，人总是会不禁回顾往事。”</DefaultText>
       <FemaleText/>
@@ -674,7 +674,7 @@ His voice is barely a whisper.
     <Entry>
       <ID>89</ID>
       <DefaultText>[EN] "It does seem like you put your faith in the wrong side. He'd have brought unity, even if it was by force."
-[ZH] “看起来你的信仰确实误入歧途。他带来了团结，即使是在武力之下。”</DefaultText>
+[ZH] “看来你确实站错了边。要是他赢了，哪怕靠的是武力，也能让大家团结起来。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -770,7 +770,7 @@ He laughs. "Guess if I'll never know any better, I may as well pick something I 
       <DefaultText>[EN] "All of it?" He looks at you with a half-hopeful smile.
 
 Receiving no response, he nods, understanding. "Explains why we hadn't heard about him for a while."
-[ZH] “就这些？”他半带希望地看着你笑着说。
+[ZH] “彻底疯了？”他半带希望地看着你笑着说。
 
 没有得到回答，他点了点头表示理解。“难怪我们没有他的消息。”</DefaultText>
       <FemaleText/>
@@ -779,14 +779,14 @@ Receiving no response, he nods, understanding. "Explains why we hadn't heard abo
     <Entry>
       <ID>100</ID>
       <DefaultText>[EN] With both hands, you and Edér begin digging in the mud until the object is dislodged.
-[ZH] 你和艾德尔两手并用，在泥中挖掘，直到那东西被松动出来。</DefaultText>
+[ZH] 你和艾德尔两手并用，在泥中挖掘，直到把那东西挖松。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
     <Entry>
       <ID>101</ID>
       <DefaultText>[EN] With both hands, you begin digging in the mud until the object is dislodged.
-[ZH] 你两手并用，在泥中挖掘，直到那东西被松动出来。</DefaultText>
+[ZH] 你两手并用，在泥中挖掘，直到把那东西挖松。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -880,7 +880,7 @@ You drift from voice to voice, thought to thought, Edér's soul a vibrant signat
 "My files are full of cases that have run cold. On bad days, I think often of leaving. Applying my skills to something less... confounding."
 [ZH] “我……希望能帮你更多。我很同情你。往往一件东西会给我们想知道的答案，但结果常常令人失望。
 
-“我的档案里有很多没有了结的案子。不顺的日子里，我常想过离开。把我的能力用于其它……不那么有挫败感的事。”</DefaultText>
+“我的档案里有很多没有了结的案子。遇上不顺心的日子，我常想干脆离开算了。把我的能力用于其它……不那么有挫败感的事。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -898,7 +898,7 @@ You drift from voice to voice, thought to thought, Edér's soul a vibrant signat
     <Entry>
       <ID>115</ID>
       <DefaultText>[EN] "I might've turned my back on my god when he needed me. That's all I'll ever know."
-[ZH] “在我的神需要我时，我却背弃了他。这就是我知道的。”</DefaultText>
+[ZH] “我的神需要我的时候，我或许背弃了他。我这辈子能知道的，也就这么多了。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -909,7 +909,7 @@ You drift from voice to voice, thought to thought, Edér's soul a vibrant signat
 "My files are full of cases that have run cold. On bad days, I used to think often of leaving. Applying my skills to something less... confounding."
 [ZH] “我……希望能帮你更多。我很同情你。往往一件东西会给我们想知道的答案，但结果常常令人失望。
 
-“我的档案里有很多没有了结的案子。不顺的日子里，我常想过离开。把我的能力用于其它……不那么有挫败感的事。”</DefaultText>
+“我的档案里有很多没有了结的案子。遇上不顺心的日子，我常想干脆离开算了。把我的能力用于其它……不那么有挫败感的事。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>

@@ -8,9 +8,9 @@
       <DefaultText>[EN] "Decades, I've lived here. We've worked and drunk together, and not a one of them will lift a finger!"
 
 This dwarf's face is damp and blotchy. His outburst seems to take something out of him. He sags, his lined features showing his exhaustion.
-[ZH] ​“我住在这儿几十年了。我们一起工作一起喝醉，但没有一个人愿意帮忙！”
+[ZH] ​“我在这儿住了几十年了。大伙儿一起干活，一起喝酒，可现在连一个肯搭把手的都没有！”
 
-这个矮人满是斑点的脸上充满了沮丧。他似乎只是想要发泄一下。不过，在发泄完之后，他整个人都蔫了。</DefaultText>
+矮人脸上湿漉漉的，红一块白一块。这通怒吼似乎耗尽了他的力气。他垮下肩膀，布满皱纹的脸上尽是疲惫。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -24,7 +24,7 @@ This dwarf's face is damp and blotchy. His outburst seems to take something out 
     <Entry>
       <ID>3</ID>
       <DefaultText>[EN] "Is there news? Have you found them?"
-[ZH] ​“有什么进展吗？你找到它们了么？”</DefaultText>
+[ZH] ​“有消息了吗？你找到他们了吗？”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -133,7 +133,7 @@ This dwarf's face is damp and blotchy. His outburst seems to take something out 
     <Entry>
       <ID>18</ID>
       <DefaultText>[EN] "I was drowning my sorrows, here in the inn. There was a stranger, Cevestin. Obviously from out of town. We got to talking."
-[ZH] ​“我当时在旅店里买醉消愁。碰到了一个陌生人，赛维斯汀。很显然他是是从镇外来的。我们就聊了起来。”</DefaultText>
+[ZH] ​“那天我就在这家旅店借酒消愁。碰到个生面孔，叫赛维斯汀，一看就是外地人。我们就聊了起来。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -196,7 +196,7 @@ This dwarf's face is damp and blotchy. His outburst seems to take something out 
     <Entry>
       <ID>27</ID>
       <DefaultText>[EN] "Seems like a petty contract for a paladin."
-[ZH] ​“对于圣武士来说，这像是个很小心眼的契约啊。”</DefaultText>
+[ZH] ​“这么点小事也值得圣武士接活？”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -252,7 +252,7 @@ This dwarf's face is damp and blotchy. His outburst seems to take something out 
     <Entry>
       <ID>37</ID>
       <DefaultText>[EN] "Here- take this. And thank you. For sparing me a final stain upon my soul."
-[ZH] ​“这是给你的。谢谢你。你帮我避免了我灵魂上的终身的一大污点。”</DefaultText>
+[ZH] ​“来，拿着。谢谢你。多亏你，我的灵魂才免于再添最后一道污点。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -280,7 +280,7 @@ This dwarf's face is damp and blotchy. His outburst seems to take something out 
     <Entry>
       <ID>41</ID>
       <DefaultText>[EN] "Next on the list, probably."
-[ZH] ​“可能是在名单上的下一条。”</DefaultText>
+[ZH] ​“估计下一个就轮到他了。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -365,7 +365,7 @@ This dwarf's face is damp and blotchy. His outburst seems to take something out 
     <Entry>
       <ID>56</ID>
       <DefaultText>[EN] "Stop that maniac! And Haddi, make sure he's safe. His family, too." 
-[ZH] ​“别发神经了！还有，要保证哈笛的安全。他的家人也是。”</DefaultText>
+[ZH] ​“阻止那个疯子！还有哈笛，千万要保住他的命。他的家人也是。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -441,9 +441,9 @@ Kern's face reddens. "Why did I ever think you might be different? You're as mon
       <DefaultText>[EN] "Eska? Haddi's son? Hylea preserve him! I thought..."
 
 Kern wipes his brow. "I never meant for this to happen. Cevestin, that maniac! He was never meant to kill anyone!"
-[ZH] ​“艾斯卡？哈笛的儿子？赞美海丽娅！我还以为……”
+[ZH] ​“艾斯卡？哈笛的儿子？愿海丽娅保佑他！我还以为……”
 
-柯恩抹了一下眼角。“我从没想让这一切发生。赛维斯汀，那个疯子！他不应该杀人的！”</DefaultText>
+柯恩擦了擦额头。“我从没想过会闹成这样。赛维斯汀，那个疯子！我根本没让他杀人！”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -492,7 +492,7 @@ Kern wipes his brow. "I never meant for this to happen. Cevestin, that maniac! H
     <Entry>
       <ID>76</ID>
       <DefaultText>[EN] "Not yet. Cevestin said he'd find me again. I got my savings together, in case he meant it."
-[ZH] ​“这还没完。赛维斯汀说他会再来找我的。我以为他会来要钱，所以我把钱给他准备好了。”</DefaultText>
+[ZH] ​“还没给。赛维斯汀说会再来找我。我怕他是认真的，就把积蓄都凑齐了。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -534,7 +534,7 @@ Kern wipes his brow. "I never meant for this to happen. Cevestin, that maniac! H
     <Entry>
       <ID>82</ID>
       <DefaultText>[EN] "The Goldpact Knights, your lot, they're sensible! They'd understand me changing my mind. Right?"
-[ZH] ​“你们金盟骑士团的人，应该都能感知人的内心！他们肯定能知道我已经改变主意了。对吧？”</DefaultText>
+[ZH] ​“你们金盟骑士团的人都讲道理！他们能理解我为什么改主意，对吧？”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -555,7 +555,7 @@ Kern wipes his brow. "I never meant for this to happen. Cevestin, that maniac! H
     <Entry>
       <ID>90</ID>
       <DefaultText>[EN] [Leave] "I don't have time for this."
-[ZH] ​“我没时间处理这个。”</DefaultText>
+[ZH] ​“[离开]“我没时间管这事。””</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -771,7 +771,7 @@ Kern wipes his brow. "I never meant for this to happen. Cevestin, that maniac! H
     <Entry>
       <ID>124</ID>
       <DefaultText>[EN] "He's all smiles. Says he's a paladin. That he'll sort Haddi out for me, get my land back, if I give him the week's wages."
-[ZH] ​“他满脸微笑。还自称是圣武士。他说会帮我向哈笛沟通，并要回我的土地，前提是我给他一周的酬劳。”</DefaultText>
+[ZH] ​“他笑容满面，说自己是个圣武士。只要我给他一星期的工钱，他就替我摆平哈笛，把地要回来。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -820,7 +820,7 @@ Kern wipes his brow. "I never meant for this to happen. Cevestin, that maniac! H
     <Entry>
       <ID>133</ID>
       <DefaultText>[EN] "What? ...Oh, yes, of course! I'll pay you. I'll give you what the Bleak Walker asked for." 
-[ZH] ​“什么？……噢，当然！我会付钱给你。我会告诉你那个荒芜行者的要求。”</DefaultText>
+[ZH] ​“什么？……哦，对，当然！我会付钱的。那个荒芜行者开价多少，我就给你多少。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -841,14 +841,14 @@ Kern wipes his brow. "I never meant for this to happen. Cevestin, that maniac! H
     <Entry>
       <ID>136</ID>
       <DefaultText>[EN] "They're more like a force of nature than a paladin order. It seems pointless to me to devote one's life to something so destructive, no matter how they rationalize what they do."
-[ZH] ​“与圣武士团想必，他们更像是一个自然形成的组织。对我来说，让自己一生致力于某个破坏性的目的，实在是毫无道理可言。”</DefaultText>
+[ZH] ​“与其说他们是个圣武士团，倒不如说他们是一场天灾。不管他们怎么辩解，我都想不通，何苦把一辈子献给破坏和杀戮。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
     <Entry>
       <ID>137</ID>
       <DefaultText>[EN] "Guess your orders wouldn't talk much. The Bleak Walkers... Far as I understand it, their order believes brutality's the best way to ensure peace."
-[ZH] ​“估计你的教团不怎么做宣传。荒芜行者……根据我的理解，他们的教团认为暴力才是确保和平的最佳方式。”</DefaultText>
+[ZH] ​“你们两个骑士团大概没什么往来吧。荒芜行者……据我所知，他们认为靠残暴的手段最能确保和平。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -871,23 +871,23 @@ Kern wipes his brow. "I never meant for this to happen. Cevestin, that maniac! H
       <DefaultText>[EN] "They just have to turn up, half the time. They get paid to stand there and be a threat."
 
 "...I... I don't understand why Cevestin is doing this."
-[ZH] ​“经常来说，他们只需现身即可。他们站在那里并作为一个威胁，就能获得报酬了。
+[ZH] ​“很多时候，他们只需露个面。站在那儿吓唬吓唬人，就能拿到报酬。
 
-“……我……我不明白为什么赛维斯汀要这么做。”</DefaultText>
+……我……我不明白赛维斯汀为什么要这么做。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
     <Entry>
       <ID>141</ID>
       <DefaultText>[EN] "They don't negotiate and they don't give quarter. Once they've been ordered to clear someplace out, they don't stop until they're done. And they don't change their minds."
-[ZH] ​“他们从不交涉，也从不让步。一旦他们接到命令要荡平某个地方，那么除非任务完成，他们是不会罢休的。而且他们从来不会改变主意。”</DefaultText>
+[ZH] ​“他们从不谈判，也绝不留情。一旦受命扫平某地，不达目的决不罢休。谁也别想让他们改主意。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
     <Entry>
       <ID>142</ID>
       <DefaultText>[EN] "I-I asked around. Far as I understand, their order thinks brutality's the best way to ensure peace."
-[ZH] ​“我、我可以帮你问问。根据我的理解，他们的教团相信暴力才是确保和平的最佳方式。”</DefaultText>
+[ZH] ​“我、我找人打听过了。据我所知，他们认为靠残暴的手段最能确保和平。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -957,7 +957,7 @@ Kern wipes his brow. "I never meant for this to happen. Cevestin, that maniac! H
     <Entry>
       <ID>153</ID>
       <DefaultText>[EN] "Haddi and his family are dead. I killed the paladins, however."
-[ZH] ​“哈笛和他的家人都死了。不过，我杀掉了那个圣武士。”</DefaultText>
+[ZH] ​“哈笛一家都死了。不过我杀了那些圣武士。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -985,7 +985,7 @@ Kern wipes his brow. "I never meant for this to happen. Cevestin, that maniac! H
     <Entry>
       <ID>157</ID>
       <DefaultText>[EN] "Haddi and Elwyna are dead. But I called the Bleak Walkers off in time to save their son."
-[ZH] ​“哈笛和爱尔怀娜都死了。不过我及时阻止了那个荒芜行者，救下了他们的儿子。”</DefaultText>
+[ZH] ​“哈笛和爱尔怀娜都死了。不过我及时让荒芜行者收手，救下了他们的儿子。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>

@@ -98,7 +98,7 @@ A cruciform hilt and a tapered blade protrude from the pedestal. Judging from th
 The estoc - what little of it you can see - appears to be in better condition. It seems odd that anyone would leave it here.
 
 However, as you get close to it, you hear what sound like the screams and shouts of tormented souls.
-[ZH] ​这处凹室与石座几乎已成残迹，冰霜顺着裂缝渗入石缝，地面湿滑难行。
+[ZH] ​这处凹室与石座几乎已成残迹，冰层撑裂了岩石，地面湿滑难行。
 
 然而，那柄剑——虽仅露出少部分——状况却异常良好，看上去不应该被丢弃在这里。
 
@@ -111,7 +111,7 @@ However, as you get close to it, you hear what sound like the screams and shouts
       <DefaultText>[EN] The alcove and the stone pedestal are little more than dilapidated ruins. Ice pries cracks in the stone and coats the slick floor.
 
 The estoc - what little of it you can see - appears to be in better condition.
-[ZH] ​这处凹室与石座几乎已成残迹，冰霜顺着裂缝渗入石缝，地面湿滑难行。
+[ZH] ​这处凹室与石座几乎已成残迹，冰层撑裂了岩石，地面湿滑难行。
 
 然而，那柄剑——虽仅露出少部分——状况却异常良好，看上去不应该被丢弃在这里。</DefaultText>
       <FemaleText/>
@@ -220,7 +220,7 @@ You shudder through a wave of mental pain, struggling to hold the voices back. G
 You struggle and tug and at last tear yourself free, flying backward and landing in the snow.
 [ZH] ​你想松手，但手指像被冻住一样黏在剑柄上。
 
-你拚命挣扎，最终猛地向后一甩，才脱离该剑，摔进积雪中。</DefaultText>
+你拼命往回拽，终于挣脱剑柄，向后飞出去，摔进雪地里。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -267,7 +267,7 @@ You could probably pull the estoc free, but it will be taxing without careful ef
     <Entry>
       <ID>28</ID>
       <DefaultText>[EN] You rise and brush the snow off, trembling with exhaustion.
-[ZH] ​你颤抖着站起来，拂去身上的雪，气息紊乱，仿佛刚历过一场搏命之战。</DefaultText>
+[ZH] ​你站起身，拂去身上的积雪，累得浑身发抖。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -285,14 +285,14 @@ After a minute of fruitless struggle, you're still stuck to the estoc.
     <Entry>
       <ID>30</ID>
       <DefaultText>[EN] You rip the estoc from the stone in an impressive display of brute strength. The blade rings with the force of your effort.
-[ZH] ​你猛然发力，将长剑从石座中拔出——这一幕几乎是蛮力的极致展现。剑身随之震响，发出一声清脆回响。</DefaultText>
+[ZH] ​你猛然发力，将穿甲剑从石座中拔出——这一幕几乎是蛮力的极致展现。剑身随之震响，发出一声清脆回响。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
     <Entry>
       <ID>31</ID>
       <DefaultText>[EN] After much straining and struggling, you pull the estoc free. Sweat covers your face and aching limbs.
-[ZH] ​你历经长时间的拉扯与挣扎，终于将长剑从石中拔出。汗水淋漓而下，四肢酸痛不堪。</DefaultText>
+[ZH] ​你历经长时间的拉扯与挣扎，终于将穿甲剑从石中拔出。汗水淋漓而下，四肢酸痛不堪。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -301,7 +301,7 @@ After a minute of fruitless struggle, you're still stuck to the estoc.
       <DefaultText>[EN] Yet when you try to release the estoc, it remains stuck in your hand. You feel something within the weapon grasping at your soul and binding to it.
 
 When you look at the blade, you see new writing glowing from the metal.
-[ZH] ​但当你想松开穿甲剑，却发现它依旧牢牢黏在你的掌心。你能感觉到剑中有某种存在正在攫住你的灵魂，与你产生了无形的链接。
+[ZH] ​但当你想松开穿甲剑，却发现它依旧牢牢黏在你的掌心。你能感觉到剑中有某种存在正在攫住你的灵魂，与你产生了无形的联结。
 
 当你再度低头望向那剑身时，赫然发现其金属表面上，正浮现出一行行闪耀着光芒的崭新铭文。</DefaultText>
       <FemaleText/>
@@ -339,14 +339,14 @@ It suddenly looks as if [Specified 0] is holding a heavy - and painful - burden.
     <Entry>
       <ID>36</ID>
       <DefaultText>[EN] [Specified 0] rips the estoc from the stone in an impressive display of brute strength. The blade rings with the force of the effort.
-[ZH] ​[Specified 0]猛然发力，将长剑从石座中拔出——这一幕几乎是蛮力的极致展现。剑身随之震响，发出一声清脆回响。</DefaultText>
+[ZH] ​[Specified 0]猛然发力，将穿甲剑从石座中拔出——这一幕几乎是蛮力的极致展现。剑身随之震响，发出一声清脆回响。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
     <Entry>
       <ID>37</ID>
       <DefaultText>[EN] After much straining and struggling, [Specified 0] pulls the estoc free. Sweat covers [Specified 0]'s face and shaking limbs.
-[ZH] ​[Specified 0]历经长时间的拉扯与挣扎，终于将长剑从石中拔出。[Specified 0]汗水淋漓而下，四肢酸痛不堪。</DefaultText>
+[ZH] ​[Specified 0]历经长时间的拉扯与挣扎，终于将穿甲剑从石中拔出。[Specified 0]汗水淋漓而下，四肢酸痛不堪。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -355,7 +355,7 @@ It suddenly looks as if [Specified 0] is holding a heavy - and painful - burden.
       <DefaultText>[EN] Yet when [Specified 0] tries to release the weapon it remains stuck in [Specified 0]'s fingers. Something within the weapon grasps at [Specified 0]'s soul, binding to it.
 
 Some kind of writing glows from the blade.
-[ZH] ​但当[Specified 0]松开穿甲剑，却发现它依旧牢牢黏在掌心。剑中有某种存在正在攫住[Specified 0]的灵魂，两者之间产生了无形的链接。
+[ZH] ​可当[Specified 0]试着松手时，穿甲剑却牢牢黏在[Specified 0]的手指上。剑中有某种存在正在攫住[Specified 0]的灵魂，两者之间产生了无形的联结。
 
 剑身上浮现出一行行闪耀着光芒的铭文。</DefaultText>
       <FemaleText/>
@@ -379,7 +379,7 @@ Eventually, [Specified 0] regains a measure of focus through the clamoring voice
 He struggles and tugs and at last tears himself free, flying backward and landing in the snow.
 [ZH] ​[Specified 0]想松手，但手指像被冻住一样黏在剑柄上。
 
-他拚命挣扎，最终猛地向后一甩，才脱离该剑，摔进积雪中。</DefaultText>
+他拼命往回拽，终于挣脱剑柄，向后飞出去，摔进雪地里。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -390,14 +390,14 @@ He struggles and tugs and at last tears himself free, flying backward and landin
 She struggles and tugs and at last tears herself free, flying backward and landing in the snow.
 [ZH] ​[Specified 0]想松手，但手指像被冻住一样黏在剑柄上。
 
-她拚命挣扎，最终猛地向后一甩，才脱离该剑，摔进积雪中。</DefaultText>
+她拼命往回拽，终于挣脱剑柄，向后飞出去，摔进雪地里。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
     <Entry>
       <ID>42</ID>
       <DefaultText>[EN] [Specified 0] rises and brushes the snow off, trembling with exhaustion.
-[ZH] ​[Specified 0]颤抖着站起来，拂去身上的雪，气息紊乱，仿佛刚历过一场搏命之战。</DefaultText>
+[ZH] ​[Specified 0]站起身，拂去身上的积雪，累得浑身发抖。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -443,7 +443,7 @@ She struggles and tugs and at last tears herself free, flying backward and landi
 You struggle and tug and at last tear yourself free, flying backward and landing in the snow.
 [ZH] ​你想要放开剑柄，但你感觉你的手指已经和剑柄冻结在了一起。
 
-你拚命挣扎，最终猛地向后一甩，才脱离该剑，摔进积雪中。</DefaultText>
+你拼命往回拽，终于挣脱剑柄，向后飞出去，摔进雪地里。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -468,7 +468,7 @@ You struggle and tug and at last tear yourself free, flying backward and landing
 He struggles and tugs and at last tears himself free, flying backward and landing in the snow.
 [ZH] ​[Specified 0]想要放开剑柄，但感觉到手指已经和剑柄冻结在了一起。
 
-他拚命挣扎，最终猛地向后一甩，才脱离该剑，摔进积雪中。</DefaultText>
+他拼命往回拽，终于挣脱剑柄，向后飞出去，摔进雪地里。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -490,7 +490,7 @@ After a minute of fruitless struggle, [Specified 0] is still stuck to the estoc.
 She struggles and tugs and at last tears herself free, flying backward and landing in the snow.
 [ZH] ​[Specified 0]想要放开剑柄，但感觉到手指已经和剑柄冻结在了一起。
 
-她拚命挣扎，最终猛地向后一甩，才脱离该剑，摔进积雪中。</DefaultText>
+她拼命往回拽，终于挣脱剑柄，向后飞出去，摔进雪地里。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -528,7 +528,7 @@ And worthy actions stay the executioner's hand."
     <Entry>
       <ID>57</ID>
       <DefaultText>[EN] The blade is of a fine, sturdy steel. It seems odd that someone would have left it in this stone, but [Specified 0] doesn't see anything remarkable about it other than its high quality.
-[ZH] ​剑刃由优质且坚固的钢材锻造而成。有人竟然把这把剑留在这个石头里，这让人感觉很奇怪。不过，除了这把剑品质很不错之外，[Specified 0]看不出别的东西。</DefaultText>
+[ZH] ​剑刃由优质且坚固的钢材锻造而成。这么好的剑竟然有人把它留在石头里，实在奇怪。不过，除了用料上乘，[Specified 0]看不出别的东西。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -559,7 +559,7 @@ And worthy actions stay the executioner's hand."
     <Entry>
       <ID>60</ID>
       <DefaultText>[EN] The blade is of a fine, sturdy steel. It seems odd that someone would have left it in this stone, but you don't see anything remarkable about it other than its high quality.
-[ZH] ​剑刃由优质且坚固的钢材锻造而成。有人竟然把这把剑留在这个石头里，这让人感觉很奇怪。不过，除了这把剑品质很不错之外，你看不出别的东西。</DefaultText>
+[ZH] ​剑刃由优质且坚固的钢材锻造而成。这么好的剑竟然有人把它留在石头里，实在奇怪。不过，除了用料上乘，你看不出别的东西。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -593,7 +593,7 @@ This seems to loosen the estoc a little.
       <DefaultText>[EN] With a few skilled and precise movements, [Specified 0] manages to jostle the blade. 
 
 The hilt pops up a few inches, but the estoc is still tightly wedged in the stone.
-[ZH] ​[Specified 0]以细腻的技巧晃动剑身，小心地撼动剑身。
+[ZH] ​[Specified 0]巧妙地拨动了几下，终于撼动了剑身。
 
 剑柄略为抬起几寸，但穿甲剑仍深嵌在石中。</DefaultText>
       <FemaleText/>
@@ -629,7 +629,7 @@ This seems to loosen the estoc a little.
       <DefaultText>[EN] With a few skilled and precise movements, you manage to jostle the blade. 
 
 The hilt pops up a few inches, but the estoc is still tightly wedged in the stone.
-[ZH] ​你以细腻的技巧晃动剑身，小心地撼动剑身。
+[ZH] ​你巧妙地拨动了几下，终于撼动了剑身。
 
 剑柄略为抬起几寸，但穿甲剑仍深嵌在石中。</DefaultText>
       <FemaleText/>

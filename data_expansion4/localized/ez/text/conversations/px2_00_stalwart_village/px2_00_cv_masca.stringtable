@@ -6,14 +6,14 @@
     <Entry>
       <ID>1</ID>
       <DefaultText>[EN] "Okay, now you're just pissing me off." She slams her forge hammer down on the unfinished blade with a loud clang. "Straighten out, damn you!"
-[ZH] “好吧，现在你把我惹毛了。”她猛地用她的锻锤敲击未完成的刀片，发出一阵巨大的声响。“拉直，该死的！”</DefaultText>
+[ZH] “好吧，现在你把我惹毛了。”她一锤砸在尚未成形的剑身上，哐当一声巨响。“该死的，给我直起来！”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
     <Entry>
       <ID>2</ID>
       <DefaultText>[EN] "Hey there. I hope you're not having any trouble with that ritual."
-[ZH] “你好。我希望你对刚那样的仪式没什么问题。”</DefaultText>
+[ZH] “你好。那个仪式没给你添什么麻烦吧？”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -41,7 +41,7 @@
     <Entry>
       <ID>6</ID>
       <DefaultText>[EN] "Where to begin?" She gestures at the rapidly cooling lump of iron on her anvil. "For one, I can't manage to shape the metal no matter how hard I try. Master Engrim says 'envision a sword', so I'm envisioning really, really hard. I think I'm ending up with a club. Maybe a mace, if I'm lucky. But no sword."
-[ZH] “从哪说起呢？”她把快速降温的铁块按在铁砧上。“第一，无论我怎么努力尝试都改变不了它的形状。英格利姆大师说‘想像一把剑’，所以我很努力很努力地在想像。我想最终就打出来一条棍棒。或者一个硬头锤，如果我够幸运的话。但是不会是剑。”</DefaultText>
+[ZH] “从哪说起呢？”她指了指铁砧上那块迅速冷却的铁疙瘩。“第一，无论我怎么努力尝试都改变不了它的形状。英格利姆大师说‘想像一把剑’，所以我很努力很努力地在想像。我想最终就打出来一条棍棒。或者一个硬头锤，如果我够幸运的话。但是不会是剑。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -62,7 +62,7 @@
     <Entry>
       <ID>9</ID>
       <DefaultText>[EN] [Hand over the forge hammer.] "I completed the ritual."
-[ZH] [递出锻锤]“我会完成这个仪式。”</DefaultText>
+[ZH] [递出锻锤]“仪式已经完成了。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -76,7 +76,7 @@
     <Entry>
       <ID>11</ID>
       <DefaultText>[EN] Masca is busy hammering away. The exasperated expression on her face says it's her smithing isn't going well.
-[ZH] 玛斯卡正忙着锻造。她脸上愤怒的表情说明她的锻造工作进行的不是很顺利。</DefaultText>
+[ZH] 玛斯卡正忙着锻造。她脸上愤怒的表情说明她的锻造进展不太顺利。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -132,7 +132,7 @@
     <Entry>
       <ID>19</ID>
       <DefaultText>[EN] "Leave me out of this."
-[ZH] “别和我说这些。”</DefaultText>
+[ZH] “别把我扯进来。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -172,7 +172,7 @@
     <Entry>
       <ID>24</ID>
       <DefaultText>[EN] "'All errors can be reforged into lessons.' It says so right here in this book. I'd say Masca has learned a valuable lesson."
-[ZH] “‘任何错误皆可重铸为教训。’书里的这句话说的很对。我想说，玛斯卡已经得到了宝贵的教训。”</DefaultText>
+[ZH] “‘任何错误皆可重铸为教训。’这本书上就是这么写的。我想说，玛斯卡已经得到了宝贵的教训。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -242,7 +242,7 @@
     <Entry>
       <ID>34</ID>
       <DefaultText>[EN] "Why did you decide to become an acolyte of Abydon?"
-[ZH] “你是在什么时候决定要成为亚拜登的助祭的？”</DefaultText>
+[ZH] “你为什么决定成为亚拜登的助祭？”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -256,7 +256,7 @@
     <Entry>
       <ID>36</ID>
       <DefaultText>[EN] "You could've warned me about the flame blights and drakes."
-[ZH] “你本可以提醒我魂怪和亚龙的火焰。”</DefaultText>
+[ZH] “有火焰魂怪和亚龙这种事，你怎么不早点提醒我？”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -318,7 +318,7 @@
       <DefaultText>[EN] "I snuck a peek at Master Engrim's lorebooks and came across a ritual that can enchant a forge hammer to boost smithing skill. That's exactly the kind of edge I need!"
 
 "I've already completed the first part of the ritual - crafting the hammer. Unfortunately, the next two parts require travel to the Dyrwood, and there's no way Master Engrim will let me leave anytime soon."
-[ZH] “偷看了一眼英格利姆大师的指南书，发现一个能够给锻锤附魔来强化铁匠技艺的仪式。这正是我所需要的！
+[ZH] “我偷偷翻了翻英格利姆大师的典籍，发现一个能够给锻锤附魔来强化铁匠技艺的仪式。这正是我所需要的！
 
 “我已经完成了仪式的第一部分——制造这个锤子。不幸的是，接下来的两个部分需要前去鹿林，但是英格利姆大师是不可能让我离开的。”</DefaultText>
       <FemaleText/>
@@ -391,7 +391,7 @@ She turns to you. "Thank you for trying to help. Here, take this - it's one of t
     <Entry>
       <ID>53</ID>
       <DefaultText>[EN] "The first place you'll need to go is the Shrine of Abydon in Crucible Keep. That's in the First Fires district in Defiance Bay - I've never been there myself. Just place the hammer at the shrine and it should get blessed. Or something."
-[ZH] “首先你要去的地方就是在坩埚堡的亚拜登圣坛。那地方就在反抗湾的火源区地区中——我从没去过那里。只要把锤子放在圣坛里，它就会得到祝福。或是其它什么。”</DefaultText>
+[ZH] “首先你要去的地方就是在坩埚堡的亚拜登圣坛。那地方就在反抗湾的火源区——我从没去过那里。只要把锤子放在圣坛里，它就会得到祝福。或是其它什么。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -433,7 +433,7 @@ She turns to you. "Thank you for trying to help. Here, take this - it's one of t
     <Entry>
       <ID>59</ID>
       <DefaultText>[EN] "Even if this works, will you be able to live with the knowledge that you were allowed to stay in the temple only because you cheated?"
-[ZH] “就算它有用，你能够承受自己是因为作弊才待在神殿中的吗？”</DefaultText>
+[ZH] “就算它有用，想到自己全靠作弊才得以留在神殿，你能心安理得吗？”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -454,14 +454,14 @@ She turns to you. "Thank you for trying to help. Here, take this - it's one of t
     <Entry>
       <ID>62</ID>
       <DefaultText>[EN] "You obviously love being a part of this temple. You wouldn't be trying to so hard to improve, otherwise. What you're doing is wrong - I know it, you know it."
-[ZH] “很明显，你喜欢成为神殿的一员。否则你就不会这么努力的做出改进了。你正在做的事情是错误的——你我心里都明白。”</DefaultText>
+[ZH] “很明显，你喜欢成为神殿的一员。否则你就不会这么拼命地磨炼技艺了。你正在做的事情是错误的——你我心里都明白。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
     <Entry>
       <ID>63</ID>
       <DefaultText>[EN] "All right, all right!" Masca yanks her arm free. "You made your point."
-[ZH] “好吧，好吧！”玛斯卡伸展了下自己的手臂。“我明白了。”</DefaultText>
+[ZH] “好吧，好吧！”玛斯卡猛地挣脱了你的手。“我明白了。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -482,7 +482,7 @@ She turns to you. "Thank you for trying to help. Here, take this - it's one of t
     <Entry>
       <ID>66</ID>
       <DefaultText>[EN] "Damn it all." Masca shakes her head and drops the hammer with a clang. "You're right. I love smithing, and I lost sight of why I wanted to became an Abydonian in the first place. Thank you."
-[ZH] “都见鬼去吧。”玛斯卡摇着自己的头，然后叮当一声，把锤子掉在了地上。“你是对的。我喜欢锻造，但我迷失了成为亚拜登信徒的初心。谢谢你。”</DefaultText>
+[ZH] “都见鬼去吧。”玛斯卡摇着自己的头，然后叮当一声，把锤子丢在了地上。“你是对的。我喜欢锻造，但我迷失了成为亚拜登信徒的初心。谢谢你。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>

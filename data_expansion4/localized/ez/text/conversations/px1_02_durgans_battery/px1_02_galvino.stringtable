@@ -19,7 +19,7 @@ He turns as you enter, a scowl already chiseled into his lined face.
       <DefaultText>[EN] The golem says nothing, but her essence smolders. Resentment rises from her in shimmering waves.
 
 She swivels her head to look at you.
-[ZH] 魔像什么都没说，不过她的灵魂精粹在持续闷烧。忿怒从她的闪烁的波纹中不断冒出。
+[ZH] 魔像什么都没说，不过她的灵魂精粹在持续闷烧。怨恨化作一波波闪烁的涟漪，从她身上散发出来。
 
 她转过头来看着你。</DefaultText>
       <FemaleText/>
@@ -49,7 +49,7 @@ She swivels her head to look at you.
     <Entry>
       <ID>63</ID>
       <DefaultText>[EN] "The only reason she's not a frozen corpse is because I convinced the old mayor to let me try an experiment." A shadow passes over his face.
-[ZH] “她不是一具冰冷的尸体的唯一原因，是我说服了那个老村长来让我进行实验。”他的脸阴了下来。</DefaultText>
+[ZH] “要不是我说服老村长让我做个实验，她早就是具冻僵的尸体了。”他的脸阴了下来。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -98,7 +98,7 @@ She swivels her head to look at you.
     <Entry>
       <ID>70</ID>
       <DefaultText>[EN] "They were going to stone her anyway! Why not allow her to be put to some useful purpose?" His lips curl back from yellowing teeth.
-[ZH] “反正他们都要对她施以石刑！那干嘛不把她放到有用的目的上呢？”他的嘴唇卷起，露出了黄色的牙齿。</DefaultText>
+[ZH] “反正他们都要对她施以石刑！那何不让她派上点用场呢？”他的嘴唇卷起，露出了黄色的牙齿。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -112,7 +112,7 @@ She swivels her head to look at you.
     <Entry>
       <ID>72</ID>
       <DefaultText>[EN] "Yet the villagers saw only a stolen corpse." He throws up his hands. 
-[ZH] “但这些村民眼中，只看到我偷了一具尸体。”他放下了双手。</DefaultText>
+[ZH] “但这些村民眼中，只看到我偷了一具尸体。”他无奈地举起双手。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -151,7 +151,7 @@ He shrugs.
     <Entry>
       <ID>77</ID>
       <DefaultText>[EN] "Besides. She works for me. After all, I am the one who preserved her." He straightens his back and looks you up and down, taking your measure.
-[ZH] “另外。她还为我干活。而我则负责保养她。”他直起身来，仔细打量着你。</DefaultText>
+[ZH] “再说，她是替我干活的。毕竟是我保住了她的命。”他直起身来，仔细打量着你。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -172,15 +172,15 @@ He shrugs.
     <Entry>
       <ID>80</ID>
       <DefaultText>[EN] "Listen, aimico, if you're set on traveling with her, I won't stop you. But let's make this a fair exchange, yes?"
-[ZH] “听着，朋友，如果你想和她一起上路，我不会拦着你。不过，我们可以把这交易做的公平一些，怎么样？”</DefaultText>
+[ZH] “听着，朋友，如果你想和她一起上路，我不会拦着你。不过，我们可以做笔公平的交易，怎么样？”</DefaultText>
       <FemaleText>[EN] "Listen, aimica, if you're set on traveling with her, I won't stop you. But let's make this a fair exchange, yes?"
-[ZH] “听着，朋友，如果你想和她一起上路，我不会拦着你。不过，我们可以把这交易做的公平一些，怎么样？”</FemaleText>
+[ZH] “听着，朋友，如果你想和她一起上路，我不会拦着你。不过，我们可以做笔公平的交易，怎么样？”</FemaleText>
       <GenderNeutralText/>
     </Entry>
     <Entry>
       <ID>81</ID>
       <DefaultText>[EN] "Is that so?" He glares at the Devil before turning back to you. 
-[ZH] “此话怎讲？”他盯着魔鬼看了一会，然后砖头面向你。</DefaultText>
+[ZH] “此话怎讲？”他盯着魔鬼看了一会，然后转头看向你。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -247,7 +247,7 @@ He sighs, but a smug grin has already worked its way across his face.
     <Entry>
       <ID>100</ID>
       <DefaultText>[EN] "And there you have it. A bargain." He gives you a sardonic grin.
-[ZH] “它是你的了。成交。”他的朝你冷笑了一下。</DefaultText>
+[ZH] “它是你的了。成交。”他朝你冷笑了一下。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -275,7 +275,7 @@ He sighs, but a smug grin has already worked its way across his face.
     <Entry>
       <ID>104</ID>
       <DefaultText>[EN] "As must the gods themselves." He looks to the ceiling and opens his hands.
-[ZH] “正如众神所必须做的。”他张开双臂，朝天花板上看去。</DefaultText>
+[ZH] “想必诸神也有同样的疑问。”他张开双臂，朝天花板上看去。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -317,7 +317,7 @@ He sighs, but a smug grin has already worked its way across his face.
     <Entry>
       <ID>111</ID>
       <DefaultText>[EN] "I wanted to know more about the expeditioners who came to you before."
-[ZH] “我想知道在你之前的那些探险者都怎么样了。”</DefaultText>
+[ZH] “我想多了解一下之前来找过你的那批探险者。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -354,9 +354,9 @@ He sighs, but a smug grin has already worked its way across his face.
       <DefaultText>[EN] "The rest of Stalwart kisses his feet because he fills their stinking plates with speckleback.
 
 "But I know he's not as virtuous as he seems." His face crinkles in vicious glee.
-[ZH] “剩下的坚忍村都对他唯命是从，因为他们餐桌上的背斑鱼肉都是他提供的。
+[ZH] “坚忍村里其他人都巴结他，因为他们餐桌上的背斑鱼肉都是他提供的。
 
-“但我知道他的本性并没有这么善良。”他邪恶的笑了笑。</DefaultText>
+“但我知道他的本性并没有这么善良。”他露出一丝阴险的笑容。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -384,21 +384,21 @@ He sighs, but a smug grin has already worked its way across his face.
     <Entry>
       <ID>146</ID>
       <DefaultText>[EN] "He's always been a ripple sponge addict. Just got good at hiding it once his sainted sister died and left him in charge of the fishery."
-[ZH] “他是涟绵粉的瘾君子。只是他很善于隐藏，自从他德高望重的姐姐死后、由他负责渔场。”</DefaultText>
+[ZH] “他是涟绵粉的瘾君子。只是自从他那位德高望重的姐姐去世，把渔场交给他打理以后，他就学会了掩人耳目。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
     <Entry>
       <ID>148</ID>
       <DefaultText>[EN] "But he keeps a stash in the fishery. Sneaks in at night, when the others have gone home, and emerges sluggish and red-eyed a few hours later."
-[ZH] “但他在渔场里藏着一个储物箱。等到其他人都回家了、几个小时后也犯困了的时候，偷偷潜入进去。”</DefaultText>
+[ZH] “可他在渔场里藏了一批货。夜里等其他人都回家了，他就偷偷溜进去，几个小时后才两眼通红、动作迟缓地走出来。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
     <Entry>
       <ID>149</ID>
       <DefaultText>[EN] "I want you to expose him. Go to the fishery after dark, when it's empty. Find his ripple sponge and show it to Renengild."
-[ZH] “我想要你揭发他。在夜里没人的时候进入渔场。找到他藏有涟绵粉的储物箱然后交给睿娜吉德。”</DefaultText>
+[ZH] “我想要你揭发他。在夜里没人的时候进入渔场。找到他的涟绵粉，拿给睿娜吉德看。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -451,7 +451,7 @@ He grins.
     <Entry>
       <ID>156</ID>
       <DefaultText>[EN] "Your misgivings collect like grime on a doorstep. But think - if this Grynde is a fraud, does he not deserve to be exposed?"
-[ZH] “我知道你有很多疑问。但是你好好好想想——如果这个叫盖恩德的家伙真是个骗子，难道不该揭发他吗？”</DefaultText>
+[ZH] “我知道你有很多疑问。但是你好好想想——如果这个叫盖恩德的家伙真是个骗子，难道不该揭发他吗？”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -465,14 +465,14 @@ He grins.
     <Entry>
       <ID>158</ID>
       <DefaultText>[EN] "Besides, this liar, this petty scandalmonger, he does not deserve his position, does he? You would not stand for this injustice."
-[ZH] “再说了，这个骗子，这个小气的瘾君子，他不配他的地位，不是吗？你不会对这种不公袖手旁观的。”</DefaultText>
+[ZH] “再说了，这个骗子，这个搬弄是非的小人，根本不配坐那个位子，不是吗？你不会对这种不公袖手旁观的。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
     <Entry>
       <ID>159</ID>
       <DefaultText>[EN] "Doubtless you will be in and out without those fisherfolk finding so much as a tangled net or a fallen pole."
-[ZH] “就算渔民们没有发现这些网跟杆子，毫无疑问你也已经参与进来了。”</DefaultText>
+[ZH] “凭你的本事，进去再出来，渔民们连一张缠乱的网、一根倒下的鱼竿都不会发现。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -532,7 +532,7 @@ He claps his hands together in excitement.
     <Entry>
       <ID>167</ID>
       <DefaultText>[EN] "I told him about your little plot."
-[ZH] “我跟他说了有关你的事。”</DefaultText>
+[ZH] “我把你那点小阴谋都告诉他了。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -574,23 +574,23 @@ He claps his hands together in excitement.
     <Entry>
       <ID>173</ID>
       <DefaultText>[EN] "Go. I need to collect myself." He turns away from you, fuming.
-[ZH] “走吧。我需要一个人整理下思路。”他愤怒的把脸转了过去。</DefaultText>
+[ZH] “走吧。我需要一个人整理下思路。”他怒气冲冲地转过身去。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
     <Entry>
       <ID>174</ID>
       <DefaultText>[EN] "Belfetto! I only wish I could have seen it." His broad smile exposes rows of yellowing teeth.
-[ZH] “好极了！我真希望我能看见那一幕。”他笑的露出了一排发黄的牙齿。</DefaultText>
+[ZH] “好极了！我真希望我能看见那一幕。”他咧嘴一笑，露出了一排发黄的牙齿。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
     <Entry>
       <ID>175</ID>
       <DefaultText>[EN] "He attacked first? I must trust your word, aimico..." He gives you a skeptical look. 
-[ZH] “他先动手的？我肯定相信你的说辞，我的朋友……”他怀疑地看着你。</DefaultText>
+[ZH] “他先动手的？我也只能相信你的话了，我的朋友……”他怀疑地看着你。</DefaultText>
       <FemaleText>[EN] "He attacked first? I must trust your word, aimica..." He gives you a skeptical look. 
-[ZH] “他先动手的？我肯定相信你的说辞，我的朋友……”他怀疑地看着你。</FemaleText>
+[ZH] “他先动手的？我也只能相信你的话了，我的朋友……”他怀疑地看着你。</FemaleText>
       <GenderNeutralText/>
     </Entry>
     <Entry>
@@ -603,7 +603,7 @@ He claps his hands together in excitement.
     <Entry>
       <ID>180</ID>
       <DefaultText>[EN] Galvino laughs, coughing and wheezing. "This charming specimen is a convicted murderer. The 'Devil of Caroc,' she's called."
-[ZH] 加尔维诺一边咳嗽一边喘息的笑着。“这迷人的样本是个杀人犯。她叫‘卡洛克恶魔’。”</DefaultText>
+[ZH] 加尔维诺笑得又咳又喘。“这迷人的样本是个杀人犯。她叫‘卡洛克恶魔’。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -617,7 +617,7 @@ He claps his hands together in excitement.
     <Entry>
       <ID>182</ID>
       <DefaultText>[EN] "Fully articulated joints - capable of grasping a pen and writing her own name." He grabs her hand and delicately bends her tapered fingers. 
-[ZH] “完全结构连贯的关节——有能力抓住一支笔然后写下她自己的名字。”他抓住她的手然后轻轻弯了弯她的手指。</DefaultText>
+[ZH] “每个关节都能灵活活动——她甚至能握笔写下自己的名字。”他抓住她的手然后轻轻弯了弯她的手指。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -631,7 +631,7 @@ He claps his hands together in excitement.
     <Entry>
       <ID>184</ID>
       <DefaultText>[EN] "Did the same thing in half a dozen other villages, but the name stuck."
-[ZH] “在别的半打的村庄里也做了同样的事情，但这名字并没有再变化。”</DefaultText>
+[ZH] “后来她又在六个村子里干过同样的事，可这名号一直没变。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -656,14 +656,14 @@ He sneers at the words and the indignity they recall. His shoulders are stooped 
     <Entry>
       <ID>187</ID>
       <DefaultText>[EN] "If the villagers didn't send a hunting party after her, the elements would claim her. Her joints and mechanisms require maintenance, and she cannot perform all of it herself."
-[ZH] “就算村民没有派出狩猎队伍，大自然。她的那些关节和结构都需要维护，然而她自己又不可能全部照顾到。”</DefaultText>
+[ZH] “就算村民不派人追杀她，风雪也会要了她的命。她的那些关节和结构都需要维护，然而她自己又不可能全部照顾到。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
     <Entry>
       <ID>190</ID>
       <DefaultText>[EN] "This woman - the Devil of Caroc - she was a notorious murderer. Burned people alive all over the region."
-[ZH] “这个女人——卡洛克恶魔——她是一个杀人犯。她把那里的人全都活活烧死了。”</DefaultText>
+[ZH] “这个女人——卡洛克恶魔——她是个臭名昭著的杀人犯，在这一带四处放火烧人。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -691,7 +691,7 @@ He sneers at the words and the indignity they recall. His shoulders are stooped 
     <Entry>
       <ID>194</ID>
       <DefaultText>[EN] "You must find a soul descendant of one of the dwarves of Durgan's Battery. Talk to the villagers, look into their souls - whatever it is you do." He waves a hand.
-[ZH] “你必须找到一个锻钢要塞的矮人后裔的灵魂。跟村民谈谈，看看他们的灵魂——我不管你怎么做。”他摆了摆手。</DefaultText>
+[ZH] “你必须找到一位锻钢要塞矮人的转世。跟村民谈谈，看看他们的灵魂——我不管你怎么做。”他摆了摆手。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -719,7 +719,7 @@ He sneers at the words and the indignity they recall. His shoulders are stooped 
     <Entry>
       <ID>204</ID>
       <DefaultText>[EN] "Killed over a dozen people before they finally caught up to her in Stalwart. Perfect company for lonely camps and mountain passes, no?" He nudges you, all the while grinning wickedly at the motionless golem.
-[ZH] “她终于被抓之前，在坚忍村杀了十几个人。真是在独自野营和翻山越岭时的最佳伴侣，是不是啊？”他用手肘揶揄着你，然后坏笑着看着一动不动地魔像。</DefaultText>
+[ZH] “她杀了十几个人，最后才在坚忍村落网。真是在独自野营和翻山越岭时的最佳伴侣，是不是啊？”他用胳膊肘碰了碰你，一直冲着纹丝不动的魔像坏笑。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -775,7 +775,7 @@ He sneers at the words and the indignity they recall. His shoulders are stooped 
     <Entry>
       <ID>213</ID>
       <DefaultText>[EN] "One with a plum academy job back in Selona. Don't forget that part."
-[ZH] “某人在瑟洛拿有过在学院的美差工作。别忘记这点哦。”</DefaultText>
+[ZH] “某人以前在瑟洛拿的学院里可是有份美差的。别忘记这点哦。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -810,7 +810,7 @@ He sneers at the words and the indignity they recall. His shoulders are stooped 
     <Entry>
       <ID>218</ID>
       <DefaultText>[EN] "My life's ambition. To serve somebody's 'useful purpose.'"
-[ZH] “我生存的梦想。为了服务于某人的‘有用的目的’。”</DefaultText>
+[ZH] “这就是我毕生的志向。给某人‘派上点用场’。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -824,14 +824,14 @@ He sneers at the words and the indignity they recall. His shoulders are stooped 
     <Entry>
       <ID>220</ID>
       <DefaultText>[EN] "Here we go." She rolls her eyes, rasping them against their sockets.
-[ZH] “唉，好戏开场咯。”她翻了个白眼。</DefaultText>
+[ZH] “唉，好戏开场咯。”她翻了个白眼，眼珠在眼窝里摩擦得嘎吱作响。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
     <Entry>
       <ID>221</ID>
       <DefaultText>[EN] "Into a work of art! Look at this! Craftsmanship worthy of a jeweler." He traces the scrollwork that runs along the golem's jaw. 
-[ZH] “放进的是一件艺术品！看看这个！珠宝匠级别的制作工艺。”他仔细研究着魔像上的痕迹说道。</DefaultText>
+[ZH] “放进的是一件艺术品！看看这个！珠宝匠级别的制作工艺。”他沿着魔像下颌的卷纹轻轻划过。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -845,7 +845,7 @@ He sneers at the words and the indignity they recall. His shoulders are stooped 
     <Entry>
       <ID>223</ID>
       <DefaultText>[EN] "Ac, now we come to the truth. Reputation is everything in the Republics, and that reputation is built on success."
-[ZH] “哦，现在我们听到真相了。在共和国声望就是一切，声望铸就成功。”</DefaultText>
+[ZH] “哦，现在我们听到真相了。在共和国声望就是一切，声望要靠成就来赢得。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -887,14 +887,14 @@ He sneers at the words and the indignity they recall. His shoulders are stooped 
     <Entry>
       <ID>230</ID>
       <DefaultText>[EN] "Knowing how the Leaden Key operates, I doubt even those poor dupes were told what they were looking for."
-[ZH] “知道灰钥社是如何运作的，那些可怜的人应该被告知了他们要找的是什么。”</DefaultText>
+[ZH] “以我对灰钥社行事方式的了解，恐怕连那些被人利用的可怜虫自己都不知道要找什么。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
     <Entry>
       <ID>231</ID>
       <DefaultText>[EN] "Wael himself could not have said, and I haven't the time to concern myself with the business of strangers."
-[ZH] “沃艾珥本人没有说，而我也没有闲情关注陌生人的事情。”</DefaultText>
+[ZH] “就连沃艾珥本人也说不上来，而我也没有闲情关注陌生人的事情。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -929,7 +929,7 @@ He sneers at the words and the indignity they recall. His shoulders are stooped 
     <Entry>
       <ID>236</ID>
       <DefaultText>[EN] He mutters furiously under his breath, raising his hands to the ceiling.
-[ZH] 他吃了一惊，双手举了起来。</DefaultText>
+[ZH] 他怒气冲冲地低声嘟囔着，双手高举过头。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -971,7 +971,7 @@ He sneers at the words and the indignity they recall. His shoulders are stooped 
     <Entry>
       <ID>242</ID>
       <DefaultText>[EN] "I can't present the Devil of Caroc to the academies, can I? A madwoman and a murderer? No, I need to bring a success to the Republics." He rubs his hands together, frowning.
-[ZH] “我不能让卡洛克恶魔出现在学院面前，对吧？一个发疯的女人并且还是个杀人犯？不，我要给共和国带去一个成功品。”他双手攥成了拳头。</DefaultText>
+[ZH] “我不能让卡洛克恶魔出现在学院面前，对吧？一个发疯的女人并且还是个杀人犯？不，我要给共和国带去一个成功品。”他皱着眉头搓了搓手。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -1020,7 +1020,7 @@ He sneers at the words and the indignity they recall. His shoulders are stooped 
     <Entry>
       <ID>249</ID>
       <DefaultText>[EN] "I would toast your success if it didn't mean the whole of Stalwart at my doorstep." He tosses the rest of the glass back. 
-[ZH] “若不是这意味着以后整个坚忍村的人都会出现在我家门前，我会庆祝你成功的。”他把剩下的酒杯一饮而尽。</DefaultText>
+[ZH] “若不是这意味着以后整个坚忍村的人都会出现在我家门前，我会庆祝你成功的。”他仰头喝光了杯里的余酒。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -1034,7 +1034,7 @@ He sneers at the words and the indignity they recall. His shoulders are stooped 
     <Entry>
       <ID>252</ID>
       <DefaultText>[EN] "I heard a noise like the crashing of mountains. I ran up to look through the window..." He points unsteadily toward the far end of his workshop.
-[ZH] “我听到山崩地裂似的声音。我跑过去对着窗外看……”他指着工坊远程。</DefaultText>
+[ZH] “我听到山崩地裂似的声音。我跑过去对着窗外看……”他摇摇晃晃地指向工坊另一头。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -1048,7 +1048,7 @@ He sneers at the words and the indignity they recall. His shoulders are stooped 
     <Entry>
       <ID>254</ID>
       <DefaultText>[EN] "And those village bazzos will be here any day now." He takes another swig from his bottle.
-[ZH] “那些蠢货村民随时可能会到。”他又倒了一杯酒。</DefaultText>
+[ZH] “那些蠢货村民随时可能会到。”他对着瓶口又灌了一大口酒。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -1062,7 +1062,7 @@ He sneers at the words and the indignity they recall. His shoulders are stooped 
     <Entry>
       <ID>256</ID>
       <DefaultText>[EN] "With any luck, they will finish what the Devil started in Stalwart."
-[ZH] “如果幸运的话，他们应该能够搞定恶魔给坚忍村带来的麻烦。”</DefaultText>
+[ZH] “运气好的话，他们能把恶魔当年在坚忍村没干完的事干完。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -1076,7 +1076,7 @@ He sneers at the words and the indignity they recall. His shoulders are stooped 
     <Entry>
       <ID>258</ID>
       <DefaultText>[EN] "It makes me glad for this basement workshop."
-[ZH] “这个工坊让我很开心。”</DefaultText>
+[ZH] “幸亏我把工坊设在地下室。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -1090,7 +1090,7 @@ He sneers at the words and the indignity they recall. His shoulders are stooped 
     <Entry>
       <ID>260</ID>
       <DefaultText>[EN] "Now all I hear are clanking hammers and clattering wagons! So many people, back and forth between the Battery!"
-[ZH] “现在我天天听到锤子和打铁的声音！这么多人，在要塞之间来回走动！”</DefaultText>
+[ZH] “现在我整天就听见叮叮当当的锤声和轰隆隆的车声！这么多人，成天往返要塞！”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>

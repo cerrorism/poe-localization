@@ -28,7 +28,7 @@ Beyond her is a wagon loaded with supplies. Manacles dangle from one end.
     <Entry>
       <ID>3</ID>
       <DefaultText>[EN] "Defala, is it? You're the slaver who's after Ailef."
-[ZH] ​“是狄珐拉，对吧？你正在追踪艾利芙。”</DefaultText>
+[ZH] ​“是狄珐拉，对吧？你就是那个追捕艾利芙的奴隶贩子。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -94,7 +94,7 @@ The smile disappears from her face like a candle flame snuffed out by the wind. 
     <Entry>
       <ID>11</ID>
       <DefaultText>[EN] [Attack] "I remember the weight of my chains. I'll see that you never burden anyone ever again."
-[ZH] ​[攻击]“我记得锁链的重量。我要确保你以后再也不会拖累任何人。”</DefaultText>
+[ZH] ​[攻击]“我记得锁链的重量。我不会再让你把这副重担套到任何人身上。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -140,7 +140,7 @@ Her fingertips dangle a few inches from the grip of her gun. Her compatriots hav
     <Entry>
       <ID>17</ID>
       <DefaultText>[EN] "Besides breaking his indenture? He slew his master's thirteen-year-old son. Killed the boy before he fled."
-[ZH] ​“除了背叛契约呢？他勒死了主人十三岁的儿子，逃跑以前杀的。”</DefaultText>
+[ZH] ​“除了背叛契约呢？他逃走前还杀了主人十三岁的儿子。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -170,7 +170,7 @@ Her fingertips dangle a few inches from the grip of her gun. Her compatriots hav
       <DefaultText>[EN] "And I'm glad you do. So if you come across this fellow, I hope you'll send him my way. Just don't turn your back on him."
 
 She pats a coin purse hanging by her holster.
-[ZH] ​“如此便再好不过了。如果你以后遇上他，希望你能把他送到我这儿。别不理他。”
+[ZH] ​“如此便再好不过了。如果你以后遇上他，希望你能把他送到我这儿。可别背对着他。”
 
 她拍着枪套附近的硬币钱包。</DefaultText>
       <FemaleText/>
@@ -183,7 +183,7 @@ She pats a coin purse hanging by her holster.
 She waves her associates down, but her hand remains on her gun.
 [ZH] ​“他没跟你说这个部分吧？首先，是他自己选择签约的。听说是要还上赌博欠的债。”
 
-她示意伙伴离开，但是手仍放在枪上。</DefaultText>
+她摆手示意同伴别动，但是手仍放在枪上。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -251,7 +251,7 @@ Defala and her associates fall on you in a frenzied panic.
       <DefaultText>[EN] "You want to help me bring him to justice? Run on back and tell him you dealt with us. When he ducks out of town, we'll be waiting."
 
 The slave hunters with Defala nod eagerly, brandishing their weapons.
-[ZH] ​“你愿意帮我带他正法吗？回去跟他说，你跟我们谈过了。我们会等他出城。”
+[ZH] ​“你愿意帮我把他绳之以法？回去告诉他，你已经解决我们了。等他偷偷溜出村，我们就守在外头。”
 
 跟狄珐拉一起的奴隶猎人热切地点头，挥舞着武器。</DefaultText>
       <FemaleText/>
@@ -262,13 +262,13 @@ The slave hunters with Defala nod eagerly, brandishing their weapons.
       <DefaultText>[EN] "A nice, strong fellow like you'd do well in the lumber yards. I know a few along the border that'd pay well."
 
 Defala and her compatriots rush at you.
-[ZH] ​“像你这样强壮的好人在木材厂应该很有用。我知道边界的几个场子薪水很不错。”
+[ZH] ​“像你这样强壮的好人在木材厂应该很有用。我认识几家边境的木材厂，肯定愿意出个好价钱。”
 
 狄珐拉和她的同僚们朝你冲过来。</DefaultText>
       <FemaleText>[EN] "A nice, strong woman like you'd do well in the lumber yards. I know a few along the border that'd pay well."
 
 Defala and her compatriots rush at you.
-[ZH] “像你这样强壮的好女人在木材厂应该很有用。我知道边界的几个场子薪水很不错。”
+[ZH] “像你这样强壮的好女人在木材厂应该很有用。我认识几家边境的木材厂，肯定愿意出个好价钱。”
 
 狄珐拉和她的伙伴朝你冲过来。</FemaleText>
       <GenderNeutralText/>
@@ -287,7 +287,7 @@ Defala and her compatriots rush at you.
     <Entry>
       <ID>34</ID>
       <DefaultText>[EN] "Easy, now. He's no use to me dead." She holds up a steadying hand.
-[ZH] ​“冷静一下，他死了就对我没用了。”她举起稳住的手。</DefaultText>
+[ZH] ​“冷静一下，他死了就对我没用了。”她抬手示意你冷静。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -319,7 +319,7 @@ Defala and her compatriots rush at you.
 "'Sides, we're eager to return to a more hospitable climate." She suppresses a shiver.
 [ZH] ​“赶紧吧。不想打草惊蛇，让他做出什么蠢事出来。
 
-“此外，我们也渴望回到更加宜人的气候去。”她压住一阵颤抖。</DefaultText>
+“此外，我们也急着回暖和点的地方去。”她压住一阵颤抖。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -328,7 +328,7 @@ Defala and her compatriots rush at you.
       <DefaultText>[EN] "Payday isn't getting any closer out here, and the weather sure isn't getting warmer. I'd hate to think you're having second thoughts."
 
 Her hands rest squarely on her hips, one in drawing distance of her gun.
-[ZH] ​“在这儿外头待着，付薪可不会自动兑现，还有天气也不会变得暖和。我真不愿相信你还在犹豫。”
+[ZH] ​“在这儿干等可拿不到赏钱，天也暖和不起来。我真不愿相信你还在犹豫。”
 
 她双手放在臀部，其中一只手随时可以抽出手枪。</DefaultText>
       <FemaleText/>
@@ -355,7 +355,7 @@ Her hands rest squarely on her hips, one in drawing distance of her gun.
 She nods to Ailef, whose hands and ankles are chained.
 [ZH] ​“你知道的，如果冒险事业不太成功的话，你会在奴隶追踪行业大有前途。”
 
-她对艾利芙点了个头，而他的手脚都被拷着。</DefaultText>
+她对艾利芙点了个头，而他的手脚都被铐着。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -378,7 +378,7 @@ She nods to Ailef, whose hands and ankles are chained.
       <DefaultText>[EN] "Not that I don't appreciate the attention, but I'm starting to think that you're only distracting me while my payday sneaks out of town."
 
 She draws her gun. Her associates turn to you, weapons ready.
-[ZH] ​“不是我不感谢你付出的精力，但我开始觉得，你只是在转移我的注意力。”
+[ZH] ​“你这么关心我，我自然领情。不过我开始怀疑，你是在拖住我，好让我那笔活生生的赏金溜出村子。”
 
 她抽出手枪。她的同伴也朝你举枪。</DefaultText>
       <FemaleText/>
@@ -389,7 +389,7 @@ She draws her gun. Her associates turn to you, weapons ready.
       <DefaultText>[EN] "Funny thing, but I could've sworn I told you to send Ailef back alive. Now I hear that you've made a mess of him in that poor dwarf's inn."
 
 She folds her arms, scowling.
-[ZH] ​“好笑，我不是已经保证会把艾利芙活着交给你吗。但我听说你在矮人的破酒吧里整了他一顿。”
+[ZH] ​“怪了，我明明叮嘱过你，要把艾利芙活着交给我。可我听说你在那个可怜矮人的旅店里把他给宰了。”
 
 她双手交叠在胸前，沉下脸。</DefaultText>
       <FemaleText/>
@@ -400,7 +400,7 @@ She folds her arms, scowling.
       <DefaultText>[EN] "I don't get paid for corpses. Hope you've got the coin to make up for my loss."
 
 She unholsters her pistol.
-[ZH] ​“我不会为死人交钱。希望你能交钱补偿我的损失。”
+[ZH] ​“交具尸体可拿不到赏钱。希望你能交钱补偿我的损失。”
 
 她抽出手枪。</DefaultText>
       <FemaleText/>
@@ -416,7 +416,7 @@ She unholsters her pistol.
     <Entry>
       <ID>50</ID>
       <DefaultText>[EN] The high, clear peals of her laughter ring across the snowy plain.
-[ZH] ​她高亢地笑声回荡在雪原。</DefaultText>
+[ZH] ​她高亢清亮的笑声回荡在雪原。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -443,9 +443,9 @@ Her fingers drum the tooled leather of her holster.
       <DefaultText>[EN] "Now, that distinction isn't much heeded in the Dyrwood. But as you may have noticed, we're barely in the Dyrwood."
 
 Her sly grin returns, and it's hardly more than a squint.
-[ZH] ​“如今，这点区别在鹿林算不了什么。但是你也许注意到了，我们基本上不在鹿林。”
+[ZH] ​“如今，这点区别在鹿林算不了什么。但是你也许注意到了，这里勉强才算鹿林的地界。”
 
-她又狡猾地笑起来，不只是眯缝着眼。</DefaultText>
+她又露出狡黠的笑容，几乎只是眯了眯眼。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -571,7 +571,7 @@ Defala and her compatriots rush at you.
     <Entry>
       <ID>67</ID>
       <DefaultText>[EN] "Ailef's my prisoner now. He'll serve his sentence at Caed Nua."
-[ZH] ​“艾利芙现在是我的囚犯。他得在努亚堡服役。”</DefaultText>
+[ZH] ​“艾利芙现在是我的囚犯。他得在努亚堡服刑。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -605,7 +605,7 @@ She unholsters her pistol.
       <DefaultText>[EN] "His master sees it differently."
 
 She unholsters her pistol.
-[ZH] ​“他的主人另有看法”
+[ZH] ​“他的主人可不这么想。”
 
 她抽出手枪。</DefaultText>
       <FemaleText/>
@@ -628,14 +628,14 @@ She unholsters her pistol.
     <Entry>
       <ID>74</ID>
       <DefaultText>[EN] "Would you?" Her head swivels to you with a sharp screech.
-[ZH] ​“你会吗？”她一边尖声喊着，一边把头朝向你。</DefaultText>
+[ZH] ​“你会吗？”伴着一声刺耳的金属摩擦声，她猛地转头看向你。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
     <Entry>
       <ID>75</ID>
       <DefaultText>[EN] "I'd take that to mean 'all of the above.'"
-[ZH] ​“那我就当你是刚才说的那些意思。”</DefaultText>
+[ZH] ​“那我就当你说的是‘以上全是’。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>

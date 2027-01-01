@@ -8,9 +8,9 @@
       <DefaultText>[EN] The vithrack stares at you, its spiderlike features unreadable.
 
 Its speech, as it forms within your thoughts, is delivered in an even, low timbre.
-[ZH] ​蛛人看着你，它那类蜘蛛的特征令人无法读出表情。
+[ZH] ​蛛人看着你，你从它那张蜘蛛般的脸上看不出任何表情。
 
-它的话语在你脑海中形成，音色平均而低沉。</DefaultText>
+它的话语在你脑海中形成，语调平稳而低沉。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -60,14 +60,14 @@ Its speech, as it forms within your thoughts, is delivered in an even, low timbr
       <ID>8</ID>
       <DefaultText>[EN] "Perhaps we share a common enemy, [Player Race]. You seek to help these kith, and I would save my colony."
 
-[ZH] ​“也许我们有共同的敌人。你希望帮助那些人，我希望拯救我的群落。”</DefaultText>
+[ZH] ​“[Player Race]，也许我们有共同的敌人。你想帮助这些凡民，我想救我的群落。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
     <Entry>
       <ID>9</ID>
       <DefaultText>[EN] "Nridek spoke your name, [Player Race], and told of your encounter at Lle a Rhemen."
-[ZH] ​“尼瑞戴提起过你，谈及了你在瑞·阿·内门的相遇。”</DefaultText>
+[ZH] ​“[Player Race]，尼瑞戴提起过你的名字，还说起你们在瑞·阿·内门相遇的事。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -88,7 +88,7 @@ Its speech, as it forms within your thoughts, is delivered in an even, low timbr
     <Entry>
       <ID>12</ID>
       <DefaultText>[EN] "We have heard of your encounter with Tcharek, far beneath Caed Nua. I am told Sstrvek'narith will have the secret of adra with which to strengthen its walls."
-[ZH] ​“我们听过你在努亚堡深处，与查瑞克遭遇了。我听说Sstrvek'narith会获得用魂珀巩固其墙壁的秘密。”</DefaultText>
+[ZH] ​“我们听说你在努亚堡地底深处遇见了查瑞克。我听说Sstrvek'narith会获得用魂珀巩固其墙壁的秘密。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -127,14 +127,14 @@ The vithrack makes a rattling grunt, then falls silent.
     <Entry>
       <ID>17</ID>
       <DefaultText>[EN] "We have heard of your dealings with Tanoss, apprentice to the wizard Concelhaut. He abandoned our colony, our protection."
-[ZH] ​“我听说你处理掉了法师康赛豪的学徒——塔诺斯。他抛弃了我们的群落和我们的保护。”</DefaultText>
+[ZH] ​“我们听说你和法师康赛豪的学徒塔诺斯打过交道。他抛弃了我们的群落和我们的保护。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
     <Entry>
       <ID>18</ID>
       <DefaultText>[EN] "An infection has claimed our people. It began when the scouts came upon a strange plant. A... Radiant Spore."
-[ZH] ​“我们的族人们受到感染。这源于斥候发现了一株奇特植物。一个……发光菌怪。”</DefaultText>
+[ZH] ​“我们的族人遭到了感染。一切始于斥候发现的一株奇特植物，一只……发光菌怪。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -162,7 +162,7 @@ The vithrack makes a rattling grunt, then falls silent.
     <Entry>
       <ID>22</ID>
       <DefaultText>[EN] "The spores strengthened our abilities. Many believed we might all be made more powerful. But what began as study, became addiction. It only took one to fall victim to the compulsion."
-[ZH] ​“孢子能强化我们的能力。许多人民相信我们可以变得更加强大。但这研究逐渐成了沉溺。一个孢子，就已经沉沦上瘾。”</DefaultText>
+[ZH] ​“孢子能强化我们的能力。许多族人相信，我们都能借此变得更强。可起初只是研究，后来却上了瘾。只要有一个人受它驱使，就够了。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -211,7 +211,7 @@ The vithrack makes a rattling grunt, then falls silent.
     <Entry>
       <ID>29</ID>
       <DefaultText>[EN] "I have hidden it in the nests to the south. The...pillars, made of webbing. It is in the pod farthest from the door."
-[ZH] ​“我将那水晶藏在了南段的巢穴里。那些柱子是由蛛网构成的。它在门远程的卵囊内。”</DefaultText>
+[ZH] ​“我将那水晶藏在了南边的巢穴里。那些柱子是由蛛网构成的。它就在离门最远的卵囊里。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -275,7 +275,7 @@ His mandibles twitch.
 You feel the vithrack's irritation almost as your own. Frustration pulses from him like a palpable aura. 
 [ZH] ​“你回来了。”
 
-你能清楚感受到那蛛人的恼怒。满是沮丧。</DefaultText>
+你对蛛人的恼怒感同身受。一阵阵挫败感从他身上传来，几乎触手可及。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -303,7 +303,7 @@ You feel the vithrack's irritation almost as your own. Frustration pulses from h
     <Entry>
       <ID>41</ID>
       <DefaultText>[EN] "It has grown to enormous size in little time. One center stalk, vines like pillars. It has used our own gifts against us. The connection between our kin, it uses to spread its own words, its thoughts."
-[ZH] ​“它很快就长得巨大。由一中心茎秆支撑，它的籐蔓如柱子般巨大。它利用我们的天赋来对付我们。借助我们族民内的联系，来散播它自身的话语和想法。”</DefaultText>
+[ZH] ​“它很快就长得硕大无比。正中是一根茎秆，四周的藤蔓粗如巨柱。它利用我们的天赋来对付我们。它借助族人之间的联系，散播自己的话语和思想。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -321,7 +321,7 @@ You feel the vithrack's irritation almost as your own. Frustration pulses from h
 You feel the vithrack's irritation almost as your own. Frustration pulses from him like a palpable aura. 
 [ZH] ​“你回来了。”
 
-你能清楚感受到那蛛人的恼怒。满是沮丧。</DefaultText>
+你对蛛人的恼怒感同身受。一阵阵挫败感从他身上传来，几乎触手可及。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -335,14 +335,14 @@ You feel the vithrack's irritation almost as your own. Frustration pulses from h
     <Entry>
       <ID>45</ID>
       <DefaultText>[EN] "Our minds are returned, and Moltuls'qu'mirr is safe. You have done a great thing, [Player Race]."
-[ZH] ​“我们恢复了自己的思想， Moltuls'qu'mirr 安全了。你帮了我们大忙。”</DefaultText>
+[ZH] ​“我们恢复了神智，Moltuls'qu'mirr也安全了。[Player Race]，你帮了我们大忙。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
     <Entry>
       <ID>46</ID>
       <DefaultText>[EN] "My people are lost, but the spore is dead. My colony, at least, is safe."
-[ZH] ​“我的族人们死亡了，那孢子也死了。但我的群落至少安全了。”</DefaultText>
+[ZH] ​“我的族人没能活下来，但那只菌怪也死了。但我的群落至少安全了。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -356,7 +356,7 @@ You feel the vithrack's irritation almost as your own. Frustration pulses from h
     <Entry>
       <ID>48</ID>
       <DefaultText>[EN] "It lived alongside a nest of spiders, each deriving sustenance from the other. A marvel of nature. Something that we might use."
-[ZH] ​“它跟一个巢穴的蜘蛛们住在一起，彼此汲取对方做食物。真是个大自然的奇迹。也许，我们也可以学着那样。”</DefaultText>
+[ZH] ​“它和一窝蜘蛛共生，彼此提供养分。真是个大自然的奇迹。也许，我们也可以学着那样。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -384,7 +384,7 @@ You feel the vithrack's irritation almost as your own. Frustration pulses from h
     <Entry>
       <ID>53</ID>
       <DefaultText>[EN] "He sought an end to the wasting blight upon our young. The soul stone from the Builders' tomb may be the key."
-[ZH] ​“他寻求终结这发生在我们年轻族民上的灾祸。也许筑者坟墓里的灵魂石是解决的关键。”</DefaultText>
+[ZH] ​“他一直在设法治好让族中幼儿日渐衰弱的怪病。也许筑者坟墓里的灵魂石是解决的关键。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -451,7 +451,7 @@ You feel a sweeping aura of regret from the vithrack.
     <Entry>
       <ID>63</ID>
       <DefaultText>[EN] "I was... cautious. I did not partake. Some were forced, by those infected, to consume the spores."
-[ZH] ​“我只是好奇。但我并没有摄取。有些人在感染者的胁迫下，被迫摄取了孢子。”</DefaultText>
+[ZH] ​“我……比较谨慎。没碰那些孢子。有些族人是被感染者逼着吃下孢子的。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -462,7 +462,7 @@ You feel a sweeping aura of regret from the vithrack.
 You feel a faint pulse of shame alongside the admission.
 [ZH] ​“我一直躲着。直到我能重新拿回水晶。”
 
-你能感受到话语中的一些悔意。</DefaultText>
+你能感受到话语中的一丝羞愧。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -485,9 +485,9 @@ You feel a faint pulse of shame alongside the admission.
       <DefaultText>[EN] The vithrack stares at you, its spiderlike features unreadable.
 
 Its speech, as it forms within your thoughts, is delivered in an even, low timbre.
-[ZH] ​蛛人看着你，它那类蜘蛛的特征令人无法读出表情。
+[ZH] ​蛛人看着你，你从它那张蜘蛛般的脸上看不出任何表情。
 
-它的话语在你脑海中形成，音色平均而低沉。</DefaultText>
+它的话语在你脑海中形成，语调平稳而低沉。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -613,7 +613,7 @@ Its speech, as it forms within your thoughts, is delivered in an even, low timbr
     <Entry>
       <ID>85</ID>
       <DefaultText>[EN] "I was... cautious. I did not partake. Some were forced, by those infected, to consume the spores."
-[ZH] ​“我只是好奇。但我并没有摄取。有些人在感染者的胁迫下，被迫摄取了孢子。”</DefaultText>
+[ZH] ​“我……比较谨慎。没碰那些孢子。有些族人是被感染者逼着吃下孢子的。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -624,7 +624,7 @@ Its speech, as it forms within your thoughts, is delivered in an even, low timbr
 You feel a faint pulse of shame alongside the admission.
 [ZH] ​“我一直躲着。直到能重新拿回水晶。”
 
-你能感受到话语中的一些悔意。</DefaultText>
+你能感受到话语中的一丝羞愧。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -638,14 +638,14 @@ You feel a faint pulse of shame alongside the admission.
     <Entry>
       <ID>88</ID>
       <DefaultText>[EN] "An infection claimed my people. It began when the scouts came upon a strange plant. A Radiant Spore."
-[ZH] ​“我们的族人们受到感染。这源于斥候发现了一株奇特植物。一个……发光菌怪。”</DefaultText>
+[ZH] ​“我们的族人遭到了感染。一切始于斥候发现的一株奇特植物，一只……发光菌怪。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
     <Entry>
       <ID>89</ID>
       <DefaultText>[EN] "It lived alongside a nest of spiders, each deriving sustenance from the other. A marvel of nature. Something that we might use."
-[ZH] ​“它跟一穴的蜘蛛住在一起，彼此汲取对方做食物。真是个大自然的奇迹。也许，我们也可以学着那样。”</DefaultText>
+[ZH] ​“它和一窝蜘蛛共生，彼此提供养分。真是个大自然的奇迹。也许，我们也可以学着那样。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -659,7 +659,7 @@ You feel a faint pulse of shame alongside the admission.
     <Entry>
       <ID>91</ID>
       <DefaultText>[EN] "The spores strengthened our abilities. Many believed we might all be made more powerful. But what began as study, became addiction. It only took one to fall victim to the compulsion."
-[ZH] ​“孢子能强化我们的能力。许多人民相信我们可以变得更加强大。但这研究逐渐成了沉溺。一个孢子，就已经沉沦上瘾。”</DefaultText>
+[ZH] ​“孢子能强化我们的能力。许多族人相信，我们都能借此变得更强。可起初只是研究，后来却上了瘾。只要有一个人受它驱使，就够了。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -680,7 +680,7 @@ You feel a faint pulse of shame alongside the admission.
     <Entry>
       <ID>94</ID>
       <DefaultText>[EN] "The same one you used to enter the common house and defeat the spore. I thought to keep my people from the spore... It only made them desperate."
-[ZH] ​“你用来进入活动室并击败孢子的水晶。我以为能阻止我的族人们远离孢子……但这却让他们变得绝望。”</DefaultText>
+[ZH] ​“你用来进入活动室并击败孢子的水晶。我本想让族人远离菌怪……但这却让他们变得绝望。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -694,7 +694,7 @@ You feel a faint pulse of shame alongside the admission.
     <Entry>
       <ID>96</ID>
       <DefaultText>[EN] "The infected ones project their thoughts, their awareness, without even intending to... They find themselves in strange, soft bodies, and have no care what damage they do."
-[ZH] ​“被感染者们并非有意地投射出自己的想法和意识……他们发现自己身处奇怪的、柔软的身体里，并且不在乎他们造成什么损伤。”</DefaultText>
+[ZH] ​“感染者会在无意间将自己的思想和意识投射出去……他们发现自己身处奇怪的、柔软的身体里，并且不在乎他们造成什么损伤。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>

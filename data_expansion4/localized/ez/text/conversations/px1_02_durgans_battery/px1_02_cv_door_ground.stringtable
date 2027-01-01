@@ -6,7 +6,7 @@
     <Entry>
       <ID>1</ID>
       <DefaultText>[EN] As you approach the doorway, a wave of essence ripples through the air. The ancient stones grind and groan around you, and a woman's voice echoes from the hall.
-[ZH] ​当你接近门庭的时候，一股灵魂精粹在空气中涟漪。古老的石头在你周围摩擦着、呻吟着。大厅里回荡着一个女人的声音。</DefaultText>
+[ZH] ​你走近门口，一股灵魂精粹在空中荡漾开来。古老的石头在你周围摩擦着、呻吟着。大厅里回荡着一个女人的声音。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -42,7 +42,7 @@ There's a pause in which the woman's wrathful essence gathers like a storm cloud
     <Entry>
       <ID>5</ID>
       <DefaultText>[EN] "I'm here for your famed weapons."
-[ZH] ​“我是来拿你著名的武器的。”</DefaultText>
+[ZH] ​“我为你们闻名遐迩的武器而来。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -67,14 +67,14 @@ Her voice is sharp and loud, like the slamming of a door.
     <Entry>
       <ID>8</ID>
       <DefaultText>[EN] "A group called the Leaden Key is seeking something here."
-[ZH] ​“一个叫做灰钥社的队伍到这里来找什么东西。”</DefaultText>
+[ZH] ​“有个叫灰钥社的组织正在这里找一样东西。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
     <Entry>
       <ID>10</ID>
       <DefaultText>[EN] A tremor passes through the building. The debris around you rattles and clatters.
-[ZH] ​整个建筑物震动了起来。你身边的残骸不安的晃动着。</DefaultText>
+[ZH] ​整个建筑物震动了起来。你身旁的碎石随之哗啦作响。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -85,7 +85,7 @@ Her voice is sharp and loud, like the slamming of a door.
 Just as quickly, they gaze away and seem to forget you once more. But now they seem alert. Wary.
 [ZH] ​幽灵晃动着，颤抖着环顾四周。他们的目光停在你的身上时，眼睛开始变大而且发光，好像是第一次注意到你一样。
 
-然而很快的，他们移开了视线，就好像又把你忘了一样。但是现在他们看起来有些警觉。机警。</DefaultText>
+转眼间，他们又移开目光，似乎再次忘了你。只是这回，他们警觉起来，处处提防。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -135,7 +135,7 @@ Her voice is sharp and loud, like the slamming of a door. As her words echo in t
 Just as quickly, they gaze away and seem to forget you once more. But now they seem alert. Wary.
 [ZH] ​幽灵晃动着，颤抖着环顾四周。他们的目光停在你的身上时，眼睛开始变大而且发光，好像是第一次注意到你一样。
 
-然而同样快地，他们移开了视线，就好像又把你忘了一样。但是现在他们看起来有些警觉。警惕。</DefaultText>
+转眼间，他们又移开目光，似乎再次忘了你。只是这回，他们警觉起来，处处提防。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -156,14 +156,14 @@ Just as quickly, they gaze away and seem to forget you once more. But now they s
     <Entry>
       <ID>45</ID>
       <DefaultText>[EN] [Lie] "Business. He's offered weapons, and I've paid him well."
-[ZH] ​[说谎]“为了生意。他有武器要卖，而我们的出价很高。”</DefaultText>
+[ZH] ​[说谎]“为了生意。他答应供给我武器，我已经付了他一大笔钱。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
     <Entry>
       <ID>46</ID>
       <DefaultText>[EN] [Lie] "Worship. I came to pray to Abydon with him."
-[ZH] ​[说谎]“为了信仰。我是来和他一起朝圣的，我们都信仰亚拜登。”</DefaultText>
+[ZH] ​[说谎]“为了信仰。我是来和他一起向亚拜登祈祷的。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -202,14 +202,14 @@ There's a hiss, a grating noise, and the click of something sliding into place o
     <Entry>
       <ID>51</ID>
       <DefaultText>[EN] "With Zoltun? The man would never begrime his fine robes with kneeling."
-[ZH] ​“和祖尔顿一起？那家伙可是从来都不屑下跪的。”</DefaultText>
+[ZH] ​“和祖尔顿一起？那家伙才舍不得跪下来弄脏他那身华服呢。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
     <Entry>
       <ID>52</ID>
       <DefaultText>[EN] [Lie] "Surrender. I come from the east, and my people now tremble at your might."
-[ZH] ​[说谎]“我是来投降的。我来自于东方，我的族人十分敬仰你们的强大力量。”</DefaultText>
+[ZH] ​[说谎]“我是来投降的。我来自于东方，我的族人在你们的威势下瑟瑟发抖。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -223,14 +223,14 @@ There's a hiss, a grating noise, and the click of something sliding into place o
     <Entry>
       <ID>54</ID>
       <DefaultText>[EN] "Even he would never allow that."
-[ZH] ​“他可不吃这一套。”</DefaultText>
+[ZH] ​“就连他也绝不会允许这种事。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
     <Entry>
       <ID>57</ID>
       <DefaultText>[EN] "Whoever you're searching for, I haven't seen them. And none get past me."
-[ZH] ​“你要找的人，我一个都没见过。我可不会随便放走任何一个人。”</DefaultText>
+[ZH] ​“你要找的人，我一个都没见过。谁也别想从我这儿过去。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -241,7 +241,7 @@ There's a hiss, a grating noise, and the click of something sliding into place o
 A draft moans through the bottom of the door.
 [ZH] ​“离开我们的大厅。你从哪来就回哪去吧。”
 
-一股气流从门下升起。</DefaultText>
+一阵风呜咽着从门缝下吹来。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -255,7 +255,7 @@ A draft moans through the bottom of the door.
     <Entry>
       <ID>60</ID>
       <DefaultText>[EN] "No. You will let me pass."
-[ZH] ​“不，我会让你放我进去的。”</DefaultText>
+[ZH] ​“不。你得让我过去。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -269,7 +269,7 @@ A draft moans through the bottom of the door.
     <Entry>
       <ID>62</ID>
       <DefaultText>[EN] [Lie] "This Leaden Key group is buying weapons from Zoltun. He snuck them in, thinking you wouldn't find out."
-[ZH] ​[说谎]“这群灰钥社在从祖尔顿那里购买武器。他把这些人都偷偷放进去了，以为你不会发现。”</DefaultText>
+[ZH] ​[说谎]“灰钥社的人正在向祖尔顿那里购买武器。他把这些人都偷偷放进去了，以为你不会发现。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -308,7 +308,7 @@ A gust of air sighs across your feet.
     <Entry>
       <ID>69</ID>
       <DefaultText>[EN] "Your foundations were blessed by Abydon himself. What harm could I possibly do?"
-[ZH] ​“你们都是受到亚拜登加护的人。我有怎么可能造成什么危害呢？”</DefaultText>
+[ZH] ​“这座要塞的根基可是亚拜登亲自祝福过的。我能造成什么破坏？”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -371,7 +371,7 @@ There's a hiss, a grating noise, and the click of something sliding into place o
       <DefaultText>[EN] "I'll have you carved by Durgan steel, wretch. Then we'll see what the other komendants have to say."
 
 The ghosts turn their heads and lock eyes with you, shrieking and howling.
-[ZH] ​“我会用锻钢在你身上刻下印记，你这败类。然后，我们会去问问其他统领对此有什么看法。”
+[ZH] ​“我要用锻钢把你剁成碎块，你这败类。然后，我们会去问问其他统领对此有什么看法。”
 
 幽灵们转过头来盯着你看，并发出尖锐的嚎叫声。</DefaultText>
       <FemaleText/>
@@ -423,7 +423,7 @@ There's a hiss, a grating noise, and the click of something sliding into place o
     <Entry>
       <ID>92</ID>
       <DefaultText>[EN] "Her true quarrel is with Zoltun... but she will take it out on you if she can."
-[ZH] ​“虽说她的矛头是指向祖尔顿的……不过，要是你卷入这场纷争的话，她也不介意把你一起解决了。”</DefaultText>
+[ZH] ​“虽说她的矛头是指向祖尔顿的……不过只要有机会，她就会拿你撒气。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -444,7 +444,7 @@ There's a hiss, a grating noise, and the click of something sliding into place o
     <Entry>
       <ID>96</ID>
       <DefaultText>[EN] "Don't look at me, Watcher. Manipulation is your tool, not mine."
-[ZH] ​“别盯着我看，灵视者。心灵控制是可你的拿手好戏，我在这方面可不行。”</DefaultText>
+[ZH] ​“别盯着我看，灵视者。摆布别人是你的拿手好戏，我在这方面可不行。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>

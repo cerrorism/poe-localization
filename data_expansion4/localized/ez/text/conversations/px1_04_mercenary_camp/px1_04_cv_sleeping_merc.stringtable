@@ -6,7 +6,7 @@
     <Entry>
       <ID>1</ID>
       <DefaultText>[EN] A sleeping orlan lies atop a filthy bedroll several paces from you, snoring loudly. A large key rests atop his chest, tied to a leather thong around his neck. His left hand loosely holds an empty tankard. 
-[ZH] ​在离你几步远的脏铺盖上睡着一个绒精，打呼声很响。一把很大的钥匙绑在他胸前的皮带上。他的左手随意的握着一个空酒杯。</DefaultText>
+[ZH] ​在离你几步远的脏铺盖上睡着一个绒精，打呼声很响。他脖子上系着根皮绳，一把大钥匙垂在胸前。左手松松地握着一只空酒杯。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -34,7 +34,7 @@
     <Entry>
       <ID>8</ID>
       <DefaultText>[EN] The orlan's heavily-scarred chest rises and falls with loud, uneven snoring. He mutters in his sleep.
-[ZH] ​绒精布满伤疤的胸膛随着鼾声不规律的起伏着。他还在小声嘀咕。</DefaultText>
+[ZH] ​绒精布满伤疤的胸膛随着鼾声忽高忽低地起伏着。他还在小声嘀咕。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -52,7 +52,7 @@
 Suddenly, you feel a twig snap under your feet. A loud crack splits the air. 
 [ZH] ​你朝绒精慢慢移动。
 
-突然，你感觉踩到了一根树枝。响声发出。</DefaultText>
+突然，你感觉踩断了一根枯枝，咔嚓一声格外响亮。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -133,7 +133,7 @@ Suddenly, you feel a twig snap under your feet. A loud crack splits the air.
 Suddenly, [Specified 0] steps on a twig. A loud crack splits the air. 
 [ZH] ​[Specified 0]朝绒精慢慢移动。
 
-突然，[Specified 0]踩到了一根树枝。响声发出。</DefaultText>
+突然，[Specified 0]踩断了一根枯枝，咔嚓一声格外响亮。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -149,7 +149,7 @@ Suddenly, [Specified 0] steps on a twig. A loud crack splits the air.
       <DefaultText>[EN] "The short pretty one... How much for her? ...Well what will this buy?"
 
 The orlan's voice drifts off as he continues to snore. Suddenly, he stirs, his eyelids tightening.
-[ZH] ​“短小漂亮的那个……她要多少钱？……这够买什么吗？”
+[ZH] ​“个子矮、长得漂亮的那个……她要多少钱？……这够买什么吗？”
 
 绒精的声音渐渐消失在鼾声中。突然间，他动了一下，眼皮紧闭着。</DefaultText>
       <FemaleText/>
@@ -200,7 +200,7 @@ Within a few heartbeats, his snoring returns, but with a steady rhythm that remi
     <Entry>
       <ID>34</ID>
       <DefaultText>[EN] His gaze settles upon you, crouched suspiciously in broad daylight.
-[ZH] ​他凝视着你，可疑地蹲在日光之下。</DefaultText>
+[ZH] ​他盯住了光天化日之下鬼鬼祟祟蹲着的你。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -263,14 +263,14 @@ Within a few heartbeats, his snoring returns, but with a steady rhythm that remi
     <Entry>
       <ID>53</ID>
       <DefaultText>[EN] You carefully remove the leather thong from the orlan's neck, maneuvering it around his large ears.
-[ZH] ​你小心地从绒精的脖子上取下了皮带，灵活地绕过了他的大耳朵。</DefaultText>
+[ZH] ​你小心地从绒精的脖子上取下了皮绳，灵活地绕过了他的大耳朵。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
     <Entry>
       <ID>54</ID>
       <DefaultText>[EN] As you begin to remove the key, the leather thong catches on one of the orlan's many earrings.
-[ZH] ​正当你准备取下钥匙时，皮带勾住了绒精的一只耳环。</DefaultText>
+[ZH] ​正当你准备取下钥匙时，皮绳勾住了绒精的一只耳环。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -298,21 +298,21 @@ Within a few heartbeats, his snoring returns, but with a steady rhythm that remi
     <Entry>
       <ID>58</ID>
       <DefaultText>[EN] [Specified 0] carefully removes the leather thong from the orlan's neck, maneuvering it around the sleeping man's large ears.
-[ZH] ​[Specified 0]小心地从绒精的脖子上取下了皮带，灵活地绕过了他的大耳朵。</DefaultText>
+[ZH] ​[Specified 0]小心地从绒精的脖子上取下了皮绳，灵活地绕过了他的大耳朵。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
     <Entry>
       <ID>59</ID>
       <DefaultText>[EN] As [Specified 0] begins to remove the key, the leather thong catches on one of the orlan's many earrings.
-[ZH] ​正当[Specified 0]准备取下钥匙时，皮带勾住了绒精的一只耳环。</DefaultText>
+[ZH] ​正当[Specified 0]准备取下钥匙时，皮绳勾住了绒精的一只耳环。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
     <Entry>
       <ID>60</ID>
       <DefaultText>[EN] You quietly dispatch the sleeping mercenary with a well-aimed death blow.
-[ZH] ​你安静地朝睡着的佣兵发出精准的致命一击。</DefaultText>
+[ZH] ​你一击毙命，悄无声息地解决了熟睡的佣兵。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -326,7 +326,7 @@ Within a few heartbeats, his snoring returns, but with a steady rhythm that remi
     <Entry>
       <ID>62</ID>
       <DefaultText>[EN] [Specified 0] quietly dispatches the sleeping mercenary with a well-aimed death blow.
-[ZH] ​[Specified 0]安静地朝睡着的佣兵发出精准的致命一击。</DefaultText>
+[ZH] ​[Specified 0]一击毙命，悄无声息地解决了熟睡的佣兵。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -389,7 +389,7 @@ Within a few heartbeats, his snoring returns, but with a steady rhythm that remi
     <Entry>
       <ID>74</ID>
       <DefaultText>[EN] The panicked orlan lets out a bloodcurdling scream that echoes through the canyon.
-[ZH] ​害怕的绒精在峡谷里留下了恐怖的尖叫与回声。</DefaultText>
+[ZH] ​绒精吓得发出一声凄厉的尖叫，回声响彻峡谷。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -438,7 +438,7 @@ Within a few heartbeats, his snoring returns, but with a steady rhythm that remi
     <Entry>
       <ID>81</ID>
       <DefaultText>[EN] His gaze settles upon [Specified 0], crouched suspiciously in broad daylight.
-[ZH] ​他凝视着[Specified 0]，可疑地蹲在日光之下。</DefaultText>
+[ZH] ​他盯住了光天化日之下鬼鬼祟祟蹲着的[Specified 0]。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -481,7 +481,7 @@ Hiravias gives you an accusing glare.
     <Entry>
       <ID>86</ID>
       <DefaultText>[EN] "You better not have learned that where I think you learned that."
-[ZH] ​“你最好不是在，我认为你学到那个的地方，学到那个的。”</DefaultText>
+[ZH] ​“你这招是在哪儿学的，我心里有个猜测。最好是我猜错了。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>

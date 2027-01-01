@@ -22,9 +22,9 @@
       <DefaultText>[EN] You notice the two paladins behind Cevestin exchanging looks. 
 
 Cevestin follows your gaze. For an instant his posture seems tense.
-[ZH] 你注意到两个圣武士在赛维斯汀后面在交换眼神。
+[ZH] 你注意到赛维斯汀身后的两名圣武士交换了个眼色。
 
-赛维斯汀跟着你的视线。有一瞬间，他的姿态似乎很紧张。</DefaultText>
+赛维斯汀顺着你的目光看去，身子似乎绷紧了一瞬。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -65,9 +65,9 @@ Cevestin laughs, and gives a mocking shrug.
       <DefaultText>[EN] Cevestin doesn't have time to finish. One paladin drives a short blade under his chin in a single, swift motion. 
 
 The second nudges the dying man's body out of the way with a boot as he falls.
-[ZH] 赛维斯汀没有来得及说完。一名圣武士用一把短剑，干净利落地刺入了他的喉咙。
+[ZH] 赛维斯汀没能说完。其中一名圣武士利落地将短刀从他下巴底下捅了进去。
 
-在濒死的他倒下时，又被第二人一脚踹飞。</DefaultText>
+他奄奄一息地倒下时，另一人用靴子把他拨到了一旁。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -139,9 +139,9 @@ The second nudges the dying man's body out of the way with a boot as he falls.
       <DefaultText>[EN] Eska swallows hard, glancing at the paladins. He edges towards the door.
 
 The Bleak Walkers look on impassively.
-[ZH] 艾斯卡看着圣武士们，大大地咽了口吐沫。他慢慢走向门口。
+[ZH] 艾斯卡瞥了圣武士们一眼，艰难地咽了口唾沫，慢慢往门口挪去。
 
-荒芜行者们面无表情。</DefaultText>
+荒芜行者们面无表情地看着他。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -236,7 +236,7 @@ He edges towards the door. The Bleak Walkers look on impassively.
     <Entry>
       <ID>33</ID>
       <DefaultText>[EN] "Well, who's this? Ah- the foreigner. You'll have to wait your turn. We have a contract to wrap up."
-[ZH] “好嘛，这是谁啊？啊，那个外乡人。等会会轮到你的。我们有个契约要收工。”</DefaultText>
+[ZH] “哟，瞧瞧这是谁？啊，那个外乡人。还没轮到你呢。我们手头有桩活儿要收尾。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -324,9 +324,9 @@ He edges towards the door. The Bleak Walkers look on impassively.
     <Entry>
       <ID>46</ID>
       <DefaultText>[EN] "All right, all right. You have my attention. Kill him first."
-[ZH] “好吧好吧。你得到我的注意了。先杀了他。”</DefaultText>
+[ZH] “好，好，我注意到你了。先杀了他。”</DefaultText>
       <FemaleText>[EN] "All right, all right. You have my attention. Kill her first."
-[ZH] “好吧好吧。你得到我的注意了。先杀了她。”</FemaleText>
+[ZH] “好，好，我注意到你了。先杀了她。”</FemaleText>
       <GenderNeutralText/>
     </Entry>
     <Entry>
@@ -346,7 +346,7 @@ He edges towards the door. The Bleak Walkers look on impassively.
     <Entry>
       <ID>49</ID>
       <DefaultText>[EN] "But if a nice family like this one ends up on pikes? Maybe they'll sit down to discuss things, the next time around."
-[ZH] “但是，如果像这样的一个好家庭最终被钉死在长矛上？也许他们会坐下来讨论事情，在下一次的时候。”</DefaultText>
+[ZH] “可要是这么和和美美的一家人全被挑上了矛尖呢？下次再有纠纷，他们也许就肯坐下来好好谈谈了。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -407,7 +407,7 @@ He edges towards the door. The Bleak Walkers look on impassively.
     <Entry>
       <ID>57</ID>
       <DefaultText>[EN] "These sadistic games are beneath your order."
-[ZH] “这些残忍的游戏已经超过你的骑士团的下限了吧。”</DefaultText>
+[ZH] “玩这种虐待人的把戏，有辱你们骑士团的名声。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -523,14 +523,14 @@ You hear a snort from one of the men behind him.
     <Entry>
       <ID>75</ID>
       <DefaultText>[EN] There's some relief in Cevestin's laugh.
-[ZH] 赛维斯汀大笑中有某种放心的成分。</DefaultText>
+[ZH] 赛维斯汀的笑声里透出一丝如释重负的意味。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
     <Entry>
       <ID>76</ID>
       <DefaultText>[EN] "Ha. Has the lad's plight stirred your heartstrings? Word is the Dyrwood's played you like a lute."
-[ZH] “哈。那家伙的困境扰动了你的心弦？这样说来，鹿林都可以把你当琵琶弹着玩咯。”</DefaultText>
+[ZH] “哈，这小子的遭遇触动了你的心弦？听说整个鹿林都拿你当鲁特琴，想怎么拨弄就怎么拨弄。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -573,7 +573,7 @@ Cevestin laughs.
     <Entry>
       <ID>82</ID>
       <DefaultText>[EN] "You've made a mockery of our code."
-[ZH] “你嘲笑了我们的信条。”</DefaultText>
+[ZH] “你让我们的信条沦为了笑柄。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -656,7 +656,7 @@ Cevestin laughs.
     <Entry>
       <ID>94</ID>
       <DefaultText>[EN] "What about that one?" The paladin aims a finger at Eska. 
-[ZH] “那个怎么办？”圣武士用指着艾斯卡。</DefaultText>
+[ZH] “那他呢？”圣武士伸手指向艾斯卡。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -712,7 +712,7 @@ Cevestin laughs.
     <Entry>
       <ID>102</ID>
       <DefaultText>[EN] "I'll expect none from you. I expect you to return the favor."
-[ZH] “我不会期望你们什么。我期待你作出回报。”</DefaultText>
+[ZH] “我不指望你手下留情。你也别指望我会。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -733,7 +733,7 @@ Cevestin laughs.
     <Entry>
       <ID>105</ID>
       <DefaultText>[EN] You notice a strained edge to Cevestin's laughter.
-[ZH] 你留意到赛维斯汀的笑容僵住了。</DefaultText>
+[ZH] 你听出赛维斯汀笑得有些勉强。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -758,7 +758,7 @@ Beside him, the other paladin snorts.
     <Entry>
       <ID>108</ID>
       <DefaultText>[EN] "Any fool can inflict violence without purpose." 
-[ZH] “只有蠢货才会无目的地施暴。”</DefaultText>
+[ZH] “毫无目的地施暴，哪个蠢货不会？”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -846,7 +846,7 @@ Cevestin chuckles.
     <Entry>
       <ID>121</ID>
       <DefaultText>[EN] "Please, don't let us stop you. Deliver the speech. We'll carry on as we were."
-[ZH] “请吧，别让我们妨碍你。把话传达出来吧。我们会继续我们刚才在做的事情。”</DefaultText>
+[ZH] “别让我们打断了你，尽管发表你的高论吧。我们接着干活。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -947,7 +947,7 @@ Cevestin grimaces in mock sympathy.
     <Entry>
       <ID>136</ID>
       <DefaultText>[EN] "I'll prop you up like a scarecrow, I think. You'll be more use to travelers dead than alive." 
-[ZH] “我会把你像小鸡一样捏死。对于旅行者们来说，你死了比活着好。”</DefaultText>
+[ZH] “我看，干脆把你像稻草人一样架起来吧。对过路人来说，你死了比活着更有用。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -986,7 +986,7 @@ The paladin regards you silently.
     <Entry>
       <ID>141</ID>
       <DefaultText>[EN] "He was to blame! You weren't there. You didn't see the relief on his face, when I promised to make his problems go away!" 
-[ZH] “是他的错！你当时不在场。当我答应帮他脱罪时，你没看见他脸上放松的表情！”</DefaultText>
+[ZH] “本来就该怪他！你当时又不在场。我答应替他摆平麻烦的时候，你没看到他脸上那副如释重负的表情！”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -1086,9 +1086,9 @@ He turns his head. "Kill him!"
     <Entry>
       <ID>157</ID>
       <DefaultText>[EN] "He's right, Cevestin. This has gone on long enough." 
-[ZH] “他说的对，赛维斯汀。这种事已经持续得够久了。”</DefaultText>
+[ZH] “他说得对，赛维斯汀。闹得够久了。”</DefaultText>
       <FemaleText>[EN] "She's right, Cevestin. This has gone on long enough." 
-[ZH] “她说的对，赛维斯汀。这种事已经持续得够久了。”</FemaleText>
+[ZH] “她说得对，赛维斯汀。闹得够久了。”</FemaleText>
       <GenderNeutralText/>
     </Entry>
     <Entry>

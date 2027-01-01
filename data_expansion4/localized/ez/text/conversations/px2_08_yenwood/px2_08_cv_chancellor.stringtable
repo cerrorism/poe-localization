@@ -78,7 +78,7 @@
     <Entry>
       <ID>11</ID>
       <DefaultText>[EN] "Do you know which way Erl Bademar has ruled?"
-[ZH] “你知道巴德马伯爵以往是怎么进行裁决的吗？”</DefaultText>
+[ZH] “你知道巴德马伯爵这次判了谁赢吗？”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -99,7 +99,7 @@
     <Entry>
       <ID>14</ID>
       <DefaultText>[EN] "While I've met him but once, it was ample time to determine the character of Lord Arledr Gathbin, or lack thereof."
-[ZH] “尽管我只见过他一次，但那段时间足以我断定艾利德·加斯宾大人有着什么性格，或者说欠缺了什么性格。”</DefaultText>
+[ZH] “我虽只见过艾利德·加斯宾大人一面，却已足够看清他的人品了。或者说，看清了他根本没什么人品。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -113,7 +113,7 @@
     <Entry>
       <ID>16</ID>
       <DefaultText>[EN] "I'm sorry, milord, I do not. The erl's decree is sealed."
-[ZH] “抱歉，大人，我不清楚。伯爵的法令是保密的。”</DefaultText>
+[ZH] “抱歉，大人，我也不清楚。伯爵的裁决书还封着呢。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -167,9 +167,9 @@ An elven woman with cropped hair dressed in dark, glinting mail shadows his step
     <Entry>
       <ID>23</ID>
       <DefaultText>[EN] "My apologies, but these are dire times. Our business must wait until these riots have ceased, milord!"
-[ZH] “抱歉，但我们面临着严峻的形势。我们必须中止骚乱才能继续处理正事，大人！”</DefaultText>
+[ZH] “大人，恕我失礼，眼下形势危急！我们的事得等骚乱平息后再谈！”</DefaultText>
       <FemaleText>[EN] "My apologies, but these are dire times. Our business must wait until these riots have ceased, milady!"
-[ZH] “抱歉，但我们面临着严峻的形势。我们必须中止骚乱才能继续处理正事，女士！”</FemaleText>
+[ZH] “大人，恕我失礼，眼下形势危急！我们的事得等骚乱平息后再谈！”</FemaleText>
       <GenderNeutralText/>
     </Entry>
     <Entry>
@@ -232,7 +232,7 @@ An elven woman with cropped hair dressed in dark, glinting mail shadows his step
     <Entry>
       <ID>32</ID>
       <DefaultText>[EN] "Actually, I'm part of the gentry myself."
-[ZH] “说实话，我其实也是个贵族。”</DefaultText>
+[ZH] “其实我也出身乡绅之家。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -302,7 +302,7 @@ An elven woman with cropped hair dressed in dark, glinting mail shadows his step
     <Entry>
       <ID>42</ID>
       <DefaultText>[EN] "Milord?" Warrin raises his eyebrows.
-[ZH] “大人？”瓦宁抬起了眼睑。</DefaultText>
+[ZH] “大人？”瓦宁扬起眉毛。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -379,9 +379,9 @@ An elven woman with cropped hair dressed in dark, glinting mail shadows his step
     <Entry>
       <ID>53</ID>
       <DefaultText>[EN] "My lords, please! There's no need for violence!"
-[ZH] “大人，请冷静，没有必要用暴力的方式解决问题！”</DefaultText>
+[ZH] “两位大人，息怒！何必动武呢！”</DefaultText>
       <FemaleText>[EN] "Milord, milady, please! There's no need for further violence!"
-[ZH] “女士，请冷静，没有必要用暴力的方式解决问题！”</FemaleText>
+[ZH] “两位大人，息怒！别再动手了！”</FemaleText>
       <GenderNeutralText/>
     </Entry>
     <Entry>
@@ -429,9 +429,9 @@ An elven woman with cropped hair dressed in dark, glinting mail shadows his step
     <Entry>
       <ID>60</ID>
       <DefaultText>[EN] "It was a pleasure to finally meet you, milord." Warrin bows. "Perhaps we'll speak again under more pleasant circumstances."
-[ZH] “见到你很高兴，我的大人。”瓦宁鞠了一躬。“也许我们下次见面时，情况可以更愉快一些。”</DefaultText>
+[ZH] “终于见到您了，真是荣幸，大人。”瓦宁鞠了一躬。“但愿下次交谈时，情形能愉快些。”</DefaultText>
       <FemaleText>[EN] "It was a pleasure to finally meet you, milady." Warrin bows. "Perhaps we'll speak again under more pleasant circumstances."
-[ZH] “见到你很高兴，我的女士。”瓦林鞠了一躬。“也许我们下次见面时，情况可以更愉快一些。”</FemaleText>
+[ZH] “终于见到您了，真是荣幸，大人。”瓦宁鞠了一躬。“但愿下次交谈时，情形能愉快些。”</FemaleText>
       <GenderNeutralText/>
     </Entry>
     <Entry>
@@ -444,7 +444,7 @@ An elven woman with cropped hair dressed in dark, glinting mail shadows his step
     <Entry>
       <ID>62</ID>
       <DefaultText>[EN] "Please extend an invitation to Lord Gathbin to feast with me within the halls of Caed Nua. There's no need for us to be enemies."
-[ZH] “请一定要请我和加斯宾领主到努亚堡去做客。我们没有必要成为敌人。”</DefaultText>
+[ZH] “请替我邀请加斯宾领主来努亚堡赴宴。我们没必要与彼此为敌。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -551,7 +551,7 @@ The chancellor sets down his mug of ale and looks at you quizzically.
     <Entry>
       <ID>76</ID>
       <DefaultText>[EN] "What haven't you told me?"
-[ZH] “你还有什么要说的？”</DefaultText>
+[ZH] “你还有什么事瞒着我？”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -586,7 +586,7 @@ The chancellor sets down his mug of ale and looks at you quizzically.
     <Entry>
       <ID>81</ID>
       <DefaultText>[EN] "This is Marshal Forywn, Erl Bademar's military advisor. He will serve as a witness for this proceeding."
-[ZH] “这位是弗洛温元帅，巴德马伯爵的军事顾问。他会作为本次进程的见证人。”</DefaultText>
+[ZH] “这位是弗洛温元帅，巴德马伯爵的军事顾问。他将见证此次裁决。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -607,7 +607,7 @@ The chancellor sets down his mug of ale and looks at you quizzically.
     <Entry>
       <ID>84</ID>
       <DefaultText>[EN] "Your cooperation is duly noted and much appreciated."
-[ZH] “明白你的合作，非常感谢。”</DefaultText>
+[ZH] “你的配合我已记下，十分感谢。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -726,7 +726,7 @@ The chancellor sets down his mug of ale and looks at you quizzically.
     <Entry>
       <ID>103</ID>
       <DefaultText>[EN] "He is descended from an old Aedyran line that predates the War of Defiance. His great grandfather, Rännig Gathbin, was the erl of Yenwood during the war. That is, until he was stripped of his lands and driven from the Dyrwood." 
-[ZH] “他来自一个显赫的聚鹿家族，这个家族可以追溯到反抗之战时期。他的曾祖父，朗尼格·加斯宾曾在大战时期担任望林郡伯爵。但是，只持续到他被夺去封地、逐出鹿林为止。”</DefaultText>
+[ZH] “他出身于一个古老的聚鹿家族，早在反抗之战爆发前家族便已立足。他的曾祖父朗尼格·加斯宾曾是战时的望林郡伯爵，后来被剥夺封地，逐出鹿林。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -844,7 +844,7 @@ The captain lowers her pistol and gives a smirking shrug before following her em
     <Entry>
       <ID>122</ID>
       <DefaultText>[EN] "Maybe I should add another keep or two to my name - I do have an army here..."
-[ZH] “或许我应该再以我的名义再添一两个要塞——毕竟我有一支军队在这儿……”</DefaultText>
+[ZH] “或许我该给自己再添一两座要塞。毕竟手头正好有支军队……”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -894,9 +894,9 @@ The captain lowers her pistol and gives a smirking shrug before following her em
     <Entry>
       <ID>132</ID>
       <DefaultText>[EN] "And where is this pretender? He who murdered Lord Kolsc, my own cousin - and now steals MY land! Where is this low-born wretch?" 
-[ZH] “那个冒牌货在哪里？那个他杀了寇沙领主——我的表亲——现在又偷走了我的土地的人！那个卑贱的家伙在哪？”</DefaultText>
+[ZH] “那个冒牌货在哪儿？他杀了我的表亲寇沙领主，现在又来抢我的领地！那个出身低贱的混账在哪儿？”</DefaultText>
       <FemaleText>[EN] "And where is this pretender? She who murdered Lord Kolsc, my own cousin, and now steals MY land! Where is this low-born wretch?" 
-[ZH] “那个冒牌货在哪里？那个她杀了寇沙领主——我的表亲——现在又偷走了我的土地的人！那个卑贱的家伙在哪？”</FemaleText>
+[ZH] “那个冒牌货在哪儿？她杀了我的表亲寇沙领主，现在又来抢我的领地！那个出身低贱的混账在哪儿？”</FemaleText>
       <GenderNeutralText/>
     </Entry>
     <Entry>

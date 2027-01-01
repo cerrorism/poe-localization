@@ -6,7 +6,7 @@
     <Entry>
       <ID>1</ID>
       <DefaultText>[EN] This slot looks like it's missing a lever.
-[ZH] 这个插槽看起来好像丢失了控制杆。</DefaultText>
+[ZH] 这个插槽里似乎少了一根控制杆。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -20,14 +20,14 @@
     <Entry>
       <ID>3</ID>
       <DefaultText>[EN] The chain is so rusted, it barely moves.
-[ZH] 链条锈蚀得太严重，没办法移动。</DefaultText>
+[ZH] 链条锈得厉害，几乎动弹不得。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
     <Entry>
       <ID>4</ID>
       <DefaultText>[EN] [Pull the lever.]
-[ZH] [拉动杠杆]</DefaultText>
+[ZH] [拉动控制杆]</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -41,7 +41,7 @@
     <Entry>
       <ID>7</ID>
       <DefaultText>[EN] [Apply the Pargrun Rust-Dissolver.]
-[ZH] [套用帕格伦锈渍溶解剂]</DefaultText>
+[ZH] [使用帕格伦锈渍溶解剂]</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -57,30 +57,30 @@
       <DefaultText>[EN] You pour the contents of the vial onto the chain. The solvent hisses as it dribbles down, melting the rust into a slick, brown puddle.
 
 The heavy chain squeaks with movement.
-[ZH] 你将小瓶中的溶剂倒在链条上。溶剂嘶嘶作响地流淌而下，将铁锈熔化成一滩光滑的棕色水洼。
+[ZH] 你把瓶里的溶剂倒在链条上。溶剂嘶嘶作响，顺着链条往下淌，将铁锈溶成一滩滑腻的褐色液体。
 
-沉重的链条嘎吱作响地动了起来。</DefaultText>
+沉重的链条吱呀一声动了起来。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
     <Entry>
       <ID>14</ID>
       <DefaultText>[EN] The whole lift shudders. You hear a grinding noise from the winch on the north side of the lift.
-[ZH] 这个起重机都在震动。你听到了由起重机北面传来的刺耳的噪音。</DefaultText>
+[ZH] 整座升降机猛地一震，北侧的绞盘传来一阵刺耳的摩擦声。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
     <Entry>
       <ID>15</ID>
       <DefaultText>[EN] The platform barely inches up before you hear a screeching noise from the chain on the west edge.
-[ZH] 在你听到由锁链西侧边缘传来的刺耳噪音前平台勉强上升了几英吋。</DefaultText>
+[ZH] 平台才升起一点，西侧边缘的链条就发出一声尖啸。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
     <Entry>
       <ID>16</ID>
       <DefaultText>[EN] The lift at last shudders into motion, lifting you toward the clouds.
-[ZH] 起重机从颤抖进入运作，将你直送云层。</DefaultText>
+[ZH] 升降机终于颤动着运转起来，载着你升向云端。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -122,7 +122,7 @@ The heavy chain squeaks with movement.
     <Entry>
       <ID>26</ID>
       <DefaultText>[EN] With a little maneuvering, it clicks into place.
-[ZH] 随着小小的操作，它卡到了正确的位置。</DefaultText>
+[ZH] 你稍微调整了一下角度，它便咔哒一声卡进了槽里。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -131,9 +131,9 @@ The heavy chain squeaks with movement.
       <DefaultText>[EN] You struggle to secure it in place, but your clumsy hands are ill-suited to the task. 
 
 You hear a crack as the shaft snaps in two.
-[ZH] 你拚命要确保它的位置正确，但是你笨拙的双手难以完成这项任务。
+[ZH] 你费了好大劲想把它固定住，无奈双手太笨，干不了这精细活。
 
-你听到了碎裂声好像杆子断成了两截。</DefaultText>
+只听咔嚓一声，杆子断成了两截。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -190,7 +190,7 @@ You hear a crack as the shaft snaps in two.
     <Entry>
       <ID>35</ID>
       <DefaultText>[EN] Your new lever protrudes from the slot.
-[ZH] 新操作杆从空槽中伸出。</DefaultText>
+[ZH] 新装的控制杆从插槽里伸了出来。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>

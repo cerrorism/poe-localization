@@ -6,7 +6,7 @@
     <Entry>
       <ID>1</ID>
       <DefaultText>[EN] Judging by claw marks and scales around the edges of this pool, you believe it is regularly used by lagufaeth. You see something shimmering in the depths of the frigid, murky water.
-[ZH] ​根据池子边上的爪痕和鳞屑来看，你认为鱼人经常使用。你在寒冷阴暗的水中看到了闪烁着微光的东西。</DefaultText>
+[ZH] ​从池边的爪痕和鳞片来看，鱼人似乎常来这里。冰冷浑浊的池水深处，有什么东西在闪闪发光。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -27,14 +27,14 @@
     <Entry>
       <ID>4</ID>
       <DefaultText>[EN] [Specified 0] dives in and immediately feels the cold bite of the water. The water is calm, but a person with a weak constitution will suffer greatly if submerged for more than a few moments.
-[ZH] ​[Specified 0]潜了下去，随即马上感受到水的寒冷。水很平静，但是要是人的体格不够好的话，潜水的时间稍长一点就会对身体造成巨大的伤害。</DefaultText>
+[ZH] ​[Specified 0]刚潜入水中，便感到一阵刺骨的寒意。水面虽然平静，体弱的人只要在水下多待片刻，就得吃尽苦头。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
     <Entry>
       <ID>5</ID>
       <DefaultText>[EN] [Specified 0] shrugs off the intense cold and dives toward the light glinting in the murky depths of the ice cave.
-[ZH] ​[Specified 0]并不介意这极度的严寒，朝着黑暗身处的冰山洞的微光潜去。</DefaultText>
+[ZH] ​[Specified 0]顶住严寒，朝冰洞幽暗深处的微光潜去。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -45,18 +45,18 @@
 Unfortunately, the disturbance of the hoard was observed by a pack of lagufaeth that are swimming over to investigate.
 
 Hiding from the lagufaeth will be difficult, but attempting to outswim them would require phenomenal athletic ability.
-[ZH] ​[Specified 0]很快就找到了鱼人的一堆宝藏，其中有各种各样的钱币和一套出人意料地保存完好的板甲护胫。
+[ZH] ​[Specified 0]很快就取到了鱼人藏起的财宝，其中有各种钱币，还有一副保存得出奇完好的板甲护胫。
 
-不幸的是，对这些秘藏的打扰被一群前来调查的鱼人发现了。
+可这番动静惊动了一群鱼人，它们正游过来查探。
 
-要想在鱼人的眼皮底下藏起来是很困难的，但是想要靠游泳甩掉他们需要显著的体能。</DefaultText>
+想躲过鱼人的眼睛并不容易，可要游得比它们快，更得有过人的体能。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
     <Entry>
       <ID>7</ID>
       <DefaultText>[EN] [Specified 0] confidently launches off of the bottom of the ice cave. Even with the lagufaeth's treasure under one arm, [Specified 0] manages to easily reach the surface ahead of their clawing hands.
-[ZH] ​[Specified 0]自信的从冰洞冲了出去。即便是一只手带着鱼人的宝藏，[Specified 0]还是轻松的从鱼人的手中逃跑到达了地面。</DefaultText>
+[ZH] ​[Specified 0]胸有成竹地在冰洞底部用力一蹬。即使一条胳膊还夹着鱼人的财宝，[Specified 0]也轻松甩开了身后挥舞的利爪，浮出水面。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -112,7 +112,7 @@ Hiding from the lagufaeth will be difficult, but attempting to outswim them woul
     <Entry>
       <ID>15</ID>
       <DefaultText>[EN] [Swim to the surface as fast as possible.]
-[ZH] ​[尽可能快地游向地面]</DefaultText>
+[ZH] ​[以最快的速度游向水面]</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -121,30 +121,30 @@ Hiding from the lagufaeth will be difficult, but attempting to outswim them woul
       <DefaultText>[EN] [Specified 0] launches off of the bottom of the ice cave and begins to swim toward the surface. 
 
 Unfortunately, outswimming a band of determined lagufaeth is difficult even under the best of circumstances. One of [Specified 0]'s legs is horribly mangled in the process of escaping from the pool.
-[ZH] ​[Specified 0]冰洞冲了出去，然后开始游向地面。
+[ZH] ​[Specified 0]在冰洞底部用力一蹬，朝水面游去。
 
-不幸的是，即便是在最好的情况下，要想游过一群下定决心的鱼人也是很困难的。[Specified 0]的一条腿在逃脱的过程中受了重伤。</DefaultText>
+即便条件再好，也很难游过一群紧追不舍的鱼人。逃出水池时，[Specified 0]的一条腿已经被抓得血肉模糊。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
     <Entry>
       <ID>17</ID>
       <DefaultText>[EN] Moments later, furious lagufaeth erupt from the pool!
-[ZH] ​片刻之后，愤怒的鱼人从池水中爆发了！</DefaultText>
+[ZH] ​片刻之后，怒不可遏的鱼人冲出了水面！</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
     <Entry>
       <ID>19</ID>
       <DefaultText>[EN] The lagufaeth circle around, looking for the source of the disturbance, but don't notice [Specified 0]. After a frustratingly fruitless search, they lose interest and swim off.
-[ZH] ​鱼人围成一圈，看着扰乱的来源，但是没有注意到[Specified 0]。在一段毫无成果的搜索之后，他们失去了兴趣随后游走了。</DefaultText>
+[ZH] ​鱼人游来游去，寻找动静的来源，却没发现[Specified 0]。它们找了半天一无所获，终于悻悻地游走了。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
     <Entry>
       <ID>20</ID>
       <DefaultText>[EN] [Specified 0] returns to the surface with the treasure. The lagufaeth do not follow.
-[ZH] ​[Specified 0]带着宝藏回到了地面。鱼人没有跟来。</DefaultText>
+[ZH] ​[Specified 0]带着财宝浮出水面。鱼人没有追来。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -155,11 +155,11 @@ Unfortunately, outswimming a band of determined lagufaeth is difficult even unde
 [Specified 0] bolts up through the water toward the surface but the lagufaeth take several swipes along the way, leaving one leg badly injured.
 
 [Specified 0] barely manages to escape the water with the leg still attached.
-[ZH] ​尽管做了这一番绝望的努力，[Specified 0]很快就被愤怒的鱼人发现了。
+[ZH] ​尽管竭力躲藏，[Specified 0]还是很快被愤怒的鱼人发现了。
 
-[Specified 0]拼尽全力游向表面，但是鱼人在路上砍了很多刀，[Specified 0]的一条腿受伤很严重。
+[Specified 0]拼命游向水面。鱼人一路挥爪猛抓，把一条腿抓得伤痕累累。
 
-[Specified 0]勉勉强强逃回了地面，腿差点就保不住了。</DefaultText>
+[Specified 0]好不容易才爬出水池，险些没能保住那条腿。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -173,14 +173,14 @@ Unfortunately, outswimming a band of determined lagufaeth is difficult even unde
     <Entry>
       <ID>23</ID>
       <DefaultText>[EN] [Return to the surface.]
-[ZH] ​[回到地面]</DefaultText>
+[ZH] ​[返回水面]</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
     <Entry>
       <ID>24</ID>
       <DefaultText>[EN] The ice-cold water is too intense. [Specified 0] reaches the source of the glinting at the bottom of the cave, but is already going numb.
-[ZH] ​水太冷了。[Specified 0]到达了湖底发出微光的地方，但是已经开始麻痹了。</DefaultText>
+[ZH] ​池水冷得让人受不了。[Specified 0]游到洞底发光的地方时，身体已经开始发麻。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -189,30 +189,30 @@ Unfortunately, outswimming a band of determined lagufaeth is difficult even unde
       <DefaultText>[EN] You dive into the water and immediately feel the cold bite into your skin. It's incredibly frigid, rapidly sapping the warmth from your body. 
 
 The water is calm, but a person with a weak constitution would suffer greatly if submerged for more than a few moments.
-[ZH] ​你潜到水里，立即感受到了水的冰冷。寒冷迅速的把你身体的热量抽走。
+[ZH] ​你刚潜入水中，寒意就刺入了皮肤。冰冷的池水迅速带走你身上的热量。
 
-水很平静，但是要是人的体格不够好的话，潜水的时间稍长一点就会对身体造成巨大的伤害。</DefaultText>
+水面虽然平静，体弱的人只要在水下多待片刻，就得吃尽苦头。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
     <Entry>
       <ID>26</ID>
       <DefaultText>[EN] You shrug off the intense cold and dive toward the light glinting in the murky depths of the ice cave.
-[ZH] ​你抖抖身子就祛除了这中程度的寒冷，然后潜向冰洞的黑暗深处的微光。</DefaultText>
+[ZH] ​你顶住严寒，朝冰洞幽暗深处的微光潜去。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
     <Entry>
       <ID>27</ID>
       <DefaultText>[EN] The ice-cold water is too intense. You reach the source of the glinting at the bottom of the cave, but your fingers have already gone completely numb.
-[ZH] ​水太冷了。你到达了湖底发出微光的地方，但是已经开始麻痹了。</DefaultText>
+[ZH] ​池水冷得让人受不了。你游到洞底发光的地方时，手指已经彻底冻僵了。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
     <Entry>
       <ID>28</ID>
       <DefaultText>[EN] The lagufaeth circle around, looking for the source of the disturbance, but don't notice you. After a frustratingly fruitless search, they lose interest and swim off.
-[ZH] ​鱼人围成一圈，看着扰乱的来源，但是没有注意到你。在一段毫无成果的搜索之后，他们失去了兴趣随后游走了。</DefaultText>
+[ZH] ​鱼人游来游去，寻找动静的来源，却没发现你。它们找了半天一无所获，终于悻悻地游走了。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -221,16 +221,16 @@ The water is calm, but a person with a weak constitution would suffer greatly if
       <DefaultText>[EN] Despite your best efforts, the lagufaeth spot you, leaving you no choice but to swim to the surface. 
 
 One of the creatures viciously grabs one of your legs and mauls it. You barely manage to shake free and scramble out of the pool.
-[ZH] ​尽管你做了最大努力，鱼人还是发现了你，使得你别无选择只得游向表面。
+[ZH] ​尽管你竭力躲藏，还是被鱼人发现了，只得游向水面。
 
-这些生物之一恶狠狠地抓住了你的一条腿并暴打它。你勉勉强强才脱身并逃出了池子。</DefaultText>
+一只鱼人死死抓住你的一条腿，撕得血肉模糊。你好不容易才挣脱，连滚带爬地逃出水池。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
     <Entry>
       <ID>30</ID>
       <DefaultText>[EN] You return to the surface with your treasure. The lagufaeth do not follow.
-[ZH] ​你带着宝藏回到了地面。鱼人没有跟来。</DefaultText>
+[ZH] ​你带着财宝浮出水面。鱼人没有追来。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -241,18 +241,18 @@ One of the creatures viciously grabs one of your legs and mauls it. You barely m
 Unfortunately, you aren't a strong enough swimmer to escape a band of determined lagufaeth. Two of them catch up with you and claw at one of your legs. 
 
 You barely manage to crawl out of the pool with the mangled limb still attached.
-[ZH] ​你冰洞冲了出去，然后开始游向地面。
+[ZH] ​你在冰洞底部用力一蹬，朝水面游去。
 
-不幸的是，你还不够强壮，游泳的速度没法逃离一群坚决的鱼人。两个鱼人赶上了你，然后用爪子攻击你的一条腿。
+可凭你的泳技，还甩不掉这群紧追不舍的鱼人。两只鱼人追上你，挥爪猛抓你的一条腿。
 
-你勉勉强强才爬出了水池，腿险些就要断掉了。</DefaultText>
+你勉强爬出水池，那条血肉模糊的腿险些就保不住了。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
     <Entry>
       <ID>32</ID>
       <DefaultText>[EN] You confidently launch yourself from the bottom of the ice cave. Even with the lagufaeth's treasure under one arm, you manage to easily reach the surface ahead of their clawing hands.
-[ZH] ​你自信的从冰洞冲了出去。即便是一只手带着鱼人的宝藏，你还是轻松的从鱼人的手中逃跑到达了地面。</DefaultText>
+[ZH] ​你胸有成竹地在冰洞底部用力一蹬。即使一条胳膊还夹着鱼人的财宝，你也轻松甩开了身后挥舞的利爪，浮出水面。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -263,18 +263,18 @@ You barely manage to crawl out of the pool with the mangled limb still attached.
 Unfortunately, the disturbance of the hoard was noted by a pack of lagufaeth that are swimming over to investigate.
 
 Hiding from the lagufaeth will be difficult, but attempting to outswim them would require phenomenal athletic ability.
-[ZH] ​你很快就找到了鱼人的一堆宝藏，其中有各种各样的钱币和一套出人意料地保存完好的板甲护胫。
+[ZH] ​你很快就取到了鱼人藏起的财宝，其中有各种钱币，还有一副保存得出奇完好的板甲护胫。
 
-不幸的是，对这些秘藏的打扰被一群前来调查的鱼人发现了。
+可这番动静惊动了一群鱼人，它们正游过来查探。
 
-要想在鱼人的眼皮底下藏起来是很困难的，但是想要靠游泳甩掉他们需要显著的体能。</DefaultText>
+想躲过鱼人的眼睛并不容易，可要游得比它们快，更得有过人的体能。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
     <Entry>
       <ID>34</ID>
       <DefaultText>[EN] You shrug off the intense cold and dive toward the light glinting in the murky depths of the ice cave.
-[ZH] ​你并不介意这极度的严寒，朝着黑暗身处的冰山洞的微光潜去。</DefaultText>
+[ZH] ​你顶住严寒，朝冰洞幽暗深处的微光潜去。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -288,7 +288,7 @@ Hiding from the lagufaeth will be difficult, but attempting to outswim them woul
     <Entry>
       <ID>36</ID>
       <DefaultText>[EN] [Specified 0] shrugs off the intense cold and dives toward the light glinting in the murky depths of the ice cave.
-[ZH] ​[Specified 0]并不介意这极度的严寒，朝着黑暗身处的冰洞穴的微光潜去。</DefaultText>
+[ZH] ​[Specified 0]顶住严寒，朝冰洞幽暗深处的微光潜去。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>

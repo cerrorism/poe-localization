@@ -29,7 +29,7 @@
       <DefaultText>[EN] “So uh... [Player Name]... are you feeling okay? Did you catch alcoholism from the Dyrwoodans?” His smile turns nervous as he looks you over, examining you for signs of injury.
 
 “You were off in your own little dream for a moment... what's going on with you?”
-[ZH] “那个……[Player Name]……你还好吗？你是不是在鹿林人那里喝多了？”他审视着你，脸上的微笑变成了紧张，检查着你身上有没受伤的痕迹。
+[ZH] “那个……[Player Name]……你还好吗？你是不是在鹿林人那里喝多了？”他审视着你，脸上的微笑变成了紧张，检查着你身上有没有受伤的痕迹。
 
 “你有一会儿看起来像在做梦……有什么事吗？”</DefaultText>
       <FemaleText/>
@@ -42,7 +42,7 @@
 As she sees your eyes respond, she wobbles your head a little and gives you a light slap.
 
 Letting go and stepping back, she regards you with concern. "Everything going all right in there?"
-[ZH] 当你恢复知觉时候，你发现自己的头被帕蕾吉娜捧在她长有羽毛的手里。她金色的眼睛直直盯着你，仿佛想要抓住你内心深处每一丝细微的想法。
+[ZH] 当你恢复知觉时，你发现自己的头被帕蕾吉娜捧在她长有羽毛的手里。她金色的眼睛直直盯着你，仿佛想要抓住你内心深处每一丝细微的想法。
 
 在观察你回应的时候，她摇晃你的头，轻轻拍了你一下。
 
@@ -281,7 +281,7 @@ She cocks her head. "I would've thought my journey would be easier if I could se
     <Entry>
       <ID>44</ID>
       <DefaultText>[EN] "Now you have."
-[ZH] “现在你已经如此了。”</DefaultText>
+[ZH] “现在你见过了。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -348,7 +348,7 @@ She cocks her head. "I would've thought my journey would be easier if I could se
     <Entry>
       <ID>53</ID>
       <DefaultText>[EN] "A true speaker for the dead... I never thought I'd meet one in the flesh." 
-[ZH] “一个真正的死者代言人……我从未料到会是一个生者。”</DefaultText>
+[ZH] “一个真正能替死者传话的人……我从没想过能亲眼见到。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -418,7 +418,7 @@ She cocks her head. "I would've thought my journey would be easier if I could se
     <Entry>
       <ID>63</ID>
       <DefaultText>[EN] "Well, there's a gilded cover for a dark book..." Kana scratches his temple. "I suppose that's one way to learn from the past. Just ask the spirits outright."
-[ZH] “噢，这可真像本烫金封皮包着黑书……”卡纳挠了挠太阳穴。“不过，这倒也算是一种向过去求教的办法吧？直接去问那些灵魂。”</DefaultText>
+[ZH] “唔，这书里的故事够阴暗，封面倒是烫了金……”卡纳挠了挠太阳穴。“不过，这倒也算是一种向过去求教的办法吧？直接去问那些灵魂。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>

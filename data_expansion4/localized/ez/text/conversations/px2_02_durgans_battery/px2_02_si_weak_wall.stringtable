@@ -129,7 +129,7 @@ Several feet along the wall, you also see a broad crack. It appears to lead to a
     <Entry>
       <ID>19</ID>
       <DefaultText>[EN] [Bash through the wall.]
-[ZH] ​[猛力击打墙面]</DefaultText>
+[ZH] ​[撞破墙壁]</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -143,7 +143,7 @@ Several feet along the wall, you also see a broad crack. It appears to lead to a
     <Entry>
       <ID>21</ID>
       <DefaultText>[EN] You slip through the gap and into the safety of the tower.
-[ZH] ​你从裂缝中钻了进去，来到塔内的安全之中。</DefaultText>
+[ZH] ​你从缝隙中钻回塔内，总算安全了。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -178,7 +178,7 @@ Several feet along the wall, you also see a broad crack. It appears to lead to a
     <Entry>
       <ID>26</ID>
       <DefaultText>[EN] You try to hold your breath, but you gasp a searing lungful of the gas as you cling to the ledge, fighting the strain of your muscles.
-[ZH] ​你试图屏住呼吸，但在肌肉紧绷的压力下，你吸入了满腔的灼热气体。</DefaultText>
+[ZH] ​你想屏住呼吸，可攀在外墙边缘，浑身肌肉绷得发疼。你忍不住猛吸一口气，肺里顿时一阵灼痛。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -220,7 +220,7 @@ Several feet along the wall, you also see a broad crack. It appears to lead to a
     <Entry>
       <ID>32</ID>
       <DefaultText>[EN] It's slow, tedious work, and by the time it's finished, exhaustion has crept through [Specified 0]'s body.
-[ZH] ​这是一项缓慢而枯燥的工作。当你终于完成时，疲惫已渗透[Specified 0]全身。</DefaultText>
+[ZH] ​这活既慢又枯燥。等到完工，[Specified 0]已经浑身乏力。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -241,21 +241,21 @@ Several feet along the wall, you also see a broad crack. It appears to lead to a
     <Entry>
       <ID>35</ID>
       <DefaultText>[EN] [Specified 0] slips through the gap and into the safety of the tower.
-[ZH] ​[Specified 0]从裂缝中钻了进去，来到塔内的安全之中。</DefaultText>
+[ZH] ​[Specified 0]从缝隙中钻回塔内，总算安全了。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
     <Entry>
       <ID>36</ID>
       <DefaultText>[EN] [Specified 0] holds a breath and clings to the wall as the rest of the gas escapes.
-[ZH] ​[Specified 0]闭气闭眼，紧贴墙面，等剩余的气体散走。</DefaultText>
+[ZH] ​[Specified 0]屏住呼吸，紧贴墙面，等剩下的气体散尽。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
     <Entry>
       <ID>37</ID>
       <DefaultText>[EN] [Specified 0] tries to hold a breath but gasps a searing lungful of the gas while clinging to the ledge with fading strength.
-[ZH] ​[Specified 0]试图屏住呼吸，但在肌肉紧绷的压力下，吸入了满腔的灼热气体。</DefaultText>
+[ZH] ​[Specified 0]攀在外墙边缘，力气渐渐耗尽，想要屏住呼吸，却忍不住猛吸了一大口灼肺的毒气。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>

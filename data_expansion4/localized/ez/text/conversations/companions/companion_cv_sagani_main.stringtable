@@ -42,7 +42,7 @@ A large, white-furred fox standing at her heels looks up at your approach.
     <Entry>
       <ID>5</ID>
       <DefaultText>[EN] "Can I help you find him?"
-[ZH] “我能帮妳找到他吗？”</DefaultText>
+[ZH] “要我帮你找他吗？”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -201,7 +201,7 @@ You look down just long enough to see the sharp, pale cliffs drop into the water
     <Entry>
       <ID>35</ID>
       <DefaultText>[EN] Your question is greeted with shrugs and silence.
-[ZH] 你的问题得到的回应是耸肩而沉默。</DefaultText>
+[ZH] 众人只是耸耸肩，谁也没回答。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -495,7 +495,7 @@ A mischievous grin crinkles her eyes. "When my grandfather was a boy, the elder 
 "Our parents chose us for one another when we were still young. Not the way things are usually done here, but ours chose well." She smiles. "We came to appreciate each other as helpmates first, then friends, and then... well, you know how it goes." There's a hint of a blush below the stripe of face paint.
 [ZH] “卡鲁是个好人。他在我外出打猎时悉心照料子女并努力维持家庭。
 
-“我们的父母在我们很小的时候就给我们订了亲。我们不像那种一般地定亲，我们的选择是非常正确的。”她笑了笑。“我们开始只是互相帮忙，然后成为了朋友，再然后……好吧，你也知道后来怎么样了。”她的脸微微泛红。</DefaultText>
+“我们的父母在我们很小的时候就给我们订了亲。你们这儿不兴父母包办婚事，不过我们两家的长辈眼光都挺好。”她笑了笑。“我们开始只是互相帮忙，然后成为了朋友，再然后……好吧，你也知道后来怎么样了。”她的脸微微泛红。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -520,7 +520,7 @@ A mischievous grin crinkles her eyes. "When my grandfather was a boy, the elder 
 "It's a good and respected position. To see so much of Naasitaq in the company of my friends and sisters... this is one of the pleasures of life in Massuk."
 [ZH] “我是个远途猎手。我和其他一些女人穿越冻土地带去打猎。我们通常猎杀驯鹿和牛，不过也会寻找野兔和鸟。
 
-“那是个美好而又可敬的地方。看着这么多纳斯塔寇有那么多我的朋友和姐妹陪伴……这是马苏克生活里最开心的事之一。”</DefaultText>
+“这差事好，也受人敬重。能和朋友姐妹们一起走遍纳斯塔寇……这可是住在马苏克的一大乐事。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -541,7 +541,7 @@ A mischievous grin crinkles her eyes. "When my grandfather was a boy, the elder 
     <Entry>
       <ID>162</ID>
       <DefaultText>[EN] "That depends on the man or woman he's become. It's easiest when the rebirth happens in another village of Naasitaq, where the tradition is understood. Even in the White that Wends and the southern islands of the Deadfire Archipelago, people understand this custom and will welcome you politely enough, even if their souls do not remember." 
-[ZH] “那要取决于他或她是个怎样的人，在纳斯塔寇的其他村子里，重生这种事很容易发生，因为大家都了解纳斯塔寇的传统。即使是在亡焰列岛的若移冰地和南部的小岛上，人们也了解这个传统，也会很有礼貌地欢迎你，虽然他们的灵魂不会记得。”</DefaultText>
+[ZH] “那要取决于他或她是个怎样的人，要是转生在纳斯塔寇的其他村子，事情就好办了，因为大家都了解纳斯塔寇的传统。即使在若移冰地和亡焰列岛南部的岛屿上，人们也了解这个传统，也会很有礼貌地欢迎你，虽然他们的灵魂不会记得。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -624,9 +624,9 @@ A mischievous grin crinkles her eyes. "When my grandfather was a boy, the elder 
       <DefaultText>[EN] She shrugs. "Cold, but not as cold as the White that Wends. The few kith who visit Naasitaq find it... sparse. But there's plenty to sustain a village if you know where to look."
 
 She ticks the items off on her calloused fingers. "We get hides and meat from caribou, seals, and small whales. Bone, too, which makes fine bows and arrowheads."
-[ZH] 她耸耸肩。“挺冷的，但没有若移冰地那么冷。有少数几个去过纳斯塔寇的人发现那里……人烟稀少，不过如果你知道到该在哪里找人的话，还是有不少人足以维持一个村庄的。”
+[ZH] 她耸耸肩。“挺冷的，但没有若移冰地那么冷。有少数几个去过纳斯塔寇的人发现那里……人烟稀少，可只要知道去哪儿找吃的，养活一个村子绰绰有余。”
 
-她掰着麻木的手指，数了几样东西。“我们有驯鹿、海豹和小鲸鱼的皮和肉。也有骨头，可以用来制造弓和箭尖。”</DefaultText>
+她掰着满是老茧的手指，数了几样东西。“我们有驯鹿、海豹和小鲸鱼的皮和肉。也有骨头，可以用来制造弓和箭尖。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -676,7 +676,7 @@ She ticks the items off on her calloused fingers. "We get hides and meat from ca
 "I'm from an island to the far south called Naasitaq. I came here looking for a village elder, a man we knew as Persoq. I'm a hunter back home, so tracking someone wouldn't normally be a problem.
 
 "But Persoq's trail is cold, to say the least."
-[ZH] “长话要说了喔。”他耸耸肩，深吸了一口气。
+[ZH] “长话要说了喔。”她深吸一口气，双肩随之起伏。
 
 “我来自很南边的一座岛，叫纳斯塔寇。我是为了找一位部落长老才跑来这边的，我们知道他叫佩索克。我在家乡是猎人，照理说，追踪一个人不算难事。
 
@@ -687,7 +687,7 @@ She ticks the items off on her calloused fingers. "We get hides and meat from ca
     <Entry>
       <ID>181</ID>
       <DefaultText>[EN] She frowns, her hand falling from the knife. "Even in Naasitaq, I spend most of my time on the hunt. But then, it's easier to relish the hunt when I know I'll see my family enjoying our kill."
-[ZH] 她皱了皱眉，手离开了她的刀。“即使在纳斯塔寇，我也大部分时间都在打猎。不过，当我看到家人享受着我们的猎物时 ，我才会更享受狩猎的过程。”</DefaultText>
+[ZH] 她皱了皱眉，手离开了她的刀。“即使在纳斯塔寇，我也大部分时间都在打猎。不过，当我看到家人享受着我们的猎物时，我才会更享受狩猎的过程。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -888,7 +888,7 @@ As she holds it out to you, you feel wisps of sensation. Not quite memories, but
     <Entry>
       <ID>210</ID>
       <DefaultText>[EN] She shakes her head. "I spent a year circling the area, thinking the same thing. Got as far south as Ozia and as far north as Fleetbreaker Castle when I realized the figurine was going dark again. Same thing happened when I trekked through the White March and circled the bays to the west."
-[ZH] 她摇摇头。“我绕着这片地区转了一年，心里想着同样的事情。当我走到南边的奥齐亚以及北边的沉舟堡时，我发现雕像又会变得黑暗。在等我跋涉穿越白际山并绕了一圈去西部的港口后，又发生了同样的事。”</DefaultText>
+[ZH] 她摇摇头。“我绕着这片地区转了一年，心里想着同样的事情。当我走到南边的奥齐亚以及北边的沉舟堡时，我发现雕像又会变得黑暗。等我跋涉穿越白际山并绕了一圈去西部的港口后，又发生了同样的事。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -920,7 +920,7 @@ As she holds it out to you, you feel wisps of sensation. Not quite memories, but
 "I went to see this fellow and gave him the adra figurine. He made a big show of moaning and rolling his eyes, and after I'd given him five Golden Ducs to lift the Shroud, he told me to seek the crossroads in the field between the 'wolf's lair' and the 'twining trees.'"
 [ZH] “我在离开橘沼的路上，听说有一个游历的隐士可能可以看见灵魂。”她耸耸肩。“我知道这希望渺茫，但我又能有什么损失呢？
 
-“我去见了这个人，把魂珀雕像给了他。他装模作样地呻吟着，翻著白眼。在我给了他五枚金爵币以稍稍揭开‘门帷’之后，他告诉我去找位于‘狼穴’和‘孪生巨树’之间田野里的十字路口。”</DefaultText>
+“我去见了这个人，把魂珀雕像给了他。他装模作样地呻吟着，翻着白眼。在我给了他五枚金爵币以稍稍揭开‘门帷’之后，他告诉我去找位于‘狼穴’和‘孪生巨树’之间田野里的十字路口。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -970,7 +970,7 @@ As she holds it out to you, you feel wisps of sensation. Not quite memories, but
     <Entry>
       <ID>220</ID>
       <DefaultText>[EN] "He meant Twin Elms. I haven't been there yet, but I hear they have some especially memorable trees."
-[ZH] “他说的是双榆城。我还没去过，但是我听说他们有一些非常令人深刻的树。”</DefaultText>
+[ZH] “他说的是双榆城。我还没去过，听说那儿有几棵树壮观得很。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -1199,7 +1199,7 @@ As she holds it out to you, you feel wisps of sensation. Not quite memories, but
     <Entry>
       <ID>310</ID>
       <DefaultText>[EN] "It's a bitter thing to have come so far only to find that it was all for nothing. Somehow, I don't think we're any better off, knowing what we do." She gazes ruefully at the adra pillar.
-[ZH] “走了这么远的路，结果什么都没完成，这是很痛苦的事。而且不知为何，我不认为我们比以前好，也不认为我们会知道我们该怎么办。”她悲伤地看着魂珀柱。</DefaultText>
+[ZH] “走了这么远，到头来才发现全是徒劳，真叫人心寒。不知怎么的，我总觉得知道了这些，也没让我们好过多少。”她悲伤地看着魂珀柱。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>

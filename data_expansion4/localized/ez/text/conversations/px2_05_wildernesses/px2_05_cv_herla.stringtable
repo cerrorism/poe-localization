@@ -17,14 +17,14 @@ She turns towards you, and promptly jumps in surprise.
     <Entry>
       <ID>2</ID>
       <DefaultText>[EN] "Damn that Benno. I can't leave the cart alone, it'll only go and sink again."
-[ZH] ​“那该死的贝诺。我不能把这个货车留在这里，它肯定会再次溜走的。”</DefaultText>
+[ZH] ​“该死的本诺。我可不能丢下货车不管，不然它准得又陷进泥里。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
     <Entry>
       <ID>3</ID>
       <DefaultText>[EN] "Hey! Thanks for getting Benno back. He's been telling me how much of a help you were."
-[ZH] ​“嘿！谢谢你把贝诺找回来了。他跟我说你帮了很大的忙。”</DefaultText>
+[ZH] ​“嘿！谢谢你把本诺找回来了。他跟我说你帮了很大的忙。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -38,7 +38,7 @@ She turns towards you, and promptly jumps in surprise.
     <Entry>
       <ID>5</ID>
       <DefaultText>[EN] "All I need is for Benno to come stomping right on back. We're late enough as it is. Last thing I need is his damn tantrums."
-[ZH] ​“我现在唯一需要的就是把贝诺找回来。我们已经迟了。而我最不需要的，就是他那该死的臭脾气。”</DefaultText>
+[ZH] ​“我现在唯一需要的就是把本诺找回来。我们已经迟了。而我最不需要的，就是他那该死的臭脾气。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -59,7 +59,7 @@ She turns towards you, and promptly jumps in surprise.
     <Entry>
       <ID>8</ID>
       <DefaultText>[EN] "What happened with Benno?"
-[ZH] ​“贝诺怎么了？”</DefaultText>
+[ZH] ​“本诺怎么了？”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -94,7 +94,7 @@ She turns towards you, and promptly jumps in surprise.
     <Entry>
       <ID>13</ID>
       <DefaultText>[EN] "Well, sure. Might as well lighten our load. I'll try and get the worst of the muck off."
-[ZH] ​“唔，当然。这也能让我们轻松一些。我会清理掉那些没用的垃圾。”</DefaultText>
+[ZH] ​“当然。正好也能减点分量。我先把货上的烂泥擦一擦。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -108,7 +108,7 @@ She turns towards you, and promptly jumps in surprise.
     <Entry>
       <ID>15</ID>
       <DefaultText>[EN] "Blazes, where'd you come from? Haven't seen another soul on the road for a day at least."
-[ZH] ​“炽火哦，你是从哪来的？这条路上我至少一天都没看到过别的人了。”</DefaultText>
+[ZH] ​“见鬼，你从哪儿冒出来的？我在这路上至少有一天没见着人影了。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -122,7 +122,7 @@ She turns towards you, and promptly jumps in surprise.
     <Entry>
       <ID>17</ID>
       <DefaultText>[EN] "You're telling me. We were following the lamps, we thought, but one wrong push and the cart goes headlong into the muck."
-[ZH] ​“一点都没错。我们是打算跟着路灯走，结果一不小心，货车就翻到沟里去了。”</DefaultText>
+[ZH] ​“可不是嘛。我们还以为自己在跟着路灯走，结果稍微推偏了一点，车就一头栽进了烂泥里。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -143,7 +143,7 @@ She turns towards you, and promptly jumps in surprise.
     <Entry>
       <ID>20</ID>
       <DefaultText>[EN] "What didn't happen? He's a spiteful crab most days, but out here he's been downright intolerable."
-[ZH] ​“发生了什么？在平时，他就已经是个可恶的混蛋，但在这里，他干脆令人无法容忍了。”</DefaultText>
+[ZH] ​“你该问什么没发生！他平时脾气就坏得很，到了这儿更是叫人忍无可忍。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -178,7 +178,7 @@ She turns towards you, and promptly jumps in surprise.
     <Entry>
       <ID>25</ID>
       <DefaultText>[EN] "Ah, it's a nuisance, but I'll manage. What I need is for Benno to come to his senses and get back here! Hmph. Better chance of the sun falling out of the sky."
-[ZH] ​“啊，这是个麻烦事，不过我自己能解决。我现在需要的是让贝诺搞清状况回到这里！嗯。最好是在太阳落山前。”</DefaultText>
+[ZH] ​“嗐，是有点麻烦，不过我能应付。我就盼着本诺能想明白，赶紧回来！哼，怕是太阳从天上掉下来都比这有指望。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -234,21 +234,21 @@ She turns towards you, and promptly jumps in surprise.
     <Entry>
       <ID>33</ID>
       <DefaultText>[EN] "Just passing through. Or trying. We're headed to Stalwart with some goods for trade."
-[ZH] ​“我们只是经过这里。或者说我们是尝试通过这里。我们有些货物要到运到坚忍村去卖。”</DefaultText>
+[ZH] ​“我们只是路过。好吧，至少是想从这儿过去。我们要运些货到坚忍村去卖。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
     <Entry>
       <ID>34</ID>
       <DefaultText>[EN] "We were following the lamps. One wrong push and the cart goes headlong into the muck."
-[ZH] ​“我们是跟着路灯走的。结果一不小心，货车就翻到沟里去了。”</DefaultText>
+[ZH] ​“我们跟着路灯走，结果稍微推偏了一点，车就一头栽进了烂泥里。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
     <Entry>
       <ID>35</ID>
       <DefaultText>[EN] "Even if they tick you off, you aren't near as tempted to kick them in the head. Mostly."
-[ZH] ​“就算他们恼火了你，你也不至于因此就气得要去踹他们脑袋一脚吧。大多数时候。”</DefaultText>
+[ZH] ​“就算家里人惹你生气，你也不至于那么想往他们脑袋上踹一脚。大多数时候吧。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -302,7 +302,7 @@ She sighs.
     <Entry>
       <ID>42</ID>
       <DefaultText>[EN] "You've been a huge help. Here. It's from my personal stock. Figure you deserve this."
-[ZH] ​“你真是帮了大忙了。给，这是我的私藏的钱。它是你应得的。”</DefaultText>
+[ZH] ​“你可帮了大忙了。拿着，这是我私藏的好东西。你应得的。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -330,7 +330,7 @@ She sighs.
     <Entry>
       <ID>46</ID>
       <DefaultText>[EN] "Hey, there you are! Benno mentioned something about you saving his hide."
-[ZH] ​“嘿，你在这儿啊！贝诺跟我说了你救了他的事。”</DefaultText>
+[ZH] ​“嘿，你在这儿啊！本诺跟我说了你救了他的事。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -344,7 +344,7 @@ She sighs.
     <Entry>
       <ID>48</ID>
       <DefaultText>[EN] "Yeah, yeah. Benno's grateful, and so am I." 
-[ZH] ​“是啦，是啦。贝诺很感激你，我也是。”</DefaultText>
+[ZH] ​“是啦，是啦。本诺很感激你，我也是。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -383,7 +383,7 @@ She sighs. "I hope he's all right. This is no place to go wandering."
     <Entry>
       <ID>53</ID>
       <DefaultText>[EN] Herla stares at him, flummoxed.
-[ZH] ​赫拉看着他，他则显得有些狼狈。</DefaultText>
+[ZH] ​赫拉不知所措地盯着他。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -404,7 +404,7 @@ She sighs. "I hope he's all right. This is no place to go wandering."
     <Entry>
       <ID>56</ID>
       <DefaultText>[EN] Benno grunts and folds his arms.
-[ZH] ​贝诺架起胳膊嘟哝道。</DefaultText>
+[ZH] ​本诺哼了一声，抱起双臂。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>

@@ -6,14 +6,14 @@
     <Entry>
       <ID>1</ID>
       <DefaultText>[EN] A dwarf, clothed in but a few straps of fur, puffs up his bared chest with every drag from his pipe.
-[ZH] ​一个穿着区区几缕皮毛的矮人，每吸一口烟，就鼓起露出的胸膛。</DefaultText>
+[ZH] ​这矮人身上只围了几条毛皮。每吸一口烟斗，他赤裸的胸膛就高高鼓起。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
     <Entry>
       <ID>2</ID>
       <DefaultText>[EN] "What's on your mind?"
-[ZH] ​“你想要什么呢？”</DefaultText>
+[ZH] ​“有什么心事？”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -55,7 +55,7 @@
     <Entry>
       <ID>8</ID>
       <DefaultText>[EN] "Enjoying the fine weather. Just a bit longer." He smiles, letting a cloud of smoke and frosted breath escape through his teeth.
-[ZH] ​“我正在享受这好天气。再待一会儿。”他笑着，吐了一口烟，并呼出一口气。</DefaultText>
+[ZH] ​“享受这好天气呗。再待一小会儿。”他咧嘴笑了，烟雾混着白气从齿间逸出。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -83,14 +83,14 @@
     <Entry>
       <ID>12</ID>
       <DefaultText>[EN] "My mistress had business with the Ondrites. We'll be off, soon as she's done at the abbey."
-[ZH] ​“我的女主人和月神教信徒做生意，等她完工后我们就离开。”</DefaultText>
+[ZH] ​“我的女主人有事要找月神教信徒。等她办完修道院里的事，我们就走。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
     <Entry>
       <ID>13</ID>
       <DefaultText>[EN] "Far as I know, straight this way. The middle path on the right, with the ruined arch. If they let you in, 'course. Ondrites are none too friendly but to their own."
-[ZH] ​“据我所知，从这儿直走。右边中间的这条路，有废弃拱门的那个，当然，前提是如果他们让你进去的话。月神教信徒只对自己人友好。”</DefaultText>
+[ZH] ​“我只知道从这儿直走，走右边中间那条路，就是有座破拱门的那条。当然，得看他们肯不肯放你进去。月神教信徒只对自己人和气。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -117,16 +117,16 @@ He grunts.
       <DefaultText>[EN] "No, but it's an abbey, not a fortress. You can bet it's got holes, like any fat old monster. Supply passages, escape routes." 
 
 He shrugs as if it were a matter of course.
-[ZH] ​“不知道，不过那是修道院，又不是要塞。肯定有些洞吧，就像任何一个古老而肥大的怪物。补给信道、逃跑路线什么的。”
+[ZH] ​“不知道。不过那是修道院，又不是要塞。就跟那些又老又胖的怪物一样，身上准有几个窟窿。运补给的通道、逃生的暗道之类的。”
 
-他耸耸肩，就好像这是理所当然的一样。</DefaultText>
+他耸耸肩，仿佛这还用问。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
     <Entry>
       <ID>17</ID>
       <DefaultText>[EN] "Supply lines. Escape routes. Back doors. Just get in while no one's watching."
-[ZH] ​“补给信道。逃跑路线。后门。找个没人监视的地方进去就行了。”</DefaultText>
+[ZH] ​“运补给的通道，逃生的暗道，后门。趁没人注意溜进去就行。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -156,9 +156,9 @@ He shrugs as if it were a matter of course.
       <DefaultText>[EN] "My mistress went through the archway. Spoke to some guards there, then headed on."
 
 He bites down on his pipe with a sour expression.
-[ZH] ​“我的女主人通过了拱门，和一些守卫说了说话，然后继续前进。”
+[ZH] ​“我的女主人穿过拱门，跟那里的几个守卫说了几句话，就接着往里走了。”
 
-他的语气听起来酸溜溜的，然后继续把烟管放进嘴里。</DefaultText>
+他一脸不快地咬住烟斗。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -172,7 +172,7 @@ He bites down on his pipe with a sour expression.
     <Entry>
       <ID>23</ID>
       <DefaultText>[EN] He shrugs. "You got a look about you. Look like you need it."
-[ZH] ​他耸耸肩，“你明明看起来就很需要的样子。”</DefaultText>
+[ZH] ​他耸了耸肩。“瞧你那副模样，就知道你需要人搭把手。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -200,7 +200,7 @@ He bites down on his pipe with a sour expression.
     <Entry>
       <ID>27</ID>
       <DefaultText>[EN] "As if I'd stand here in plain view if I had some grand design of sneaking into their blazing church!"
-[ZH] ​“假如我已经有了某个了不起的计划，能偷偷溜进他们的该死的教堂，那我还会堂而皇之地傻站在这儿么！”</DefaultText>
+[ZH] ​“我要是真打算偷偷溜进他们那该死的教堂，还会站在这儿让人瞧个一清二楚？”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -209,16 +209,16 @@ He bites down on his pipe with a sour expression.
       <DefaultText>[EN] "And what's an abbey got that's worth hiding, anyway? Monks?"
 
 He grunts again and shakes his head and mutters something about if he were younger.
-[ZH] ​“再说了，一个修道院能有什么东西好隐藏的啊？僧侣们吗？”
+[ZH] ​“再说，修道院里有什么值得藏的？修士吗？”
 
-他有嘟哝着摇了摇头，然后抱怨着自己为什么不能年轻几岁。</DefaultText>
+他又哼了一声，摇摇头，嘴里嘟囔着什么要是再年轻几岁就好了。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
     <Entry>
       <ID>29</ID>
       <DefaultText>[EN] "Doubt we'll meet again. Any luck, my mistress will return soon."
-[ZH] ​“我们不知道还会不会见面，如果运气好，我的女主人应该很快就回来了吧。”</DefaultText>
+[ZH] ​“多半见不着了。运气好的话，我的女主人很快就会回来。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -239,14 +239,14 @@ He grunts again and shakes his head and mutters something about if he were young
     <Entry>
       <ID>32</ID>
       <DefaultText>[EN] "I'd be lying if I said I'd never explored one uninvited when I was too young to know better, helped myself to its relics."
-[ZH] ​“如果我说，我从没未经邀请就去过这种地方探险并顺走了其中的遗物，那我就是在撒谎了。那时候，我还很太年轻，不大懂事。”</DefaultText>
+[ZH] ​“年轻不懂事的时候，我也偷偷溜进过这种地方探险，顺手拿了几件圣物。要说没干过，那就是骗你了。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
     <Entry>
       <ID>33</ID>
       <DefaultText>[EN] "Let's just say if a certain war goddess has her way, I'll be living my next life as a dungroll bug."
-[ZH] ​“这么说吧，假如某位战争女神找到她的道路，那我下辈子就去当一条粪虫。”</DefaultText>
+[ZH] ​“这么说吧，要是由某位战争女神说了算，我下辈子就得当只屎壳郎。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>

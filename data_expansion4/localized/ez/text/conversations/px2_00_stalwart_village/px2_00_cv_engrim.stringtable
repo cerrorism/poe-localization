@@ -6,7 +6,7 @@
     <Entry>
       <ID>1</ID>
       <DefaultText>[EN] Engrim nods at you and smiles in recognition.
-[ZH] ​英格利姆朝你点头微笑致谢。</DefaultText>
+[ZH] ​英格利姆认出了你，微笑着朝你点头。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -34,7 +34,7 @@
     <Entry>
       <ID>5</ID>
       <DefaultText>[EN] "Poor girl's lonely. The only other children in town are a few years older, and the others that would have been her age were all Hollowborn." He shakes his head.
-[ZH] ​“可怜的姑娘太孤单了。镇上唯一的其他孩子比她年长几岁，剩下的跟她同龄的都是空婴。”他摇摇头。</DefaultText>
+[ZH] ​“可怜的姑娘太孤单了。镇上仅有的几个孩子都比她大几岁，本该和她同龄的那些孩子却全是空婴。”他摇摇头。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -62,7 +62,7 @@
     <Entry>
       <ID>9</ID>
       <DefaultText>[EN] "I'm not sure what I'm looking at, to be honest." He blinks and turns the drawing to hold it right-side up. "That makes more sense, I think. A cave and some... trees? No, those must be the adra stones, out by Whitestone Hollow. I think there's a cave not far from there."
-[ZH] ​“说实话我不太清楚我在看的是什么东西。”他眨了眨眼，把图转了转，拿着正确的方向向上。“那看起来更讲得通些，我觉得。一个山洞和一些……树？不，那些肯定是魂珀石柱，从白石湖冒出来的。我想在那里不远处有一个山洞。”</DefaultText>
+[ZH] ​“说实话我不太清楚我在看的是什么东西。”他眨了眨眼，把画倒过来拿正。“那看起来更讲得通些，我觉得。一个山洞和一些……树？不，那些肯定是魂珀石柱，就在白石湖附近。我想在那里不远处有一个山洞。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -76,14 +76,14 @@
     <Entry>
       <ID>11</ID>
       <DefaultText>[EN] "Our doors are always open and our forge always alight. How may I help?"
-[ZH] ​“我们的门通常是开着的，我们的锻炉通常都是燃着的。我能帮上什么忙吗？”</DefaultText>
+[ZH] ​“我们的大门始终敞开，锻炉的火永不熄灭。我能帮上什么忙吗？”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
     <Entry>
       <ID>12</ID>
       <DefaultText>[EN] "Ah, the kindler of the White Forge. We owe you a great debt for the industry and faith you've restored here."
-[ZH] ​“啊，白铸炉那的生火者。对于你在这里恢复的工业和信仰，我们都欠你一份很大的人情。”</DefaultText>
+[ZH] ​“啊，点燃白铸炉的人。你让这里的锻造业和信仰重获新生，我们欠你一份大人情。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -125,7 +125,7 @@
     <Entry>
       <ID>18</ID>
       <DefaultText>[EN] "If such a thing were possible, as Masca obviously believes, I'd be interested in seeing how things turn out."
-[ZH] ​“如果这样的事情是可能的话，就像玛斯卡显然相信的，我会乐意看到事情最终变成怎样。”</DefaultText>
+[ZH] ​“玛斯卡显然相信这法子管用。要是真能办到，我倒很想看看结果如何。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -160,7 +160,7 @@
     <Entry>
       <ID>23</ID>
       <DefaultText>[EN] "I lead this temple and guide the acolytes in matters both spiritual and mundane." He indicates the forge and anvils. "Worshippers of other gods pray or meditate. We Abydonians venerate our god through the act of smithing."
-[ZH] ​“无论是在灵魂层面还是在世俗层面的事务上，我都领导神殿，指引助祭。”他指出锻炉和铁砧。“其他神明的崇拜者祈祷或者冥想。我们亚拜登信徒用锻造的行动来显示我们对神明的尊敬。”</DefaultText>
+[ZH] ​“我主持这座神殿，指导助祭们修行，也教他们处理日常事务。”他指了指锻炉和铁砧。“其他神明的崇拜者祈祷或者冥想。我们亚拜登信徒用锻造的行动来显示我们对神明的尊敬。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>

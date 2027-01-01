@@ -93,14 +93,14 @@ As you drop to the ground, your movement catches his attention, and he turns in 
 A moment's observation reveals the man is snoring, deep asleep. You creep forward to unbar the gate.
 [ZH] ​你得以窥见夜色掩映下的营地轮廓——以及不远处的守卫。
 
-片刻的观察显示，那个人正在打鼾，睡得很熟。你悄悄上前去打开大门。</DefaultText>
+片刻的观察显示，那个人正在打鼾，睡得很熟。你悄悄上前抽开门闩。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
     <Entry>
       <ID>11</ID>
       <DefaultText>[EN] [Throw a grappling hook up onto the roof.]
-[ZH] ​[扔抓钩上屋顶]</DefaultText>
+[ZH] ​[将抓钩抛上塔顶]</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -111,7 +111,7 @@ A moment's observation reveals the man is snoring, deep asleep. You creep forwar
 A moment's observation reveals the man is snoring, deep asleep. You creep forward to unbar the gate.
 [ZH] ​你得以窥见夜色掩映下的营地轮廓——以及不远处的守卫。
 
-片刻的观察显示，那个人正在打鼾，睡得很熟。你悄悄上前去打开大门。</DefaultText>
+片刻的观察显示，那个人正在打鼾，睡得很熟。你悄悄上前抽开门闩。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -122,7 +122,7 @@ A moment's observation reveals the man is snoring, deep asleep. You creep forwar
 You creep forward to unbar the gate.  
 [ZH] ​你退回瞭望塔的阴影中，一动不动。守卫对大门草草一瞥，然后转过头去。
 
-你悄悄上前去打开大门。</DefaultText>
+你悄悄上前抽开门闩。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -131,9 +131,9 @@ You creep forward to unbar the gate.
       <DefaultText>[EN] You grip the rope and begin the climb, making your way up and into the watchtower.
 
 From there, it's a matter of descending the far wall to the ground once more.
-[ZH] ​你握住绳索开始攀登，成功爬进瞭望塔之中。
+[ZH] ​你抓紧绳子，攀进了哨塔。
 
-接着再沿着内墙而下，落地于筑垒之内。</DefaultText>
+接下来只要顺着墙的另一边爬回地面，就能进入堡垒。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -184,9 +184,9 @@ From there, it's a matter of descending the far wall to the ground once more.
       <DefaultText>[EN] [Specified 0] grips the rope and begins the climb, clambering up and into the watchtower.
 
 Soon, [Specified 0] is maneuvering down the other side of the wall, inside the fort.
-[ZH] ​[Specified 0]握住绳索开始攀登，成功爬进瞭望塔之中。
+[ZH] ​[Specified 0]抓紧绳子，攀进了哨塔。
 
-很快，[Specified 0]降落到墙的另一边，进入了筑垒。</DefaultText>
+不一会儿，[Specified 0]便顺着墙的另一边往下爬，进入了堡垒。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -195,9 +195,9 @@ Soon, [Specified 0] is maneuvering down the other side of the wall, inside the f
       <DefaultText>[EN] From there, [Specified 0] has a glimpse of the bustling camp - and of the guard, posted some short distance away. 
 
 As [Specified 0] drops to a crouch, the movement catches the guard's attention, and he turns in [Specified 0]'s direction.
-[ZH] ​在那[Specified 0]得以窥见热闹的营地——以及不远处的守卫。
+[ZH] ​从这里，[Specified 0]能看见忙碌的营地，还有不远处站岗的守卫。
 
-当[Specified 0]落下蹲着，动作引起守卫的注意，他转身朝向[Specified 0]。</DefaultText>
+[Specified 0]落地时蹲下了身子。这动静惊动了守卫，他转身朝[Specified 0]望来。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -208,7 +208,7 @@ As [Specified 0] drops to a crouch, the movement catches the guard's attention, 
 The man is snoring, fast asleep. [Specified 0] creeps forward to unbar the gate.
 [ZH] ​在那[Specified 0]得以窥见夜色掩映下的营地轮廓——以及不远处的守卫。
 
-那个人正在打鼾，睡得很熟。[Specified 0]悄悄上前去打开大门。</DefaultText>
+那个人正在打鼾，睡得很熟。[Specified 0]悄悄上前抽开门闩。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -219,7 +219,7 @@ The man is snoring, fast asleep. [Specified 0] creeps forward to unbar the gate.
 The man is snoring, fast asleep. [Specified 0] creeps forward to unbar the gate.
 [ZH] ​在那[Specified 0]得以窥见夜色掩映下的营地轮廓——以及不远处的守卫。
 
-那个人正在打鼾，睡得很熟。[Specified 0]悄悄上前去打开大门。</DefaultText>
+那个人正在打鼾，睡得很熟。[Specified 0]悄悄上前抽开门闩。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -237,7 +237,7 @@ The man is snoring, fast asleep. [Specified 0] creeps forward to unbar the gate.
 You rush to unbar the gate as he shouts for reinforcements behind you.
 [ZH] ​你退回瞭望塔的阴影中，但是守卫立刻发现了你。
 
-守卫在你后面大声调用增援，你快速冲出去打开门。</DefaultText>
+守卫在你后面大声呼救，你冲上前抽开门闩。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -271,9 +271,9 @@ While the gap would be too small for larger kith, you suspect that you might jus
       <DefaultText>[EN] You clamber up towards the gap in the posts.
 
 After a good deal of squirming, you manage to get your torso past, and the rest follows.
-[ZH] ​你爬向木桩上的缺口。
+[ZH] ​你爬到木桩之间的缺口处。
 
-经过许多的蠕动之后，你成功通过了躯干，接着是身体的剩余部分。</DefaultText>
+你扭动身子折腾了好一阵，总算把上身挤了过去，双腿也就跟着过去了。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -284,7 +284,7 @@ After a good deal of squirming, you manage to get your torso past, and the rest 
 You rush to unbar the gate as he shouts for reinforcements behind you.
 [ZH] ​但是你的脚步声在安静的夜晚格外响亮，几秒钟之后，你听到守卫猛然醒来。
 
-你快速冲出去打开门，守卫在你后面大声调用增援。</DefaultText>
+你冲上前抽开门闩，守卫在你后面大声呼救。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -295,7 +295,7 @@ You rush to unbar the gate as he shouts for reinforcements behind you.
 [Specified 0] creeps forward to unbar the gate.
 [ZH] ​[Specified 0]退回瞭望塔的阴影中，一动不动。守卫对大门草草一瞥，然后转过头去。
 
-[Specified 0]悄悄上前去打开大门。</DefaultText>
+[Specified 0]悄悄上前抽开门闩。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -306,7 +306,7 @@ You rush to unbar the gate as he shouts for reinforcements behind you.
 [Specified 0] rushes to unbar the gate as the guard shouts for reinforcements.
 [ZH] ​[Specified 0]退回瞭望塔的阴影中，但是太迟了。
 
-守卫调用增援，[Specified 0]快速冲出去打开大门。</DefaultText>
+守卫呼叫增援，[Specified 0]赶紧冲上前抽开门闩。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -317,7 +317,7 @@ You rush to unbar the gate as he shouts for reinforcements behind you.
 [Specified 0] rushes to unbar the gate as the guard shouts for reinforcements.
 [ZH] ​但是[Specified 0]脚步声在安静的夜晚格外响亮，几秒钟之后，守卫突然醒来。
 
-守卫调用增援，[Specified 0]快速冲出去打开大门。</DefaultText>
+守卫呼叫增援，[Specified 0]赶紧冲上前抽开门闩。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -338,14 +338,14 @@ You rush to unbar the gate as he shouts for reinforcements behind you.
     <Entry>
       <ID>41</ID>
       <DefaultText>[EN] Who will undergo the transformation?
-[ZH] ​将谁变形？</DefaultText>
+[ZH] ​谁来接受变形？</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
     <Entry>
       <ID>42</ID>
       <DefaultText>[EN] Consider who will cast it.
-[ZH] ​谁来施法。</DefaultText>
+[ZH] ​想想该让谁来施法。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -475,7 +475,7 @@ The gap underneath is similarly large, and your little hooves carry you under an
     <Entry>
       <ID>60</ID>
       <DefaultText>[EN] The transformation doesn't last long, and you come back to your own shape in an undignified sprawl in the snow. 
-[ZH] ​变形没有持续太久，你变回了自己的样子，在雪里不太体面地躺着。</DefaultText>
+[ZH] ​法术没维持多久。你变回原形，狼狈地趴在雪地上。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>

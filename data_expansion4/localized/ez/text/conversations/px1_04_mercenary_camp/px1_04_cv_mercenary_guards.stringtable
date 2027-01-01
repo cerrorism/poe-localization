@@ -24,7 +24,7 @@ One of the guards takes a step forward. She looks you up and down with a sneer.
     <Entry>
       <ID>3</ID>
       <DefaultText>[EN] [Attack] "We'll see about that." 
-[ZH] ​[攻击]“我们就会看到了。”</DefaultText>
+[ZH] ​[攻击]“那就走着瞧。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -38,7 +38,7 @@ One of the guards takes a step forward. She looks you up and down with a sneer.
     <Entry>
       <ID>7</ID>
       <DefaultText>[EN] "For starters, I've got orders to put a sword through your gut if you don't turn around and run back home."
-[ZH] ​“首先，我接到了命令，如果你不掉头回家的话，就把剑插在你的内脏上。”</DefaultText>
+[ZH] ​“首先，我接到了命令，如果你不掉头回家的话，就一剑捅穿你的肚子。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -53,7 +53,7 @@ One of the guards takes a step forward. She looks you up and down with a sneer.
       <ID>9</ID>
       <DefaultText>[EN] "Wait... Caed Nua? You're the one claimed that cursed keep?" 
 The guard sizes you up again. This time she looks concerned.
-[ZH] ​“等一下……努亚堡？你就是宣称那个被诅咒的要塞是自己的人？”
+[ZH] ​“等一下……努亚堡？你就是接管了那座闹鬼要塞的人？”
 
 那守卫又打量了你一番。这一次她看上去有些担忧。</DefaultText>
       <FemaleText/>
@@ -75,7 +75,7 @@ The guard sizes you up again. This time she looks concerned.
       <DefaultText>[EN] "Sorry, m'Lord. I'm sure the Commander will take good care of Caed Nua for you."
 [ZH] ​“对不起，领主大人。我很确信指挥官会替你好好照顾努亚堡的。”</DefaultText>
       <FemaleText>[EN] "Sorry, m'Lady. I'm sure the Commander will take good care of Caed Nua for you."
-[ZH] “对不起，我的女士。我很确信指挥官会替你好好照顾努亚堡的。”</FemaleText>
+[ZH] “对不起，领主大人。我很确信指挥官会替你好好照顾努亚堡的。”</FemaleText>
       <GenderNeutralText/>
     </Entry>
     <Entry>
@@ -106,7 +106,7 @@ The guard sizes you up again. This time she looks concerned.
 The guards keep wary watch as you step away.
 [ZH] ​“我想也是。走开吧，不然我可就不得不把你刺穿了。”
 
-守卫们在你离开时谨慎的监视着你。</DefaultText>
+守卫们在你离开时警惕地注视着你。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -155,7 +155,7 @@ The guards keep wary watch as you step away.
     <Entry>
       <ID>29</ID>
       <DefaultText>[EN] "Maybe you should take this up with the Crucible Knights."
-[ZH] ​“也许你该把这番话也用来评价坩埚骑士。”</DefaultText>
+[ZH] ​“也许你该去跟坩埚骑士谈谈这事。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -195,7 +195,7 @@ The guards keep wary watch as you step away.
 The guard grins, but there's a hint of nervousness in her features.
 [ZH] ​“等一下……努亚堡？你是说你就是所有人都在讨论的那个人？拯救孤儿，打击强盗等等？”
 
-守卫微微一笑，但是她脸上漏出了些许紧张。</DefaultText>
+守卫微微一笑，但是她脸上露出一丝紧张。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -206,14 +206,14 @@ The guard grins, but there's a hint of nervousness in her features.
 The guard grins, but there's a hint of nervousness in her features.
 [ZH] ​“等一下……努亚堡？你的意思是你就是所有人都在讨论的那个人？他们说你从来不会从一场战斗中撤退。”
 
-守卫微微一笑，但是她脸上漏出了些许紧张。</DefaultText>
+守卫微微一笑，但是她脸上露出一丝紧张。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
     <Entry>
       <ID>36</ID>
       <DefaultText>[EN] "I doubt the Torn Bannermen wish to tangle with Dunryd Row."
-[ZH] ​“我很怀疑裂旗团会想跟遁亚路发生冲突吧。”</DefaultText>
+[ZH] ​“裂旗团应该不想招惹遁亚路吧。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -231,7 +231,7 @@ The guard grins, but there's a hint of nervousness in her features.
 The guard laughs, but the sound trails off awkwardly.
 [ZH] ​“等一下……你就是所有人都在讨论的那个人？我们中的一些小伙子都被你激励了。绝不留情，等等等等……”
 
-守卫笑了起来，但是声音尴尬的减弱了。</DefaultText>
+守卫笑了起来，但是笑声渐渐停了，显得有些尴尬。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -240,7 +240,7 @@ The guard laughs, but the sound trails off awkwardly.
       <DefaultText>[EN] "Let me pass. I'm the Lord of Caed Nua."
 [ZH] ​“让我过去。我是努亚堡的领主。”</DefaultText>
       <FemaleText>[EN] "Let me pass. I'm the Lady of Caed Nua."
-[ZH] “让我过去。我是努亚堡的女主人。”</FemaleText>
+[ZH] “让我过去。我是努亚堡的女领主。”</FemaleText>
       <GenderNeutralText/>
     </Entry>
     <Entry>
@@ -248,7 +248,7 @@ The guard laughs, but the sound trails off awkwardly.
       <DefaultText>[EN] "You do realize you're speaking to the Lord of Caed Nua?" 
 [ZH] ​“你有没有意识到你正在和努亚堡的领主说话？”</DefaultText>
       <FemaleText>[EN] "You do realize you're speaking to the Lady of Caed Nua?" 
-[ZH] “你有没有意识到你正在和努亚堡的女主人说话？”</FemaleText>
+[ZH] “你有没有意识到你正在和努亚堡的女领主说话？”</FemaleText>
       <GenderNeutralText/>
     </Entry>
     <Entry>

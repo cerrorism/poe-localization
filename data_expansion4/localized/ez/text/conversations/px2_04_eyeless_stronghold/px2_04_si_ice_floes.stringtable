@@ -10,11 +10,11 @@
 Despite their unstable positions, the floes are packed tightly enough that it's possible you could leap across the span. 
 
 Still, anyone short on grace and balance stands a good chance of sliding off the ice and into the frigid water.
-[ZH] ​一组浮冰分隔着两片更大的冰原。这些浮冰不断搅动着水并互相碰撞，发出不规则的卡嚓声。
+[ZH] ​两片大冰层之间散布着一带浮冰。浮冰不断搅动湖水，相互碰撞，不时发出咔嚓声。
 
-尽管它们的位置不稳定，浮冰们却足够紧密，以至于你有可能跳过这段距离。
+浮冰虽不稳，却挤得很紧，或许可以一路跳到对岸。
 
-不过，任何缺乏优雅和平衡的人，都很有可能从冰上滑下、掉进冰冷的水里。</DefaultText>
+不过，要是身手不够灵巧，掌握不好平衡，很可能会脚下一滑，掉进冰冷的湖水里。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -35,7 +35,7 @@ Still, anyone short on grace and balance stands a good chance of sliding off the
     <Entry>
       <ID>4</ID>
       <DefaultText>[EN] With careful deliberation and cautious movements, you reach the other side safely.
-[ZH] ​通过仔细的思考和谨慎的动作，你安全到达了对岸。</DefaultText>
+[ZH] ​你选好每一步的落脚点，小心翼翼地抵达了对岸。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -79,9 +79,9 @@ Still, anyone short on grace and balance stands a good chance of sliding off the
       <DefaultText>[EN] As you work your magic, the water between the floes crystallizes into a sturdy lattice of clear ice. 
 
 Given the size of the floes, it is unlikely to keep the whole span stable for long. In fact, you can already hear a few of the larger pieces creaking against their temporary moorings.
-[ZH] ​随着你施法，浮冰之间的水结晶成了坚固、清澈的冰之晶格。
+[ZH] ​你施展魔法，浮冰间的水凝成坚固的透明冰网。
 
-鉴于浮冰的大小，不大可能保持整个距离稳定很长时间。事实上，你已经可以听到几块较大的浮冰卡吱作响，就要失去其临时的停泊状态了。</DefaultText>
+浮冰这么大，这张冰网恐怕撑不了多久。你已经能听到几块大浮冰挤压冰网时发出的嘎吱声了。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -102,7 +102,7 @@ Given the size of the floes, it is unlikely to keep the whole span stable for lo
     <Entry>
       <ID>14</ID>
       <DefaultText>[EN] The ice magic you used earlier to freeze the water between the floes has faded. The strait of shifting ice is now just as treacherous as when you arrived.
-[ZH] ​先前用来冻结浮冰之间的水的冰系魔法已经消失。移着位的浮冰海峡现在和你刚到达时那样危险。</DefaultText>
+[ZH] ​先前冻住浮冰间湖水的魔法已经消退。这片水道上浮冰涌动，又和你刚来时一样危险了。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -123,7 +123,7 @@ Given the size of the floes, it is unlikely to keep the whole span stable for lo
     <Entry>
       <ID>19</ID>
       <DefaultText>[EN] [Specified 0] paddles over to the edge of the ice sheet and emerges, wet and shivering, to rejoin the rest of the party.
-[ZH] ​[Slot 0]划着水到冰原的边缘，爬了起来，浑身湿透，发着抖，再次加入队伍。</DefaultText>
+[ZH] ​[Specified 0]游到冰层边缘，爬出水面，浑身湿透，打着哆嗦回到队伍中。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -134,11 +134,11 @@ Given the size of the floes, it is unlikely to keep the whole span stable for lo
 The ice's turn is surprisingly swift and violent, sending your leg straight down into the water. The rest of your body follows. 
 
 You narrowly avoid being crushed by another chunk of ice, but do so at the cost of being momentarily submerged in the lake.
-[ZH] ​你安全的跨过两块浮冰，但一旦你的体重压上去，第三块浮冰就在脚下旋转。
+[ZH] ​你顺利跳过两块浮冰，可重心刚移到第三块上，它就在脚下转了起来。
 
-冰旋转得出奇的迅猛，把你的脚甩进湖里。你身体的其余部分也跟着掉下。
+浮冰转得又快又猛，你一条腿直直地落进水里，紧接着整个人也掉了下去。
 
-你勉强避免被另一块冰压碎，但却因此暂时被湖水淹没。</DefaultText>
+你险险避开了另一块差点把你碾碎的浮冰，代价是整个人在湖水里浸了片刻。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -159,21 +159,21 @@ You narrowly avoid being crushed by another chunk of ice, but do so at the cost 
     <Entry>
       <ID>23</ID>
       <DefaultText>[EN] Despite the intense cold, you're tough enough to resist its numbing effects. You swiftly pull yourself over to the edge of the far ice sheet and climb out. Though the cold air bites at your wet skin, you shrug it off.
-[ZH] ​虽然顶着严寒，你的身体足够强壮，能承受麻木的影响。你很快游到远处的冰原的边缘，并爬了出来。虽然冷空气咬着你湿漉漉的皮肤，你无所谓地把冰碴子抖了下来。</DefaultText>
+[ZH] ​湖水冰冷刺骨，好在你体格强健，手脚并未冻僵。你迅速游到对岸的冰层边缘，攀了上去。寒风刮在湿透的皮肤上，疼得像刀割，你却毫不在意。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
     <Entry>
       <ID>24</ID>
       <DefaultText>[EN] Despite the intense cold, [Specified 0] is tough enough to resist its numbing effects and swiftly swims to the edge of the far ice sheet to rejoin you.
-[ZH] ​虽然顶着严寒，[Slot 0]的身体足够强壮，能承受麻木的影响，并迅速游到远处的冰原的边缘重新加入你们。</DefaultText>
+[ZH] ​湖水冰冷刺骨，好在[Specified 0]体格强健，手脚并未冻僵，很快便游到对岸的冰层边缘与你会合。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
     <Entry>
       <ID>25</ID>
       <DefaultText>[EN] Despite the intense cold, [Specified 0] is tough enough to resist its numbing effects and swiftly swims to the edge of the far ice sheet to rejoin you.
-[ZH] ​虽然顶着严寒，[Slot 0]的身体足够强壮，能承受麻木的影响，并迅速游到远处的冰原的边缘重新加入你们。</DefaultText>
+[ZH] ​[Specified 0]体格强健，顶住了刺骨的严寒，手脚仍然灵活，很快便游到对面浮冰的边缘，与你会合。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -208,7 +208,7 @@ You narrowly avoid being crushed by another chunk of ice, but do so at the cost 
     <Entry>
       <ID>30</ID>
       <DefaultText>[EN] Despite the intense cold, [Specified 0] is tough enough to resist its numbing effects and swiftly swims to the edge of the far ice sheet to rejoin you.
-[ZH] ​虽然顶着严寒，[Slot 0]的身体足够强壮，能承受麻木的影响，并迅速游到远处的冰原的边缘重新加入你们。</DefaultText>
+[ZH] ​[Specified 0]体格强健，顶住了刺骨的严寒，手脚仍然灵活，很快便游到对面浮冰的边缘，与你会合。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>

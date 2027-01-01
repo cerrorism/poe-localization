@@ -31,7 +31,7 @@
 He frowns. "Of course, there's baggage, as well. Our imperial past is still fresh in the minds of many, as you may have noticed here."
 [ZH] “我已经离开了一年多了，但是我想我永远会把聚鹿的森林和原野视为故乡。我们有着数千年的历史和传统，这让我们有一种尊严感和责任感。”
 
-他皱起眉头。“当然了，还有包袱。我们帝国的过去仍然在许多人的心中记忆犹新，正如你在这里注意到的那样。”</DefaultText>
+他皱起眉头。“当然了，还有包袱。许多人对我们帝国的过往仍记忆犹新，正如你在这里注意到的那样。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -86,7 +86,7 @@ He frowns. "Of course, there's baggage, as well. Our imperial past is still fres
       <DefaultText>[EN] "My father was a strict man. He expected the best from his only child, and he didn't tolerate failure." His face becomes drawn. 
 
 "At times he could be rather... adamant. Particularly when he'd been drinking. Iselmyr manifested on one such occasion. To be honest, I don't remember the specifics. Only that he was more careful with me after that."
-[ZH] “我父亲是一个严厉的人，他对自己的独子望子成龙，而且他不能容忍失败。”他的脸变得阴沉起来。
+[ZH] “我父亲是一个严厉的人，他对我这个独子寄予厚望，而且他不能容忍失败。”他的脸变得阴沉起来。
 
 “有时他会变得相当……固执己见，尤其在他喝醉的时候。伊莎弥儿就是在这样的一次场合中显现的。说实话，我不记得具体的细节。我只记得在那之后，他就待我很小心了。”</DefaultText>
       <FemaleText/>
@@ -106,7 +106,7 @@ He frowns. "Of course, there's baggage, as well. Our imperial past is still fres
 He steeples his fingers. "I've gotten accustomed enough to keeping my thoughts to myself, anyway."
 [ZH] “这里的人都很随性，但也比较冲动。”他嘴角勾起一抹苦笑。“他们比较在意别人是否冒犯了他们，而不是自己的职责。不过，只要你不去招惹他们，相处起来倒也不难。”
 
-他交叠起手指。“反正，我都习惯把自己的想法藏在心里了。”</DefaultText>
+他将双手指尖相抵。“反正，我都习惯把自己的想法藏在心里了。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -127,14 +127,14 @@ He steeples his fingers. "I've gotten accustomed enough to keeping my thoughts t
     <Entry>
       <ID>18</ID>
       <DefaultText>[EN] "So. Now you understand a little more about Iselmyr."
-[ZH] “所以，你现在对伊莎弥儿有多了解一点了吧。”</DefaultText>
+[ZH] “所以，你现在对伊莎弥儿又多了解了一点吧。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
     <Entry>
       <ID>19</ID>
       <DefaultText>[EN] He wrinkles his nose. "No thanks to that animancer. My spleen? Black bile? Come on."
-[ZH] 他皱了皱鼻子。“多亏了那个铸魂师。我的脾脏？黑胆汁？得了吧。”</DefaultText>
+[ZH] 他皱了皱鼻子。“这可不是那个铸魂师的功劳。我的脾脏？黑胆汁？得了吧。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -169,7 +169,7 @@ He steeples his fingers. "I've gotten accustomed enough to keeping my thoughts t
     <Entry>
       <ID>24</ID>
       <DefaultText>[EN] "That's true. People are too easily led."
-[ZH] “这倒是真的。人们很容易被带头。”</DefaultText>
+[ZH] “这倒是真的。人太容易被牵着鼻子走了。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -211,7 +211,7 @@ He steeples his fingers. "I've gotten accustomed enough to keeping my thoughts t
     <Entry>
       <ID>30</ID>
       <DefaultText>[EN] "I don't know. I think you'd be more pleasant without your spleen."
-[ZH] “我不知道。我觉得你脾脏切除后会更愉快。”</DefaultText>
+[ZH] “我不知道。我倒觉得切了脾，你的脾气会好些。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -313,14 +313,14 @@ He steeples his fingers. "I've gotten accustomed enough to keeping my thoughts t
     <Entry>
       <ID>44</ID>
       <DefaultText>[EN] "A ceremonial marriage between folk and elf. Because the Aedyre mainland has historically been split between the two races, we have many institutions that are designed to normalize relations. Our monarchy is headed by folk, but an elven consort rules alongside the reigning fercönyng or mecwyn. This is the most prominent example of haemneg."
-[ZH] “凡人和精灵之间的婚姻仪式。因为聚鹿大陆历来就被两个种族分割，我们有很多机制来使关系正常化。我们的王国是由凡人领导的，而一个精灵的配偶与掌权的至尊王会与其共同执政。这是盟姻最显著的例子。”</DefaultText>
+[ZH] “凡人和精灵之间一种仪式性的婚姻。因为聚鹿大陆历来就被两个种族分割，我们有很多机制来使关系正常化。我们的王国是由凡人领导的，在位的至尊王会与一位精灵配偶共同执政。这是盟姻最显著的例子。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
     <Entry>
       <ID>45</ID>
       <DefaultText>[EN] "In many cases, a haemneg allows two households to pool resources. Among the aristocracy, haemnegs consolidate power. Sometimes, as in my mother's case, a haemneg is a means for a noble to add another administrator to his or her household. Consorts are received with almost the same level of respect as their noble counterparts, which can be extremely useful."
-[ZH] “在许多情况下，一场盟姻会使两个家庭共享资源。在贵族中，盟姻会巩固权力。有时候，比如我母亲的情况，盟姻是种贵族向他或她的家庭新增另一个管理人的手段。配偶得到几乎相当于自己对象的贵族级别的尊重，这可是非常有用的。”</DefaultText>
+[ZH] “在许多情况下，一场盟姻会使两个家庭共享资源。在贵族中，盟姻会巩固权力。有时候，比如我母亲的情况，盟姻能让贵族为自家添一位管事。配偶享有的尊荣几乎与贵族本人无异，这可是非常有用的。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -334,21 +334,21 @@ He steeples his fingers. "I've gotten accustomed enough to keeping my thoughts t
     <Entry>
       <ID>47</ID>
       <DefaultText>[EN] "He had a problem with my mother's haemneg. Even though they agreed upon it long ago, that the financial benefits would be considerable, that it was little different from his role as the erl's steward, it ate at him. And so he drank and raged. When she was home, he raged at her, and when she wasn't, he raged at me."
-[ZH] “我母亲的盟姻让他有了心结。即使他们很久以前就达成了一致，认为这能带来可观的的钱财收入，而且这跟他原本的伯爵总管这一角色没有什么不同，但这还是啃噬着他的心。于是，他酗酒，并暴躁易怒。当母亲在家时，父亲冲她泄愤，如果她不在，那就冲我。”</DefaultText>
+[ZH] “我母亲的盟姻让他有了心结。即使他们很久以前就达成了一致，认为这能带来可观的收入，而且这跟他原本的伯爵总管这一角色没有什么不同，但这还是啃噬着他的心。于是，他酗酒，并暴躁易怒。当母亲在家时，父亲冲她泄愤，如果她不在，那就冲我。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
     <Entry>
       <ID>48</ID>
       <DefaultText>[EN] "More than anything, he wanted me to become an arcane knight in the service of his erl. I think he felt this would validate his chosen career and master. He... was a firm man, as you saw, but in the end, I became a successful wizard, due in no small part to his strictness."
-[ZH] “他最希望我成为他子爵麾下的奥术骑士。我想他是想借此证明他选定的职业和主人是对的。他……正如你所见，是个严厉的人。但最后，我成了一名成功的法师，在很大程度上要归功于他的严格。”</DefaultText>
+[ZH] “他最希望我成为他侍奉的那位伯爵麾下的奥术骑士。我想他是想借此证明他选定的职业和主人是对的。他……正如你所见，是个严厉的人。但最后，我成了一名成功的法师，在很大程度上要归功于他的严格。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
     <Entry>
       <ID>49</ID>
       <DefaultText>[EN] "Nonsense. You accomplished that on your own, and you would have been fine without him pushing you."
-[ZH] “胡扯。那是你自己努力得来的，就算没有他逼你，你也能做的很好。”</DefaultText>
+[ZH] “胡扯。那是你自己努力得来的，就算没有他逼你，你也能做得很好。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -362,7 +362,7 @@ He steeples his fingers. "I've gotten accustomed enough to keeping my thoughts t
     <Entry>
       <ID>51</ID>
       <DefaultText>[EN] "My thoughts exactly. At this point, I can easily say that the skills I learned were worth the challenges."
-[ZH] “我完全同意。在这个时候，我可以毫不犹豫地说，我学到的技能是值得付出挑战的。”</DefaultText>
+[ZH] “我完全同意。在这个时候，我可以毫不犹豫地说，为了学到这些本事，吃那些苦很值得。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -432,14 +432,14 @@ He steeples his fingers. "I've gotten accustomed enough to keeping my thoughts t
     <Entry>
       <ID>61</ID>
       <DefaultText>[EN] "As it often is with such follies, I was young and directionless. The Leaden Key promised some of the structure I was lacking, and they offered me a future far removed from service to my father's erl."
-[ZH] “说来惭愧，那时我年轻气盛，又找不到人生方向。灰钥社的许诺填补了我心里的空白，还向我提供了一个远离我父亲子爵的未来。”</DefaultText>
+[ZH] “说来惭愧，那时我年轻气盛，又找不到人生方向。灰钥社的许诺填补了我心里的空白，还让我有机会摆脱为父亲那位伯爵效力的命运。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
     <Entry>
       <ID>62</ID>
       <DefaultText>[EN] "You've finally gotten control of Iselmyr. Do you feel any different?"
-[ZH] “你最终得到伊莎弥儿的控制权了。感觉有什么不同吗？”</DefaultText>
+[ZH] “你终于能控制住伊莎弥儿了。感觉有什么不同吗？”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -519,7 +519,7 @@ He smiles slowly. "It was a pleasant surprise to see that I was wrong."
       <DefaultText>[EN] "She was invited to join a haemneg with a landed thayn when I was very young. His estate was a five-day ride from our home in the Cythwood, so that was part of it."
 
 He gives you the smallest of frowns. "The real issue, however, was my father."
-[ZH] “当我很小的时候，她被邀请与一位有领地的子爵进行盟姻。他的庄园离我们在赛林的家只有五天的路，也是它的一部分。”
+[ZH] “当我很小的时候，她被邀请与一位有领地的子爵进行盟姻。从我们在赛林的家骑马去他的庄园得走五天，这也是母亲难得回家的原因之一。”
 
 你仿佛隐约看到他皱了一下眉。“然而，真正的问题，是我的父亲。”</DefaultText>
       <FemaleText/>
@@ -606,7 +606,7 @@ He shrugs. "As I said, it was a welcome departure from my father's plans, and af
     <Entry>
       <ID>85</ID>
       <DefaultText>[EN] His mouth twitches, and he frowns. "You're looking for the Leaden Key now, yes? If I were you, I'd want to know what they're after." His eyes narrow. "I expect the leads from the Acolyte should prove most helpful."
-[ZH] 他的嘴角抽动了一下，皱紧了眉头。“你在找灰钥社，对吧？如果我是你，我会想弄清楚他们在找什么。”他的眼睛瞇了起来。“我预计侍祭提供的线索会很有帮助。”</DefaultText>
+[ZH] 他的嘴角抽动了一下，皱紧了眉头。“你在找灰钥社，对吧？如果我是你，我会想弄清楚他们在找什么。”他眯起眼睛。“我预计侍祭提供的线索会很有帮助。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -655,7 +655,7 @@ He shrugs. "As I said, it was a welcome departure from my father's plans, and af
     <Entry>
       <ID>92</ID>
       <DefaultText>[EN] He looks back at the pillar. "But even if you send the souls somewhere specific now, who knows what the next turn of the Wheel will make of them? We can't really control what happens to them, [Player Name]. Nor should we try. I had to see the monster Thaos had become to realize that."
-[ZH] 他回头看着柱子。“但就算你现在把这些灵魂送到某个特定的地方，谁知道神轮会使他们在下一辈子变成什么？我们无法真正控制他们的命运，[Player Name]。我们也不应尝试控制。我在亲眼看到撒奥斯变成什么样的怪物，才意识到这一点。”</DefaultText>
+[ZH] 他回头看着柱子。“但就算你现在把这些灵魂送到某个特定的地方，谁知道神轮会使他们在下一辈子变成什么？我们无法真正控制他们的命运，[Player Name]。我们也不应尝试控制。直到亲眼见到撒奥斯变成了怎样的怪物，我才明白这一点。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -664,7 +664,7 @@ He shrugs. "As I said, it was a welcome departure from my father's plans, and af
       <DefaultText>[EN] He looks back at the pillar. "This is beyond either of us, [Player Name]. The certainty of the gods is a mercy. Power like this is a heavy burden - just look at how it crushed Thaos." 
 
 He levels his gaze at you. "Perhaps he was right to surrender it to Woedica."
-[ZH] 他回头看着柱子。“这不是你我能控制的事，[Player Name]。众神力量的绝对性是一种仁慈。这样的力量是一种沉重的负担——看看它是怎样压垮撒奥斯的就知道了。”
+[ZH] 他回头看着柱子。“这不是你我能控制的事，[Player Name]。有诸神替我们拿定主意，也是一种仁慈。这样的力量是一种沉重的负担——看看它是怎样压垮撒奥斯的就知道了。”
 
 他将目光投向你。“也许他将它交给娥狄卡是对的。”</DefaultText>
       <FemaleText/>
@@ -698,7 +698,7 @@ He levels his gaze at you. "Perhaps he was right to surrender it to Woedica."
     <Entry>
       <ID>97</ID>
       <DefaultText>[EN] "It's your decision, of course. And whatever you decide, I'm glad our paths crossed in Gilded Vale."
-[ZH] “取决于你自己，当然了。无论你做出什么决定的，我都很高兴当初在饰金谷遇到你。”</DefaultText>
+[ZH] “当然，这得由你决定。无论你做出什么决定，我都很高兴当初在饰金谷遇到你。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
