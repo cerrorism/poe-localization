@@ -58,3 +58,5 @@ missing_sc_report.txt
 # ── IDE / local tooling ───────────────────────────────────────────────────────
 .idea/
 .claude/
+
+/tools/poe-context/target/

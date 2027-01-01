@@ -1,5 +1,7 @@
 # EZ Localization Second-Pass Workflow
 
+主精校后的新增复检请按[剧情分支复检流程](CONTEXT_REVIEW.md)执行。
+
 This document defines the second-pass review workflow for EZ conversation files.
 
 It is the operating guide for future agents working on:

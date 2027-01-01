@@ -43,7 +43,7 @@
       <DefaultText>[EN] Kana Rua, an aumaua from the northern lands of Rauatai, has come to the Dyrwood in search of a sacred text, the Tanvii ora Toha, or Book of Virtues. After a long year's search, he believes that he has tracked the text to a tablet within the buried ruins beneath the keep of Caed Nua.
 
 He is eager to explore the ruins, and has asked for my assistance in doing so. Until then, he seems happy enough to accompany me on my travels - though he has sheepishly admitted that this is in part due to his being pursued by mysterious assailants.
-[ZH] 卡纳·露瓦，来自努瓦泰北部的海裔，来到鹿林寻找一本神圣的经文《谭威·欧拉·托哈》，又称《美德之书》。经过一年的漫长搜索，他相信这本书以石板形式藏匿在努亚堡地底的废墟中。
+[ZH] 卡纳·露瓦是来自北方努瓦泰的海裔。他来到鹿林，寻找一部名为《谭威·欧拉·托哈》的圣典，也就是《美德之书》。经过一年的追寻，他相信经文刻在一块石碑上，就藏在努亚堡地下的遗迹里。
 
 他迫不及待地想要探索遗迹，并要我帮助他。目前，他看起来很乐意陪我一起旅行——虽然他腼腆地承认，这部分原因是他正被神秘的刺客追赶。</DefaultText>
       <FemaleText/>
@@ -52,21 +52,21 @@ He is eager to explore the ruins, and has asked for my assistance in doing so. U
     <Entry>
       <ID>10001</ID>
       <DefaultText>[EN] Kana Rua has been waiting outside the gates of the keep, hoping to find assistance in crossing the infested bailey. He believes that Maerwald may provide him with answers concerning the tablet he is searching for. It seems we both seek this Old Watcher.
-[ZH] 卡纳·露瓦已经在堡垒的大门外等候多时，希望找到人手帮助他穿越危机四伏的堡垒外庭。他相信梅沃德或许能为他所寻找的石板提供一些线索。看来我们俩的目标都是这位老灵视者。</DefaultText>
+[ZH] 卡纳·露瓦一直等在堡门外，希望有人能帮他穿过怪物出没的外庭。他相信梅沃德或许知道石碑的下落。看来我们都在找这位老灵视者。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
     <Entry>
       <ID>10002</ID>
       <DefaultText>[EN] Kana Rua believes that we will find the tablet within the depths of the dungeons known as The Endless Paths. He does not know precisely where it will be found, though he is certain that it will be found by the remains of Gabrannos, an ancient Engwithan scholar. Kana seems just as excited about the ruins in and of themselves, having studied the Engwithan people for many years.
-[ZH] 卡纳·露瓦认定我们会在名为“无终古径”的地牢深处找到那块石板。虽然他无法确定石板的具体位置，但他确信它会出现在古代英格维仙学者伽布兰诺斯的遗骸附近。多年来一直潜心研究英格维仙人的卡纳，似乎对遗迹本身也同样兴奋不已。</DefaultText>
+[ZH] 卡纳·露瓦相信石碑就在无终古径深处。具体位置他还说不准，但他确信石碑就在古代英格维仙学者伽布兰诺斯的遗骸附近。卡纳研究英格维仙人多年，光是能亲眼见到这些遗迹，就足以让他兴奋不已。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
     <Entry>
       <ID>10003</ID>
       <DefaultText>[EN] We have passed the sealed door which barred passage into the lower regions of the Endless Paths. Kana Rua believes that this was the site of Gabrannos' work. It is a grim place, for all that Kana Rua seems pleased to be here, and it may be best that we find Gabrannos' remains or his work with haste.
-[ZH] 我们已经穿过了封印之门，门后就是通往无终古径下层区域的信道。卡纳·露瓦认为这就是藏有伽布兰诺斯作品的地点。这是一个险恶的地方，尽管卡纳·露瓦很高兴到这里来，但我们最好还是快点找到伽布兰诺斯的遗骸。</DefaultText>
+[ZH] 我们穿过了封住无终古径下层通道的大门。卡纳·露瓦认为伽布兰诺斯当年就在这里做研究。卡纳虽兴致勃勃，这地方却阴森得很。我们最好尽快找到伽布兰诺斯的遗骸或他的著作。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -87,14 +87,14 @@ He is eager to explore the ruins, and has asked for my assistance in doing so. U
     <Entry>
       <ID>30000</ID>
       <DefaultText>[EN] The tablet Kana Rua was looking for turned out to have been destroyed long ago - by who or what, there's no way to tell. Kana seems to have been hit hard by this revelation. I have tried to encourage him - whatever answers either of us are going to find, it seems they still lie ahead of us. 
-[ZH] 从结果看，卡纳·露瓦寻找的碑已经被摧毁很久——是谁干的或为了什么，已经无从知晓了。看来真相给了卡纳沉重的打击。我试着鼓励他——无论怎么说，最终答案似乎还在前头。</DefaultText>
+[ZH] 卡纳·露瓦寻找的石碑原来早已碎裂。究竟是谁，或是什么东西毁了它，已经无从得知。这个发现似乎让卡纳深受打击。我试着鼓励了他一番。看来，无论是他还是我，想找到各自的答案，都得继续走下去。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
     <Entry>
       <ID>30001</ID>
       <DefaultText>[EN] Our search for the Tanvii ora Toha has come to an end, for we have found the shattered fragments of the tablet Kana sought. Kana seems to have been hit hard by the loss of the tablet, and his feverish excitement over the Endless Paths has lessened considerably. Given what we have seen, that may be for the best. 
-[ZH] 对《谭威·欧拉·托哈》的寻找到达了终点，因为我们已经找到了卡纳要找的那块碑的碎片。卡纳明显对碑的破碎痛心不已，于是他先前对无终古径的狂热已经明显降温。鉴于我们所看到的，这也许是最好的结局。</DefaultText>
+[ZH] 我们找到了卡纳苦苦追寻的石碑碎片，对《谭威·欧拉·托哈》的寻访也就此结束。石碑被毁让卡纳深受打击，他对探索无终古径的热情也消退了不少。想想我们一路上的见闻，这也许是件好事。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>

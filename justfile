@@ -83,3 +83,10 @@ push:
 # Create a PR from the current branch (uses commit message for title/body)
 pr:
     gh pr create --fill
+
+# Read local game logic from POE_GAME_DATA_DIR
+context $table $id $depth="1":
+    @$env:RUSTC_WRAPPER = ''; dev cargo run -q --locked --manifest-path tools/poe-context/Cargo.toml -- $env:table $env:id $env:depth
+
+context-coverage:
+    @$env:RUSTC_WRAPPER = ''; dev cargo run -q --locked --manifest-path tools/poe-context/Cargo.toml -- --coverage
