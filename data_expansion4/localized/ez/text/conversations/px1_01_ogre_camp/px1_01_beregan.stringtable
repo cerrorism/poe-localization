@@ -8,16 +8,16 @@
       <DefaultText>[EN] "You approach the Flames-That-Whisper clan with the stink of Stalwart heavy upon you. You fill our halls with dreams of battle and bloodshed."
 
 A feral grimace parts the matron's teeth. Yet even while her fingers clamp into fists, she watches you carefully. 
-[ZH] “你带着一身坚忍村的浓烈的臭味，走近细语之火的部族，让我们的厅堂充满战争与血腥的梦。”
+[ZH] “你带着一身坚忍村的臭气，来到我们‘细语之火’部落。你让我们的厅堂里满是厮杀与流血的梦。”
 
-主母露着尖牙的嘴，做出凶狠的鬼脸表情。但即使她的手指紧握成拳，仍小心地监视着你。</DefaultText>
+主母凶狠地龇着牙。她的手指渐渐攥成拳头，一双眼睛却始终警惕地打量着你。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
     <Entry>
       <ID>75</ID>
       <DefaultText>[EN] "I came to talk on behalf of Stalwart. I'm just trying to protect the village."
-[ZH] “我是代表坚忍村来的。只是想要保护村庄。”</DefaultText>
+[ZH] “我代表坚忍村来跟你谈谈。我只是想保护村子。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -31,14 +31,14 @@ A feral grimace parts the matron's teeth. Yet even while her fingers clamp into 
     <Entry>
       <ID>77</ID>
       <DefaultText>[EN] [Attack] "So I have."
-[ZH] [攻击]“我去过。”</DefaultText>
+[ZH] [攻击]“没错，我就是来大开杀戒的。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
     <Entry>
       <ID>78</ID>
       <DefaultText>[EN] "Then you had nothing to do with the slaughter of Matron Forgash's ogres." She continues to watch you closely. 
-[ZH] “那么，你跟傅伽什主母的巨魔被屠杀一事，就毫无关联了。”她继续紧盯着你。</DefaultText>
+[ZH] “这么说，傅伽什主母手下的巨魔惨遭屠杀，也跟你毫无干系了。”她依旧紧盯着你。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -47,23 +47,23 @@ A feral grimace parts the matron's teeth. Yet even while her fingers clamp into 
       <DefaultText>[EN] "The blood of ogre-kind clings to you like the reek of rotting pike. Lie to me again, and I will rip your tongue from its stalk."
 
 She grinds her teeth into a fierce scowl. 
-[ZH] “你身上巨魔的血味就像烂矛上的味一样。再跟我撒谎，我就把你的舌头拔下来。”
+[ZH] “你身上沾着我们巨魔的血，跟烂梭鱼一样腥臭难消。再敢骗我，我就把你的舌头连根拔出来。”
 
-她咬牙切齿，面色含威。</DefaultText>
+她沉下脸，牙齿咬得咯咯作响。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
     <Entry>
       <ID>80</ID>
       <DefaultText>[EN] "Like a crack in the ice, they spread deeper into our lands with each waning moon. But we'll answer them, blow for blow." She punctuates her words by ramming one meaty fist into the other. 
-[ZH] “他们就像冰层上的裂缝，每过一个月圆就向我们的土地蔓延得更深。但我们会回应他们，以牙还牙。”她每击拳一次，说话就顿一下。</DefaultText>
+[ZH] “他们就像冰面上的裂缝，月亮每缺一回，就往我们的领地里多伸一截。但他们打我们一拳，我们就还他们一拳。”她举起一只肉乎乎的拳头，重重砸在另一只拳头上。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
     <Entry>
       <ID>81</ID>
       <DefaultText>[EN] "Why would I attack you? It was the Wolf-With-Many-Mouths clan that attacked Stalwart."
-[ZH] “我为什么要和你们打？是多口之狼部落攻击了坚忍村。”</DefaultText>
+[ZH] “我为什么要攻击你们？袭击坚忍村的明明是‘多口之狼’部落。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -72,51 +72,51 @@ She grinds her teeth into a fierce scowl.
       <DefaultText>[EN] Her fierce gaze relaxes. "Matron Forgash's clan. But it's rare that you thin-skinned folk know the difference. And Stalwart..." 
 
 Her teeth lock back into a snarl.
-[ZH] 她凶猛的目光放松了下来。“傅伽什主母的部族。但你们这些皮包骨很少分得清区别。而坚忍村……”
+[ZH] 她凌厉的目光缓和下来。“那是傅伽什主母的部落。你们这些细皮嫩肉的家伙，倒是难得有人分得清。至于坚忍村……”
 
-她的牙齿再次紧咬。</DefaultText>
+她又龇起了牙。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
     <Entry>
       <ID>83</ID>
       <DefaultText>[EN] "Your ogres broke through the town stockade, so..."
-[ZH] “你的巨魔闯入围栏，所以……”</DefaultText>
+[ZH] “你手下的巨魔都攻破村里的木栅了，所以……”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
     <Entry>
       <ID>84</ID>
       <DefaultText>[EN] "The villagers seek the White Forge. They're not after you."
-[ZH] “村民追寻的是白铸炉，不是要找你。”</DefaultText>
+[ZH] “村民们想找的是白铸炉，没打算对付你们。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
     <Entry>
       <ID>85</ID>
       <DefaultText>[EN] "You'd better leave them alone, or you'll have me to answer to."
-[ZH] “你最好别惹他们，不然还得让我出马。”</DefaultText>
+[ZH] “你最好别去招惹他们，否则我就来找你算账。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
     <Entry>
       <ID>86</ID>
       <DefaultText>[EN] She rubs at a callus along the heel of one hand. "Enough of your talk."
-[ZH] 她用一只手摩挲脚跟的硬茧。“住嘴。”</DefaultText>
+[ZH] 她搓了搓掌根的老茧。“你的话我听够了。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
     <Entry>
       <ID>87</ID>
       <DefaultText>[EN] "Do not threaten me at my own camp, [Player Race]." It's hard to tell whether the toothy expression on her face is a smile or a grimace.
-[ZH] “[Player Race]，少在我的地盘糊弄我。”她脸上那龇牙咧嘴的表情，让人难以分辨是微笑还是狞笑。</DefaultText>
+[ZH] “敢在我的营地里威胁我，[Player Race]？”她咧嘴露出一排牙齿，看不出是在笑，还是在发狠。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
     <Entry>
       <ID>88</ID>
       <DefaultText>[EN] "And their strength fails. So they send you to carve a path through the fallen keep." A shiver runs though her thick flesh.
-[ZH] “他们力量不济，只好让你开辟一条穿过陷落要塞的路。”她厚实的皮肉颤抖了一下。</DefaultText>
+[ZH] “可他们自己没那个本事，就派你去那座陷落的要塞里杀出一条路来。”她打了个寒战，浑身的厚肉都颤了颤。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -137,14 +137,14 @@ Her teeth lock back into a snarl.
     <Entry>
       <ID>92</ID>
       <DefaultText>[EN] "Matron Forgash's scouts have seen your tracks in the snow and smelled your scent in the winds." Her brow forms a low, heavy ridge. 
-[ZH] “傅伽什主母的斥候已在雪地看到你们的踪迹，闻到了你们在风中的气味。”她眉毛拢起。</DefaultText>
+[ZH] “傅伽什主母的斥候在雪地里见过你的脚印，也在风里闻到过你的气味。”她皱起眉头，眉骨沉沉地压了下来。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
     <Entry>
       <ID>93</ID>
       <DefaultText>[EN] The matron snorts. "Not yet. But that place works kith into a fever. You gather to it and hurl your brittle strength against its walls."
-[ZH] 主母嗤之以鼻。“还没呢，但是那地方让人头脑发热，大家都涌到那里，以卵击石。”</DefaultText>
+[ZH] 主母哼了一声。“眼下还没有。可那地方能让你们凡民发了疯。你们一窝蜂地涌过去，就凭那点微薄的力气，也敢去撞它的城墙。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -158,21 +158,21 @@ Her teeth lock back into a snarl.
     <Entry>
       <ID>96</ID>
       <DefaultText>[EN] "Do not threaten me on my own hearth, [Player Race]. I did not tolerate it from the last kith who came this way, and I will not tolerate it from you."
-[ZH] “[Player Race]，少在我的地盘糊弄我。上一个来这套的人我就没忍着，所以我也不会忍受你。”</DefaultText>
+[ZH] “别在我自家的炉火旁威胁我，[Player Race]。上一个来这里威胁我的凡民，我没容忍他。换了你也一样。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
     <Entry>
       <ID>97</ID>
       <DefaultText>[EN] "My dreams drove me to found this clan. Now, my dreams tell me that Stalwart's ambition will destroy us."
-[ZH] “是我的梦境驱使我创建了这个部落。现在，我的梦境告诉我，坚忍村的野心会害死我们。”</DefaultText>
+[ZH] “当初是梦指引我建立了这个部落。如今，梦又告诉我，坚忍村的野心会毁了我们。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
     <Entry>
       <ID>98</ID>
       <DefaultText>[EN] "Stalwart's barely surviving. The last thing they want is further trouble with you - or anyone else."
-[ZH] “坚忍村只是在苟延残喘。他们绝不希望找你的麻烦——或者任何人的麻烦。”</DefaultText>
+[ZH] “坚忍村连生存都成问题，哪还想跟你们再起冲突？他们现在谁也不想惹。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -186,21 +186,21 @@ Her teeth lock back into a snarl.
     <Entry>
       <ID>100</ID>
       <DefaultText>[EN] "This isn't about you. Stalwart wants Durgan's Battery for trade."
-[ZH] “与你无关。坚忍村想要买下锻钢要塞。”</DefaultText>
+[ZH] “这事跟你们无关。坚忍村想靠锻钢要塞做生意。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
     <Entry>
       <ID>101</ID>
       <DefaultText>[EN] "I've more trust in you than those villagers... or the next pack of fools they call here." She scratches her head, and the rough sound is like the scraping of an iron file. 
-[ZH] “比起那些村民，我更信任你……还有其他他们叫来的傻瓜。”她挠挠头，那粗糙的声音就像是钢锉。</DefaultText>
+[ZH] “比起那些村民……还有他们下回请来的那群蠢货，我更信得过你。”她挠了挠头，刮擦声粗涩刺耳，像是铁锉在磨。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
     <Entry>
       <ID>102</ID>
       <DefaultText>[EN] Beregan shakes her head. "You may go in peace. But you will give up on Durgan's Battery for good." She lowers her chin to look you in the eye. The cave is silent but for the rumbling breaths of the other ogres.
-[ZH] 贝拉刚摇头。“你可以走，但你必须放弃锻钢要塞。”她低下头，跟你对视。山洞中非常安静，只有巨魔的磨牙声。</DefaultText>
+[ZH] 贝拉刚摇了摇头。“我可以放你平安离开。但你从此不许再打锻钢要塞的主意。”她低下头，直视你的双眼。洞里一片寂静，只听得见其他巨魔粗重的喘息声。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -214,14 +214,14 @@ Her teeth lock back into a snarl.
     <Entry>
       <ID>104</ID>
       <DefaultText>[EN] "Until you know what lies in Durgan's Battery, your clan will live in fear of a mystery."
-[ZH] “只要你还不知道锻钢要塞里藏了什么，你的族人就会生活在谜团的恐惧中。”</DefaultText>
+[ZH] “只要一天没弄清锻钢要塞里藏着什么，你的族人就得提心吊胆地过一天。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
     <Entry>
       <ID>105</ID>
       <DefaultText>[EN] "I can't agree to that. But I swear that no harm will come to you from the Battery or Stalwart."
-[ZH] “我不同意。但我发誓，要塞和坚忍村都不会伤害到你的。”</DefaultText>
+[ZH] “这我不能答应。但我发誓，绝不会让要塞或坚忍村给你们带来伤害。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -242,21 +242,21 @@ Her teeth lock back into a snarl.
     <Entry>
       <ID>113</ID>
       <DefaultText>[EN] "Lie to me again, and I will rip your tongue from its stalk."
-[ZH] “再跟我撒谎，我就把你的舌头拔下来。”</DefaultText>
+[ZH] “再敢骗我，我就把你的舌头连根拔出来。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
     <Entry>
       <ID>114</ID>
       <DefaultText>[EN] Beregan grunts. "The dreams show me a heap of rubble atop their village. Yet why would they send you?" She slits her eyes, scraping her leathery neck with plate-thick fingernails.
-[ZH] 贝拉刚嘟嘟哝哝地说。“我在梦中看到他们的村庄化作一堆碎石。但他们为什么派你来？”她眯着眼睛，用盘子那么厚的指甲摩挲着粗糙的脖颈。</DefaultText>
+[ZH] 贝拉刚哼了一声。“我梦见一堆乱石埋住了他们的村子。可他们为什么要派你来？”她眯起眼睛，用厚如甲片的指甲搔着皮革般粗韧的脖颈。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
     <Entry>
       <ID>115</ID>
       <DefaultText>[EN] "I don't place much stock in dreams."
-[ZH] “我不怎么看重梦境。”</DefaultText>
+[ZH] “我不大相信梦里那一套。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -270,56 +270,56 @@ Her teeth lock back into a snarl.
     <Entry>
       <ID>117</ID>
       <DefaultText>[EN] Beregan grunts. "Dreams cannot lie, [Player Race]."
-[ZH] 贝拉刚嘟嘟哝哝地说。“[Player Race]，梦是不会撒谎的。”</DefaultText>
+[ZH] 贝拉刚哼了一声。“[Player Race]，梦是不会撒谎的。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
     <Entry>
       <ID>118</ID>
       <DefaultText>[EN] "We believe this, too. Every matron earns her place by the power of her visions." She clenches her fists tightly, her knuckles cracking like gunshots.
-[ZH] “我们也是如此相信的。每一位主母都是凭借她们的异象力量才赢得一席之地。”她紧紧握住拳头，指关节发出像枪声一样的劈啪声。</DefaultText>
+[ZH] “我们也这么想。我们这里的每一位主母，都是凭预见未来的本事赢得地位的。”她攥紧双拳，指关节接连爆响，宛如枪声。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
     <Entry>
       <ID>119</ID>
       <DefaultText>[EN] "Perhaps Stalwart means to drive you out with the weapons of Durgan's Battery."
-[ZH] “也许坚忍村是想用锻钢要塞的武器轰你走。”</DefaultText>
+[ZH] “也许坚忍村打算用锻钢要塞里的武器把你们赶走。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
     <Entry>
       <ID>120</ID>
       <DefaultText>[EN] She nods slowly. "Dreams often speak a language of symbols. But yes, this is what I fear."
-[ZH] 她缓缓点头。“梦境以象征的语言呈现。但是这样的，这正是我所害怕的。”</DefaultText>
+[ZH] 她缓缓点头。“梦常借别的事物来传达旨意。不过，没错，我担心的正是这件事。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
     <Entry>
       <ID>121</ID>
       <DefaultText>[EN] "You may wander our camp freely, [Player Race]. "
-[ZH] “[Player Race]，你可以在营帐里自由行动。”</DefaultText>
+[ZH] “[Player Race]，你可以在我们的营地里自由走动。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
     <Entry>
       <ID>122</ID>
       <DefaultText>[EN] "Morug can provide you with supplies and a place to rest."
-[ZH] “莫鲁格会给你吃喝、为你找地方休息的。”</DefaultText>
+[ZH] “莫鲁格能给你提供补给和休息的地方。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
     <Entry>
       <ID>123</ID>
       <DefaultText>[EN] "Leave me. I must rest and hear what the night winds tell."
-[ZH] “别理我。我必须休息，聆听夜风之语。”</DefaultText>
+[ZH] “退下吧。我得歇一歇，听听夜风说些什么。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
     <Entry>
       <ID>124</ID>
       <DefaultText>[EN] "I heard another adventuring company - members of the Leaden Key - crossed your path. I'm looking for anything they might have found."
-[ZH] “我听说另一支冒险队——灰钥社的成员找过你们。我在寻找他们可能发现的任何东西。”</DefaultText>
+[ZH] “我听说还有一队冒险者碰上了你们，他们是灰钥社的人。我想找找他们有没有发现什么东西。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -328,9 +328,9 @@ Her teeth lock back into a snarl.
       <DefaultText>[EN] Her eyes narrow. "The night winds whispered this name to me. They found us, clubs and cannons ready. As for what we found on them..."
 
 She sighs. Heavy plumes gust from her nostrils. 
-[ZH] 她的眼睛眯了起来。“夜风向我低吟了这个名字。他们发现了我们，棍棒与火炮俱备。至于我们从他们身上发现了什么嘛……”
+[ZH] 她眯起眼睛。“夜风曾在我耳边低语过这个名字。他们找到我们的时候，棍棒和大炮都已备好。至于我们从他们身上搜出了什么……”
 
-她叹了口气，沉重的气息从鼻孔中喷涌而出。</DefaultText>
+她叹了口气，鼻孔里喷出两股浓浓的白气。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -339,9 +339,9 @@ She sighs. Heavy plumes gust from her nostrils.
       <DefaultText>[EN] "Then take the bounty of your foolish predecessors. May it serve you better." Her lip twitches. 
 
 One of the ogres standing near Beregan mutters something in her ear.
-[ZH] “那就拿走你们愚蠢前辈的战利品吧。愿它能更好地为你效力。”她的嘴角抽动了一下。
+[ZH] “那就拿走那帮蠢货先前搜罗来的东西吧。但愿到了你手里，能派上更大的用场。”她嘴角抽动了一下。
 
-贝拉刚身边的一个巨魔在她耳边说了些什么。</DefaultText>
+贝拉刚身旁的一个巨魔凑到她耳边低语了几句。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -355,21 +355,21 @@ One of the ogres standing near Beregan mutters something in her ear.
     <Entry>
       <ID>132</ID>
       <DefaultText>[EN] "Leave off with your lies and threats if you mean to walk out of here."
-[ZH] “如果你想离开这儿，不许再撒谎、散播威胁了。”</DefaultText>
+[ZH] “要是还想走出这里，就收起你的谎话和威胁。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
     <Entry>
       <ID>134</ID>
       <DefaultText>[EN] [Lie] "I can't agree to that. But I swear that no harm will come to you from the Battery or Stalwart."
-[ZH] [说谎]“我不同意。但我发誓，要塞和坚忍村都不会伤害到你的。”</DefaultText>
+[ZH] [说谎]“这我不能答应。但我发誓，绝不会让要塞或坚忍村给你们带来伤害。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
     <Entry>
       <ID>135</ID>
       <DefaultText>[EN] "The villagers spy on our camps and spoil our hunts. They pick us off only to retreat behind their walls." Cold fury rumbles in her voice.
-[ZH] “那些村民们监视我们的营地，破坏我们的狩猎。他们偷袭我们，却又躲回墙后。”她冰冷的怒火在声音中低吼着。</DefaultText>
+[ZH] “村民们窥探我们的营地，搅黄我们的狩猎。他们专挑落单的族人下手，杀完就躲回高墙后头。”她低沉的嗓音里透着一股冰冷的怒意。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -378,44 +378,44 @@ One of the ogres standing near Beregan mutters something in her ear.
       <DefaultText>[EN] "Dreams. Hailstones falling like cannonballs from the ramparts. A frozen gale screeching through the tower door." Her nails plow trenches through her ropy hair and raise a spot of crimson from her scalp. 
 
 Finally, her growls subside and her breathing slows. She looks back at you with bloodshot eyes.
-[ZH] “梦境。冰雹像砲弹般从城墙上坠落。冰冷的狂风尖啸着穿过塔门。”她的指甲在粗硬的头发中划出深沟，甚至从头皮上划出了一抹血红。
+[ZH] “梦。冰雹像炮弹一样从城墙上砸下来。寒风尖啸着穿过塔门。”她用指甲在一绺绺粗发间犁出几道沟，头皮上渗出一点鲜红。
 
-最终，她的咆哮声渐歇，呼吸也缓慢下来。她用布满血丝的眼睛回望着你。</DefaultText>
+终于，她的低吼声渐渐平息，呼吸也慢了下来。她转过头，用布满血丝的双眼看着你。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
     <Entry>
       <ID>138</ID>
       <DefaultText>[EN] "But for smugglers and slavers, kith rarely visit these lands for any other purpose."
-[ZH] “除了找走私贩子和奴隶贩子，凡民很少出于别的目的去这些地方。”</DefaultText>
+[ZH] “除了走私贩子和奴隶贩子，很少有凡民会为了别的事来这片土地。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
     <Entry>
       <ID>140</ID>
       <DefaultText>[EN] "I did not seek trouble with Stalwart. But they will not rest until our camps burn and our clans have scattered."
-[ZH] “我不是要跟坚忍村找麻烦。但是，只要我们的营帐不烧毁，部落不毁灭，他们就不会善罢甘休的。”</DefaultText>
+[ZH] “我本无意招惹坚忍村。可他们不烧光我们的营地，打散我们的部落，就绝不会善罢甘休。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
     <Entry>
       <ID>141</ID>
       <DefaultText>[EN] "Morug can give you a place to rest and access to our supplies. Speak to him at the mouth of the cave." She raises a scarred and muscled arm and points back the way you came.
-[ZH] “莫鲁格会为你找地方休息，告诉你怎么找吃的。到洞口找他讲话。”她举起满是疤痕和肌肉的臂膀，指向你来时的路。</DefaultText>
+[ZH] “莫鲁格能给你安排住处，供你取用我们的物资。去洞口找他吧。”她抬起一条肌肉虬结、伤疤累累的胳膊，指向你的来路。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
     <Entry>
       <ID>142</ID>
       <DefaultText>[EN] "I hope your skills are as fine as your words, [Player Race]. It is rare that a matron betrays her dreams."
-[ZH] “[Player Race]，希望你有你说的那么有本事。主母很少背叛她的梦的。”</DefaultText>
+[ZH] “希望你的身手跟你的口才一样好，[Player Race]。主母很少违背梦中的启示。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
     <Entry>
       <ID>143</ID>
       <DefaultText>[EN] "But you must keep Stalwart from harassing us further." She raises one thick brow to regard you.
-[ZH] “但你必须阻止坚忍村进一步侵扰我们。”她挑起一条粗眉毛，看着你。</DefaultText>
+[ZH] “但你必须让坚忍村别再来侵扰我们。”她挑起一道浓眉，看着你。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -424,16 +424,16 @@ Finally, her growls subside and her breathing slows. She looks back at you with 
       <DefaultText>[EN] "Fish. Sweat. Sulfur."
 
 The ogre matron sniffs at the air, her nostrils as wide and dark as two pistol barrels.
-[ZH] “鱼。汗水。硫磺。”
+[ZH] “鱼腥味。汗臭味。硫磺味。”
 
-巨魔主母闻嗅空气，鼻孔又大又黑，仿佛枪管。</DefaultText>
+巨魔主母嗅了嗅空气，两个鼻孔又大又黑，像两支手枪的枪口。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
     <Entry>
       <ID>145</ID>
       <DefaultText>[EN] "Yet they come with weapons in hand and mark their passage with the blood of my kind." Wiry black hairs bristle along her arms and neck.
-[ZH] “但是他们带了武器，一路上是踏着我族人的血过来的。”她臂膀与脖颈的粗硬黑毛竖立起来。</DefaultText>
+[ZH] “可他们手里拿着武器，走到哪里，哪里就洒满了我族人的血。”她颈上和手臂上粗硬的黑毛根根竖起。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -442,9 +442,9 @@ The ogre matron sniffs at the air, her nostrils as wide and dark as two pistol b
       <DefaultText>[EN] "Of course it does!" Her hot breath hisses between bared teeth.
 
 The other ogres growl and glare at you.
-[ZH] “当然了！”她炙热的呼吸从龇牙咧嘴的齿间嘶嘶而出。
+[ZH] “那当然！”她龇着牙，热气从牙缝间嘶嘶喷出。
 
-其他巨魔也咆哮着，怒视着你。</DefaultText>
+其他巨魔也低吼着，怒视着你。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -458,28 +458,28 @@ The other ogres growl and glare at you.
     <Entry>
       <ID>149</ID>
       <DefaultText>[EN] "And now you'll tell me why you're here." Her voice is calm but dangerously low.
-[ZH] “告诉我你为什么来这儿。”她的声音很冷静，却低沉得有些恐怖。</DefaultText>
+[ZH] “现在，告诉我你来这里干什么。”她语气平静，声音却低沉得透着危险。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
     <Entry>
       <ID>150</ID>
       <DefaultText>[EN] She snorts. "What right have cowards and agitators to protection?"
-[ZH] 她嗤之以鼻。“胆小鬼和政治煽动家能有什么权利？”</DefaultText>
+[ZH] 她冷哼一声。“一群胆小鬼、惹事精，凭什么受人保护？”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
     <Entry>
       <ID>151</ID>
       <DefaultText>[EN] Her howl of rage is echoed by the other snarling, growling ogres. The room thunders until Beregan raises her voice above the fray.
-[ZH] 另一头嗥叫的巨魔回应着她的怒吼。房间犹如雷鸣，直到贝拉刚提高声音，阻止斗争。</DefaultText>
+[ZH] 其他巨魔纷纷咆哮起来，呼应着她的怒吼。厅堂里吼声如雷，直到贝拉刚拔高嗓门，盖过了这一片喧嚣。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
     <Entry>
       <ID>152</ID>
       <DefaultText>[EN] "And now you spread lies! They were from Wolf-With-Many-Mouths! My clan was here, with me."
-[ZH] “现在你在散播撒谎！他们是来自多口之狼的！我的族人在这儿，和我在一起。”</DefaultText>
+[ZH] “这会儿又撒起谎来了！去的是‘多口之狼’！我的族人一直在这儿，跟我在一起。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -488,9 +488,9 @@ The other ogres growl and glare at you.
       <DefaultText>[EN] "It's the diseased carcass of a ruined civilization! It festers with restless spirits and rotten magics. I see..."
 
 She roars and clutches her head with wide, long-fingered hands.
-[ZH] “那是一具腐烂文明的病态躯壳！它滋生着不安的灵魂和腐朽的魔法。我看见了……”
+[ZH] “那是一个文明覆灭后留下的腐尸！不得安息的亡魂和腐朽的魔法在里面溃烂化脓。我看见……”
 
-她咆哮一声，用宽大粗壮的手紧抓住头。</DefaultText>
+她大吼一声，张开两只手指修长的大手，死死抱住脑袋。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -499,44 +499,44 @@ She roars and clutches her head with wide, long-fingered hands.
       <DefaultText>[EN] For several seconds, no one says anything. Beregan watches you while the other ogres watch her, their hands tense around their clubs and their lips pulled back in toothy grimaces.
 
 Finally, her shoulders relax.
-[ZH] 几秒钟内，无人发言。贝拉刚盯着你，而其他巨魔则盯着她，他们的手紧握着棍棒，嘴唇咧开，露出狰狞的獠牙。
+[ZH] 一时间，谁也没出声。贝拉刚盯着你，其他巨魔则盯着她，手里紧攥着棍棒，咧嘴露出一排排狰狞的尖牙。
 
-最终，她的肩膀放松了下来。</DefaultText>
+终于，她的双肩松弛下来。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
     <Entry>
       <ID>155</ID>
       <DefaultText>[EN] She nods. "You have the peace of Flames-That-Whisper. And my thanks for avoiding unnecessary violence to my clan." 
-[ZH] 她点头了。“你获得了细语之火的和平。谢谢你避免了我族人之间不必要的斗争。”</DefaultText>
+[ZH] 她点了点头。“‘细语之火’愿与你和平相处。也谢谢你没有无谓地伤害我的族人。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
     <Entry>
       <ID>156</ID>
       <DefaultText>[EN] "I came of my own accord. I wish to discover the Battery's secrets for myself."
-[ZH] “我是为我自己来的。我希望亲自揭开要塞的秘密。”</DefaultText>
+[ZH] “是我自己要来的。我想亲自揭开要塞的秘密。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
     <Entry>
       <ID>157</ID>
       <DefaultText>[EN] "Durgan's Battery holds rare and valuable weapons. I want to find them."
-[ZH] “锻钢要塞拥有稀有而珍贵的武器。我想要找到它们。”</DefaultText>
+[ZH] “锻钢要塞里藏着不少稀世兵器。我想找到它们。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
     <Entry>
       <ID>158</ID>
       <DefaultText>[EN] "Stalwart has enlisted my aid. I've got to help them find the White Forge."
-[ZH] “坚忍村已经恳请我帮忙。我得帮他们找到白铸炉。”</DefaultText>
+[ZH] “坚忍村请我帮忙。我得帮他们找到白铸炉。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
     <Entry>
       <ID>159</ID>
       <DefaultText>[EN] Her nostrils flare. "Then you lied to me. If you turn on your own words in the span of a few minutes, how could I ever trust you?"
-[ZH] 她鼻孔张大。“这么说你撒谎了。如果你这么几分钟就出尔反尔，我怎么相信你？”</DefaultText>
+[ZH] 她的鼻翼猛地张开。“那你刚才就是在骗我。才几分钟你就出尔反尔，叫我怎么信你？”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -557,14 +557,14 @@ Finally, her shoulders relax.
     <Entry>
       <ID>162</ID>
       <DefaultText>[EN] The other ogres echo her furious howl. Soon, the floor shakes with the angry cries and stamping feet of Beregan and her clan mates.
-[ZH] 其他巨魔回应着她的咆哮。很快，地板开始因贝拉刚及其族人的跺脚和怒吼而震动。</DefaultText>
+[ZH] 其他巨魔也跟着她怒吼起来。贝拉刚和族人们又是咆哮，又是跺脚，震得脚下的地面都在颤动。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
     <Entry>
       <ID>163</ID>
       <DefaultText>[EN] She snorts. "'Exploring.' The only kith who come 'exploring' are slavers, smugglers, and fools intent on the old dwarven fortress."
-[ZH] 她嗤之以鼻。“‘探索’。唯一来探索的只有奴隶贩子、走私贩子、打锻钢要塞主意的傻瓜。”</DefaultText>
+[ZH] 她嗤了一声。“‘探索’。来这儿‘探索’的凡民，除了奴隶贩子和走私贩子，就只有那些打矮人古堡主意的蠢货。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -578,14 +578,14 @@ Finally, her shoulders relax.
     <Entry>
       <ID>165</ID>
       <DefaultText>[EN] "Aye, she's blessed with the honeyed speech of the poets."
-[ZH] “是哦，她真会花言巧语。”</DefaultText>
+[ZH] “是啊，她这张嘴可真甜，跟诗人似的。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
     <Entry>
       <ID>166</ID>
       <DefaultText>[EN] "Let's not put her to the test."
-[ZH] “别试她了。”</DefaultText>
+[ZH] “咱们还是别拿自己去试了。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -599,77 +599,77 @@ Finally, her shoulders relax.
     <Entry>
       <ID>168</ID>
       <DefaultText>[EN] "Aye, she's blessed with the honeyed speech of the poets."
-[ZH] “是哦，她真会花言巧语。”</DefaultText>
+[ZH] “是啊，她这张嘴可真甜，跟诗人似的。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
     <Entry>
       <ID>169</ID>
       <DefaultText>[EN] "Let's not put her to the test."
-[ZH] “别试她了。”</DefaultText>
+[ZH] “咱们还是别拿自己去试了。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
     <Entry>
       <ID>170</ID>
       <DefaultText>[EN] "Then you walk around with one eye blinded. Every matron among us earns her place by the power of her visions." She clenches her fists tightly, her knuckles cracking like gunshots.
-[ZH] “那你就是带着一只盲眼走路了。每一位主母都是凭借她们的预知的力量才赢得一席之地。”她紧紧握住拳头，指关节发出像枪声一样的劈啪声。</DefaultText>
+[ZH] “那你就好比瞎了一只眼还在赶路。我们这里的每一位主母，都是凭预见未来的本事赢得地位的。”她攥紧双拳，指关节接连爆响，宛如枪声。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
     <Entry>
       <ID>171</ID>
       <DefaultText>[EN] "The histories indicate that the Pargrunen dwarves battled amongst themselves in Durgan's Battery."
-[ZH] “历史证明，帕格伦矮人在锻钢要塞自相残杀。”</DefaultText>
+[ZH] “据史书记载，帕格伦矮人曾在锻钢要塞里自相残杀。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
     <Entry>
       <ID>172</ID>
       <DefaultText>[EN] "Then let their spirits lie there among the dreams that infected them."
-[ZH] “然后让他们的灵体留在梦里影响他们。”</DefaultText>
+[ZH] “那就让他们的亡魂留在那里，跟当年侵蚀他们的梦作伴吧。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
     <Entry>
       <ID>173</ID>
       <DefaultText>[EN] [Lie] "Very well, I'll give up on Durgan's Battery for good."
-[ZH] [说谎]“那好吧，我会放弃锻钢要塞。”</DefaultText>
+[ZH] [说谎]“好吧，我再也不打锻钢要塞的主意了。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
     <Entry>
       <ID>174</ID>
       <DefaultText>[EN] For several seconds, no one says anything. Beregan watches you while the other ogres watch her, their hands tense around their clubs and their lips pulled back in toothy grimaces.
-[ZH] 几秒之内无人言语。贝拉刚监视着你，其他巨魔监视着她，手中紧握着棍棒，露着尖牙的怪脸上，嘴角拉得很长。</DefaultText>
+[ZH] 一时间，谁也没出声。贝拉刚盯着你，其他巨魔则盯着她，手里紧攥着棍棒，咧嘴露出一排排狰狞的尖牙。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
     <Entry>
       <ID>175</ID>
       <DefaultText>[EN] "Your tongue lies well, [Player Race]. The rest of you does not."
-[ZH] “[Player Race]，你很会撒谎。其他[Player Race]就没这么会。”</DefaultText>
+[ZH] “[Player Race]，你这张嘴倒是挺会撒谎，可你浑身上下都露了馅。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
     <Entry>
       <ID>176</ID>
       <DefaultText>[EN] "I'll give you my blessing. And the remains of the last clods that passed through - perhaps they found something of value to you."
-[ZH] “我会祝福你。还有上一批成功穿越的呆瓜们的遗留物——也许他们找到了对你有价值的东西。”</DefaultText>
+[ZH] “我会给你我的祝福。上一拨路过这里的蠢货留下的东西也归你了。说不定他们找到了什么对你有用的东西。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
     <Entry>
       <ID>177</ID>
       <DefaultText>[EN] "You shall have the peace of Flames-That-Whisper. Though I wish you hadn't left so many dead in our caves."
-[ZH] “你获得了细语之火的和平。但你之前不在我们的山洞里杀那么多人就好了。”</DefaultText>
+[ZH] “‘细语之火’愿与你和平相处。要是你没在我们的洞里留下那么多尸体就好了。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
     <Entry>
       <ID>178</ID>
       <DefaultText>[EN] She scowls. "Under the circumstances, I'll overlook your slaughter of my clan. You shall have the peace of Flames-That-Whisper. For now."
-[ZH] 她沉下脸。“既然如此，我会暂时不计前嫌。你获得了细语之火的和平。暂时如此。”</DefaultText>
+[ZH] 她沉下脸来。“看在这份上，你屠杀我族人的事，我就不追究了。‘细语之火’愿与你和平相处。暂且如此。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -690,21 +690,21 @@ Finally, her shoulders relax.
     <Entry>
       <ID>181</ID>
       <DefaultText>[EN] "Beware. Her temper burns hot within  her."
-[ZH] “注意，她的脾气正在升温。”</DefaultText>
+[ZH] “当心。她心里正烧着一团怒火。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
     <Entry>
       <ID>182</ID>
       <DefaultText>[EN] "I'm strangely offended."
-[ZH] “我受到了冒犯。”</DefaultText>
+[ZH] “奇怪，我怎么觉得她在骂我？”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
     <Entry>
       <ID>183</ID>
       <DefaultText>[EN] "Ah. Her nose smells like my eyes see. I think I got the better deal in life."
-[ZH] “啊。她的鼻子闻着像我的眼睛。我觉得这种人生还不错。”</DefaultText>
+[ZH] “啊，她的鼻子跟我的眼睛一样灵。我觉得还是我比较走运。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -718,7 +718,7 @@ Finally, her shoulders relax.
     <Entry>
       <ID>189</ID>
       <DefaultText>[EN] "I don't think she means that the nice way."
-[ZH] “我觉得她并不高兴。”</DefaultText>
+[ZH] “我看她这话可不是在夸你。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -746,28 +746,28 @@ Finally, her shoulders relax.
     <Entry>
       <ID>194</ID>
       <DefaultText>[EN] "It seems the matrons being less aggressive than the males is only a relative comparison."
-[ZH] “看来，主母比男性稍微温和一些，只是一种相对而言的。”</DefaultText>
+[ZH] “看来，主母比雄性巨魔温和，也只是相对而言。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
     <Entry>
       <ID>198</ID>
       <DefaultText>[EN] "A rather familiar reaction, I have to say."
-[ZH] “不得不说，真是熟悉的反应。”</DefaultText>
+[ZH] “不得不说，这反应还真眼熟。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
     <Entry>
       <ID>200</ID>
       <DefaultText>[EN] "It ain't just the villagers who got superstitions."
-[ZH] “并不只有村民迷信。”</DefaultText>
+[ZH] “嘿，迷信的可不光是村民。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
     <Entry>
       <ID>201</ID>
       <DefaultText>[EN] "Sounds like Stalwart, all right."
-[ZH] “听起来的确是坚忍村，好吧。”</DefaultText>
+[ZH] “听着倒真像坚忍村的味儿。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -781,35 +781,35 @@ Finally, her shoulders relax.
     <Entry>
       <ID>206</ID>
       <DefaultText>[EN] "High praise, indeed."
-[ZH] “真是很高的赞誉。”</DefaultText>
+[ZH] “好高的评价啊。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
     <Entry>
       <ID>207</ID>
       <DefaultText>[EN] "Ah, good. The smell still lingers."
-[ZH] “啊，好。还是有味道。”</DefaultText>
+[ZH] “啊，太好了。味儿还没散呢。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
     <Entry>
       <ID>208</ID>
       <DefaultText>[EN] "Most dreams are fears given a face. But that does not mean those fears are unfounded."
-[ZH] “大多数梦境只是恐惧的具象化面貌。但这并不意味着恐惧是没有根据的。”</DefaultText>
+[ZH] “大多数梦，不过是心里的恐惧有了模样。可这并不意味着那些恐惧就毫无来由。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
     <Entry>
       <ID>209</ID>
       <DefaultText>[EN] "Perhaps we shall know peace with the villagers now."
-[ZH] “也许现在已经能够和村民和睦相处了。”</DefaultText>
+[ZH] “也许这下我们能跟村民们和睦相处了。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
     <Entry>
       <ID>210</ID>
       <DefaultText>[EN] "Leave. You have shown me the value of your loyalty."
-[ZH] “离开吧，你已经证明了自己的忠诚。”</DefaultText>
+[ZH] “走吧。你的忠心值几个钱，我算是见识了。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
