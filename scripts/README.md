@@ -1,5 +1,7 @@
 # POE Localization Tools
 
+主精校后的新增复检请按[剧情分支复检流程](../docs/second_pass/CONTEXT_REVIEW.md)执行。
+
 Scripts for creating and maintaining the **EZ (`ez`)** bilingual localization for Pillars of Eternity. Dialogues and quests show English and Simplified Chinese. Game UI tables use Chinese with English fallback.
 
 ## Setup

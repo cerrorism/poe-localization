@@ -334,9 +334,9 @@ Kana pauses. "Well, up here this is all Aedyran, of course, but should we descen
       <DefaultText>[EN] "...Is there really nothing? Not even to explain this?" Kana looks about the room, his shoulders slumped. 
 
 He bends over the shattered fragments, pulling the largest of them together. Removing a rolled piece of paper and a stick of charcoal from his pockets, he sets about forlornly making a few rubbings.
-[ZH] “……真的什么都没有？甚至没有解释？”卡纳看看房间，耷拉着肩膀。
+[ZH] “……真就什么都没剩下？连句解释都没有？”卡纳垂着肩膀，环顾四周。
 
-他俯身捡起散落的碎片，把最大的拼在一起，又从口袋里掏出一张卷纸和一根炭笔，开始可怜地做一些拓片。</DefaultText>
+他俯身把最大的几块碎碑拼在一起，又从口袋里掏出一卷纸和一根炭笔，垂头丧气地拓了几张。</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -735,21 +735,21 @@ He eyes you curiously. "You speak Engwithan. Perhaps when do we find his work, y
     <Entry>
       <ID>102</ID>
       <DefaultText>[EN] "Whatever was on that tablet, your people made the Tanvii ora Toha their own. What Gabrannos thought about it doesn't matter." 
-[ZH] “不管石碑上有什么，你的人民自己做出了《谭威·欧拉·托哈》。和伽布兰诺斯想到的没关系。”</DefaultText>
+[ZH] “不管石碑上刻的是什么，你的族人早已把《谭威·欧拉·托哈》融入了自己的传统。伽布兰诺斯怎么想，并不重要。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
     <Entry>
       <ID>103</ID>
       <DefaultText>[EN] "The Engwithans clearly destroyed themselves. You should leave their words in the past." 
-[ZH] “显然英格维仙人毁了自己。你应该忘掉他们的训诫。”</DefaultText>
+[ZH] “英格维仙人显然是自取灭亡。他们的教诲，就让它留在过去吧。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
     <Entry>
       <ID>104</ID>
       <DefaultText>[EN] "Now you can stop digging around for dead Engwithans. Let's go." 
-[ZH] “现在你可以停止挖掘英格维仙遗迹了。我们走吧。”</DefaultText>
+[ZH] “这下你总能放过那些死了不知多久的英格维仙人了吧？走吧。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -763,14 +763,14 @@ He eyes you curiously. "You speak Engwithan. Perhaps when do we find his work, y
     <Entry>
       <ID>106</ID>
       <DefaultText>[EN] "Yes." Kana blinks, looking around the room. "...It is a great feat, isn't it?" He gives a hesitant smile. "We'll be the leading scholars of the day." 
-[ZH] “是的。”卡纳眨了一下眼睛，环顾房间。“……这是一个伟大的壮举，不是吗？”他露出了犹豫的微笑。“我们会成为学术潮流的引导者。”</DefaultText>
+[ZH] “是啊。”卡纳眨眨眼，环顾四周。“……这也算得上一桩壮举了，对吧？”他迟疑地笑了笑。“咱们可要成为当世数一数二的学者了。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
     <Entry>
       <ID>107</ID>
       <DefaultText>[EN] He gets back to his feet. "Some of these smudges, at least, may hold meaning in time... I'll be glad to be out of this place, all the same. I could use some air."
-[ZH] 他重新站起来。“至少其中一些污迹，可能会有一些意义……当然我也很乐意离开这个地方，呼吸一些新鲜空气。”</DefaultText>
+[ZH] 他站起身来。“至少这些模糊的印痕里，有些说不定日后还能辨出意思来……不过，我还是想早点离开这儿。出去透口气。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -779,9 +779,9 @@ He eyes you curiously. "You speak Engwithan. Perhaps when do we find his work, y
       <DefaultText>[EN] Kana frowns a little, his brows furrowing in thought. "That is true enough. There were already differences in phrasing, and much of the chant has changed even in the past centuries..." 
 
 "...Better for us to go our own way than follow Gabrannos' example." 
-[ZH] 卡纳的眉头因思考而皱了起来。“你说得没错。我们在措辞上已经大有不同，而且大部分的经文在过去几个世纪都已经改变……
+[ZH] 卡纳微微皱眉，沉思起来。“这倒是真的。措辞本来就有出入，单是过去这几百年，颂歌就有不少地方变了……”
 
-“……对我们来说跟随我们自己的路比起遵循伽布兰诺斯的要好。”</DefaultText>
+“……与其效仿伽布兰诺斯，我们还是走自己的路好。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -790,16 +790,16 @@ He eyes you curiously. "You speak Engwithan. Perhaps when do we find his work, y
       <DefaultText>[EN] He gets back to his feet. "Perhaps I should have stayed in Rauatai." 
 
 "...I'll be glad to be out of this place. I could use some air."
-[ZH] 他重新站起来。“也许我应该留在努瓦泰。”
+[ZH] 他站起身来。“也许我当初就该留在努瓦泰。”
 
-“……我想快点离开这个地方，呼吸一些新鲜空气。”</DefaultText>
+“……我想早点离开这儿，出去透口气。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
     <Entry>
       <ID>110</ID>
       <DefaultText>[EN] "Maybe you're right... and this was all buried for a reason." He looks around the room with distaste. "I've been fooling myself." 
-[ZH] “也许你是对的……这些东西被埋起来是有原因的。”他看起来厌恶呆在房间里。“我一直在欺骗自己。”</DefaultText>
+[ZH] “也许你说得对……这一切会被埋在地下，自有它的道理。”他厌恶地环顾四周。“我一直都在自欺欺人。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -808,9 +808,9 @@ He eyes you curiously. "You speak Engwithan. Perhaps when do we find his work, y
       <DefaultText>[EN] "...But that does little to ease our conflicts." Kana gets back to his feet. 
 
 "I'll be glad to be out of this place, I think. I could use some air."
-[ZH] “……但这并没有减轻我们的冲突。”卡纳重新站起来。
+[ZH] “……可这也没法化解我们努瓦泰人之间的分歧。”卡纳站起身来。
 
-“当然我也很乐意离开这个地方，呼吸一些新鲜空气。”</DefaultText>
+“我想，我还是早点离开这儿，出去透口气吧。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -819,9 +819,9 @@ He eyes you curiously. "You speak Engwithan. Perhaps when do we find his work, y
       <DefaultText>[EN] Kana grimaces and nods, getting back to his feet. 
 
 "I'll be glad to be out of this place. I could use some air."
-[ZH] 卡纳愁眉苦脸地点点头，重新站起来。
+[ZH] 卡纳苦着脸点点头，站起身来。
 
-“我很乐意离开这个地方。呼吸一些新鲜空气。”</DefaultText>
+“我想早点离开这儿，出去透口气。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -884,7 +884,7 @@ He eyes you curiously. "You speak Engwithan. Perhaps when do we find his work, y
     <Entry>
       <ID>121</ID>
       <DefaultText>[EN] "The tablet can still serve as a symbol. One that means peace for Rauatai."
-[ZH] “石碑仍然可以作为一个象征。这意味着努瓦泰的和平。”</DefaultText>
+[ZH] “这块石碑依然能成为一个象征，象征着努瓦泰的和平。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -907,16 +907,16 @@ He eyes you curiously. "You speak Engwithan. Perhaps when do we find his work, y
       <DefaultText>[EN] "Yes, but..." Kana touches a hand to his temple, thinking. "Maybe. If I can at least convince them that there are other ways, even if it isn't in the Tanvii ora Toha..." 
 
 "...Let's see what I can gather of it. Maybe something has survived." 
-[ZH] “是的，但是……”卡纳按了按他的太阳穴，思考着。“也许吧。如果我至少能让他们相信还有其他的方法，即使它不是在《谭威·欧拉·托哈》……
+[ZH] “是啊，可是……”卡纳一手按着太阳穴，思索起来。“说不定真行。哪怕《谭威·欧拉·托哈》里没这么说，只要能让他们相信，我们还有别的路可走……”
 
-“……我们看看我是否可以收集它。也许有一些幸存了下来。”</DefaultText>
+“……让我看看还能拼出多少来。也许还留下了只言片语。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
     <Entry>
       <ID>125</ID>
       <DefaultText>[EN] "And after that... I'll be glad to be out of this place. I have much to think about." 
-[ZH] “然后……我将很高兴离开这个地方。我有很多需要思考。”</DefaultText>
+[ZH] “等我收拾好……就可以离开这儿了。我有好多事得好好想想。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -936,9 +936,9 @@ He eyes you curiously. "You speak Engwithan. Perhaps when do we find his work, y
       <DefaultText>[EN] Kana flinches. "No, but... How can I convince them of anything? Without a clear answer to give them?" 
 
 "...Maybe there's something left. I'll gather what I can. It might give me a chance, make the lore chanters listen to me..." 
-[ZH] 卡纳退缩了。“不，可是……我怎样才能说服他们？甚至没有一个明确的答案？”
+[ZH] 卡纳身子一缩。“不想，可是……连个明确的答案都给不了他们，我又拿什么说服他们？”
 
-“……或许还有什么线索留下来。我去收集一下，也许能让我找到机会，让那些博学咏者听我说话……”</DefaultText>
+“……也许还剩下点什么。能带走的我都带上，说不定能让那些博学咏者听我说上几句……”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
@@ -1311,14 +1311,14 @@ He frowns. "So if we are, as you say, on the right path - what's at the end of i
     <Entry>
       <ID>183</ID>
       <DefaultText>[EN] "If this Gabrannos held the tablet, maybe these verses weren't a call for unity after all." 
-[ZH] “如果这个伽布兰诺斯拥有石碑，也许这些颂词不是在呼吁团结。”</DefaultText>
+[ZH] “如果当初保管石碑的就是这个伽布兰诺斯，也许那些诗句压根儿就没在呼吁团结。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
     <Entry>
       <ID>184</ID>
       <DefaultText>[EN] "...Do you really think so?" Kana looks at you, expression miserable. "I've been so foolish. All those books, those ruins... I saw what I wanted to see." 
-[ZH] “……你真的这样认为吗？”卡纳看着你，表情很痛苦。“我真傻。所有这些书，这些废墟……我看到了我想看到的东西。”</DefaultText>
+[ZH] “……你真这么想？”卡纳满脸痛苦地望着你。“我真傻。读了那么多书，走过那么多遗迹……到头来，我只看见了自己想看的东西。”</DefaultText>
       <FemaleText/>
       <GenderNeutralText/>
     </Entry>
