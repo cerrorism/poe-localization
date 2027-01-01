@@ -90,3 +90,6 @@ context $table $id $depth="1":
 
 context-coverage:
     @$env:RUSTC_WRAPPER = ''; dev cargo run -q --locked --manifest-path tools/poe-context/Cargo.toml -- --coverage
+
+context-packs:
+    @$env:RUSTC_WRAPPER = ''; dev cargo run -q --locked --manifest-path tools/poe-context/Cargo.toml -- --packs
